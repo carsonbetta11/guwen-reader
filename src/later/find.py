@@ -1,7 +1,7 @@
 """usage: LATER=<folder of commentary .txt> python3 -I src/later/find.py [-n CONTEXT] [-f FILE_SUBSTRING] PATTERN [PATTERN...]
 Search the later commentaries (whitespace, punctuation and common variant characters ignored). Prints source file + context."""
 import sys,re,glob,os
-P=os.environ.get('LATER','/mnt/project-files/commentaries').rstrip('/')+'/'
+P=os.environ.get('LATER',os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','sources','commentaries')).rstrip('/')+'/'
 a=sys.argv[1:]; n=120; fs=''
 while a and a[0] in('-n','-f'):
     if a[0]=='-n': n=int(a[1])

@@ -1,0 +1,7 @@
+# GitHub Pages: publish only the reader itself. Everything below stays in the repository but off the website.
+exclude:
+  - sources
+  - src
+  - ANNOTATION_GUIDE.md
+  - README.md
+  - CREDITS.md

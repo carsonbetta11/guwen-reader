@@ -1,0 +1,19 @@
+莊子 Reader
+
+The author's own work in this repository (the reader app, the 白話 and English
+renderings, the study notes, the annotation guide and the scripts) is by
+carsonbetta11 and licensed under Creative Commons Attribution-ShareAlike 4.0
+International (CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/
+Full text: LICENSES/CC-BY-SA-4.0.txt
+
+You may share and adapt it, including commercially, if you credit
+carsonbetta11, say what you changed, and share your version under the same
+licence.
+
+NOT covered by this licence (each keeps its own terms, see CREDITS.md):
+- the classical source texts and commentaries, and everything under sources/
+- the 教育部 dictionary data, including its definitions in chapters/dict.json,
+  and the English renderings of those definitions (chapters/dict.json,
+  src/dict/dict-en.json)
+- the TW-Kai font (fonts/, sources/fonts/)
+- the OpenCC library (lib/)

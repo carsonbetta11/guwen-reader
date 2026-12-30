@@ -1,13 +1,13 @@
 # 莊子 Reader
 
-A personal reading app for the Inner Chapters of the Zhuangzi (莊子內篇).
+A reading app for the Inner Chapters of the Zhuangzi (莊子內篇), made from public sources and offered to the Taoist community and to learners of Chinese.
 
 Live page: https://carsonbetta11.github.io/zhuangzi-reader/
 
 `ANNOTATION_GUIDE.md` is the source of truth for how chapters are written and checked. `src/` holds the authoring sources and build scripts.
 
-## Credits
+Raw sources are in `sources/`.
 
-- Dictionary definitions: 教育部《重編國語辭典修訂本》 (CC BY-ND 3.0 TW), via g0v/moedict-data, quoted verbatim.
-- Kai font: 全字庫正楷體 (TW-Kai), 數位發展部 / CNS 11643, Open Government Data License 1.0, subset.
-- Traditional to Simplified conversion: OpenCC (Apache License 2.0).
+## Licence and credits
+
+The author's own work is [CC BY-SA 4.0](LICENSE), credit carsonbetta11. Sources, dictionary, font and libraries keep their own terms: see [CREDITS.md](CREDITS.md).

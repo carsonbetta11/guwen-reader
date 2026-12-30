@@ -337,4 +337,4 @@ Everything above applies, with the same look and features. Only these things are
 
 **Reader.** The chapter menu has a 莊子 / 道德經 switch; 道德經 chapters are a grid of familiar numbers in silk order. The chapter title is the opening words, with 今本第N章 beside it. Files: `src/laozi-NN.txt`, `src/meta-laozi-NN.json`, `chapters/laozi-NN.json`, id `laoziNN`; add the chapter to the book's `chapters` in `chapters/index.json`. Sources go in `sources/laozi/`.
 
-**Chapter 38** (trial): 10 sentences, 6 disputed (不德; 無以為/無不為 and the missing 下德 sentence; 有以為; 攘臂而乃之; 失道而后德; 前識). Zhuyin exceptions: 句 ㄏㄡˋ, 乃 ㄖㄥˊ, 罷 ㄅㄧˇ.
+**Chapter 38** (approved and published 2026-12-30): 10 sentences, 6 disputed (不德; 無以為/無不為 and the missing 下德 sentence; 有以為; 攘臂而乃之; 失道而后德; 前識). Zhuyin exceptions: 句 ㄏㄡˋ, 乃 ㄖㄥˊ, 罷 ㄅㄧˇ.

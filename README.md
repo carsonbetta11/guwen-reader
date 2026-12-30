@@ -1,6 +1,6 @@
 # 莊子 Reader
 
-A reading app for the Inner Chapters of the Zhuangzi (莊子內篇), made from public sources and offered to the Taoist community and to learners of Chinese.
+A reading app for the Inner Chapters of the Zhuangzi (莊子內篇) and, chapter by chapter, the Daodejing (道德經) from the Mawangdui silk text, made from public sources and offered to the Taoist community and to learners of Chinese.
 
 Live page: https://carsonbetta11.github.io/zhuangzi-reader/
 

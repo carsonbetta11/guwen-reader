@@ -7,7 +7,7 @@ def is_han(ch):
     return unicodedata.category(ch) == 'Lo' and not ('㄀' <= ch <= 'ㄯ')
 sents, para, cur, errs = [], 0, None, []
 LOAN = re.compile(r'(或通假|通假|古今字|異體字)：(.) → (.)。')
-SLIP = re.compile(r'疑為誤字：(.) → (.)(?:（(.)）)? ?([ㄅ-ㄩ]+[ˊˇˋ]?)。')  # a probable scribal slip (guide §11)
+SLIP = re.compile(r'疑為誤字：(.{1,2}) → (.)(?:（(.)）)? ?([ㄅ-ㄩ]+[ˊˇˋ]?)。')  # a probable scribal slip (guide §11)
 def mark_loans(sid, chars, notes, only):
     """Put each 通假 label (guide §5a) on the characters it covers, so their 字卡 shows the word meant (guide §9).
     A label covers every occurrence in the sentence read as the note reads it; LN: narrows that."""
@@ -19,7 +19,10 @@ def mark_loans(sid, chars, notes, only):
         if '疑為誤字：' in n['gloss'] and not SLIP.match(n['gloss']): errs.append(f"{sid} slip label shape: {n['gloss'][:20]}")
         for kind, a, lab in labels:
             occ = [c for c in chars if c['c'] == a and c['zhuyin']]
-            if a in only:
+            if len(a) > 1:  # one character miswritten as two (之心 → 志): each of the two gets the label, with the pair as its last element
+                occ = [c for i in range(len(chars)) if ''.join(x['c'] for x in chars[i:i + len(a)]) == a for c in chars[i:i + len(a)]]
+                lab = lab + [a]
+            elif a in only:
                 occ = [occ[i - 1] for i in only[a]]
             elif a in hans and len(nz) == len(hans):
                 occ = [c for c in occ if c['zhuyin'] == nz[hans.index(a)]]

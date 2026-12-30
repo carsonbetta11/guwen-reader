@@ -6,7 +6,7 @@
  "title_full": "道生之（今本第五十一章）",
  "title_en": "The Way Lets Them Live",
  "source": {
-  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。維基文庫和1980年整理本留作缺文、而2014年整理本從反印墨跡或殘片讀出的字，從2014年整理本，並在校字中說明。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（刑、復、志、胃等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章第五句的「生而」據王弼本，其餘據甲本。",
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。維基文庫和1980年整理本留作缺文、而2014年整理本從反印墨跡或殘片讀出的字，從2014年整理本，並在校字中說明。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（刑、復、胃等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章第五句的「生而」據王弼本，其餘據甲本。",
   "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《淮南子．原道》、《莊子．達生》：維基文庫。郭店竹簡沒有本章。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-30"
@@ -643,7 +643,7 @@
   {
    "id": "laozi51-005",
    "paragraph": 2,
-   "text": "〔生而弗有也，為〕而弗志，長而弗宰，是胃玄德。",
+   "text": "〔生而弗有也，為〕而弗之心，長而弗宰，是胃玄德。",
    "chars": [
     {
      "c": "〔",
@@ -705,13 +705,30 @@
      "pinyin": "fú"
     },
     {
-     "c": "志",
-     "zhuyin": "ㄕˋ",
-     "pinyin": "shì",
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
      "lo": [
       [
-       "通假",
-       "恃"
+       "疑為誤字",
+       "志",
+       "恃",
+       "ㄕˋ",
+       "之心"
+      ]
+     ]
+    },
+    {
+     "c": "心",
+     "zhuyin": "ㄒㄧㄣ",
+     "pinyin": "xīn",
+     "lo": [
+      [
+       "疑為誤字",
+       "志",
+       "恃",
+       "ㄕˋ",
+       "之心"
       ]
      ]
     },
@@ -801,11 +818,11 @@
      "gloss_en": "Not to possess them. Usage: 弗 is \"not\", often before a verb whose object is left out. The received texts have 不."
     },
     {
-     "term": "志",
-     "zhuyin": "ㄕˋ",
-     "pinyin": "shì",
-     "gloss": "通假：志 → 恃。倚仗、依賴，指仗著自己的功勞。讀ㄕˋ，不讀ㄓˋ。「志」平常是志向、心意，和倚仗無關。《說文》：「志，意也。从心之聲。」「恃，賴也。从心寺聲。」而「寺」又是「从寸之聲」：兩個字的聲旁都來自「之」，所以能借用。證據：甲本作「寺」，王弼、河上公、嚴遵、傅奕本都作「恃」。河上公：「不恃望其報也。」",
-     "gloss_en": "Loan character: 志 → 恃. To rely on, presume on (what one has done); read ㄕˋ, not ㄓˋ. Usage: 志 by itself is \"will, aim\". Its phonetic is 之, and the phonetic of 恃 is 寺, which in turn has 之 as its phonetic. Copy A has 寺; all the received texts have 恃. Heshang Gong: not counting on a return."
+     "term": "之心",
+     "zhuyin": "ㄓ ㄒㄧㄣ",
+     "pinyin": "zhī xīn",
+     "gloss": "疑為誤字：之心 → 志（恃）ㄕˋ。帛書寫的是「之心」兩個字，照字面「為而弗之心」讀不通；原意很可能是「為而弗志」。「志」由上「之」下「心」組成（今天的寫法把「之」變成了「士」），2014年的整理者採用陳劍的意見，認為是把一個「志」字錯寫成了兩個字。「志」在這裡又借作「恃」：倚仗、依賴，指仗著自己的功勞。《說文》：「志，意也。从心之聲。」「恃，賴也。从心寺聲。」而「寺」又是「从寸之聲」，「志」和「恃」的聲旁都來自「之」，所以能借用。別的本子：甲本作「寺」，王弼、河上公、嚴遵、傅奕本都作「恃」。河上公：「不恃望其報也。」正文和注音照帛書的「之心」，白話和英文照「恃」譯。",
+     "gloss_en": "Probable slip: 之心 → 志 (恃) ㄕˋ. The silk has two characters, 之心; word for word, \"to act and not …'s heart\", which makes no sense; what was meant is very probably 為而弗志. 志 is built of 之 above 心 (today the top is written 士), and the 2014 editors, following Chen Jian, take 之心 to be a single 志 miswritten as two. 志, by itself \"will, aim\", in turn stands for 恃, to rely on, presume on (what one has done). Usage: the phonetic of 志 is 之, and that of 恃 is 寺, which itself has 之 as its phonetic, so one could be written for the other. Copy A has 寺; all the received texts have 恃. Heshang Gong: not counting on a return. The text and its zhuyin keep 之心; the translations follow 恃."
     },
     {
      "term": "宰",
@@ -829,12 +846,26 @@
      "gloss_en": "Virtue in the dark: deep and hidden from sight. Usage: 玄 is \"dark, deep, hard to make out\"; nothing sinister is meant. Later also the courtesy name of Liu Bei."
     }
    ],
+   "slip": {
+    "baihua": [
+     [
+      18,
+      2
+     ]
+    ],
+    "english": [
+     [
+      58,
+      7
+     ]
+    ]
+   },
    "disputed": false,
    "disputed_note": "",
    "commentary": "為什麼叫「玄」？王弼：「有德而不知其主也，出乎幽冥，是以謂之玄德也。」萬物受了好處，卻不知道是誰給的。河上公：「道之所行恩德，玄闇不可得見。」恩德在暗處，看不見。一個說不知道主人是誰，一個說恩惠本身看不見。《莊子．達生》把「為而不恃，長而不宰」用在人身上，說的是「至人」；《淮南子．原道》說舜「執玄德於心，而化馳若神」，也是人的德。",
    "commentary_en": "Why \"dark\"? Wang Bi: \"There is virtue, but no one knows its master; it comes out of the hidden and dim, and so it is called virtue in the dark.\" Things receive the good and do not know from whom. Heshang Gong: \"The kindness the Way does is dark and cannot be seen.\" For the one the giver is unknown, for the other the kindness itself is unseen. The Zhuangzi, in the chapter 達生, applies \"acts and does not lean on it, raises and does not rule\" to a person, the utmost man; and the Huainanzi says that Shun \"held virtue in the dark in his heart, and the change he worked sped along as if by a spirit\".",
-   "textual_note": "志。維基文庫和1980年整理本在「弗宰」以前都是缺文；2014年的整理者根據反印墨跡讀出「而弗之心長而」，並採用陳劍的解釋：「之心」是把一個「志」字錯寫成了兩個字，「志」讀作「恃」。今作「志」。",
-   "textual_note_en": "Reading: 志. Wikisource and the 1980 edition have a gap up to 弗宰; from ink offset the 2014 editors read 而弗之心長而. They adopt Chen Jian's explanation that 之心 is the single character 志 miswritten as two, and that it stands for 恃. We print 志."
+   "textual_note": "之心。維基文庫和1980年整理本在「弗宰」以前都是缺文；2014年的整理者根據反印墨跡讀出「而弗之心長而」，並採用陳劍的解釋：「之心」是把一個「志」字錯寫成了兩個字，「志」讀作「恃」。今照帛書作「之心」，見字詞。",
+   "textual_note_en": "Reading: 之心. Wikisource and the 1980 edition have a gap up to 弗宰; from ink offset the 2014 editors read 而弗之心長而. They adopt Chen Jian's explanation that 之心 is the single character 志 miswritten as two, and that it stands for 恃. We print 之心, as on the silk; see the word note."
   }
  ],
  "paragraph_count": 2

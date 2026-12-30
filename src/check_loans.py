@@ -21,7 +21,7 @@ for d in docs:
                 if a not in s['text']: bad.append((s['id'], n['term'], f'{a} is not in the sentence'))
                 hans = [c for c in n['term'] if '\u3400' <= c]; z = n['zhuyin'].split()
                 if k in ('通假', '古今字') and a in hans and len(z) == len(hans): seen[a, z[hans.index(a)]].add(a + '→' + b)
-SLIP = re.compile(r'疑為誤字：(.) → (.)(?:（(.)）)? ?([ㄅ-ㄩ]+[ˊˇˋ]?)。')  # probable scribal slips (guide §11)
+SLIP = re.compile(r'疑為誤字：(.{1,2}) → (.)(?:（(.)）)? ?([ㄅ-ㄩ]+[ˊˇˋ]?)。')  # probable scribal slips (guide §11)
 for d in docs:
     for s in d['sentences']:
         for n in s['notes']:

@@ -226,6 +226,8 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
 #cc .big{font-family:var(--text);font-size:40px;line-height:1}
 #cc .vn{font-size:13px;color:var(--soft)}
 #cc .vn.sp{color:var(--red)}
+#cc .hd.wide{flex-wrap:wrap}
+#cc .hd.wide .vn{order:1;flex-basis:100%}
 #cc .wm{font-family:var(--text);font-size:26px;line-height:1;margin:0 2px 0 -8px;white-space:nowrap}
 .sl{text-decoration:underline dotted 1px var(--red);text-underline-offset:.25em}
 .sm{color:var(--red);font-size:.75em;line-height:0;margin-left:.08em}
@@ -558,12 +560,14 @@ const withSlips=(t,spans)=>{
 };
 /* lo = the 通假 labels on this occurrence (guide §9): the card gives the word meant, 胃 → 謂.
    A loan that is only possible (或通假) keeps the written character's entry as well, and so does a
-   scribal slip (疑為誤字): [kind, character, word meant, its zhuyin], 千 → 仁（仞）. */
+   scribal slip (疑為誤字): [kind, character, word meant, its zhuyin], 千 → 仁（仞）; a fifth item is the
+   pair as written when one character was miswritten as two, 之心 → 志（恃）. */
 const LOAN={'通假':'loan character','古今字':'older form','異體字':'variant form','或通假':'possible loan','疑為誤字':'probable slip'};
 const ccHTML=(c,zy,lo)=>{
  const L=lo?lo.split(' ').map(x=>x.split(':')):[];
  const d=DICT&&DICT.chars[c], big=x=>'<span class="big" lang="zh-Hant">'+esc(x)+'</span>';
- let h='<div class="hd">'+big(c);
+ const pair=(L.find(l=>l[4])||[])[4];
+ let h='<div class="hd'+(pair?' wide':'')+'">'+big(pair||c);
  if(L.length) h+='<span class="to" aria-hidden="true">→</span>'+L.map(([k,t,w])=>big(t)+(w&&w!==t?'<span class="wm" lang="zh-Hant">（'+esc(w)+'）</span>':'')+(k==='或通假'?'<span class="to">？</span>':'')).join('<span class="to">/</span>')+
   '<span class="vn'+(L.some(l=>l[0]==='疑為誤字')?' sp':'')+'">'+L.map(([k,t])=>(L.length>1?t+' ':'')+k+'・'+LOAN[k]).join('<br>')+'</span>';
  else if(d&&d.variant_of) h+='<span class="vn">「'+esc(d.variant_of)+'」的異體字・variant of '+esc(d.variant_of)+'</span>';

@@ -1,0 +1,65 @@
+# Roadmap: where this project stands and what comes next
+
+Start here after a long break, or if you are an AI tool that has never seen this project. Last updated 2026-12-30. Update it whenever something below is finished, decided or dropped.
+
+**What this is:** a free reading site for the 莊子 and the 老子, for intermediate to advanced learners of Chinese: https://carsonbetta11.github.io/zhuangzi-reader/. Each sentence has zhuyin or pinyin, modern Chinese, English, word notes, disputed readings, commentary and dictionary cards. Everything needed to continue is in this repository.
+
+## Where it stands
+
+| Book | Done | Not started |
+|---|---|---|
+| 莊子, Inner Chapters | 逍遙遊, 齊物論, 養生主, 人間世 | 德充符, 大宗師, 應帝王 |
+| 老子 (Mawangdui silk copy B) | all of the 德經, chapters 38 to 81 | the 道經, chapters 1 to 37 |
+
+The reader itself is complete: search, two fonts, light and dark, a first-visit guide, phone and tablet layouts.
+
+## Next, already agreed
+
+- **老子, the 道經**, by the same method as the 德經.
+- **莊子**: 德充符, then 大宗師, then 應帝王.
+
+Which book comes first has not been decided. Ask Chris before starting.
+
+## Ideas for later
+
+Chris's own list. None of these has been started or designed.
+
+- **An English mode for readers who don't know Chinese.** Chris's reasoning: even with an English translation of everything, the amount of Chinese on the screen would overwhelm someone who doesn't read it. For now the site stays aimed at learners.
+  - *A first sketch by the AI, a proposal and not a decision:* a mode chosen on the first visit and switchable at any time. Menus, buttons and guide in English only; the English translation as the main text, with the Chinese smaller beside it and pinyin instead of zhuyin; tapping a sentence shows only the English notes, with 爭議 as "Disputed" and 注疏 as "Commentary". The present version stays as it is.
+  - *The catch:* the English was written to help people read the Chinese, so it is faithful but plain. It would need a pass for flow, and some notes only make sense if you know the characters. Mock up one 老子 chapter for Chris before changing the site.
+- **Vertical text.**
+- **Other editions or versions of the 道德經.**
+- **Perhaps the 論語.**
+- **An introduction to the 老子** (its arrangement, order and title). Chris wants to write this themselves: do not draft it.
+
+## Small open points
+
+- Changes have been tested only in simulated browsers, never systematically on real phones or tablets, nor in Safari. One thing to look at on an iPhone: the notes panel's scroll bar used to flicker and is now hidden.
+- No human specialist has checked the annotations. They were written by AI, then checked by a separate AI review and by scripts.
+- Chris has not yet commented on the 老子 chapters after 38. Two choices there were made for them and can be changed: 51 之心 is marked as a probable slip for 志, and a few near-parallel lines (46, 57, 76) are not lined up.
+- 老子 52 不棘 is translated after the received 救 ("no rescue") for now.
+- Shrinking the text slightly so that a line that just misses fitting stays whole: Chris said not yet. Exact line breaks matter little to them; lined-up parallels do matter.
+
+## For whoever continues
+
+1. Read [ANNOTATION_GUIDE.md](ANNOTATION_GUIDE.md) first. It is the single source of truth for text, notes, design and workflow. Where it says "Opus", read "the strongest model you have".
+2. To publish, commit and push to `main`. The site updates itself within a few minutes; then check the live page. Guide §1 explains how to build from this repository alone.
+3. Add chapters by the workflow in guide §8, and for the 老子 also §11 and §12. The scripts are in `src/`, the raw texts in `sources/`.
+
+**Working with Chris:** they read modern Chinese well but cannot check classical glosses, so accuracy has to come from the process. They are not a programmer: do the work for them, explain briefly, never ask them to run code. Show a plan before a design change. Write any feedback that should last into the guide.
+
+**Decisions that stand** (the guide has the detail):
+
+| Decision | Guide |
+|---|---|
+| Text and commentary are fetched, never typed from memory; modern translations are never copied | §3 |
+| Later readings are included and credited by name, only from a source actually opened | §3a |
+| The classical text is never changed; loan characters are labelled and read as the word meant | §5a |
+| "Disputed" is only for real disagreement that changes the meaning | §6 |
+| A separate reviewer checks every chapter and every new card before it is published | §8 |
+| No filler or hint text in the interface; the first-visit guide is the one exception, because nothing is obvious to a new reader | §9 |
+| The red * means disputed and nothing else; a red underline means a probable scribal slip | §9, §11 |
+| 教育部 definitions are quoted unchanged and never shown in simplified characters | §10 |
+| The 老子 prints silk copy B in the silk's order, gaps filled by a fixed rule, published editions trusted over our own reading of the photographs | §11 |
+| True parallels in the 老子 line up under each other | §11 |
+| The site stays free and public; Chris's own work is CC BY-SA 4.0, and sources keep their own terms | [CREDITS.md](CREDITS.md) |

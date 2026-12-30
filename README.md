@@ -4,6 +4,8 @@ A reading app for the Inner Chapters of the Zhuangzi (莊子內篇) and, chapter
 
 Live page: https://carsonbetta11.github.io/zhuangzi-reader/
 
+**Coming back to this project, or continuing it with an AI tool? Start with [ROADMAP.md](ROADMAP.md):** where it stands, what comes next, ideas for later.
+
 `ANNOTATION_GUIDE.md` is the source of truth for how chapters are written and checked. `src/` holds the authoring sources and build scripts.
 
 Raw sources are in `sources/`.

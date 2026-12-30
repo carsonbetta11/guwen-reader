@@ -1,5 +1,7 @@
 # 莊子 Reader — Annotation Guide
 
+Where the project stands, what comes next and ideas for later: [ROADMAP.md](ROADMAP.md).
+
 This file is the single source of truth for every chapter in the reader. Read it, and the existing chapter JSON, before adding anything. When Chris gives feedback that should apply from now on, update this guide in the same change.
 
 Reader: Chris reads modern Traditional Chinese at about C1 (NTU, Taiwan conventions), is a Taoist, and is a novice in classical Chinese who cannot check glosses themself. Accuracy has to come from the process below, not from them.
@@ -27,6 +29,7 @@ chapters/0N-<id>.json      one data file per chapter
 lib/opencc-t2cn.js         OpenCC converter (opencc-js 1.4.2, MIT; dictionaries Apache-2.0) for the sidebar 繁/简 switch; loaded only when 简 is chosen
 chapters/dict.json         字卡: one general dictionary card per character used in any chapter (shared by all chapters)
 ANNOTATION_GUIDE.md        this guide
+ROADMAP.md                 state of the project, next steps, ideas; keep it up to date
 src/                       authoring source and scripts (NOT loaded by the page; see "Self-contained rule" below)
   01-xiaoyaoyou.txt        authoring source of chapter 1, the format model (0N-<id>.txt for later chapters; 02-qiwulun.txt added 2026-12-02, 03-yangshengzhu.txt and 04-renjianshi.txt added 2026-12-24)
   01-xiaoyaoyou.han.txt    bare Han characters of chapter 1, for the source check
@@ -37,6 +40,7 @@ src/                       authoring source and scripts (NOT loaded by the page;
   sc_chars.js              lists the simplified characters the 简 sidebar can show (feeds subset_font.py; run first)
   subset_font.py           rebuilds fonts/tw-kai-subset.woff2 (usage in its header)
   later/find.py  later/check_patch.py  later/apply.py  later/evidence.json   later readings: search the commentaries, verify and apply patches, and the source of every attribution (§3a)
+  laozi-batch/             briefs, layout test and example scripts for a 老子 batch (§12)
   dict/build_dict.py  dict/dict-en.json  builds chapters/dict.json; the English for every card sense
 ```
 
@@ -46,7 +50,7 @@ src/                       authoring source and scripts (NOT loaded by the page;
 
 **Where the app lives (since 2026-12-29).** GitHub repository `carsonbetta11/zhuangzi-reader`, branch `main`; GitHub Pages serves it at https://carsonbetta11.github.io/zhuangzi-reader/. "Publish" means commit and push to `main` (the repository root is the site, plus this guide and `src/`), wait for the Pages build, then check the live page. The old claude.ai artifact is a frozen copy from before the move: do not add chapters to it. The repository is public and is meant as a gift to Taoists and Chinese learners. It holds everything, raw sources included (under `sources/`, left out of the website by `_config.yml`); never commit anything personal.
 
-**Working from the repository alone.** Clone it. The scripts expect a `site/` folder beside `src/`, so in a scratch folder copy `index.html`, `chapters/`, `fonts/` and `lib/` into `site/` and `src/` into `src/`, run `python3 -I src/build.py` etc. as in §8, then copy the results back into the clone and push.
+**Working from the repository alone.** Clone it. The scripts expect a `site/` folder beside `src/`, so in a scratch folder copy `index.html`, `chapters/`, `fonts/` and `lib/` into `site/` and `src/` into `src/`, run `python3 -I src/build.py` etc. as in §8, then copy the results back into the clone and push. `chapters/index.json` keeps its order lists on one line each: insert new entries as text instead of rewriting the file with a JSON tool.
 
 To add a chapter: write `chapters/0N-<id>.json`, set its `"file"` in `chapters/index.json`, rebuild `chapters/dict.json` (§10) so every new character has a card, and publish all three files. Chapter ids: xiaoyaoyou, qiwulun, yangshengzhu, renjianshi, dechongfu, dazongshi, yingdiwang.
 
@@ -336,7 +340,7 @@ Everything above applies, with the same look and features. Only these things are
 2. **They differ only because one modernised the spelling:** use the silk's form (无 not 無, 亓 not 其, 毋 not 毌, 閒 not 間). No photograph and no 校字 needed.
 3. **They really disagree, the character is rare, or 1980 shows a different written form:** look at the plate photograph on the 維基文庫 page (built-in browser; the image loads there at 3840px, the container cannot reach it) and decide. Otherwise the photograph is needed only for repeat marks, gap sizes, and characters that look damaged.
 4. **The photograph is too faint, torn or small to be sure:** do not guess. Follow the 1980 reading and say that it is uncertain (存疑). If 1980's written form cannot be read online either, print the word it reads and say that the form is uncertain. Where both transcriptions have a character but the plate shows a hole, keep the character outside 〔 〕 and mark it uncertain (41 以, 42 唯).
-5. **The printed editions (Chris, 2026-12-30).** Where 1 to 4 leave a doubt, or a character is rare, look it up in the printed 1980 book and in 裘錫圭主編《長沙馬王堆漢墓簡帛集成》第四冊 (中華書局, 2014). Chris keeps scans of both on their Mac: a private cross-reference only. Open only the pages needed; no page image, note or passage goes into the repository or the project files. Weight: 2014, then 1980, then our own look at the photograph. Print the form the editions show if it can be typed (欮, 𧠹, 籋); if not, the word they read, and describe the form in the 校字 line (穀). Where 1980 and 2014 differ, the 校字 line gives both (45 𡩫: 窘 / 窮). 45 prints 窮 rather than 𡩫, because 2014 also reads 窮 there in 乙本 itself, from ink offset.
+5. **The printed editions (Chris, 2026-12-30).** Where 1 to 4 leave a doubt, or a character is rare, look it up in the printed 1980 book and in 裘錫圭主編《長沙馬王堆漢墓簡帛集成》第四冊 (中華書局, 2014). They are a cross-reference only: open only the pages needed, and put no page image, note or passage into the repository. In the 2014 volume 乙本's 德篇 is on pages 193 to 197, its notes from 197, and its 道篇 from 204. Weight: 2014, then 1980, then our own look at the photograph. Print the form the editions show if it can be typed (欮, 𧠹, 籋); if not, the word they read, and describe the form in the 校字 line (穀). Where 1980 and 2014 differ, the 校字 line gives both (45 𡩫: 窘 / 窮). 45 prints 窮 rather than 𡩫, because 2014 also reads 窮 there in 乙本 itself, from ink offset.
 6. **Characters recovered in 2014 (Chris, 2026-12-30: print them, credited to 2014).** The 2014 edition reads many characters of 乙本 that 維基文庫 and 1980 treat as lost, from loose fragments, ink offset on the lining sheets (反印墨跡) and traces on the plate.
    - What 2014 prints outside its 【 】 is 乙本's own text: print it without 〔 〕, in the order and spelling 2014 gives, and write no 補字 note for it. What it prints inside 【 】, or as □, is still a gap: fill it by our own fixed rule, never with 2014's fill. Exception: where 維基文庫 and 1980 both read a character that 2014 leaves as □, keep it outside 〔 〕 and mark it uncertain in the 校字 line, as under 4 (39 將).
    - Every sentence changed this way says so in its 校字 line, in our own words, single readings only: the characters, that 維基文庫 and 1980 treat them as lost (or what they had), and what 2014 reads them from.
@@ -444,3 +448,15 @@ Everything above applies, with the same look and features. Only these things are
 - Zhuyin exceptions: 男 ㄩㄥˇ, 栝 ㄏㄨㄛˊ, 亞 ㄨˋ, 單 ㄓㄢˋ and ㄊㄢˇ, 朕 ㄕㄥˋ, 𧙔 ㄏㄨㄟ, 䂂 ㄐㄩˋ, 畸 ㄑㄧˊ, 又 ㄧㄡˇ, 𨁑 ㄕㄨㄟˋ, 生 (百生) ㄒㄧㄥˋ, 信 ㄕㄣ, 椊 ㄘㄨㄟˋ, 𣒞 ㄎㄨ, 兢 ㄍㄥˋ, 酉 ㄧㄡˊ, 印 ㄧˋ, 云 ㄙㄨㄣˇ, 訽 ㄍㄡˋ, 禾 ㄏㄜˊ, 芥 ㄑㄧˋ, 勶 ㄔㄜˋ, 𦔻 ㄕㄥˋ. Cards borrowed: 𧙔 恢, 䂂 懼, 椊 脆, 𣒞 枯, 勶 徹, 訽 詬. No card: 㮓, 𨁑 (its card shows 稅 as a possible loan and must not repeat it as its own meaning).
 - Repeat marks: 73 𧙔.
 - After 79 the silk has the title 《德》 and the scribe's count 三千卌一 (3,041); the chapter `source` note says so.
+
+## 12. Making a 老子 batch
+
+What worked for the 德經, about six chapters at a time in silk order, one batch after another. Briefs and scripts: `src/laozi-batch/` (its README explains each file). In 維基文庫 page titles: 王弼 `道德經 (王弼本)`, 河上公 `老子河上公章句/上` (道經) and `/德經`, 想爾注 `老子想爾注`, 傅奕 `道德經古本篇`, 嚴遵 `老子指歸/卷N`, 韓非子 `韓非子/解老` and `/喻老`.
+
+1. Fetch the sources and cut out the chapters. For the 道經 嚴遵 stops and 想爾注 begins in chapter 3.
+2. **Settle the text before anyone annotates** (§11): compare 維基文庫, 1980 and 2014 for the whole batch, then the photographs. Comparing afterwards cost a full revision of 51 to 56. Note on the way every character that 1980 or 2014 marks 〈 〉 or calls a slip (誤, 訛, 脫, 衍 in the notes), for 疑為誤字, and mark true parallels with `=`. Write the results into a findings file for the annotators: single readings in our own words. Keep that file out of the repository if it holds more than that.
+3. Annotators, then separate reviewers, two of each for six chapters or more. The briefs list the mistakes earlier reviews caught; give them from the start.
+4. Add the 校字 lines, then the dictionary cards. Pull `main` before listing the missing cards, and never overwrite English that is already there. The word a loan stands for needs a card too.
+5. Build, checks, fonts, layout test at phone width (§8, §11), publish, and send Chris the list of characters checked on the photographs. Record the batch at the end of §11 in the same form as the others.
+
+Do not quote 維基文庫's 郭店 page: it is unproofread and names no source.

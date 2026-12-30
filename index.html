@@ -42,6 +42,9 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 .stage{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr);gap:48px;padding-block:28px 80px}
 @media(min-width:1080px){.stage{grid-template-columns:minmax(0,1fr) 400px}}
 .title{display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap;margin:8px 0 28px;padding-bottom:22px;border-bottom:1px solid var(--rule)}
+.title .cn{font-size:15px;color:var(--soft);padding-bottom:.35em}
+/* 〔…〕 = characters lost in the base manuscript and supplied from another copy */
+.fl{color:var(--soft)}
 .title h1{font-family:var(--kai);font-weight:400;font-size:clamp(40px,7vw,60px);line-height:1.05;letter-spacing:.12em;margin:0}
 
 /* the text */
@@ -150,6 +153,15 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"Iowan Old Style","Pala
 .menu .veil{flex:1;background:rgb(0 0 0 / .28)}
 .menu nav{order:-1;width:min(340px,86vw);background:var(--paper);border-right:1px solid var(--rule);padding:calc(env(safe-area-inset-top,0px) + 24px) 22px 24px max(22px,env(safe-area-inset-left,0px));overflow:auto}
 .menu h2{font-family:var(--kai);font-weight:400;font-size:28px;letter-spacing:.1em;margin:0 0 4px}
+.bkseg{display:inline-flex;margin:0 0 18px;font-family:var(--kai)}
+.bkseg button{height:36px;padding:0 16px;font-size:18px;letter-spacing:.06em}
+.menu h3{font-family:var(--kai);font-weight:400;font-size:18px;letter-spacing:.1em;margin:18px 0 8px}
+.menu .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:4px}
+.menu .grid button{height:44px;border-radius:8px;font-size:16px;font-variant-numeric:tabular-nums}
+.menu .grid button:not(:disabled){border:1px solid var(--soft)}
+.menu .grid button:hover:not(:disabled){background:var(--hl)}
+.menu .grid button[aria-current=true]{background:var(--pin)}
+.menu .grid button:disabled{cursor:default;opacity:.42}
 .menu .note{font-size:13px;color:var(--soft);margin:0 0 18px}
 .menu ol{list-style:none;margin:0;padding:0;display:grid;gap:4px}
 .menu li button{width:100%;display:grid;grid-template-columns:2.2em 1fr;align-items:baseline;gap:8px;text-align:left;padding:10px 10px;border-radius:8px}
@@ -209,7 +221,7 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"Iowan Old Style","Pala
 
 <div class="menu" id="menu" hidden role="dialog" aria-modal="true" aria-label="篇目">
  <div class="veil" id="veil"></div>
- <nav><h2>莊子・內篇</h2><p class="note">灰色的篇目尚未加入。</p><ol id="chapList"></ol></nav>
+ <nav><div class="seg bkseg" id="bookSeg" role="group" aria-label="書"></div><h2 id="bookName"></h2><p class="note">灰色的篇目尚未加入。</p><div id="chapList"></div></nav>
 </div>
 
 <script>
@@ -280,41 +292,54 @@ const zyHTML=z=>{
  if('ˊˇˋ'.includes(last)){tone=last;z=z.slice(0,-1);}
  return '<span class="z" aria-hidden="true"><span class="sy">'+[...z].map(c=>'<i>'+esc(c)+'</i>').join('')+'</span>'+(tone?'<b class="t">'+tone+'</b>':'')+(light?'<b class="t l">˙</b>':'')+'</span>';
 };
-const OPEN='「『（《〈“‘';
+const OPEN='「『（《〈“‘〔';
+const punct=c=>'<span class="p'+('〔〕'.includes(c)?' fl':'')+'">'+esc(c)+'</span>';
 const charsHTML=chars=>{
  // group each character with the punctuation around it so a line never starts with a comma or ends with an opening quote
  const groups=[];let pre='';
  for(const o of chars){
-  if(o.zhuyin){groups.push(pre+'<span class="ch" data-c="'+esc(o.c)+'"><span class="hc">'+(o.pinyin?'<span class="py" aria-hidden="true">'+esc(o.pinyin)+'</span>':'')+'<span class="h">'+esc(o.c)+'</span></span>'+zyHTML(o.zhuyin)+'</span>');pre='';}
-  else if(OPEN.includes(o.c)){pre+='<span class="p">'+esc(o.c)+'</span>';}
-  else if(groups.length){groups[groups.length-1]+='<span class="p">'+esc(o.c)+'</span>';}
-  else{pre+='<span class="p">'+esc(o.c)+'</span>';}
+  if(o.zhuyin){groups.push(pre+'<span class="ch'+(o.fill?' fl':'')+'" data-c="'+esc(o.c)+'"><span class="hc">'+(o.pinyin?'<span class="py" aria-hidden="true">'+esc(o.pinyin)+'</span>':'')+'<span class="h">'+esc(o.c)+'</span></span>'+zyHTML(o.zhuyin)+'</span>');pre='';}
+  else if(OPEN.includes(o.c)){pre+=punct(o.c);}
+  else if(groups.length){groups[groups.length-1]+=punct(o.c);}
+  else{pre+=punct(o.c);}
  }
  if(pre)groups.push(pre);
  return groups.map(g=>'<span class="g">'+g+'</span>').join('');
 };
 
 /* chapter menu */
-const openMenu=()=>{$('#menu').hidden=false;const b=$('#chapList button[aria-current=true]')||$('#chapList button:not(:disabled)');b&&b.focus();};
+let shown=null; // the book whose chapters the menu lists
+const bookOf=c=>manifest.books.find(b=>b.id===c.book);
+const curBook=()=>chap?bookOf(manifest.chapters.find(c=>c.id===chap.id)):manifest.books[0];
+const openMenu=()=>{if(manifest){shown=curBook();renderMenu();}$('#menu').hidden=false;const b=$('#chapList button[aria-current=true]')||$('#chapList button:not(:disabled)');b&&b.focus();};
 const closeMenu=()=>{$('#menu').hidden=true;$('#openMenu').focus();};
 $('#openMenu').onclick=openMenu; $('#veil').onclick=closeMenu;
 const renderMenu=()=>{
- $('#chapList').innerHTML=manifest.chapters.map(c=>'<li><button data-id="'+esc(c.id)+'"'+(c.file?'':' disabled')+(chap&&chap.id===c.id?' aria-current="true"':'')+'><span class="n">'+cn(c.order)+'</span><span class="t">'+esc(c.title)+'</span><span class="e">'+esc(c.title_en||'')+(c.file?'':'・尚未加入')+'</span></button></li>').join('');
+ const b=shown||curBook(), attr=c=>(c&&c.file?' data-id="'+esc(c.id)+'"':' disabled')+(c&&chap&&chap.id===c.id?' aria-current="true"':'');
+ $('#bookSeg').innerHTML=manifest.books.map(x=>'<button data-b="'+esc(x.id)+'" aria-pressed="'+(x===b)+'">'+esc(x.title)+'</button>').join('');
+ $('#bookName').textContent=b.title+'・'+b.section;
+ $('#chapList').innerHTML=b.parts
+  // 道德經: chapters in the order of the manuscript, under their familiar numbers
+  ?b.parts.map(p=>'<h3>'+esc(p.title)+'</h3><div class="grid">'+p.order.map(n=>{const c=b.chapters.find(x=>x.order===n);return '<button'+attr(c)+' aria-label="第'+cn(n)+'章'+(c?'　'+esc(c.title):'')+'">'+n+'</button>';}).join('')+'</div>').join('')
+  :'<ol>'+b.chapters.map(c=>'<li><button'+attr(c)+'><span class="n">'+cn(c.order)+'</span><span class="t">'+esc(c.title)+'</span><span class="e">'+esc(c.title_en||'')+(c.file?'':'・尚未加入')+'</span></button></li>').join('')+'</ol>';
 };
+$('#bookSeg').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;shown=manifest.books.find(x=>x.id===t.dataset.b);renderMenu();$('#bookSeg button[aria-pressed=true]').focus();});
 $('#chapList').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;closeMenu();go(b.dataset.id);});
 
 /* reading view */
 const renderChapter=()=>{
- const S=chap.sentences, paras=[];
+ const S=chap.sentences, paras=[], bk=curBook();
+ $('#openMenu').innerHTML=esc(bk.title)+' <small>'+esc(bk.parts?chap.section:bk.section)+' ▾</small>';
  S.forEach((s,i)=>{(paras[s.paragraph]=paras[s.paragraph]||[]).push('<span class="s" tabindex="0" role="button" data-i="'+i+'" aria-label="'+esc(s.text)+(s.disputed?'（釋義有爭議）':'')+'">'+charsHTML(s.chars)+(s.disputed?'<span class="dm" title="釋義有爭議" aria-hidden="true"></span>':'')+'</span>');});
  const src=chap.source||{};
- $('#main').innerHTML='<div class="title"><h1>'+esc(chap.title)+'</h1></div>'+
+ $('#main').innerHTML='<div class="title"><h1>'+esc(chap.title)+'</h1>'+(bk.parts?'<span class="cn">今本第'+cn(chap.order)+'章</span>':'')+'</div>'+
   '<div class="text">'+paras.filter(Boolean).map(p=>'<p class="para">'+p.join('')+'</p>').join('')+'</div>'+
   '<div class="colophon"><div><b>底本</b>　'+esc(src.text)+'</div><div><b>注疏</b>　'+esc(src.commentary)+'</div><div><b>注音</b>　'+esc(src.zhuyin)+'</div><div><b>拼音</b>　由上列已核對的注音逐音節轉成漢語拼音（不從漢字另行推斷），再與教育部辭典所列拼音逐一比對。</div><div><b>繁簡</b>　側欄的簡體由 OpenCC（opencc-js）自臺灣繁體轉換；正文、字卡與所引教育部釋義一律繁體。</div><div><b>字卡</b>　教育部《重編國語辭典修訂本》，CC BY-ND 3.0 TW；中文釋義原文照錄，英文為本書所加。</div><div><b>字型</b>　全字庫正楷體（TW-Kai），國家發展委員會，政府資料開放授權條款第1版。</div><div>白話與英文為本書自譯。</div><div><a href="credits.html">來源與授權・Sources and licences</a></div></div>';
- document.title=chap.title+'・莊子 Reader';
- renderMenu(); cur=-1; pinned=false; renderPanel();
+ document.title=chap.title+'・'+bk.title+' Reader';
+ shown=null; renderMenu(); cur=-1; pinned=false; renderPanel();
 };
 const sEl=i=>document.querySelector('.text .s[data-i="'+i+'"]');
+const whereOf=(b,order,para,pi)=>'第'+cn(b.parts?order:para)+(b.parts?'章':'段')+'・第'+cn(pi)+'句';
 const renderPanel=()=>{
  const card=$('#card');
  if(cur<0||!chap){
@@ -323,7 +348,7 @@ const renderPanel=()=>{
  }
  const s=chap.sentences[cur];
  const pi=chap.sentences.filter((x,j)=>x.paragraph===s.paragraph&&j<=cur).length;
- let h='<div class="ph"><span class="where">第'+cn(s.paragraph)+'段・第'+cn(pi)+'句</span>'+
+ let h='<div class="ph"><span class="where">'+whereOf(curBook(),chap.order,s.paragraph,pi)+'</span>'+
   '<button id="copy" title="複製這句原文" aria-label="複製這句原文">'+ICO_COPY+'</button><div class="seg" id="scSeg" role="group" aria-label="側欄字體：繁體或簡體"><button data-v="t" aria-pressed="'+(st.sc!=='s')+'" title="側欄用繁體字">繁</button><button data-v="s" aria-pressed="'+(st.sc==='s')+'" title="側欄用簡體字（正文維持繁體）">简</button></div>'+
   '<button id="prev" aria-label="上一句">‹</button><button id="next" aria-label="下一句">›</button></div>';
  h+='<div class="orig" lang="zh-Hant">'+charsHTML(s.chars)+'</div>';
@@ -520,7 +545,7 @@ const fold=ch=>{if(!occ)return ch;let v=cache.get(ch);if(v===undefined){try{v=oc
 const prep=(str,han)=>{let n='',map=[];[...str].forEach((c,i)=>{if(!/[\p{L}\p{N}]/u.test(c))return;n+=han?fold(c):c.toLowerCase();map.push(i);});return {n,map,chars:[...str]};};
 const loadIdx=()=>idxP||(idxP=Promise.all(manifest.chapters.filter(c=>c.file).map(async c=>{
   const d=chap&&chap.id===c.id?chap:await fetch(c.file).then(r=>r.json());
-  return d.sentences.map((s,i)=>({cid:c.id,ctitle:c.title,i,para:s.paragraph,pi:d.sentences.filter((x,j)=>x.paragraph===s.paragraph&&j<=i).length,f:{t:s.text,b:s.baihua||'',e:s.english||''}}));
+  return d.sentences.map((s,i)=>({cid:c.id,ctitle:c.title,bk:bookOf(c),order:c.order,i,para:s.paragraph,pi:d.sentences.filter((x,j)=>x.paragraph===s.paragraph&&j<=i).length,f:{t:s.text,b:s.baihua||'',e:s.english||''}}));
  })).then(a=>IDX=a.flat()).catch(()=>{idxP=null;return null;}));
 const hlHTML=(P,pos,len)=>{const ch=P.chars;const a=P.map[pos],b=P.map[pos+len-1]+1;const from=Math.max(0,a-14),to=Math.min(ch.length,b+30);
  return (from>0?'…':'')+esc(ch.slice(from,a).join(''))+'<mark>'+esc(ch.slice(a,b).join(''))+'</mark>'+esc(ch.slice(b,to).join(''))+(to<ch.length?'…':'');};
@@ -546,7 +571,7 @@ const run=async()=>{
   if(h){hits.push({r,h});if(hits.length>=60)break;}
  }
  sel=-1;
- sr.innerHTML=hits.length?hits.map((x,n)=>'<button role="option" data-n="'+n+'" aria-selected="false"><div class="w"><span>'+esc(x.r.ctitle)+'・第'+cn(x.r.para)+'段・第'+cn(x.r.pi)+'句</span><span>'+(x.h.k==='t'?'原文':x.h.k==='b'?'白話':'English')+'</span></div><div class="sn '+(x.h.k==='t'?'zh':x.h.k==='e'?'en':'')+'">'+x.h.html+'</div></button>').join(''):'<div class="none">無結果</div>';
+ sr.innerHTML=hits.length?hits.map((x,n)=>'<button role="option" data-n="'+n+'" aria-selected="false"><div class="w"><span>'+esc(x.r.ctitle)+'・'+whereOf(x.r.bk,x.r.order,x.r.para,x.r.pi)+'</span><span>'+(x.h.k==='t'?'原文':x.h.k==='b'?'白話':'English')+'</span></div><div class="sn '+(x.h.k==='t'?'zh':x.h.k==='e'?'en':'')+'">'+x.h.html+'</div></button>').join(''):'<div class="none">無結果</div>';
  sr.hidden=false;
 };
 const close=()=>{sr.hidden=true;sel=-1;};
@@ -571,7 +596,7 @@ $('#sbtn').onclick=()=>{const o=hd.classList.toggle('sopen');$('#sbtn').setAttri
 }
 addEventListener('hashchange',()=>{const id=location.hash.slice(1);if(manifest&&id&&(!chap||id!==chap.id))go(id);});
 (async()=>{
- try{manifest=await fetch('chapters/index.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json();});}
+ try{manifest=await fetch('chapters/index.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json();});manifest.chapters=manifest.books.flatMap(b=>b.chapters.map(c=>({...c,book:b.id})));}
  catch(err){$('#main').innerHTML='<p class="err">無法載入篇目（'+esc(err.message)+'）。請重新整理頁面。</p>';return;}
  renderMenu();
  go(location.hash.slice(1)||st.chapter||'xiaoyaoyou',true);

@@ -1,13 +1,84 @@
 {
- "book": "莊子",
- "section": "內篇",
- "chapters": [
-  {"id": "xiaoyaoyou", "order": 1, "title": "逍遙遊", "title_en": "Roaming at Ease", "file": "chapters/01-xiaoyaoyou.json"},
-  {"id": "qiwulun", "order": 2, "title": "齊物論", "title_en": "On Seeing Things as Equal", "file": "chapters/02-qiwulun.json"},
-  {"id": "yangshengzhu", "order": 3, "title": "養生主", "title_en": "The Heart of Nurturing Life", "file": "chapters/03-yangshengzhu.json"},
-  {"id": "renjianshi", "order": 4, "title": "人間世", "title_en": "In the Human World", "file": "chapters/04-renjianshi.json"},
-  {"id": "dechongfu", "order": 5, "title": "德充符", "title_en": "Tokens of Abundant Virtue", "file": null},
-  {"id": "dazongshi", "order": 6, "title": "大宗師", "title_en": "The Great Ancestral Master", "file": null},
-  {"id": "yingdiwang", "order": 7, "title": "應帝王", "title_en": "Answering Emperors and Kings", "file": null}
+ "books": [
+  {
+   "id": "zhuangzi",
+   "title": "莊子",
+   "section": "內篇",
+   "chapters": [
+    {
+     "id": "xiaoyaoyou",
+     "order": 1,
+     "title": "逍遙遊",
+     "title_en": "Roaming at Ease",
+     "file": "chapters/01-xiaoyaoyou.json"
+    },
+    {
+     "id": "qiwulun",
+     "order": 2,
+     "title": "齊物論",
+     "title_en": "On Seeing Things as Equal",
+     "file": "chapters/02-qiwulun.json"
+    },
+    {
+     "id": "yangshengzhu",
+     "order": 3,
+     "title": "養生主",
+     "title_en": "The Heart of Nurturing Life",
+     "file": "chapters/03-yangshengzhu.json"
+    },
+    {
+     "id": "renjianshi",
+     "order": 4,
+     "title": "人間世",
+     "title_en": "In the Human World",
+     "file": "chapters/04-renjianshi.json"
+    },
+    {
+     "id": "dechongfu",
+     "order": 5,
+     "title": "德充符",
+     "title_en": "Tokens of Abundant Virtue",
+     "file": null
+    },
+    {
+     "id": "dazongshi",
+     "order": 6,
+     "title": "大宗師",
+     "title_en": "The Great Ancestral Master",
+     "file": null
+    },
+    {
+     "id": "yingdiwang",
+     "order": 7,
+     "title": "應帝王",
+     "title_en": "Answering Emperors and Kings",
+     "file": null
+    }
+   ]
+  },
+  {
+   "id": "laozi",
+   "title": "道德經",
+   "section": "帛書乙本",
+   "parts": [
+    {
+     "title": "德經",
+     "order": [38, 39, 41, 40, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 80, 81, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79]
+    },
+    {
+     "title": "道經",
+     "order": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 24, 22, 23, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37]
+    }
+   ],
+   "chapters": [
+    {
+     "id": "laozi38",
+     "order": 38,
+     "title": "上德不德",
+     "title_en": "Virtue That Makes Nothing of Itself",
+     "file": "chapters/laozi-38.json"
+    }
+   ]
+  }
  ]
 }

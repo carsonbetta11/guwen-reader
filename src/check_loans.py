@@ -5,7 +5,7 @@ Lists sentences where a character has the same reading as a labelled loan elsewh
 import json, re, sys, glob, os, collections
 EN = {'通假': 'Loan character', '或通假': 'Possible loan', '古今字': 'Older form', '異體字': 'Variant form'}
 P = re.compile(r'(或通假|通假|古今字|異體字)：(.) → (.)。')
-docs = [json.load(open(f, encoding='utf-8')) for f in sorted(glob.glob(os.path.join(sys.argv[1], '0*.json')))]
+docs = [json.load(open(f, encoding='utf-8')) for f in sorted(glob.glob(os.path.join(sys.argv[1], '0*.json')) + glob.glob(os.path.join(sys.argv[1], 'laozi-*.json')))]
 pairs, count, bad = collections.defaultdict(list), collections.Counter(), []
 seen = collections.defaultdict(set)   # (char, zhuyin) -> pairs, certain loans only
 for d in docs:

@@ -37,14 +37,19 @@ for i, s in enumerate(sents, 1):
     zs = s.get('Z','').split()
     for z in zs:
         if not BOPO.match(z): errs.append(f'{sid} bad zhuyin {z}')
-    chars, zi = [], 0
+    chars, zi, fill = [], 0, False
     for ch in s['T']:
+        if ch in '〔〕': fill = ch == '〔'
         if is_han(ch):
             z = zs[zi] if zi < len(zs) else '?'; zi += 1
-            chars.append({'c': ch, 'zhuyin': z, 'pinyin': zy2py(z) if BOPO.match(z) else ''})
+            chars.append({'c': ch, 'zhuyin': z, 'pinyin': zy2py(z) if BOPO.match(z) else '', **({'fill': True} if fill else {})})
         else:
             chars.append({'c': ch, 'zhuyin': ''})
     if zi != len(zs): errs.append(f'{sid} count mismatch: {zi} han vs {len(zs)} zhuyin :: {s["T"]}')
+    # every filled gap 〔…〕 (道德經) needs a 字詞 note that names its source
+    for g in re.findall(r'〔(.*?)〕', s['T']):
+        if not any(n['term'] == g and re.match(r'補字：據(甲本|傅奕本|王弼本)。', n['gloss']) and n['gloss_en'].startswith('Supplied from: ') for n in s['N']):
+            errs.append(f'{sid} filled gap 〔{g}〕 without its 補字 note')
     for k in ('B','E'):
         if not s.get(k): errs.append(f'{sid} missing {k}')
     for n in s['N']:

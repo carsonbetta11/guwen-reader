@@ -24,7 +24,7 @@ def chk(where, c, z, p):
     if not r: unlisted.append(f'{where}\t{c}\t{z}\t{p}'); return
     if N(p) in {N(x) for x in r}: ok += 1
     else: bad.append(f'{where}\t{c}\t{z}\tours={p}\tmoe={"/".join(sorted(r))}')
-for f in sorted(glob.glob(os.path.join(CH, '0*.json'))):
+for f in sorted(glob.glob(os.path.join(CH, '0*.json')) + glob.glob(os.path.join(CH, 'laozi-*.json'))):
     d = json.load(open(f))
     for s in d['sentences']:
         for c in s['chars']:

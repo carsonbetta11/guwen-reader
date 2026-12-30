@@ -21,7 +21,8 @@ Reader: Chris reads modern Traditional Chinese at about C1 (NTU, Taiwan conventi
 ```
 index.html                 the reader (do not edit to add a chapter)
 fonts/tw-kai-subset.woff2  TW-Kai (全字庫正楷體) subset to the characters in use; REGENERATE with every chapter (§8 step 7)
-chapters/index.json        manifest: all seven Inner Chapters; "file": null = not added yet (shown greyed)
+chapters/index.json        manifest: {"books": [...]}; 莊子 lists all seven Inner Chapters ("file": null = not added yet, shown greyed); 道德經: §11
+chapters/laozi-NN.json     道德經, one file per chapter, NN = the familiar chapter number (§11)
 chapters/0N-<id>.json      one data file per chapter
 lib/opencc-t2cn.js         OpenCC converter (opencc-js 1.4.2, MIT; dictionaries Apache-2.0) for the sidebar 繁/简 switch; loaded only when 简 is chosen
 chapters/dict.json         字卡: one general dictionary card per character used in any chapter (shared by all chapters)
@@ -308,3 +309,21 @@ Built by `src/dict/build_dict.py <dict-revised.json>`, which reads every chapter
 English for each sense lives in `src/dict/dict-en.json` (`{char:{zhuyin:[[中文釋義, English], …]}}`), matched on the exact 中文 text. Run with `--worklist missing.txt` to list senses without English; write them (Opus, in the main session), rerun until no sense is missing its English (characters listed as NO ENTRY are not in the dictionary and get no card). English style: a short dictionary gloss ("to go to; to marry (of a woman)"), not a sentence; mark tags like (= 智) for 通假; vulgar or modern senses get a plain neutral gloss.
 
 Checking the English (required for every new sense, §8 step 5): number the new senses in a file and read all of them, English beside 中文. The short 中文 definition can mislead by itself, so for any sense that is not plain, also read the dictionary's own examples and quotations for it in `dict-revised.json` (逆 「倒出的」 is the 逆 of 逆鱗, "reversed", not "regurgitated"; 根 「事物的存底」 is the 根 of 票根, a "stub"). For 「參見「X」條」 entries, look X up and translate what its entry says, not what X usually means. Use the entry for the card's own reading (大夫 read ㄉㄞˋ is a doctor, not an official), and never leave a bare "see X": always add the meaning in English. One-line reading notes need English too: the build prints any that have none.
+
+## 11. Second book: 道德經 (Chris, 2026-12-30)
+
+Everything above applies, with the same look and features. Only these things are added or different.
+
+**Base text.** 馬王堆帛書乙本, printed as it stands, in the silk order (德經 first; 41 before 40, 80–81 after 66, 24 before 22; the full order is in `chapters/index.json`), with the familiar chapter number shown. Keep the manuscript's own spellings (无, 亓, 句, 后, 乃, 泊, 罷 …): they are not normalized, but labelled as in §5a and read as the word meant. Punctuation is ours.
+- 維基文庫 `老子 (帛書乙本)` and `(帛書甲本)` only transclude `Page:長沙馬王堆漢墓簡帛集成 第一冊 老子乙本及卷前古佚書襯頁 圖版.pdf/N` and `…老子甲本 圖版.pdf/N`; fetch those pages. The transcription is by volunteers, unproofread, and names no source. So **check every character against the plate photograph on the same page** (built-in browser; the image loads there at 3840px, the container cannot reach it). Chapter 38: it prints 無 where the silk has 无, and ○ where the silk has 德 smeared with red.
+- Do not copy a modern edition's reconstruction or notes, 維基文庫's 校勘版 included. Do not reproduce the photographs.
+
+**Filled gaps.** Characters lost or cancelled in 乙本 are supplied by a fixed rule: 甲本 first; only if 甲本 is broken too, 傅奕本 or 王弼本. In `T:` they stand in 〔 〕 (shown in a softer ink; `build.py` sets `"fill": true`). Each 〔…〕 needs an `N:` note whose term is the supplied text and whose gloss starts `補字：據甲本。` (傅奕本 / 王弼本) and gloss_en `Supplied from: `; the build fails without it. If the space on the silk does not fit the supplied text, follow the rule anyway and say so in the note.
+
+**Commentators.** Main voices: 韓非子〈解老〉〈喻老〉, 嚴遵《老子指歸》 (德經 only), 河上公, 想爾注 (only from the middle of chapter 3 to chapter 37), 王弼. Later ones only when a reading is very widely quoted, by name. Modern scholars only in notes on wording, substitutions and manuscripts. 河上公 and 王弼 comment on the received wording: say so where it differs from the silk. 維基文庫's 指歸 has modern corrections in （）【】: do not quote those spots. 郭店 (about 300 BC) holds only part of the text (no chapter 38).
+
+**Dating, checked 2026-12-30.** Tomb closed 168 BC. 甲本 writes 邦; 乙本 writes 國 instead but keeps 恆, so it is usually placed after 劉邦 became emperor and before 文帝. 北大漢簡: mid Western Han.
+
+**Reader.** The chapter menu has a 莊子 / 道德經 switch; 道德經 chapters are a grid of familiar numbers in silk order. The chapter title is the opening words, with 今本第N章 beside it. Files: `src/laozi-NN.txt`, `src/meta-laozi-NN.json`, `chapters/laozi-NN.json`, id `laoziNN`; add the chapter to the book's `chapters` in `chapters/index.json`. Sources go in `sources/laozi/`.
+
+**Chapter 38** (trial): 10 sentences, 6 disputed (不德; 無以為/無不為 and the missing 下德 sentence; 有以為; 攘臂而乃之; 失道而后德; 前識). Zhuyin exceptions: 句 ㄏㄡˋ, 乃 ㄖㄥˊ, 罷 ㄅㄧˇ.

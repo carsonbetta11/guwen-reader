@@ -50,6 +50,15 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 .verse .s{display:block;width:fit-content;max-width:100%}
 .ln{display:block;padding-left:1.4em;text-indent:-1.4em}
 .ln .g{text-indent:0}
+/* 白文: the main text run on without our punctuation, lines, stanzas or dispute rings (they show where sentences end) */
+.bw{margin-left:auto;height:34px;padding:0 14px;border:1px solid var(--rule);border-radius:999px;background:var(--paper);font-family:var(--kai);font-size:17px;letter-spacing:.06em}
+.bw:hover{background:var(--hl)}
+.bw[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+:root[data-bw=on] .text.vb{line-height:2.35;margin-bottom:1.15em;text-align:justify;text-justify:inter-character}
+:root[data-bw=on][data-zy=off] .text.vb{line-height:1.95}
+:root[data-bw=on][data-py=on] .text.vb{line-height:2.9}
+:root[data-bw=on] .vb :is(.verse,.s,.ln){display:inline;padding-left:0;text-indent:0}
+:root[data-bw=on] .vb :is(.p,.dm){display:none}
 .title h1{font-family:var(--kai);font-weight:400;font-size:clamp(40px,7vw,60px);line-height:1.05;letter-spacing:.12em;margin:0}
 
 /* the text */
@@ -247,7 +256,7 @@ const wide=matchMedia('(min-width:1080px)');
 const setSeg=(seg,v)=>seg.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));
 const apply=()=>{
  const zyOn=st.zy!=='off', pyOn=st.py==='on';
- root.dataset.zy=zyOn?'on':'off'; root.dataset.py=pyOn?'on':'off'; root.dataset.font=st.font||'song';
+ root.dataset.zy=zyOn?'on':'off'; root.dataset.py=pyOn?'on':'off'; root.dataset.font=st.font||'song'; root.dataset.bw=st.bw?'on':'off';
  if(st.fs) root.style.setProperty('--fs',st.fs+'px'); else root.style.removeProperty('--fs');
  $('#zySeg').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v==='zy'?zyOn:b.dataset.v==='py'?pyOn:(!zyOn&&!pyOn)));
  setSeg($('#fontSeg'),st.font||'song');
@@ -340,9 +349,10 @@ const renderChapter=()=>{
  $('#openMenu').innerHTML=esc(bk.title)+' <small>'+esc(bk.parts?chap.section:bk.section)+' ▾</small>';
  S.forEach((s,i)=>{(paras[s.paragraph]=paras[s.paragraph]||[]).push('<span class="s" tabindex="0" role="button" data-i="'+i+'" aria-label="'+esc(s.text)+(s.disputed?'（釋義有爭議）':'')+'">'+charsHTML(s.chars,s.disputed?'<span class="dm" title="釋義有爭議" aria-hidden="true"></span>':'')+'</span>');});
  const src=chap.source||{};
- $('#main').innerHTML='<div class="title"><h1>'+esc(chap.title)+'</h1>'+(bk.parts?'<span class="cn">今本第'+cn(chap.order)+'章</span>':'')+'</div>'+
-  '<div class="text">'+paras.filter(Boolean).map(p=>'<p class="para'+(chap.verse?' verse':'')+'">'+p.join('')+'</p>').join('')+'</div>'+
+ $('#main').innerHTML='<div class="title"><h1>'+esc(chap.title)+'</h1>'+(bk.parts?'<span class="cn">今本第'+cn(chap.order)+'章</span>':'')+(chap.verse?'<button class="bw" id="bw" aria-pressed="'+!!st.bw+'" title="白文：不加標點，不分行">白文</button>':'')+'</div>'+
+  '<div class="text'+(chap.verse?' vb':'')+'">'+paras.filter(Boolean).map(p=>'<p class="para'+(chap.verse?' verse':'')+'">'+p.join('')+'</p>').join('')+'</div>'+
   '<div class="colophon"><div><b>底本</b>　'+esc(src.text)+'</div><div><b>注疏</b>　'+esc(src.commentary)+'</div><div><b>注音</b>　'+esc(src.zhuyin)+'</div><div><b>拼音</b>　由上列已核對的注音逐音節轉成漢語拼音（不從漢字另行推斷），再與教育部辭典所列拼音逐一比對。</div><div><b>繁簡</b>　側欄的簡體由 OpenCC（opencc-js）自臺灣繁體轉換；正文、字卡與所引教育部釋義一律繁體。</div><div><b>字卡</b>　教育部《重編國語辭典修訂本》，CC BY-ND 3.0 TW；中文釋義原文照錄，英文為本書所加。</div><div><b>字型</b>　全字庫正楷體（TW-Kai），國家發展委員會，政府資料開放授權條款第1版。</div><div>白話與英文為本書自譯。</div><div><a href="credits.html">來源與授權・Sources and licences</a></div></div>';
+ if(chap.verse)$('#bw').onclick=()=>{st.bw=!st.bw;save();$('#bw').setAttribute('aria-pressed',st.bw);keepPlace(apply);};
  document.title=chap.title+'・'+bk.title+' Reader';
  shown=null; renderMenu(); cur=-1; pinned=false; renderPanel();
 };

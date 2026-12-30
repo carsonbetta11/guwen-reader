@@ -324,9 +324,11 @@ Everything above applies, with the same look and features. Only these things are
 - One line per phrase: break at every punctuation mark (上德无為，/而无以為也。). This also keeps lines short enough for a phone.
 - A longer phrase without punctuation is divided where its parallel halves turn (居亓實/而不居亓華), and a short lead-in to parallel lines stands alone (是以大丈夫/…). A 〔…〕 may run over a line break.
 - Every sentence starts a new line. A new stanza (`@pN`) starts where the thought turns (often 故, 夫, 是以), not after every sentence.
-- A break never decides a disputed division silently: if commentators divide the words differently, say so in 爭議.
+- **Wherever a different break or different punctuation changes the meaning, 爭議 says so and gives the other reading** (for example 常無，欲以觀其妙 against 常無欲，以觀其妙). Look at the silk's own particles (也, 者, 矣) first: they often settle the division, and the note should say when they do.
 - In `T:` a `/` marks the end of a line; `"verse": true` in the meta file turns the layout on. `build.py` sets `"br": true` on the last character of the line and keeps the `/` out of `text`. 莊子 stays prose.
 - Sentences are numbered through the whole chapter, not per stanza. 白話 and English stay as running sentences.
+
+**白文 switch (Chris, 2026-12-30).** A 白文 button beside the 道德經 chapter title hides our punctuation, line breaks, stanzas, 〔 〕 and dispute rings in the main text, so the reader can divide it alone. Supplied characters keep their softer ink. Selecting a sentence and the cards work as usual, and the panel's 原文 keeps its punctuation, which is how the reader checks. 注音 has its own switch. The choice is remembered (`st.bw`). 莊子 has no 白文 button.
 
 **Commentators.** Main voices: 韓非子〈解老〉〈喻老〉, 嚴遵《老子指歸》 (德經 only), 河上公, 想爾注 (only from the middle of chapter 3 to chapter 37), 王弼. Later ones only when a reading is very widely quoted, by name. Modern scholars only in notes on wording, substitutions and manuscripts. 河上公 and 王弼 comment on the received wording: say so where it differs from the silk. 維基文庫's 指歸 has modern corrections in （）【】: do not quote those spots. 郭店 (about 300 BC) holds only part of the text (no chapter 38).
 

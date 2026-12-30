@@ -4,8 +4,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet">
 <style>
-@font-face{font-family:"TW-Kai";src:url("fonts/tw-kai-subset.woff2") format("woff2");font-weight:100 900;font-display:swap}
-@font-face{font-family:"TW-Kai ExtB";src:url("fonts/tw-kai-extb-subset.woff2") format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+20000-2A6DF}
+@font-face{font-family:"TW-Kai";src:url("fonts/tw-kai-subset.woff2?v=4c1b4d0aa0") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"TW-Kai ExtB";src:url("fonts/tw-kai-extb-subset.woff2?v=aa15b15240") format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+20000-3FFFF}
 /* VOICE everyday, contemplative: a book to sit with, not an app to operate
    IDEA a woodblock-printed thread-bound page: paper ground, ink text, vermilion editor's marks (朱批) for disputes
    PICTURE the classical text itself, large, with Taiwan-style vertical zhuyin beside each character
@@ -18,8 +18,8 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.6 "PingFang TC","Heiti TC","Noto Sans TC",system-ui,"TW-Kai ExtB",sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
-:root{--song:"TW-Kai ExtB","Songti TC","LiSong Pro","STSong","PMingLiU","Noto Serif TC","Songti SC","Noto Serif SC",serif;--kai:"TW-Kai","TW-Kai ExtB","BiauKai","Kaiti TC","STKaiti","Kaiti SC","DFKai-SB",serif;--zyf:"PingFang TC","Heiti TC","Noto Sans TC","TW-Kai ExtB",sans-serif;--fs:28px;--text:var(--song)}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "TW-Kai ExtB","PingFang TC","Heiti TC","Noto Sans TC",system-ui,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+:root{--song:"TW-Kai ExtB","Songti TC","LiSong Pro","STSong","PMingLiU","Noto Serif TC","Songti SC","Noto Serif SC",serif;--kai:"TW-Kai","TW-Kai ExtB","BiauKai","Kaiti TC","STKaiti","Kaiti SC","DFKai-SB",serif;--zyf:"TW-Kai ExtB","PingFang TC","Heiti TC","Noto Sans TC",sans-serif;--fs:28px;--text:var(--song)}
 :root[data-font=kai]{--text:var(--kai)}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
 button:focus-visible,.s:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:4px}
@@ -90,9 +90,9 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 .hc{display:inline-grid}
 .hc>*{grid-area:1/1}
 .hc .h{justify-self:center}
-.py{display:none;align-self:start;justify-self:center;transform:translateY(-108%);font-family:"Iowan Old Style","Palatino","Georgia","TW-Kai ExtB",serif;font-size:.4em;line-height:1;color:var(--zh);white-space:nowrap;font-weight:400;padding:0 .12em}
+.py{display:none;align-self:start;justify-self:center;transform:translateY(-108%);font-family:"TW-Kai ExtB","Iowan Old Style","Palatino","Georgia",serif;font-size:.4em;line-height:1;color:var(--zh);white-space:nowrap;font-weight:400;padding:0 .12em}
 :root[data-py=on] .py{display:block}
-.pyc{display:none;font-family:"Iowan Old Style","Palatino","Georgia","TW-Kai ExtB",serif;letter-spacing:0}
+.pyc{display:none;font-family:"TW-Kai ExtB","Iowan Old Style","Palatino","Georgia",serif;letter-spacing:0}
 :root[data-py=on] .pyc{display:inline}
 .colophon{margin-top:56px;padding-top:20px;border-top:1px solid var(--rule);font-size:14px;color:var(--soft);display:grid;gap:6px;max-width:68ch}
 .colophon a{color:inherit}
@@ -118,17 +118,17 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 .sec{border-top:1px solid var(--rule);padding-top:12px;margin-top:14px}
 .sec h3{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--soft);letter-spacing:.04em}
 .bh{font-size:17px;line-height:1.75;margin:0}
-.en{font-family:"Iowan Old Style","Palatino","Georgia","TW-Kai ExtB",serif;font-size:17px;line-height:1.6;margin:0}
+.en{font-family:"TW-Kai ExtB","Iowan Old Style","Palatino","Georgia",serif;font-size:17px;line-height:1.6;margin:0}
 dl.notes{margin:0;display:grid;gap:10px}
 dl.notes dt{font-family:var(--text);font-size:18px;font-weight:600}
 dl.notes dt span.pyc{font-size:14px;margin-left:8px;color:var(--zh)}
 dl.notes dt span{font-family:var(--zyf);font-size:12px;font-weight:400;color:var(--zh);margin-left:8px;letter-spacing:.05em}
 dl.notes dd{margin:2px 0 0;font-size:15px;line-height:1.7}
-dl.notes dd .ge{display:block;margin-top:3px;font-family:"Iowan Old Style","Palatino","Georgia","TW-Kai ExtB",serif;font-size:15px;line-height:1.55;color:var(--soft)}
+dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Old Style","Palatino","Georgia",serif;font-size:15px;line-height:1.55;color:var(--soft)}
 .cm .en,.disp .en{font-size:15.5px;line-height:1.6;margin-top:8px;color:var(--soft)}
 .tn{margin-top:18px;font-size:12px;line-height:1.6;color:var(--soft)}
 .tn p{margin:0}
-.tn p+p{margin-top:3px;font-style:italic;font-family:"Iowan Old Style","Palatino","Georgia","TW-Kai ExtB",serif;font-size:12.5px}
+.tn p+p{margin-top:3px;font-style:italic;font-family:"TW-Kai ExtB","Iowan Old Style","Palatino","Georgia",serif;font-size:12.5px}
 .disp{border-left:3px solid var(--red);padding:8px 0 8px 12px;margin-top:14px}
 .disp h3{margin:0 0 6px;font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--red)}
 .disp p,.cm p{margin:0;font-size:15px;line-height:1.75}
@@ -167,7 +167,7 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"Iowan Old Style","Pala
 #sr .w{display:flex;gap:8px;font-size:12px;color:var(--soft);margin-bottom:2px}
 #sr .sn{font-size:15px;line-height:1.55}
 #sr .sn.zh{font-family:var(--text);font-size:17px}
-#sr .sn.en{font-family:"Iowan Old Style","Palatino","Georgia","TW-Kai ExtB",serif}
+#sr .sn.en{font-family:"TW-Kai ExtB","Iowan Old Style","Palatino","Georgia",serif}
 #sr mark{background:var(--pin);color:inherit;border-radius:3px;padding:0 1px}
 #sr .none{padding:10px 12px;color:var(--soft);font-size:14px}
 @media(max-width:600px){.sbtn{display:inline-flex}.srch{display:none}header.sopen .srch{display:flex;flex:1 1 100%}header.sopen .srch input,header.sopen .srch input:focus{width:100%}#sr{left:16px;right:16px;width:auto}}
@@ -235,7 +235,7 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"Iowan Old Style","Pala
 #cc ol{margin:0;padding:0 0 0 1.5em;display:grid;gap:5px}
 #cc li::marker{color:var(--soft);font-size:12px}
 #cc .pos{display:inline-block;font-size:11.5px;color:var(--soft);border:1px solid var(--rule);border-radius:4px;padding:0 4px;margin-right:6px;line-height:1.45;vertical-align:1px}
-#cc .e{display:block;font-family:"Iowan Old Style","Palatino","Georgia","TW-Kai ExtB",serif;font-size:14.5px;color:var(--soft)}
+#cc .e{display:block;font-family:"TW-Kai ExtB","Iowan Old Style","Palatino","Georgia",serif;font-size:14.5px;color:var(--soft)}
 #cc .nt{margin:0;font-size:13.5px;color:var(--soft)}
 #cc .src{margin:10px 0 0;font-size:11.5px;color:var(--soft)}
 </style>

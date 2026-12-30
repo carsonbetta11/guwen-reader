@@ -1,0 +1,817 @@
+{
+ "id": "laozi51",
+ "order": 51,
+ "section": "德經",
+ "title": "道生之",
+ "title_full": "道生之（今本第五十一章）",
+ "title_en": "The Way Lets Them Live",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。維基文庫和1980年整理本留作缺文、而2014年整理本從反印墨跡或殘片讀出的字，從2014年整理本，並在校字中說明。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（刑、復、志、胃等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章第五句的「生而」據王弼本，其餘據甲本。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《淮南子．原道》、《莊子．達生》：維基文庫。郭店竹簡沒有本章。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-30"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi51-001",
+   "paragraph": 1,
+   "text": "道生之，德畜之，物刑之，而器成之。",
+   "chars": [
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "生",
+     "zhuyin": "ㄕㄥ",
+     "pinyin": "shēng"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "德",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "畜",
+     "zhuyin": "ㄒㄩˋ",
+     "pinyin": "xù"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "物",
+     "zhuyin": "ㄨˋ",
+     "pinyin": "wù"
+    },
+    {
+     "c": "刑",
+     "zhuyin": "ㄒㄧㄥˊ",
+     "pinyin": "xíng"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "器",
+     "zhuyin": "ㄑㄧˋ",
+     "pinyin": "qì"
+    },
+    {
+     "c": "成",
+     "zhuyin": "ㄔㄥˊ",
+     "pinyin": "chéng"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "道使它們生，德養育它們，物使它們有形狀，而器使它們完成。",
+   "english": "The Way lets them live, virtue feeds and tends them, things lend them a shape, and the vessel makes them complete.",
+   "notes": [
+    {
+     "term": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "gloss": "它們，指下一句說的「萬物」。四個「之」都是動詞的對象。",
+     "gloss_en": "Them. Usage: the object of all four verbs; it means the ten thousand things, who are named only in the next sentence."
+    },
+    {
+     "term": "生",
+     "zhuyin": "ㄕㄥ",
+     "pinyin": "shēng",
+     "gloss": "使……生、讓它活。不是「道自己生出來」。",
+     "gloss_en": "To give life to. Usage: here with an object, \"to make live\"."
+    },
+    {
+     "term": "德",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé",
+     "gloss": "從道得來、存在每樣東西身上的東西，比現代的「道德」寬。王弼：「德者，物之所得也。」河上公：「德，一也。」",
+     "gloss_en": "Virtue: what each thing has received from the Way. Usage: wider than modern 道德 \"morality\"."
+    },
+    {
+     "term": "畜",
+     "zhuyin": "ㄒㄩˋ",
+     "pinyin": "xù",
+     "gloss": "養育。讀ㄒㄩˋ，是動詞；不讀ㄔㄨˋ（牲畜）。教育部引《詩經》「父兮母兮，畜我不卒」。河上公說「蓄養」。",
+     "gloss_en": "To feed and bring up. Usage: a verb, read ㄒㄩˋ; read ㄔㄨˋ it is the noun \"livestock\"."
+    },
+    {
+     "term": "刑",
+     "zhuyin": "ㄒㄧㄥˊ",
+     "pinyin": "xíng",
+     "gloss": "通假：刑 → 形。使……有形狀。「刑」平常是刑罰，和形狀無關；兩字同音，所以借用。證據：王弼、河上公、嚴遵、傅奕本都作「形」。",
+     "gloss_en": "Loan character: 刑 → 形. To give shape to. Usage: 刑 \"punishment\" is borrowed for its sound. All the received texts have 形."
+    },
+    {
+     "term": "器",
+     "zhuyin": "ㄑㄧˋ",
+     "pinyin": "qì",
+     "gloss": "器具、有一定用途的成形的東西。四十一章的「大器」也是這個字。王弼、河上公、嚴遵、傅奕本這裡作「勢」，意思不同，見爭議說明。",
+     "gloss_en": "Vessel, implement: a finished thing with a use of its own. Usage: the same word as in 大器 \"the great vessel\" (chapter 41). The received texts have 勢 \"the force of circumstances\"; see the dispute note."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "最後一句，帛書兩本都作「器成之」，王弼、河上公、嚴遵、傅奕本都作「勢成之」。這不只是寫法不同。一、「勢」：是環境、形勢使萬物長成。王弼問「何使而成，勢也」，又說「唯勢也，故能無物而不成」；河上公說得更具體：「一為萬物作寒暑之勢以成之」，是冷熱季節的作用，力量在東西外面。二、「器」：東西有了形狀，成為一件各有用處的「器」，才算完成，說的是東西自己成了什麼。王弼、河上公的注都照「勢」講，嚴遵的《指歸》沒有特別解釋這個字，沒有一家談到「器成之」，所以「器」的講法只能從字面推想。此外，第三句王弼說是「物」使它們成形（「何由而形？物也」）；河上公卻說「一為萬物設形像也」，出力的是「一」，物是被賦形的。本書依帛書作「器」，並照字面把「物」當成主語。",
+   "disputed_note_en": "In the last line both silk copies have 器成之, \"the vessel completes them\", while the Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts all have 勢成之, \"circumstances complete them\". This is more than a spelling. (1) 勢: it is the situation, the force of circumstances, that brings things to completion. Wang Bi asks \"What makes them complete? 勢\", and adds \"only because there is 勢 can it be that nothing is left uncompleted\". Heshang Gong is more concrete: \"The One makes the force of cold and heat for the ten thousand things and so completes them.\" The power lies outside the thing. (2) 器: a thing that has got its shape becomes a vessel, something with a use of its own, and only then is it complete. Here the point is what the thing itself has become. Wang Bi and Heshang Gong both explain 勢, Yan Zun does not comment on the word, and none of them speaks of 器成之, so this second reading rests on the words alone. There is also a difference about the third line. For Wang Bi it is \"things\" that give shape (\"From what do they get their shape? From things\"); Heshang Gong says \"the One sets out shapes and images for the ten thousand things\", so that the One does the work and things receive it. This book follows the silk in reading 器, and takes \"things\" as the subject, as the words stand.",
+   "commentary": "王弼從後往前推：「凡物之所以生，功之所以成，皆有所由，有所由焉，則莫不由乎道也。」生、養、成形、完成，看起來各有原因，一路追問上去，都要經過道。",
+   "commentary_en": "Wang Bi works backward: \"Whatever makes things live and whatever makes the work complete, all have something they come from; and if they have something they come from, there is none that does not come from the Way.\" Living, being fed, taking shape and being completed seem each to have a cause of its own, but follow the causes up and every one passes through the Way.",
+   "textual_note": "故（沒有印出）。2014年的整理者根據反印墨跡，在「道生之」前面還讀出一個「故」字，認為是多寫的字，或者屬於上一章末尾。維基文庫和1980年整理本沒有這個字，本書不印。",
+   "textual_note_en": "故 (not printed). From ink offset, the 2014 editors read one more character, 故 \"therefore\", before 道生之, and take it as a stray character or as the end of the chapter before. Wikisource and the 1980 edition do not have it, and we do not print it."
+  },
+  {
+   "id": "laozi51-002",
+   "paragraph": 1,
+   "text": "是以萬物尊道而貴德。",
+   "chars": [
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "萬",
+     "zhuyin": "ㄨㄢˋ",
+     "pinyin": "wàn"
+    },
+    {
+     "c": "物",
+     "zhuyin": "ㄨˋ",
+     "pinyin": "wù"
+    },
+    {
+     "c": "尊",
+     "zhuyin": "ㄗㄨㄣ",
+     "pinyin": "zūn"
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào",
+     "br": "half"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "貴",
+     "zhuyin": "ㄍㄨㄟˋ",
+     "pinyin": "guì"
+    },
+    {
+     "c": "德",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "因此萬物尊崇道，看重德。",
+   "english": "And so the ten thousand things look up to the Way and prize virtue.",
+   "notes": [
+    {
+     "term": "是以",
+     "zhuyin": "ㄕˋ ㄧˇ",
+     "pinyin": "shì yǐ",
+     "gloss": "因此。就是「以是」，因為這樣。",
+     "gloss_en": "Therefore. Usage: literally \"because of this\", with the object 是 placed before 以."
+    },
+    {
+     "term": "萬物",
+     "zhuyin": "ㄨㄢˋ ㄨˋ",
+     "pinyin": "wàn wù",
+     "gloss": "天地間所有的東西，「萬」表示極多。王弼、河上公、傅奕本下面多「莫不」（沒有一個不）；嚴遵本和帛書一樣沒有。",
+     "gloss_en": "The ten thousand things, everything there is. Usage: the Wang Bi, Heshang Gong and Fu Yi texts add 莫不 \"there is none that does not\"; Yan Zun's text, like the silk, does not."
+    },
+    {
+     "term": "尊",
+     "zhuyin": "ㄗㄨㄣ",
+     "pinyin": "zūn",
+     "gloss": "敬重，是動詞。",
+     "gloss_en": "To honor, look up to. Usage: a verb here."
+    },
+    {
+     "term": "貴",
+     "zhuyin": "ㄍㄨㄟˋ",
+     "pinyin": "guì",
+     "gloss": "看重、珍視，是動詞，不是「價錢高」。",
+     "gloss_en": "To prize, hold dear. Usage: a verb here, not \"expensive\"."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "王弼：「道者，物之所由也。德者，物之所得也。」道是萬物走過來的路，德是萬物得到手的東西。「得」和「德」同音，這是用同音字來解釋「德」。",
+   "commentary_en": "Wang Bi: \"The Way is what things come by. Virtue is what things get.\" The Way is the road along which things have come; virtue is what they have in hand. 得 \"to get\" and 德 \"virtue\" sound the same, and he explains the one word by the other."
+  },
+  {
+   "id": "laozi51-003",
+   "paragraph": 1,
+   "text": "道之尊也，德之貴也，夫莫之爵也，而恆自然也。",
+   "chars": [
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "尊",
+     "zhuyin": "ㄗㄨㄣ",
+     "pinyin": "zūn"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "德",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "貴",
+     "zhuyin": "ㄍㄨㄟˋ",
+     "pinyin": "guì"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "夫",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "莫",
+     "zhuyin": "ㄇㄛˋ",
+     "pinyin": "mò"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "爵",
+     "zhuyin": "ㄐㄩㄝˊ",
+     "pinyin": "jué"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "恆",
+     "zhuyin": "ㄏㄥˊ",
+     "pinyin": "héng"
+    },
+    {
+     "c": "自",
+     "zhuyin": "ㄗˋ",
+     "pinyin": "zì"
+    },
+    {
+     "c": "然",
+     "zhuyin": "ㄖㄢˊ",
+     "pinyin": "rán"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "道受尊崇，德受珍視，並沒有誰封給它們爵位，而是一直自己就是這樣。",
+   "english": "That the Way is looked up to, that virtue is prized: no one confers this on them like a title, and it is always so of itself.",
+   "notes": [
+    {
+     "term": "道之尊也",
+     "zhuyin": "ㄉㄠˋ ㄓ ㄗㄨㄣ ㄧㄝˇ",
+     "pinyin": "dào zhī zūn yě",
+     "gloss": "道受到尊崇這件事。「之」放在主語和謂語中間，把一個句子變成話題；「也」在這裡表示停頓。下面「德之貴也」一樣。",
+     "gloss_en": "The Way's being looked up to. Usage: 之 between subject and verb turns the clause into a topic, and 也 marks a pause. The next line, 德之貴也, is built the same way."
+    },
+    {
+     "term": "夫",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú",
+     "gloss": "放在句首，引起下文，沒有實在的意思，讀ㄈㄨˊ。",
+     "gloss_en": "Opening particle, \"now\". Usage: read ㄈㄨˊ."
+    },
+    {
+     "term": "莫之爵",
+     "zhuyin": "ㄇㄛˋ ㄓ ㄐㄩㄝˊ",
+     "pinyin": "mò zhī jué",
+     "gloss": "沒有誰封它們爵位。「莫」是「沒有誰」；「之」指道和德，否定句裡代詞提到動詞前面。照普通語序是「莫爵之」。",
+     "gloss_en": "No one gives them a title. Usage: 莫 is \"no one\"; 之 \"them\" is the object, and in a negative sentence the pronoun moves before the verb."
+    },
+    {
+     "term": "爵",
+     "zhuyin": "ㄐㄩㄝˊ",
+     "pinyin": "jué",
+     "gloss": "封給爵位，是動詞。教育部引《禮記》「任事然後爵之」。甲本、嚴遵、傅奕本也作「爵」；王弼、河上公本作「命」，王弼本的注裡有「命並作爵」一句，說明有別的本子作「爵」。",
+     "gloss_en": "To confer a rank of nobility. Usage: a verb. Copy A, Yan Zun and Fu Yi also have 爵; the Wang Bi and Heshang Gong texts have 命 \"to command\". A line in the notes of the Wang Bi text says \"for 命 they all write 爵\", so other copies had 爵."
+    },
+    {
+     "term": "恆",
+     "zhuyin": "ㄏㄥˊ",
+     "pinyin": "héng",
+     "gloss": "一直、永遠。甲本也是「恆」；王弼、河上公、嚴遵、傅奕本都作「常」，意思一樣。一般認為漢代人避文帝劉恆的名字才改成「常」。",
+     "gloss_en": "Always. Usage: copy A also has 恆; the received texts have 常, with the same meaning. The usual explanation is that 恆, the personal name of Emperor Wen of Han, was avoided."
+    },
+    {
+     "term": "自然",
+     "zhuyin": "ㄗˋ ㄖㄢˊ",
+     "pinyin": "zì rán",
+     "gloss": "自己就這樣。「自」是自己，「然」是這樣。不是現代說的「大自然」。甲本這個字，維基文庫和2014年整理本都看作「祭」，後者認為是「然」的誤字，兩字當時寫得很像；1980年整理本就印作「然」。其他各本都作「自然」。",
+     "gloss_en": "So of itself. Usage: 自 \"of itself\" + 然 \"so\"; not the modern \"Nature\". In copy A, Wikisource and the 2014 edition read the second character as 祭, which the 2014 editors take as a slip for 然, since the two were written much alike; the 1980 edition prints 然. All the other texts have 自然."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「莫之爵」和「莫之命」說的是兩件事。一、「爵」（帛書兩本、嚴遵、傅奕本）：道和德的尊貴不是誰封的。爵位是君主給的，給了也能收回；道和德的尊貴不靠這種東西。嚴遵說：「爵不能尊，無為為物，無以物微，非有所迫，而性常自然。」二、「命」（王弼、河上公本）：河上公解作「道一不命召萬物，而常自然應之如影響」，「之」變成了萬物：道不去命令、召喚萬物，萬物自己就來呼應，像影子跟著形體、回聲跟著聲音。這樣，「自然」的就是萬物，不是道和德的尊貴。「命」也可以是任命、賜命，那就和「爵」相近。本書照帛書作「爵」，「之」指道和德。",
+   "disputed_note_en": "莫之爵 \"no one gives them a title\" and 莫之命 \"no one commands them\" say two different things. (1) 爵, in both silk copies and in the Yan Zun and Fu Yi texts: the honor of the Way and of virtue was granted by no one. A title comes from a ruler, who can also take it back; their honor does not hang on that. Yan Zun: \"Titles cannot make it honored. It makes things by doing nothing and has no way of being lessened by things. It is not that something presses it; its nature is always so of itself.\" (2) 命, in the Wang Bi and Heshang Gong texts. Heshang Gong explains: \"The Way, the One, does not command or summon the ten thousand things, and yet they always respond to it of themselves, like shadow and echo.\" Now \"them\" means the ten thousand things: the Way gives them no orders, and they answer it on their own as a shadow follows a body. What is \"so of itself\" is then the behavior of things, not the honor of the Way and virtue. 命 can also mean \"to appoint\", which would bring it close to 爵. This book follows the silk, with \"them\" as the Way and virtue."
+  },
+  {
+   "id": "laozi51-004",
+   "paragraph": 2,
+   "text": "道生之，畜之，〔長之，〕育之，亭之，毒之，養之，復之。",
+   "chars": [
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "生",
+     "zhuyin": "ㄕㄥ",
+     "pinyin": "shēng"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "畜",
+     "zhuyin": "ㄒㄩˋ",
+     "pinyin": "xù"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "長",
+     "zhuyin": "ㄓㄤˇ",
+     "pinyin": "zhǎng",
+     "fill": true
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "fill": true
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "〕",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "育",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "亭",
+     "zhuyin": "ㄊㄧㄥˊ",
+     "pinyin": "tíng"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "毒",
+     "zhuyin": "ㄉㄨˊ",
+     "pinyin": "dú"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "養",
+     "zhuyin": "ㄧㄤˇ",
+     "pinyin": "yǎng"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "復",
+     "zhuyin": "ㄈㄨˋ",
+     "pinyin": "fù"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "道使它們生，養育它們，使它們長大，撫育它們，使它們安定，使它們成熟，照顧它們，庇護它們。",
+   "english": "The Way lets them live and tends them, raises them and rears them, settles them and ripens them, cares for them and covers them.",
+   "notes": [
+    {
+     "term": "長之，",
+     "zhuyin": "ㄓㄤˇ ㄓ",
+     "pinyin": "zhǎng zhī",
+     "gloss": "補字：據甲本。使它們長大。甲本作「長之遂之」；王弼、河上公、傅奕本也有「長之」，嚴遵本沒有。",
+     "gloss_en": "Supplied from: silk copy A. \"Raises them\". Usage: the Wang Bi, Heshang Gong and Fu Yi texts also have these words; Yan Zun's text does not."
+    },
+    {
+     "term": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "gloss": "它們。八個「之」都指萬物。",
+     "gloss_en": "Them. Usage: all eight 之 mean the ten thousand things."
+    },
+    {
+     "term": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào",
+     "gloss": "只寫一次，卻管到底：後面八個動詞（生、畜、長、育、亭、毒、養、復）的主語都是「道」，下一句的「生而、為而、長而」也是。看得出來，是因為「動詞＋之」的句式一直重複，中間沒有換主語。傳世本在這裡多一個「德」，見爭議說明。",
+     "gloss_en": "The Way. Usage: written once, but it is the subject of all eight verbs here and of the lines in the next sentence. The pattern \"verb + 之\" simply repeats and no new subject comes in. The received texts add 德 \"virtue\"; see the dispute note."
+    },
+    {
+     "term": "長",
+     "zhuyin": "ㄓㄤˇ",
+     "pinyin": "zhǎng",
+     "gloss": "使……長大、撫養。讀ㄓㄤˇ，不讀ㄔㄤˊ。教育部引《詩經》「長我育我」。",
+     "gloss_en": "To raise, bring up. Usage: read ㄓㄤˇ, not ㄔㄤˊ \"long\"."
+    },
+    {
+     "term": "育",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù",
+     "gloss": "撫養、培養。王弼、河上公、傅奕本也作「育」；甲本作「遂」，是使……長成。乙本在這裡和這三本相同，和甲本不同；嚴遵本沒有這個字。",
+     "gloss_en": "To rear, bring up. Usage: the Wang Bi, Heshang Gong and Fu Yi texts also have 育. Copy A has 遂 \"to bring to full growth\", so here copy B agrees with those three and not with copy A; Yan Zun's text lacks the word."
+    },
+    {
+     "term": "亭",
+     "zhuyin": "ㄊㄧㄥˊ",
+     "pinyin": "tíng",
+     "gloss": "安定，使它安定下來。《說文》：「亭，民所安定也。」陸德明另有一說：「別也」，分別、區分。不是涼亭。",
+     "gloss_en": "To settle, make steady. Usage: not \"pavilion\". The Shuowen explains 亭 as \"where the people are settled\"; Lu Deming gives another sense, \"to tell apart\"."
+    },
+    {
+     "term": "毒",
+     "zhuyin": "ㄉㄨˊ",
+     "pinyin": "dú",
+     "gloss": "這裡是好的意思，大約是養成、使成熟，不是毒害。教育部有「亭毒」一詞，解作「化育」。見爭議說明。",
+     "gloss_en": "Here something good: about \"to ripen, bring to maturity\", not \"to poison\". Usage: from this line comes the word 亭毒 \"to nurture\". See the dispute note."
+    },
+    {
+     "term": "養",
+     "zhuyin": "ㄧㄤˇ",
+     "pinyin": "yǎng",
+     "gloss": "照顧、供養。河上公、嚴遵本也作「養之覆之」；王弼、傅奕本作「蓋之覆之」，「蓋」是遮蓋，和「覆」意思相同。",
+     "gloss_en": "To care for, nourish. Usage: Heshang Gong and Yan Zun have the same word; the Wang Bi and Fu Yi texts have 蓋 \"to cover\", which says the same as 覆."
+    },
+    {
+     "term": "復",
+     "zhuyin": "ㄈㄨˋ",
+     "pinyin": "fù",
+     "gloss": "通假：復 → 覆。遮蓋、庇護。「復」平常是返回、再，和遮蓋無關；《說文》說「覆」是「从襾復聲」，「復」就是「覆」的聲旁，兩字同音。證據：王弼、河上公、嚴遵、傅奕本都作「覆」。",
+     "gloss_en": "Loan character: 復 → 覆. To cover, shelter. Usage: 復 \"to return\" is the phonetic part of 覆 and has the same sound. All the received texts have 覆."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "有兩處不同。一、誰在做這些事？王弼、河上公、嚴遵、傅奕本都作「道生之，德畜之」，和章首一樣分工：道管生，德管養。帛書甲本作「道生之畜之」，乙本「畜」緊接在「之」後，中間也沒有「德」：這裡八件事全歸道。河上公的經文雖有「德」，注卻說「道之於萬物，非但生而已，乃復長養、成孰、覆育，全其性命」，也是都歸道。二、「亭之毒之」是什麼？陸德明說「亭」是「別也」，又說「毒」字「今作育」；王弼的注說「謂成其實，各得其庇蔭，不傷其體矣」，重點是使萬物充實完成、受到保護（「實」也可以解作果實）。河上公本這兩句作「成之孰之」，嚴遵本作「成之熟之」，說的是長成、成熟（「孰」就是「熟」）。乙本「亭」、「毒」二字都在。本書「亭」依《說文》講成安定，「毒」參照河上公、嚴遵的本子講成使成熟；兩字的確切意思，早期已經沒有一致的說法。",
+   "disputed_note_en": "Two points differ. (1) Who does all this? The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts all have 道生之，德畜之, \"the Way gives them life, virtue tends them\", dividing the work as at the opening of the chapter. Silk copy A has 道生之畜之, and in copy B too 畜 follows straight after 之 with no 德: here all eight actions belong to the Way. Heshang Gong's text has 德, but his note gives everything to the Way: \"Toward the ten thousand things the Way does not only give life; it goes on to raise and nourish them, complete and ripen them, cover and rear them, and keeps their nature and life whole.\" (2) What are 亭 and 毒? Lu Deming explains 亭 as \"to tell apart\" and says that 毒 \"is now written 育 (to rear)\". Wang Bi's note is: \"This means completing their substance; each gets its shelter and its body is not harmed\", so the stress is on being made full and complete and being protected (實 \"substance\" can also mean \"fruit\"). In place of these words Heshang Gong's text has 成之孰之 and Yan Zun's 成之熟之, \"completes them, ripens them\". Both characters are preserved in copy B. This book takes 亭 as \"to settle\", after the Shuowen, and 毒 as \"to ripen\", guided by Heshang Gong's and Yan Zun's texts; but already in early times there was no agreement on what the two words exactly mean.",
+   "textual_note": "之（「畜」後）、育、之（「復」後）。維基文庫和1980年整理本這裡都是缺文；2014年的整理者根據印在對面襯頁上的反印墨跡讀出，本書從之。",
+   "textual_note_en": "Readings: 之 (after 畜), 育, 之 (after 復). Wikisource and the 1980 edition leave gaps here; the 2014 editors read these characters from ink offset onto the facing sheet, and we follow them."
+  },
+  {
+   "id": "laozi51-005",
+   "paragraph": 2,
+   "text": "〔生而弗有也，為〕而弗志，長而弗宰，是胃玄德。",
+   "chars": [
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "生",
+     "zhuyin": "ㄕㄥ",
+     "pinyin": "shēng",
+     "fill": true
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér",
+     "fill": true
+    },
+    {
+     "c": "弗",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú",
+     "fill": true
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu",
+     "fill": true
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě",
+     "fill": true
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "弗",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "志",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "長",
+     "zhuyin": "ㄓㄤˇ",
+     "pinyin": "zhǎng"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "弗",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "宰",
+     "zhuyin": "ㄗㄞˇ",
+     "pinyin": "zǎi"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi"
+    },
+    {
+     "c": "玄",
+     "zhuyin": "ㄒㄩㄢˊ",
+     "pinyin": "xuán"
+    },
+    {
+     "c": "德",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "使它們生，卻不占有；為它們做事，卻不倚仗；把它們養大，卻不當主宰：這叫做玄德，幽深而看不見的德。",
+   "english": "To let them live and lay no claim to them, to act and not lean on it, to raise them and not be their master: this is what is meant by virtue in the dark.",
+   "notes": [
+    {
+     "term": "生而弗有也，為",
+     "zhuyin": "ㄕㄥ ㄦˊ ㄈㄨˊ ㄧㄡˇ ㄧㄝˇ ㄨㄟˊ",
+     "pinyin": "shēng ér fú yǒu yě wéi",
+     "gloss": "補字：據甲本。使它們生，卻不占有；做事。甲本開頭的「生而」也殘缺，這兩個字據王弼本。乙本的空隙放不下「也」，下面兩句也都沒有「也」，所以乙本原來大概沒有這個字；本書仍按規則照甲本補。",
+     "gloss_en": "Supplied from: silk copy A. \"To let live and not lay claim; to act\". Usage: 生而 is lost in copy A too and comes from the Wang Bi text. The gap in copy B is too short for 也, and the next two lines have none, so copy B probably lacked it; by our rule we still follow copy A."
+    },
+    {
+     "term": "生……為……長",
+     "zhuyin": "ㄕㄥ ㄨㄟˊ ㄓㄤˇ",
+     "pinyin": "shēng wéi zhǎng",
+     "gloss": "這三個動詞的主語還是上一句的「道」，對象還是「萬物」。三句都是「做了，卻不……」，句式相同；到「是胃」才換成下結論。",
+     "gloss_en": "To give life, to act, to raise. Usage: the subject is still the Way of the sentence above, and the object the ten thousand things. The pattern \"does it, and yet does not …\" runs through three lines, until 是胃 draws the conclusion."
+    },
+    {
+     "term": "弗有",
+     "zhuyin": "ㄈㄨˊ ㄧㄡˇ",
+     "pinyin": "fú yǒu",
+     "gloss": "不把它們當成自己的東西。「弗」是「不」，後面的動詞常省去對象。王弼等本作「不有」。",
+     "gloss_en": "Not to possess them. Usage: 弗 is \"not\", often before a verb whose object is left out. The received texts have 不."
+    },
+    {
+     "term": "志",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì",
+     "gloss": "通假：志 → 恃。倚仗、依賴，指仗著自己的功勞。讀ㄕˋ，不讀ㄓˋ。「志」平常是志向、心意，和倚仗無關。《說文》：「志，意也。从心之聲。」「恃，賴也。从心寺聲。」而「寺」又是「从寸之聲」：兩個字的聲旁都來自「之」，所以能借用。證據：甲本作「寺」，王弼、河上公、嚴遵、傅奕本都作「恃」。河上公：「不恃望其報也。」",
+     "gloss_en": "Loan character: 志 → 恃. To rely on, presume on (what one has done); read ㄕˋ, not ㄓˋ. Usage: 志 by itself is \"will, aim\". Its phonetic is 之, and the phonetic of 恃 is 寺, which in turn has 之 as its phonetic. Copy A has 寺; all the received texts have 恃. Heshang Gong: not counting on a return."
+    },
+    {
+     "term": "宰",
+     "zhuyin": "ㄗㄞˇ",
+     "pinyin": "zǎi",
+     "gloss": "主宰、管制。教育部就引這一章，解作「主持、治理」。河上公解作「宰割」，不割取萬物來謀利。",
+     "gloss_en": "To be master of, to rule. Usage: the 教育部 dictionary cites this very line. Heshang Gong takes it as \"to carve up\", that is, for one's own profit."
+    },
+    {
+     "term": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "gloss": "通假：胃 → 謂。叫做、稱為。「是胃」就是「這叫做」。「胃」平常是腸胃，和說話無關；「謂」以「胃」為聲旁，兩字同音。證據：甲本作「此之謂玄德」，王弼、河上公、嚴遵、傅奕本作「是謂玄德」。",
+     "gloss_en": "Loan character: 胃 → 謂. To be called; 是胃 is \"this is called\". Usage: 胃 \"stomach\" is the phonetic part of 謂. Copy A (此之謂) and all the received texts (是謂) have 謂."
+    },
+    {
+     "term": "玄德",
+     "zhuyin": "ㄒㄩㄢˊ ㄉㄜˊ",
+     "pinyin": "xuán dé",
+     "gloss": "幽深而看不見的德。「玄」是深暗、幽遠；教育部解「玄德」為「高深、幽潛的德性」。也是後來劉備的字。",
+     "gloss_en": "Virtue in the dark: deep and hidden from sight. Usage: 玄 is \"dark, deep, hard to make out\"; nothing sinister is meant. Later also the courtesy name of Liu Bei."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "為什麼叫「玄」？王弼：「有德而不知其主也，出乎幽冥，是以謂之玄德也。」萬物受了好處，卻不知道是誰給的。河上公：「道之所行恩德，玄闇不可得見。」恩德在暗處，看不見。一個說不知道主人是誰，一個說恩惠本身看不見。《莊子．達生》把「為而不恃，長而不宰」用在人身上，說的是「至人」；《淮南子．原道》說舜「執玄德於心，而化馳若神」，也是人的德。",
+   "commentary_en": "Why \"dark\"? Wang Bi: \"There is virtue, but no one knows its master; it comes out of the hidden and dim, and so it is called virtue in the dark.\" Things receive the good and do not know from whom. Heshang Gong: \"The kindness the Way does is dark and cannot be seen.\" For the one the giver is unknown, for the other the kindness itself is unseen. The Zhuangzi, in the chapter 達生, applies \"acts and does not lean on it, raises and does not rule\" to a person, the utmost man; and the Huainanzi says that Shun \"held virtue in the dark in his heart, and the change he worked sped along as if by a spirit\".",
+   "textual_note": "志。維基文庫和1980年整理本在「弗宰」以前都是缺文；2014年的整理者根據反印墨跡讀出「而弗之心長而」，並採用陳劍的解釋：「之心」是把一個「志」字錯寫成了兩個字，「志」讀作「恃」。今作「志」。",
+   "textual_note_en": "Reading: 志. Wikisource and the 1980 edition have a gap up to 弗宰; from ink offset the 2014 editors read 而弗之心長而. They adopt Chen Jian's explanation that 之心 is the single character 志 miswritten as two, and that it stands for 恃. We print 志."
+  }
+ ],
+ "paragraph_count": 2
+}

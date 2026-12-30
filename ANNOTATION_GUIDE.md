@@ -378,7 +378,16 @@ Everything above applies, with the same look and features. Only these things are
 - Zhuyin exceptions: 朕 ㄕㄥˋ, 炅 ㄖㄜˋ, 云 ㄙㄨㄣˇ, 省 and 生 (百省, 百生) ㄒㄧㄥˋ, 欱 ㄒㄧˋ, 𦔻 ㄕㄥˋ, 咳 ㄏㄞˊ, 𧠹 ㄎㄨㄟ, 籋 ㄇㄧˊ, 僮 ㄉㄨㄥˋ, 椯 ㄔㄨㄞˇ, 蚤 ㄓㄠˇ, 𦀚 ㄧㄥˊ, 有 ㄧㄡˋ (48, 50). No card: 欮, 欱, 椯, 𦀚 (no 教育部 entry). 𦔻 borrows the card of 聖, 𧠹 that of 窺.
 - Repeat marks: 48 云; 49 欱; 50 生 (twice).
 - 正 is "head" in 45 and "level and true" in 39, because 河上公 reads it differently; the notes say so. 取 in 48 is 治 (河上公). "常 replaced 恆 because of the name of 劉恆" is written as the usual explanation, never as a fact.
-- Characters from U+20000 up (𦔻, 𧠹, 𡩫, 𦀚) come from a second bundled font, `fonts/tw-kai-extb-subset.woff2`, built by the same `src/subset_font.py`; 宋 uses it too.
+- Characters from U+20000 up (𦔻, 𧠹, 𡩫, 𦀚, 𠎿, 𧒒) come from a second bundled font, `fonts/tw-kai-extb-subset.woff2`, built by the same `src/subset_font.py`; 宋 uses it too.
 - Only 甲本, 傅奕本 and 王弼本 fill gaps. 郭店 and 北大漢簡 readings are cited only from named scholars' papers that were opened. Anonymous web editions are not used, not even as pointers in a note.
 - Quotation check, run for every chapter: `python3 -I src/check_quotes.py src/laozi-NN.txt sources/laozi/*.txt` lists each 「…」 of four or more characters that is in none of the source files. Look at each by hand (our own phrasing and quotations of the text itself also show up).
 - Test the layout at phone width in every chapter, with zhuyin on: a chapter whose lines have no `~` (42, 43) once ran off the right edge.
+
+**Chapters 51 to 56** (published 2026-12-30): 33 sentences, 18 disputed. Text compared in 維基文庫, 1980 and 2014, with the photographs for the rare characters. Characters only 2014 reads are printed without 〔 〕 and credited in the 校字 line.
+- Disputed: 51, 3 of 5 (器成/勢成; 爵/命; who does it all, and 亭 毒). 52, 5 of 6. 53, 4 of 5 (佗/施; 𠎿/徑; 除; 盜竽/盜夸). 54, 2 of 4 (what is 建 and 抱; 以身觀身). 55, 2 of 7 (朘怒; 和曰常, 祥, 強). 56, 2 of 6 (弗言; 玄同).
+- 校字: 51 (a stray 故, not printed; 育; 志), 52 (㙂; 事, 冬; 曰; the last sentence), 53 (佗; 𠎿; 芜; 猒, 有; 竽), 54 (不拔，善抱者不脫; 夆, 溥; 此), 55 (𧒒, 癘; 嚘, 至也; 曰 twice; 壯), 56 (㙂, 塵, 兌; 不可, 疏; 不可).
+- Zhuyin exceptions: 志 ㄕˋ, 㙂 ㄉㄨㄟˋ, 佁 ㄉㄞˋ, 冬 ㄓㄨㄥ, 堇 ㄑㄧㄣˊ, 佗 ㄧˇ, 𠎿 ㄐㄧㄥˋ, 芜 ㄨˊ, 齎 ㄗ, 夆 ㄈㄥ, 茲 ㄗㄞ, 癘 ㄔㄞˋ, 赫 ㄕˋ, 孟 ㄇㄥˇ, 朘 ㄗㄨㄟ, 𧒒 ㄈㄥ, 兌 (= 銳, 56) ㄖㄨㄟˋ. No card: 𠎿, 夆. 㙂 borrows the card of 兌, 芜 of 蕪, 𧒒 of 蜂.
+- 㙂 (openings, 孔竅) and 兌 (= 銳, sharpness) are two words in 56, and copy B writes them differently. 玄 is "dark" in 玄德 and 玄同.
+- 52 不棘: the translation "no rescue" follows the received 救 for now, and the notes say so; 棘 as "urgent" is well supported but no source settles the whole line.
+- 54: copy B's gap is too short for 以鄉觀鄉, which we still fill from 甲本 by the fixed rule and say so; likewise the 也 in 51 生而弗有也.
+- Repeat marks: 55 不道 (the phrase); 56 言.

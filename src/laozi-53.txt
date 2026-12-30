@@ -1,0 +1,83 @@
+# 老子・德道經 第五十三章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 使我介有知，~行於大道，/唯佗是畏。
+Z: ㄕˇ ㄨㄛˇ ㄐㄧㄝˋ ㄧㄡˇ ㄓ ㄒㄧㄥˊ ㄩˊ ㄉㄚˋ ㄉㄠˋ ㄨㄟˊ ㄧˇ ㄕˋ ㄨㄟˋ
+B: 假使我稍微有一點見識，走在大路上，我只怕走偏，斜到邪路上去。
+E: Suppose I had some grain of understanding and were walking along the great Way: the only thing I would fear is slanting off it.
+N: 使|ㄕˇ|假使、如果。教育部引《論語》「使驕且吝」。它管「我介有知，行於大道」兩句，都是假設；「唯佗是畏」是假設之下的結果，下一句「大道甚夷」講的是實際情形，就不歸它管了。河上公只讓它管第一句，見爭議說明。|Suppose that. Usage: it governs "I have some understanding" and "walk along the great Way". "What I would fear" is the result, and the next sentence, "The great Way is ever so level", states a fact and no longer depends on it. Heshang Gong lets it govern only the first clause; see the dispute note.
+N: 介|ㄐㄧㄝˋ|微小、一點點。教育部說「介」可「比喻微小的東西」，引《孟子》「一介不以與人」。王弼、河上公、嚴遵、傅奕本作「介然」；甲本這個字，維基文庫作「潔」，1980年和2014年的整理者都看作「挈」的異體。早期的解釋不同，見爭議說明。|Tiny, a little. Usage: as in Mencius 一介, "a single straw". The received texts have 介然. In copy A Wikisource has 潔, while the editors of 1980 and 2014 both see a variant form of 挈. Heshang Gong explains the word quite differently; see the dispute note.
+N: 知|ㄓ|知道、見識。|Knowledge, understanding.
+N: 大道|ㄉㄚˋ ㄉㄠˋ|大路，也指老子說的道，一語雙關。韓非子說「大道」是「端道」，端正的路。|The great road, and at the same time the great Way. Usage: a double meaning runs through the chapter. Han Feizi explains it as "the straight road".
+N: 唯佗是畏|ㄨㄟˊ ㄧˇ ㄕˋ ㄨㄟˋ|只怕「佗」（走偏）。「唯……是……」把對象提到動詞前面，表示「只」；現代還說「唯利是圖」。|To fear only that. Usage: the frame 唯 … 是 … moves the object in front of the verb and means "only", as in modern 唯利是圖 "to seek nothing but profit".
+N: 佗|ㄧˇ|或通假：佗 → 迤。斜行、走偏。讀ㄧˇ，不讀ㄊㄨㄛˊ。「佗」本來是背負；「迤」也寫「迆」，《說文》：「迆，衺行也。」（「衺」就是「邪」、斜。）「佗」的聲旁是「它」，「迆」的聲旁是「也」，這兩個偏旁古時常常換用，像教育部辭典就說「佗」同「他」。證據：王弼、河上公、嚴遵、傅奕本作「施」，1980年的整理者也讀「佗」為「施」；王念孫說「施，讀為迤。迤，邪也」。王念孫說的是「施」，沒有見過乙本。王弼、河上公把「施」解作「施為」，見爭議說明。教育部「佗」同「他」，所以也可能是「別的路」，意思相近。甲本殘缺。|Possible loan: 佗 → 迤. To go slanting, off the straight; read ㄧˇ, not ㄊㄨㄛˊ. Usage: 佗 is properly "to carry on the back". Its phonetic 它 and the 也 of 迤 were often exchanged. The received texts have 施, the editors of 1980 read 佗 as 施 too, and the Qing scholar Wang Niansun reads that 施 as 迤 "crooked"; he speaks of 施 and never saw copy B. Wang Bi and Heshang Gong take 施 as "doing"; see the dispute note. 佗 can also be 他 "other", here "some other road", which comes to much the same. Copy A is lost here.
+D: 有三處不同。一、怕的是什麼？傳世本作「施」。王弼：「唯施為之是畏也」，怕的是有所作為；河上公也說「獨畏有所施為，恐失道意」，例如「欲賞善，恐偽善生」。韓非子卻把「施」說成「邪道」；清代王念孫據此主張讀「迤」，說「唯懼其入於邪道也」，並指出下一句的「徑」（乙本作「𠎿」）正是這種邪路。乙本作「佗」，1980年的整理者讀作「施」，所以字形本身不能決定是哪一種；本書從韓非子、王念孫，因為下一句接著說的正是大路和旁邊的路。二、「介」：河上公：「介，大也。」大大地有知；教育部「介然」有「堅定不移」一義；本書取「微小」，這不是早期注家的講法，只是有古書用例。三、斷句：王弼說「若使我可介然有知，行大道於天下」，有知、行道都是假設；河上公說「使我介然有知於政事，我則行於大道」，只要有知，就會去行大道。本書照王弼斷句。
+DE: Three points differ. (1) What is feared? The received texts have 施. Wang Bi: "only doing and acting is to be feared". Heshang Gong likewise: "one fears only to be doing something, lest the meaning of the Way be lost"; for example, "one wishes to reward good, and fears that false good will spring up". Han Feizi, however, explains 施 as "the crooked road". On this ground the Qing scholar Wang Niansun reads it as 迤, "one dreads only entering on a crooked road", and points out that the 徑 of the next sentence (𠎿 in copy B) are just such roads. Copy B has 佗, which the editors of 1980 read as 施, so the character alone does not decide the matter. This book follows Han Feizi and Wang Niansun, because the very next sentence speaks of the great road and the roads beside it. (2) 介: Heshang Gong says "介 is great", to have great knowledge. The 教育部 dictionary gives 介然 also the sense "firm, unshaken". This book takes it as "tiny"; that is not an early commentator's explanation, but the use is found in ancient books. (3) Division. For Wang Bi both clauses are supposed: "if I could have knowledge and carry out the great Way in all under heaven". Heshang Gong says "if I had great knowledge of government, then I would walk the great Way": given the knowledge, the walking follows. This book divides as Wang Bi does.
+K: 佗。維基文庫作「他」；2014年整理本作「佗」；1980年的整理者讀作「施」。帛書照片上左邊是「亻」，右邊殘損，筆畫合於「它」。今作「佗」。
+KE: Reading: 佗. Wikisource has 他, the 2014 edition 佗; the 1980 edition reads the word as 施. On the silk photograph the left side is 亻, and the right side, though damaged, fits 它. We print 佗.
+
+---
+T: 大道甚夷，/民甚好𠎿。
+Z: ㄉㄚˋ ㄉㄠˋ ㄕㄣˋ ㄧˊ ㄇㄧㄣˊ ㄕㄣˋ ㄏㄠˋ ㄐㄧㄥˋ
+B: 大路非常平坦，人們卻非常喜歡走旁邊的岔路。
+E: The great Way is ever so level, and people are ever so fond of side roads.
+N: 甚|ㄕㄣˋ|很、非常。這句兩個「甚」前後對照；下一句還有三個，語氣一路加重。|Very. Usage: used twice here to set the two lines against each other, and three times more in the next sentence.
+N: 夷|ㄧˊ|平坦。河上公：「夷，平易也。」不是「蠻夷」。|Level, flat. Usage: not "barbarian".
+N: 民|ㄇㄧㄣˊ|人們。王弼、河上公、嚴遵、傅奕本作「而民好徑」，用「而」（卻）連接；帛書用第二個「甚」對照。|People. Usage: the received texts have 而民好徑, joined by 而 "yet"; the silk instead repeats 甚.
+N: 好|ㄏㄠˋ|喜歡，是動詞，讀ㄏㄠˋ。|To be fond of. Usage: a verb, read ㄏㄠˋ.
+N: 𠎿|ㄐㄧㄥˋ|或通假：𠎿 → 徑。大路旁邊的小路、岔路。乙本這個字左邊是「亻」，右邊是「解」，教育部辭典沒有收；甲本作「解」。王弼、河上公、傅奕本作「徑」，嚴遵本作「逕」，本書照「徑」讀。《說文》：「徑，步道也。」河上公說是「邪、不平正也」。「解」和「徑」古音接近，所以有學者認為是借用；也有人認為是另一個詞，見爭議說明。|Possible loan: 𠎿 → 徑. A path beside the main road, a side road. Usage: copy B writes 亻 beside 解; the dictionary does not list it, and copy A has 解. The Wang Bi, Heshang Gong and Fu Yi texts have 徑, Yan Zun's text 逕, and we read it so. Heshang Gong adds "crooked, not level and straight". 解 and 徑 were close in ancient sound, so some scholars see a loan; others see a different word. See the dispute note.
+D: 人們喜歡的是哪一種路？傳世本作「徑」（嚴遵本作「逕」），河上公、王弼都說是「邪徑」。帛書甲本作「解」，乙本作「𠎿」，寫的是哪個詞，有三種看法。一、就是「徑」：高明等學者認為「解」、「徑」古音相近，可以借用，那麼帛書和傳世本說的是同一種小路。二、「嶰」：1980年的整理者另外提出這個可能，是山澗，人們放著大路不走，偏走山溝。三、另一個表示「歪斜、岔出去」的詞：韓非子解釋這裡時說「佳麗也者，邪道之分也」，近代學者高亨認為「佳麗」在這裡要讀成「奊」，意思是歪斜；2014年的整理者把「解」、北大漢簡的「街」和它連起來看，認為說的是從大路斜分出去的岔路，並懷疑「徑」是後來換上的字。三種看法都是拿歪斜或難走的路和平坦的大路對比。本書照傳世本讀「徑」，譯作「岔路」。
+DE: What kind of road are people so fond of? The received texts have 徑 (逕 in Yan Zun's text), and Heshang Gong and Wang Bi both speak of "crooked tracks". Copy A has 解 and copy B 𠎿, and there are three views of the word meant. (1) It is 徑 itself. Gao Ming and other scholars hold that 解 and 徑 were close enough in ancient sound for a loan, so that the silk and the received texts mean the same small road. (2) 嶰, a mountain gully, a possibility the editors of 1980 also raise: people leave the great road and go by the ravines. (3) Another word, meaning "crooked, slanting off". Han Feizi says here "the fine and lovely is a branch of the crooked road", and the modern scholar Gao Heng holds that 佳麗 "fine and lovely" is here to be read as 奊 "crooked". The 2014 editors connect this with 解 and with 街 in the Peking University bamboo text: roads that branch off at a slant from the main one. They suspect that 徑 was put in later. All three set crooked or difficult ways against the level great road. This book reads 徑, with the received texts, and translates "side roads".
+C: 為什麼有平坦的大路不走？照韓非子的字面，這種路「佳麗」，好看、吸引人，是「邪道之分也」，邪路的分支。王弼：「大道蕩然正平，而民猶尚舍之而不由，好從邪徑。」路不是難走，是人自己不要走。
+CE: Why leave a level road? As Han Feizi's words stand, such a road is "fine and lovely", so that it draws people, and is "a branch of the crooked road". Wang Bi: "The great Way is broad, straight and level, and yet people abandon it and do not go by it, and are fond of following crooked tracks." The road is not hard; people simply do not want it.
+K: 𠎿。維基文庫作「徑」；1980年和2014年兩種整理本都印作「亻」加「解」的字。帛書照片上不是「徑」，合於「亻」加「解」。今作「𠎿」。
+KE: Reading: 𠎿. Wikisource has 徑; the 1980 and 2014 editions both print a character made of 亻 and 解. On the silk photograph it is not 徑, and it fits 亻 with 解. We print 𠎿.
+
+@p2
+T: 朝甚除，/田甚芜，/倉甚虛。
+Z: ㄔㄠˊ ㄕㄣˋ ㄔㄨˊ ㄊㄧㄢˊ ㄕㄣˋ ㄨˊ ㄘㄤ ㄕㄣˋ ㄒㄩ
+B: 朝廷非常整潔，田地非常荒蕪，倉庫非常空虛。
+E: The court is ever so well kept, the fields ever so weedy, the granaries ever so empty.
+N: 朝|ㄔㄠˊ|朝廷、君主辦事的宮室。讀ㄔㄠˊ，不讀ㄓㄠ。王弼：「朝，宮室也。」|The court, the palace. Usage: read ㄔㄠˊ, not ㄓㄠ "morning".
+N: 除|ㄔㄨˊ|整治、打掃得乾淨。教育部有「整治、修治」一義。王弼：「除，潔好也。」不是「除去」。韓非子講法不同，見爭議說明。|Kept in order, cleaned up. Usage: not "to remove" here. Han Feizi explains it differently; see the dispute note.
+N: 芜|ㄨˊ|異體字：芜 → 蕪。田裡長滿雜草，荒廢了。「蕪」是「从艸無聲」；乙本別處的「無」寫作「无」，這裡的聲旁也寫「无」。甲本和王弼、河上公、嚴遵、傅奕本都作「蕪」。河上公：「農事廢，不耕治。」|Variant form: 芜 → 蕪. Overgrown with weeds, left untilled. Usage: 蕪 is 艹 "grass" with the phonetic 無; copy B writes 无 for 無 elsewhere, and does so inside this character too. The received texts have 蕪.
+N: 倉|ㄘㄤ|存放穀物的地方。|Granary.
+D: 「朝甚除」是好看還是混亂？一、整潔華美：王弼說「除，潔好也」，河上公說「高台榭，宮室修」，嚴遵說「豐屋榮觀，大戶高門」。三個「甚」是對比：宮殿修得漂亮，田地和倉庫卻空了；王弼說「朝甚除，則田甚蕪，倉甚虛」，前面正是後面的原因。二、韓非子：「『朝甚除』也者，獄訟繁也。」朝廷上官司很多；他接著說「獄訟繁則田荒，田荒則府倉虚」，人忙著打官司，田就荒了。兩種講法，一個畫出整潔的宮殿，一個畫出吵鬧的公堂，因果都連到田和倉。韓非子沒有說明「除」為什麼有這個意思。本書照王弼、河上公。
+DE: Is the court in 朝甚除 splendid or in disorder? (1) Clean and handsome. Wang Bi: "除 is clean and fine." Heshang Gong: "High terraces and pavilions, the palace halls kept in repair." Yan Zun: "rich houses and splendid towers, big doors and high gates". The three 甚 make a contrast: the palace is beautifully kept while fields and granaries go to waste. Wang Bi: "If the court is very well kept, the fields are very weedy and the granaries very empty"; the first is the cause of the others. (2) Han Feizi: "'The court is very 除' means that lawsuits are many." He goes on: "When lawsuits are many the fields lie waste, and when the fields lie waste the storehouses are empty"; people are busy at law, and so the fields go untilled. The one paints a spotless palace, the other a noisy courtroom; both draw the line from there to the fields and granaries. Han Feizi does not say how 除 comes to have this sense. This book follows Wang Bi and Heshang Gong.
+K: 芜。維基文庫作「蕪」；1980年和2014年兩種整理本都作「芜」。帛書照片上是「艹」加「无」，相當清楚。今作「芜」。
+KE: Reading: 芜. Wikisource has 蕪; the 1980 and 2014 editions both have 芜. The silk photograph shows 艹 over 无 clearly enough. We print 芜.
+
+---
+T: 服文采，/帶利劍，/猒食~而齎財有〔餘〕。
+Z: ㄈㄨˊ ㄨㄣˊ ㄘㄞˇ ㄉㄞˋ ㄌㄧˋ ㄐㄧㄢˋ ㄧㄢˋ ㄕˊ ㄦˊ ㄗ ㄘㄞˊ ㄧㄡˇ ㄩˊ
+B: 穿著有花紋的彩色絲綢，佩帶鋒利的劍，吃得飽飽的，財物還多得用不完。
+E: They dress in patterned silks, wear sharp swords at the belt, eat until they can eat no more, and have goods and money left over.
+N: 餘|ㄩˊ|補字：據王弼本。剩餘；「有餘」是多得用不完。甲本這裡也殘缺；河上公、嚴遵、傅奕本和韓非子也都有這個字。|Supplied from: the Wang Bi text. Left over; 有餘 is "to have more than enough". Usage: copy A is lost here too; the other received texts and Han Feizi also have it.
+N: 服|ㄈㄨˊ|穿，是動詞。這句沒有寫出是誰；從上文「朝」看，是在上位的人。河上公就說是人君。|To wear. Usage: the subject is not stated; after "the court" it must be those in power, and Heshang Gong says the ruler.
+N: 采|ㄘㄞˇ|古今字：采 → 綵。有顏色的絲織品；「文采」是有花紋的彩色衣料。「采」本來是摘取，也很早就用來指色彩和彩色的帛，後來指絲織品的寫成「綵」。證據：王弼、河上公本作「綵」；教育部「采」下有「有顏色的帛」。這裡不是「文章的才華」。|Older form: 采 → 綵. Colored silk; 文采 is patterned, colored cloth. Usage: 綵 was written later for this sense. The Wang Bi and Heshang Gong texts have 綵. Not the other sense of 文采, "literary talent".
+N: 猒|ㄧㄢˋ|古今字：猒 → 饜。吃飽、吃到滿足。《說文》：「猒，飽也。」這是比較早的寫法；後來「吃飽」寫成「厭」，再寫成「饜」。教育部說「猒」同「饜」。傅奕本也作「猒」，王弼、河上公、嚴遵本作「厭」。這裡不是「討厭」。|Older form: 猒 → 饜. To eat one's fill. Usage: 猒 is the early character, explained in the Shuowen as "full"; the word was later written 厭 and then 饜. Fu Yi's text also has 猒; the Wang Bi, Heshang Gong and Yan Zun texts have 厭. Here not "to dislike".
+N: 食|ㄕˊ|食物、吃的。王弼、河上公、嚴遵、傅奕本和韓非子作「厭飲食」，吃喝都有；乙本只說「食」。甲本殘缺，但「食」緊接在兩個缺字後面，看來也沒有「飲」。|Food. Usage: the received texts and Han Feizi have 飲食 "drink and food"; copy B has only 食. Copy A is torn, but has room for only two characters before 食, so it seems to have lacked 飲 too.
+N: 齎|ㄗ|通假：齎 → 資。財物。讀ㄗ，不讀ㄐㄧ。「齎」本來是拿東西送人、攜帶，《說文》：「持遺也。从貝齊聲。」「資，貨也。从貝次聲。」兩字都從「貝」，音也相近。證據：韓非子引這句作「資貨」、「貨資」；王弼、河上公、嚴遵本作「財貨」。|Loan character: 齎 → 資. Goods, wealth; read ㄗ, not ㄐㄧ. Usage: 齎 is properly "to carry, to present"; both have 貝 "cowrie, money", and the sounds are close. Han Feizi quotes the line with 資; the Wang Bi, Heshang Gong and Yan Zun texts have 財貨.
+C: 韓非子把「帶利劍」說得很特別：官司多、倉庫空、風氣奢侈，「則國之傷也若以利劒刺之」，國家受的傷就像被利劍刺中。河上公照字面講，說是「尚剛強，武且奢」，喜歡剛強，好武又奢侈。
+CE: Han Feizi has an unusual explanation of the sharp swords: when lawsuits are many, granaries empty and luxury the custom, "the hurt to the state is as if a sharp sword had stabbed it". Heshang Gong keeps to the plain sense: "they esteem hardness and strength, warlike and extravagant too".
+K: 猒、有。「猒」：維基文庫作「厭」；1980年和2014年兩種整理本都作「猒」，帛書照片上也清楚沒有「厂」。「有」：是2014年的整理者從反印墨跡或殘片讀出的，本書從之。
+KE: Readings: 猒, 有. 猒: Wikisource has 厭; the 1980 and 2014 editions both have 猒, and the silk photograph clearly shows no 厂. 有: read by the 2014 editors from ink offset or a fragment; we follow them.
+
+---
+T: 〔是胃〕盜竽，~非〔道〕也。
+Z: ㄕˋ ㄨㄟˋ ㄉㄠˋ ㄩˊ ㄈㄟ ㄉㄠˋ ㄧㄝˇ
+B: 這叫做強盜裡領奏的竽，也就是強盜頭子，不是道啊。
+E: This is called playing the lead yu in a band of robbers; it is not the Way.
+N: 是胃|ㄕˋ ㄨㄟˋ|補字：據傅奕本。這叫做。甲本這裡全缺。傅奕本寫「是謂」，本書照乙本別處的習慣寫「胃」；王弼本作「是為」。|Supplied from: the Fu Yi text. This is called. Usage: copy A is lost here. Fu Yi's text writes 謂; we write 胃, as copy B does elsewhere. The Wang Bi text has 是為 "this is".
+N: 道|ㄉㄠˋ|補字：據傅奕本。各本都有這個字。傅奕、王弼本句末作「也哉」，河上公、嚴遵本作「哉」；乙本只有「也」。|Supplied from: the Fu Yi text. The Way. Usage: all the received texts have it. They end the sentence with 也哉 or 哉, an exclamation; copy B has only 也.
+N: 胃|ㄨㄟˋ|通假：胃 → 謂。叫做、稱為。「胃」平常是腸胃，和說話無關；「謂」以「胃」為聲旁，兩字同音。這個字是補上的，照乙本別處的寫法。|Loan character: 胃 → 謂. To be called. Usage: 胃 "stomach" is the phonetic part of 謂. This character is itself supplied, in copy B's usual spelling.
+N: 盜|ㄉㄠˋ|強盜、偷東西的人。《說文》：「私利物也。」|Robber, thief.
+N: 竽|ㄩˊ|樂器名，像笙，比笙大。合奏時竽先吹，其他樂器跟著，所以用來比喻帶頭的人；「盜竽」就是強盜頭子，教育部解作「竊盜的首領」。韓非子引這一章也作「竽」。王弼本作「夸」，河上公、嚴遵、傅奕本作「誇」，是誇耀，意思不同，見爭議說明。|The yu, a mouth organ like the sheng but larger. Usage: it led the other instruments, so it stands for the one who leads; 盜竽 is a chief of robbers. Han Feizi quotes this chapter with 竽 too. The received texts have 夸 or 誇 "to show off", a different word; see the dispute note.
+D: 「盜」後面是哪個字，古書就有兩種。一、「竽」：韓非子引作「是之謂盜竽矣」，並解釋：「竽也者，五聲之長者也，故竽先則鍾瑟皆隨，竽唱則諸樂皆和。」竽是領頭的樂器，盜竽就是強盜頭子，「大姦作則小盜隨」：在上的大盜一帶頭，小盜就跟著來。據現代學者金琪然的論文，北大漢簡也作「盜竽」；他認為「夸」是字形相近寫錯的。乙本這個字只剩左邊的「木」旁，2014年的整理者讀作「竽」。二、「夸」、「誇」（傳世各本）：河上公說「是由劫盜以為服飾，持行誇人」，君主自己有餘，就像靠搶劫置辦衣飾，再拿去向人炫耀；王弼說「夸而不以其道得之，竊位也」。此外，傅奕本作「是謂盜誇，盜誇非道也哉」，把「盜誇」說了兩次；1980年整理本也補成重複的句子，2014年整理本沒有重複。本書從2014年整理本作「盜竽」，不重複；白話照韓非子的講法。
+DE: Already in ancient books there are two different words after 盜. (1) 竽, a mouth organ. Han Feizi quotes "this is called 盜竽", and explains: "The yu is the leader of the five tones. So when the yu goes first, bells and zithers all follow; when the yu leads off, all the music joins in." The robber yu is then the chief of robbers: "when great villainy arises, petty thieves follow". Once the great robber at the top begins, the small ones come after. According to a paper by the modern scholar Jin Qiran, the Peking University bamboo text also has 盜竽; he holds that 夸 is a miswriting of a similar shape. In copy B only the left side of the character, 木, is left, and the 2014 editors read it as 竽. (2) 夸 or 誇 "show", in the received texts. Heshang Gong says of a ruler who has more than enough: "It is like getting one's dress and ornaments by robbery and going about showing them off to people." Wang Bi: "To make a show and not to have come by it in the right way is to steal one's position." Besides this, Fu Yi's text says the words 盜誇 twice, "this is called stolen show; stolen show is not the Way"; the 1980 edition also fills the gap with a repetition, the 2014 edition does not. This book follows the 2014 edition, 盜竽 without repetition, and translates in Han Feizi's sense.
+C: 韓非子和河上公畫的是兩幅圖。河上公看的是君主一個人：自己有餘，就像穿戴著搶來的東西到處炫耀，還「不知身死家破」。韓非子看的是一整個國家：上面有大盜帶頭，下面的小盜就跟著唱和。
+CE: Han Feizi and Heshang Gong paint two pictures. Heshang Gong looks at one man, the ruler, who has more than enough, as if he went about showing off plunder, "not knowing that he will die and his house be ruined". Han Feizi looks at a whole state: when a great robber gives the tune at the top, the petty thieves below join in.
+K: 竽。維基文庫只有「盜」，後面是缺文；1980年整理本也留作缺文，並把整句補成重複的句子；2014年整理本印的字左邊是「木」，右邊殘缺，讀作「竽」，沒有重複。帛書照片上，一條鬆脫的殘片有個「木」旁的字，右半已經撕去。今印讀出的「竽」，原來的字形不能確定。
+KE: Reading: 竽. Wikisource has only 盜 and then a gap; the 1980 edition also leaves the character as a gap and supplies a repeated phrase; the 2014 edition prints a character with 木 on the left and the right side lost, reads it as 竽, and has no repetition. On the silk photograph a loose strip has a character with 木 on the left, its right half torn away. We print 竽, the word read; the original form is uncertain.

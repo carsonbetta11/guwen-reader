@@ -161,6 +161,48 @@
      "title": "出生入死",
      "title_en": "Coming Out, Going In",
      "file": "chapters/laozi-50.json"
+    },
+    {
+     "id": "laozi51",
+     "order": 51,
+     "title": "道生之",
+     "title_en": "The Way Lets Them Live",
+     "file": "chapters/laozi-51.json"
+    },
+    {
+     "id": "laozi52",
+     "order": 52,
+     "title": "天下有始",
+     "title_en": "There Was a Beginning",
+     "file": "chapters/laozi-52.json"
+    },
+    {
+     "id": "laozi53",
+     "order": 53,
+     "title": "使我介有知",
+     "title_en": "Some Grain of Understanding",
+     "file": "chapters/laozi-53.json"
+    },
+    {
+     "id": "laozi54",
+     "order": 54,
+     "title": "善建者不拔",
+     "title_en": "What the Skilled Founder Sets Up",
+     "file": "chapters/laozi-54.json"
+    },
+    {
+     "id": "laozi55",
+     "order": 55,
+     "title": "含德之厚者",
+     "title_en": "Like a Newborn Child",
+     "file": "chapters/laozi-55.json"
+    },
+    {
+     "id": "laozi56",
+     "order": 56,
+     "title": "知者弗言",
+     "title_en": "No Words from the One Who Knows",
+     "file": "chapters/laozi-56.json"
     }
    ]
   }

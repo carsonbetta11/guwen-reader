@@ -10,4 +10,4 @@ Raw sources are in `sources/`.
 
 ## Licence and credits
 
-The author's own work is [CC BY-SA 4.0](LICENSE), credit carsonbetta11. Sources, dictionary, font and libraries keep their own terms: see [CREDITS.md](CREDITS.md).
+The author's own work is [CC BY-SA 4.0](LICENSE), credit Chris Frago / 富凱峰. Sources, dictionary, font and libraries keep their own terms: see [CREDITS.md](CREDITS.md).

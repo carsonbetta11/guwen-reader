@@ -342,7 +342,7 @@ Everything above applies, with the same look and features. Only these things are
 **Chapter 38** (approved and published 2026-12-30): 10 sentences, 6 disputed (不德; 無以為/無不為 and the missing 下德 sentence; 有以為; 攘臂而乃之; 失道而后德; 前識). Zhuyin exceptions: 句 ㄏㄡˋ, 乃 ㄖㄥˊ, 罷 ㄅㄧˇ.
 
 **Chapters 39, 41, 40, 42, 43, 44** (published 2026-12-30): 34 sentences, 20 disputed. Every character of both copies was compared with the plate photographs.
-- Disputed: 39, 5 of 8 (the missing 萬物 lines and 正/貞; 毋已/無以; 非也; 數輿; 不欲). 41, 6 of 10 (堇; 費, 退, 類 lines; 建德如偷; 免成; 道褒 and 天象; 善始且善成). 40, 2 of 3 (反; 有生於无). 42, 4 of 6 (一二三; 中氣; 夕議而教人; 學父). 43, 1 of 4 (无有入於). 44, 2 of 3 (得與亡; 甚愛, 大費).
+- Disputed: 39, 5 of 8 (the missing 萬物 lines and 正/貞; 毋已/無以; 非也; 數輿; 不欲). 41, 6 of 10 (堇; 類; 建德如偷; 免成; 道褒 and 天象; 善始且善成). 40, 2 of 3 (反; 有生於无). 42, 4 of 6 (一二三; 中氣; 夕議而教人; 學父). 43, 1 of 4 (无有入於). 44, 2 of 3 (得與亡; 甚愛, 大費).
 - Zhuyin exceptions (the character is read as the word meant): 浴 ㄍㄨˇ, 蓮 ㄌㄧㄝˋ, 堇 ㄑㄧㄣˊ, 費 ㄇㄟˋ, 免 ㄨㄢˇ, 亞 ㄨˋ, 云 ㄙㄨㄣˇ, 夕 ㄧˋ.
 - Seen on the photographs: 維基文庫 prints 毌 where the silk has 毋, and 無 where it has 无; in 39 the silk itself writes 浴 in one place and 谷 in another; in 42 唯 is torn away though 維基文庫 prints it. In 40 the silk reads 有﹦於无 with no 生 and no gap: a slip by the scribe. Such a slip is supplied in 〔 〕 too, and the note says that nothing is torn there.
 - Only 甲本, 傅奕本 and 王弼本 fill gaps. 郭店 and 北大漢簡 readings are cited only from named scholars' papers that were opened. Anonymous web editions are not used, not even as pointers in a note.

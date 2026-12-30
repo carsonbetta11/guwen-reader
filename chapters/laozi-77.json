@@ -1,0 +1,928 @@
+{
+ "id": "laozi77",
+ "order": 77,
+ "section": "德經",
+ "title": "天之道，酉張弓也",
+ "title_full": "天之道，酉張弓也（今本第七十七章）",
+ "title_en": "Stringing the Bow",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。維基文庫和1980年整理本留作缺文、而2014年整理本從反印墨跡、殘片或殘筆讀出的字，從2014年整理本，並在校字中說明。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（酉、印、余、云、又、𦔻、亓等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章都據甲本；其中「有以取」三個字，乙本的空隙只容得下兩個字左右。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。林希逸《道德真經口義》、焦竑《老子翼》：維基文庫。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-30"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi77-001",
+   "paragraph": 1,
+   "text": "天之道，酉張弓也。高者印之，下者舉之；有余者云之，不足者〔補之〕。",
+   "chars": [
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "酉",
+     "zhuyin": "ㄧㄡˊ",
+     "pinyin": "yóu",
+     "lo": [
+      [
+       "通假",
+       "猶"
+      ]
+     ]
+    },
+    {
+     "c": "張",
+     "zhuyin": "ㄓㄤ",
+     "pinyin": "zhāng"
+    },
+    {
+     "c": "弓",
+     "zhuyin": "ㄍㄨㄥ",
+     "pinyin": "gōng"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "高",
+     "zhuyin": "ㄍㄠ",
+     "pinyin": "gāo"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "印",
+     "zhuyin": "ㄧˋ",
+     "pinyin": "yì",
+     "lo": [
+      [
+       "通假",
+       "抑"
+      ]
+     ]
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "舉",
+     "zhuyin": "ㄐㄩˇ",
+     "pinyin": "jǔ"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "余",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú",
+     "lo": [
+      [
+       "通假",
+       "餘"
+      ]
+     ]
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "云",
+     "zhuyin": "ㄙㄨㄣˇ",
+     "pinyin": "sǔn",
+     "lo": [
+      [
+       "通假",
+       "損"
+      ]
+     ]
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "足",
+     "zhuyin": "ㄗㄨˊ",
+     "pinyin": "zú"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "補",
+     "zhuyin": "ㄅㄨˇ",
+     "pinyin": "bǔ",
+     "fill": true
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "天的道，就像給弓裝弦：高的把它壓低，低的把它抬高；有多餘的把它減少，不夠的把它補足。",
+   "english": "The way of heaven is like stringing a bow: what is high gets pressed down, what is low gets lifted up; what has some to spare is lessened, what falls short is made good.",
+   "notes": [
+    {
+     "term": "酉",
+     "zhuyin": "ㄧㄡˊ",
+     "pinyin": "yóu",
+     "gloss": "通假：酉 → 猶。像、如同。讀ㄧㄡˊ，不讀ㄧㄡˇ。「酉」平常是地支的第十位，跟「像」無關；《說文》「猶」是「从犬酋聲」，「酋」又「从酉」，所以可以借「酉」的音。王弼、河上公、嚴遵、傅奕本都作「其猶張弓」；甲本這裡殘缺。教育部辭典「酉」沒有這個音義。",
+     "gloss_en": "Loan character: 酉 → 猶. To be like; read ㄧㄡˊ, not ㄧㄡˇ. Usage: 酉, one of the twelve calendar signs, is borrowed for its sound: it is part of 酋, the phonetic of 猶. All the received texts have 猶; copy A is lost here."
+    },
+    {
+     "term": "張弓",
+     "zhuyin": "ㄓㄤ ㄍㄨㄥ",
+     "pinyin": "zhāng gōng",
+     "gloss": "給弓裝上弦。《說文》：「張：施弓弦也。」古代的弓不用的時候把弦取下來，要用時再裝上、調整。「張」也可以是拉開弓弦，見爭議說明。",
+     "gloss_en": "To string a bow. Usage: the Shuowen explains 張 as \"to put the string on a bow\"; a bow was kept unstrung and strung for use. 張 can also be \"to draw\"; see the dispute note."
+    },
+    {
+     "term": "印",
+     "zhuyin": "ㄧˋ",
+     "pinyin": "yì",
+     "gloss": "通假：印 → 抑。往下壓。讀ㄧˋ，不讀ㄧㄣˋ。《說文》說「印」是「執政所持信也」，就是官印；緊接在後面又收一個把「印」反過來寫的字，解作「按也」，就是往下按，意思和「抑」相同。甲本也寫「印」；王弼、河上公、傅奕本作「抑」，《釋文》「於力反」；嚴遵本作「案」，也是按。教育部辭典「印」沒有這個音義。",
+     "gloss_en": "Loan character: 印 → 抑. To press down; read ㄧˋ, not ㄧㄣˋ. Usage: 印 is an official's seal. Right after it the Shuowen lists a character written as 印 reversed, with the meaning \"to press\". Copy A also has 印; the Wang Bi, Heshang Gong and Fu Yi texts have 抑, Yan Zun's 案 \"to press\"."
+    },
+    {
+     "term": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě",
+     "gloss": "「……的那個」。四行句式相同：「高者」是高的，後面的「之」再指回它，「把它壓低」。",
+     "gloss_en": "That which is …. Usage: all four lines have one pattern: 者 names the thing, and 之 \"it\" after the verb points back to it."
+    },
+    {
+     "term": "余",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú",
+     "gloss": "通假：余 → 餘。多出來的。「余」平常是「我」，跟多餘無關；《說文》「餘」是「从食余聲」，聲旁就是「余」。教育部也列出「余」同「餘」，引《周禮》「凡其余」。甲本和王弼、河上公、嚴遵、傅奕本都作「餘」。",
+     "gloss_en": "Loan character: 余 → 餘. Left over, more than is needed. Usage: 余 \"I\" is the phonetic part of 餘, which copy A and all the received texts have."
+    },
+    {
+     "term": "云",
+     "zhuyin": "ㄙㄨㄣˇ",
+     "pinyin": "sǔn",
+     "gloss": "通假：云 → 損。減少。讀ㄙㄨㄣˇ，不讀ㄩㄣˊ。「云」平常是「說」，是借音；「損」的右邊「員」也讀ㄩㄣˊ，和「云」同音。第四十二、四十八章也這樣寫。甲本和王弼、河上公、嚴遵、傅奕本都作「損」。教育部辭典「云」沒有這個音義。",
+     "gloss_en": "Loan character: 云 → 損. To lessen; read ㄙㄨㄣˇ, not ㄩㄣˊ. Usage: 云 \"to say\" is borrowed for its sound, as in chapters 42 and 48. Copy A and all the received texts have 損."
+    },
+    {
+     "term": "補之",
+     "zhuyin": "ㄅㄨˇ ㄓ",
+     "pinyin": "bǔ zhī",
+     "gloss": "補字：據甲本。把它補足。王弼、河上公、嚴遵、傅奕本也都作「補之」。",
+     "gloss_en": "Supplied from: silk copy A. To make it good. Usage: all the received texts have the same words."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "天的道哪裡像張弓？注家說的不一樣。一、河上公說「張弓和調之，如是乃可用耳」，裝弦時要調整到高低適中，弓才能用。二、嚴遵說的是造弓的人：「弦高急者，寬而緩之；弦弛下者，攝而上之；其有餘者，削而損之；其不足者，補而益之」，四行全部在講弓。三、明代焦竑說「抑之舉之二句言張弓，有餘不足二句言天道」：弓裝上弦，中間原來高的部分壓下去，兩頭原來低的部分抬起來；後兩行就不講弓了。四、宋代林希逸說「猶弓之張者，不久則必弛也」，比的是繃緊了一定會鬆開。五、「張」也可以是「拉開弓弦」（教育部），那就是比拉弓；上面幾家都沒有明說是拉弓瞄準。帛書說「酉張弓也」，後面四行句式一樣，沒有說從哪裡起不再講弓。本書把「張」照《說文》譯成裝弦，四行都讀作弓和天道共有的道理，和河上公、嚴遵相近。",
+   "disputed_note_en": "In what way is heaven like a bow? The commentators differ. (1) Heshang Gong: \"in stringing a bow one brings it into tune, and only so can it be used\". High and low are adjusted until they are right. (2) Yan Zun speaks of the bow maker: \"where the string is high and tense he loosens and eases it; where it is slack and low he takes it in and raises it; where there is too much he pares it away; where there is not enough he fills it out\". All four lines are about the bow. (3) Jiao Hong (Ming): \"the two lines on pressing and lifting are about stringing the bow, the two on too much and not enough are about the way of heaven\". When a bow is strung, its middle, which stood high, goes down, and its two ends, which hung low, come up; the last two lines leave the bow behind. (4) Lin Xiyi (Song): it is \"as a bow that is strung must before long be let slack\"; what is stretched tight always loosens. (5) 張 can also be \"to pull the bowstring back\" (Ministry of Education dictionary), and the picture is then of someone drawing a bow; none of the commentators above says in so many words that it is about drawing and taking aim. The silk says only \"is like stringing a bow\" and then has four lines of one pattern, with no sign of where the bow would end. This book takes 張 in the Shuowen's sense, to string, and reads all four lines as what bow and heaven have in common, which is close to Heshang Gong and Yan Zun."
+  },
+  {
+   "id": "laozi77-002",
+   "paragraph": 1,
+   "text": "〔故天之道〕，云有余而益不足；人之道，云不足而奉又余。",
+   "chars": [
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù",
+     "fill": true
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān",
+     "fill": true
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "fill": true
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "云",
+     "zhuyin": "ㄙㄨㄣˇ",
+     "pinyin": "sǔn",
+     "lo": [
+      [
+       "通假",
+       "損"
+      ]
+     ]
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "余",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú",
+     "br": "half",
+     "lo": [
+      [
+       "通假",
+       "餘"
+      ]
+     ]
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "益",
+     "zhuyin": "ㄧˋ",
+     "pinyin": "yì"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "足",
+     "zhuyin": "ㄗㄨˊ",
+     "pinyin": "zú"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "云",
+     "zhuyin": "ㄙㄨㄣˇ",
+     "pinyin": "sǔn",
+     "lo": [
+      [
+       "通假",
+       "損"
+      ]
+     ]
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "足",
+     "zhuyin": "ㄗㄨˊ",
+     "pinyin": "zú",
+     "br": "half"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "奉",
+     "zhuyin": "ㄈㄥˋ",
+     "pinyin": "fèng"
+    },
+    {
+     "c": "又",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu",
+     "lo": [
+      [
+       "通假",
+       "有"
+      ]
+     ]
+    },
+    {
+     "c": "余",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú",
+     "lo": [
+      [
+       "通假",
+       "餘"
+      ]
+     ]
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "所以天的道，減少有餘的，增加不足的；人的道，減少不足的，去供奉有餘的。",
+   "english": "So the way of heaven lessens what has some to spare and adds to what falls short; the way of people lessens what falls short and offers it up to what has some to spare.",
+   "notes": [
+    {
+     "term": "故天之道",
+     "zhuyin": "ㄍㄨˋ ㄊㄧㄢ ㄓ ㄉㄠˋ",
+     "pinyin": "gù tiān zhī dào",
+     "gloss": "補字：據甲本。「故」是所以。王弼、河上公、嚴遵、傅奕本沒有「故」，只作「天之道」。",
+     "gloss_en": "Supplied from: silk copy A. So the way of heaven. Usage: the received texts have the same words without 故 \"so\"."
+    },
+    {
+     "term": "云",
+     "zhuyin": "ㄙㄨㄣˇ",
+     "pinyin": "sǔn",
+     "gloss": "通假：云 → 損。減少；兩個「云」都是。說明見上一句。",
+     "gloss_en": "Loan character: 云 → 損. To lessen; both in this sentence. Usage: see the sentence above."
+    },
+    {
+     "term": "余",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú",
+     "gloss": "通假：余 → 餘。多出來的；兩個都是。「有余」在這裡當名詞，指有餘的東西或人。",
+     "gloss_en": "Loan character: 余 → 餘. Left over; both in this sentence. Usage: 有余 serves as a noun, those who have more than enough."
+    },
+    {
+     "term": "益",
+     "zhuyin": "ㄧˋ",
+     "pinyin": "yì",
+     "gloss": "增加，跟「損」相反。王弼、河上公、嚴遵、傅奕本作「補」，補足。第四十二、四十八章也用「損」和「益」相對。",
+     "gloss_en": "To add to; the opposite of 損. Usage: the received texts have 補 \"to make good\". Chapters 42 and 48 set 損 and 益 against each other in the same way."
+    },
+    {
+     "term": "人之道",
+     "zhuyin": "ㄖㄣˊ ㄓ ㄉㄠˋ",
+     "pinyin": "rén zhī dào",
+     "gloss": "人的做法，指世俗的人實際怎麼做；這裡是批評。第八十一章也有「人之道」，說的卻是人應有的做法。",
+     "gloss_en": "The way of people, how they do in fact behave. Usage: here it is a criticism; in chapter 81 the same words stand for how people ought to act."
+    },
+    {
+     "term": "奉",
+     "zhuyin": "ㄈㄥˋ",
+     "pinyin": "fèng",
+     "gloss": "進獻、送上去給人。用這個字，表示是下面的往上送。",
+     "gloss_en": "To offer up, present. Usage: the word is used of giving to someone above."
+    },
+    {
+     "term": "又",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu",
+     "gloss": "通假：又 → 有。有。讀ㄧㄡˇ，不讀ㄧㄡˋ。《說文》說「有」是「从月又聲」，「又」是聲旁。同一句前面就寫「有余」，可見是同一個詞。王弼、河上公、嚴遵、傅奕本都作「有」。",
+     "gloss_en": "Loan character: 又 → 有. To have; read ㄧㄡˇ, not ㄧㄡˋ. Usage: 又 \"again\" is the phonetic part of 有. The same sentence writes 有余 just before. All the received texts have 有."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "甲本和王弼、河上公、嚴遵、傅奕本在「人之道」後面都有「不然」一句（甲本前面殘缺，其他本子作「則不然」），意思是「就不是這樣」；乙本沒有，直接把兩種道並排，讓讀的人自己看出相反。河上公解釋「人之道」：「世俗之人損貧以奉富，奪弱以益強也。」王弼說原因在人的度量：「各有其身，不得相均」，每個人心裡都有一個自己，所以不能平均。",
+   "commentary_en": "After 人之道 the received texts add 則不然, \"is not so\", and copy A, broken here, still has 不然. Copy B does not have it; it simply sets the two ways side by side and lets the reader see that they are opposite. Heshang Gong explains the way of people: \"The people of the world take from the poor to offer to the rich, and rob the weak to add to the strong.\" Wang Bi finds the reason in how narrow people are: \"each has a self of his own, and so there can be no evening out between them\"."
+  },
+  {
+   "id": "laozi77-003",
+   "paragraph": 2,
+   "text": "夫孰能又余而〔有以取〕奉於天者？唯又道者乎？",
+   "chars": [
+    {
+     "c": "夫",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "孰",
+     "zhuyin": "ㄕㄨˊ",
+     "pinyin": "shú"
+    },
+    {
+     "c": "能",
+     "zhuyin": "ㄋㄥˊ",
+     "pinyin": "néng"
+    },
+    {
+     "c": "又",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu",
+     "lo": [
+      [
+       "通假",
+       "有"
+      ]
+     ]
+    },
+    {
+     "c": "余",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú",
+     "br": "line",
+     "lo": [
+      [
+       "通假",
+       "餘"
+      ]
+     ]
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu",
+     "fill": true
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "fill": true
+    },
+    {
+     "c": "取",
+     "zhuyin": "ㄑㄩˇ",
+     "pinyin": "qǔ",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "奉",
+     "zhuyin": "ㄈㄥˋ",
+     "pinyin": "fèng"
+    },
+    {
+     "c": "於",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "？",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "唯",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "又",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu",
+     "lo": [
+      [
+       "通假",
+       "有"
+      ]
+     ]
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "乎",
+     "zhuyin": "ㄏㄨ",
+     "pinyin": "hū"
+    },
+    {
+     "c": "？",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "那麼，誰能夠自己有餘，又能從裡面取出來，奉獻給天呢？只有有道的人吧？",
+   "english": "Who, then, can have some to spare, and have the means to take from it and offer it up to heaven? Is it not only the one who has the Way?",
+   "notes": [
+    {
+     "term": "夫孰",
+     "zhuyin": "ㄈㄨˊ ㄕㄨˊ",
+     "pinyin": "fú shú",
+     "gloss": "「夫」放在句首，引起下文，讀ㄈㄨˊ。「孰」是誰。王弼、河上公、嚴遵、傅奕本和甲本都沒有「夫」。",
+     "gloss_en": "Who, then. Usage: 夫, read ㄈㄨˊ, opens the question; 孰 is \"who\". Neither copy A nor the received texts have 夫."
+    },
+    {
+     "term": "又",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu",
+     "gloss": "通假：又 → 有。有；兩個「又」都是，「又余」是有餘，「又道」是有道。讀ㄧㄡˇ，不讀ㄧㄡˋ。",
+     "gloss_en": "Loan character: 又 → 有. To have; both in this sentence, in \"have some to spare\" and \"have the Way\". Read ㄧㄡˇ, not ㄧㄡˋ."
+    },
+    {
+     "term": "余",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú",
+     "gloss": "通假：余 → 餘。多出來的。說明見第一句。",
+     "gloss_en": "Loan character: 余 → 餘. Left over, more than is needed. Usage: see the first sentence."
+    },
+    {
+     "term": "有以取",
+     "zhuyin": "ㄧㄡˇ ㄧˇ ㄑㄩˇ",
+     "pinyin": "yǒu yǐ qǔ",
+     "gloss": "補字：據甲本。「有以」是有可以用來……的，「有以取」是有東西可以取出來。乙本的空隙只容得下兩個字左右，原來可能少一個字；本書仍照規則補甲本的三個字。王弼、河上公、嚴遵、傅奕本都沒有這三個字。",
+     "gloss_en": "Supplied from: silk copy A. To have something from which, or by which, to take. Usage: 有以 before a verb is \"to have the means to\". The gap in copy B has room for only about two characters, so it may have had one fewer; by our rule we still supply copy A's three. None of the received texts has these words."
+    },
+    {
+     "term": "奉於天",
+     "zhuyin": "ㄈㄥˋ ㄩˊ ㄊㄧㄢ",
+     "pinyin": "fèng yú tiān",
+     "gloss": "奉獻給天。「於」表示對象，「給、向」。甲本也作「奉於天」；王弼、河上公本作「奉天下」，見爭議說明。",
+     "gloss_en": "To offer up to heaven. Usage: 於 marks the one who receives. Copy A has the same words; the Wang Bi and Heshang Gong texts have 奉天下 \"offer to all under heaven\". See the dispute note."
+    },
+    {
+     "term": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě",
+     "gloss": "「……的人」。前一個「者」把整個問題收成「能這樣做的人」，後一個「又道者」是有道的人。",
+     "gloss_en": "The one who. Usage: the first 者 gathers up the whole question, \"one who can do all this\"; the second makes 又道者, \"one who has the Way\"."
+    },
+    {
+     "term": "唯……乎",
+     "zhuyin": "ㄨㄟˊ ㄏㄨ",
+     "pinyin": "wéi hū",
+     "gloss": "只有……吧。「唯」是只有，讀ㄨㄟˊ；「乎」帶推測、反問的語氣。傅奕本也有「乎」；王弼、河上公、嚴遵本沒有，直接回答「唯有道者」。",
+     "gloss_en": "Surely only …? Usage: 唯 is \"only\"; 乎 turns the answer into a question that expects \"yes\". Fu Yi's text also has 乎; the Wang Bi, Heshang Gong and Yan Zun texts answer plainly."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "有餘的要奉獻給誰？一、帛書兩本都作「奉於天」：獻給天。上文說天會減少有餘的，有道的人不等天來減，自己先拿出來交給天，再由天去補不足的。這是本書照帛書文字的理解。二、王弼、河上公、嚴遵本作「奉天下」，傅奕本作「損有餘而奉不足於天下者」：給天下的人。河上公說「誰能居有餘之位，自省爵祿以奉天下不足者乎」，誰能在富裕的地位上，減省自己的爵位和俸祿，供給天下不足的人。照這樣，跟上文「損不足以奉有餘」正好倒過來。帛書兩本都沒有「下」字，句子也通，本書照帛書譯作「天」。",
+   "disputed_note_en": "To whom is the surplus offered? (1) Both silk copies have 奉於天, \"offer it up to heaven\". The lines above say that heaven lessens those who have more than enough; the one who has the Way does not wait for that, but takes from the surplus and hands it to heaven, which then adds to those who fall short. This is how we understand the silk's own words. (2) The Wang Bi, Heshang Gong and Yan Zun texts have 奉天下, and Fu Yi's has 損有餘而奉不足於天下者, \"lessen what is to spare and offer it to those under heaven who fall short\". The surplus goes to people. Heshang Gong: \"Who can sit in a place of plenty and cut down his own rank and pay, to offer them to those under heaven who have not enough?\" Read so, the line exactly reverses \"lessens what falls short and offers it up to what has some to spare\". Neither silk copy has 下, and the sentence makes sense without it; this book follows the silk and translates \"heaven\".",
+   "textual_note": "者（「奉於天」後面）。維基文庫作「之」；1980年和2014年兩種整理本都作「者」，帛書照片上也很清楚。今作「者」。",
+   "textual_note_en": "Reading: 者 (after 奉於天). Wikisource has 之; the 1980 and 2014 editions both have 者, and it is clear on the silk photograph. We print 者."
+  },
+  {
+   "id": "laozi77-004",
+   "paragraph": 2,
+   "text": "是以𦔻人為而弗又，成功而弗居也。若此，亓不欲見賢也。",
+   "chars": [
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "𦔻",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng",
+     "lo": [
+      [
+       "異體字",
+       "聖"
+      ]
+     ]
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén",
+     "br": "half"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "弗",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "又",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu",
+     "lo": [
+      [
+       "通假",
+       "有"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "成",
+     "zhuyin": "ㄔㄥˊ",
+     "pinyin": "chéng"
+    },
+    {
+     "c": "功",
+     "zhuyin": "ㄍㄨㄥ",
+     "pinyin": "gōng",
+     "br": "half"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "弗",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "居",
+     "zhuyin": "ㄐㄩ",
+     "pinyin": "jū"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "若",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "此",
+     "zhuyin": "ㄘˇ",
+     "pinyin": "cǐ"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "欲",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù"
+    },
+    {
+     "c": "見",
+     "zhuyin": "ㄒㄧㄢˋ",
+     "pinyin": "xiàn",
+     "lo": [
+      [
+       "古今字",
+       "現"
+      ]
+     ]
+    },
+    {
+     "c": "賢",
+     "zhuyin": "ㄒㄧㄢˊ",
+     "pinyin": "xián"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "因此聖人做了事，卻不據為己有；成就了功業，卻不居功。像這樣，是他不想顯露自己的賢能。",
+   "english": "And so the sage acts and lays no claim to it, brings the work to completion and does not settle down in it. It is like this because the sage has no wish to put worth on show.",
+   "notes": [
+    {
+     "term": "𦔻人",
+     "zhuyin": "ㄕㄥˋ ㄖㄣˊ",
+     "pinyin": "shèng rén",
+     "gloss": "異體字：𦔻 → 聖。懂得道的最高統治者。「聖」只寫「耳」和「口」，第四十九、七十二章也這樣寫；教育部辭典沒有這個字形。王弼、河上公、嚴遵、傅奕本都作「聖人」。",
+     "gloss_en": "Variant form: 𦔻 → 聖. The sage, one who rules by the Way. Usage: 聖 written with only 耳 \"ear\" and 口 \"mouth\", as in chapters 49 and 72. All the received texts have 聖人."
+    },
+    {
+     "term": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi",
+     "gloss": "做事、有所作為。讀ㄨㄟˊ。河上公說是「聖人為德施」，施行恩德。",
+     "gloss_en": "To act; read ㄨㄟˊ. Usage: Heshang Gong takes it as doing good to others."
+    },
+    {
+     "term": "弗又",
+     "zhuyin": "ㄈㄨˊ ㄧㄡˇ",
+     "pinyin": "fú yǒu",
+     "gloss": "通假：又 → 有。不占有它。讀ㄧㄡˇ，不讀ㄧㄡˋ。「弗」是不，後面的動詞常省去賓語「它」。第五十一章的「生而弗有」是同一種說法。王弼、河上公、嚴遵、傅奕本作「不恃」，見爭議說明。",
+     "gloss_en": "Loan character: 又 → 有. Does not possess it, lays no claim; read ㄧㄡˇ, not ㄧㄡˋ. Usage: 弗 often implies an object that is left out, \"it\". Compare 生而弗有 in chapter 51. The received texts have 不恃 \"does not lean on it\"; see the dispute note."
+    },
+    {
+     "term": "成功",
+     "zhuyin": "ㄔㄥˊ ㄍㄨㄥ",
+     "pinyin": "chéng gōng",
+     "gloss": "把功業做成。兩個字是動詞加賓語，不是現代「成功」（達到目標）的意思。",
+     "gloss_en": "To bring work to completion. Usage: a verb with its object, not the modern word \"success\"."
+    },
+    {
+     "term": "弗居",
+     "zhuyin": "ㄈㄨˊ ㄐㄩ",
+     "pinyin": "fú jū",
+     "gloss": "不停留在功勞上，不把功勞算在自己身上。現代還說「居功」。河上公：「功成事就，不處其位。」",
+     "gloss_en": "Does not settle in it, takes no credit. Usage: modern Chinese still says 居功 \"to claim credit\"."
+    },
+    {
+     "term": "若此",
+     "zhuyin": "ㄖㄨㄛˋ ㄘˇ",
+     "pinyin": "ruò cǐ",
+     "gloss": "像這樣，指上面的「弗又」和「弗居」；下面說出原因。王弼、河上公、嚴遵、傅奕本都沒有這兩個字，甲本殘缺。",
+     "gloss_en": "Like this, pointing back to the two lines above; what follows gives the reason. Usage: none of the received texts has these words, and copy A is lost here."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。他，指聖人。教育部辭典說「亓」是「其的古字」。",
+     "gloss_en": "Variant form: 亓 → 其. He or she, the sage. Usage: an old way of writing 其."
+    },
+    {
+     "term": "見",
+     "zhuyin": "ㄒㄧㄢˋ",
+     "pinyin": "xiàn",
+     "gloss": "古今字：見 → 現。顯露、讓人看見。讀ㄒㄧㄢˋ，不讀ㄐㄧㄢˋ；焦竑《老子翼》在這一句下注「賢遍反」，正是這個音。「見」是看見，讓人看見就是顯現，後來才另寫「現」。第七十二章「不自見」也是這個意思。",
+     "gloss_en": "Older form: 見 → 現. To show, let be seen; read ㄒㄧㄢˋ, not ㄐㄧㄢˋ. Usage: 見 \"to see\" also covered \"to be seen, appear\", later written 現. So too in chapter 72."
+    },
+    {
+     "term": "賢",
+     "zhuyin": "ㄒㄧㄢˊ",
+     "pinyin": "xián",
+     "gloss": "才能德行勝過別人的地方。《說文》：「賢：多才也。」王弼說「不欲示其賢」，河上公說「不欲使人知己之賢」。",
+     "gloss_en": "Worth, being abler and better than others. Usage: both Wang Bi and Heshang Gong take it as the sage's own worth."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "一、「弗又」還是「不恃」？王弼、河上公、嚴遵、傅奕本都作「為而不恃」，「恃」是依靠；河上公說「不恃其報也」，不指望回報。乙本寫「弗又」，讀作「弗有」，是不占有。1980年的整理者懷疑「又」是「恃」的誤字；2014年的整理者指出北大漢簡也作「有」，所以大概不是寫錯。甲本這裡殘缺。本書照乙本讀「有」。二、最後一句傅奕本句末有「邪」，作「其不欲見賢邪」，語氣是推測：「大概是不想顯露自己的賢能吧？」乙本句末是「也」，是肯定的說明，本書照乙本。三、為什麼不想顯露？王弼說是「以均天下」，讓天下平均；河上公說是「畏天損有餘也」，怕天來減少有餘的。",
+   "disputed_note_en": "(1) 弗又 or 不恃? The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts all have 為而不恃, \"acts and does not lean on it\"; Heshang Gong: \"does not count on being repaid\". Copy B has 弗又, read 弗有, \"does not possess it\". The editors of 1980 suspect that 又 is a slip for 恃. Those of 2014 point out that the Peking University bamboo text also has 有, so it is probably no slip. Copy A is lost here. This book follows copy B and reads 有. (2) In Fu Yi's text the last line ends in 邪: \"perhaps it is that the sage does not wish to show worth?\" Copy B ends in 也, a firm statement, and we follow it. (3) Why not let it be seen? Wang Bi: \"in order to even out all under heaven\". Heshang Gong: \"for fear that heaven will lessen what has more than enough\"."
+  }
+ ],
+ "paragraph_count": 2
+}

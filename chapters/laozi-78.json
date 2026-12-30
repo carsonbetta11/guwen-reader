@@ -1,0 +1,792 @@
+{
+ "id": "laozi78",
+ "order": 78,
+ "section": "德經",
+ "title": "天下莫柔弱於水",
+ "title_full": "天下莫柔弱於水（今本第七十八章）",
+ "title_en": "What Water Can Do",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。維基文庫和1980年整理本留作缺文、而2014年整理本從反印墨跡、殘片或殘筆讀出的字，從2014年整理本，並在校字中說明。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（朕、弗、𦔻、訽、胃、亓等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章「堅強者莫之能」、「也」和「行」據甲本，「而攻」、「先」和「之能」據傅奕本。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《淮南子．道應》、《莊子．天下》，蘇轍注（焦竑《老子翼》所引）：維基文庫。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-30"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi78-001",
+   "paragraph": 1,
+   "text": "天下莫柔弱於水，〔而攻堅強者莫之能先也〕，以亓無以易之也。",
+   "chars": [
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "莫",
+     "zhuyin": "ㄇㄛˋ",
+     "pinyin": "mò",
+     "br": "half"
+    },
+    {
+     "c": "柔",
+     "zhuyin": "ㄖㄡˊ",
+     "pinyin": "róu"
+    },
+    {
+     "c": "弱",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "於",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú"
+    },
+    {
+     "c": "水",
+     "zhuyin": "ㄕㄨㄟˇ",
+     "pinyin": "shuǐ"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér",
+     "fill": true
+    },
+    {
+     "c": "攻",
+     "zhuyin": "ㄍㄨㄥ",
+     "pinyin": "gōng",
+     "fill": true
+    },
+    {
+     "c": "堅",
+     "zhuyin": "ㄐㄧㄢ",
+     "pinyin": "jiān",
+     "fill": true
+    },
+    {
+     "c": "強",
+     "zhuyin": "ㄑㄧㄤˊ",
+     "pinyin": "qiáng",
+     "fill": true
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě",
+     "fill": true,
+     "br": "half"
+    },
+    {
+     "c": "莫",
+     "zhuyin": "ㄇㄛˋ",
+     "pinyin": "mò",
+     "fill": true
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "fill": true
+    },
+    {
+     "c": "能",
+     "zhuyin": "ㄋㄥˊ",
+     "pinyin": "néng",
+     "fill": true
+    },
+    {
+     "c": "先",
+     "zhuyin": "ㄒㄧㄢ",
+     "pinyin": "xiān",
+     "fill": true
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "無",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "易",
+     "zhuyin": "ㄧˋ",
+     "pinyin": "yì"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "天下沒有比水更柔弱的東西，可是攻擊堅硬強固的東西，沒有什麼能勝過水，因為沒有東西可以代替它。",
+   "english": "Look where you will under heaven, there is nothing softer and weaker than water; yet when the hard and strong is to be attacked, nothing can go ahead of water, since nothing else will serve in its stead.",
+   "notes": [
+    {
+     "term": "莫……於",
+     "zhuyin": "ㄇㄛˋ ㄩˊ",
+     "pinyin": "mò yú",
+     "gloss": "沒有什麼比……更……。「莫」是沒有什麼，「於」是比。「莫柔弱於水」就是沒有什麼比水更柔弱。",
+     "gloss_en": "Nothing is more … than. Usage: 莫 is \"nothing\", 於 after an adjective is \"than\"."
+    },
+    {
+     "term": "而攻堅強者莫之能先也",
+     "zhuyin": "ㄦˊ ㄍㄨㄥ ㄐㄧㄢ ㄑㄧㄤˊ ㄓㄜˇ ㄇㄛˋ ㄓ ㄋㄥˊ ㄒㄧㄢ ㄧㄝˇ",
+     "pinyin": "ér gōng jiān qiáng zhě mò zhī néng xiān yě",
+     "gloss": "補字：據甲本。甲本只剩「堅強者莫之能」和「也」，「而攻」、「先」據傅奕本。王弼、河上公、嚴遵、傅奕本句末都沒有「也」；補上「也」以後，比乙本的空隙多一個字，乙本可能沒有這個字，本書仍照規則補。",
+     "gloss_en": "Supplied from: silk copy A. \"Yet for attacking the hard and strong nothing can go ahead of it.\" Usage: copy A keeps only 堅強者莫之能 and 也; 而攻 and 先 come from the Fu Yi text. With 也, which the received texts lack, the fill is one character longer than the gap, so copy B may not have had it; we still supply it by our rule."
+    },
+    {
+     "term": "攻",
+     "zhuyin": "ㄍㄨㄥ",
+     "pinyin": "gōng",
+     "gloss": "攻擊、侵蝕。《說文》：「攻：擊也。」河上公舉的例子是水能「磨鐵消銅」。",
+     "gloss_en": "To attack, wear away. Usage: Heshang Gong's example is water grinding down iron and copper."
+    },
+    {
+     "term": "莫之能先",
+     "zhuyin": "ㄇㄛˋ ㄓ ㄋㄥˊ ㄒㄧㄢ",
+     "pinyin": "mò zhī néng xiān",
+     "gloss": "沒有什麼能走在它前面，就是沒有什麼能勝過它。「之」是「它」，指水；否定句裡，代詞「之」放到動詞前面，順著說是「莫能先之」。「先」是動詞。嚴遵、傅奕本作「先」，王弼、河上公本作「勝」。",
+     "gloss_en": "Nothing can go ahead of it, nothing does better. Usage: 先 is a verb. In a negative sentence the pronoun 之 \"it\" moves in front of the verb. The Wang Bi and Heshang Gong texts have 勝 \"overcome\" instead of 先."
+    },
+    {
+     "term": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "gloss": "兩個「以」不同。「以亓」的「以」是因為；「无以」的「以」是用來，「無以」就是沒有可以用來……的。甲本和傅奕本也有前一個「以」；王弼、河上公、嚴遵本只作「其無以易之」。",
+     "gloss_en": "Usage: the two 以 differ. The first is \"because\"; in 無以 \"to have nothing with which to\" it is \"by means of\". Copy A and Fu Yi's text also have the first 以; the Wang Bi, Heshang Gong and Yan Zun texts do not."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。它，指水。王弼：「其，謂水也。」",
+     "gloss_en": "Variant form: 亓 → 其. It, that is, water, as Wang Bi says."
+    },
+    {
+     "term": "無",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "gloss": "沒有。乙本多半寫「无」，這裡寫的是筆畫多的「無」，和第六十九章「無敵」一樣；兩個是同一個詞。",
+     "gloss_en": "There is nothing. Usage: copy B usually writes 无; here, as in chapter 69, it has the fuller form 無 of the same word."
+    },
+    {
+     "term": "易",
+     "zhuyin": "ㄧˋ",
+     "pinyin": "yì",
+     "gloss": "替換、代替；不是「容易」。教育部有「交換」一義。王弼：「言用水之柔弱，無物可以易之也。」",
+     "gloss_en": "To replace, take the place of. Usage: not \"easy\" here. Wang Bi: there is nothing that could be put in the place of water's softness."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "河上公先說水有多軟：「圓中則圓，方中則方，壅之則止，決之則行」，放在圓的裡面就圓，方的裡面就方，堵住就停，挖開就流；再說它的力量：「水能懷山襄陵，磨鐵消銅」，能漫過山陵，磨掉銅鐵。嚴遵也說「攻堅陷大，非水不行」。第四十三章「天下之至柔」馳騁「天下之至堅」，說的是同一件事。",
+   "commentary_en": "Heshang Gong first tells how soft water is: \"in the round it is round, in the square it is square; dam it and it stops, open the bank and it goes\". Then he tells of its strength: \"water can wrap round mountains and climb over hills, grind down iron and melt away copper\". Yan Zun too: \"To attack the hard and bring down the great, nothing but water will do.\" Chapter 43, where the softest thing under heaven gallops through the hardest, says the same.",
+   "textual_note": "無。乙本別處多寫「无」；這裡維基文庫、1980年和2014年整理本都作「無」，帛書照片上筆畫繁密，也是「無」。",
+   "textual_note_en": "Reading: 無. Copy B mostly writes 无; here Wikisource and the 1980 and 2014 editions all have 無, and on the silk photograph the strokes are dense: it is 無."
+  },
+  {
+   "id": "laozi78-002",
+   "paragraph": 1,
+   "text": "水之朕剛也，弱之朕強也，天下莫弗知也，而莫〔之能行〕也。",
+   "chars": [
+    {
+     "c": "水",
+     "zhuyin": "ㄕㄨㄟˇ",
+     "pinyin": "shuǐ"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "朕",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng",
+     "lo": [
+      [
+       "通假",
+       "勝"
+      ]
+     ]
+    },
+    {
+     "c": "剛",
+     "zhuyin": "ㄍㄤ",
+     "pinyin": "gāng"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "弱",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "朕",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng",
+     "lo": [
+      [
+       "通假",
+       "勝"
+      ]
+     ]
+    },
+    {
+     "c": "強",
+     "zhuyin": "ㄑㄧㄤˊ",
+     "pinyin": "qiáng"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià",
+     "br": "half"
+    },
+    {
+     "c": "莫",
+     "zhuyin": "ㄇㄛˋ",
+     "pinyin": "mò"
+    },
+    {
+     "c": "弗",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "莫",
+     "zhuyin": "ㄇㄛˋ",
+     "pinyin": "mò",
+     "br": "half"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "fill": true
+    },
+    {
+     "c": "能",
+     "zhuyin": "ㄋㄥˊ",
+     "pinyin": "néng",
+     "fill": true
+    },
+    {
+     "c": "行",
+     "zhuyin": "ㄒㄧㄥˊ",
+     "pinyin": "xíng",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "水能勝過剛硬的，弱能勝過強的，天下沒有人不知道，卻沒有人能照著去做。",
+   "english": "That water gets the better of the unbending, that the weak gets the better of the strong: under heaven there is no one who does not know it, and no one who is able to live by it.",
+   "notes": [
+    {
+     "term": "朕",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng",
+     "gloss": "通假：朕 → 勝。勝過；兩個都是。讀ㄕㄥˋ，不讀ㄓㄣˋ。「勝」以「朕」為聲旁，第七十六章也這樣寫。王弼、河上公、嚴遵、傅奕本都作「勝」。",
+     "gloss_en": "Loan character: 朕 → 勝. To overcome, get the better of; both times. Read ㄕㄥˋ, not ㄓㄣˋ. Usage: 朕 \"I\" is the phonetic part of 勝, as in chapter 76. All the received texts have 勝."
+    },
+    {
+     "term": "之……也",
+     "zhuyin": "ㄓ ㄧㄝˇ",
+     "pinyin": "zhī yě",
+     "gloss": "「水之朕剛也」是「水勝過剛硬這件事」。「之」和「也」把句子變成一個話題，前兩行都是話題，後兩行才說天下人怎麼對待它。",
+     "gloss_en": "Usage: 之 and 也 turn a sentence into a topic, \"the fact that water overcomes the hard\". The first two lines are both topics; the last two say how people deal with them."
+    },
+    {
+     "term": "剛",
+     "zhuyin": "ㄍㄤ",
+     "pinyin": "gāng",
+     "gloss": "堅硬、不彎曲，跟「柔」相反。",
+     "gloss_en": "Hard and unbending; the opposite of 柔."
+    },
+    {
+     "term": "莫弗知",
+     "zhuyin": "ㄇㄛˋ ㄈㄨˊ ㄓ",
+     "pinyin": "mò fú zhī",
+     "gloss": "沒有人不知道。「莫」是沒有人，「弗」是不；兩個否定合起來，就是人人都知道。王弼、河上公、嚴遵、傅奕本作「莫不知」。",
+     "gloss_en": "There is no one who does not know it. Usage: 莫 \"no one\" and 弗 \"not\" make a double negative: everyone knows. The received texts have 莫不知."
+    },
+    {
+     "term": "莫",
+     "zhuyin": "ㄇㄛˋ",
+     "pinyin": "mò",
+     "gloss": "沒有人。後一個「莫」管下面的「之能行」：沒有人能做到。",
+     "gloss_en": "No one. Usage: the second 莫 goes with 之能行: no one is able to do it."
+    },
+    {
+     "term": "之能行",
+     "zhuyin": "ㄓ ㄋㄥˊ ㄒㄧㄥˊ",
+     "pinyin": "zhī néng xíng",
+     "gloss": "補字：據甲本。能做到它。甲本只剩「行」，「之能」據傅奕本。「之」是「它」，因為前面有「莫」，移到動詞前面。嚴遵本也作「莫之能行」；王弼、河上公本作「莫能行」。",
+     "gloss_en": "Supplied from: silk copy A. Able to do it. Usage: copy A keeps only 行; 之能 comes from the Fu Yi text. 之 \"it\" stands before the verb because of the negative 莫. Yan Zun's text also has 之; the Wang Bi and Heshang Gong texts do not."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "勝過剛硬的是「水」還是「柔」？一、王弼、河上公、傅奕本作「柔之勝剛」，跟「弱之勝強」成一對，說的是普遍的道理。河上公舉牙齒和舌頭為例：「舌柔齒剛，齒先舌亡。」二、乙本作「水之朕剛也」，接著上一句說水。1980年的整理者認為「水」是「柔」的誤字。2014年的整理者指出北大漢簡也作「水」；嚴遵本沒有「弱之勝強」，作「水之勝強，柔之勝剛」，也有「水」，所以「水」大概不是寫錯。甲本這裡殘缺。本書照乙本：先說水，再說一切弱的東西。",
+   "disputed_note_en": "Is it \"water\" or \"the soft\" that overcomes the hard? (1) The Wang Bi, Heshang Gong and Fu Yi texts have 柔之勝剛, \"the soft overcomes the hard\", which pairs with \"the weak overcomes the strong\" as a general truth. Heshang Gong's example is the mouth: \"The tongue is soft and the teeth are hard, and the teeth are gone before the tongue.\" (2) Copy B has 水之朕剛也, \"that water overcomes the hard\", which carries on from the sentence before. The editors of 1980 take 水 as a slip for 柔. Those of 2014 point out that the Peking University bamboo text also has 水. Yan Zun's text does not have \"the weak overcomes the strong\" but \"water overcomes the strong, the soft overcomes the hard\", so it too has 水, and 水 is probably no slip. Copy A is lost here. This book follows copy B: first water, then everything that is weak.",
+   "commentary": "為什麼人人知道，卻沒有人做得到？河上公說因為人「恥謙卑，好強梁」，覺得謙卑丟臉，喜歡逞強。《淮南子．道應》用越王勾踐來說明：他戰敗以後向吳王「請身爲臣，妻爲妾」，最後反而擒住了對方，稱霸中原；書中接著就引這幾句。",
+   "commentary_en": "Why does everyone know it, and no one live by it? Heshang Gong: because people \"are ashamed of being humble and are fond of throwing their strength about\". The Huainanzi, \"Responses of the Way\", tells of King Goujian of Yue: defeated, he \"asked to become a servant himself, with his wife as a bondmaid\" to Wu, and in the end it was he who captured his enemy and led the states. The book then quotes these lines.",
+   "textual_note": "莫（「而」後面）。維基文庫和1980年整理本留作缺文；2014年整理本據圖版上的殘筆讀出「莫」。今從2014年整理本。",
+   "textual_note_en": "Reading: 莫 (after 而). Wikisource and the 1980 edition treat it as lost; the 2014 edition reads 莫 from the strokes left on the plate. We follow the 2014 edition."
+  },
+  {
+   "id": "laozi78-003",
+   "paragraph": 2,
+   "text": "是故𦔻人之言云，曰：受國之訽，是胃社稷之主；受國之不祥，是胃天下之王。",
+   "chars": [
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "𦔻",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng",
+     "lo": [
+      [
+       "異體字",
+       "聖"
+      ]
+     ]
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén",
+     "br": "half"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "言",
+     "zhuyin": "ㄧㄢˊ",
+     "pinyin": "yán"
+    },
+    {
+     "c": "云",
+     "zhuyin": "ㄩㄣˊ",
+     "pinyin": "yún"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "曰",
+     "zhuyin": "ㄩㄝ",
+     "pinyin": "yuē"
+    },
+    {
+     "c": "：",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "受",
+     "zhuyin": "ㄕㄡˋ",
+     "pinyin": "shòu"
+    },
+    {
+     "c": "國",
+     "zhuyin": "ㄍㄨㄛˊ",
+     "pinyin": "guó"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "訽",
+     "zhuyin": "ㄍㄡˋ",
+     "pinyin": "gòu",
+     "lo": [
+      [
+       "異體字",
+       "詬"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "br": "half",
+     "lo": [
+      [
+       "通假",
+       "謂"
+      ]
+     ]
+    },
+    {
+     "c": "社",
+     "zhuyin": "ㄕㄜˋ",
+     "pinyin": "shè"
+    },
+    {
+     "c": "稷",
+     "zhuyin": "ㄐㄧˋ",
+     "pinyin": "jì"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "主",
+     "zhuyin": "ㄓㄨˇ",
+     "pinyin": "zhǔ"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "受",
+     "zhuyin": "ㄕㄡˋ",
+     "pinyin": "shòu"
+    },
+    {
+     "c": "國",
+     "zhuyin": "ㄍㄨㄛˊ",
+     "pinyin": "guó"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "祥",
+     "zhuyin": "ㄒㄧㄤˊ",
+     "pinyin": "xiáng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "br": "half",
+     "lo": [
+      [
+       "通假",
+       "謂"
+      ]
+     ]
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "王",
+     "zhuyin": "ㄨㄤˊ",
+     "pinyin": "wáng"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "所以聖人的話這樣說：承受一國的恥辱，這叫做社稷的主人；承受一國的災禍，這叫做天下的王。",
+   "english": "And so the sage's words run like this: to take the state's disgrace upon oneself, this is what is meant by lord of the altars of soil and grain; to take the state's ill fortune upon oneself, this is what is meant by king of all under heaven.",
+   "notes": [
+    {
+     "term": "𦔻人",
+     "zhuyin": "ㄕㄥˋ ㄖㄣˊ",
+     "pinyin": "shèng rén",
+     "gloss": "異體字：𦔻 → 聖。懂得道的最高統治者。「聖」只寫「耳」和「口」，上一章也這樣寫；教育部辭典沒有這個字形。甲本和王弼、河上公、嚴遵、傅奕本都作「聖人」。",
+     "gloss_en": "Variant form: 𦔻 → 聖. The sage, one who rules by the Way. Usage: 聖 written with only 耳 \"ear\" and 口 \"mouth\", as in the chapter before. Copy A and all the received texts have 聖人."
+    },
+    {
+     "term": "言云，曰",
+     "zhuyin": "ㄧㄢˊ ㄩㄣˊ ㄩㄝ",
+     "pinyin": "yán yún yuē",
+     "gloss": "「言」是名詞，話；「云」和「曰」都是「說」，合起來就是「聖人的話是這樣說的：」。這裡的「云」照本字讀ㄩㄣˊ，跟上一章借作「損」的「云」不同。甲本也是「聖人之言云，曰」；王弼、河上公本只作「聖人云」。後面四行都是聖人的話。",
+     "gloss_en": "The words say: … Usage: 言 is the noun \"words\"; 云 and 曰 both mean \"to say\". 云 is read as written, ㄩㄣˊ, unlike the 云 that stands for 損 in the chapter before. Copy A has both verbs too; the Wang Bi and Heshang Gong texts have only 聖人云. The four lines that follow are the sage's words."
+    },
+    {
+     "term": "訽",
+     "zhuyin": "ㄍㄡˋ",
+     "pinyin": "gòu",
+     "gloss": "異體字：訽 → 詬。恥辱。《說文》：「詬：謑詬，恥也。从言后聲。」「訽」把聲旁「后」換成「句」；甲本也這樣寫。王弼、河上公、嚴遵、傅奕本作「垢」，本來是污垢，也可以指恥辱；兩種講法見爭議說明。",
+     "gloss_en": "Variant form: 訽 → 詬. Disgrace, insult. Usage: the phonetic part 后 is replaced by 句; copy A has the same form. The received texts have 垢 \"dirt\", which can also mean \"disgrace\"; see the dispute note."
+    },
+    {
+     "term": "國",
+     "zhuyin": "ㄍㄨㄛˊ",
+     "pinyin": "guó",
+     "gloss": "諸侯的國。甲本作「邦」。一般認為乙本改「邦」為「國」，是避漢高祖劉邦的名字。",
+     "gloss_en": "A state ruled by a lord. Usage: copy A has 邦. The usual explanation for 國 is that the name of the Han founder Liu Bang (劉邦) was avoided."
+    },
+    {
+     "term": "是胃",
+     "zhuyin": "ㄕˋ ㄨㄟˋ",
+     "pinyin": "shì wèi",
+     "gloss": "通假：胃 → 謂。這叫做；兩個都是。「是」是「這」。「胃」平常是腸胃，和說話無關；《說文》「謂」是「从言胃聲」，聲旁就是「胃」。甲本也寫「胃」；王弼、河上公、嚴遵本前一處作「是謂」，後一處作「是為」。",
+     "gloss_en": "Loan character: 胃 → 謂. This is called; both times. Usage: 是 is \"this\", and 胃 \"stomach\" is the phonetic part of 謂. Copy A also has 胃. The Wang Bi, Heshang Gong and Yan Zun texts have 是謂 the first time and 是為 \"this is\" the second."
+    },
+    {
+     "term": "社稷",
+     "zhuyin": "ㄕㄜˋ ㄐㄧˋ",
+     "pinyin": "shè jì",
+     "gloss": "「社」是土神，「稷」是穀神。國君祭祀這兩位神，所以「社稷」用來代表國家。",
+     "gloss_en": "The gods of soil and of grain. Usage: the ruler of a state sacrificed to them, so 社稷 stands for the state."
+    },
+    {
+     "term": "不祥",
+     "zhuyin": "ㄅㄨˋ ㄒㄧㄤˊ",
+     "pinyin": "bù xiáng",
+     "gloss": "不吉利的事、災禍。「祥」在這裡是好的徵兆。河上公說是「代民受不祥之殃」，代替人民承受災禍。",
+     "gloss_en": "What is ill-omened, misfortune. Usage: 祥 here is a good omen. Heshang Gong: taking calamity on oneself in place of the people."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「受國之訽」是承受什麼？一、帛書兩本寫「訽」，就是「詬」，恥辱。嚴遵本雖然作「垢」，也往這個方向講：「食民所吐，服民所醜，受民所惡」，吃人民吐掉的，穿人民嫌醜的，接受人民厭惡的，「安於醜辱」。二、河上公把「垢」照字面講成污濁：「人君能受國之垢濁者，若江海不逆小流」，像江海不拒絕小水流一樣，什麼髒的都收下，所以能長久保有國家。這樣，重點是包容，不是受辱。兩個字古書裡也互相代替：《莊子．天下》引老聃「受天下之詬」，維基文庫註明另有本子作「垢」。本書照帛書的字，譯作恥辱。",
+   "disputed_note_en": "What is it that the ruler takes on? (1) Both silk copies write 訽, that is 詬, \"disgrace\". Yan Zun's text has 垢, but he explains it in the same direction: \"to eat what the people spit out, wear what the people find ugly, accept what the people loathe\", being \"at rest in ugliness and disgrace\". (2) Heshang Gong takes 垢 literally as dirt: \"The ruler who can take in the state's dirt and mud is like river and sea, which turn no small stream away\", and so he keeps his state for long. Here the point is to be wide enough for everything, not to bear shame. Old books also have one character for the other: the Zhuangzi, \"All Under Heaven\", quotes Lao Dan as saying \"take on the disgrace (詬) of all under heaven\", and Wikisource notes another edition with 垢. This book follows the character on the silk and translates \"disgrace\".",
+   "commentary": "《淮南子．道應》各用一個故事來講這兩句。晉國攻打楚國，楚莊王說「是孤之過也」，大臣也搶著說是自己的罪；晉軍聽到君臣爭著認錯，連夜退兵。宋景公時出現凶兆，子韋說災禍可以轉移給宰相、人民或收成，景公都不肯，說「寧獨死耳」，寧可自己一個人死。",
+   "commentary_en": "The Huainanzi, \"Responses of the Way\", has a story for each half. When Jin attacked Chu, King Zhuang of Chu said \"this is my fault\", and his ministers hurried to say that the guilt was theirs; hearing ruler and ministers compete for the blame, the army of Jin went home that same night. When an evil sign appeared in the time of Duke Jing of Song, Ziwei told him that the calamity could be passed on to his chief minister, to the people or to the harvest. The duke refused each time: \"I would rather die alone.\"",
+   "textual_note": "訽。維基文庫作「詬」；1980年和2014年兩種整理本都作「訽」，讀作「詬」。今從兩種整理本。",
+   "textual_note_en": "Reading: 訽. Wikisource has 詬; the 1980 and 2014 editions both have 訽, read as 詬. We follow the two editions."
+  },
+  {
+   "id": "laozi78-004",
+   "paragraph": 2,
+   "text": "正言若反。",
+   "chars": [
+    {
+     "c": "正",
+     "zhuyin": "ㄓㄥˋ",
+     "pinyin": "zhèng"
+    },
+    {
+     "c": "言",
+     "zhuyin": "ㄧㄢˊ",
+     "pinyin": "yán"
+    },
+    {
+     "c": "若",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "反",
+     "zhuyin": "ㄈㄢˇ",
+     "pinyin": "fǎn"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "正直的話，聽起來好像說反了。",
+   "english": "Upright words sound as if they went the opposite way.",
+   "notes": [
+    {
+     "term": "正言",
+     "zhuyin": "ㄓㄥˋ ㄧㄢˊ",
+     "pinyin": "zhèng yán",
+     "gloss": "正直、正確的話。河上公說是「正直之言」。",
+     "gloss_en": "Upright words, words that are right."
+    },
+    {
+     "term": "若",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò",
+     "gloss": "好像。說的是「好像」相反，其實沒有相反。跟第四十五章「大直如屈」是同一種說法，「若」等於「如」。",
+     "gloss_en": "To seem. Usage: they only seem opposite. The pattern is that of sayings such as \"what is most straight looks crooked\" in chapter 45."
+    },
+    {
+     "term": "反",
+     "zhuyin": "ㄈㄢˇ",
+     "pinyin": "fǎn",
+     "gloss": "相反，跟一般人想的相反。《說文》：「反：覆也。」",
+     "gloss_en": "Opposite, turned the other way: contrary to what people expect."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "這一句回頭說上面的話：承受恥辱的人反而是主人，承受災禍的人反而是王。河上公說這是「正直之言，世人不知，以為反言」。宋代蘇轍說得更清楚：「正言合道而反俗，俗以受垢為辱，受不祥為殃故也」，話合乎道，只是跟世俗的想法相反，因為世俗把這些看成羞辱和災殃。",
+   "commentary_en": "The line looks back at what has just been said: the one who takes on disgrace is the lord, the one who takes on misfortune is the king. Heshang Gong: \"These are upright and straight words; the people of the world do not understand and take them for words that say the opposite.\" Su Che (Song) puts it more clearly: \"Upright words agree with the Way and go against common opinion, because common opinion counts taking on dirt as shame and taking on ill fortune as calamity.\""
+  }
+ ],
+ "paragraph_count": 2
+}

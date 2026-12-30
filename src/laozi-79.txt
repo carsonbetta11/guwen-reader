@@ -1,0 +1,62 @@
+# 老子・德道經 第七十九章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 禾大〔怨，~必有餘怨，/焉可以〕為善？
+Z: ㄏㄜˊ ㄉㄚˋ ㄩㄢˋ ㄅㄧˋ ㄧㄡˇ ㄩˊ ㄩㄢˋ ㄧㄢ ㄎㄜˇ ㄧˇ ㄨㄟˊ ㄕㄢˋ
+B: 調解了大的仇怨，一定還有剩下的怨恨，這怎麼能算是好呢？
+E: Patch up a great grudge, and there is sure to be some grudge left over. How could that count as good?
+N: 禾|ㄏㄜˊ|通假：禾 → 和。調解、使雙方和好；這裡是動詞。「禾」是穀類植物，跟調和無關；《說文》「和」是「从口禾聲」，聲旁就是「禾」，兩字同音。甲本和王弼、河上公、嚴遵、傅奕本都作「和」。|Loan character: 禾 → 和. To make peace, reconcile; a verb here. Usage: 禾 "grain" is the phonetic part of 和, which copy A and all the received texts have.
+N: 怨，必有餘怨，焉可以|ㄩㄢˋ ㄅㄧˋ ㄧㄡˇ ㄩˊ ㄩㄢˋ ㄧㄢ ㄎㄜˇ ㄧˇ|補字：據甲本。八個字，王弼、河上公、嚴遵、傅奕本也一樣，只有「焉」作「安」。|Supplied from: silk copy A. "Grudge, there is sure to be grudge left over; how can it". Usage: the received texts have the same eight characters, except 安 for 焉.
+N: 怨|ㄩㄢˋ|仇恨、怨恨。「餘怨」是沒有化解、還留在心裡的怨。|Grudge, resentment. Usage: 餘怨 is what remains of it in the heart after the peace is made.
+N: 焉|ㄧㄢ|怎麼、哪裡。放在前面，是反問：其實不可以。其他本子的「安」意思相同。|How. Usage: at the head of the clause it asks a question that expects "it cannot". The 安 of the received texts means the same.
+N: 為善|ㄨㄟˊ ㄕㄢˋ|算是好、當作好。「為」讀ㄨㄟˊ。跟現代「行善」的「為善」不同。|To count as good. Usage: 為 is read ㄨㄟˊ. Not the modern 為善 "to do good deeds".
+C: 怨是怎麼「和」的？王弼說，事先「不明理其契」，沒有把契約管清楚，弄到大怨已經發生，再用德去調解，「其傷不復，故有餘怨也」，傷害已經沒有辦法復原。河上公說的是刑罰：「殺人者死，傷人者刑，以相和報」，這樣做會失去人心。兩個人的方向一樣：等到有了怨再來補救，已經太晚。第六十三章說「報怨以德」，可以跟這裡比較。
+CE: How is the grudge "made up"? Wang Bi: people did not "keep their tally in clear order" beforehand; once the great grudge is there and they use virtue to make peace, "the hurt does not heal, and so there is grudge left over". Heshang Gong speaks of punishments: "Whoever kills dies, whoever wounds is punished, and so one is squared with the other"; ruling like this loses people's hearts. Both point the same way: to mend things after the grudge has formed is too late. Compare chapter 63, where grudges are answered with virtue.
+
+---
+T: 是以𦔻人~執左芥，/而不以~責於人。
+Z: ㄕˋ ㄧˇ ㄕㄥˋ ㄖㄣˊ ㄓˊ ㄗㄨㄛˇ ㄑㄧˋ ㄦˊ ㄅㄨˋ ㄧˇ ㄗㄜˊ ㄩˊ ㄖㄣˊ
+B: 因此聖人握著契約的左半，卻不拿它去向人討債。
+E: And so the sage holds the left half of the tally, and does not use it to press others for what they owe.
+N: 𦔻人|ㄕㄥˋ ㄖㄣˊ|異體字：𦔻 → 聖。懂得道的最高統治者。「聖」只寫「耳」和「口」，前兩章也這樣寫；教育部辭典沒有這個字形。王弼、河上公、嚴遵、傅奕本都作「聖人」；甲本只寫一個「聖」字，後面漏了「人」和「執」。|Variant form: 𦔻 → 聖. The sage, one who rules by the Way. Usage: 聖 written with only 耳 "ear" and 口 "mouth", as in the two chapters before. The received texts have 聖人; copy A has only 聖 and leaves out 人 and 執.
+N: 執|ㄓˊ|拿著、握住。|To hold in the hand.
+N: 芥|ㄑㄧˋ|通假：芥 → 契。契約、借據。讀ㄑㄧˋ，不讀ㄐㄧㄝˋ。古代把約定刻在竹片或木片上，剖成兩半，雙方各拿一半，要兌現時合起來核對；《說文》說「券」是「以刀判契其旁」，用刀剖分、在旁邊刻記號。「芥」平常是芥菜、小草，跟契約無關，是借音，《說文》說它「从艸介聲」；甲本就寫「介」。王弼、河上公、嚴遵、傅奕本都作「契」，《釋文》「苦計反」。教育部辭典「芥」沒有這個音義。|Loan character: 芥 → 契. A tally, a contract; read ㄑㄧˋ, not ㄐㄧㄝˋ. Usage: the terms were cut into a slip of bamboo or wood, which was split so that each side kept half; to settle, the halves were matched. 芥 "mustard plant, blade of grass" is borrowed for its sound. Copy A writes its phonetic part, 介. All the received texts have 契.
+N: 左芥|ㄗㄨㄛˇ ㄑㄧˋ|左邊的一半。教育部說「左契」是契約，也作「左券」，引的就是這一句。甲本作「右介」，是右邊的一半；左右的分別見爭議說明。|The left half. Usage: copy A has "right"; what the two sides stood for is explained in the dispute note.
+N: 以|ㄧˇ|用、拿，後面省去「之」，指左契。甲本也有「以」；王弼、河上公、嚴遵、傅奕本作「而不責於人」，沒有「以」。|To use, with "it" (the tally) left out. Usage: copy A also has 以; the received texts do not.
+N: 責|ㄗㄜˊ|索取、討債。教育部有「要求、索取」一義。這裡不是「責備」；「責」又同「債」，本來就跟欠錢有關。|To demand payment. Usage: not "to blame" here. 責 is also an old way of writing 債 "debt".
+D: 聖人拿的是左半還是右半？一、乙本作「左芥」，王弼、河上公、嚴遵、傅奕本也都作「左契」。王弼說「左契，防怨之所由生也」，拿著它，是防止怨恨發生；河上公說是「合符信也」，用來核對，「不責人以他事也」。二、甲本作「右介」。《禮記．曲禮上》「獻粟者執右契」，鄭玄注「右為尊」；《史記．平原君列傳》說「操右券以責」，拿右半去討。宋代鮑彪注《戰國策》說：「左契，待合而已；右契，可以責取。」1980年的整理者認為甲本的「右」對：聖人有權討，卻不去討。照鮑彪的分法讀「左」，他手上是等人來核對的一半，本來就不主動去討。三、古書也有拿左半去討的：《史記．田敬仲完世家》「公常執左券以責於秦韓」；宋代林希逸也說拿左契的人可以索取：「此契在我，則其物必可索」。照這樣，「左」也是有權討而不討。本書依乙本和王弼，作「左」。
+DE: Does the sage hold the left half or the right? (1) Copy B has 左芥, and the Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts all have 左契, "left tally". Wang Bi: "the left tally is what guards against the source from which grudges arise". Heshang Gong: it is "for matching the tally as a pledge", and the sage "does not demand anything else of people". (2) Copy A has 右介, "right tally". The Book of Rites, "Quli I", says "one who presents grain holds the right tally", and Zheng Xuan notes there that "the right is the honoured side". The Records of the Historian, in the life of Lord Pingyuan, has "hold the right-hand bond and demand payment". Bao Biao (Song), in his notes on the Stratagems of the Warring States, says: "The left tally only waits to be matched; with the right tally one can demand and collect." The editors of 1980 think that copy A's "right" is correct: the sage has a claim and does not press it. If we divide the two as Bao Biao does and read "left", the sage holds the half that waits for the other to come and match it, and so does not go out collecting at all. (3) Old books also have someone claiming with the left half: the Records of the Historian, in the chapter on the Tian house of Qi, has "you will always hold the left-hand bond and demand payment from Qin and Han". Lin Xiyi (Song) too says that the holder of the left tally can claim: "with this tally in my hand, the goods can surely be demanded". On this view "left" also means a claim that is not pressed. This book follows copy B and Wang Bi, and reads "left".
+
+@p2
+T: 故又德司芥，/无德司勶。
+Z: ㄍㄨˋ ㄧㄡˇ ㄉㄜˊ ㄙ ㄑㄧˋ ㄨˊ ㄉㄜˊ ㄙ ㄔㄜˋ
+B: 所以有德的人只掌管契約，沒有德的人專管追查別人的過失。
+E: So those who have virtue take charge of the tally; those without virtue take charge of tracking down faults.
+N: 故|ㄍㄨˋ|所以。甲本、傅奕本也有；王弼、河上公、嚴遵本沒有。|So. Usage: copy A and Fu Yi's text have it too; the Wang Bi, Heshang Gong and Yan Zun texts do not.
+N: 又|ㄧㄡˇ|通假：又 → 有。有。讀ㄧㄡˇ，不讀ㄧㄡˋ。「又」是「有」的聲旁；甲本和王弼、河上公、嚴遵、傅奕本都作「有」。|Loan character: 又 → 有. To have; read ㄧㄡˇ, not ㄧㄡˋ. Usage: 又 "again" is the phonetic part of 有, which copy A and all the received texts have.
+N: 司|ㄙ|掌管、負責。兩個「司」句式相同，用來對比。|To be in charge of. Usage: the same pattern twice, to set the two kinds of ruler against each other.
+N: 芥|ㄑㄧˋ|通假：芥 → 契。契約，說明見上一句。甲本這裡寫「介」。|Loan character: 芥 → 契. A tally. Usage: see the sentence above. Copy A has 介.
+N: 无|ㄨˊ|異體字：无 → 無。沒有。|Variant form: 无 → 無. To not have.
+N: 勶|ㄔㄜˋ|通假：勶 → 徹。這裡照王弼講成「司人之過也」，監察別人的過失。讀ㄔㄜˋ。《說文》：「勶：發也。从力从徹，徹亦聲。」它和「徹」（通也）分成兩個字；甲本也寫「勶」，王弼、河上公、嚴遵、傅奕本都作「徹」。教育部辭典沒有收「勶」。「徹」究竟指什麼，歷來有爭論，見爭議說明。|Loan character: 勶 → 徹. Here, with Wang Bi, keeping watch over people's faults; read ㄔㄜˋ. Usage: the Shuowen lists 勶 "to send out" as a word of its own, with 徹 as its phonetic. Copy A has 勶 too, and all the received texts have 徹. What 徹 refers to is disputed; see the dispute note.
+D: 「徹」是什麼？一、監察過失：王弼說「徹，司人之過也」；河上公說沒有德的君主「背其契信，司人所失」；嚴遵說「專司民失，督以嚴刑」。早期三家相同：有德的人只看契約合不合，沒有德的人專門找人民的錯。二、稅法：周代的田稅叫「徹」，《孟子．滕文公上》說「周人百畝而徹」，教育部解作十分取一。明代焦竑《老子翼》注「徹，徹法也」，指的就是這種稅。照這樣，有德的人拿著契約不去討，沒有德的人像收稅一樣，一定要收到。三、通：宋代蘇轍說「徹，通也」，沒有德的人想把別人一個一個弄通，白費力氣。四、明白：宋代林希逸說「徹，明也」，一定要跟人算清楚。本書依王弼等早期三家。稅法一說和「契」、「責」都是收取的事，意思也很順，不過本書查到的，明代才有人這樣講。
+DE: What is 徹? (1) Keeping watch for faults. Wang Bi: "徹 is keeping watch over people's faults." Heshang Gong: the ruler without virtue "turns his back on the pledge of the tally and watches for where people fail". Yan Zun: such a one "attends only to the people's failings and drives them with harsh punishments". The three early commentators agree: those with virtue look only at whether the tally matches, those without it look for what the people do wrong. (2) A tax. The land tax of the Zhou was called 徹; the Mencius says "the people of Zhou had a hundred mu each and paid the che", which the Ministry of Education dictionary explains as one part in ten. Jiao Hong (Ming) notes in his Laozi yi: "徹 is the che system." On this reading those with virtue hold the tally and do not press for payment; those without it are like tax collectors, who will have what is due. (3) "To get through". Su Che (Song): "徹 is 通", those without virtue want to get through to people one by one, and labour in vain. (4) "Clear". Lin Xiyi (Song): "徹 is clear", they insist on settling every account with others. This book follows Wang Bi and the other early commentators. The tax fits well with the tally and the demand for payment, but the earliest holder of that view we have found is Ming.
+K: 勶。維基文庫作「徹」；1980年和2014年兩種整理本都作「勶」，讀作「徹」。今從兩種整理本。
+KE: Reading: 勶. Wikisource has 徹; the 1980 and 2014 editions both have 勶, read as 徹. We follow the two editions.
+
+---
+T: 〔夫天道~无親，/恆與善〕人。
+Z: ㄈㄨˊ ㄊㄧㄢ ㄉㄠˋ ㄨˊ ㄑㄧㄣ ㄏㄥˊ ㄩˇ ㄕㄢˋ ㄖㄣˊ
+B: 天道沒有偏愛的人，永遠和善人在一起。
+E: Now the way of heaven holds no one closer than another, and at all times it goes along with good people.
+N: 夫天道无親，恆與善|ㄈㄨˊ ㄊㄧㄢ ㄉㄠˋ ㄨˊ ㄑㄧㄣ ㄏㄥˊ ㄩˇ ㄕㄢˋ|補字：據甲本。乙本的空隙比這八個字少一個字的位置，1980年和2014年的整理者都不補「夫」，乙本原來可能沒有這個字；本書仍照規則補。王弼、河上公、嚴遵、傅奕本作「天道無親，常與善人」，也沒有「夫」。|Supplied from: silk copy A. "Now the way of heaven has none it is closest to, and is always with good". Usage: the gap has room for one character fewer. The editors of 1980 and 2014 both leave out 夫, and copy B may have lacked it; by our rule we still supply it. The received texts do not have 夫 either.
+N: 夫|ㄈㄨˊ|放在句首，引起一段總結的話，讀ㄈㄨˊ，不讀ㄈㄨ。|Now: an opening particle that brings in the closing thought. Usage: read ㄈㄨˊ.
+N: 无|ㄨˊ|異體字：无 → 無。沒有。|Variant form: 无 → 無. To not have.
+N: 親|ㄑㄧㄣ|特別親近、偏愛的對象。河上公：「天道無有親疏。」|Someone held close, a favourite. Usage: Heshang Gong takes it as "no near and no distant".
+N: 恆|ㄏㄥˊ|永遠、一直。王弼、河上公、嚴遵、傅奕本作「常」，意思相同。一般認為後來的本子把「恆」改成「常」，是避漢文帝劉恆的名字。|Always. Usage: the received texts have 常, with the same meaning. The usual explanation is that 恆 was replaced because it was the name of Emperor Wen of Han, Liu Heng (劉恆).
+N: 與|ㄩˇ|站在一起、幫助。讀ㄩˇ。教育部引這一句，解作「支助、贊助」。「與」也有「給」的意思，這裡後面只有「善人」，沒有說給什麼，所以不照「給」講。|To be with, side with; read ㄩˇ. Usage: 與 can also be "to give", but nothing given is named here.
+C: 沒有偏愛，為什麼又總是和善人在一起？嚴遵說這像回聲和影子：「造惡與之否，行善與之通」，人做什麼，天就怎樣回應。河上公認為善人就是上文「司契者」。這句話很早就很流行：《說苑．敬慎》說周朝太廟的金人背上刻著它；《淮南子．詮言》說成「天道無親，唯德是與」。司馬遷在《史記．伯夷列傳》卻提出懷疑：伯夷、叔齊行善而餓死，盜蹠每天殺人卻長壽，「儻所謂天道，是邪非邪？」
+CE: If heaven is partial to no one, why is it always with good people? Yan Zun compares it to echo and shadow: "Do evil, and it meets you with blockage; do good, and it meets you with an open way." Heshang Gong takes the good to be "the one who takes charge of the tally" above. The saying was widely known early on. The Shuoyuan tells that it was inscribed on the back of a metal statue in the ancestral temple of Zhou, and the Huainanzi, "Explaining Words", has it as "the way of heaven has none it is closest to; it is with virtue alone". But Sima Qian, in the life of Bo Yi in the Records of the Historian, voices a doubt: Bo Yi and Shu Qi did good and starved, Robber Zhi killed every day and lived long. "This so-called way of heaven: is it right, or is it wrong?"
+K: 人。維基文庫和1980年整理本留作缺文；2014年整理本據湖南博物館2002年照片上新拼合的一塊殘片讀出「人」。今從2014年整理本。
+KE: Reading: 人. Wikisource and the 1980 edition treat it as lost; the 2014 edition reads 人 from a scrap newly joined on a photograph the Hunan Museum took in 2002. We follow the 2014 edition.

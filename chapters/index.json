@@ -329,6 +329,55 @@
      "title": "民之不畏畏",
      "title_en": "No Fear of the Fearsome",
      "file": "chapters/laozi-72.json"
+    },
+    {
+     "id": "laozi73",
+     "order": 73,
+     "title": "男於敢則殺",
+     "title_en": "The Courage Not to Dare",
+     "file": "chapters/laozi-73.json"
+    },
+    {
+     "id": "laozi74",
+     "order": 74,
+     "title": "若民恆且不畏死",
+     "title_en": "In a Great Craftsman's Place",
+     "file": "chapters/laozi-74.json"
+    },
+    {
+     "id": "laozi75",
+     "order": 75,
+     "title": "人之飢也",
+     "title_en": "Why People Go Hungry",
+     "file": "chapters/laozi-75.json"
+    },
+    {
+     "id": "laozi76",
+     "order": 76,
+     "title": "人之生也柔弱",
+     "title_en": "On the Side of Life",
+     "file": "chapters/laozi-76.json"
+    },
+    {
+     "id": "laozi77",
+     "order": 77,
+     "title": "天之道，酉張弓也",
+     "title_en": "Stringing the Bow",
+     "file": "chapters/laozi-77.json"
+    },
+    {
+     "id": "laozi78",
+     "order": 78,
+     "title": "天下莫柔弱於水",
+     "title_en": "What Water Can Do",
+     "file": "chapters/laozi-78.json"
+    },
+    {
+     "id": "laozi79",
+     "order": 79,
+     "title": "禾大怨",
+     "title_en": "Half of a Tally",
+     "file": "chapters/laozi-79.json"
     }
    ]
   }

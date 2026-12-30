@@ -1,0 +1,67 @@
+# 老子・德道經 第七十七章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 天之道，/酉張弓也。/高者印之，/下者舉之；/有余者云之，/不足者〔補之〕。
+Z: ㄊㄧㄢ ㄓ ㄉㄠˋ ㄧㄡˊ ㄓㄤ ㄍㄨㄥ ㄧㄝˇ ㄍㄠ ㄓㄜˇ ㄧˋ ㄓ ㄒㄧㄚˋ ㄓㄜˇ ㄐㄩˇ ㄓ ㄧㄡˇ ㄩˊ ㄓㄜˇ ㄙㄨㄣˇ ㄓ ㄅㄨˋ ㄗㄨˊ ㄓㄜˇ ㄅㄨˇ ㄓ
+B: 天的道，就像給弓裝弦：高的把它壓低，低的把它抬高；有多餘的把它減少，不夠的把它補足。
+E: The way of heaven is like stringing a bow: what is high gets pressed down, what is low gets lifted up; what has some to spare is lessened, what falls short is made good.
+N: 酉|ㄧㄡˊ|通假：酉 → 猶。像、如同。讀ㄧㄡˊ，不讀ㄧㄡˇ。「酉」平常是地支的第十位，跟「像」無關；《說文》「猶」是「从犬酋聲」，「酋」又「从酉」，所以可以借「酉」的音。王弼、河上公、嚴遵、傅奕本都作「其猶張弓」；甲本這裡殘缺。教育部辭典「酉」沒有這個音義。|Loan character: 酉 → 猶. To be like; read ㄧㄡˊ, not ㄧㄡˇ. Usage: 酉, one of the twelve calendar signs, is borrowed for its sound: it is part of 酋, the phonetic of 猶. All the received texts have 猶; copy A is lost here.
+N: 張弓|ㄓㄤ ㄍㄨㄥ|給弓裝上弦。《說文》：「張：施弓弦也。」古代的弓不用的時候把弦取下來，要用時再裝上、調整。「張」也可以是拉開弓弦，見爭議說明。|To string a bow. Usage: the Shuowen explains 張 as "to put the string on a bow"; a bow was kept unstrung and strung for use. 張 can also be "to draw"; see the dispute note.
+N: 印|ㄧˋ|通假：印 → 抑。往下壓。讀ㄧˋ，不讀ㄧㄣˋ。《說文》說「印」是「執政所持信也」，就是官印；緊接在後面又收一個把「印」反過來寫的字，解作「按也」，就是往下按，意思和「抑」相同。甲本也寫「印」；王弼、河上公、傅奕本作「抑」，《釋文》「於力反」；嚴遵本作「案」，也是按。教育部辭典「印」沒有這個音義。|Loan character: 印 → 抑. To press down; read ㄧˋ, not ㄧㄣˋ. Usage: 印 is an official's seal. Right after it the Shuowen lists a character written as 印 reversed, with the meaning "to press". Copy A also has 印; the Wang Bi, Heshang Gong and Fu Yi texts have 抑, Yan Zun's 案 "to press".
+N: 者|ㄓㄜˇ|「……的那個」。四行句式相同：「高者」是高的，後面的「之」再指回它，「把它壓低」。|That which is …. Usage: all four lines have one pattern: 者 names the thing, and 之 "it" after the verb points back to it.
+N: 余|ㄩˊ|通假：余 → 餘。多出來的。「余」平常是「我」，跟多餘無關；《說文》「餘」是「从食余聲」，聲旁就是「余」。教育部也列出「余」同「餘」，引《周禮》「凡其余」。甲本和王弼、河上公、嚴遵、傅奕本都作「餘」。|Loan character: 余 → 餘. Left over, more than is needed. Usage: 余 "I" is the phonetic part of 餘, which copy A and all the received texts have.
+N: 云|ㄙㄨㄣˇ|通假：云 → 損。減少。讀ㄙㄨㄣˇ，不讀ㄩㄣˊ。「云」平常是「說」，是借音；「損」的右邊「員」也讀ㄩㄣˊ，和「云」同音。第四十二、四十八章也這樣寫。甲本和王弼、河上公、嚴遵、傅奕本都作「損」。教育部辭典「云」沒有這個音義。|Loan character: 云 → 損. To lessen; read ㄙㄨㄣˇ, not ㄩㄣˊ. Usage: 云 "to say" is borrowed for its sound, as in chapters 42 and 48. Copy A and all the received texts have 損.
+N: 補之|ㄅㄨˇ ㄓ|補字：據甲本。把它補足。王弼、河上公、嚴遵、傅奕本也都作「補之」。|Supplied from: silk copy A. To make it good. Usage: all the received texts have the same words.
+D: 天的道哪裡像張弓？注家說的不一樣。一、河上公說「張弓和調之，如是乃可用耳」，裝弦時要調整到高低適中，弓才能用。二、嚴遵說的是造弓的人：「弦高急者，寬而緩之；弦弛下者，攝而上之；其有餘者，削而損之；其不足者，補而益之」，四行全部在講弓。三、明代焦竑說「抑之舉之二句言張弓，有餘不足二句言天道」：弓裝上弦，中間原來高的部分壓下去，兩頭原來低的部分抬起來；後兩行就不講弓了。四、宋代林希逸說「猶弓之張者，不久則必弛也」，比的是繃緊了一定會鬆開。五、「張」也可以是「拉開弓弦」（教育部），那就是比拉弓；上面幾家都沒有明說是拉弓瞄準。帛書說「酉張弓也」，後面四行句式一樣，沒有說從哪裡起不再講弓。本書把「張」照《說文》譯成裝弦，四行都讀作弓和天道共有的道理，和河上公、嚴遵相近。
+DE: In what way is heaven like a bow? The commentators differ. (1) Heshang Gong: "in stringing a bow one brings it into tune, and only so can it be used". High and low are adjusted until they are right. (2) Yan Zun speaks of the bow maker: "where the string is high and tense he loosens and eases it; where it is slack and low he takes it in and raises it; where there is too much he pares it away; where there is not enough he fills it out". All four lines are about the bow. (3) Jiao Hong (Ming): "the two lines on pressing and lifting are about stringing the bow, the two on too much and not enough are about the way of heaven". When a bow is strung, its middle, which stood high, goes down, and its two ends, which hung low, come up; the last two lines leave the bow behind. (4) Lin Xiyi (Song): it is "as a bow that is strung must before long be let slack"; what is stretched tight always loosens. (5) 張 can also be "to pull the bowstring back" (Ministry of Education dictionary), and the picture is then of someone drawing a bow; none of the commentators above says in so many words that it is about drawing and taking aim. The silk says only "is like stringing a bow" and then has four lines of one pattern, with no sign of where the bow would end. This book takes 張 in the Shuowen's sense, to string, and reads all four lines as what bow and heaven have in common, which is close to Heshang Gong and Yan Zun.
+
+---
+T: 〔故天之道〕，/云有余~而益不足；/人之道，/云不足~而奉又余。
+Z: ㄍㄨˋ ㄊㄧㄢ ㄓ ㄉㄠˋ ㄙㄨㄣˇ ㄧㄡˇ ㄩˊ ㄦˊ ㄧˋ ㄅㄨˋ ㄗㄨˊ ㄖㄣˊ ㄓ ㄉㄠˋ ㄙㄨㄣˇ ㄅㄨˋ ㄗㄨˊ ㄦˊ ㄈㄥˋ ㄧㄡˇ ㄩˊ
+B: 所以天的道，減少有餘的，增加不足的；人的道，減少不足的，去供奉有餘的。
+E: So the way of heaven lessens what has some to spare and adds to what falls short; the way of people lessens what falls short and offers it up to what has some to spare.
+N: 故天之道|ㄍㄨˋ ㄊㄧㄢ ㄓ ㄉㄠˋ|補字：據甲本。「故」是所以。王弼、河上公、嚴遵、傅奕本沒有「故」，只作「天之道」。|Supplied from: silk copy A. So the way of heaven. Usage: the received texts have the same words without 故 "so".
+N: 云|ㄙㄨㄣˇ|通假：云 → 損。減少；兩個「云」都是。說明見上一句。|Loan character: 云 → 損. To lessen; both in this sentence. Usage: see the sentence above.
+N: 余|ㄩˊ|通假：余 → 餘。多出來的；兩個都是。「有余」在這裡當名詞，指有餘的東西或人。|Loan character: 余 → 餘. Left over; both in this sentence. Usage: 有余 serves as a noun, those who have more than enough.
+N: 益|ㄧˋ|增加，跟「損」相反。王弼、河上公、嚴遵、傅奕本作「補」，補足。第四十二、四十八章也用「損」和「益」相對。|To add to; the opposite of 損. Usage: the received texts have 補 "to make good". Chapters 42 and 48 set 損 and 益 against each other in the same way.
+N: 人之道|ㄖㄣˊ ㄓ ㄉㄠˋ|人的做法，指世俗的人實際怎麼做；這裡是批評。第八十一章也有「人之道」，說的卻是人應有的做法。|The way of people, how they do in fact behave. Usage: here it is a criticism; in chapter 81 the same words stand for how people ought to act.
+N: 奉|ㄈㄥˋ|進獻、送上去給人。用這個字，表示是下面的往上送。|To offer up, present. Usage: the word is used of giving to someone above.
+N: 又|ㄧㄡˇ|通假：又 → 有。有。讀ㄧㄡˇ，不讀ㄧㄡˋ。《說文》說「有」是「从月又聲」，「又」是聲旁。同一句前面就寫「有余」，可見是同一個詞。王弼、河上公、嚴遵、傅奕本都作「有」。|Loan character: 又 → 有. To have; read ㄧㄡˇ, not ㄧㄡˋ. Usage: 又 "again" is the phonetic part of 有. The same sentence writes 有余 just before. All the received texts have 有.
+C: 甲本和王弼、河上公、嚴遵、傅奕本在「人之道」後面都有「不然」一句（甲本前面殘缺，其他本子作「則不然」），意思是「就不是這樣」；乙本沒有，直接把兩種道並排，讓讀的人自己看出相反。河上公解釋「人之道」：「世俗之人損貧以奉富，奪弱以益強也。」王弼說原因在人的度量：「各有其身，不得相均」，每個人心裡都有一個自己，所以不能平均。
+CE: After 人之道 the received texts add 則不然, "is not so", and copy A, broken here, still has 不然. Copy B does not have it; it simply sets the two ways side by side and lets the reader see that they are opposite. Heshang Gong explains the way of people: "The people of the world take from the poor to offer to the rich, and rob the weak to add to the strong." Wang Bi finds the reason in how narrow people are: "each has a self of his own, and so there can be no evening out between them".
+
+@p2
+T: 夫孰能又余/而〔有以取〕~奉於天者？/唯又道者乎？
+Z: ㄈㄨˊ ㄕㄨˊ ㄋㄥˊ ㄧㄡˇ ㄩˊ ㄦˊ ㄧㄡˇ ㄧˇ ㄑㄩˇ ㄈㄥˋ ㄩˊ ㄊㄧㄢ ㄓㄜˇ ㄨㄟˊ ㄧㄡˇ ㄉㄠˋ ㄓㄜˇ ㄏㄨ
+B: 那麼，誰能夠自己有餘，又能從裡面取出來，奉獻給天呢？只有有道的人吧？
+E: Who, then, can have some to spare, and have the means to take from it and offer it up to heaven? Is it not only the one who has the Way?
+N: 夫孰|ㄈㄨˊ ㄕㄨˊ|「夫」放在句首，引起下文，讀ㄈㄨˊ。「孰」是誰。王弼、河上公、嚴遵、傅奕本和甲本都沒有「夫」。|Who, then. Usage: 夫, read ㄈㄨˊ, opens the question; 孰 is "who". Neither copy A nor the received texts have 夫.
+N: 又|ㄧㄡˇ|通假：又 → 有。有；兩個「又」都是，「又余」是有餘，「又道」是有道。讀ㄧㄡˇ，不讀ㄧㄡˋ。|Loan character: 又 → 有. To have; both in this sentence, in "have some to spare" and "have the Way". Read ㄧㄡˇ, not ㄧㄡˋ.
+N: 余|ㄩˊ|通假：余 → 餘。多出來的。說明見第一句。|Loan character: 余 → 餘. Left over, more than is needed. Usage: see the first sentence.
+N: 有以取|ㄧㄡˇ ㄧˇ ㄑㄩˇ|補字：據甲本。「有以」是有可以用來……的，「有以取」是有東西可以取出來。乙本的空隙只容得下兩個字左右，原來可能少一個字；本書仍照規則補甲本的三個字。王弼、河上公、嚴遵、傅奕本都沒有這三個字。|Supplied from: silk copy A. To have something from which, or by which, to take. Usage: 有以 before a verb is "to have the means to". The gap in copy B has room for only about two characters, so it may have had one fewer; by our rule we still supply copy A's three. None of the received texts has these words.
+N: 奉於天|ㄈㄥˋ ㄩˊ ㄊㄧㄢ|奉獻給天。「於」表示對象，「給、向」。甲本也作「奉於天」；王弼、河上公本作「奉天下」，見爭議說明。|To offer up to heaven. Usage: 於 marks the one who receives. Copy A has the same words; the Wang Bi and Heshang Gong texts have 奉天下 "offer to all under heaven". See the dispute note.
+N: 者|ㄓㄜˇ|「……的人」。前一個「者」把整個問題收成「能這樣做的人」，後一個「又道者」是有道的人。|The one who. Usage: the first 者 gathers up the whole question, "one who can do all this"; the second makes 又道者, "one who has the Way".
+N: 唯……乎|ㄨㄟˊ ㄏㄨ|只有……吧。「唯」是只有，讀ㄨㄟˊ；「乎」帶推測、反問的語氣。傅奕本也有「乎」；王弼、河上公、嚴遵本沒有，直接回答「唯有道者」。|Surely only …? Usage: 唯 is "only"; 乎 turns the answer into a question that expects "yes". Fu Yi's text also has 乎; the Wang Bi, Heshang Gong and Yan Zun texts answer plainly.
+D: 有餘的要奉獻給誰？一、帛書兩本都作「奉於天」：獻給天。上文說天會減少有餘的，有道的人不等天來減，自己先拿出來交給天，再由天去補不足的。這是本書照帛書文字的理解。二、王弼、河上公、嚴遵本作「奉天下」，傅奕本作「損有餘而奉不足於天下者」：給天下的人。河上公說「誰能居有餘之位，自省爵祿以奉天下不足者乎」，誰能在富裕的地位上，減省自己的爵位和俸祿，供給天下不足的人。照這樣，跟上文「損不足以奉有餘」正好倒過來。帛書兩本都沒有「下」字，句子也通，本書照帛書譯作「天」。
+DE: To whom is the surplus offered? (1) Both silk copies have 奉於天, "offer it up to heaven". The lines above say that heaven lessens those who have more than enough; the one who has the Way does not wait for that, but takes from the surplus and hands it to heaven, which then adds to those who fall short. This is how we understand the silk's own words. (2) The Wang Bi, Heshang Gong and Yan Zun texts have 奉天下, and Fu Yi's has 損有餘而奉不足於天下者, "lessen what is to spare and offer it to those under heaven who fall short". The surplus goes to people. Heshang Gong: "Who can sit in a place of plenty and cut down his own rank and pay, to offer them to those under heaven who have not enough?" Read so, the line exactly reverses "lessens what falls short and offers it up to what has some to spare". Neither silk copy has 下, and the sentence makes sense without it; this book follows the silk and translates "heaven".
+K: 者（「奉於天」後面）。維基文庫作「之」；1980年和2014年兩種整理本都作「者」，帛書照片上也很清楚。今作「者」。
+KE: Reading: 者 (after 奉於天). Wikisource has 之; the 1980 and 2014 editions both have 者, and it is clear on the silk photograph. We print 者.
+
+---
+T: 是以𦔻人~為而弗又，/成功~而弗居也。/若此，~亓不欲見賢也。
+Z: ㄕˋ ㄧˇ ㄕㄥˋ ㄖㄣˊ ㄨㄟˊ ㄦˊ ㄈㄨˊ ㄧㄡˇ ㄔㄥˊ ㄍㄨㄥ ㄦˊ ㄈㄨˊ ㄐㄩ ㄧㄝˇ ㄖㄨㄛˋ ㄘˇ ㄑㄧˊ ㄅㄨˋ ㄩˋ ㄒㄧㄢˋ ㄒㄧㄢˊ ㄧㄝˇ
+B: 因此聖人做了事，卻不據為己有；成就了功業，卻不居功。像這樣，是他不想顯露自己的賢能。
+E: And so the sage acts and lays no claim to it, brings the work to completion and does not settle down in it. It is like this because the sage has no wish to put worth on show.
+N: 𦔻人|ㄕㄥˋ ㄖㄣˊ|異體字：𦔻 → 聖。懂得道的最高統治者。「聖」只寫「耳」和「口」，第四十九、七十二章也這樣寫；教育部辭典沒有這個字形。王弼、河上公、嚴遵、傅奕本都作「聖人」。|Variant form: 𦔻 → 聖. The sage, one who rules by the Way. Usage: 聖 written with only 耳 "ear" and 口 "mouth", as in chapters 49 and 72. All the received texts have 聖人.
+N: 為|ㄨㄟˊ|做事、有所作為。讀ㄨㄟˊ。河上公說是「聖人為德施」，施行恩德。|To act; read ㄨㄟˊ. Usage: Heshang Gong takes it as doing good to others.
+N: 弗又|ㄈㄨˊ ㄧㄡˇ|通假：又 → 有。不占有它。讀ㄧㄡˇ，不讀ㄧㄡˋ。「弗」是不，後面的動詞常省去賓語「它」。第五十一章的「生而弗有」是同一種說法。王弼、河上公、嚴遵、傅奕本作「不恃」，見爭議說明。|Loan character: 又 → 有. Does not possess it, lays no claim; read ㄧㄡˇ, not ㄧㄡˋ. Usage: 弗 often implies an object that is left out, "it". Compare 生而弗有 in chapter 51. The received texts have 不恃 "does not lean on it"; see the dispute note.
+N: 成功|ㄔㄥˊ ㄍㄨㄥ|把功業做成。兩個字是動詞加賓語，不是現代「成功」（達到目標）的意思。|To bring work to completion. Usage: a verb with its object, not the modern word "success".
+N: 弗居|ㄈㄨˊ ㄐㄩ|不停留在功勞上，不把功勞算在自己身上。現代還說「居功」。河上公：「功成事就，不處其位。」|Does not settle in it, takes no credit. Usage: modern Chinese still says 居功 "to claim credit".
+N: 若此|ㄖㄨㄛˋ ㄘˇ|像這樣，指上面的「弗又」和「弗居」；下面說出原因。王弼、河上公、嚴遵、傅奕本都沒有這兩個字，甲本殘缺。|Like this, pointing back to the two lines above; what follows gives the reason. Usage: none of the received texts has these words, and copy A is lost here.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。他，指聖人。教育部辭典說「亓」是「其的古字」。|Variant form: 亓 → 其. He or she, the sage. Usage: an old way of writing 其.
+N: 見|ㄒㄧㄢˋ|古今字：見 → 現。顯露、讓人看見。讀ㄒㄧㄢˋ，不讀ㄐㄧㄢˋ；焦竑《老子翼》在這一句下注「賢遍反」，正是這個音。「見」是看見，讓人看見就是顯現，後來才另寫「現」。第七十二章「不自見」也是這個意思。|Older form: 見 → 現. To show, let be seen; read ㄒㄧㄢˋ, not ㄐㄧㄢˋ. Usage: 見 "to see" also covered "to be seen, appear", later written 現. So too in chapter 72.
+N: 賢|ㄒㄧㄢˊ|才能德行勝過別人的地方。《說文》：「賢：多才也。」王弼說「不欲示其賢」，河上公說「不欲使人知己之賢」。|Worth, being abler and better than others. Usage: both Wang Bi and Heshang Gong take it as the sage's own worth.
+D: 一、「弗又」還是「不恃」？王弼、河上公、嚴遵、傅奕本都作「為而不恃」，「恃」是依靠；河上公說「不恃其報也」，不指望回報。乙本寫「弗又」，讀作「弗有」，是不占有。1980年的整理者懷疑「又」是「恃」的誤字；2014年的整理者指出北大漢簡也作「有」，所以大概不是寫錯。甲本這裡殘缺。本書照乙本讀「有」。二、最後一句傅奕本句末有「邪」，作「其不欲見賢邪」，語氣是推測：「大概是不想顯露自己的賢能吧？」乙本句末是「也」，是肯定的說明，本書照乙本。三、為什麼不想顯露？王弼說是「以均天下」，讓天下平均；河上公說是「畏天損有餘也」，怕天來減少有餘的。
+DE: (1) 弗又 or 不恃? The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts all have 為而不恃, "acts and does not lean on it"; Heshang Gong: "does not count on being repaid". Copy B has 弗又, read 弗有, "does not possess it". The editors of 1980 suspect that 又 is a slip for 恃. Those of 2014 point out that the Peking University bamboo text also has 有, so it is probably no slip. Copy A is lost here. This book follows copy B and reads 有. (2) In Fu Yi's text the last line ends in 邪: "perhaps it is that the sage does not wish to show worth?" Copy B ends in 也, a firm statement, and we follow it. (3) Why not let it be seen? Wang Bi: "in order to even out all under heaven". Heshang Gong: "for fear that heaven will lessen what has more than enough".

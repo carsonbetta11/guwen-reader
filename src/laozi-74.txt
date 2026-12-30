@@ -1,0 +1,61 @@
+# 老子・德道經 第七十四章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 若民恆且~不畏死，/若何~以殺䂂之也？
+Z: ㄖㄨㄛˋ ㄇㄧㄣˊ ㄏㄥˊ ㄑㄧㄝˇ ㄅㄨˋ ㄨㄟˋ ㄙˇ ㄖㄨㄛˋ ㄏㄜˊ ㄧˇ ㄕㄚ ㄐㄩˋ ㄓ ㄧㄝˇ
+B: 如果人民一直都不怕死，怎麼能用殺來使他們害怕呢？
+E: If the people are at all times unafraid of dying, how can killing be used to make them afraid?
+N: 若|ㄖㄨㄛˋ|如果。「若何」的「若」是另一個用法，見下。王弼、河上公、嚴遵、傅奕本都沒有這個「若」，直接說「民不畏死」（傅奕本「民常不畏死」），是斷定；乙本是假設。|If. Usage: the 若 in 若何 is a different use. The received texts do not have this 若: they state as a fact that the people do not fear death, where copy B supposes it.
+N: 恆且|ㄏㄥˊ ㄑㄧㄝˇ|一直、總是。「恆」是經常不變。乙本這一章三次都寫「恆且」。「且」在這裡加上什麼意思，本書查過的早期注家都沒有說明，因為他們的本子沒有這個字；可能只是加強語氣，所以白話不另外譯出。王弼、河上公、嚴遵本這裡「恆」和「且」都沒有，傅奕本作「常」。|Always, at all times. Usage: 恆 is "constantly". Copy B writes 恆且 three times in this chapter. What 且 adds is not explained by the early commentators, whose texts do not have it; it may only lend weight, and is not translated. The Wang Bi, Heshang Gong and Yan Zun texts have neither character here; Fu Yi's has 常 "always".
+N: 若何|ㄖㄨㄛˋ ㄏㄜˊ|怎麼、怎樣。用反問說這樣做沒有用。王弼、河上公、嚴遵本作「奈何」，意思一樣。|How. Usage: a rhetorical question, meaning that it cannot be done. The Wang Bi, Heshang Gong and Yan Zun texts have 奈何 in the same sense.
+N: 以殺|ㄧˇ ㄕㄚ|用殺人這個辦法。「以」是「用」。王弼、河上公、嚴遵、傅奕本作「以死」，用死亡來嚇；「殺」說得更直接，是統治者動手。|By means of killing. Usage: 以 is "with, by". The received texts have 以死, "with death"; 殺 is blunter, something that those who rule do.
+N: 䂂之|ㄐㄩˋ ㄓ|異體字：䂂 → 懼。使他們害怕、嚇他們。「懼」平常是自己害怕，後面有賓語「之」（他們，指人民），所以是使人害怕。這個字左邊是「目」，右邊是「瞿」，教育部辭典沒有收，照「懼」讀ㄐㄩˋ；《說文》「懼」是「从心瞿聲」，聲旁也是「瞿」。王弼、河上公、嚴遵、傅奕本都作「懼之」。|Variant form: 䂂 → 懼. To make them afraid. Usage: 懼 is usually "to be afraid"; with the object 之 "them", the people, it is "to frighten". The character has 目 "eye" where 懼 has 忄 "heart"; the dictionary does not list it. The received texts have 懼之.
+C: 人民為什麼不怕死？河上公說是「治國者刑罰酷深，民不聊生，故不畏死也」：刑罰太殘酷，活不下去，死就不可怕了。嚴遵也說「窮困而輕死，安寧而愛身」：窮困的人看輕死亡，生活安寧的人才愛惜自己。所以問題不在嚇得夠不夠，而在人民有沒有值得珍惜的生活。
+CE: Why would the people not fear death? Heshang Gong: "Those who rule the state punish so cruelly that the people have nothing to live on, and so they do not fear death." Yan Zun says much the same: "In want and hardship people hold death light; in peace and quiet they care for themselves." The question, then, is not whether the threat is strong enough, but whether the people have a life worth keeping.
+K: 䂂。維基文庫作「懼」；1980年和2014年兩種整理本都作「䂂」，讀作「懼」；帛書照片上左邊的「目」清楚。「且」字後面抄寫的人寫錯了一個字，塗掉了，2014年整理本說是「畏」，今不印。
+KE: Reading: 䂂. Wikisource has 懼; the 1980 and 2014 editions both have 䂂, read as 懼; on the silk photograph the 目 on the left is clear. After 且 the scribe wrote a wrong character and blotted it out, 畏 according to the 2014 edition; it is not printed.
+
+---
+T: 使民恆且~畏死，/而為畸者/〔吾將〕得而殺之，/夫孰敢矣？
+Z: ㄕˇ ㄇㄧㄣˊ ㄏㄥˊ ㄑㄧㄝˇ ㄨㄟˋ ㄙˇ ㄦˊ ㄨㄟˊ ㄑㄧˊ ㄓㄜˇ ㄨˊ ㄐㄧㄤ ㄉㄜˊ ㄦˊ ㄕㄚ ㄓ ㄈㄨˊ ㄕㄨˊ ㄍㄢˇ ㄧˇ
+B: 假使人民一直都怕死，而有人做出詭異反常的事，我就把他抓來殺掉，那麼誰還敢呢？
+E: Suppose the people are at all times afraid of dying, and someone still does what is strange: I shall catch that person and kill them, and who then would dare?
+N: 使|ㄕˇ|假使、如果。跟上一句的「若」一樣，提出假設；王弼、河上公、嚴遵、傅奕本作「若使」。|Suppose that. Usage: like 若 in the sentence before, it brings in a supposition. The received texts have 若使.
+N: 恆且|ㄏㄥˊ ㄑㄧㄝˇ|一直、總是，見上一句。王弼、河上公、嚴遵、傅奕本這裡作「常」。一般認為漢代人避文帝劉恆的名字才把「恆」改成「常」。|Always, as in the sentence above. Usage: the received texts have 常 here. The usual explanation is that 恆, the personal name of Emperor Wen of Han, was avoided.
+N: 為畸者|ㄨㄟˊ ㄑㄧˊ ㄓㄜˇ|做怪異的事的人。「為」讀ㄨㄟˊ，做；「者」是「……的人」。|One who does what is strange. Usage: 為 is read ㄨㄟˊ, "to do"; 者 makes "one who".
+N: 畸|ㄑㄧˊ|通假：畸 → 奇。詭異、不照常規的事。讀ㄑㄧˊ，不讀ㄐㄧ。「畸」本來是零碎不整的田，《說文》：「殘田也。从田奇聲。」聲旁就是「奇」。王弼、河上公、嚴遵、傅奕本都作「奇」。第五十七章「以畸用兵」也這樣寫。指哪一種事，見爭議說明。|Loan character: 畸 → 奇. Strange, against the rule; read ㄑㄧˊ, not ㄐㄧ. Usage: 畸 is properly an odd scrap of field and has 奇 as its phonetic part. All the received texts have 奇. Chapter 57 has the same spelling. What kind of act is meant is disputed; see the note.
+N: 吾將|ㄨˊ ㄐㄧㄤ|補字：據甲本。我就會。「將」是將要。乙本缺口只容得下一個字，1980年和2014年的整理者都只補「吾」，乙本可能本來就沒有「將」；甲本作「吾將得而殺之」，本書仍照規則補上。王弼、河上公、嚴遵、傅奕本作「吾得」，沒有「將」。|Supplied from: silk copy A. I shall. Usage: the gap in copy B has room for only one character, and the editors of 1980 and 2014 supply only 吾 "I", so copy B may never have had 將 "shall". Copy A has both, and by our rule we supply both. The received texts have no 將.
+N: 得|ㄉㄜˊ|捉到。後面省去賓語，就是「為畸者」。傅奕本也只作「得」；王弼、河上公、嚴遵本作「得執」，把「捉」說出來。|To get hold of, catch. Usage: the object, the one who does what is strange, is left out. The Wang Bi, Heshang Gong and Yan Zun texts have 得執, with 執 "to seize" spelled out.
+N: 夫孰敢矣|ㄈㄨˊ ㄕㄨˊ ㄍㄢˇ ㄧˇ|那麼誰還敢呢？「夫」讀ㄈㄨˊ，引起下文；「孰」是誰。後面省去了「為畸」。嚴遵本也作「夫孰敢矣」。|Who then would dare? Usage: 夫, read ㄈㄨˊ, leads into the question; 孰 is "who". What they would dare, to do what is strange, is left out.
+D: 這一句是正面的主張，還是在說刑罰的條件？一、「奇」指什麼：王弼說「詭異亂群謂之奇也」，是擾亂眾人的怪異行為；河上公說是「奇巧」，不聽教化、玩弄機巧。二、可不可以殺：河上公認為要先「以道教化」，人民還不服從，才「應王法執而殺之」；他又說「老子傷時王不先道德化之，而先刑罰也」，老子是在感嘆當時的君王順序顛倒。嚴遵認為，人民生活安樂，「皆重其神而愛其身，故形可制而勢可禁也」，這時候法令才禁止得住，而且「法立而不用」，立了法也用不著。三、「吾」是誰？句子沒有說，可以是在上位的人。下面兩句又說殺人的事另有「司殺者」，不可以代替他，所以這一句也可以看成先假設、再推翻。本書照字面譯，「畸」取王弼的意思。
+DE: Is this a policy put forward in earnest, or a statement of what punishment depends on? (1) What is 奇 (畸)? Wang Bi: "To be weird and throw the crowd into disorder is called 奇." Heshang Gong takes it as "strange cleverness": people who will not be taught and play at tricks. (2) May they be killed? For Heshang Gong one must first "teach and change them by the Way"; only if the people still do not follow does one "seize and kill them in accordance with the king's law". He adds: "Laozi grieves that the kings of his time did not first change them by the Way and virtue, but put punishment first." Yan Zun says that when people live in contentment "they all value their spirit and care for their persons, and so their bodies can be controlled and their force can be checked". Only then can laws hold them back, and then "the laws are set up and not used". (3) Who is "I"? The sentence does not say; it may be the one who rules. The next two sentences say that killing has someone of its own in charge, whom no one should replace. So this sentence can also be read as a supposition that is set up in order to be overturned. This book translates it as it stands, and takes 畸 in Wang Bi's sense.
+
+@p2
+T: 若民恆且~必畏死，/則恆又司殺者。
+Z: ㄖㄨㄛˋ ㄇㄧㄣˊ ㄏㄥˊ ㄑㄧㄝˇ ㄅㄧˋ ㄨㄟˋ ㄙˇ ㄗㄜˊ ㄏㄥˊ ㄧㄡˇ ㄙ ㄕㄚ ㄓㄜˇ
+B: 如果人民一直都必定怕死，那就永遠有一個掌管殺人的。
+E: If the people are at all times certain to be afraid of dying, then there is at all times one who has charge of killing.
+N: 恆|ㄏㄥˊ|總是、永遠。前一個在「恆且」裡，說人民一直這樣；後一個說「司殺者」一直都在。甲本也作「恆」；王弼、河上公、嚴遵、傅奕本只有後一句，作「常」。|Always. Usage: the first, in 恆且, is said of the people; the second says that the one in charge is always there. Copy A also has 恆. The received texts have only the second half, with 常.
+N: 必|ㄅㄧˋ|必定、一定。這是本章第三種情形：第一句「不畏死」，第二句「畏死」，這裡「必畏死」。|Certainly. Usage: this is the third case in the chapter: first the people do not fear death, then they do, and here they are certain to.
+N: 則|ㄗㄜˊ|那就。連接條件和結果。|Then. Usage: links the condition to its result.
+N: 又|ㄧㄡˇ|通假：又 → 有。存在。讀ㄧㄡˇ，不讀ㄧㄡˋ。「又」是「有」的聲旁，所以借用，第五十七、六十九章也這樣寫。甲本和王弼、河上公、嚴遵、傅奕本都作「有」。|Loan character: 又 → 有. There is. Read ㄧㄡˇ, not ㄧㄡˋ. Usage: 又 "again" is the phonetic part of 有, which copy A and all the received texts have. Chapters 57 and 69 have the same spelling.
+N: 司殺者|ㄙ ㄕㄚ ㄓㄜˇ|掌管殺人的。「司」是掌管、主管；「者」指人，也可以指天，見爭議說明。|The one in charge of killing. Usage: 司 is "to be in charge of". 者 may be a person or heaven; see the dispute note.
+D: 一、文字：王弼、河上公、嚴遵、傅奕本都沒有「若民恆且必畏死」，王弼、嚴遵、傅奕本只說「常有司殺者殺」，河上公本沒有最後的「殺」字。帛書兩本都有，這一章就有三層：不怕死，殺嚇不了人；怕死，殺少數人就沒有人敢；必定怕死，殺人的事就交給主管的，不必自己動手。二、「司殺者」是誰？河上公說「司殺者謂天，居高臨下，司察人過」，是天。王弼說「為逆順者之所惡忿也，不仁者人之所疾也。故曰，常有司殺也」：作惡的人本來就被眾人憎恨，自然有懲罰他們的力量。嚴遵用「代大匠」講君臣不可以越權：「臣行君道，則滅其身；君行臣事，必傷其國」。照這個意思，「司殺者」可以是主管刑罰的官員，但他沒有明說。白話只說「掌管殺人的」，不說定是誰。
+DE: (1) The wording. The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts lack "if the people are certain to be afraid of dying"; the Wang Bi, Yan Zun and Fu Yi texts say only "there is always one in charge of killing who kills", and the Heshang Gong text lacks the last word, "kills". Both silk copies have the clause, and the chapter then has three steps: when people do not fear death, killing frightens no one; when they fear it, killing a few is enough and no one else dares; when they are certain to fear it, killing is left to whoever has charge of it, and one keeps one's own hands off. (2) Who is in charge of killing? Heshang Gong: "The one in charge of killing is heaven, which looks down from on high and watches over people's faults." Wang Bi: "Those who go against the right are loathed by those who follow it, and the inhumane are hated by others; and so it is said that there is always something in charge of killing." Wrongdoers are hated by everyone in any case, and there is a force that brings punishment on them. Yan Zun uses the image of the craftsman for rulers and ministers who must not take over each other's work: "When a minister walks the ruler's way, he destroys himself; when a ruler does the ministers' work, he is sure to hurt his state." In that sense the one in charge could be the official who sees to punishments, though Yan Zun does not say so outright. The translation says only "one who has charge of killing" and does not decide who it is.
+
+---
+T: 夫代司殺者殺，/是代大匠斲。/夫代大匠斲，/則希不傷亓手。
+Z: ㄈㄨˊ ㄉㄞˋ ㄙ ㄕㄚ ㄓㄜˇ ㄕㄚ ㄕˋ ㄉㄞˋ ㄉㄚˋ ㄐㄧㄤˋ ㄓㄨㄛˊ ㄈㄨˊ ㄉㄞˋ ㄉㄚˋ ㄐㄧㄤˋ ㄓㄨㄛˊ ㄗㄜˊ ㄒㄧ ㄅㄨˋ ㄕㄤ ㄑㄧˊ ㄕㄡˇ
+B: 代替掌管殺人的去殺人，這就是代替高明的木匠去砍木頭。代替高明的木匠砍木頭，就很少有不傷到自己的手的。
+E: To kill in the place of the one who has charge of killing is to hew timber in the place of a great craftsman. And of those who hew timber in a great craftsman's place, few come away with their own hands unhurt.
+N: 夫|ㄈㄨˊ|放在句首，引起議論。讀ㄈㄨˊ，不讀ㄈㄨ。兩個都是。|Opening particle, leading into the argument. Usage: read ㄈㄨˊ; both times.
+N: 代|ㄉㄞˋ|代替別人做他分內的事。這裡有「不該代替」的意思。|To do another's work in that person's place. Usage: here, work that one should have left alone.
+N: 是|ㄕˋ|這、這就是。指「代司殺者殺」這件事，不是現代的「是不是」。王弼、河上公、嚴遵本作「是謂」（這叫做），傅奕本也只作「是」。|This (is). Usage: it points back to the killing just named. The Wang Bi, Heshang Gong and Yan Zun texts have 是謂 "this is called".
+N: 大匠|ㄉㄚˋ ㄐㄧㄤˋ|技藝高明的木匠。|A great craftsman in wood, a master of the trade.
+N: 斲|ㄓㄨㄛˊ|用斧頭砍、削木頭。《說文》：「斲：斫也。」《淮南子．道應》引這句話就寫「斫」。|To hew, chop wood with an axe. Usage: the Huainanzi, quoting this line, has 斫, a word of the same meaning.
+N: 希|ㄒㄧ|古今字：希 → 稀。少，不是「希望」。「希不傷」是雙重否定：很少不傷，就是幾乎都會傷到。「希」本來就有「少」的意思，後來加上「禾」寫成「稀」；傅奕本這裡就作「稀」。第四十三、七十章也這樣寫。|Older form: 希 → 稀. Few, seldom; not "to hope". Usage: 希不傷 is a double negative, "few do not get hurt", so nearly all do. Fu Yi's text writes 稀. Chapters 43 and 70 have the same spelling.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。自己的，指代替的人。教育部辭典說「亓」是「其的古字」。|Variant form: 亓 → 其. One's own, of the person who takes the craftsman's place. Usage: an old way of writing 其.
+C: 為什麼會傷到自己？河上公說君主代替天殺人，「是猶拙夫代大匠斲木，勞而無功也」：像笨拙的人代替大匠砍木頭，白費力氣；「代天殺者，失紀綱」，還會自己遭殃。《淮南子．道應》引這句話，講的不是刑罰，而是用人：堯、舜、武王的本事，沒有一件比得上輔佐他們的人，卻能成功，因為「善乘人之資耳」，善於借重別人的才能。
+CE: Why would one hurt oneself? Heshang Gong says that a ruler who kills in heaven's place "is like a clumsy man hewing timber in a great craftsman's place: he toils and gets nothing done"; "whoever kills in heaven's place loses the guiding cords", and meets with disaster too. The Huainanzi ("Responses of the Way") quotes the line about using people, not about punishment. Yao, Shun and King Wu could not do even one of the things their helpers did, and yet they succeeded, because they "were good at riding on what others had to give".

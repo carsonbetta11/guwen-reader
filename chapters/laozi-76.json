@@ -1,0 +1,661 @@
+{
+ "id": "laozi76",
+ "order": 76,
+ "section": "德經",
+ "title": "人之生也柔弱",
+ "title_full": "人之生也柔弱（今本第七十六章）",
+ "title_en": "On the Side of Life",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。維基文庫和1980年整理本留作缺文、而2014年整理本從反印墨跡、殘片或殘筆讀出的字，從2014年整理本，並在校字中說明。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（亓、椊、𣒞、朕、兢等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章「物草」據甲本，「是以」的「是」據王弼本。第一句的「恆」，帛書寫作「骨」加「恆」，字典沒有收，也無法輸入，本書印它的聲旁「恆」。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《說苑．敬慎》、《列子．黃帝》、《管子》、《淮南子．原道》，林希逸《道德真經口義》：維基文庫。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-30"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi76-001",
+   "paragraph": 1,
+   "text": "人之生也柔弱，亓死也恆信堅強。萬〔物草〕木之生也柔椊，亓死也𣒞槁。",
+   "chars": [
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "生",
+     "zhuyin": "ㄕㄥ",
+     "pinyin": "shēng"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě",
+     "br": "half"
+    },
+    {
+     "c": "柔",
+     "zhuyin": "ㄖㄡˊ",
+     "pinyin": "róu"
+    },
+    {
+     "c": "弱",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "死",
+     "zhuyin": "ㄙˇ",
+     "pinyin": "sǐ"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě",
+     "br": "half"
+    },
+    {
+     "c": "恆",
+     "zhuyin": "ㄏㄥˊ",
+     "pinyin": "héng"
+    },
+    {
+     "c": "信",
+     "zhuyin": "ㄕㄣ",
+     "pinyin": "shēn",
+     "lo": [
+      [
+       "或通假",
+       "伸"
+      ]
+     ]
+    },
+    {
+     "c": "堅",
+     "zhuyin": "ㄐㄧㄢ",
+     "pinyin": "jiān"
+    },
+    {
+     "c": "強",
+     "zhuyin": "ㄑㄧㄤˊ",
+     "pinyin": "qiáng"
+    },
+    {
+     "c": "。",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "萬",
+     "zhuyin": "ㄨㄢˋ",
+     "pinyin": "wàn"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "物",
+     "zhuyin": "ㄨˋ",
+     "pinyin": "wù",
+     "fill": true
+    },
+    {
+     "c": "草",
+     "zhuyin": "ㄘㄠˇ",
+     "pinyin": "cǎo",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "木",
+     "zhuyin": "ㄇㄨˋ",
+     "pinyin": "mù"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "生",
+     "zhuyin": "ㄕㄥ",
+     "pinyin": "shēng"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě",
+     "br": "half"
+    },
+    {
+     "c": "柔",
+     "zhuyin": "ㄖㄡˊ",
+     "pinyin": "róu"
+    },
+    {
+     "c": "椊",
+     "zhuyin": "ㄘㄨㄟˋ",
+     "pinyin": "cuì",
+     "lo": [
+      [
+       "通假",
+       "脆"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "死",
+     "zhuyin": "ㄙˇ",
+     "pinyin": "sǐ"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě",
+     "br": "half"
+    },
+    {
+     "c": "𣒞",
+     "zhuyin": "ㄎㄨ",
+     "pinyin": "kū",
+     "lo": [
+      [
+       "異體字",
+       "枯"
+      ]
+     ]
+    },
+    {
+     "c": "槁",
+     "zhuyin": "ㄍㄠˇ",
+     "pinyin": "gǎo"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "人活著的時候柔軟，死了以後就僵硬挺直，又堅又硬。萬物草木活著的時候柔嫩易折，死了以後就枯萎乾癟。",
+   "english": "While people live they are soft and weak; when they are dead they lie stiff and straight, hard and strong. While the ten thousand things, grasses and trees, live they are tender and easily snapped; when they are dead they are withered and dry.",
+   "notes": [
+    {
+     "term": "之、也",
+     "zhuyin": "ㄓ ㄧㄝˇ",
+     "pinyin": "zhī yě",
+     "gloss": "「人之生也」的「之」放在主語和動詞中間，「也」表示停頓，合起來是「人活著的時候」。下面的「草木之生也」一樣；「亓死也」的「亓」等於「人之」、「草木之」。",
+     "gloss_en": "Usage: 之 between subject and verb and 也 as a pause turn the words into a clause of time, \"while people live\". 草木之生也 is built in the same way, and in 亓死也 the word 亓 stands for \"people's\" and then for \"grasses' and trees'\"."
+    },
+    {
+     "term": "柔弱",
+     "zhuyin": "ㄖㄡˊ ㄖㄨㄛˋ",
+     "pinyin": "róu ruò",
+     "gloss": "身體柔軟、有彈性，不是現代「軟弱無能」的意思。河上公：「人生含和氣，抱精神，故柔弱也。」",
+     "gloss_en": "Soft and yielding, of the body. Usage: no blame is meant. Heshang Gong puts it down to the harmonious breath that a living person holds."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。他們的、它們的；前一個指人，後一個指草木。教育部辭典說「亓」是「其的古字」。",
+     "gloss_en": "Variant form: 亓 → 其. Their: first of people, then of grasses and trees. Usage: an old way of writing 其."
+    },
+    {
+     "term": "恆",
+     "zhuyin": "ㄏㄥˊ",
+     "pinyin": "héng",
+     "gloss": "僵硬、挺硬，這是照上下文推測的意思。帛書上這個字寫作「骨」加「恆」，字典裡沒有，也打不出來，所以本書印它的聲旁「恆」，也照「恆」注音；它在這裡不是「永遠」。甲本寫的是「艹」加「恆」。1980年的整理者認為意思跟「骾」（堅硬）相近。王弼、河上公、嚴遵、傅奕本都沒有「恆信」兩個字，只作「其死也堅強」。",
+     "gloss_en": "Stiff, rigid: a meaning guessed from the context. Usage: the silk has a character made of 骨 \"bone\" and 恆, found in no dictionary and not typable; we print and read its sound part, 恆, which does not mean \"always\" here. Copy A has 艹 with 恆. The editors of 1980 take the word as close to 骾 \"hard\". None of the received texts has 恆信."
+    },
+    {
+     "term": "信",
+     "zhuyin": "ㄕㄣ",
+     "pinyin": "shēn",
+     "gloss": "或通假：信 → 伸。伸直；形容死人的身體挺直僵硬。讀ㄕㄣ，不讀ㄒㄧㄣˋ。教育部說「信」讀ㄕㄣ時通「伸」，引《易經》「往者屈也，來者信也」。2014年的整理者認為這裡可能是這個字。甲本寫作「仞」；1980年的整理者舉《管子．內業》「筋信而骨强」來比較，另一篇〈心術下〉相近的句子作「筋肕」，是筋堅韌的意思。這個詞還不能確定，本書暫從「伸」；不論讀哪一個，都是說死後變硬。",
+     "gloss_en": "Possible loan: 信 → 伸. Stretched out straight, of a dead body; read ㄕㄣ, not ㄒㄧㄣˋ. Usage: the dictionary lists 信 for 伸, and the editors of 2014 think that it may be so here. Copy A has 仞. The Guanzi has a phrase with 信 in one chapter and with 肕 \"tough\" in another. The word is not settled; on either reading the body turns hard after death."
+    },
+    {
+     "term": "堅強",
+     "zhuyin": "ㄐㄧㄢ ㄑㄧㄤˊ",
+     "pinyin": "jiān qiáng",
+     "gloss": "堅硬、僵硬，說的是身體，不是現代「意志堅強」的稱讚。「強」和下文「兵強」的「強」是同一個字，由身體的硬說到武力的強。",
+     "gloss_en": "Hard and rigid, of the body. Usage: not the modern praise \"strong-willed\". The same 強 returns below for strong armies and strong trees."
+    },
+    {
+     "term": "物草",
+     "zhuyin": "ㄨˋ ㄘㄠˇ",
+     "pinyin": "wù cǎo",
+     "gloss": "補字：據甲本。「萬物草木」就是萬物裡的草木。王弼、河上公本也作「萬物草木」；嚴遵、傅奕本只作「草木」。",
+     "gloss_en": "Supplied from: silk copy A. \"(the ten thousand) things, grasses (and trees)\". Usage: the Wang Bi and Heshang Gong texts have the same words; those of Yan Zun and Fu Yi have only 草木."
+    },
+    {
+     "term": "椊",
+     "zhuyin": "ㄘㄨㄟˋ",
+     "pinyin": "cuì",
+     "gloss": "通假：椊 → 脆。柔嫩、容易折斷。讀ㄘㄨㄟˋ。「椊」是「木」加「卒」，教育部辭典沒有收；「翠」、「悴」也以「卒」為聲旁，跟「脆」同音。甲本和王弼、河上公、嚴遵、傅奕本都作「脆」；《說文》：「小耎易斷也」（「耎」是軟）。1980年和2014年的整理者也都讀作「脆」。",
+     "gloss_en": "Loan character: 椊 → 脆. Tender, easily broken; read ㄘㄨㄟˋ. Usage: 椊 is 木 \"tree\" with 卒, which is also the phonetic part of 翠 and 悴, both ㄘㄨㄟˋ. The dictionary does not list it. Copy A and all the received texts have 脆, and the editors of 1980 and 2014 read it so."
+    },
+    {
+     "term": "𣒞槁",
+     "zhuyin": "ㄎㄨ ㄍㄠˇ",
+     "pinyin": "kū gǎo",
+     "gloss": "異體字：𣒞 → 枯。枯萎、乾癟。讀ㄎㄨ。「𣒞」這個字形教育部辭典沒有收，甲本也這樣寫；王弼、河上公、嚴遵、傅奕本都作「枯槁」，1980年和2014年的整理者也讀作「枯」。「槁」是乾枯。河上公說草木活著是「和氣存也」，死了是「和氣去也」。",
+     "gloss_en": "Variant form: 𣒞 → 枯. Withered and dried out; read ㄎㄨ. Usage: the dictionary does not list this form, which copy A has too. All the received texts have 枯槁. Heshang Gong: the harmonious breath is there in the living plant, and gone from the dead one."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "這個道理在漢代也很有名。《說苑．敬慎》裡，晉國的叔向已經八十歲，有人問他剛和柔哪一個堅固，他說「齒再墮而舌尚存」，牙齒掉了，舌頭還在；又引老聃的話，文字跟這裡很接近，說死後是「剛強」。嚴遵也舉人和草木：人剛生下來「骨弱筋柔」，老了就「舌縮體伸」，舌頭縮短、身體挺直。",
+   "commentary_en": "The thought was well known in Han times. In the Shuoyuan (\"Garden of Sayings\"), Shuxiang of Jin, eighty years old, is asked whether the hard or the soft is the more lasting. He says: \"My teeth have fallen out a second time, and my tongue is still here\", and then quotes Lao Dan in words very close to these, with \"hard and strong\" for the dead. Yan Zun too compares people and plants: at birth \"the bones are weak and the sinews soft\"; in old age \"the tongue shrinks and the body stretches out straight\".",
+   "textual_note": "恆、椊、𣒞。「恆」：1980年和2014年兩種整理本都作左「骨」右「恆」的一個字，字書沒有，電腦也打不出來；維基文庫作「恆」，今暫印「恆」，存疑。「椊」：維基文庫作「脆」；兩種整理本都作「椊」，讀作「脆」。「𣒞」：維基文庫作「桔」；兩種整理本都作「𣒞」，讀作「枯」。",
+   "textual_note_en": "Readings: 恆, 椊, 𣒞. 恆: the 1980 and 2014 editions both have a character with 骨 on the left and 恆 on the right, which is in no dictionary and cannot be typed; Wikisource has 恆, and we print that for now, as uncertain. 椊: Wikisource has 脆; both editions have 椊, read as 脆. 𣒞: Wikisource has 桔; both editions have 𣒞, read as 枯."
+  },
+  {
+   "id": "laozi76-002",
+   "paragraph": 1,
+   "text": "故曰：堅強，死之徒也；柔弱，生之徒也。",
+   "chars": [
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "曰",
+     "zhuyin": "ㄩㄝ",
+     "pinyin": "yuē"
+    },
+    {
+     "c": "：",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "堅",
+     "zhuyin": "ㄐㄧㄢ",
+     "pinyin": "jiān"
+    },
+    {
+     "c": "強",
+     "zhuyin": "ㄑㄧㄤˊ",
+     "pinyin": "qiáng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "死",
+     "zhuyin": "ㄙˇ",
+     "pinyin": "sǐ"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "徒",
+     "zhuyin": "ㄊㄨˊ",
+     "pinyin": "tú"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "柔",
+     "zhuyin": "ㄖㄡˊ",
+     "pinyin": "róu"
+    },
+    {
+     "c": "弱",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "生",
+     "zhuyin": "ㄕㄥ",
+     "pinyin": "shēng"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "徒",
+     "zhuyin": "ㄊㄨˊ",
+     "pinyin": "tú"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "所以說：堅硬剛強的，屬於死的一類；柔軟弱小的，屬於生的一類。",
+   "english": "And so it is said: the hard and strong belong on the side of death; the soft and weak belong on the side of life.",
+   "notes": [
+    {
+     "term": "故曰",
+     "zhuyin": "ㄍㄨˋ ㄩㄝ",
+     "pinyin": "gù yuē",
+     "gloss": "所以說。引出結論或現成的話。甲本也有「曰」；王弼、河上公、嚴遵、傅奕本只作「故」。",
+     "gloss_en": "And so it is said. Usage: it brings in a conclusion or a saying. Copy A also has 曰; the received texts have only 故."
+    },
+    {
+     "term": "堅強、柔弱",
+     "zhuyin": "ㄐㄧㄢ ㄑㄧㄤˊ ㄖㄡˊ ㄖㄨㄛˋ",
+     "pinyin": "jiān qiáng róu ruò",
+     "gloss": "這裡當名詞用，指「堅強的東西」和「柔弱的東西」，範圍比上一句的人和草木更大。王弼、河上公、嚴遵、傅奕本作「堅強者」、「柔弱者」，用「者」說得更清楚；甲本只在「堅強」後面有「者」。",
+     "gloss_en": "What is hard and strong; what is soft and weak. Usage: used as nouns, and wider than the people and plants of the sentence before. The received texts add 者 \"that which\" to both, copy A only to 堅強."
+    },
+    {
+     "term": "徒",
+     "zhuyin": "ㄊㄨˊ",
+     "pinyin": "tú",
+     "gloss": "同一類的。跟第五十章的「生之徒」、「死之徒」同一個用法，不是「徒弟」。",
+     "gloss_en": "Those of the same kind, what belongs with something. Usage: as in chapter 50; not \"apprentice\"."
+    },
+    {
+     "term": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě",
+     "gloss": "句末語氣詞，表示判斷：「……是……」。甲本和傅奕本也有；王弼、河上公、嚴遵本沒有。",
+     "gloss_en": "Final particle that marks a judgement, \"A is B\". Usage: copy A and Fu Yi's text have it too; the Wang Bi, Heshang Gong and Yan Zun texts do not."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "嚴遵把道理說得更進一步：柔弱是神明和陽氣願意停留的地方，所以「柔弱滑潤，生之區宅也」，柔軟潤澤是生命的住宅；「堅強實滿，死之形象也」，堅硬塞滿是死亡的樣子。甲本在「柔弱」後面還有「微細」兩個字。",
+   "commentary_en": "Yan Zun takes it a step further: what is soft and weak is where spirit and the yang breath are willing to stay. So \"the soft, weak, smooth and moist is the dwelling of life\", while \"the hard, strong, solid and full is the likeness of death\". After 柔弱 copy A adds 微細, \"slight and small\"."
+  },
+  {
+   "id": "laozi76-003",
+   "paragraph": 2,
+   "text": "〔是〕以兵強則不朕，木強則兢。",
+   "chars": [
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "兵",
+     "zhuyin": "ㄅㄧㄥ",
+     "pinyin": "bīng"
+    },
+    {
+     "c": "強",
+     "zhuyin": "ㄑㄧㄤˊ",
+     "pinyin": "qiáng",
+     "br": "half"
+    },
+    {
+     "c": "則",
+     "zhuyin": "ㄗㄜˊ",
+     "pinyin": "zé"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "朕",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng",
+     "lo": [
+      [
+       "通假",
+       "勝"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "木",
+     "zhuyin": "ㄇㄨˋ",
+     "pinyin": "mù"
+    },
+    {
+     "c": "強",
+     "zhuyin": "ㄑㄧㄤˊ",
+     "pinyin": "qiáng",
+     "br": "half"
+    },
+    {
+     "c": "則",
+     "zhuyin": "ㄗㄜˊ",
+     "pinyin": "zé"
+    },
+    {
+     "c": "兢",
+     "zhuyin": "ㄍㄥˋ",
+     "pinyin": "gèng",
+     "lo": [
+      [
+       "或通假",
+       "㮓"
+      ]
+     ]
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "因此，軍隊強大就不能取勝，樹木強硬就走到了盡頭。",
+   "english": "This is why an army that is strong does not get the better of others, and a tree that is strong comes to its end.",
+   "notes": [
+    {
+     "term": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì",
+     "gloss": "補字：據王弼本。「是以」是因此。甲本這裡沒有「是以」兩個字，直接說「兵強則不勝」，所以用王弼本補；河上公、傅奕本也作「是以」，嚴遵本作「故」。",
+     "gloss_en": "Supplied from: the Wang Bi text. 是以 is \"because of this\". Usage: copy A has no 是以 here, so it cannot supply the word. The Heshang Gong and Fu Yi texts also have 是以, Yan Zun's 故."
+    },
+    {
+     "term": "兵",
+     "zhuyin": "ㄅㄧㄥ",
+     "pinyin": "bīng",
+     "gloss": "軍隊、武力。「兵」本來是兵器，也指軍隊；早期注家都講成軍隊，王弼說「强兵以暴於天下」，河上公說「強大之兵」。",
+     "gloss_en": "Troops, armed force. Usage: 兵 is first \"weapon\", then \"army\"; the early commentators take it as an army here."
+    },
+    {
+     "term": "則",
+     "zhuyin": "ㄗㄜˊ",
+     "pinyin": "zé",
+     "gloss": "就。連接條件和結果；兩個都是。",
+     "gloss_en": "Then. Usage: joins condition and result, both times."
+    },
+    {
+     "term": "朕",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng",
+     "gloss": "通假：朕 → 勝。戰勝。讀ㄕㄥˋ，不讀ㄓㄣˋ。「朕」平常是「我」，跟這裡無關；《說文》「勝」是「从力朕聲」，聲旁就是「朕」。甲本和王弼、河上公、嚴遵、傅奕本都作「勝」。",
+     "gloss_en": "Loan character: 朕 → 勝. To win, get the better of; read ㄕㄥˋ, not ㄓㄣˋ. Usage: 朕 \"I\" is the phonetic part of 勝, which copy A and all the received texts have."
+    },
+    {
+     "term": "兢",
+     "zhuyin": "ㄍㄥˋ",
+     "pinyin": "gèng",
+     "gloss": "或通假：兢 → 㮓。到盡頭、完結。照「㮓」讀ㄍㄥˋ，不讀ㄐㄧㄥ。「兢」平常見於「戰戰兢兢」，是小心害怕，放在這裡講不通。1980年的整理者讀作「㮓」；《說文》：「㮓：竟也。从木恆聲。」「竟」就是終了。甲本這裡寫「恆」，正好是「㮓」的聲旁。2014年的整理者認為是哪一個詞還沒有定論。本書暫依1980年的讀法，教育部辭典「兢」沒有這個音義。其他講法見爭議說明。",
+     "gloss_en": "Possible loan: 兢 → 㮓. To come to an end; read ㄍㄥˋ, not ㄐㄧㄥ. Usage: 兢 \"wary, fearful\" makes no sense here. The editors of 1980 read it as 㮓, which the Shuowen explains as \"to end\"; copy A has 恆, the phonetic part of 㮓. The editors of 2014 regard the question as still open, and we follow the 1980 reading only for the time being. See the dispute note."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "樹木強了會怎樣？各本用字不同，意思也不同。一、王弼本作「木強則兵」，注說「物所加也」：別的東西會加到它身上，照字面是招來兵器、刀斧。二、河上公、嚴遵、傅奕本作「共」。河上公說「本強大則枝葉共生其上」，樹幹強大，枝葉就一起長在它上面，壓在下面的是強的；嚴遵也說巨木的枝葉「共生其上」。宋代林希逸把「共」講成「拱」，樹長到兩手合圍那麼粗，「則將枯矣」。三、《列子．黃帝》引老聃的話作「兵彊則滅，木彊則折」，《淮南子．原道》也作「折」：強硬就會折斷。四、帛書乙本作「兢」，甲本作「恆」，都不是上面這些字。1980年的整理者讀作「㮓」，是終了；2014年的整理者認為還不能確定。他們也指出「兢」和上一行的「勝」押韻，「折」就不押韻，所以帛書大概不是「折」。本書暫依1980年的讀法。",
+   "disputed_note_en": "What happens to a strong tree? The texts have different words here, with different meanings. (1) The Wang Bi text has 木強則兵, with the comment \"it is what things are laid upon\": others set upon it, literally, it draws weapons or blades. (2) The Heshang Gong, Yan Zun and Fu Yi texts have 共 \"together\". Heshang Gong: \"when the trunk is strong and great, branches and leaves grow together upon it\", so that the strong is the one underneath; Yan Zun likewise has the leaves of the giant tree \"grow together upon it\". Lin Xiyi (Song) explains 共 as 拱, the girth that two hands can circle: grown so thick, the tree \"is about to wither\". (3) The Liezi, \"The Yellow Emperor\", quotes Lao Dan as saying \"when an army is strong it perishes, when a tree is strong it snaps\" (折), and the Huainanzi, \"Tracing the Way to Its Source\", also has 折. (4) Silk copy B has 兢 and copy A 恆, which are none of these. The editors of 1980 read the word as 㮓 \"to come to an end\"; those of 2014 hold that it cannot yet be decided. They also point out that 兢 rhymes with 勝 in the line before and 折 does not, so the silk probably did not mean 折. For the time being this book follows the 1980 reading.",
+   "commentary": "軍隊強，為什麼反而不能勝？王弼說強兵對天下施暴，是「物之所惡也，故必不得勝」，大家都厭惡它。河上公說它「輕戰樂殺，毒流怨結，眾弱為一強」，隨便開戰，喜歡殺人，結下仇怨，許多弱小的就聯合成一個強的。嚴遵舉秦、楚為例，說它們「去和弱而為剛強也」，丟掉了和順柔弱，所以滅亡。",
+   "commentary_en": "Why should a strong army not win? Wang Bi: a strong army that does violence to all under heaven \"is what others loathe, and so is sure not to win\". Heshang Gong: it \"goes lightly to war and delights in killing; its poison spreads and hatreds form, and the many weak become one strong\". Yan Zun gives Qin and Chu as his examples: they \"left harmony and weakness and became hard and strong\", and so they fell."
+  },
+  {
+   "id": "laozi76-004",
+   "paragraph": 2,
+   "text": "故強大居下，柔弱居上。",
+   "chars": [
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "強",
+     "zhuyin": "ㄑㄧㄤˊ",
+     "pinyin": "qiáng"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "居",
+     "zhuyin": "ㄐㄩ",
+     "pinyin": "jū"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "柔",
+     "zhuyin": "ㄖㄡˊ",
+     "pinyin": "róu"
+    },
+    {
+     "c": "弱",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "居",
+     "zhuyin": "ㄐㄩ",
+     "pinyin": "jū"
+    },
+    {
+     "c": "上",
+     "zhuyin": "ㄕㄤˋ",
+     "pinyin": "shàng"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "所以強大的在下面，柔弱的在上面。",
+   "english": "And so the strong and great have their place below, and the soft and weak have their place above.",
+   "notes": [
+    {
+     "term": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù",
+     "gloss": "所以。總結全章。傅奕本也有「故」；甲本和王弼、河上公、嚴遵本沒有。",
+     "gloss_en": "And so. Usage: draws the conclusion of the chapter. Fu Yi's text has it too; copy A and the Wang Bi, Heshang Gong and Yan Zun texts do not."
+    },
+    {
+     "term": "強大、柔弱",
+     "zhuyin": "ㄑㄧㄤˊ ㄉㄚˋ ㄖㄡˊ ㄖㄨㄛˋ",
+     "pinyin": "qiáng dà róu ruò",
+     "gloss": "強大的、柔弱的；形容詞當名詞用。傅奕本前一個作「堅強」，嚴遵本後一個作「小弱」，跟「強大」相對；甲本作「柔弱微細」。",
+     "gloss_en": "What is strong and great; what is soft and weak. Usage: adjectives used as nouns. Fu Yi's text has 堅強 for the first, Yan Zun's 小弱 \"small and weak\" for the second, and copy A 柔弱微細."
+    },
+    {
+     "term": "居",
+     "zhuyin": "ㄐㄩ",
+     "pinyin": "jū",
+     "gloss": "處在、位於。王弼、河上公、嚴遵、傅奕本作「處」，意思相同。",
+     "gloss_en": "To have one's place. Usage: the received texts have 處, with the same meaning."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "誰在上，誰在下？王弼就用樹來說明：在下的是「木之本也」，樹根；在上的是「枝條是也」，柔軟的枝條。河上公說蓋房子也是大木頭在下、小東西在上，又推到天道：「天道抑強扶弱，自然之效。」這正好接到下一章，高的壓低，低的抬高。嚴遵說到人：「眾人為大故居下，聖人為小故居上。」",
+   "commentary_en": "What is above and what is below? Wang Bi stays with the tree: below is \"the root of the tree\", above are \"the branches\", which bend. Heshang Gong adds that in building, too, large timbers go below and small pieces above, and goes on to the way of heaven: it \"holds down the strong and holds up the weak; that is how things work of themselves\". This leads straight into the next chapter, where the high is pressed down and the low raised. Yan Zun speaks of people: \"The many make themselves great, and so are placed below; the sage is small, and so is placed above.\""
+  }
+ ],
+ "paragraph_count": 2
+}

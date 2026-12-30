@@ -1,0 +1,59 @@
+# 老子・德道經 第七十五章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 人之飢也，/以亓取食𨁑~之多，/是以飢。
+Z: ㄖㄣˊ ㄓ ㄐㄧ ㄧㄝˇ ㄧˇ ㄑㄧˊ ㄑㄩˇ ㄕˊ ㄕㄨㄟˋ ㄓ ㄉㄨㄛ ㄕˋ ㄧˇ ㄐㄧ
+B: 人們挨餓，是因為徵取的糧稅太多，所以才挨餓。
+E: When people go hungry, it is because so much is taken in food tax; that is why they go hungry.
+N: 人之飢也|ㄖㄣˊ ㄓ ㄐㄧ ㄧㄝˇ|人們挨餓這件事。「之」放在主語和「飢」中間，讓它不能獨立成句，成為要解釋的話題；「也」在這裡停頓。下面兩句也用這個句式。王弼、河上公、傅奕本作「民」，嚴遵本和《後漢書．郎顗傳》引文也作「人」。|People's going hungry. Usage: 之 between subject and predicate turns the clause into a topic to be explained, and 也 marks the pause. The next two sentences are built in the same way. The Wang Bi, Heshang Gong and Fu Yi texts have 民 "the people"; Yan Zun's text and the quotation in the History of the Later Han have 人, like copy B.
+N: 以|ㄧˇ|因為。跟後面的「是以」（因此）配合：「……，以……，是以……」，先說結果，再說原因，最後把結果重說一遍。本章前三句都這樣。|Because. Usage: pairs with 是以 "therefore". Each of the first three sentences gives the result, then the cause, then the result once more.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。那個、他們的。照本書的講法，是指徵稅的一方，但這一句沒有說出是誰，見爭議說明。教育部辭典說「亓」是「其的古字」。|Variant form: 亓 → 其. The, their. Usage: as this book takes the line, of those who collect the tax, but the sentence does not name them; see the dispute note. An old way of writing 其.
+N: 取|ㄑㄩˇ|拿取、徵收。王弼、河上公、嚴遵、傅奕本都沒有這個字，也和《後漢書》的引文一樣，在「食稅」前面有「上」（在上位的人）。|To take, to levy. Usage: the received texts do not have it; they have 上 "those above" before "food tax".
+N: 食𨁑|ㄕˊ ㄕㄨㄟˋ|糧食的稅，用糧食交的稅。「食」讀ㄕˊ。如果依傳世本的「上食稅」，「食」也可以是動詞，靠稅收過活。|Tax on food, tax paid in grain. Usage: 食 is read ㄕˊ. In the received wording, 上食稅, it can also be a verb: those above live on the tax.
+N: 𨁑|ㄕㄨㄟˋ|或通假：𨁑 → 稅。稅，向人民徵收的東西。這個字左邊是「足」，右邊是「兌」，教育部辭典沒有收；《說文》「稅」是「从禾兌聲」，聲旁也是「兌」。甲本這個字从「辶」，也从「兌」。王弼、河上公、嚴遵、傅奕本都作「稅」，1980年的整理者也讀作「稅」，本書依這個讀法。2014年的整理者讀作「隧」（ㄙㄨㄟˋ），是道路、途徑，意思完全不同，見爭議說明。|Possible loan: 𨁑 → 稅. Tax. Usage: the character has 足 "foot" beside 兌, and the dictionary does not list it. 兌 is also the phonetic part of 稅, which all the received texts have; the editors of 1980 read it so too, and this book follows them. Copy A writes 兌 with 辶 "to go". The editors of 2014 read 隧 (ㄙㄨㄟˋ), "road, way", which gives a quite different sense; see the dispute note.
+D: 「取食𨁑」是什麼？一、稅。王弼、河上公、嚴遵、傅奕本都作「上食稅之多」，在上位的人收的糧稅太多。河上公：「以其君上稅食下太多」；東漢郎顗也引這句話，勸皇帝節儉。1980年的整理者讀「稅」，另外提到也可能讀「術」，是方法。二、途徑。2014年整理本從裘錫圭說，讀作「隧」，是道路：人們挨餓，是因為謀取食物的門路太多，大家都去做別的營生，種田的人就少了。理由是：帛書兩本這一句都沒有「上」，卻有「取」；「人」泛指一般人；而且本章三句寫法相同，都是為了某個目的去做，結果正好相反。這樣，錯不在徵稅的人，在人們自己。本書依早期注家讀「稅」；帛書沒有「上」，所以白話也不加。讀「隧」，「亓」（他們的）就直接指前面的「人」，文句更順，值得留意。
+DE: What is 取食𨁑? (1) Tax. The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts all have 上食稅之多: those above take too much in food tax. Heshang Gong: "because their ruler above taxes the food of those below too heavily". Lang Yi of the Later Han also quoted the line when he urged the emperor to live simply. The editors of 1980 read 稅, and mention that 術 "method" is possible too. (2) Ways. The 2014 edition, following the modern scholar Qiu Xigui, reads 隧 "road, way": people go hungry because they have too many ways of getting food; they all turn to other trades, and few are left to farm. The reasons are these: neither silk copy has "those above" in this line, but both have 取 "to take, get"; 人 means people in general; and the chapter's three sentences are built alike, each with something done for a purpose that brings about the opposite. The fault then lies not with the tax collectors but with people themselves. This book follows the early commentators and reads "tax"; since the silk has no "those above" here, the translation does not add it. With 隧 "ways", 亓 "their" refers simply to the "people" just named, and the line runs more smoothly, which is worth bearing in mind.
+K: 𨁑。維基文庫作「稅」；1980年和2014年兩種整理本都作「𨁑」。1980年讀作「稅」，又說或許是「術」；2014年認為讀「隧」較好。今印「𨁑」，暫讀作「稅」。
+KE: Reading: 𨁑. Wikisource has 稅; the 1980 and 2014 editions both have 𨁑. The 1980 edition reads it as 稅, or possibly 術; the 2014 edition prefers 隧. We print 𨁑 and for now read it as 稅.
+
+---
+T: 百生之不治也，/以亓上~之有以為也，/〔是〕以不治。
+Z: ㄅㄞˇ ㄒㄧㄥˋ ㄓ ㄅㄨˋ ㄓˋ ㄧㄝˇ ㄧˇ ㄑㄧˊ ㄕㄤˋ ㄓ ㄧㄡˇ ㄧˇ ㄨㄟˊ ㄧㄝˇ ㄕˋ ㄧˇ ㄅㄨˋ ㄓˋ
+B: 百姓不能安定有序，是因為在他們上面的人有所為而為，所以才不能安定有序。
+E: When the common people are not in good order, it is because those above them have something for the sake of which they act; that is why they are not in good order.
+N: 百生|ㄅㄞˇ ㄒㄧㄥˋ|古今字：生 → 姓。百姓，人民。「生」讀ㄒㄧㄥˋ，不讀ㄕㄥ。姓來自出生，《說文》說「姓」是「人所生也」，又說「生亦聲」；先寫「生」，後來加「女」旁作「姓」。第四十九章也這樣寫。甲本作「百姓」；王弼、河上公、嚴遵、傅奕本作「民」。|Older form: 生 → 姓. The people, literally "the hundred surnames"; 生 is read ㄒㄧㄥˋ, not ㄕㄥ. Usage: a surname comes with birth, and 姓 is 生 with 女 added. Chapter 49 has the same spelling. Copy A has 百姓, the received texts 民.
+N: 不治|ㄅㄨˋ ㄓˋ|不安定、治理不好。「治」跟「亂」相反。王弼、河上公、傅奕本作「難治」，很難治理；嚴遵本前面作「難治」，後面作「是以不治」。|Not in good order. Usage: 治 is the opposite of 亂 "disorder". The Wang Bi, Heshang Gong and Fu Yi texts have 難治 "hard to put in order".
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。他們的，指百姓；「亓上」是在他們上面的人，統治者。|Variant form: 亓 → 其. Their, of the people; 亓上 is "those above them", the rulers.
+N: 之|ㄓ|放在主語「亓上」和「有以為」中間，把整句變成一個原因，不是「的」。|Between the subject 亓上 and its predicate. Usage: it makes the whole clause into the cause; it is not a possessive.
+N: 有以為|ㄧㄡˇ ㄧˇ ㄨㄟˊ|為了什麼而做，做事另有目的。「以」後面省去賓語，讀成「有以／為」，不是現代的「以為」。「為」讀ㄨㄟˊ。第三十八章「上義為之，而有以為也」是同一個說法。|To have something for the sake of which one acts, an aim behind what one does. Usage: divide it 有以 + 為; it is not the modern 以為 "to think". 為 is read ㄨㄟˊ. Chapter 38 says the same of the highest rightness.
+N: 是|ㄕˋ|補字：據甲本。這。「是以」就是「因此」。王弼、河上公、嚴遵、傅奕本也有這個字。|Supplied from: silk copy A. This; 是以 is "because of this, therefore". Usage: all the received texts have it too.
+D: 「有以為」還是「有為」？乙本作「有以為」，甲本也有「以」；王弼、河上公、嚴遵、傅奕本都沒有「以」，作「有為」。「有為」是有所作為，毛病在做得太多：河上公說「以其君上多欲，好有為也」，人民受了影響，也變得虛偽難治。「有以為」是做事另有目的，毛病在動機：在上位的人為了自己的打算去做，百姓就不安定。王弼沒有單獨解釋這幾個字，只總說「民之所以僻，治之所以亂，皆由上不由其下也」：人民走偏、政治混亂，根源都在上面，不在下面。這一點各本相同。本書照帛書，譯作「有所為而為」。
+DE: "To have an aim in acting", or simply "to act"? Copy B has 有以為, and copy A also has 以. The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts lack 以 and have 有為. 有為 is "to act, take things in hand": the fault is in doing too much. Heshang Gong: "because their ruler above has many desires and is fond of taking action"; the people are changed by this and become false and hard to govern. 有以為 is "to have something for the sake of which one acts": the fault is in the motive. Those above act for ends of their own, and the people are not at peace. Wang Bi does not explain these words separately, but says of the whole: "That the people go astray and that government falls into disorder comes in every case from those above, not from those below." On this all the texts agree. This book follows the silk.
+
+---
+T: 民之輕死也，/以亓求生~之厚也，/是以輕死。
+Z: ㄇㄧㄣˊ ㄓ ㄑㄧㄥ ㄙˇ ㄧㄝˇ ㄧˇ ㄑㄧˊ ㄑㄧㄡˊ ㄕㄥ ㄓ ㄏㄡˋ ㄧㄝˇ ㄕˋ ㄧˇ ㄑㄧㄥ ㄙˇ
+B: 人民看輕死亡，是因為他們追求生活太過分，所以才看輕死亡。
+E: When the people hold death light, it is because they go to such lengths to live well; that is why they hold death light.
+N: 輕死|ㄑㄧㄥ ㄙˇ|把死看得很輕，不顧性命去冒險。「輕」是動詞，「以……為輕」。河上公：「輕入死地也」，輕易走進死地。跟第八十章的「重死」相反。|To hold death light, to risk one's life without a thought. Usage: 輕 "light" is used as a verb, "to regard as light". It is the opposite of 重死 in chapter 80, to take death as a weighty matter.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。他們，照本書的讀法指人民自己；也可以指在上位的人，見爭議說明。|Variant form: 亓 → 其. They, as this book takes it the people themselves; it could also be those above. See the dispute note.
+N: 求生|ㄑㄧㄡˊ ㄕㄥ|追求生活、追求活得好，不是現代的「在危險中求活命」。|To go after life and good living. Usage: not the modern sense, to struggle to survive in danger.
+N: 厚|ㄏㄡˋ|多、過度。跟「輕死」的「輕」相對：對生看得太重，對死反而看得輕。|Thick, heavy; to excess. Usage: it answers to 輕 "light": the more heavily life is weighed, the more lightly death.
+D: 是誰「求生之厚」？一、在上位的人。王弼、河上公、傅奕本作「以其上求生之厚」，有「上」字：統治者奉養自己太豐厚，人民活不下去，才看輕死亡。王弼總說前三句「皆由上不由其下也，民從上也」。二、人民自己。河上公本雖然有「上」，注卻說「以其求生活之道太厚，貪利以自危」，人民貪圖利益，讓自己陷入危險。嚴遵本沒有「上」，他也說人民「不顧其身」，是因為「欲名之榮而求生之厚也」。帛書兩本同樣沒有「上」，而前一句「亓上之有以為」就寫了「上」，所以本書依嚴遵和河上公的注，讀作人民自己。如果把前兩句的意思連下來，仍然可以說根源在上位的人。
+DE: Who is it that goes after life so heavily? (1) Those above. The Wang Bi, Heshang Gong and Fu Yi texts have 以其上求生之厚, with 上 "those above": the rulers provide for themselves so richly that the people cannot live, and so hold death light. Wang Bi says of all three sentences that it "comes in every case from those above, not from those below; the people follow those above". (2) The people themselves. Although the Heshang Gong text has "those above", its comment says "because their way of going after a living is too lavish; greedy for profit, they put themselves in danger". Yan Zun's text does not have "those above", and he too says that the people "give no thought to their own persons" because "they want the glory of a name and go after life to excess". Both silk copies likewise have no "those above" here, though they write the word in the sentence before. This book therefore follows Yan Zun and Heshang Gong's comment, and takes it of the people themselves. If the thought of the first two sentences is carried on, the root can still be said to lie with those above.
+
+@p2
+T: 夫唯无以生~為者，/是賢貴生。
+Z: ㄈㄨˊ ㄨㄟˊ ㄨˊ ㄧˇ ㄕㄥ ㄨㄟˊ ㄓㄜˇ ㄕˋ ㄒㄧㄢˊ ㄍㄨㄟˋ ㄕㄥ
+B: 正是不把求生當作一回事的人，勝過看重生命的人。
+E: It is just those who do not make a business of living who do better than those who prize life.
+N: 夫唯|ㄈㄨˊ ㄨㄟˊ|正是、只有。「夫」讀ㄈㄨˊ，不讀ㄈㄨ。「唯」把範圍收到後面說的這種人。|It is just …. Usage: 夫 is read ㄈㄨˊ; 唯 narrows the statement to the kind of person named next.
+N: 无|ㄨˊ|異體字：无 → 無。沒有、不。|Variant form: 无 → 無. Not to have, not to.
+N: 无以生為者|ㄨˊ ㄧˇ ㄕㄥ ㄨㄟˊ ㄓㄜˇ|不把「生」當成事情來做的人，不為求生而忙碌。「以生為」是拿「生」來作為要做的事；「為」讀ㄨㄟˊ。河上公說是「無以生為務者」，不把求生當作要務。|Those who do not make living their business. Usage: 以生為 is "to take life as the thing to work at"; 為 is read ㄨㄟˊ. Heshang Gong spells it out as "those who do not take life as their task".
+N: 是|ㄕˋ|這，指前面說的那種人。|This, that is, the kind of person just described. Usage: it takes up the words before it.
+N: 賢|ㄒㄧㄢˊ|勝過、比……好，動詞；不是「賢能的人」。王弼、河上公、嚴遵、傅奕本作「賢於」，「於」是「比」，意思更清楚；帛書兩本都沒有「於」。|To be better than, surpass; a verb. Usage: not "worthy person" here. The received texts have 賢於, with 於 "than" spelled out; neither silk copy has it.
+N: 貴生|ㄍㄨㄟˋ ㄕㄥ|把生命看得很貴重。「貴」是動詞，「以……為貴」。傅奕本前半句也作「無以生為貴者」，多一個「貴」。|To prize life. Usage: 貴 "precious" is used as a verb, "to regard as precious".
+C: 不為生命忙碌，為什麼反而更好？嚴遵說「無以生為，可以長久」，不刻意求生，反而能長久。河上公想到的是不受人支配的人：「爵祿不干於意，財利不入於身，天子不得臣，諸侯不得使」，官位和錢財打動不了他，天子、諸侯也支使不了他。《淮南子．道應》講佽非渡江的故事：兩條蛟纏住他的船，他把自己看成江裡的「腐肉朽骨」，拔劍跳下水，殺了蛟，全船的人都活了下來；書中就用老子這句話稱讚他。
+CE: Why is it better not to busy oneself with staying alive? Yan Zun: "Make no business of living, and you can last long." Heshang Gong thinks of people whom no one can command: "Rank and salary do not touch their thoughts, goods and profit do not come near their persons; the Son of Heaven cannot make subjects of them, and the feudal lords cannot send them on errands." The Huainanzi ("Responses of the Way") tells how Ci Fei was crossing the Yangzi when two river dragons coiled round his boat. Counting himself as no more than "rotten flesh and decaying bones" in the river, he drew his sword, leapt in and killed them, and everyone on board lived. The book praises him with this line of Laozi's.

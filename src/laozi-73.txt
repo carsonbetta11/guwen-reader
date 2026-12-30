@@ -1,0 +1,67 @@
+# 老子・德道經 第七十三章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 男於敢~則殺，/男於不敢~則栝。/〔此〕兩者，~或利或害。
+Z: ㄩㄥˇ ㄩˊ ㄍㄢˇ ㄗㄜˊ ㄕㄚ ㄩㄥˇ ㄩˊ ㄅㄨˋ ㄍㄢˇ ㄗㄜˊ ㄏㄨㄛˊ ㄘˇ ㄌㄧㄤˇ ㄓㄜˇ ㄏㄨㄛˋ ㄌㄧˋ ㄏㄨㄛˋ ㄏㄞˋ
+B: 把勇氣用在「敢」上，就會被殺；把勇氣用在「不敢」上，就能活命。這兩種，有的有利，有的有害。
+E: Put your courage into daring, and you are killed; put your courage into not daring, and you stay alive. Of the two, one does good and one does harm.
+N: 男|ㄩㄥˇ|異體字：男 → 勇。勇敢；兩個「男」都是。讀ㄩㄥˇ，不讀ㄋㄢˊ。帛書這個字上面是「田」，下面是「力」，樣子正好和「男人」的「男」一樣，但是意思是「勇」；為什麼這樣寫，還沒有定論。第六十七章「故能男」也這樣寫。王弼、河上公、嚴遵、傅奕本都作「勇」。|Variant form: 男 → 勇. Brave, courage; both times. Read ㄩㄥˇ, not ㄋㄢˊ. Usage: the character on the silk has 田 over 力, which happens to be the shape of 男 "man", but the word is 勇, as in chapter 67. Why it was written so is not settled. All the received texts have 勇.
+N: 男於敢、男於不敢|ㄩㄥˇ ㄩˊ ㄍㄢˇ ㄩㄥˇ ㄩˊ ㄅㄨˋ ㄍㄢˇ|「於」是「在……方面」：勇氣用在敢做，勇氣用在不敢做。河上公：「勇於不敢有為，則活其身。」「不敢」平常是膽小，這裡卻也需要勇氣：敢於停手、退讓。|Brave in daring, brave in not daring. Usage: 於 marks the matter in which the courage is shown. 不敢 is not cowardice here: to hold back and give way takes courage too.
+N: 則|ㄗㄜˊ|就。連接條件和結果。|Then. Usage: links a condition to its result.
+N: 殺|ㄕㄚ|被殺。沒有「被」字，要從上下文看出來。王弼：「必不得其死也」，一定不得好死。|To be killed. Usage: the passive is not marked; the context shows it. Wang Bi: such a person is sure not to die a natural death.
+N: 栝|ㄏㄨㄛˊ|通假：栝 → 活。活命，和「殺」相反。讀ㄏㄨㄛˊ，不讀ㄍㄨㄚ。「栝」平常指箭末端扣弦的部分，《說文》說是「炊竈木」，都和活命無關；兩個字今天右邊都寫作「舌」，所以借用。甲本也寫「栝」；王弼、河上公、嚴遵、傅奕本都作「活」，《淮南子．道應》引作「勇於不敢則活」。教育部辭典「栝」沒有這個音義。|Loan character: 栝 → 活. To live, stay alive; read ㄏㄨㄛˊ, not ㄍㄨㄚ. Usage: 栝 is properly the notched end of an arrow, or a stick for the kitchen fire. The two characters share the right-hand part now written 舌. Copy A also has 栝; the received texts and the Huainanzi's quotation have 活.
+N: 此|ㄘˇ|補字：據王弼本。這。甲本這裡也殘缺，所以用王弼本補；河上公、傅奕本也作「此兩者」，嚴遵本作「常知此兩者」。|Supplied from: the Wang Bi text. These. Usage: copy A is broken here too. The Heshang Gong and Fu Yi texts also have 此兩者; Yan Zun's has 常知此兩者, "always know these two".
+N: 或……或……|ㄏㄨㄛˋ ㄏㄨㄛˋ|有的……有的……，把「兩者」分開來說；不是「也許」，也不是「或者」。|One … the other …; some … some …. Usage: divides up "the two". It is not the modern "perhaps" or "or".
+D: 「兩者」怎樣「或利或害」？一、兩種勇氣，一利一害。河上公說「活身為利，殺身為害」，兩者是「敢與不敢」。王弼說「俱勇而所施者異，利害不同」：同樣是勇，用的地方不同，結果就不同。二、嚴遵講的是生殺：剛強果決的人勇於殺，柔和謹慎的人勇於不殺，各「得善之半」；兩種都可能帶來福，也都可能帶來禍：「或殺之而為福，或殺之而為賊」，而且「二者深微，莫能窮測」。這樣，利害就不能一一對定，跟下一句「孰知亓故」接得很緊。本書依王弼、河上公，因為上文已經說了一個「殺」、一個「栝」。
+DE: In what way does each of "the two" do good or harm? (1) There are two kinds of courage, one good and one harmful. Heshang Gong: "To keep oneself alive is the good; to get oneself killed is the harm", and the two are "daring and not daring". Wang Bi: "Both are courage, but what it is spent on differs, and so the good and the harm are not the same." (2) Yan Zun speaks of sparing and killing. The hard and resolute are brave in killing, the soft and careful are brave in not killing, and each "has half of what is good". Either may bring good fortune, and either may bring ruin: "sometimes one kills and it turns out a blessing, sometimes one kills and it turns out a harm"; and "the two are deep and subtle, and no one can get to the bottom of them". Good and harm can then not be matched one to one, which leads closely into the next sentence, "who can tell the reason?" This book follows Wang Bi and Heshang Gong, because the lines before have just said that the one is killed and the other lives.
+C: 《淮南子．人間》用一個故事講這句話。秦牛缺在山中遇到強盜，車馬衣服都被搶走，他卻毫無懼色，還說出一番大道理。強盜怕這樣的人見了國君，會來對付他們，就回頭把他殺了。書中評論他「能勇於敢，而未能勇於不敢也」：他有不怕的勇氣，卻沒有收斂的勇氣。
+CE: The Huainanzi ("Among People") has a story for this line. In the mountains Niu Que of Qin met robbers, who took his carts, horses and clothes. He showed no fear at all, and even gave them a fine speech. The robbers were afraid that such a man, once he had the ear of a king, would come after them, so they turned back and killed him. The book's verdict: "He was able to be brave in daring, but not yet able to be brave in not daring." He had the courage to be unafraid, but not the courage to hold back.
+K: 男（兩處）。維基文庫和1980年整理本作「勇」；2014年整理本印作「男」，讀作「勇」。今印「男」，同第六十七章。
+KE: Reading: 男 (twice). Wikisource and the 1980 edition have 勇; the 2014 edition prints 男 and reads it as 勇. We print 男, as in chapter 67.
+
+---
+T: 天之所亞，~孰知亓故？
+Z: ㄊㄧㄢ ㄓ ㄙㄨㄛˇ ㄨˋ ㄕㄨˊ ㄓ ㄑㄧˊ ㄍㄨˋ
+B: 天所厭惡的，誰知道其中的緣故呢？
+E: There are things that heaven loathes; who can tell the reason?
+N: 天之所亞|ㄊㄧㄢ ㄓ ㄙㄨㄛˇ ㄨˋ|天所厭惡的事。「所」放在動詞前面，指動作的對象：「所亞」就是厭惡的東西。河上公說天厭惡的是「有為」：「惡有為也」。|What heaven loathes. Usage: 所 before a verb makes "that which". Heshang Gong says that what heaven loathes is people taking action (有為).
+N: 亞|ㄨˋ|通假：亞 → 惡。厭惡、討厭。讀ㄨˋ，不讀ㄧㄚˋ。「亞」平常是次一等，和厭惡無關；《說文》「惡」是「从心亞聲」，聲旁就是「亞」，所以可以只寫「亞」。王弼、河上公、嚴遵、傅奕本都作「惡」，《釋文》「烏路反」。第四十二章也這樣寫。|Loan character: 亞 → 惡. To loathe, dislike; read ㄨˋ, not ㄧㄚˋ. Usage: 亞 "second in rank" is the phonetic part of 惡, which all the received texts have. Chapter 42 has the same spelling.
+N: 孰|ㄕㄨˊ|誰。王弼：「孰，誰也。」用問句表示很少有人知道，或沒有人知道。|Who. Usage: the question implies that few know, or no one.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。它的，指天厭惡的事。教育部辭典說「亓」是「其的古字」。|Variant form: 亓 → 其. Its, of heaven's loathing. Usage: an old way of writing 其.
+N: 故|ㄍㄨˋ|緣故、原因，名詞；不是「所以」。|Reason, cause. Usage: a noun here, not "therefore".
+D: 一、有沒有下一句？王弼、河上公、傅奕本接著說「是以聖人猶難之」；乙本沒有，嚴遵本也沒有。第六十三章有幾乎一樣的「是以𦔻人猷難之」，所以1980年的整理者認為，這一句是從那裡重複過來的。二、到底有沒有人知道？王弼說「言誰能知天下之所惡意故邪？其唯聖人」：只有聖人知道，而連聖人都覺得勇敢這件事很難。河上公說「誰能知天意之故而不犯」，重點是人很難不觸犯。嚴遵說「天心所惡，莫之能辨」，沒有人能分辨。本書照乙本只留問句，不替它回答。
+DE: (1) Is there another sentence after this one? The Wang Bi, Heshang Gong and Fu Yi texts go on: "and so even the sage finds it hard". Copy B does not have it, nor does Yan Zun's text. Chapter 63 has almost the same line, and the editors of 1980 therefore think that it was repeated from there. (2) Does anyone know the reason? Wang Bi: "This says: who can know what it is that all under heaven loathes, and why? Only the sage"; and even the sage finds the matter of courage and daring hard. Heshang Gong: "Who can know the reason of heaven's intent and so not offend against it?" His point is how hard it is not to offend. Yan Zun: "What heaven's heart loathes, no one is able to make out." This book keeps to copy B: it leaves the question standing and does not answer it.
+
+@p2
+T: 天之道，/不單~而善朕，/不言~而善應，/弗召~而自來，/單~而善謀。
+Z: ㄊㄧㄢ ㄓ ㄉㄠˋ ㄅㄨˋ ㄓㄢˋ ㄦˊ ㄕㄢˋ ㄕㄥˋ ㄅㄨˋ ㄧㄢˊ ㄦˊ ㄕㄢˋ ㄧㄥˋ ㄈㄨˊ ㄓㄠˋ ㄦˊ ㄗˋ ㄌㄞˊ ㄊㄢˇ ㄦˊ ㄕㄢˋ ㄇㄡˊ
+B: 天的道，不作戰卻善於得勝，不說話卻善於回應，不召喚，萬物卻自己到來，坦蕩寬平卻善於謀劃。
+E: The way of heaven fights no battle, and yet is skilled at winning; it says nothing, and yet is skilled at answering; it sends out no call, and yet things come of themselves; it is level and open, and yet is skilled at planning.
+N: 天之道|ㄊㄧㄢ ㄓ ㄉㄠˋ|天運行的方式。單獨成一行，是下面四行共同的主語。|The way of heaven, how heaven goes about things. Usage: it stands alone as the subject of all four lines that follow.
+N: 不單|ㄅㄨˋ ㄓㄢˋ|通假：單 → 戰。不作戰。這是第一個「單」，讀ㄓㄢˋ，不讀ㄉㄢ。「單」平常是單獨，和作戰無關；《說文》「戰」是「从戈單聲」，聲旁就是「單」。第六十七、六十八章也這樣寫。王弼、河上公、嚴遵、傅奕本這裡不作「戰」，作「爭」，見爭議說明。|Loan character: 單 → 戰. Not to do battle. Usage: this is the first 單 in the sentence, read ㄓㄢˋ, not ㄉㄢ. 單 "single" is the phonetic part of 戰; chapters 67 and 68 have the same spelling. The received texts have another word here, 爭 "to contend"; see the dispute note.
+N: 而|ㄦˊ|卻。四行都是「不做什麼，卻得到什麼」，前後意思相反，所以是轉折。|And yet. Usage: in all four lines it joins two halves that seem to pull against each other.
+N: 朕|ㄕㄥˋ|通假：朕 → 勝。得勝。讀ㄕㄥˋ，不讀ㄓㄣˋ。「朕」平常是「我」，跟這裡無關；《說文》「勝」是「从力朕聲」，聲旁就是「朕」。王弼、河上公、嚴遵、傅奕本都作「勝」。第六十七、六十八章也這樣寫。|Loan character: 朕 → 勝. To win; read ㄕㄥˋ, not ㄓㄣˋ. Usage: 朕 "I" is the phonetic part of 勝, which all the received texts have. Chapters 67 and 68 have the same spelling.
+N: 應|ㄧㄥˋ|回應。讀ㄧㄥˋ，不讀ㄧㄥ。河上公：「天不言，萬物自動以應時」，天不說話，萬物自己隨著時節動起來。王弼說的是吉凶：「順則吉，逆則凶。」|To answer, respond; read ㄧㄥˋ, not ㄧㄥ. Usage: for Heshang Gong it is the things that move with the seasons; for Wang Bi heaven answers with good or bad fortune.
+N: 弗召|ㄈㄨˊ ㄓㄠˋ|不召喚它們。「弗」是「不」，後面的動詞常省去賓語。王弼、河上公、嚴遵、傅奕本作「不召」。王弼：「處下則物自歸」，處在低處，萬物自然歸向它。|Does not call them. Usage: 弗 is "not", often before a verb whose object is left out. The received texts have 不. Wang Bi: stay low, and things come home of themselves.
+N: 單|ㄊㄢˇ|通假：單 → 坦。寬平、坦蕩。這是第二個「單」，讀ㄊㄢˇ；同一句裡，同一個字代表兩個不同的詞，要看上下文分辨：前面說「不……而善朕」，是作戰；這裡形容怎樣謀劃，是坦蕩。「單」和「坦」讀音相近，嚴遵本正作「坦然」，1980年和2014年的整理者也讀作「坦」。甲本作「彈」，以「單」為聲旁。別的本子用字不同，見爭議說明。|Loan character: 單 → 坦. Level, open, at ease. Usage: this is the second 單, read ㄊㄢˇ. One character stands for two different words in a single sentence, and only the context tells them apart. 單 and 坦 are close in sound; Yan Zun's text has 坦, and the editors of 1980 and 2014 read it so. Copy A has 彈, which has 單 as its phonetic part. For the other readings see the dispute note.
+N: 謀|ㄇㄡˊ|謀劃。《說文》：「慮難曰謀」，考慮難事叫「謀」。這裡沒有「暗算」的壞意思。|To plan, think ahead. Usage: no sense of scheming against anyone here.
+D: 一、不戰還是不爭？乙本作「單」，讀「戰」，是不打仗；王弼、河上公、嚴遵、傅奕本都作「爭」，範圍更廣。王弼說「天唯不爭，故天下莫能與之爭」；河上公說「天不與人爭貴賤，而人自畏之」。二、第二個「單」是哪個詞？嚴遵本作「坦然」；陸德明說「梁王尚鍾會孫登張嗣本有此」，又說「坦，平大貌」，就是平坦寬大。王弼、河上公本作「繟然」，河上公說「繟，寬也」，寬緩不急；《說文》「繟」是「帶緩也」，衣帶寬鬆。傅奕本作「默然」，是沉默不說。「坦、繟」都是從容，「默」卻是不出聲。帛書的「單」跟「默」的字形、聲音都不接近，本書依嚴遵本和整理者讀「坦」。
+DE: (1) Not doing battle, or not contending? Copy B's 單 is read 戰 "to do battle". The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts all have 爭 "to contend", which is wider. Wang Bi: "Just because heaven does not contend, no one under heaven is able to contend with it." Heshang Gong: "Heaven does not contend with people over high and low, and people of themselves hold it in awe." (2) Which word is the second 單? Yan Zun's text has 坦然. Lu Deming says that the texts of Wang Shang, Zhong Hui, Sun Deng and Zhang Si have this word, and explains it as "level and large". The Wang Bi and Heshang Gong texts have 繟然; Heshang Gong says "繟 is wide", that is, unhurried, and the Shuowen explains the character as a sash worn loose. Fu Yi's text has 默然, "in silence". 坦 and 繟 both describe being at ease; 默 is making no sound. Copy B's 單 is close to 默 neither in shape nor in sound. This book follows Yan Zun's text and the editors in reading 坦.
+C: 天從容寬平，怎麼會善於謀劃？王弼說天「先事而設誠，安而不忘危，未召而謀之」：事情還沒發生就先準備，平安時不忘記危險。別人看不見它忙，是因為它早就想在前面了。
+CE: How can heaven be so open and at ease and yet be skilled at planning? Wang Bi says that it "sets out its good faith before the event, does not forget danger while all is safe, and plans for things before they are called". No one sees it hurry, because it has thought ahead.
+
+---
+T: 天罔𧙔𧙔，~疏而不失。
+Z: ㄊㄧㄢ ㄨㄤˇ ㄏㄨㄟ ㄏㄨㄟ ㄕㄨ ㄦˊ ㄅㄨˋ ㄕ
+B: 天的網廣大無邊，網眼稀疏，卻什麼也不會漏失。
+E: Heaven's net reaches out, broad beyond measure; the gaps in it are wide, and yet it loses nothing.
+N: 罔|ㄨㄤˇ|古今字：罔 → 網。捕捉鳥獸、魚的網。「罔」後來多用作「沒有」、「欺騙」，就另外加「糸」寫成「網」；教育部辭典說「罔」是「網的初文」。《說文》寫作「网」：「庖犧所結繩以漁」，伏羲（庖犧）結繩做來捕魚的。王弼、河上公、嚴遵、傅奕本都作「網」。|Older form: 罔 → 網. A net. Usage: 罔 came to be used mostly for "not have" and "deceive", and the net was then written 網, with "thread" added. All the received texts have 網.
+N: 𧙔𧙔|ㄏㄨㄟ ㄏㄨㄟ|異體字：𧙔 → 恢。寬闊廣大的樣子。帛書只寫一個「𧙔」，後面加重複號「﹦」，表示前面的字再讀一次。這個字左邊是「衤」，右邊是「圣」，教育部辭典沒有收，照「恢」讀ㄏㄨㄟ；王弼、河上公、嚴遵、傅奕本都作「恢恢」。河上公：「天所網羅恢恢甚大」。|Variant form: 𧙔 → 恢. Vast, spreading wide. Usage: the silk writes the character once, with the repeat mark ﹦: the character before it is read again. The dictionary does not list 𧙔; the received texts all have 恢恢.
+N: 疏|ㄕㄨ|稀疏，指網眼大，跟「密」相反。|Loose, wide apart. Usage: of the openings in the net; the opposite of "close-woven".
+N: 失|ㄕ|漏掉、放過。|To lose, let go. Usage: here of a net that lets something through.
+C: 網眼大，照理會漏，天的網卻不漏。河上公說天「司察人善惡，無有所失」，把天看成監察的人。嚴遵卻說並沒有誰在抓：「為善者自賞，造惡者自刑」，做好事的人自己得到獎賞，做壞事的人自己受到懲罰，所以誰也逃不掉。
+CE: A net with wide openings ought to let things through, but heaven's net does not. Heshang Gong pictures heaven as an overseer that "watches over people's good and evil and misses nothing". Yan Zun says that no one is doing the catching: "Those who do good reward themselves; those who make evil punish themselves." That is why no one gets away.
+K: 𧙔𧙔。維基文庫作「恢」加重複號；1980年和2014年兩種整理本都作「𧙔」加重複號，2014年讀作「恢恢」。今從兩種整理本的字形。
+KE: Reading: 𧙔𧙔. Wikisource has 恢 with the repeat mark; the 1980 and 2014 editions both have 𧙔 with the mark, and 2014 reads it as 恢恢. We print the form in the two editions.

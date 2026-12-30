@@ -420,3 +420,14 @@ Everything above applies, with the same look and features. Only these things are
 - 三寶 in English: tender care, sparing use, not daring to go ahead of all under heaven.
 - Zhuyin exceptions: 宵 ㄒㄧㄠˋ, 市 ㄔˊ, 茲 ㄘˊ, 檢 ㄐㄧㄢˇ, 男 ㄩㄥˇ, 敢 ㄍㄨˋ, 單 ㄓㄢˋ, 朕 ㄕㄥˋ, 肥 ㄆㄟˋ, 又 ㄧㄡˇ, 乃 ㄖㄥˊ, 依 ㄞ, 畏 (= 威) ㄨㄟ, 罷 ㄅㄧˇ. 𤥯 borrows the card of 寶, 𠇺 that of 狎.
 - Repeat marks: 67 大; 69 無敵 (phrase); 70 知; 71 知, 病; 72 畏.
+
+**Chapters 73 to 79** (published 2026-12-30; the end of the 德經): 28 sentences, 16 disputed. Text settled from 維基文庫, 1980, 2014 and the photographs as above.
+- Disputed: 73, 3 of 4 (兩者; the missing 猶難之 line; 單 = 戰 or 爭, 坦/繟/默). 74, 2 of 4 (畸 and who kills; 司殺者). 75, 3 of 4 (𨁑: 稅/隧; 有以為/有為; whose 求生). 76, 1 of 4 (兢/兵/共/折). 77, 3 of 4 (張弓; 奉於天/奉天下; 弗又/不恃). 78, 2 of 4 (水/柔; 訽/垢). 79, 2 of 4 (左/右 tally; 徹).
+- 校字: 73 s1 (男), s4 (𧙔); 74 s1 (䂂, a blotted 畏); 75 s1 (𨁑); 76 s1 (恆, 椊, 𣒞); 77 s3 (者); 78 s1 (無), s2 (莫), s3 (訽); 79 s3 (勶), s4 (人). Only 2014 reads 莫 and 人.
+- 75 s1 is a real split: 1980 reads 𨁑 as 稅, tax; 2014, after 裘錫圭, as 隧, "ways of getting food". The book follows 稅 with the early commentators and says that neither silk copy has 上 "those above" here.
+- 76: the character before 信 is 骨 + 恆, in no dictionary and not typable: 恆 is printed, marked 存疑, and glossed "stiff" as a guess. 兢 is read provisionally as 㮓 "come to an end" (1980); 2014 leaves it open.
+- 單 in 73 s3 stands for two words, 戰 and 坦. 78 s1 writes 無 in full, like 69 s3.
+- Fills longer than the gap, kept by the rule and said so: 74 吾將, 77 有以取, 78 也, 79 夫. In 78 the fills combine 甲本 with 傅奕本 (而攻, 先; 之能); the note names both.
+- Zhuyin exceptions: 男 ㄩㄥˇ, 栝 ㄏㄨㄛˊ, 亞 ㄨˋ, 單 ㄓㄢˋ and ㄊㄢˇ, 朕 ㄕㄥˋ, 𧙔 ㄏㄨㄟ, 䂂 ㄐㄩˋ, 畸 ㄑㄧˊ, 又 ㄧㄡˇ, 𨁑 ㄕㄨㄟˋ, 生 (百生) ㄒㄧㄥˋ, 信 ㄕㄣ, 椊 ㄘㄨㄟˋ, 𣒞 ㄎㄨ, 兢 ㄍㄥˋ, 酉 ㄧㄡˊ, 印 ㄧˋ, 云 ㄙㄨㄣˇ, 訽 ㄍㄡˋ, 禾 ㄏㄜˊ, 芥 ㄑㄧˋ, 勶 ㄔㄜˋ, 𦔻 ㄕㄥˋ. Cards borrowed: 𧙔 恢, 䂂 懼, 𨁑 稅, 椊 脆, 𣒞 枯, 勶 徹, 訽 詬. No card: 㮓.
+- Repeat marks: 73 𧙔.
+- After 79 the silk has the title 《德》 and the scribe's count 三千卌一 (3,041); the chapter `source` note says so.

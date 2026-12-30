@@ -1,8 +1,9 @@
 <!doctype html>
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<script>/* the reader's chosen theme, before anything is drawn; with none chosen the page follows the device */try{const t=JSON.parse(localStorage.getItem('zz-reader-v1')).theme;if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
 <title>來源與授權・莊子 Reader</title>
 <style>
-:root{color-scheme:light dark}
+:root{color-scheme:light dark}:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 body{margin:0;background:light-dark(#f4f1e8,#17160f);color:light-dark(#24221d,#e8e2d2);font:16px/1.75 "PingFang TC","Heiti TC","Noto Sans TC",system-ui,sans-serif}
 main{max-width:46rem;margin:0 auto;padding:32px 20px 80px;overflow-wrap:anywhere}
 h1{font-size:26px;font-weight:500}h2{font-size:18px;font-weight:600;margin:32px 0 6px}h4{margin:16px 0 4px;font-weight:600}

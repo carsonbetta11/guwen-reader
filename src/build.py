@@ -6,6 +6,22 @@ BOPO = re.compile(r'^˙?[ㄅ-ㄩㆠ-ㆿ]{1,3}[ˊˇˋ]?$')
 def is_han(ch):
     return unicodedata.category(ch) == 'Lo' and not ('㄀' <= ch <= 'ㄯ')
 sents, para, cur, errs = [], 0, None, []
+LOAN = re.compile(r'(或通假|通假|古今字|異體字)：(.) → (.)。')
+def mark_loans(sid, chars, notes, only):
+    """Put each 通假 label (guide §5a) on the characters it covers, so their 字卡 shows the word meant (guide §9).
+    A label covers every occurrence in the sentence read as the note reads it; LN: narrows that."""
+    for n in notes:
+        hans = [c for c in n['term'] if is_han(c)]
+        nz = n['zhuyin'].replace('、', ' ').split()
+        for kind, a, b in LOAN.findall(n['gloss']):
+            occ = [c for c in chars if c['c'] == a and c['zhuyin']]
+            if a in only:
+                occ = [occ[i - 1] for i in only[a]]
+            elif a in hans and len(nz) == len(hans):
+                occ = [c for c in occ if c['zhuyin'] == nz[hans.index(a)]]
+            if not occ: errs.append(f'{sid} loan {a} → {b} covers no character')
+            for c in occ:
+                if [kind, b] not in c.setdefault('lo', []): c['lo'].append([kind, b])
 def flush():
     global cur
     if cur and cur.get('T'):
@@ -26,6 +42,9 @@ for raw in open(SRC, encoding='utf-8'):
         parts = v.split('|')
         if len(parts) != 4 or not parts[3].strip(): errs.append(f'bad note (need term|zhuyin|gloss|gloss_en): {v[:40]}')
         else: cur['N'].append({'term': parts[0], 'zhuyin': parts[1], 'pinyin': zy2py(parts[1]), 'gloss': parts[2], 'gloss_en': parts[3].strip()})
+    elif k == 'LN':  # which occurrences a loan label covers, when not all with the same reading: LN: 以=1
+        a, _, nums = v.partition('=')
+        cur.setdefault('LN', {})[a] = [int(x) for x in nums.split(',')]
     elif k in ('T','Z','B','E','D','DE','C','CE','K','KE'):
         cur[k] = v
     else:
@@ -65,6 +84,7 @@ for i, s in enumerate(sents, 1):
         else:
             # note zhuyin must agree with the sentence's zhuyin when the term occurs verbatim
             pass
+    mark_loans(sid, chars, s['N'], s.get('LN', {}))
     rec = {'id': sid, 'paragraph': s['p'], 'text': re.sub('[/~^]', '', s['T']), 'chars': chars,
            'baihua': s['B'], 'english': s['E'], 'notes': s['N'],
            'disputed': bool(s.get('D')), 'disputed_note': s.get('D', '')}

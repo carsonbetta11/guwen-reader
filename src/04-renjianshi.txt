@@ -150,6 +150,7 @@ CE: Guo Xiang: "If he does not believe and accept you, he will say you are compe
 ---
 T: 且苟為悅賢而惡不肖，惡用而求有以異？
 Z: ㄑㄧㄝˇ ㄍㄡˇ ㄨㄟˊ ㄩㄝˋ ㄒㄧㄢˊ ㄦˊ ㄨˋ ㄅㄨˋ ㄒㄧㄠˋ ㄨ ㄩㄥˋ ㄦˊ ㄑㄧㄡˊ ㄧㄡˇ ㄧˇ ㄧˋ
+LN: 而=2
 B: 再說，如果衛君真的喜愛賢人、厭惡不賢的人，哪裡還用得著你去表現得與眾不同呢？
 E: And if he truly delights in the worthy and hates the worthless, what need is there for you to seek to be something different?
 N: 苟|ㄍㄡˇ|如果。|If.
@@ -1436,6 +1437,7 @@ CE: Guo Xiang: "When shamans and priests perform the rite of dispelling, they re
 ---
 T: 此皆巫祝以知之矣，所以為不祥也，此乃神人之所以為大祥也。
 Z: ㄘˇ ㄐㄧㄝ ㄨ ㄓㄨˋ ㄧˇ ㄓ ㄓ ㄧˇ ㄙㄨㄛˇ ㄧˇ ㄨㄟˊ ㄅㄨˋ ㄒㄧㄤˊ ㄧㄝˇ ㄘˇ ㄋㄞˇ ㄕㄣˊ ㄖㄣˊ ㄓ ㄙㄨㄛˇ ㄧˇ ㄨㄟˊ ㄉㄚˋ ㄒㄧㄤˊ ㄧㄝˇ
+LN: 以=1
 B: 這些都是巫祝早已知道的，他們把這些看作不吉祥，而這正是神人看作最吉祥的。
 E: All this the shamans and priests already know, and it is what they take to be ill-omened. It is just what the Spirit Person takes to be the greatest good omen.
 N: 巫祝|ㄨ ㄓㄨˋ|主持祭祀、與鬼神溝通的人。成疏：「女曰巫，男曰覡。祝者，執板讀祭文者也。」|Shamans and priests who deal with the spirits.

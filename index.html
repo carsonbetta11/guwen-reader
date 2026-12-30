@@ -225,10 +225,14 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"Iowan Old Style","Pala
 #cc .hd{display:flex;align-items:center;gap:12px;margin-bottom:6px}
 #cc .big{font-family:var(--text);font-size:40px;line-height:1}
 #cc .vn{font-size:13px;color:var(--soft)}
+#cc .to{font-size:22px;color:var(--soft);margin:0 -4px}
+#cc h4.of{font-family:var(--text);font-size:24px;font-weight:400;margin:14px 0 2px;padding-top:8px;border-top:2px solid var(--rule)}
+#cc .hd+h4.of{margin-top:4px}
+#cc h4.of+.rd{border-top:0;margin-top:0}
 #cc .x{margin-left:auto;width:30px;height:30px;border-radius:6px;font-size:14px;color:var(--soft)}
 #cc .x:hover{background:var(--hl)}
 #cc .rd{border-top:1px solid var(--rule);padding-top:8px;margin-top:8px}
-#cc .rd:first-of-type{border-top:0;margin-top:0}
+#cc .hd+.rd{border-top:0;margin-top:0}
 #cc .zy{font-family:var(--zyf);font-size:16px;color:var(--zh);letter-spacing:.06em;margin:0 0 4px}
 #cc .zy .pyc{font-size:16px;margin-left:10px}
 #cc .zy small{font-size:12px;color:var(--soft);letter-spacing:0;margin-left:8px}
@@ -367,7 +371,7 @@ const charsHTML=(chars,end='')=>{
  const groups=[],marks=[];let pre='';
  for(const o of chars){
   if(o.al)marks.push([groups.length,'lead']);
-  if(o.zhuyin){groups.push(pre+'<span class="ch'+(o.fill?' fl':'')+'" data-c="'+esc(o.c)+'"><span class="hc">'+(o.pinyin?'<span class="py" aria-hidden="true">'+esc(o.pinyin)+'</span>':'')+'<span class="h">'+esc(o.c)+'</span></span>'+zyHTML(o.zhuyin)+'</span>');pre='';}
+  if(o.zhuyin){groups.push(pre+'<span class="ch'+(o.fill?' fl':'')+'" data-c="'+esc(o.c)+'" data-zy="'+esc(o.zhuyin)+'"'+(o.lo?' data-lo="'+esc(o.lo.map(l=>l.join(':')).join(' '))+'"':'')+'><span class="hc">'+(o.pinyin?'<span class="py" aria-hidden="true">'+esc(o.pinyin)+'</span>':'')+'<span class="h">'+esc(o.c)+'</span></span>'+zyHTML(o.zhuyin)+'</span>');pre='';}
   else if(OPEN.includes(o.c)){pre+=punct(o.c);}
   else if(groups.length){groups[groups.length-1]+=punct(o.c);}
   else{pre+=punct(o.c);}
@@ -530,16 +534,33 @@ if(st.sc==='s') setTimeout(()=>loadOCC().catch(()=>{}),800);
 let DICT=null, dictP=null;
 const loadDict=()=>dictP||(dictP=fetch('chapters/dict.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(d=>DICT=d).catch(()=>{dictP=null;return null;}));
 const cc=$('#cc'); let ccFor=null;
-const ccHTML=c=>{
- const d=DICT&&DICT.chars[c];
- let h='<div class="hd"><span class="big" lang="zh-Hant">'+esc(c)+'</span>'+(d&&d.variant_of?'<span class="vn">「'+esc(d.variant_of)+'」的異體字・variant of '+esc(d.variant_of)+'</span>':'')+'<button class="x" aria-label="關閉字卡">✕</button></div>';
- if(!d) return h+'<p class="nt">'+(DICT?'辭典裡沒有這個字。':'字卡載入中…')+'</p>';
+/* one character's readings and senses; zy = the reading in the tapped sentence, listed first */
+const ccEntry=(c,zy)=>{
+ const d=DICT.chars[c];
+ if(!d) return '<p class="nt">辭典裡沒有「'+esc(c)+'」字。</p>';
  const P=DICT.meta.pos_en||{};
- for(const r of d.r){
-  h+='<div class="rd"><p class="zy">'+esc(r.zy)+(r.py?'<span class="pyc" lang="zh-Latn-pinyin">'+esc(r.py)+'</span>':'')+(r.note?'<small>'+esc(r.note)+(r.note_en?'・'+esc(r.note_en):'')+'</small>':'')+'</p>';
+ return [...d.r].sort((x,y)=>(y.zy===zy)-(x.zy===zy)).map(r=>{
+  let h='<div class="rd"><p class="zy">'+esc(r.zy)+(r.py?'<span class="pyc" lang="zh-Latn-pinyin">'+esc(r.py)+'</span>':'')+(r.note?'<small>'+esc(r.note)+(r.note_en?'・'+esc(r.note_en):'')+'</small>':'')+'</p>';
   if(r.s) h+='<ol>'+r.s.map(([p,zh,en])=>'<li>'+(p?'<span class="pos" title="'+esc(P[p]||'')+'">'+esc(p)+(P[p]?' '+esc(P[p]):'')+'</span>':'')+'<span lang="zh-Hant">'+esc(zh)+'</span>'+(en?'<span class="e" lang="en">'+esc(en)+'</span>':'')+'</li>').join('')+'</ol>';
-  h+='</div>';
- }
+  return h+'</div>';
+ }).join('');
+};
+/* lo = the 通假 labels on this occurrence (guide §9): the card gives the word meant, 胃 → 謂.
+   A loan that is only possible (或通假) keeps the written character's entry as well. */
+const LOAN={'通假':'loan character','古今字':'older form','異體字':'variant form','或通假':'possible loan'};
+const ccHTML=(c,zy,lo)=>{
+ const L=lo?lo.split(' ').map(x=>x.split(':')):[];
+ const d=DICT&&DICT.chars[c], big=x=>'<span class="big" lang="zh-Hant">'+esc(x)+'</span>';
+ let h='<div class="hd">'+big(c);
+ if(L.length) h+='<span class="to" aria-hidden="true">→</span>'+L.map(([k,t])=>big(t)+(k==='或通假'?'<span class="to">？</span>':'')).join('')+
+  '<span class="vn">'+L.map(([k,t])=>(L.length>1?t+' ':'')+k+'・'+LOAN[k]).join('<br>')+'</span>';
+ else if(d&&d.variant_of) h+='<span class="vn">「'+esc(d.variant_of)+'」的異體字・variant of '+esc(d.variant_of)+'</span>';
+ h+='<button class="x" aria-label="關閉字卡">✕</button></div>';
+ if(!DICT) return h+'<p class="nt">字卡載入中…</p>';
+ // the words meant first; the written character too when no loan is certain, or a word meant has no entry
+ const chars=L.map(l=>l[1]);
+ if(!L.length||L.every(l=>l[0]==='或通假')||chars.some(t=>!DICT.chars[t])) chars.push(c);
+ h+=chars.map(x=>(chars.length>1?'<h4 class="of" lang="zh-Hant">'+esc(x)+'</h4>':'')+ccEntry(x,zy)).join('');
  return h+'<p class="src">教育部《重編國語辭典修訂本》・英文為本書所加，非官方翻譯</p>';
 };
 /* the card never covers its character: below it, else above it, else (short screens) beside it */
@@ -574,7 +595,7 @@ const showCC=async el=>{
  document.querySelectorAll('.ch.cc-on').forEach(e=>e.classList.remove('cc-on'));
  ccFor=el; el.classList.add('cc-on');
  const c=el.dataset.c||el.querySelector('.h').textContent;
- const fill=()=>{cc.innerHTML=ccHTML(c); cc.setAttribute('lang','zh-Hant');};
+ const fill=()=>{cc.innerHTML=ccHTML(c,el.dataset.zy,el.dataset.lo); cc.setAttribute('lang','zh-Hant');};
  fill(); cc.hidden=false; cc.scrollTop=0; placeCC(el);
  if(!DICT){await loadDict(); if(ccFor===el){fill(); placeCC(el);}}
 };

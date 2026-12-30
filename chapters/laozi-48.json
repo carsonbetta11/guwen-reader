@@ -1,0 +1,563 @@
+{
+ "id": "laozi48",
+ "order": 48,
+ "section": "德經",
+ "title": "為學者日益",
+ "title_full": "為學者日益（今本第四十八章）",
+ "title_en": "More by the Day, Less by the Day",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（云、有、亓等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章甲本幾乎全部殘缺，「為」、「无為而无不為」據王弼本，「將欲」、「又不」、「下矣」據傅奕本。帛上的重複號「﹦」，本書把字重寫出來。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《莊子．知北遊》引本章：維基文庫。韓非子〈解老〉〈喻老〉沒有解釋本章。郭店竹簡乙組有本章前半，釋文據蕭振聲〈今本《老子》第三十八章疑義試釋〉（《國立臺灣大學哲學論評》67，2024）所引；北大漢簡殘缺的情形據池田知久〈『老子』の形而上学と「自然」思想―北大簡を中心として〉（《東アジア文化交渉研究》7，2014）；「恆」、「常」與避諱的關係，據陳麗桂〈「道」的異稱及其義涵衍化─「一」與「亙」〉（《成大中文學報》46，2014）。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-30"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi48-001",
+   "paragraph": 1,
+   "text": "為學者日益，聞道者日云。",
+   "chars": [
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "學",
+     "zhuyin": "ㄒㄩㄝˊ",
+     "pinyin": "xué"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "日",
+     "zhuyin": "ㄖˋ",
+     "pinyin": "rì"
+    },
+    {
+     "c": "益",
+     "zhuyin": "ㄧˋ",
+     "pinyin": "yì"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "聞",
+     "zhuyin": "ㄨㄣˊ",
+     "pinyin": "wén"
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "日",
+     "zhuyin": "ㄖˋ",
+     "pinyin": "rì"
+    },
+    {
+     "c": "云",
+     "zhuyin": "ㄙㄨㄣˇ",
+     "pinyin": "sǔn"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "做學問的人，一天比一天增加；聽到了道的人，一天比一天減少。",
+   "english": "Someone at work on learning has more by the day; someone who has heard the Way has less by the day.",
+   "notes": [
+    {
+     "term": "為學",
+     "zhuyin": "ㄨㄟˊ ㄒㄩㄝˊ",
+     "pinyin": "wéi xué",
+     "gloss": "做學問，教育部就引這一句作例子。「為」讀ㄨㄟˊ，做、從事。河上公認為這裡的「學」專指一種學問：「學謂政教禮樂之學也」，也就是政治、教化、禮儀、音樂。",
+     "gloss_en": "To pursue learning. Usage: 為 is read ㄨㄟˊ, \"to do, work at\". Heshang Gong takes the learning to be that of government, teaching, ritual and music."
+    },
+    {
+     "term": "日",
+     "zhuyin": "ㄖˋ",
+     "pinyin": "rì",
+     "gloss": "一天一天地。名詞「日」放在動詞前面，說明動作怎樣進行，像現代的「日漸」。",
+     "gloss_en": "Day by day. Usage: a noun placed before a verb works as an adverb."
+    },
+    {
+     "term": "益",
+     "zhuyin": "ㄧˋ",
+     "pinyin": "yì",
+     "gloss": "增加，不是「利益」。增加的是什麼，原文沒有說：王弼說是本領和所學，河上公說是情欲和表面的裝飾，見注疏。",
+     "gloss_en": "To increase. Usage: here not \"benefit\". The text does not say what increases; see the commentary."
+    },
+    {
+     "term": "云",
+     "zhuyin": "ㄙㄨㄣˇ",
+     "pinyin": "sǔn",
+     "gloss": "通假：云 → 損。減少。讀ㄙㄨㄣˇ，不讀ㄩㄣˊ。「云」平常是「說」，跟減少無關，是借音；「損」以「員」為聲旁，「員」也讀ㄩㄣˊ，和「云」同音。第四十二章也是這樣寫。證據：王弼、河上公、嚴遵、傅奕本都作「損」，和「益」正好相反。帛上這裡寫作「云﹦」，「﹦」是重複號，表示前一個字再讀一次：第一個「云」屬於這一句，第二個「云」開始下一句。教育部辭典「云」沒有這個音義。",
+     "gloss_en": "Loan character: 云 → 損. To lessen; read ㄙㄨㄣˇ, not ㄩㄣˊ. Usage: 云 \"to say\" is borrowed for its sound, as in chapter 42. All the received texts have 損, the opposite of 益. The silk writes 云 once here with the repeat mark ﹦: the first 云 ends this sentence, the second opens the next."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "乙本作「聞道者」，王弼、河上公、嚴遵本作「為道」，傅奕本作「為道者」；甲本這裡殘缺。據現代學者蕭振聲的論文，郭店竹簡這兩句是「學者日益，為道者日員」，也是「為道」。《莊子．知北遊》引作「爲道者日損」。「為道」是修道、照著道去做，和上句的「為學」用同一個動詞，對得很整齊，重點在人自己下功夫。「聞道」是聽到了道：聽到以後，就一天天減少，和第四十一章「上士聞道，堇能行之」說法相近。兩種講法的方向相同，差別在減少是從哪裡開始的：一個從「做」開始，一個從「聽到」開始。帛書「聞」字很清楚，本書照帛書。",
+   "disputed_note_en": "Copy B has 聞道者 \"one who has heard the Way\". The Wang Bi, Heshang Gong and Yan Zun texts have 為道 and Fu Yi's text 為道者, \"one who works at the Way\"; copy A is lost here. According to a paper by the modern scholar Xiao Zhensheng, the Guodian bamboo text has 學者日益，為道者日員, so it too has \"works at the Way\". The \"Knowledge Wandered North\" chapter of the Zhuangzi quotes the line as \"one who works at the Way has less by the day\". \"Working at the Way\" uses the same verb as \"working at learning\" just before it; the pair is neat, and the weight falls on one's own effort. With \"has heard the Way\", the lessening follows from hearing it, much as in chapter 41, \"when the best of men hear of the Way, they work hard and are able to walk it\". Both point the same way; the difference is where the lessening starts, in doing or in hearing. The character 聞 is clear on the silk, and this book follows it.",
+   "commentary": "增加和減少的是什麼？王弼說，做學問是「務欲進其所能，益其所習」，修道是「務欲反虛無也」：一個要累積本領，一個要回到虛無。河上公說增加的是「情欲文飾」，學得越多，欲望和表面的裝飾也越多；修道就是把這些一天天去掉。",
+   "commentary_en": "What is it that grows and shrinks? Wang Bi says that in learning one is \"bent on advancing what one can do and adding to what one has practiced\", while in the Way one is \"bent on going back to emptiness\": the one piles up abilities, the other returns to having nothing. Heshang Gong says that what grows is \"desires and ornament\": the more one learns, the more one wants and the more one dresses things up; the Way takes these off again day by day."
+  },
+  {
+   "id": "laozi48-002",
+   "paragraph": 1,
+   "text": "云之有云，以至於无〔為〕。",
+   "chars": [
+    {
+     "c": "云",
+     "zhuyin": "ㄙㄨㄣˇ",
+     "pinyin": "sǔn"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˋ",
+     "pinyin": "yòu"
+    },
+    {
+     "c": "云",
+     "zhuyin": "ㄙㄨㄣˇ",
+     "pinyin": "sǔn"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "至",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì"
+    },
+    {
+     "c": "於",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú"
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "減少了又再減少，一直到无為。",
+   "english": "Lessening it and lessening it again, one comes in the end to doing nothing.",
+   "notes": [
+    {
+     "term": "云",
+     "zhuyin": "ㄙㄨㄣˇ",
+     "pinyin": "sǔn",
+     "gloss": "通假：云 → 損。減少，同上一句；這句兩個「云」都是。開頭的「云」是上一句末尾「云﹦」的重複號「﹦」所代表的字，讀的時候要把「云」再說一次。",
+     "gloss_en": "Loan character: 云 → 損. To lessen, as in the sentence above; both in this sentence. Usage: on the silk the first 云 here is written only as the repeat mark ﹦ after the 云 that ends the sentence above."
+    },
+    {
+     "term": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "gloss": "它，指要減少的東西。河上公：「損情欲也」。",
+     "gloss_en": "It, whatever is being lessened. Usage: Heshang Gong takes it to be the desires."
+    },
+    {
+     "term": "有",
+     "zhuyin": "ㄧㄡˋ",
+     "pinyin": "yòu",
+     "gloss": "通假：有 → 又。再一次。讀ㄧㄡˋ，不讀ㄧㄡˇ。「有」平常是擁有、存在，這裡因為和「又」音近而借用，教育部說「有」讀ㄧㄡˋ時通「又」。證據：王弼、河上公、嚴遵、傅奕本都作「又」。",
+     "gloss_en": "Loan character: 有 → 又. Again; read ㄧㄡˋ, not ㄧㄡˇ. Usage: all the received texts have 又."
+    },
+    {
+     "term": "以至於",
+     "zhuyin": "ㄧˇ ㄓˋ ㄩˊ",
+     "pinyin": "yǐ zhì yú",
+     "gloss": "一直到。和現代用法相同，表示一步一步到達最後的地步。",
+     "gloss_en": "Until one arrives at. Usage: the end point of a gradual process."
+    },
+    {
+     "term": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "gloss": "異體字：无 → 無。沒有、不。",
+     "gloss_en": "Variant form: 无 → 無. Not, without."
+    },
+    {
+     "term": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi",
+     "gloss": "補字：據王弼本。做；「无為」是不刻意去做。這個字乙本殘缺，甲本這一章也幾乎全部殘缺；河上公、嚴遵、傅奕本都有「為」字。",
+     "gloss_en": "Supplied from: the Wang Bi text. To do; 无為 is not doing things by deliberate effort. Usage: copy A is lost for almost the whole chapter, and all the received texts have 為."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "河上公說，到了无為，就「當恬淡如嬰兒，無所造為也」。減少不是一次就做完的，所以他解釋「又損」是「所以漸去」，慢慢去掉。",
+   "commentary_en": "Heshang Gong says that at the point of doing nothing one \"should be calm and plain like an infant, with nothing one sets out to make or do\". The lessening is not finished at one stroke: he explains \"lessening again\" as \"the way to remove it gradually\"."
+  },
+  {
+   "id": "laozi48-003",
+   "paragraph": 1,
+   "text": "〔无為而无不為〕。",
+   "chars": [
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "fill": true
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi",
+     "fill": true
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér",
+     "fill": true
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "fill": true
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù",
+     "fill": true
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "不刻意去做，卻沒有一件事不做成。",
+   "english": "Nothing is done on purpose, and there is nothing that does not get done.",
+   "notes": [
+    {
+     "term": "无為而无不為",
+     "zhuyin": "ㄨˊ ㄨㄟˊ ㄦˊ ㄨˊ ㄅㄨˋ ㄨㄟˊ",
+     "pinyin": "wú wéi ér wú bù wéi",
+     "gloss": "補字：據王弼本。不刻意作為，卻沒有什麼做不成。帛書兩本這一句都殘缺，看不出原來寫的是什麼；「無」依乙本的習慣寫作「无」。見爭議說明。",
+     "gloss_en": "Supplied from: the Wang Bi text. To do nothing on purpose, and yet leave nothing undone. Usage: both silk copies are lost here, so we cannot see what they had. We write 无 for 無, as copy B does. See the dispute note."
+    },
+    {
+     "term": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "gloss": "異體字：无 → 無。沒有；這句兩個「无」都是。",
+     "gloss_en": "Variant form: 无 → 無. Not, there is not; both in this sentence."
+    },
+    {
+     "term": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér",
+     "gloss": "卻、然而，表示轉折：前半句說不做，後半句說都做成了。",
+     "gloss_en": "And yet. Usage: marks the turn from \"nothing done\" to \"nothing left undone\"."
+    },
+    {
+     "term": "无不",
+     "zhuyin": "ㄨˊ ㄅㄨˋ",
+     "pinyin": "wú bù",
+     "gloss": "沒有不……的，兩個否定合起來就是「全部都」。",
+     "gloss_en": "There is none that is not. Usage: two negatives make \"every\"."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這是全書最有名的句子之一，可是帛書兩本正好都在這裡殘缺，原來的文字無法從帛書知道。一、「無不為」：沒有什麼做不成，講的是效果。王弼、河上公本作「無為而無不為」，傅奕本作「無為則無不為」；王弼說：「有為則有所失，故無為乃無所不為也。」《莊子．知北遊》已經引作「无爲而无不爲也」。據蕭振聲的論文，郭店竹簡（約公元前三百年）作「亡為而亡不為」，可見這種文字很早就有。二、「無以為」：沒有什麼目的，不為了什麼而做，講的是動機。嚴遵本作「至於無為而無以為」。帛書第三十八章「上德无為，而无以為也」也是這樣說，所以帛書在這裡也可能是「无以為」。兩種文字的字數一樣，看空隙的大小也分不出來。另外，據日本學者池田知久的論文，北大漢簡這一句也殘缺，他是據郭店本、王弼本等補的。本書依王弼本，也就是較早、較多的證據，補作「无不為」；但這不表示帛書原來一定如此。",
+   "disputed_note_en": "This is one of the best-known lines in the book, and both silk copies happen to be lost just here, so the silk cannot tell us what it read. (1) 無不為, \"there is nothing that does not get done\", is about results. The Wang Bi and Heshang Gong texts have it, and Fu Yi's text too, with 則 \"then\" in place of 而; Wang Bi says: \"Where there is doing, something is lost; so it is doing nothing that leaves nothing undone.\" The \"Knowledge Wandered North\" chapter of the Zhuangzi already quotes the line in this form. According to Xiao Zhensheng's paper, the Guodian bamboo text (about 300 BC) has 亡為而亡不為, the same words, so this reading is very old. (2) 無以為, \"it has nothing for the sake of which it acts\", is about motive. Yan Zun's text reads \"until one comes to doing nothing, with nothing for the sake of which one acts\". Chapter 38 on the silk says the same of highest virtue, 无為，而无以為也, so the silk may have had 无以為 here as well. The two readings have the same number of characters, and the size of the gap cannot decide between them. According to a paper by the Japanese scholar Ikeda Tomohisa, the Peking University bamboo text is damaged in this line too, and he fills it in from the Guodian, Wang Bi and other texts. This book follows the Wang Bi text, which has the earlier and the greater evidence behind it, and supplies 无不為; that does not prove that the silk read so."
+  },
+  {
+   "id": "laozi48-004",
+   "paragraph": 2,
+   "text": "〔將欲〕取天下，恆无事；及亓有事也，〔又不〕足以取天〔下矣〕。",
+   "chars": [
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "將",
+     "zhuyin": "ㄐㄧㄤ",
+     "pinyin": "jiāng",
+     "fill": true
+    },
+    {
+     "c": "欲",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "取",
+     "zhuyin": "ㄑㄩˇ",
+     "pinyin": "qǔ"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "恆",
+     "zhuyin": "ㄏㄥˊ",
+     "pinyin": "héng"
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "事",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "及",
+     "zhuyin": "ㄐㄧˊ",
+     "pinyin": "jí"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "事",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "又",
+     "zhuyin": "ㄧㄡˋ",
+     "pinyin": "yòu",
+     "fill": true
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "足",
+     "zhuyin": "ㄗㄨˊ",
+     "pinyin": "zú"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "取",
+     "zhuyin": "ㄑㄩˇ",
+     "pinyin": "qǔ"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià",
+     "fill": true
+    },
+    {
+     "c": "矣",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "想要治理天下，就要永遠不生事；等到他生起事來，就又不夠格治理天下了。",
+   "english": "If you would take all under heaven in hand, always keep from making work of it; once you are busy making work, you are no longer fit to take all under heaven in hand.",
+   "notes": [
+    {
+     "term": "將欲",
+     "zhuyin": "ㄐㄧㄤ ㄩˋ",
+     "pinyin": "jiāng yù",
+     "gloss": "補字：據傅奕本。想要、將要。乙本這裡殘缺，空隙容得下這兩個字；甲本也殘缺。嚴遵本也有「將欲」，王弼、河上公本沒有。",
+     "gloss_en": "Supplied from: the Fu Yi text. To be about to, to want to. Usage: Yan Zun's text has these words too, and the gap on the silk has room for them; the Wang Bi and Heshang Gong texts lack them."
+    },
+    {
+     "term": "取",
+     "zhuyin": "ㄑㄩˇ",
+     "pinyin": "qǔ",
+     "gloss": "治理。河上公：「取，治也。治天下當以無事，不當以勞煩也。」照字面是「拿、得到」，那就是「取得天下」；本書依河上公。",
+     "gloss_en": "To govern, take charge of. Usage: so Heshang Gong. The plain sense is \"to take, to get\", which would give \"to win all under heaven\"."
+    },
+    {
+     "term": "恆",
+     "zhuyin": "ㄏㄥˊ",
+     "pinyin": "héng",
+     "gloss": "永遠、經常。甲本也是「恆」，王弼、河上公、嚴遵、傅奕本都作「常」，意思一樣。為什麼會改成「常」，常見的解釋是避漢文帝劉恆的名字；現代學者陳麗桂認為未必如此，更可能是傳本不同。",
+     "gloss_en": "Always. Usage: the received texts have 常, with the same meaning. The usual explanation is that 恆, the personal name of Emperor Wen of Han, was avoided; the modern scholar Chen Ligui doubts this and thinks it more likely that different lines of copies are behind it."
+    },
+    {
+     "term": "无事",
+     "zhuyin": "ㄨˊ ㄕˋ",
+     "pinyin": "wú shì",
+     "gloss": "異體字：无 → 無。不生事、不勞煩百姓，不是現代「沒事」的意思。王弼：「動常因也」，一舉一動都順著事物。",
+     "gloss_en": "Variant form: 无 → 無. To make no business, not to trouble the people. Usage: not modern 沒事 \"nothing is the matter\"."
+    },
+    {
+     "term": "及",
+     "zhuyin": "ㄐㄧˊ",
+     "pinyin": "jí",
+     "gloss": "等到。",
+     "gloss_en": "When it comes to the point that. Usage: opens a time clause."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。他，指治理天下的人。",
+     "gloss_en": "Variant form: 亓 → 其. The one who governs."
+    },
+    {
+     "term": "又不",
+     "zhuyin": "ㄧㄡˋ ㄅㄨˋ",
+     "pinyin": "yòu bù",
+     "gloss": "補字：據傅奕本。又不、就不。王弼、河上公、嚴遵本沒有「又」字。",
+     "gloss_en": "Supplied from: the Fu Yi text. Then in turn not. Usage: the Wang Bi, Heshang Gong and Yan Zun texts lack 又."
+    },
+    {
+     "term": "下矣",
+     "zhuyin": "ㄒㄧㄚˋ ㄧˇ",
+     "pinyin": "xià yǐ",
+     "gloss": "補字：據傅奕本。「下」是「天下」的下；「矣」是句末語氣詞，表示情況變了，像現代的「了」。",
+     "gloss_en": "Supplied from: the Fu Yi text. The end of 天下, with 矣. Usage: 矣 marks a changed situation, like modern 了."
+    },
+    {
+     "term": "有事",
+     "zhuyin": "ㄧㄡˇ ㄕˋ",
+     "pinyin": "yǒu shì",
+     "gloss": "生事、多事。王弼：「自己造也」，事情是自己造出來的。",
+     "gloss_en": "To make business, to meddle. Usage: Wang Bi: one makes the business oneself."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "河上公：「及其好有事，則政教煩，民不安」。政令和教化太繁瑣，人民就不安寧。王弼說這是「失統本也」，丟掉了統領一切的根本。",
+   "commentary_en": "Heshang Gong: \"Once one is fond of making business, government and teaching become troublesome and the people have no peace.\" Wang Bi says that this is \"to lose the root that holds everything together\"."
+  }
+ ],
+ "paragraph_count": 2
+}

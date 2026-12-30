@@ -119,6 +119,48 @@
      "title": "名與身孰親",
      "title_en": "Your Name or Your Self",
      "file": "chapters/laozi-44.json"
+    },
+    {
+     "id": "laozi45",
+     "order": 45,
+     "title": "大成若缺",
+     "title_en": "Whole, with a Piece Gone",
+     "file": "chapters/laozi-45.json"
+    },
+    {
+     "id": "laozi46",
+     "order": 46,
+     "title": "天下有道",
+     "title_en": "The Horses Sent Home",
+     "file": "chapters/laozi-46.json"
+    },
+    {
+     "id": "laozi47",
+     "order": 47,
+     "title": "不出於戶",
+     "title_en": "Not a Step Past the Door",
+     "file": "chapters/laozi-47.json"
+    },
+    {
+     "id": "laozi48",
+     "order": 48,
+     "title": "為學者日益",
+     "title_en": "More by the Day, Less by the Day",
+     "file": "chapters/laozi-48.json"
+    },
+    {
+     "id": "laozi49",
+     "order": 49,
+     "title": "聖人恆无心",
+     "title_en": "At All Times Without a Mind",
+     "file": "chapters/laozi-49.json"
+    },
+    {
+     "id": "laozi50",
+     "order": 50,
+     "title": "出生入死",
+     "title_en": "Coming Out, Going In",
+     "file": "chapters/laozi-50.json"
     }
    ]
   }

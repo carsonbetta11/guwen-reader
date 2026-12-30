@@ -1,0 +1,77 @@
+# 老子・德道經 第四十九章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 〔聖〕人恆无心，/以百省之心為心。
+Z: ㄕㄥˋ ㄖㄣˊ ㄏㄥˊ ㄨˊ ㄒㄧㄣ ㄧˇ ㄅㄞˇ ㄒㄧㄥˋ ㄓ ㄒㄧㄣ ㄨㄟˊ ㄒㄧㄣ
+B: 聖人永遠沒有自己的心，把百姓的心當作心。
+E: The sage is at all times without a mind; the minds of the people serve in its place.
+N: 聖|ㄕㄥˋ|補字：據王弼本。聖人，懂得道的最高統治者。乙本這個字殘缺，甲本也殘缺；河上公、嚴遵、傅奕本也都作「聖人」。|Supplied from: the Wang Bi text. The sage, one who rules by the Way. Usage: the character is lost in both silk copies.
+N: 恆|ㄏㄥˊ|永遠、經常。這裡是副詞，修飾後面的「无心」。王弼等本作「常」，而且次序不同，見爭議說明。|Always. Usage: an adverb here, modifying 无心. The received texts have 常 and a different word order; see the dispute note.
+N: 无心|ㄨˊ ㄒㄧㄣ|異體字：无 → 無。沒有自己的心，也就是沒有成見、沒有私心。不是現代「無心」（不是故意）的意思。|Variant form: 无 → 無. To have no mind of one's own, no set views. Usage: not modern 無心 "unintentionally".
+N: 以……為|ㄧˇ ㄨㄟˊ|拿……當作。「以百姓之心為心」就是把百姓的心當作自己的心。|To take … as …. Usage: a fixed pattern: 以 A 為 B.
+N: 百省|ㄅㄞˇ ㄒㄧㄥˋ|通假：省 → 姓。百姓，人民。「省」在這裡讀ㄒㄧㄥˋ，不讀ㄕㄥˇ或ㄒㄧㄥˇ。「省」平常是察看、節省，和姓氏無關，是借音，和「姓」韻母相同。證據：王弼、河上公、嚴遵、傅奕本都作「百姓」；同一章的下文，乙本又寫作「百生」。教育部辭典「省」沒有這個用法。|Loan character: 省 → 姓. The people, literally "the hundred surnames"; read ㄒㄧㄥˋ. Usage: 省 "to examine; to save" is borrowed for its sound. All the received texts have 百姓, and further on in this chapter copy B spells it 百生.
+D: 乙本作「恆无心」，王弼、河上公、嚴遵、傅奕本作「無常心」；甲本這裡殘缺。次序一換，意思就不同。「無常心」是沒有固定不變的心：聖人還是有心，只是會隨著百姓改變。「恆无心」更徹底：聖人始終沒有自己的心，百姓的心就是他的心。有意思的是，河上公的經文是「無常心」，注卻說「聖人重改更，貴因循，若自無心」，說的正是「無心」；嚴遵也說聖人「建無身之身，懷無心之心」。兩家的解釋都和帛書相近。帛書「恆无心」三個字很清楚，本書照帛書。
+DE: Copy B has 恆无心; the Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have 無常心; copy A is lost here. The change of order changes the meaning. 無常心 is "to have no constant mind": the sage does have a mind, only it shifts with the people. 恆无心, "constantly without a mind", goes further: the sage never has a mind of his or her own, and the people's minds are the only one there is. Interestingly, Heshang Gong's text has 無常心, yet his note says "the sage is slow to make changes and prizes going along with things, as if having no mind", which is just "without a mind"; and Yan Zun says that the sage "sets up a self that is without self and holds a mind that is without mind". Both explanations come close to the silk. The three characters are clear in copy B, and this book follows them.
+C: 王弼只用了四個字：「動常因也」，一舉一動總是順著百姓。河上公：「百姓心之所便，聖人因而從之」，百姓心裡覺得方便的，聖人就跟著做。
+CE: Wang Bi needs only four characters: "in every movement always going along". Heshang Gong: "What the people in their minds find convenient, the sage goes along with and follows."
+
+@p2
+T: 善〔者善之，/不善者亦善之，/德〕善也。
+Z: ㄕㄢˋ ㄓㄜˇ ㄕㄢˋ ㄓ ㄅㄨˋ ㄕㄢˋ ㄓㄜˇ ㄧˋ ㄕㄢˋ ㄓ ㄉㄜˊ ㄕㄢˋ ㄧㄝˇ
+B: 善良的人，好好對待他；不善良的人，也好好對待他：這就是德的善。
+E: Those who are good are met with good; those who are not good are met with good too: such is the goodness of virtue.
+N: 者善之，不善者亦善之，德|ㄓㄜˇ ㄕㄢˋ ㄓ ㄅㄨˋ ㄕㄢˋ ㄓㄜˇ ㄧˋ ㄕㄢˋ ㄓ ㄉㄜˊ|補字：據甲本。甲本作「善者善之，不善者亦善」，到這裡就斷了，最後的「之」和「德」據王弼本補。十個字，和乙本的空隙相合；下一句乙本自己還留著「德信也」，可見補「德」沒有問題。|Supplied from: silk copy A. "Those who (are good), treat them well; those who are not, treat them well too: virtue …". Usage: copy A breaks off before the last 之 and 德, which come from the Wang Bi text. Ten characters fit the gap, and 德信也 survives in the next sentence of copy B.
+N: 善者|ㄕㄢˋ ㄓㄜˇ|善良的人。「者」把前面的詞變成「……的人」。|Those who are good. Usage: 者 turns the word before it into "one who is …".
+N: 善之|ㄕㄢˋ ㄓ|對他好、好好待他。「善」在這裡是動詞，「之」是「他」。王弼、河上公、嚴遵、傅奕本前面多一個「吾」字，作「吾善之」；帛書沒有，主語承上一句，還是聖人。|To treat them well. Usage: 善 is a verb here, 之 its object. The received texts have 吾 "I" before it; the silk does not, and the subject is still the sage.
+N: 德善|ㄉㄜˊ ㄕㄢˋ|德的善，德本身就是善的。王弼、河上公本也寫「德」；嚴遵、傅奕本寫「得善矣」，見爭議說明。|The goodness of virtue. Usage: Yan Zun's and Fu Yi's texts have 得 "to obtain" instead of 德; see the dispute note.
+D: 有兩個問題。一、「善之」是好好待他，還是使他變善？王弼說「各因其用則善不失也」，又說「無棄人也」：各人有各人的用處，沒有一個人要丟掉，重點在接納。河上公把兩種人分開講：對善的人，是「因而善之」，順著他、好好待他；對不善的人，是感化：「百姓雖有不善者，聖人化之使善也」。嚴遵也說「善者至於大善，日深以明」，惡人則本性改變。二、「德善」的「德」。乙本下一句清楚寫著「德信也」，王弼、河上公本也作「德」，河上公解作「百姓德化」，百姓受到德的感化；嚴遵、傅奕本作「得」，意思變成「這樣就得到了善」；1980年帛書的整理者也這樣讀。「德」和「得」音同義近，王弼在第三十八章就說「德者，得也」。但是乙本別處要寫「得到」時用「得」（如第三十九章「得一」），所以這裡的「德」應當照本字講。本書依王弼：善和不善的人都好好對待，不丟掉任何人，這是德的善。
+DE: There are two questions. First, does 善之 mean "treat them well" or "make them good"? Wang Bi says "if each is taken according to their use, goodness is not lost", and again "no one is cast away": everyone is of some use and nobody is to be thrown out; the stress is on acceptance. Heshang Gong separates the two kinds of people: with the good, the sage "goes along and treats them well"; with the rest it is transformation: "Even if there are some among the people who are not good, the sage transforms them and makes them good." Yan Zun too says that "the good reach great goodness, which deepens daily and grows bright", while the nature of the bad is changed. Second, the word 德. Copy B clearly writes 德信也 in the next sentence, and the Wang Bi and Heshang Gong texts also have 德 "virtue", which Heshang Gong explains as "the people are transformed by virtue"; Yan Zun's and Fu Yi's texts have 得, "and so goodness is obtained", and the editors of the 1980 edition of the silk read it that way too. The two words sound the same and are close in meaning; Wang Bi himself says in chapter 38 that "virtue is getting". But when copy B means "to get" elsewhere it writes 得, as in "got the One" in chapter 39, so 德 here should be taken as written. This book follows Wang Bi: good and not good alike are treated well and no one is thrown away, and that is the goodness of virtue.
+
+---
+T: 信者信之，/不信者亦信之，/德信也。
+Z: ㄒㄧㄣˋ ㄓㄜˇ ㄒㄧㄣˋ ㄓ ㄅㄨˋ ㄒㄧㄣˋ ㄓㄜˇ ㄧˋ ㄒㄧㄣˋ ㄓ ㄉㄜˊ ㄒㄧㄣˋ ㄧㄝˇ
+B: 守信的人，信任他；不守信的人，也信任他：這就是德的信。
+E: Those who keep faith are met with trust; those who do not keep faith are met with trust too: such is the good faith of virtue.
+N: 信者|ㄒㄧㄣˋ ㄓㄜˇ|守信用、說話算話的人。|Those who keep their word. Usage: 信 is a quality here: "trustworthy".
+N: 信之|ㄒㄧㄣˋ ㄓ|信任他。「信」在這裡是動詞。主語仍然是聖人；王弼等本作「吾信之」。|To trust them. Usage: 信 is a verb here. The subject is still the sage; the received texts add 吾 "I".
+N: 德信|ㄉㄜˊ ㄒㄧㄣˋ|德的信，德本身就是可信的。句式和上一句「德善」相同；嚴遵、傅奕本作「得信矣」，1980年的整理者也把乙本的「德」讀作「得」，見上一句的爭議說明。|The good faith of virtue. Usage: built like 德善 in the sentence above; Yan Zun's and Fu Yi's texts have 得 "to obtain", and the 1980 editors read copy B's 德 as 得 too. See the dispute note there.
+C: 河上公還是用感化來解釋：「百姓為不信，聖人化之為信者也。」王弼在本章末尾說的正好相反的情形，可以拿來對照：「以不信察物，物亦競以其不信應之。」你用懷疑去查看別人，別人也爭著用不誠實來回應你。
+CE: Heshang Gong again explains by transformation: "When the people do not keep faith, the sage transforms them into people who do." Wang Bi, at the end of this chapter, describes the opposite case: "If you examine others with distrust, they too will vie to answer you with their bad faith." Look at people with suspicion, and they rush to answer with dishonesty.
+
+@p3
+T: 𦔻人之在天下也，~欱欱焉，/〔為天下渾心〕。
+Z: ㄕㄥˋ ㄖㄣˊ ㄓ ㄗㄞˋ ㄊㄧㄢ ㄒㄧㄚˋ ㄧㄝˇ ㄒㄧˋ ㄒㄧˋ ㄧㄢ ㄨㄟˋ ㄊㄧㄢ ㄒㄧㄚˋ ㄏㄨㄣˊ ㄒㄧㄣ
+B: 聖人在天下，不偏向哪一方，為了天下，讓自己的心渾渾沌沌。
+E: Living under heaven, the sage leans to no side, and for all under heaven lets the mind go cloudy.
+N: 𦔻|ㄕㄥˋ|異體字：𦔻 → 聖。聖人的「聖」，少寫了下面的部分，只有「耳」和「口」。王弼等本都作「聖人」。教育部辭典沒有收這個字形；研究同一卷帛書的學者蕭旭引〈國次〉時也把「聖」印成這個字形。|Variant form: 𦔻 → 聖. Sage. Usage: a short way of writing 聖, with only the 耳 "ear" and 口 "mouth" and without the lower part. The dictionary does not list it.
+N: 之……也|ㄓ ㄧㄝˇ|「之」放在主語和動詞中間，「也」表示停頓，把「聖人在天下」變成一個話題：「說到聖人在天下的時候」。|Usage: 之 between subject and verb, with 也 marking a pause, turns "the sage is in the world" into a topic: "as for the sage's being in the world, …".
+N: 欱欱|ㄒㄧˋ ㄒㄧˋ|通假：欱 → 歙。教育部「歙歙」解作「心無所偏執的樣子」，引的就是這一章。「欱」和「歙」都從「欠」，聲旁「合」和「翕」相近；《說文》「欱，歠也」，本來是喝，跟這裡的意思無關。證據：甲本作「歙歙」，王弼本同。乙本只寫一個「欱」，後面用重複號「﹦」，表示前一個字再讀一次。教育部辭典沒有收「欱」。|Loan character: 欱 → 歙. With a mind that leans to nothing; the dictionary quotes this very line. Usage: 欱, an old word for "to drink", is borrowed for 歙, which copy A and the Wang Bi text have. The silk writes 欱 once, followed by the repeat mark ﹦, which means that the character before it is read again.
+N: 焉|ㄧㄢ|「……的樣子」，放在描寫樣子的詞後面，相當於「然」。|A suffix on describing words, "in a … way". Usage: works like 然.
+N: 為天下渾心|ㄨㄟˋ ㄊㄧㄢ ㄒㄧㄚˋ ㄏㄨㄣˊ ㄒㄧㄣ|補字：據甲本。為了天下而讓心渾沌。乙本這裡殘缺，連下一句的「百」共六個字，和空隙相合。王弼本作「為天下渾其心」，多一個「其」字。|Supplied from: silk copy A. For all under heaven, make the mind cloudy. Usage: with the 百 of the next sentence this makes six characters, which fits the gap. The Wang Bi text has 渾其心.
+N: 為|ㄨㄟˋ|為了、替，讀ㄨㄟˋ。河上公：「言聖人為天下百姓混濁其心」。|For, for the sake of. Usage: read ㄨㄟˋ.
+N: 渾|ㄏㄨㄣˊ|混濁、不分明，這裡當動詞：使心渾沌，不去計較分別。這不是罵人「糊塗」。陸德明音「胡本反」，折合現代音是ㄏㄨㄣˋ；本書依教育部「混濁」義讀ㄏㄨㄣˊ。|To make cloudy, undivided. Usage: a verb here; not an insult. The sage stops drawing sharp distinctions.
+D: 有兩個問題。一、「歙歙」是什麼樣子？王弼說「心無所主也」，心裡沒有預先定下的主張。河上公本作「怵怵」，解作「常恐怖，富貴不敢驕奢」，是戒慎恐懼。嚴遵本作「惵惵」，教育部「惵」也是害怕的樣子；陸德明引顧氏的說法，也說是「危懼貌」。傅奕本作「殲梟焉」，很難講通。二、怎麼斷句？嚴遵本「惵惵為天下渾心」，可以連成一句。帛書兩本在「歙歙」（欱欱）後面都有「焉」字，王弼的注也說「聖人之於天下歙歙焉」、「為天下渾心焉」，可見應當在「焉」後面停頓，是兩件事：聖人自己沒有成見；又為了天下，不去分得太清楚。王弼把後一句解作「意無所適莫也」，沒有特別親近誰、疏遠誰。本書依王弼。
+DE: There are two questions. First, what does 歙歙 describe? Wang Bi says "the mind has nothing it is set on", no position fixed beforehand. Heshang Gong's text has 怵怵 and explains "always fearful, and in wealth and rank not daring to be proud or lavish", that is, on guard and afraid. Yan Zun's text has 惵惵, which is also a word for being afraid; Lu Deming cites a Master Gu who likewise says "looking endangered and afraid". Fu Yi's text has 殲梟焉, of which it is hard to make sense. Second, where does the line divide? Yan Zun's 惵惵為天下渾心 can be read in one breath. But both silk copies have 焉 after the doubled word, and Wang Bi's note also says "toward all under heaven the sage is 歙歙焉" and "for all under heaven makes the mind cloudy", each with its own 焉. So there should be a pause after 焉, and two things are said: the sage has no fixed views; and for the sake of all under heaven he or she does not draw lines too sharply. Wang Bi explains the second as "intending neither to favor nor to reject". This book follows Wang Bi.
+C: 河上公把「渾其心」講得很生動：「若愚闇不通也」，看起來像又笨又不明白。這是為了百姓才這樣，不是真的糊塗。
+CE: Heshang Gong gives a lively picture of the clouded mind: "as if dull and dim and not understanding". The sage does this for the people's sake and is not really muddled.
+K: 𦔻、欱。維基文庫作「聖」、「歙」，1980年釋文作一個罕見字（讀作「聖」）和「欱」；據帛書照片作「𦔻」、「欱」。
+KE: Readings: 𦔻, 欱. Wikisource has 聖 and 歙; the 1980 edition has a rare character, read as 聖, and 欱. The silk photograph supports 𦔻 and 欱.
+
+---
+T: 〔百〕生皆注亓〔耳目焉，/聖人皆咳之〕。
+Z: ㄅㄞˇ ㄒㄧㄥˋ ㄐㄧㄝ ㄓㄨˋ ㄑㄧˊ ㄦˇ ㄇㄨˋ ㄧㄢ ㄕㄥˋ ㄖㄣˊ ㄐㄧㄝ ㄏㄞˊ ㄓ
+B: 百姓都把耳朵和眼睛專注在聖人身上，聖人把他們都當作嬰孩看待。
+E: The people all turn their ears and eyes that way, and to the sage every one of them is a little child.
+N: 百|ㄅㄞˇ|補字：據甲本。「百姓」的「百」。|Supplied from: silk copy A. "Hundred", in 百姓 "the people".
+N: 生|ㄒㄧㄥˋ|古今字：生 → 姓。「百生」就是百姓，人民。讀ㄒㄧㄥˋ，不讀ㄕㄥ。姓來自出生，《說文》：「姓，人所生也。」又說「生亦聲」；先寫「生」，後來加「女」旁作「姓」。甲本和王弼等本都作「百姓」。乙本在同一章裡，上面寫「百省」，這裡寫「百生」，可見抄寫的人只求音對，不求字形一致。|Older form: 生 → 姓. Surname; 百生 is "the people". Read ㄒㄧㄥˋ, not ㄕㄥ. Usage: a surname comes with birth, and 姓 is 生 with 女 added. Within one chapter copy B spells the word 百省 above and 百生 here.
+N: 注|ㄓㄨˋ|專注、集中，像把水灌進一個地方。甲本作「屬」（ㄓㄨˇ），連接上去，意思相近。河上公：「注，用也。」乙本「皆注亓」三個字只剩殘筆，據維基文庫釋文，和各本相合。|To fix, to concentrate on. Usage: literally "to pour into". Copy A has 屬 ㄓㄨˇ "to attach", close in sense. Only traces of 皆注亓 are left on the silk; the reading agrees with the other texts.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。他們的，指百姓。|Variant form: 亓 → 其. Their, the people's.
+N: 耳目焉，聖人皆咳之|ㄦˇ ㄇㄨˋ ㄧㄢ ㄕㄥˋ ㄖㄣˊ ㄐㄧㄝ ㄏㄞˊ ㄓ|補字：據甲本。八個字，和乙本的空隙相合；甲本「聖人皆咳之」磨損得很厲害。|Supplied from: silk copy A. "… ears and eyes there, and the sage treats them all as children." Usage: eight characters fit the gap. In copy A 聖人皆咳之 is badly worn.
+N: 焉|ㄧㄢ|於此，在他身上，指聖人。王弼、傅奕本沒有「焉」字。|"On that", here on the sage. Usage: 焉 stands for 於 plus a pronoun. The Wang Bi and Fu Yi texts lack it.
+N: 咳|ㄏㄞˊ|異體字：咳 → 孩。當作嬰孩看待，這裡是動詞。讀ㄏㄞˊ，不讀ㄎㄜˊ（咳嗽）。《說文》：「咳，小兒笑也。」又說「孩」是它的古文，從「子」；兩個字形原來是同一個字，後來才分工。王弼、河上公本作「孩」，教育部解作「視同嬰兒」，引的就是這一章。|Variant form: 咳 → 孩. To treat as a small child; a verb here. Read ㄏㄞˊ, not ㄎㄜˊ "to cough". Usage: the Shuowen explains 咳 as a child's laugh and gives 孩 as an old form of the same character.
+D: 「咳」有兩種完全相反的講法。一、孩：聖人把百姓當小孩。河上公：「聖人愛念百姓如嬰孩赤子，長養之而不責望其報。」這是疼愛他們。王弼說「皆使和而無欲，如嬰兒也」，是讓百姓都平和、沒有欲望，像嬰兒一樣。兩家都讀「孩」，但一個說怎樣對待，一個說使他們變成怎樣。二、駭：嚴遵本作「聖人皆駭之」，驚動、震動，說解裡有「感動群生，振駭八極」，聖人使天下的人都受到震動。甲本、傅奕本作「咳」，也就是「孩」的另一種寫法，支持第一種。另外，百姓「注其耳目」，河上公說是「百姓皆用其耳目為聖人視聽也」，替聖人去看去聽；帛書甲本有「焉」（在他身上），是百姓都看著聖人、聽著聖人。本書依帛書的「焉」，「咳」依河上公。
+DE: 咳 is read in two quite opposite ways. (1) 孩 "child": the sage sees the people as children. Heshang Gong: "The sage loves and cares for the people like infants and newborn babes, rears them and does not look for repayment." That is tenderness. Wang Bi says "they are all brought to harmony and freedom from desire, like infants". Both read "child", but one speaks of how the people are treated, the other of what they become. (2) 駭 "to startle": Yan Zun's text has "the sage startles them all", and his explanation says "moving all the living, shaking and startling the eight ends of the earth"; the sage stirs everyone under heaven. Copy A and Fu Yi's text write 咳, another way of writing 孩, which supports the first. As for the people's ears and eyes, Heshang Gong says "the people all use their ears and eyes to look and listen for the sage"; copy A has 焉 "on that one", so that the people are all watching the sage and listening. This book follows the 焉 of the silk, and Heshang Gong for 咳.
+C: 王弼在這裡寫了一大段反對用聰明去監察百姓的話：「無所察焉，百姓何避，無所求焉，百姓何應，無避無應，則莫不用其情矣。」統治者不去查、不去要求，人民就不必躲、不必迎合，自然都拿出真心來。
+CE: Wang Bi has a long passage here against using cleverness to keep watch on the people: "If there is nothing the ruler pries into, what should the people avoid? If there is nothing the ruler demands, what should they respond to? With nothing to avoid and nothing to respond to, all will act from their true feelings." Do not spy and do not demand, and people need neither hide nor please.

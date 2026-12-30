@@ -1,0 +1,59 @@
+# 老子・德道經 第四十六章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 〔天下有〕道，~卻走馬〔以〕糞。
+Z: ㄊㄧㄢ ㄒㄧㄚˋ ㄧㄡˇ ㄉㄠˋ ㄑㄩㄝˋ ㄗㄡˇ ㄇㄚˇ ㄧˇ ㄈㄣˋ
+B: 天下有道的時候，就把善跑的馬撤回來，用在田裡施肥耕作。
+E: When all under heaven has the Way, the running horses are sent back and put to dunging the fields.
+N: 天下有|ㄊㄧㄢ ㄒㄧㄚˋ ㄧㄡˇ|補字：據甲本。甲本開頭有「天下有道」四字，乙本前三字殘缺，「道」字只剩殘筆。|Supplied from: silk copy A. Usage: of 道 after it only traces are left in copy B.
+N: 以|ㄧˇ|補字：據甲本。用來。「卻走馬以糞」是「撤下走馬，用牠來糞田」。|Supplied from: silk copy A. In order to, to use for. Usage: "turn back the horses and use them to dung the fields".
+N: 有道|ㄧㄡˇ ㄉㄠˋ|合乎道，政治清明。河上公：「謂人主有道也。」|To have the Way, to be well governed. Usage: Heshang Gong says that it is the ruler who has it.
+N: 卻|ㄑㄩㄝˋ|撤回、退掉，是動詞，不是「但是」。教育部「卻」有「退」一義；唐代陸德明的《釋文》注：「除也。」「卻」、「走」和「糞」三字照片上只剩殘筆，據維基文庫釋文，和各本相合。|To turn back, withdraw. Usage: a verb here, not the modern "but". Only traces of 卻, 走 and 糞 remain; the reading agrees with the other texts.
+N: 走馬|ㄗㄡˇ ㄇㄚˇ|善於奔跑的馬。古代「走」是跑，不是步行。這裡指戰馬、驛馬一類；韓非子〈喻老〉就說「遽傳不用」（傳遞急件的車馬用不上了）。|Horses good at running. Usage: in classical Chinese 走 is "to run", not "to walk". War horses and post horses are meant.
+N: 糞|ㄈㄣˋ|施肥、整治田地，是動詞。教育部引《禮記．月令》「可以糞田疇」。王弼說「治田糞」，河上公：「糞者，糞田也。」傅奕本作「播」，播種，也是田裡的事。|To manure the land, to work the fields. Usage: a verb. Fu Yi's text has 播 "to sow", also farm work.
+C: 韓非子〈解老〉：「積力於田疇，必且糞灌。」君主對外少打仗，對內禁奢侈，人民就把力氣放在田裡。河上公多講一層修身：「治身者卻陽精以糞其身。」把外放的精力收回來滋養自己，像把馬從戰場帶回田裡。東漢張衡〈東京賦〉寫作「卻走馬以糞車」，多了「車」字，舊注解釋說，馬不出征，車就不會壞。
+CE: Han Feizi: "When their strength is stored up in the fields, they are sure to manure and water them." If the ruler seldom fights abroad and forbids extravagance at home, the people put their strength into the land. Heshang Gong adds a layer about the self: "One who governs the body turns back the yang essence to manure his own body." The energy that ran outward is brought home to feed oneself, as the horses are brought home to the fields. Zhang Heng, in his "Rhapsody on the Eastern Capital" (Eastern Han), has 糞車, with the word "carriage" added; the old note there explains that when the horses are not used the carriages do not wear out.
+
+---
+T: 无道，~戎馬生於郊。
+Z: ㄨˊ ㄉㄠˋ ㄖㄨㄥˊ ㄇㄚˇ ㄕㄥ ㄩˊ ㄐㄧㄠ
+B: 天下無道的時候，戰馬就在城郊生下小馬。
+E: When it is without the Way, war horses are born just outside the city walls.
+N: 无道|ㄨˊ ㄉㄠˋ|異體字：无 → 無。不合乎道，政治混亂。甲本和王弼等本作「天下無道」，乙本這裡沒有「天下」兩字，也沒有殘缺；意思承接上句，仍指天下。|Variant form: 无 → 無. To be without the Way, badly governed. Usage: the other texts have 天下無道. Copy B leaves out 天下 and nothing is torn here; it is understood from the line before.
+N: 戎馬|ㄖㄨㄥˊ ㄇㄚˇ|戰馬。「戎」是軍事、兵車。|War horses. Usage: 戎 is "war, arms".
+N: 生|ㄕㄥ|出生。《鹽鐵論》理解成母馬上了戰場，在那裡生小馬；韓非子〈解老〉也說到母馬上陣。也有別的講法，見爭議說明。|To be born. Usage: the Yantie lun (Western Han) thinks of mares taken to war that foal there, and Han Feizi too speaks of mares sent to the front. For another view see the dispute note.
+N: 於|ㄩˊ|在。|At, in.
+N: 郊|ㄐㄧㄠ|城外不遠的地方。韓非子：「郊者，言其近也。」河上公解作「郊境」，邊境一帶。|The land just outside a city. Usage: Han Feizi stresses that it is close by; Heshang Gong thinks of the border.
+D: 「生於郊」有兩種講法。一、生小馬：韓非子〈解老〉說，戰爭太多，「戎馬乏則牸馬出」，戰馬不夠，連母馬也得上陣；「郊者，言其近也」，表示戰事已經逼近，不過他沒有明說生小馬。西漢《鹽鐵論．未通》說得最清楚，先引「卻走馬以糞」，再說「戎馬不足，牸牝入陣，故駒犢生於戰地」：母馬上陣，小馬就生在戰場上。二、長期待在郊外：韓非子〈喻老〉說的是另一面，「相守數年不已」，連盔甲都長了蝨子，「而兵不歸」。河上公：「戰伐不止，戎馬生於郊境之上，久不還也。」嚴遵：「士馬生郊，歷年不還。」重點在多年回不了家。王弼則把原因推到內心：「貪欲無厭，不修其內，各求於外」。成語「戎馬生郊」比喻戰亂不斷。本書依〈解老〉和《鹽鐵論》。
+DE: "Born 於郊" is understood in two ways. (1) Foals are born there. Han Feizi's "Explaining Laozi" says that when there is too much war, "war horses run short, and so the mares go out": even mares must go to the front. "郊 tells us that it is near": the fighting has come close. He does not say outright that foals are born. The Yantie lun (Western Han) says it most clearly. It first quotes "send back the running horses to dung the fields" and then goes on: "There were not enough war horses, the mares were taken into the ranks, and so foals and calves were born on the battlefield." (2) The horses live out there for a long time. Han Feizi's "Illustrating Laozi" shows this other side: the armies "hold out against each other for years without end", lice breed in the armor, "and the troops do not come home". Heshang Gong: "The fighting does not stop; war horses live out on the borders and for long do not come home." Yan Zun: "Soldiers and horses live in the outlands, and for years they do not return." The stress is on not getting home. Wang Bi traces the cause back to the heart: "They are greedy without limit, do not tend to what is within, and each seeks outside." The idiom 戎馬生郊 now stands for war without end. This book follows "Explaining Laozi" and the Yantie lun.
+
+@p2
+T: 罪莫大可欲，/禍〔莫大於不知足，/咎莫憯於欲得〕。
+Z: ㄗㄨㄟˋ ㄇㄛˋ ㄉㄚˋ ㄎㄜˇ ㄩˋ ㄏㄨㄛˋ ㄇㄛˋ ㄉㄚˋ ㄩˊ ㄅㄨˋ ㄓ ㄗㄨˊ ㄐㄧㄡˋ ㄇㄛˋ ㄘㄢˇ ㄩˊ ㄩˋ ㄉㄜˊ
+B: 罪過沒有比引人貪求的東西更大的，災禍沒有比不知足更大的，過失沒有比一心想得到更慘痛的。
+E: No guilt is greater than what tempts desire; no disaster is greater than not knowing what is enough; no fault cuts deeper than the wish to get.
+N: 莫大於不知足，咎莫憯於欲得|ㄇㄛˋ ㄉㄚˋ ㄩˊ ㄅㄨˋ ㄓ ㄗㄨˊ ㄐㄧㄡˋ ㄇㄛˋ ㄘㄢˇ ㄩˊ ㄩˋ ㄉㄜˊ|補字：據甲本。韓非子〈喻老〉引的文字也一樣。|Supplied from: silk copy A. Usage: Han Feizi quotes the lines in the same words.
+N: 莫大|ㄇㄛˋ ㄉㄚˋ|沒有比……更大的。「莫」是「沒有什麼」。完整的說法是「莫大於……」；乙本「罪莫大可欲」少一個「於」字，沒有殘缺，意思相同，甲本就有「於」。|There is none greater than. Usage: 莫 is "nothing, none", and the thing compared follows 於. Copy B leaves out 於 in the first line (nothing is torn there); copy A has it.
+N: 可欲|ㄎㄜˇ ㄩˋ|能引起欲望的東西，教育部解作「能引動欲念的事物」。韓非子〈解老〉：「邪心誘於可欲。」|What can be desired, what tempts. Usage: Han Feizi says that the crooked heart is lured by it.
+N: 禍|ㄏㄨㄛˋ|災禍。|Disaster, misfortune.
+N: 咎|ㄐㄧㄡˋ|過失、罪責。《說文》解作「災也」，所以也可以指災禍。|Fault, blame. Usage: it can also mean the misfortune that follows.
+N: 憯|ㄘㄢˇ|慘痛、讓人痛苦。《說文》：「憯：痛也。」王弼、河上公、嚴遵本作「大」；傅奕本和《韓詩外傳》作「憯」，跟甲本一樣。|Painful, bitter. Usage: the Wang Bi, Heshang Gong and Yan Zun texts have 大 "great" instead.
+N: 欲得|ㄩˋ ㄉㄜˊ|想要得到、貪得。河上公：「欲得人物，利且貪也。」|To want to get, to be grasping.
+D: 一、王弼本和嚴遵本沒有第一句，只從「不知足」說起；但是嚴遵的說解提到「可欲之故，非天下之罪也」，他也許見過這一句。帛書兩本、韓非子〈喻老〉、河上公本、傅奕本都有；陸德明《釋文》也注明河上公本多這一句。據現代學者金琪然的論文，郭店竹簡和北大漢簡也有，可見很早就有。二、文字有出入：韓非子〈解老〉引作「禍莫大於可欲」；《韓詩外傳》引作「罪莫大於多欲」，欲望太多；郭店竹簡據金琪然作「罪莫厚乎甚欲」，而且「咎」句排在「禍」句前面。照「多欲」、「甚欲」，錯在人的欲望過度；照「可欲」，錯在引誘人的東西。三、「可欲」又有兩種講法。〈解老〉說「邪心誘於可欲」，所以聖人不受外物引誘；〈喻老〉卻說狐、豹因為皮毛美而「自爲罪」，是自己有令人想要的東西，招來災難。河上公說是「好淫色也」。本書照帛書的「可欲」，大意依〈解老〉。
+DE: First, the Wang Bi and Yan Zun texts do not have the first line and begin with "not knowing what is enough". Yet Yan Zun's explanation says "it is because of what can be desired, and is not the guilt of all under heaven", so he may have known the line. Both silk copies, Han Feizi ("Illustrating Laozi"), the Heshang Gong text and Fu Yi's text have it, and Lu Deming's Shiwen (Tang) notes the extra line in the Heshang Gong text. According to a paper by the modern scholar Jin Qiran, the Guodian and Peking University bamboo texts have it too, so it is very old. Second, the wording varies. Han Feizi's "Explaining Laozi" quotes "no disaster is greater than what can be desired". The Hanshi waizhuan has "no guilt is greater than many desires". The Guodian text, according to Jin Qiran, has "no guilt is weightier than extreme desire", and puts the line on fault before the line on disaster. With "many" or "extreme" desire the wrong lies in a person's excess; with 可欲, in the thing that tempts. Third, 可欲 itself is taken in two ways. "Explaining Laozi" says that "the crooked heart is lured by what can be desired", and so the sage is not drawn by outside things. "Illustrating Laozi" says that the fox and the leopard, because of their beautiful fur, "bring guilt upon themselves": to have what others desire invites ruin. Heshang Gong says that it is "to love lust and beauty". This book keeps the silk's 可欲 and follows "Explaining Laozi" for the sense.
+C: 韓非子〈喻老〉給每一句配一個故事。「不知足」是晉國的智伯：吞併了兩家，還要攻趙，結果兵敗身死，頭骨被漆成器皿。「欲得」是虞國國君：貪圖別人送的好馬和美玉，不聽勸諫，「故邦亡身死」。
+CE: Han Feizi gives each line a story. For "not knowing what is enough" it is Zhibo of Jin: he had swallowed two other houses and went on to attack Zhao; he was defeated and killed, and his skull was lacquered and made into a vessel. For "the wish to get" it is the ruler of Yu: greedy for the fine horses and the jade he was offered, he would not listen to advice, "and so his state was lost and he died".
+
+---
+T: 〔故知足之足，~恆〕足矣。
+Z: ㄍㄨˋ ㄓ ㄗㄨˊ ㄓ ㄗㄨˊ ㄏㄥˊ ㄗㄨˊ ㄧˇ
+B: 所以，知道滿足的那種滿足，是長久的滿足。
+E: And so the enough that comes of knowing what is enough is enough for good.
+N: 故知足之足，恆|ㄍㄨˋ ㄓ ㄗㄨˊ ㄓ ㄗㄨˊ ㄏㄥˊ|補字：據甲本。甲本這裡也殘缺，只剩「恆」字，所以「故知足之足」五字據王弼本；河上公、嚴遵、傅奕本也一樣。|Supplied from: silk copy A. Usage: copy A is damaged too and gives only 恆; 故知足之足 comes from the Wang Bi text, and the other received texts agree.
+N: 知足之足|ㄓ ㄗㄨˊ ㄓ ㄗㄨˊ|「知足」帶來的那種「足」。「之」是「的」；第二個「足」當名詞，指滿足的狀態。韓非子〈喻老〉引作「知足之爲足矣」。|The sufficiency that lies in knowing one has enough. Usage: 之 links 知足 to the noun 足. Han Feizi quotes it as 知足之爲足矣, "knowing what is enough is itself enough".
+N: 恆|ㄏㄥˊ|長久、永遠。王弼等本作「常」，意思相同。漢文帝名叫劉恆，一般認為是漢代人避諱，把「恆」改成「常」（如現代學者馬思勱）。|Lasting, always. Usage: the received texts have 常, with the same meaning. The usual explanation is that Han copyists avoided 恆, the personal name of Emperor Wen (Liu Heng); so, for one, the modern scholar Thomas Michael.
+N: 矣|ㄧˇ|句末語氣詞，表示肯定的結論。王弼本也有，河上公本沒有。|A final particle that states a firm conclusion.
+C: 嚴遵說，有井水喝，有田耕，能養家，跟大家一起過日子，「是足之足者也」，這就是足夠裡的足夠了。韓非子說：「不以欲自害，則邦不亡，身不死。」得到的東西會用完，「知道夠了」卻不會。
+CE: Yan Zun says that to have a well to drink from, a field to till and a family to raise, living alongside other people "is the enough of enough". Han Feizi: "If one does not harm oneself with desires, the state is not lost and one does not die." What one gets can run out; knowing that it is enough does not.

@@ -1,0 +1,537 @@
+{
+ "id": "laozi46",
+ "order": 46,
+ "section": "德經",
+ "title": "天下有道",
+ "title_full": "天下有道（今本第四十六章）",
+ "title_en": "The Horses Sent Home",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（无等），不改為通行字；標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章「故知足之足」據王弼本，其餘據甲本。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。韓非子〈解老〉〈喻老〉、《韓詩外傳》卷九、《鹽鐵論．未通》、《文選》張衡〈東京賦〉及舊注、陸德明《經典釋文》、《說文解字》：維基文庫。郭店竹簡和北大漢簡的情況，據金琪然〈《韓非子》的《解老》《喻老》引《老子》考〉（《文獻語言學》第7輯，2019）。「恆」、「常」與避諱，據馬思勱（Thomas Michael）〈發掘老子現象學：重現時間性之道〉（《南國學術》第15卷第4期，2025）。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-30"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi46-001",
+   "paragraph": 1,
+   "text": "〔天下有〕道，卻走馬〔以〕糞。",
+   "chars": [
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān",
+     "fill": true
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià",
+     "fill": true
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "卻",
+     "zhuyin": "ㄑㄩㄝˋ",
+     "pinyin": "què"
+    },
+    {
+     "c": "走",
+     "zhuyin": "ㄗㄡˇ",
+     "pinyin": "zǒu"
+    },
+    {
+     "c": "馬",
+     "zhuyin": "ㄇㄚˇ",
+     "pinyin": "mǎ"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "糞",
+     "zhuyin": "ㄈㄣˋ",
+     "pinyin": "fèn"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "天下有道的時候，就把善跑的馬撤回來，用在田裡施肥耕作。",
+   "english": "When all under heaven has the Way, the running horses are sent back and put to dunging the fields.",
+   "notes": [
+    {
+     "term": "天下有",
+     "zhuyin": "ㄊㄧㄢ ㄒㄧㄚˋ ㄧㄡˇ",
+     "pinyin": "tiān xià yǒu",
+     "gloss": "補字：據甲本。甲本開頭有「天下有道」四字，乙本前三字殘缺，「道」字只剩殘筆。",
+     "gloss_en": "Supplied from: silk copy A. Usage: of 道 after it only traces are left in copy B."
+    },
+    {
+     "term": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "gloss": "補字：據甲本。用來。「卻走馬以糞」是「撤下走馬，用牠來糞田」。",
+     "gloss_en": "Supplied from: silk copy A. In order to, to use for. Usage: \"turn back the horses and use them to dung the fields\"."
+    },
+    {
+     "term": "有道",
+     "zhuyin": "ㄧㄡˇ ㄉㄠˋ",
+     "pinyin": "yǒu dào",
+     "gloss": "合乎道，政治清明。河上公：「謂人主有道也。」",
+     "gloss_en": "To have the Way, to be well governed. Usage: Heshang Gong says that it is the ruler who has it."
+    },
+    {
+     "term": "卻",
+     "zhuyin": "ㄑㄩㄝˋ",
+     "pinyin": "què",
+     "gloss": "撤回、退掉，是動詞，不是「但是」。教育部「卻」有「退」一義；唐代陸德明的《釋文》注：「除也。」「卻」、「走」和「糞」三字照片上只剩殘筆，據維基文庫釋文，和各本相合。",
+     "gloss_en": "To turn back, withdraw. Usage: a verb here, not the modern \"but\". Only traces of 卻, 走 and 糞 remain; the reading agrees with the other texts."
+    },
+    {
+     "term": "走馬",
+     "zhuyin": "ㄗㄡˇ ㄇㄚˇ",
+     "pinyin": "zǒu mǎ",
+     "gloss": "善於奔跑的馬。古代「走」是跑，不是步行。這裡指戰馬、驛馬一類；韓非子〈喻老〉就說「遽傳不用」（傳遞急件的車馬用不上了）。",
+     "gloss_en": "Horses good at running. Usage: in classical Chinese 走 is \"to run\", not \"to walk\". War horses and post horses are meant."
+    },
+    {
+     "term": "糞",
+     "zhuyin": "ㄈㄣˋ",
+     "pinyin": "fèn",
+     "gloss": "施肥、整治田地，是動詞。教育部引《禮記．月令》「可以糞田疇」。王弼說「治田糞」，河上公：「糞者，糞田也。」傅奕本作「播」，播種，也是田裡的事。",
+     "gloss_en": "To manure the land, to work the fields. Usage: a verb. Fu Yi's text has 播 \"to sow\", also farm work."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "韓非子〈解老〉：「積力於田疇，必且糞灌。」君主對外少打仗，對內禁奢侈，人民就把力氣放在田裡。河上公多講一層修身：「治身者卻陽精以糞其身。」把外放的精力收回來滋養自己，像把馬從戰場帶回田裡。東漢張衡〈東京賦〉寫作「卻走馬以糞車」，多了「車」字，舊注解釋說，馬不出征，車就不會壞。",
+   "commentary_en": "Han Feizi: \"When their strength is stored up in the fields, they are sure to manure and water them.\" If the ruler seldom fights abroad and forbids extravagance at home, the people put their strength into the land. Heshang Gong adds a layer about the self: \"One who governs the body turns back the yang essence to manure his own body.\" The energy that ran outward is brought home to feed oneself, as the horses are brought home to the fields. Zhang Heng, in his \"Rhapsody on the Eastern Capital\" (Eastern Han), has 糞車, with the word \"carriage\" added; the old note there explains that when the horses are not used the carriages do not wear out."
+  },
+  {
+   "id": "laozi46-002",
+   "paragraph": 1,
+   "text": "无道，戎馬生於郊。",
+   "chars": [
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "戎",
+     "zhuyin": "ㄖㄨㄥˊ",
+     "pinyin": "róng"
+    },
+    {
+     "c": "馬",
+     "zhuyin": "ㄇㄚˇ",
+     "pinyin": "mǎ"
+    },
+    {
+     "c": "生",
+     "zhuyin": "ㄕㄥ",
+     "pinyin": "shēng"
+    },
+    {
+     "c": "於",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú"
+    },
+    {
+     "c": "郊",
+     "zhuyin": "ㄐㄧㄠ",
+     "pinyin": "jiāo"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "天下無道的時候，戰馬就在城郊生下小馬。",
+   "english": "When it is without the Way, war horses are born just outside the city walls.",
+   "notes": [
+    {
+     "term": "无道",
+     "zhuyin": "ㄨˊ ㄉㄠˋ",
+     "pinyin": "wú dào",
+     "gloss": "異體字：无 → 無。不合乎道，政治混亂。甲本和王弼等本作「天下無道」，乙本這裡沒有「天下」兩字，也沒有殘缺；意思承接上句，仍指天下。",
+     "gloss_en": "Variant form: 无 → 無. To be without the Way, badly governed. Usage: the other texts have 天下無道. Copy B leaves out 天下 and nothing is torn here; it is understood from the line before."
+    },
+    {
+     "term": "戎馬",
+     "zhuyin": "ㄖㄨㄥˊ ㄇㄚˇ",
+     "pinyin": "róng mǎ",
+     "gloss": "戰馬。「戎」是軍事、兵車。",
+     "gloss_en": "War horses. Usage: 戎 is \"war, arms\"."
+    },
+    {
+     "term": "生",
+     "zhuyin": "ㄕㄥ",
+     "pinyin": "shēng",
+     "gloss": "出生。《鹽鐵論》理解成母馬上了戰場，在那裡生小馬；韓非子〈解老〉也說到母馬上陣。也有別的講法，見爭議說明。",
+     "gloss_en": "To be born. Usage: the Yantie lun (Western Han) thinks of mares taken to war that foal there, and Han Feizi too speaks of mares sent to the front. For another view see the dispute note."
+    },
+    {
+     "term": "於",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú",
+     "gloss": "在。",
+     "gloss_en": "At, in."
+    },
+    {
+     "term": "郊",
+     "zhuyin": "ㄐㄧㄠ",
+     "pinyin": "jiāo",
+     "gloss": "城外不遠的地方。韓非子：「郊者，言其近也。」河上公解作「郊境」，邊境一帶。",
+     "gloss_en": "The land just outside a city. Usage: Han Feizi stresses that it is close by; Heshang Gong thinks of the border."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「生於郊」有兩種講法。一、生小馬：韓非子〈解老〉說，戰爭太多，「戎馬乏則牸馬出」，戰馬不夠，連母馬也得上陣；「郊者，言其近也」，表示戰事已經逼近，不過他沒有明說生小馬。西漢《鹽鐵論．未通》說得最清楚，先引「卻走馬以糞」，再說「戎馬不足，牸牝入陣，故駒犢生於戰地」：母馬上陣，小馬就生在戰場上。二、長期待在郊外：韓非子〈喻老〉說的是另一面，「相守數年不已」，連盔甲都長了蝨子，「而兵不歸」。河上公：「戰伐不止，戎馬生於郊境之上，久不還也。」嚴遵：「士馬生郊，歷年不還。」重點在多年回不了家。王弼則把原因推到內心：「貪欲無厭，不修其內，各求於外」。成語「戎馬生郊」比喻戰亂不斷。本書依〈解老〉和《鹽鐵論》。",
+   "disputed_note_en": "\"Born 於郊\" is understood in two ways. (1) Foals are born there. Han Feizi's \"Explaining Laozi\" says that when there is too much war, \"war horses run short, and so the mares go out\": even mares must go to the front. \"郊 tells us that it is near\": the fighting has come close. He does not say outright that foals are born. The Yantie lun (Western Han) says it most clearly. It first quotes \"send back the running horses to dung the fields\" and then goes on: \"There were not enough war horses, the mares were taken into the ranks, and so foals and calves were born on the battlefield.\" (2) The horses live out there for a long time. Han Feizi's \"Illustrating Laozi\" shows this other side: the armies \"hold out against each other for years without end\", lice breed in the armor, \"and the troops do not come home\". Heshang Gong: \"The fighting does not stop; war horses live out on the borders and for long do not come home.\" Yan Zun: \"Soldiers and horses live in the outlands, and for years they do not return.\" The stress is on not getting home. Wang Bi traces the cause back to the heart: \"They are greedy without limit, do not tend to what is within, and each seeks outside.\" The idiom 戎馬生郊 now stands for war without end. This book follows \"Explaining Laozi\" and the Yantie lun."
+  },
+  {
+   "id": "laozi46-003",
+   "paragraph": 2,
+   "text": "罪莫大可欲，禍〔莫大於不知足，咎莫憯於欲得〕。",
+   "chars": [
+    {
+     "c": "罪",
+     "zhuyin": "ㄗㄨㄟˋ",
+     "pinyin": "zuì"
+    },
+    {
+     "c": "莫",
+     "zhuyin": "ㄇㄛˋ",
+     "pinyin": "mò"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě"
+    },
+    {
+     "c": "欲",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "禍",
+     "zhuyin": "ㄏㄨㄛˋ",
+     "pinyin": "huò"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "莫",
+     "zhuyin": "ㄇㄛˋ",
+     "pinyin": "mò",
+     "fill": true
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà",
+     "fill": true
+    },
+    {
+     "c": "於",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú",
+     "fill": true
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù",
+     "fill": true
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "fill": true
+    },
+    {
+     "c": "足",
+     "zhuyin": "ㄗㄨˊ",
+     "pinyin": "zú",
+     "fill": true
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "咎",
+     "zhuyin": "ㄐㄧㄡˋ",
+     "pinyin": "jiù",
+     "fill": true
+    },
+    {
+     "c": "莫",
+     "zhuyin": "ㄇㄛˋ",
+     "pinyin": "mò",
+     "fill": true
+    },
+    {
+     "c": "憯",
+     "zhuyin": "ㄘㄢˇ",
+     "pinyin": "cǎn",
+     "fill": true
+    },
+    {
+     "c": "於",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú",
+     "fill": true
+    },
+    {
+     "c": "欲",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù",
+     "fill": true
+    },
+    {
+     "c": "得",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "罪過沒有比引人貪求的東西更大的，災禍沒有比不知足更大的，過失沒有比一心想得到更慘痛的。",
+   "english": "No guilt is greater than what tempts desire; no disaster is greater than not knowing what is enough; no fault cuts deeper than the wish to get.",
+   "notes": [
+    {
+     "term": "莫大於不知足，咎莫憯於欲得",
+     "zhuyin": "ㄇㄛˋ ㄉㄚˋ ㄩˊ ㄅㄨˋ ㄓ ㄗㄨˊ ㄐㄧㄡˋ ㄇㄛˋ ㄘㄢˇ ㄩˊ ㄩˋ ㄉㄜˊ",
+     "pinyin": "mò dà yú bù zhī zú jiù mò cǎn yú yù dé",
+     "gloss": "補字：據甲本。韓非子〈喻老〉引的文字也一樣。",
+     "gloss_en": "Supplied from: silk copy A. Usage: Han Feizi quotes the lines in the same words."
+    },
+    {
+     "term": "莫大",
+     "zhuyin": "ㄇㄛˋ ㄉㄚˋ",
+     "pinyin": "mò dà",
+     "gloss": "沒有比……更大的。「莫」是「沒有什麼」。完整的說法是「莫大於……」；乙本「罪莫大可欲」少一個「於」字，沒有殘缺，意思相同，甲本就有「於」。",
+     "gloss_en": "There is none greater than. Usage: 莫 is \"nothing, none\", and the thing compared follows 於. Copy B leaves out 於 in the first line (nothing is torn there); copy A has it."
+    },
+    {
+     "term": "可欲",
+     "zhuyin": "ㄎㄜˇ ㄩˋ",
+     "pinyin": "kě yù",
+     "gloss": "能引起欲望的東西，教育部解作「能引動欲念的事物」。韓非子〈解老〉：「邪心誘於可欲。」",
+     "gloss_en": "What can be desired, what tempts. Usage: Han Feizi says that the crooked heart is lured by it."
+    },
+    {
+     "term": "禍",
+     "zhuyin": "ㄏㄨㄛˋ",
+     "pinyin": "huò",
+     "gloss": "災禍。",
+     "gloss_en": "Disaster, misfortune."
+    },
+    {
+     "term": "咎",
+     "zhuyin": "ㄐㄧㄡˋ",
+     "pinyin": "jiù",
+     "gloss": "過失、罪責。《說文》解作「災也」，所以也可以指災禍。",
+     "gloss_en": "Fault, blame. Usage: it can also mean the misfortune that follows."
+    },
+    {
+     "term": "憯",
+     "zhuyin": "ㄘㄢˇ",
+     "pinyin": "cǎn",
+     "gloss": "慘痛、讓人痛苦。《說文》：「憯：痛也。」王弼、河上公、嚴遵本作「大」；傅奕本和《韓詩外傳》作「憯」，跟甲本一樣。",
+     "gloss_en": "Painful, bitter. Usage: the Wang Bi, Heshang Gong and Yan Zun texts have 大 \"great\" instead."
+    },
+    {
+     "term": "欲得",
+     "zhuyin": "ㄩˋ ㄉㄜˊ",
+     "pinyin": "yù dé",
+     "gloss": "想要得到、貪得。河上公：「欲得人物，利且貪也。」",
+     "gloss_en": "To want to get, to be grasping."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "一、王弼本和嚴遵本沒有第一句，只從「不知足」說起；但是嚴遵的說解提到「可欲之故，非天下之罪也」，他也許見過這一句。帛書兩本、韓非子〈喻老〉、河上公本、傅奕本都有；陸德明《釋文》也注明河上公本多這一句。據現代學者金琪然的論文，郭店竹簡和北大漢簡也有，可見很早就有。二、文字有出入：韓非子〈解老〉引作「禍莫大於可欲」；《韓詩外傳》引作「罪莫大於多欲」，欲望太多；郭店竹簡據金琪然作「罪莫厚乎甚欲」，而且「咎」句排在「禍」句前面。照「多欲」、「甚欲」，錯在人的欲望過度；照「可欲」，錯在引誘人的東西。三、「可欲」又有兩種講法。〈解老〉說「邪心誘於可欲」，所以聖人不受外物引誘；〈喻老〉卻說狐、豹因為皮毛美而「自爲罪」，是自己有令人想要的東西，招來災難。河上公說是「好淫色也」。本書照帛書的「可欲」，大意依〈解老〉。",
+   "disputed_note_en": "First, the Wang Bi and Yan Zun texts do not have the first line and begin with \"not knowing what is enough\". Yet Yan Zun's explanation says \"it is because of what can be desired, and is not the guilt of all under heaven\", so he may have known the line. Both silk copies, Han Feizi (\"Illustrating Laozi\"), the Heshang Gong text and Fu Yi's text have it, and Lu Deming's Shiwen (Tang) notes the extra line in the Heshang Gong text. According to a paper by the modern scholar Jin Qiran, the Guodian and Peking University bamboo texts have it too, so it is very old. Second, the wording varies. Han Feizi's \"Explaining Laozi\" quotes \"no disaster is greater than what can be desired\". The Hanshi waizhuan has \"no guilt is greater than many desires\". The Guodian text, according to Jin Qiran, has \"no guilt is weightier than extreme desire\", and puts the line on fault before the line on disaster. With \"many\" or \"extreme\" desire the wrong lies in a person's excess; with 可欲, in the thing that tempts. Third, 可欲 itself is taken in two ways. \"Explaining Laozi\" says that \"the crooked heart is lured by what can be desired\", and so the sage is not drawn by outside things. \"Illustrating Laozi\" says that the fox and the leopard, because of their beautiful fur, \"bring guilt upon themselves\": to have what others desire invites ruin. Heshang Gong says that it is \"to love lust and beauty\". This book keeps the silk's 可欲 and follows \"Explaining Laozi\" for the sense.",
+   "commentary": "韓非子〈喻老〉給每一句配一個故事。「不知足」是晉國的智伯：吞併了兩家，還要攻趙，結果兵敗身死，頭骨被漆成器皿。「欲得」是虞國國君：貪圖別人送的好馬和美玉，不聽勸諫，「故邦亡身死」。",
+   "commentary_en": "Han Feizi gives each line a story. For \"not knowing what is enough\" it is Zhibo of Jin: he had swallowed two other houses and went on to attack Zhao; he was defeated and killed, and his skull was lacquered and made into a vessel. For \"the wish to get\" it is the ruler of Yu: greedy for the fine horses and the jade he was offered, he would not listen to advice, \"and so his state was lost and he died\"."
+  },
+  {
+   "id": "laozi46-004",
+   "paragraph": 2,
+   "text": "〔故知足之足，恆〕足矣。",
+   "chars": [
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù",
+     "fill": true
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "fill": true
+    },
+    {
+     "c": "足",
+     "zhuyin": "ㄗㄨˊ",
+     "pinyin": "zú",
+     "fill": true
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "fill": true
+    },
+    {
+     "c": "足",
+     "zhuyin": "ㄗㄨˊ",
+     "pinyin": "zú",
+     "fill": true
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "恆",
+     "zhuyin": "ㄏㄥˊ",
+     "pinyin": "héng",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "足",
+     "zhuyin": "ㄗㄨˊ",
+     "pinyin": "zú"
+    },
+    {
+     "c": "矣",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "所以，知道滿足的那種滿足，是長久的滿足。",
+   "english": "And so the enough that comes of knowing what is enough is enough for good.",
+   "notes": [
+    {
+     "term": "故知足之足，恆",
+     "zhuyin": "ㄍㄨˋ ㄓ ㄗㄨˊ ㄓ ㄗㄨˊ ㄏㄥˊ",
+     "pinyin": "gù zhī zú zhī zú héng",
+     "gloss": "補字：據甲本。甲本這裡也殘缺，只剩「恆」字，所以「故知足之足」五字據王弼本；河上公、嚴遵、傅奕本也一樣。",
+     "gloss_en": "Supplied from: silk copy A. Usage: copy A is damaged too and gives only 恆; 故知足之足 comes from the Wang Bi text, and the other received texts agree."
+    },
+    {
+     "term": "知足之足",
+     "zhuyin": "ㄓ ㄗㄨˊ ㄓ ㄗㄨˊ",
+     "pinyin": "zhī zú zhī zú",
+     "gloss": "「知足」帶來的那種「足」。「之」是「的」；第二個「足」當名詞，指滿足的狀態。韓非子〈喻老〉引作「知足之爲足矣」。",
+     "gloss_en": "The sufficiency that lies in knowing one has enough. Usage: 之 links 知足 to the noun 足. Han Feizi quotes it as 知足之爲足矣, \"knowing what is enough is itself enough\"."
+    },
+    {
+     "term": "恆",
+     "zhuyin": "ㄏㄥˊ",
+     "pinyin": "héng",
+     "gloss": "長久、永遠。王弼等本作「常」，意思相同。漢文帝名叫劉恆，一般認為是漢代人避諱，把「恆」改成「常」（如現代學者馬思勱）。",
+     "gloss_en": "Lasting, always. Usage: the received texts have 常, with the same meaning. The usual explanation is that Han copyists avoided 恆, the personal name of Emperor Wen (Liu Heng); so, for one, the modern scholar Thomas Michael."
+    },
+    {
+     "term": "矣",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "gloss": "句末語氣詞，表示肯定的結論。王弼本也有，河上公本沒有。",
+     "gloss_en": "A final particle that states a firm conclusion."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "嚴遵說，有井水喝，有田耕，能養家，跟大家一起過日子，「是足之足者也」，這就是足夠裡的足夠了。韓非子說：「不以欲自害，則邦不亡，身不死。」得到的東西會用完，「知道夠了」卻不會。",
+   "commentary_en": "Yan Zun says that to have a well to drink from, a field to till and a family to raise, living alongside other people \"is the enough of enough\". Han Feizi: \"If one does not harm oneself with desires, the state is not lost and one does not die.\" What one gets can run out; knowing that it is enough does not."
+  }
+ ],
+ "paragraph_count": 2
+}

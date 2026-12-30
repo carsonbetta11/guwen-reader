@@ -366,6 +366,13 @@ Everything above applies, with the same look and features. Only these things are
 - Disputed: 39, 5 of 8 (the missing 萬物 lines and 正/貞; 毋已/無以; 非也; 數輿; 不欲). 41, 6 of 10 (堇; 類; 建德如偷; 免成; 道褒 and 天象; 善始且善成). 40, 2 of 3 (反; 有生於无). 42, 4 of 6 (一二三; 中氣; 夕議而教人; 學父). 43, 1 of 4 (无有入於). 44, 2 of 3 (得與亡; 甚愛, 大費).
 - Zhuyin exceptions (the character is read as the word meant): 浴 ㄍㄨˇ, 蓮 ㄌㄧㄝˋ, 堇 ㄑㄧㄣˊ, 費 ㄇㄟˋ, 免 ㄨㄢˇ, 亞 ㄨˋ, 云 ㄙㄨㄣˇ, 夕 ㄧˋ.
 - Seen on the photographs: 維基文庫 prints 毌 where the silk has 毋, and 無 where it has 无; in 39 the silk itself writes 浴 in one place and 谷 in another. In 40 the silk reads 有﹦於无 with no 生 and no gap: a slip by the scribe. Such a slip is supplied in 〔 〕 too, and the note says that nothing is torn there.
+
+**Chapters 45 to 50** (published 2026-12-30): 27 sentences, 16 disputed. 校字 in 45 (窘; 拙), 47 (窺; 彌 twice), 49 (𦔻, 欱), 50 (椯).
+- Disputed: 45, 3 of 5 (大贏如絀/大辯若訥; 勝; 正). 46, 2 of 4 (生於郊; the 可欲 line). 47, 1 of 3 (不見而名). 48, 2 of 4 (聞道者日云; 无不為/無以為). 49, 4 of 5 (恆无心/無常心; 善之 and 德/得; 欱欱, 渾心; 咳). 50, 4 of 6 (出生入死; 十有三; 生生 without 之厚; 不辟 and 被).
+- Zhuyin exceptions: 朕 ㄕㄥˋ, 炅 ㄖㄜˋ, 云 ㄙㄨㄣˇ, 省 and 生 (百省, 百生) ㄒㄧㄥˋ, 欱 ㄒㄧˋ, 𦔻 ㄕㄥˋ, 咳 ㄏㄞˊ, 僮 ㄉㄨㄥˋ, 椯 ㄔㄨㄞˇ, 蚤 ㄓㄠˇ. No card: 欱, 椯 (no 教育部 entry). 𦔻 borrows the card of 聖.
+- Repeat marks: 48 云; 49 欱; 50 生 (twice).
+- 正 is "head" in 45 and "level and true" in 39, because 河上公 reads it differently; the notes say so. 取 in 48 is 治 (河上公). "常 replaced 恆 because of the name of 劉恆" is written as the usual explanation, never as a fact.
+- Characters from U+20000 up (𦔻) come from a second bundled font, `fonts/tw-kai-extb-subset.woff2`, built by the same `src/subset_font.py`; 宋 uses it too.
 - Only 甲本, 傅奕本 and 王弼本 fill gaps. 郭店 and 北大漢簡 readings are cited only from named scholars' papers that were opened. Anonymous web editions are not used, not even as pointers in a note.
 - Quotation check, run for every chapter: `python3 -I src/check_quotes.py src/laozi-NN.txt sources/laozi/*.txt` lists each 「…」 of four or more characters that is in none of the source files. Look at each by hand (our own phrasing and quotations of the text itself also show up).
 - Test the layout at phone width in every chapter, with zhuyin on: a chapter whose lines have no `~` (42, 43) once ran off the right edge.

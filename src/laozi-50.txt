@@ -1,0 +1,90 @@
+# 老子・德道經 第五十章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 〔出〕生入死。
+Z: ㄔㄨ ㄕㄥ ㄖㄨˋ ㄙˇ
+B: 出來，就是生；回去，就是死。
+E: Life is a coming out; death is a going in.
+N: 出|ㄔㄨ|補字：據王弼本。出來、出現。這個字帛書兩本都殘缺；韓非子、河上公、嚴遵、傅奕本都作「出生入死」。|Supplied from: the Wang Bi text. To come out, appear. Usage: the character is lost in both silk copies; Han Feizi and all the received texts have it.
+N: 生入死|ㄕㄥ ㄖㄨˋ ㄙˇ|「入」是進去、回去。「出生入死」後來成了成語，現代的意思是「不避艱險，將生死置之度外」，形容冒生命危險；這裡沒有這個意思，說的是人從生到死。教育部說這個成語就出自本章。|"(To come out is) life; to go in is death." Usage: the modern idiom 出生入死 "to brave death" comes from this line but means something else; here it is about how life begins and ends.
+D: 四個字，早期就有不同講法。一、韓非子：「人始於生而卒於死。始之謂出，卒之謂入。」出是開始，入是結束，人從出生開始，到死亡結束。《淮南子．原道》也說「出生入死，自無蹠有，自有蹠無」（「蹠」是到），出是從沒有到有，入是從有回到沒有。二、王弼：「出生地，入死地。」這樣「出」就是離開：離開可以活的地方，走進會死的地方，說的是人自己找死，跟下文「死地」相連。三、河上公從養生講，說情欲離開五臟就活，情欲進入胸中就死：「出生，謂情欲出五內，魂靜魄定，故生。」本書依最早的韓非子。
+DE: These four characters were already explained differently in early times. (1) Han Feizi: "People begin in life and end in death. The beginning is called coming out, the end is called going in." A person's course starts with birth and closes with death. The Huainanzi, "Tracing the Way to Its Source", also says "coming out into life and going into death: from nothing arriving at something, from something arriving at nothing". (2) Wang Bi: "They leave the ground of life and enter the ground of death." Here 出 is "to leave": people walk away from where they could live and into where they will die, and bring it on themselves. This ties in with "the ground of death" below. (3) Heshang Gong explains it by the care of one's life: when the desires leave the inner organs one lives, when they enter the breast one dies. "Coming out, life: this means that the desires go out of the five organs, the cloud-soul is still and the bodily soul settled, and so one lives." This book follows Han Feizi, the earliest.
+
+---
+T: 生之〔徒十有三，/死〕之徒十又三，/而民生生，/僮皆之死地之十有三。
+Z: ㄕㄥ ㄓ ㄊㄨˊ ㄕˊ ㄧㄡˋ ㄙㄢ ㄙˇ ㄓ ㄊㄨˊ ㄕˊ ㄧㄡˋ ㄙㄢ ㄦˊ ㄇㄧㄣˊ ㄕㄥ ㄕㄥ ㄉㄨㄥˋ ㄐㄧㄝ ㄓ ㄙˇ ㄉㄧˋ ㄓ ㄕˊ ㄧㄡˋ ㄙㄢ
+B: 屬於生的有十三樣，屬於死的有十三樣；而人們一心求活，一動就都走向死地的，也是這十三樣。
+E: On the side of life there are thirteen; on the side of death there are thirteen; and when people set about living, every move they make goes toward the ground of death, the same thirteen.
+N: 徒十有三，死|ㄊㄨˊ ㄕˊ ㄧㄡˋ ㄙㄢ ㄙˇ|補字：據王弼本。甲本這裡只剩一個「有」字；五個字和乙本的空隙相合。韓非子、河上公、傅奕本也都是這幾個字。前面的「之」只剩殘筆，據維基文庫釋文。|Supplied from: the Wang Bi text. "(Life's) followers are thirteen; death's (followers …)". Usage: copy A keeps only 有 here. Five characters fit the gap. Only traces are left of the 之 before it.
+N: 徒|ㄊㄨˊ|同一類的、跟隨它的。韓非子：「屬之謂徒也」，屬於它的就叫「徒」。不是「徒弟」。|What belongs with something, its followers. Usage: here not "apprentice".
+N: 十有三|ㄕˊ ㄧㄡˋ ㄙㄢ|通假：有 → 又。十三，十又三。「有」讀ㄧㄡˋ，用在整數和零數之間；兩個「十有三」都是。乙本第二處寫的正是「十又三」；教育部說「有」讀ㄧㄡˋ時「用於整數與餘數之間，表示數目的附加」。王弼卻解作「十分有三分」，那樣「有」就照本字讀ㄧㄡˇ，見爭議說明。|Loan character: 有 → 又. Thirteen, "ten and three"; read ㄧㄡˋ. Usage: this goes for both 十有三. In the second place copy B itself writes 十又三. Wang Bi reads "three in ten", with 有 as the ordinary verb; see the dispute note.
+N: 民|ㄇㄧㄣˊ|人、人們。王弼、河上公本作「人」。|People. Usage: the Wang Bi and Heshang Gong texts have 人.
+N: 生生|ㄕㄥ ㄕㄥ|為了活而活、一心求活。前一個「生」是動詞，後一個是它的對象。現代學者陳劍解作「自重其生」，把自己的生命看得很重，意思相近。乙本寫一個「生」，後面用重複號「﹦」，表示前一個字再讀一次。王弼、河上公本只作「人之生」。|To live for the sake of living, to be set on staying alive. Usage: the first 生 is a verb, the second its object; the modern scholar Chen Jian explains it as "setting great store by one's own life", which is close. The silk writes 生 once with the repeat mark ﹦, which means that the character before it is read again. The Wang Bi and Heshang Gong texts have only 人之生.
+N: 僮|ㄉㄨㄥˋ|通假：僮 → 動。行動、活動。讀ㄉㄨㄥˋ，不讀ㄊㄨㄥˊ。「僮」平常是未成年的人或僕人，跟行動無關，是借音，兩字韻母相同。證據：甲本、韓非子和王弼、河上公、嚴遵、傅奕本都作「動」。教育部辭典「僮」沒有這個用法。|Loan character: 僮 → 動. To move, act; read ㄉㄨㄥˋ, not ㄊㄨㄥˊ. Usage: 僮 "a youth, a servant" is borrowed for its sound. Copy A, Han Feizi and all the received texts have 動.
+N: 之死地|ㄓ ㄙˇ ㄉㄧˋ|走向會死的地方。這個「之」是動詞，往、到；後面「之十有三」的「之」是「的」。|To go to the ground of death. Usage: this 之 is a verb, "to go to"; the 之 before 十有三 is the particle "of".
+D: 「十有三」有兩大派。一、十三：韓非子說人身的大件是「四肢與九竅」，四加九是十三，活著時都屬於生，死了都屬於死。河上公說「言生死之類各有十三，謂九竅四關也」，也是十三。嚴遵則列出十三種做法：虛、無、清、靜……是生的一邊，實、有、濁、擾……是死的一邊；他又說四支九竅也是十三。二、十分之三：王弼說「十有三，猶云十分有三分」，十個人裡，三個走活路，三個走死路，三個本來想活卻走進死地。照韓非子，第三個「十三」還是同樣的四肢九竅，動個不停，就損耗到死。乙本中間寫「十又三」，字面就是十加三，對第一派有利；不過帛書「有」、「又」常互相代替，不能單靠這一點。斷句也有不同：乙本、甲本「民生生」後面接「僮（動）皆之死地」，韓非子引作「民之生，生而動，動皆之死地，之十有三」，傅奕本也是「生而動，動皆之死地」，成了活著就要動，一動就走向死地。本書依帛書斷句，數目依韓非子。
+DE: There are two main camps on 十有三. (1) Thirteen. Han Feizi says that the main parts of the body are "the four limbs and the nine openings", four and nine making thirteen; in life they all belong to life, at death they all belong to death. Heshang Gong too: "It means that the kinds of life and of death are thirteen each, namely the nine openings and the four gates." Yan Zun lists thirteen ways of acting: empty, without, clear, still and so on are on life's side; full, having, turbid, disturbed and so on are on death's; he adds that the limbs and openings are also thirteen. (2) Three in ten. Wang Bi says "十有三 is like saying three parts out of ten": of ten people three take the way of life, three take the way of death, and three want to live and yet walk onto the ground of death. In Han Feizi's reading the third thirteen are the same limbs and openings, which move without rest and are worn down until they die. In the middle copy B writes 十又三, literally "ten and three", which favors the first camp; but the silk often exchanges 有 and 又, so this alone does not decide it. The division also differs. In both silk copies 民生生 is followed by "moving, all go to the ground of death". Han Feizi quotes "the people's life: living, they move, and moving, all go to the ground of death, the thirteen of it", and Fu Yi's text is similar: to be alive is to move, and every move is toward death. This book divides as the silk does and follows Han Feizi for the number.
+C: 嚴遵列的十三樣很值得看：生的一邊是「虛、無、清、靜、微、寡、柔、弱、卑、損、時、和、嗇」，死的一邊是「實、有、濁、擾、顯、眾、剛、強、高、滿、過、泰、費」，正好一一相反。
+CE: Yan Zun's thirteen are worth a look. On life's side: "empty, without, clear, still, faint, few, soft, weak, low, lessening, timely, harmonious, sparing". On death's side: "full, having, turbid, disturbed, showy, many, hard, strong, high, brimming, excessive, extravagant, wasteful". They are opposites, one by one.
+
+---
+T: 〔夫〕何故也？~以亓生生。
+Z: ㄈㄨˊ ㄏㄜˊ ㄍㄨˋ ㄧㄝˇ ㄧˇ ㄑㄧˊ ㄕㄥ ㄕㄥ
+B: 這是什麼緣故呢？因為他們一心求活。
+E: And why is that? Because they are so set on living.
+N: 夫|ㄈㄨˊ|補字：據甲本。放在句首，引起下文，沒有實在的意思，讀ㄈㄨˊ。|Supplied from: silk copy A. Opening particle, "now then". Usage: read ㄈㄨˊ.
+N: 何故|ㄏㄜˊ ㄍㄨˋ|什麼緣故、為什麼。後面的「也」在問句末尾，相當於「呢」。|For what reason. Usage: the 也 after it closes the question.
+N: 以|ㄧˇ|因為。|Because. Usage: here a conjunction, not "to use".
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。他們，指上面說的「民」。|Variant form: 亓 → 其. They, the people just mentioned.
+N: 生生|ㄕㄥ ㄕㄥ|一心求活，同上一句；第二個「生」也是用重複號「﹦」寫的，表示前一個字再讀一次。王弼等本作「生生之厚」，見爭議說明。|To be set on living, as in the sentence above. Usage: here too the silk writes the second 生 with the repeat mark ﹦. The received texts have 生生之厚; see the dispute note.
+D: 帛書和傳世本差「之厚」兩個字，毛病出在哪裡就不一樣。一、王弼、河上公、嚴遵、傅奕本作「以其生生之厚」：求活沒有錯，錯在太過度。河上公說「以其求生活之事太厚」，《淮南子．精神訓》也用「以其生生之厚」來解釋人為什麼活不到應有的壽命。二、帛書甲本作「以亓生生也」，乙本作「以亓生生」，都沒有「之厚」，也看不出殘缺：一心求活這件事本身，就把人帶向死地。王弼注下文時說「無以生為生，故無死地也」，不把活著當成目標，跟帛書這個說法很合。本書照帛書。
+DE: The silk and the received texts differ by two characters, 之厚 "the lavishness of", and this changes where the fault lies. (1) The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have 以其生生之厚, "because of the lavishness with which they set about living": seeking to live is not wrong, overdoing it is. Heshang Gong says "because in seeking to live they go about it too lavishly", and the Huainanzi, "The Vital Spirit", also uses 以其生生之厚 to explain why people do not live out their years. (2) Silk copy A has 以亓生生也 and copy B 以亓生生; neither has 之厚, and nothing is torn there: being set on living is itself what leads people to the ground of death. Wang Bi, in his note on the lines below, says that "they do not take living as their aim in life, and so there is no ground of death", which suits the silk well. This book follows the silk.
+C: 河上公照「之厚」解釋：「以其求生活之事太厚，違道忤天，妄行失紀。」《淮南子．精神訓》也用了「以其生生之厚」，接著說：「夫惟能無以生為者，則所以修得生也。」只有不拿活著當一回事的人，才能活得長。
+CE: Heshang Gong explains the text with 之厚: "Because in seeking to live they go about it too lavishly, they depart from the Way and go against heaven, act wildly and lose all rule." The Huainanzi, "The Vital Spirit", also uses the phrase and goes on: "Only those who can do without making life their business get to live long."
+
+@p2
+T: 蓋聞善執生者，/陵行不辟兕虎，/入軍不被兵革。
+Z: ㄍㄞˋ ㄨㄣˊ ㄕㄢˋ ㄓˊ ㄕㄥ ㄓㄜˇ ㄌㄧㄥˊ ㄒㄧㄥˊ ㄅㄨˋ ㄅㄧˋ ㄙˋ ㄏㄨˇ ㄖㄨˋ ㄐㄩㄣ ㄅㄨˋ ㄆㄧ ㄅㄧㄥ ㄍㄜˊ
+B: 聽說善於把握生命的人，在山陵間行走，不用躲避兕和老虎；進到軍隊裡，不用披戴兵器和鎧甲。
+E: I have heard that those skilled at keeping hold of life go through the hills without stepping aside for rhinoceros or tiger, and go in among armies without strapping on weapon or armor.
+N: 蓋聞|ㄍㄞˋ ㄨㄣˊ|聽說、我聽人說。「蓋」放在句首，語氣不十分確定。這兩個字只寫一次，卻不只管這一句：從「善執生者」一直到下一句的「兵无所容亓刃」，都是聽來的內容。怎麼看出來？下一句的兕、虎、兵，正是這一句提到的兕虎和兵革，一件一件接著說，中間沒有換話題；到「夫何故也」改成發問，聽來的話才結束。|I have heard that. Usage: 蓋 softens the statement. The phrase is written once but governs everything up to 兵无所容亓刃 at the end of the next sentence. You can tell because the rhinoceros, tiger and weapons of the next sentence simply take up, one by one, the ones named here; the question 夫何故也 "and why is that?" then breaks off the report.
+N: 執生|ㄓˊ ㄕㄥ|把握、守住生命。教育部「執」有「持守、掌握」一義。帛書兩本都作「執生」；韓非子、王弼、河上公、嚴遵、傅奕本作「攝生」，河上公：「攝，養也。」「攝生」是保養生命，今天還用這個詞。|To hold on to life, keep it. Usage: both silk copies have 執. Han Feizi and the received texts have 攝生 "to nourish life", still a word for looking after one's health.
+N: 陵|ㄌㄧㄥˊ|大土山。「陵行」是在山陵間行走。帛書兩本都作「陵」，據現代學者金琪然的論文，北大漢簡也作「陵」；韓非子和王弼、嚴遵、傅奕本作「陸行」，在陸地上走。|A large hill. Usage: 陵行 is "to walk in the hills". Both silk copies have it, and so, according to a paper by the modern scholar Jin Qiran, does the Peking University bamboo text; Han Feizi and most received texts have 陸行 "to travel by land".
+N: 辟|ㄅㄧˋ|古今字：辟 → 避。躲開。教育部說「辟」讀ㄅㄧˋ時通「避」，引《左傳》「退三舍辟之」；後來加上「辶」作「避」。王弼等本作「遇」，是另一個詞，見爭議說明。|Older form: 辟 → 避. To avoid, get out of the way of. Usage: later written with 辶 added. The received texts have a different word, 遇 "to meet"; see the dispute note.
+N: 兕|ㄙˋ|古代一種像牛的野獸，獨角，青色，一般認為是犀牛一類。教育部引《爾雅》「兕，似牛」。|A wild beast like an ox with one horn; usually taken to be a kind of rhinoceros.
+N: 被|ㄆㄧ|古今字：被 → 披。穿、披在身上。讀ㄆㄧ，不讀ㄅㄟˋ。教育部引《楚辭》「操吳戈兮被犀甲」，說通「披」。「被」本來有覆蓋的意思，後來「披戴」這個意思寫成「披」。河上公本正作「披」。也可以讀ㄅㄟˋ，遭受，見爭議說明。|Older form: 被 → 披. To wear, put on; read ㄆㄧ, not ㄅㄟˋ. Usage: Heshang Gong's text has 披. It can also be read ㄅㄟˋ "to suffer"; see the dispute note.
+N: 兵革|ㄅㄧㄥ ㄍㄜˊ|兵器和皮做的鎧甲。「兵」是兵器，不是士兵；「革」是皮革。甲本和王弼等本作「甲兵」，意思一樣。|Weapons and leather armor. Usage: 兵 is "weapon", not "soldier". Copy A and the received texts have 甲兵, with the same meaning.
+D: 帛書和傳世本有兩處不同。一、乙本「不辟（避）兕虎」：碰到了也不必躲。王弼、河上公、嚴遵、傅奕本和韓非子都作「不遇兕虎」：根本不會碰到。韓非子的解釋是「避其域，省其時，則免其兕虎之害矣」，懂得避開牠們的地方和時間，所以碰不到，和「不避」正好相反。甲本這個字殘缺；據金琪然的論文，北大漢簡作「避」，和乙本相合。照帛書，善執生的人就算面對猛獸，也沒有被傷害的地方，和下一句「兕无所椯亓角」接得更緊：角就在眼前，只是無處可用。二、「被」有兩種讀法。讀「披」：不穿鎧甲、不帶兵器。河上公本作「披」，說「不好戰以殺人」；韓非子引作「入軍不備甲兵」，也是不作準備。讀ㄅㄟˋ，遭受：不會被兵器所傷，嚴遵說「入軍則五兵不能害」，王弼說「雖入軍而不害」，大意都是這樣；陸德明音「皮彼反」，折合現代音也是ㄅㄟˋ。乙本寫的是「兵革」，「革」是鎧甲，只能穿，不能傷人，所以本書讀「披」。
+DE: The silk differs from the received texts in two places. First, copy B says that such people "do not avoid" 辟（避） rhinoceros and tiger: even when they meet them they need not get out of the way. The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts and Han Feizi have 不遇, "do not meet" them at all. Han Feizi explains: "avoid their territory and watch for their times, and one is spared the harm of rhinoceros and tiger". One knows where and when to keep away, which is just the opposite of not avoiding them. The character is lost in copy A; according to Jin Qiran's paper the Peking University bamboo text has 避, in agreement with copy B. As the silk has it, those skilled at keeping hold of life offer no place to be hurt even when they face the beasts, and this joins more closely to the next sentence: the horn is right there, but finds no use. Second, 被 can be read in two ways. Read as 披 "to wear": they put on no armor and carry no weapon. Heshang Gong's text has 披, and he says "they are not fond of war and of killing people"; Han Feizi quotes "enter the army without providing armor and weapons", again no preparation. Read ㄅㄟˋ "to suffer": they are not struck by weapons; so, in effect, Yan Zun, "when they go in among armies the five weapons cannot harm them", and Wang Bi, "though they go in among armies they are not harmed"; and Lu Deming's sound gloss for 被 also comes out as modern ㄅㄟˋ. Copy B has 兵革, and 革 is leather armor, which one can wear but cannot be wounded by; so this book reads "wear".
+
+---
+T: 兕无〔所椯亓角，/虎无所昔〕亓蚤，/兵〔无所容亓刃〕。
+Z: ㄙˋ ㄨˊ ㄙㄨㄛˇ ㄔㄨㄞˇ ㄑㄧˊ ㄐㄧㄠˇ ㄏㄨˇ ㄨˊ ㄙㄨㄛˇ ㄘㄨㄛˋ ㄑㄧˊ ㄓㄠˇ ㄅㄧㄥ ㄨˊ ㄙㄨㄛˇ ㄖㄨㄥˊ ㄑㄧˊ ㄖㄣˋ
+B: 兕沒有地方可以撞牠的角，老虎沒有地方可以放牠的爪子，兵器沒有地方可以容下它的刀刃。
+E: The rhinoceros has no spot to drive its horn, the tiger no spot to put its claws, the weapon no spot that would take its blade.
+N: 兕、虎、兵|ㄙˋ ㄏㄨˇ ㄅㄧㄥ|這三句仍然歸上一句的「蓋聞」（聽說）管，還是聽來的內容，接著上面的兕虎、兵革，說它們為什麼傷不了人。下一句開始發問，才不再是「聽說」。|Rhinoceros, tiger, weapon. Usage: these three lines still depend on 蓋聞 "I have heard that" in the sentence above and are part of what was heard. The report ends with the question that follows.
+N: 所椯亓角，虎无所昔|ㄙㄨㄛˇ ㄔㄨㄞˇ ㄑㄧˊ ㄐㄧㄠˇ ㄏㄨˇ ㄨˊ ㄙㄨㄛˇ ㄘㄨㄛˋ|補字：據甲本。八個字，和乙本的空隙相合。|Supplied from: silk copy A. "(no spot) to drive its horn; the tiger has no spot to put". Usage: eight characters fit the gap.
+N: 无所|ㄨˊ ㄙㄨㄛˇ|異體字：无 → 無。沒有可以……的地方。「所」放在動詞前面，指動作的地方或對象；三個「无所」都是同一句式。|Variant form: 无 → 無. To have nowhere to …. Usage: 所 before a verb makes "the place where, that which"; the same pattern comes three times.
+N: 椯|ㄔㄨㄞˇ|或通假：椯 → 揣。撞、刺。這是甲本的字，1980年的整理者讀作「揣」；據金琪然的論文，北大漢簡這裡也作「椯」；王弼、韓非子等都作「投」。《說文》「揣」下說「一曰捶之」，是捶打；「椯」是鞭子，又說「一曰剟也」，剟是刺，所以照「椯」本字講也通。兩字聲旁都是「耑」。|Possible loan: 椯 → 揣. To ram, stab. Usage: this is copy A's character, read as 揣 by the editors of the 1980 edition; according to Jin Qiran's paper the Peking University bamboo text has 椯 too. Han Feizi and the received texts have 投 "to throw at". The Shuowen gives "to beat" as one sense of 揣 and "to stab" as one sense of 椯, so it also works as written.
+N: 昔|ㄘㄨㄛˋ|通假：昔 → 措。放置。讀ㄘㄨㄛˋ，不讀ㄒㄧˊ。「昔」平常是從前，跟放置無關；《說文》「措，置也。从手昔聲」，「昔」就是「措」的聲旁。證據：王弼、河上公、嚴遵、傅奕本都作「措」，韓非子作「錯」，也是放置。|Loan character: 昔 → 措. To place; read ㄘㄨㄛˋ, not ㄒㄧˊ. Usage: 昔 "former times" is the phonetic part of 措. The received texts have 措, Han Feizi 錯, in the same sense.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。牠的、它的；三個都是。|Variant form: 亓 → 其. Its; all three.
+N: 蚤|ㄓㄠˇ|通假：蚤 → 爪。爪子。讀ㄓㄠˇ，不讀ㄗㄠˇ。「蚤」平常是跳蚤，跟爪子無關，兩字韻母相同，是借音。證據：甲本也寫「蚤」，韓非子和王弼、河上公、嚴遵、傅奕本都作「爪」。教育部辭典「蚤」沒有這個用法。|Loan character: 蚤 → 爪. Claw; read ㄓㄠˇ, not ㄗㄠˇ. Usage: 蚤 "flea" is borrowed for its sound. Copy A also writes 蚤; Han Feizi and the received texts have 爪.
+N: 无所容亓刃|ㄨˊ ㄙㄨㄛˇ ㄖㄨㄥˊ ㄑㄧˊ ㄖㄣˋ|補字：據甲本。沒有地方容得下它的刀刃。甲本只剩「无所容」，「亓刃」據王弼本補，依乙本習慣寫「亓」；和空隙相合。|Supplied from: silk copy A. Has no spot that would take its blade. Usage: copy A keeps only 无所容; the last two characters come from the Wang Bi text, with 亓 as copy B writes it.
+C: 韓非子說，爪和角不只野獸才有：「民獨知兕虎之有爪角也，而莫知萬物之盡有爪角也，不免於萬物之害。」風露、刑法、爭鬥、貪吃好色引起的病，都有它們的「爪角」。所以真正的保護不是鎧甲，而是不去招惹這些傷害。
+CE: Han Feizi says that beasts are not the only things with claws and horns: "People know only that rhinoceros and tiger have claws and horns. None of them knows that all the ten thousand things have claws and horns, and so they do not escape the harm of the ten thousand things." Wind and dew, the penal law, quarrels, the illnesses that come of indulgence all have their claws and horns. The real protection is not armor but giving such harm no occasion.
+K: 椯（補字）。維基文庫作「投」，1980年釋文作「椯」，讀作「揣」；甲本照片支持「椯」。
+KE: Reading: 椯 (supplied from copy A). Wikisource has 投, the 1980 edition 椯, read as 揣; the photograph of copy A supports 椯.
+
+---
+T: 〔夫何故〕也？~以亓无〔死地焉〕。
+Z: ㄈㄨˊ ㄏㄜˊ ㄍㄨˋ ㄧㄝˇ ㄧˇ ㄑㄧˊ ㄨˊ ㄙˇ ㄉㄧˋ ㄧㄢ
+B: 這是什麼緣故呢？因為他身上沒有可以致死的地方。
+E: And why is that? Because there is no ground for death in them.
+N: 夫何故|ㄈㄨˊ ㄏㄜˊ ㄍㄨˋ|補字：據甲本。這是什麼緣故。甲本「何故也」前面殘缺，「夫」據王弼本補；傅奕本作「夫何故也」，和帛書一樣有「也」。問法和前面「夫何故也」相同，一個問人為什麼走向死地，一個問為什麼有人沒有死地。|Supplied from: silk copy A. Why is that. Usage: copy A is torn before 何故也; 夫 comes from the Wang Bi text. The question echoes the earlier one: first why people go to the ground of death, now why some have none.
+N: 以亓|ㄧˇ ㄑㄧˊ|異體字：亓 → 其。因為他，指善執生的人。乙本「以亓无」三個字只剩殘筆，據維基文庫釋文，和甲本相合。|Variant form: 亓 → 其. Because they, those skilled at keeping hold of life. Usage: only traces of 以亓无 are left in copy B; the reading agrees with copy A.
+N: 无|ㄨˊ|異體字：无 → 無。沒有。|Variant form: 无 → 無. To not have.
+N: 死地焉|ㄙˇ ㄉㄧˋ ㄧㄢ|補字：據甲本。會死的地方。「焉」是「在這裡、在他身上」；傅奕本和韓非子也有「焉」，王弼、河上公本沒有。|Supplied from: silk copy A. The ground of death, with 焉 "there, in them". Usage: Fu Yi's text and Han Feizi also have 焉; the Wang Bi and Heshang Gong texts do not.
+C: 王弼：「善攝生者無以生為生，故無死地也。」不把活著當成目標去追，死就沒有地方下手。前面那些人「生生」，一心求活，反而都走向死地；這裡的人不求，反而沒有死地。韓非子則說：「不設備而必無害，天地之道理也。」不去防備也一定沒有害處，這是天地的道理。
+CE: Wang Bi: "Those good at nourishing life do not take living as their aim in life, and so there is no ground of death." When one does not chase after living, death has nowhere to take hold. The people described above, set on living, all go toward the ground of death; those here do not strive for it, and have no such ground. Han Feizi says: "To make no defenses and yet surely come to no harm: this is the way and pattern of heaven and earth."

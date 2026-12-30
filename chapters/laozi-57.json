@@ -1,0 +1,864 @@
+{
+ "id": "laozi57",
+ "order": 57,
+ "section": "德經",
+ "title": "以正之國",
+ "title_full": "以正之國（今本第五十七章）",
+ "title_en": "Set the State in Order by What Is Upright",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。維基文庫和1980年整理本留作缺文、而2014年整理本從反印墨跡或殘片讀出的字，從2014年整理本，並在校字中說明。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（之、畸、才、茲、知、章、又、𦔻等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺或漏抄、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章「而」、「家」據甲本，「法」據王弼本；甲本寫「邦」的地方，依乙本寫「國」。帛書第一句寫「無」，其他地方寫「无」，照原樣保留。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《淮南子．道應訓》、《史記．酷吏列傳》、《鹽鐵論》：維基文庫。韓非子〈解老〉〈喻老〉沒有解釋本章。郭店竹簡甲組有本章，釋文和「之」、「欲不欲」的講法據張其賢〈郭店《老子》思想管窺〉（《人文及社會科學集刊》30卷4期，2018）。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-30"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi57-001",
+   "paragraph": 1,
+   "text": "以正之國，以畸用兵，以無事取天下。",
+   "chars": [
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "正",
+     "zhuyin": "ㄓㄥˋ",
+     "pinyin": "zhèng"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì"
+    },
+    {
+     "c": "國",
+     "zhuyin": "ㄍㄨㄛˊ",
+     "pinyin": "guó"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "畸",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "用",
+     "zhuyin": "ㄩㄥˋ",
+     "pinyin": "yòng"
+    },
+    {
+     "c": "兵",
+     "zhuyin": "ㄅㄧㄥ",
+     "pinyin": "bīng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "無",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "事",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "取",
+     "zhuyin": "ㄑㄩˇ",
+     "pinyin": "qǔ"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "用正道治理國家，用出人意料的辦法用兵，用不生事來治理天下。",
+   "english": "By what is upright, set the state in order; by what is strange, use troops; by making no work of it, take all under heaven in hand.",
+   "notes": [
+    {
+     "term": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "gloss": "用、憑。三句都是「以……」開頭，先說用什麼，再說做什麼。",
+     "gloss_en": "By, with. Usage: each of the three lines first names the means, then what is done with it."
+    },
+    {
+     "term": "正",
+     "zhuyin": "ㄓㄥˋ",
+     "pinyin": "zhèng",
+     "gloss": "端正、合於常規，和下句的「畸（奇）」相反。河上公說是「正身之人」。傅奕本作「政」。",
+     "gloss_en": "Upright, regular; the opposite of 畸 (奇) in the next line. Usage: Heshang Gong takes it as \"people upright in themselves\". Fu Yi's text has 政 \"government\"."
+    },
+    {
+     "term": "之",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì",
+     "gloss": "或通假：之 → 治。治理。讀ㄓˋ，不讀ㄓ。「之」平常是代詞或「的」，放在這裡不好懂，句子需要一個動詞。帛書甲、乙本都寫「之」，王弼、河上公、嚴遵、傅奕本都作「治」。本書依傳世本讀「治」。有人讀作「持」，也有人就照「之」講，見爭議說明。",
+     "gloss_en": "Possible loan: 之 → 治. To govern, set in order; read ㄓˋ, not ㄓ. Usage: the line needs a verb here. Both silk copies write 之; all the received texts have 治, which this book follows. Others read 持 \"to hold\", or keep 之 itself; see the dispute note."
+    },
+    {
+     "term": "國",
+     "zhuyin": "ㄍㄨㄛˊ",
+     "pinyin": "guó",
+     "gloss": "諸侯的國。甲本作「邦」。一般認為乙本改「邦」為「國」，是避漢高祖劉邦的名字。",
+     "gloss_en": "A state ruled by a lord. Usage: copy A has 邦. The usual explanation for 國 is that the name of the Han founder Liu Bang (劉邦) was avoided."
+    },
+    {
+     "term": "畸",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "通假：畸 → 奇。出人意料、不照常規的。讀ㄑㄧˊ，不讀ㄐㄧ。《說文》：「畸，殘田也。从田奇聲。」本義是零碎不整的田，以「奇」為聲旁。甲本也寫「畸」，王弼、河上公、嚴遵、傅奕本都作「奇」。河上公：「奇，詐也。」",
+     "gloss_en": "Loan character: 畸 → 奇. Strange, unexpected, against the rule; read ㄑㄧˊ, not ㄐㄧ. Usage: 畸 is properly an odd scrap of field and has 奇 as its phonetic part. Copy A also writes 畸; all the received texts have 奇. Heshang Gong takes it as deceit."
+    },
+    {
+     "term": "無事",
+     "zhuyin": "ㄨˊ ㄕˋ",
+     "pinyin": "wú shì",
+     "gloss": "不生事、不多事，不是閒著沒事做。帛書這裡真的寫「無」，本章其他地方都寫「无」，是同一個詞。",
+     "gloss_en": "Not making work, not meddling; not \"having nothing to do\". Usage: the silk really writes 無 here, while the rest of the chapter has 无, the same word."
+    },
+    {
+     "term": "取",
+     "zhuyin": "ㄑㄩˇ",
+     "pinyin": "qǔ",
+     "gloss": "這裡照第四十八章的講法，是治理；河上公在那裡說「取，治也」。照字面是「拿、得到」，那就是「取得天下」。",
+     "gloss_en": "To govern, take charge of, as in chapter 48, where Heshang Gong explains it by 治. Usage: the plain sense is \"to take, to get\", which would give \"to win all under heaven\"."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "一、「之」是哪個詞？傳世各本作「治」，治理國家。2014年的整理者認為更可能讀作「持」，保有國家。現代學者張其賢討論郭店竹簡「以正之邦」時，認為「之」是動詞，義為「做」，「之邦」就是「為邦」。二、三句是並列，還是比高下？河上公看成三種人做三件事：正直的人治國，詐偽的人用兵，無事無為的人取天下。嚴遵也讓三者各有用處：「繼亂任法，遭逆任兵，守平以道」。王弼認為前兩句是批評：「以道治國則國平，以正治國則奇正起也」，用「正」治國，立下法度去攻擊枝節，結果一定會走到用奇兵，只有「以無事」才能取天下。本書讀「治」，三句並列直譯；從下文專講無為、無事來看，最看重的是第三句。",
+   "disputed_note_en": "(1) Which word is 之? The received texts have 治, to govern the state. The 2014 editors think it more likely stands for 持, to hold on to the state. The modern scholar Zhang Qixian (張其賢), discussing the same line in the Guodian bamboo text, takes 之 itself as a verb, \"to do\", so that 之邦 is the same as 為邦, \"to do the work of the state\". (2) Are the three lines equals, or is one ranked above the others? Heshang Gong sees three kinds of people for three jobs: the upright govern the state, the deceitful use troops, those without business or action take all under heaven. Yan Zun too gives each its use: \"Following on disorder, rely on law; meeting with rebellion, rely on troops; keep the peace by the Way.\" For Wang Bi the first two lines are a criticism: \"Govern the state by the Way and the state is at peace; govern the state by what is upright, and the strange and the upright both arise.\" To govern by \"the upright\" is to set up rules and attack the branches, and that must end in the use of troops; only \"making no work\" can take all under heaven. This book reads 治 and translates the three lines side by side; since the rest of the chapter speaks only of doing nothing and making no work, the third is the one that matters most."
+  },
+  {
+   "id": "laozi57-002",
+   "paragraph": 1,
+   "text": "吾何以知亓然也才？",
+   "chars": [
+    {
+     "c": "吾",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "何",
+     "zhuyin": "ㄏㄜˊ",
+     "pinyin": "hé"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "然",
+     "zhuyin": "ㄖㄢˊ",
+     "pinyin": "rán"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "才",
+     "zhuyin": "ㄗㄞ",
+     "pinyin": "zāi"
+    },
+    {
+     "c": "？",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "我憑什麼知道是這樣的呢？",
+   "english": "By what do I know that it is so?",
+   "notes": [
+    {
+     "term": "何以",
+     "zhuyin": "ㄏㄜˊ ㄧˇ",
+     "pinyin": "hé yǐ",
+     "gloss": "憑什麼。就是「以何」倒過來：疑問詞作「以」的對象時放在前面。",
+     "gloss_en": "By what. Usage: 以何 turned round, because a question word goes before the word that governs it."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。它，指上面說的道理。教育部辭典說「亓」是「其的古字」。",
+     "gloss_en": "Variant form: 亓 → 其. It, what has just been said. Usage: an old way of writing 其."
+    },
+    {
+     "term": "然",
+     "zhuyin": "ㄖㄢˊ",
+     "pinyin": "rán",
+     "gloss": "如此、這樣，不是「然後」。",
+     "gloss_en": "To be so. Usage: not 然後 \"afterwards\"."
+    },
+    {
+     "term": "也才",
+     "zhuyin": "ㄧㄝˇ ㄗㄞ",
+     "pinyin": "yě zāi",
+     "gloss": "通假：才 → 哉。句末語氣詞連用，表示疑問，相當於「呢」。「才」讀ㄗㄞ，不讀ㄘㄞˊ。「才」平常是才能，跟語氣無關，是借音；《說文》「哉」的聲旁，本身又以「才」為聲旁。甲本作「也哉」，王弼、河上公、嚴遵、傅奕本作「哉」。",
+     "gloss_en": "Loan character: 才 → 哉. Two final particles together, marking a question; 才 is read ㄗㄞ, not ㄘㄞˊ. Usage: 才 \"talent\" is borrowed for its sound; the phonetic part of 哉 itself has 才 as its phonetic. Copy A has 也哉; all the received texts have 哉."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "王弼、河上公、嚴遵、傅奕本這句後面還有「以此」兩個字，自問自答：「就憑這個」。帛書乙本沒有。2014年的整理者認為「以此」是後來加上去的：沒有這兩個字，問題就由下面「夫天下多忌諱」四句直接回答。河上公的解釋不同：「此，今也。」憑的是「今日所見知」，今天看到、知道的情形。",
+   "commentary_en": "After this question the Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have two more characters, 以此 \"by this\", so that the question is answered on the spot. Copy B does not have them. The 2014 editors think that 以此 was added later: without it, the question is answered directly by the four lines that follow. Heshang Gong explains it differently: \"'This' is today\"; one knows it from \"what is seen and known today\"."
+  },
+  {
+   "id": "laozi57-003",
+   "paragraph": 2,
+   "text": "夫天下多忌諱，而民彌貧；民多利器，〔而〕國〔家〕茲昏；人多知，而奇物茲起；〔法〕物茲章，而盜賊多又。",
+   "chars": [
+    {
+     "c": "夫",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "多",
+     "zhuyin": "ㄉㄨㄛ",
+     "pinyin": "duō"
+    },
+    {
+     "c": "忌",
+     "zhuyin": "ㄐㄧˋ",
+     "pinyin": "jì"
+    },
+    {
+     "c": "諱",
+     "zhuyin": "ㄏㄨㄟˋ",
+     "pinyin": "huì"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "民",
+     "zhuyin": "ㄇㄧㄣˊ",
+     "pinyin": "mín"
+    },
+    {
+     "c": "彌",
+     "zhuyin": "ㄇㄧˊ",
+     "pinyin": "mí"
+    },
+    {
+     "c": "貧",
+     "zhuyin": "ㄆㄧㄣˊ",
+     "pinyin": "pín"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "民",
+     "zhuyin": "ㄇㄧㄣˊ",
+     "pinyin": "mín"
+    },
+    {
+     "c": "多",
+     "zhuyin": "ㄉㄨㄛ",
+     "pinyin": "duō"
+    },
+    {
+     "c": "利",
+     "zhuyin": "ㄌㄧˋ",
+     "pinyin": "lì"
+    },
+    {
+     "c": "器",
+     "zhuyin": "ㄑㄧˋ",
+     "pinyin": "qì"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "國",
+     "zhuyin": "ㄍㄨㄛˊ",
+     "pinyin": "guó"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "家",
+     "zhuyin": "ㄐㄧㄚ",
+     "pinyin": "jiā",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "茲",
+     "zhuyin": "ㄗ",
+     "pinyin": "zī"
+    },
+    {
+     "c": "昏",
+     "zhuyin": "ㄏㄨㄣ",
+     "pinyin": "hūn"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "多",
+     "zhuyin": "ㄉㄨㄛ",
+     "pinyin": "duō"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "奇",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "物",
+     "zhuyin": "ㄨˋ",
+     "pinyin": "wù"
+    },
+    {
+     "c": "茲",
+     "zhuyin": "ㄗ",
+     "pinyin": "zī"
+    },
+    {
+     "c": "起",
+     "zhuyin": "ㄑㄧˇ",
+     "pinyin": "qǐ"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "法",
+     "zhuyin": "ㄈㄚˇ",
+     "pinyin": "fǎ",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "物",
+     "zhuyin": "ㄨˋ",
+     "pinyin": "wù"
+    },
+    {
+     "c": "茲",
+     "zhuyin": "ㄗ",
+     "pinyin": "zī"
+    },
+    {
+     "c": "章",
+     "zhuyin": "ㄓㄤ",
+     "pinyin": "zhāng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "盜",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "賊",
+     "zhuyin": "ㄗㄟˊ",
+     "pinyin": "zéi"
+    },
+    {
+     "c": "多",
+     "zhuyin": "ㄉㄨㄛ",
+     "pinyin": "duō"
+    },
+    {
+     "c": "又",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "天下的禁忌越多，人民就越貧窮；人民的利器越多，國家就越昏亂；人們的智巧越多，怪異的東西就越是冒出來；法制一類的東西越是彰顯，盜賊就越多。",
+   "english": "When all under heaven is full of things one must not do or say, the people grow poorer and poorer; when the people have many sharp tools, state and house sink deeper into confusion; when people have much cleverness, strange things crop up all the more; when the things of the law stand out all the more plainly, there are thieves and robbers in plenty.",
+   "notes": [
+    {
+     "term": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér",
+     "gloss": "補字：據甲本。「就、反而」，連接原因和結果，四句都有。",
+     "gloss_en": "Supplied from: silk copy A. \"And so, and yet\": joins cause and result. Usage: all four lines have it."
+    },
+    {
+     "term": "家",
+     "zhuyin": "ㄐㄧㄚ",
+     "pinyin": "jiā",
+     "gloss": "補字：據甲本。甲本作「邦家」；乙本殘片上還留著「國」字，所以只補「家」。「國家」就是國，本來「國」是諸侯的，「家」是大夫的。",
+     "gloss_en": "Supplied from: silk copy A. \"House\". Usage: copy A has 邦家; copy B's own 國 survives, so only 家 is supplied. 國家 means the state; originally 國 belonged to a lord and 家 to a great officer under him."
+    },
+    {
+     "term": "法",
+     "zhuyin": "ㄈㄚˇ",
+     "pinyin": "fǎ",
+     "gloss": "補字：據王弼本。甲本這裡也殘缺。王弼本這句作「法令」；乙本「物」字還在，所以是「法物」。",
+     "gloss_en": "Supplied from: the Wang Bi text. \"Law\". Usage: copy A is lost here too. Wang Bi's line has 法令; in copy B the 物 survives, so the word is 法物."
+    },
+    {
+     "term": "忌諱",
+     "zhuyin": "ㄐㄧˋ ㄏㄨㄟˋ",
+     "pinyin": "jì huì",
+     "gloss": "禁忌：不准做、不准說的事。河上公說是「防禁」。據張其賢的論文，郭店竹簡這兩句作「天多忌諱，而民彌叛」，不是越來越窮；張其賢把「叛」解作分散、潰散。",
+     "gloss_en": "Taboos: things one may not do or say. Usage: Heshang Gong explains them as prohibitions. According to a paper by the modern scholar Zhang Qixian, the Guodian bamboo text has 彌叛, not \"poorer\"; Zhang explains 叛 as to split up and scatter."
+    },
+    {
+     "term": "彌",
+     "zhuyin": "ㄇㄧˊ",
+     "pinyin": "mí",
+     "gloss": "更加、越來越。跟後面三句的「茲」意思一樣。",
+     "gloss_en": "All the more. Usage: the same sense as 茲 in the next three lines."
+    },
+    {
+     "term": "利器",
+     "zhuyin": "ㄌㄧˋ ㄑㄧˋ",
+     "pinyin": "lì qì",
+     "gloss": "字面是鋒利的器具，可以是工具，也可以是武器。這裡指什麼，見爭議說明。",
+     "gloss_en": "Sharp tools or weapons. Usage: what they are here is disputed; see the note."
+    },
+    {
+     "term": "茲",
+     "zhuyin": "ㄗ",
+     "pinyin": "zī",
+     "gloss": "古今字：茲 → 滋。更加、越來越；三個「茲」都是。《說文》：「茲，艸木多益。」「滋，益也。」本來是草木越長越多，後來「更加」的意思多寫「滋」。教育部也說「茲」作「更加」講時通「滋」。王弼、河上公、嚴遵、傅奕本都作「滋」。",
+     "gloss_en": "Older form: 茲 → 滋. All the more; all three. Usage: the Shuowen explains 茲 as plants growing more and more, and 滋 as \"to increase\". The received texts have 滋."
+    },
+    {
+     "term": "知",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì",
+     "gloss": "古今字：知 → 智。聰明、智巧。讀ㄓˋ，不讀ㄓ。「智」是從「知」分出來的字。王弼、河上公、嚴遵本作「伎巧」，手藝技巧；帛書兩本都作「知」。王弼的注卻說「民多智慧」，跟「知（智）」相合。",
+     "gloss_en": "Older form: 知 → 智. Cleverness; read ㄓˋ, not ㄓ. Usage: the Wang Bi, Heshang Gong and Yan Zun texts have 伎巧 \"skills and crafts\"; both silk copies have 知, and Wang Bi's comment too speaks of cleverness, 智慧."
+    },
+    {
+     "term": "章",
+     "zhuyin": "ㄓㄤ",
+     "pinyin": "zhāng",
+     "gloss": "古今字：章 → 彰。明顯、顯揚。「章」有彰顯的意思，後來加「彡」寫成「彰」；《說文》說「彰」是「章亦聲」。王弼、河上公、嚴遵本作「彰」，傅奕本也作「章」。",
+     "gloss_en": "Older form: 章 → 彰. Conspicuous, on display. Usage: 彰 is 章 with 彡 added. Wang Bi, Heshang Gong and Yan Zun have 彰; Fu Yi's text also has 章."
+    },
+    {
+     "term": "又",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu",
+     "gloss": "通假：又 → 有。存在；「多有」就是到處都有。讀ㄧㄡˇ，不讀ㄧㄡˋ。《說文》說「有」是「从月又聲」，「又」是「有」的聲旁。王弼、河上公、嚴遵、傅奕本都作「有」。",
+     "gloss_en": "Loan character: 又 → 有. There are; 多有 \"there are many\". Read ㄧㄡˇ, not ㄧㄡˋ. Usage: 又 \"again\" is the phonetic part of 有. All the received texts have 有."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "一、「利器」：河上公說「利器者，權也」，人民手裡有了權力；王弼說「凡所以利己之器也」，一切對自己有利的器具。照字面，則是銳利的工具或武器。二、「奇物」：河上公說是雕飾宮室、鏤金文繡這些奇巧物品；王弼說「巧偽生則邪事起」，傅奕本這裡說的也是「事」，不是「物」。甲本作「何物」，2014年的整理者讀作「苛物」，苛細煩人的事，並認為這才是原來的詞。三、「法物」和「法令」：乙本、河上公本作「法物」，據張其賢的論文，郭店竹簡也是；河上公說是「好物也」，珍貴的東西多了，農事荒廢，人挨餓受凍，就去做賊。王弼、嚴遵、傅奕本作「法令」，《淮南子．道應訓》和《史記．酷吏列傳》引文也是，意思是法令越嚴明，盜賊越多。2014年的整理者不贊成「好物」，認為「法物」就是法制一類的事物。本書取「法制」的意思，這樣和《淮南子》、《史記》的引文相合；「利器」、「奇物」照字面譯。",
+   "disputed_note_en": "(1) 利器, sharp tools. Heshang Gong: \"Sharp tools are power\", power in the hands of the people. Wang Bi: \"all tools by which one profits oneself\". Taken literally they are keen-edged tools or weapons. (2) 奇物, strange things. Heshang Gong thinks of ornament: carved palaces, chased gold, patterned silks. Wang Bi says \"when cunning and falsehood arise, crooked doings start up\", and Fu Yi's text also speaks of doings rather than things. Copy A has 何物, which the 2014 editors read as 苛物, petty and vexing business; they think that this was the original word. (3) 法物 or 法令? Copy B and Heshang Gong's text have 法物, and so, according to Zhang Qixian's paper, does the Guodian bamboo text. Heshang Gong explains: \"fine things\"; when precious goods multiply, farming is neglected, people are cold and hungry and take to robbery. The Wang Bi, Yan Zun and Fu Yi texts have 法令 \"laws and orders\", and so do the quotations in the Huainanzi, \"Responses of the Way\", and in the Records of the Historian, \"The Harsh Officials\": the plainer the laws, the more robbers. The 2014 editors reject \"fine things\" and take 法物 as laws and institutions. This book follows the sense of law, which agrees with the quotations in the Huainanzi and the Records; \"sharp tools\" and \"strange things\" are translated literally.",
+   "textual_note": "國、茲（「昏」前）、「人多知，而奇物茲起」、「多又」。維基文庫和1980年整理本都當作缺字；2014年整理本據殘片和襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。1980年整理本把這幾處補作「人多智慧」和「多有」等字。",
+   "textual_note_en": "Readings: 國, 茲 (before 昏), 人多知，而奇物茲起, 多又. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from a loose fragment and ink offset on a lining sheet. We print them. The 1980 edition had supplied 人多智慧 and 多有, among other words."
+  },
+  {
+   "id": "laozi57-004",
+   "paragraph": 3,
+   "text": "是以𦔻人之言曰：我无為而民自化，我好靜而民自正，我无事而民自富，我欲不欲而民自樸。",
+   "chars": [
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "𦔻",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng"
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "言",
+     "zhuyin": "ㄧㄢˊ",
+     "pinyin": "yán"
+    },
+    {
+     "c": "曰",
+     "zhuyin": "ㄩㄝ",
+     "pinyin": "yuē"
+    },
+    {
+     "c": "：",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "我",
+     "zhuyin": "ㄨㄛˇ",
+     "pinyin": "wǒ"
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi",
+     "br": "half"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "民",
+     "zhuyin": "ㄇㄧㄣˊ",
+     "pinyin": "mín"
+    },
+    {
+     "c": "自",
+     "zhuyin": "ㄗˋ",
+     "pinyin": "zì"
+    },
+    {
+     "c": "化",
+     "zhuyin": "ㄏㄨㄚˋ",
+     "pinyin": "huà"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "我",
+     "zhuyin": "ㄨㄛˇ",
+     "pinyin": "wǒ"
+    },
+    {
+     "c": "好",
+     "zhuyin": "ㄏㄠˋ",
+     "pinyin": "hào"
+    },
+    {
+     "c": "靜",
+     "zhuyin": "ㄐㄧㄥˋ",
+     "pinyin": "jìng",
+     "br": "half"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "民",
+     "zhuyin": "ㄇㄧㄣˊ",
+     "pinyin": "mín"
+    },
+    {
+     "c": "自",
+     "zhuyin": "ㄗˋ",
+     "pinyin": "zì"
+    },
+    {
+     "c": "正",
+     "zhuyin": "ㄓㄥˋ",
+     "pinyin": "zhèng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "我",
+     "zhuyin": "ㄨㄛˇ",
+     "pinyin": "wǒ"
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "事",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì",
+     "br": "half"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "民",
+     "zhuyin": "ㄇㄧㄣˊ",
+     "pinyin": "mín"
+    },
+    {
+     "c": "自",
+     "zhuyin": "ㄗˋ",
+     "pinyin": "zì"
+    },
+    {
+     "c": "富",
+     "zhuyin": "ㄈㄨˋ",
+     "pinyin": "fù"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "我",
+     "zhuyin": "ㄨㄛˇ",
+     "pinyin": "wǒ"
+    },
+    {
+     "c": "欲",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "欲",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù",
+     "br": "half"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "民",
+     "zhuyin": "ㄇㄧㄣˊ",
+     "pinyin": "mín"
+    },
+    {
+     "c": "自",
+     "zhuyin": "ㄗˋ",
+     "pinyin": "zì"
+    },
+    {
+     "c": "樸",
+     "zhuyin": "ㄆㄨˊ",
+     "pinyin": "pú"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "所以聖人的話說：我不刻意作為，人民自然就化育；我喜歡安靜，人民自然就端正；我不生事，人民自然就富足；我想要的就是不想要，人民自然就純樸。",
+   "english": "And so the sage's words are these: I do nothing, and the people of themselves are changed; I am fond of stillness, and the people of themselves are upright; I make no work, and the people of themselves are rich; what I want is not to want, and the people of themselves are plain as unworked wood.",
+   "notes": [
+    {
+     "term": "𦔻人",
+     "zhuyin": "ㄕㄥˋ ㄖㄣˊ",
+     "pinyin": "shèng rén",
+     "gloss": "異體字：𦔻 → 聖。懂得道的最高統治者。「聖」只寫「耳」和「口」，第四十八、四十九章也這樣寫；教育部辭典沒有這個字形。王弼、河上公、嚴遵、傅奕本都作「聖人」。",
+     "gloss_en": "Variant form: 𦔻 → 聖. The sage, one who rules by the Way. Usage: 聖 written with only 耳 \"ear\" and 口 \"mouth\", as in chapters 48 and 49. All the received texts have 聖人."
+    },
+    {
+     "term": "曰",
+     "zhuyin": "ㄩㄝ",
+     "pinyin": "yuē",
+     "gloss": "說。後面四句「我……而民自……」都是聖人的話，句式不變，引語就還沒完。",
+     "gloss_en": "To say. Usage: all four lines of the pattern 我…而民自… are the sage's words."
+    },
+    {
+     "term": "无為",
+     "zhuyin": "ㄨˊ ㄨㄟˊ",
+     "pinyin": "wú wéi",
+     "gloss": "異體字：无 → 無。不刻意作為、不勉強。「為」讀ㄨㄟˊ，做。下面「无事」的「无」也一樣，「无事」是不生事。",
+     "gloss_en": "Variant form: 无 → 無. Non-action, not forcing things. Usage: 為 is read ㄨㄟˊ, \"to do\". The same 无 in 无事 \"making no work\" below."
+    },
+    {
+     "term": "民自",
+     "zhuyin": "ㄇㄧㄣˊ ㄗˋ",
+     "pinyin": "mín zì",
+     "gloss": "人民自己、自然而然地。四句都一樣：在上的人不插手，下面的人自己就會好。",
+     "gloss_en": "The people of themselves. Usage: the same in all four lines; no one makes them do it."
+    },
+    {
+     "term": "化",
+     "zhuyin": "ㄏㄨㄚˋ",
+     "pinyin": "huà",
+     "gloss": "變化、長成。河上公說「無所改作，而民自化成也」：君主不去改造，人民自己就成長變好。",
+     "gloss_en": "To change, grow into shape. Usage: Heshang Gong: the ruler remakes nothing, and the people come to completion by themselves."
+    },
+    {
+     "term": "好",
+     "zhuyin": "ㄏㄠˋ",
+     "pinyin": "hào",
+     "gloss": "喜歡，動詞，讀ㄏㄠˋ，不讀ㄏㄠˇ。",
+     "gloss_en": "To be fond of; a verb, read ㄏㄠˋ."
+    },
+    {
+     "term": "欲不欲",
+     "zhuyin": "ㄩˋ ㄅㄨˋ ㄩˋ",
+     "pinyin": "yù bù yù",
+     "gloss": "想要的就是「不想要」：第一個「欲」是動詞，後面的「不欲」是它的對象。王弼本第六十四章也有「聖人欲不欲」。這裡王弼、河上公、嚴遵、傅奕本作「無欲」，見爭議說明。",
+     "gloss_en": "To want not-wanting. Usage: the first 欲 is the verb, 不欲 its object. Wang Bi's text of chapter 64 also has 聖人欲不欲. Here the received texts have 無欲 \"to have no desires\"; see the dispute note."
+    },
+    {
+     "term": "樸",
+     "zhuyin": "ㄆㄨˊ",
+     "pinyin": "pú",
+     "gloss": "樸素、沒有雕飾。《說文》：「樸，木素也。」本來是還沒加工的木材。",
+     "gloss_en": "Plain, unadorned. Usage: properly wood that has not been worked."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "最後一句有兩種文字。帛書乙本作「我欲不欲」，據張其賢的論文，郭店竹簡也是「我欲不欲而民自樸」：還是有所「欲」，只是想要的正是不貪求。張其賢就解作「以寡欲不貪為務」。王弼、河上公、嚴遵、傅奕本作「我無欲」，《鹽鐵論》引作「上無欲而民樸」：根本沒有欲望，河上公說「我常無欲，去華文，微服飾」。但是王弼的注說「我之所欲，唯無欲」，嚴遵的解說也有「誠能欲不欲之欲」，都更像在解釋「欲不欲」，可能他們看到的本子和今天的不同。本書照帛書。四句的次序，乙本是化、正、富、樸，王弼、河上公、傅奕本相同；嚴遵本是化、富、正、樸，郭店竹簡是富、化、正、樸，意思不受影響。",
+   "disputed_note_en": "The last line comes in two wordings. Copy B has 我欲不欲, and so, according to Zhang Qixian's paper, does the Guodian bamboo text: there is still a wanting, but what is wanted is not to crave. Zhang explains it as \"making it one's business to have few desires and not be greedy\". The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have 我無欲, and the Discourses on Salt and Iron quotes \"those above have no desires and the people are plain\": no desires at all. Heshang Gong: \"I am always without desires; I do away with ornament and make my dress simple.\" Yet Wang Bi's comment says \"what I desire is only to have no desires\", and Yan Zun's essay speaks of a ruler who \"truly can want the wanting of not wanting\". Both sound more like explanations of 欲不欲, so their texts may once have differed from those we have. This book follows the silk. The order of the four lines in copy B, changed, upright, rich, plain, is also that of Wang Bi, Heshang Gong and Fu Yi; Yan Zun has changed, rich, upright, plain, and Guodian rich, changed, upright, plain. The sense is not affected.",
+   "textual_note": "𦔻。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。",
+   "textual_note_en": "Reading: 𦔻. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. We print it."
+  }
+ ],
+ "paragraph_count": 3
+}

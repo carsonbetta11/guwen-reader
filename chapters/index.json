@@ -203,6 +203,48 @@
      "title": "知者弗言",
      "title_en": "No Words from the One Who Knows",
      "file": "chapters/laozi-56.json"
+    },
+    {
+     "id": "laozi57",
+     "order": 57,
+     "title": "以正之國",
+     "title_en": "Set the State in Order by What Is Upright",
+     "file": "chapters/laozi-57.json"
+    },
+    {
+     "id": "laozi58",
+     "order": 58,
+     "title": "亓正閔閔",
+     "title_en": "Where Government Is Dim",
+     "file": "chapters/laozi-58.json"
+    },
+    {
+     "id": "laozi59",
+     "order": 59,
+     "title": "治人事天",
+     "title_en": "Ordering People, Serving Heaven",
+     "file": "chapters/laozi-59.json"
+    },
+    {
+     "id": "laozi60",
+     "order": 60,
+     "title": "治大國若亨小鮮",
+     "title_en": "Stewing Little Fish",
+     "file": "chapters/laozi-60.json"
+    },
+    {
+     "id": "laozi61",
+     "order": 61,
+     "title": "大國者下流也",
+     "title_en": "Where the Water Runs Down To",
+     "file": "chapters/laozi-61.json"
+    },
+    {
+     "id": "laozi62",
+     "order": 62,
+     "title": "道者萬物之注也",
+     "title_en": "Lord to the Ten Thousand Things",
+     "file": "chapters/laozi-62.json"
     }
    ]
   }

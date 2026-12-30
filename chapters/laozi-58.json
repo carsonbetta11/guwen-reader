@@ -1,0 +1,780 @@
+{
+ "id": "laozi58",
+ "order": 58,
+ "section": "德經",
+ "title": "亓正閔閔",
+ "title_full": "亓正閔閔（今本第五十八章）",
+ "title_en": "Where Government Is Dim",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。維基文庫和1980年整理本留作缺文、而2014年整理本從反印墨跡或殘片讀出的字，從2014年整理本，並在校字中說明。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（正、閔、屯、𢘻、兼、紲、眺等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺或漏抄、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章「國夬夬」和「倚；福，禍之所」據甲本，「妖」據王弼本；甲本寫「邦」的地方，依乙本寫「國」。「倚；福，禍之所」和「妖」不是帛書破損，是抄寫時漏掉的。帛上的重複號「﹦」，本書把字重寫出來。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《韓非子．解老》、《淮南子．道應訓》：維基文庫。《禮記．聘義》一句據教育部辭典所引。郭店竹簡沒有本章；北大漢簡沒有「聖人」二字，據金琪然〈《韓非子》的《解老》《喻老》引《老子》考〉（《文獻語言學》7，2019）。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-30"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi58-001",
+   "paragraph": 1,
+   "text": "亓正閔閔，亓民屯屯；亓正察察，亓〔國夬夬〕。",
+   "chars": [
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "正",
+     "zhuyin": "ㄓㄥˋ",
+     "pinyin": "zhèng"
+    },
+    {
+     "c": "閔",
+     "zhuyin": "ㄇㄧㄣˇ",
+     "pinyin": "mǐn"
+    },
+    {
+     "c": "閔",
+     "zhuyin": "ㄇㄧㄣˇ",
+     "pinyin": "mǐn"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "民",
+     "zhuyin": "ㄇㄧㄣˊ",
+     "pinyin": "mín"
+    },
+    {
+     "c": "屯",
+     "zhuyin": "ㄔㄨㄣˊ",
+     "pinyin": "chún"
+    },
+    {
+     "c": "屯",
+     "zhuyin": "ㄔㄨㄣˊ",
+     "pinyin": "chún"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "正",
+     "zhuyin": "ㄓㄥˋ",
+     "pinyin": "zhèng"
+    },
+    {
+     "c": "察",
+     "zhuyin": "ㄔㄚˊ",
+     "pinyin": "chá"
+    },
+    {
+     "c": "察",
+     "zhuyin": "ㄔㄚˊ",
+     "pinyin": "chá"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "國",
+     "zhuyin": "ㄍㄨㄛˊ",
+     "pinyin": "guó",
+     "fill": true
+    },
+    {
+     "c": "夬",
+     "zhuyin": "ㄑㄩㄝ",
+     "pinyin": "quē",
+     "fill": true
+    },
+    {
+     "c": "夬",
+     "zhuyin": "ㄑㄩㄝ",
+     "pinyin": "quē",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "政治昏昏悶悶，不去分辨，人民就淳厚樸實；政治明明察察，樣樣細究，國家就殘缺澆薄。",
+   "english": "Where government is dim and blurred, its people are simple and whole; where government is keen and prying, its state is chipped and cracked.",
+   "notes": [
+    {
+     "term": "國夬夬",
+     "zhuyin": "ㄍㄨㄛˊ ㄑㄩㄝ ㄑㄩㄝ",
+     "pinyin": "guó quē quē",
+     "gloss": "補字：據甲本。甲本作「邦夬夬」，「夬」只寫一次，後面加重複號；依乙本的習慣把「邦」寫成「國」。傳世各本這裡都作「民」，見爭議說明。",
+     "gloss_en": "Supplied from: silk copy A. Usage: copy A has 邦夬夬, writing 夬 once with the repeat mark; for 邦 we write 國 \"state\", as copy B does. The received texts have 民 \"people\" here; see the dispute note."
+    },
+    {
+     "term": "夬夬",
+     "zhuyin": "ㄑㄩㄝ ㄑㄩㄝ",
+     "pinyin": "quē quē",
+     "gloss": "通假：夬 → 缺。殘缺、破損的樣子。讀ㄑㄩㄝ，不讀ㄍㄨㄞˋ。《說文》：「夬，分決也。」「缺，器破也。」「缺」字右邊就是「夬」，《說文》說是「決省聲」，「決」也從「夬」。王弼、河上公、嚴遵、傅奕本都作「缺缺」，《淮南子．道應訓》引文也是。",
+     "gloss_en": "Loan character: 夬 → 缺. Chipped, broken; read ㄑㄩㄝ, not ㄍㄨㄞˋ. Usage: 夬 is the phonetic part of 缺, properly \"a broken vessel\". The received texts and the Huainanzi have 缺缺."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。那個、它的；指治理的一方，也指他治下的國和人。",
+     "gloss_en": "Variant form: 亓 → 其. Its, the. Usage: of the one who governs, and of the state and people governed."
+    },
+    {
+     "term": "正",
+     "zhuyin": "ㄓㄥˋ",
+     "pinyin": "zhèng",
+     "gloss": "古今字：正 → 政。政治、治理；兩個都是。《說文》：「政，正也。从攴从正，正亦聲。」治理就是使人端正，「政」是在「正」上加偏旁的字。王弼、河上公、嚴遵、傅奕本都作「政」。",
+     "gloss_en": "Older form: 正 → 政. Government; both. Usage: to govern is to set right, and 政 is 正 with a part added. All the received texts have 政."
+    },
+    {
+     "term": "閔閔",
+     "zhuyin": "ㄇㄧㄣˇ ㄇㄧㄣˇ",
+     "pinyin": "mǐn mǐn",
+     "gloss": "或通假：閔 → 悶。昏昧、不分明的樣子，在這裡是好話：不苛細、不逼人。帛書只寫一個「閔」，後面加重複號「﹦」，表示再讀一次；下面的「屯屯」、「察察」也是。傅奕本也作「閔閔」，王弼、河上公、嚴遵本作「悶悶」（ㄇㄣˋ ㄇㄣˋ）。「閔」是憐憫，「悶」是煩悶，兩個字的平常意思在這裡都用不上，是同一個疊詞的兩種寫法；沒有注家說哪個是本字，所以照「閔」注音。",
+     "gloss_en": "Possible loan: 閔 → 悶. Dim, blurred, not sorting things out; said in praise here. Usage: the silk writes 閔 once with the repeat mark ﹦, which means that the character before it is read again; so too 屯屯 and 察察. Fu Yi's text also has 閔閔; Wang Bi, Heshang Gong and Yan Zun have 悶悶 (ㄇㄣˋ ㄇㄣˋ). Neither 閔 \"to pity\" nor 悶 \"gloomy\" fits in its everyday sense: they are two spellings of one doubled word."
+    },
+    {
+     "term": "屯屯",
+     "zhuyin": "ㄔㄨㄣˊ ㄔㄨㄣˊ",
+     "pinyin": "chún chún",
+     "gloss": "或通假：屯 → 純。純樸厚道的樣子。讀ㄔㄨㄣˊ，不讀ㄊㄨㄣˊ。「屯」是聚集，跟這裡無關；《說文》說「純」是「从糸屯聲」。《淮南子．道應訓》引作「純純」，王弼本作「淳淳」，河上公本作「醇醇」，傅奕本作「偆偆」，看來是記同一個聲音。2014年的整理者認為，它可能和「沌沌」是同一個詞，渾然不分的樣子。",
+     "gloss_en": "Possible loan: 屯 → 純. Simple and honest; read ㄔㄨㄣˊ, not ㄊㄨㄣˊ. Usage: 屯 \"to gather\" is the phonetic part of 純. The Huainanzi quotes 純純; the received texts have 淳淳, 醇醇 and 偆偆, apparently all writing down one sound. The 2014 editors think it may be the same word as 沌沌, \"undivided, all in one\"."
+    },
+    {
+     "term": "察察",
+     "zhuyin": "ㄔㄚˊ ㄔㄚˊ",
+     "pinyin": "chá chá",
+     "gloss": "分得清清楚楚、樣樣查究的樣子。這裡是壞話：苛刻、不留餘地。",
+     "gloss_en": "Sharp, looking into everything. Usage: said in blame here."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "一、最後一句說的是誰？甲本作「邦」，乙本這裡殘缺，本書補「國」；2014年的整理者認為這半句本來就是說國家。王弼、河上公、嚴遵、傅奕本都作「民」，《淮南子》也是，和前半句對稱。二、「缺缺」是什麼樣子？河上公說「民不聊生。故缺缺日以踈薄」，日子過不下去，人情越來越淡薄；王弼說「殊類分析，民懷爭競」，把人分成一類一類，人就互相爭；嚴遵說「知偽缺缺」，人學會了巧詐。三、「閔閔」：王弼說「無形無名，無事無政可舉」，幾乎看不出有政治；河上公說「其政教寬大」，是寬厚。《淮南子．道應訓》用這幾句批評晉國的大夫，「以苛以察，以切爲明」，像撐皮革一樣，撐得越大越容易裂開。白話照帛書說「國家」，「缺」取破損的本義。",
+   "disputed_note_en": "(1) Of whom does the last line speak? Copy A has 邦 \"state\"; copy B is lost here and this book supplies 國. The 2014 editors hold that this half of the saying spoke of the state from the start. The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts, and the Huainanzi, have 民 \"people\", to match the first half. (2) What is it to be 缺缺? Heshang Gong: \"The people have nothing to live on, and so, chipped away, grow day by day more distant and thin.\" Wang Bi: \"Kinds are set apart and distinguished, and the people harbor rivalry.\" Yan Zun: \"clever falsehood, all chipped\", people who have learned cunning. (3) On 閔閔 Wang Bi says \"without form, without name, with no business and no government to point to\", so that one hardly sees any government; Heshang Gong says \"its governing and teaching are broad and generous\". The Huainanzi, \"Responses of the Way\", turns the lines against great officers of Jin, who governed \"by harshness and by prying, and took cutting close for clear sight\": like stretching a hide, the wider one pulls it, the sooner it splits. Our translation says \"state\" with the silk, and takes 缺 in its basic sense, broken.",
+   "textual_note": "閔。帛書寫的是「門」裡面加「糸」的字，照片上很清楚；1980年和2014年兩種整理本也這樣印。維基文庫和兩種整理本都讀作「閔」。這個字形電腦打不出來，今印「閔」。",
+   "textual_note_en": "Reading: 閔. The silk writes 門 with 糸 inside, clear on the photograph and printed so in the 1980 and 2014 editions. Wikisource and both editions read it as 閔. That form cannot be typed, so we print 閔."
+  },
+  {
+   "id": "laozi58-002",
+   "paragraph": 2,
+   "text": "禍，福之所〔倚；福，禍之所〕伏。孰知亓極？",
+   "chars": [
+    {
+     "c": "禍",
+     "zhuyin": "ㄏㄨㄛˋ",
+     "pinyin": "huò"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "福",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "所",
+     "zhuyin": "ㄙㄨㄛˇ",
+     "pinyin": "suǒ"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "倚",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "fill": true
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "福",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú",
+     "fill": true
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "禍",
+     "zhuyin": "ㄏㄨㄛˋ",
+     "pinyin": "huò",
+     "fill": true
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "fill": true
+    },
+    {
+     "c": "所",
+     "zhuyin": "ㄙㄨㄛˇ",
+     "pinyin": "suǒ",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "伏",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "。",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "孰",
+     "zhuyin": "ㄕㄨˊ",
+     "pinyin": "shú"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "極",
+     "zhuyin": "ㄐㄧˊ",
+     "pinyin": "jí"
+    },
+    {
+     "c": "？",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "禍，是福所倚靠的；福，是禍所藏伏的地方。誰知道它的盡頭在哪裡？",
+   "english": "Where calamity is, good fortune is propped against it; where good fortune is, calamity lies low inside it. Who can tell how far that goes?",
+   "notes": [
+    {
+     "term": "倚；福，禍之所",
+     "zhuyin": "ㄧˇ ㄈㄨˊ ㄏㄨㄛˋ ㄓ ㄙㄨㄛˇ",
+     "pinyin": "yǐ fú huò zhī suǒ",
+     "gloss": "補字：據甲本。帛書這裡沒有破損：乙本從「福之所」直接接到「伏」，是抄寫的人漏抄了中間幾個字。甲本完整，次序和王弼等本一樣。2014年的整理者認為，乙本所抄的底本也可能是先說福、後說禍；意思不變。",
+     "gloss_en": "Supplied from: silk copy A. \"(is) propped; good fortune: what calamity\". Usage: nothing is torn here. The scribe of copy B went straight from 福之所 to 伏 and skipped the words between. Copy A has them all, in the same order as the received texts. The 2014 editors think that the text the scribe copied may have named good fortune first; the sense would be the same."
+    },
+    {
+     "term": "福之所",
+     "zhuyin": "ㄈㄨˊ ㄓ ㄙㄨㄛˇ",
+     "pinyin": "fú zhī suǒ",
+     "gloss": "「A，B之所倚」是「A 是 B 倚靠的對象」。「所」放在動詞前面，指動作的對象或地方。王弼、河上公、嚴遵、傅奕本「禍」、「福」後面有語氣詞「兮」，帛書沒有。",
+     "gloss_en": "What good fortune (leans on). Usage: 所 before a verb means \"that which, the place where\": \"A is what B leans on\". The received texts add the particle 兮 after 禍 and 福; the silk does not."
+    },
+    {
+     "term": "倚",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "gloss": "靠著。河上公說「倚，因也」：福是因著禍來的。",
+     "gloss_en": "To lean on, be propped against. Usage: Heshang Gong takes it as \"to come by way of\"."
+    },
+    {
+     "term": "伏",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú",
+     "gloss": "藏在裡面，不露出來。河上公：「禍伏匿於福中」。",
+     "gloss_en": "To lie hidden. Usage: calamity hides inside good fortune."
+    },
+    {
+     "term": "孰",
+     "zhuyin": "ㄕㄨˊ",
+     "pinyin": "shú",
+     "gloss": "誰。用問句表示沒有人知道。",
+     "gloss_en": "Who. Usage: a question that means \"no one\"."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。它的，指禍福的變化。",
+     "gloss_en": "Variant form: 亓 → 其. Its, of this turning from one into the other."
+    },
+    {
+     "term": "極",
+     "zhuyin": "ㄐㄧˊ",
+     "pinyin": "jí",
+     "gloss": "盡頭、窮盡的地方。",
+     "gloss_en": "The furthest end, limit."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "沒有人知道的是什麼的「極」？河上公說是禍福循環的盡頭：「禍福更相生，誰能知其窮極時。」韓非子也連著禍福說，一般人不知道「禍福之深大而道闊遠若是也」。王弼卻接上一句的政治來講：「言誰知善治之極乎」，誰知道最好的治理是什麼樣子，答案就在下一句「無正」，沒有什麼可以標舉。本書依河上公和韓非子，緊接著上面的禍福。",
+   "disputed_note_en": "The furthest end of what? For Heshang Gong it is the end of the cycle: \"Calamity and good fortune give birth to each other in turn; who can know when that is exhausted?\" Han Feizi too stays with calamity and fortune: ordinary people do not know \"how deep and great they are, and how broad and far the Way is\". Wang Bi goes back to the lines on government: \"It says: who knows the utmost of good government?\", and finds the answer in the next line, 無正: there is nothing to hold up as a standard. This book follows Heshang Gong and Han Feizi, since the words come right after calamity and good fortune.",
+   "commentary": "韓非子〈解老〉把這個循環講成一步接一步的事。人有禍就害怕，害怕就行為端正，想得周到，結果得到福，所以說「福本於有禍」；人有福就富貴，吃穿變好，驕傲的心就出來，行為偏邪，禍又來了，所以說「禍本生於有福」。這樣看，禍福互相轉換，關鍵在人的心怎麼變。",
+   "commentary_en": "Han Feizi, \"Explaining Laozi\", describes the cycle step by step. In calamity people are afraid; being afraid, they act uprightly and think carefully, and so they come to good fortune: \"good fortune has its root in having calamity\". In good fortune people are rich and eat and dress well; then pride comes up, conduct goes astray, and calamity is back: \"calamity is born from having good fortune\". Seen like this, the turning point lies in how people's hearts change.",
+   "textual_note": "禍（句首）。維基文庫和1980年整理本都以為「福」和「之所伏」中間缺了一個字，1980年補「禍」。2014年的整理者移正一塊殘片以後，讀到「禍」字在「福」的前面，全句是「禍，福之所伏」，「福」後沒有破損，是抄寫的人漏了幾個字。漏掉的字今照補字規則補足。",
+   "textual_note_en": "Reading: 禍 (first character). Wikisource and the 1980 edition both suppose one character lost between 福 and 之所伏, and the 1980 edition supplies 禍. The 2014 editors, after moving a loose scrap to its place, read 禍 in front of 福: 禍，福之所伏, with nothing torn after 福. The scribe skipped some words. We supply the skipped words by our usual rule."
+  },
+  {
+   "id": "laozi58-003",
+   "paragraph": 2,
+   "text": "亓无正也？正復為奇，善復為〔妖〕。",
+   "chars": [
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "正",
+     "zhuyin": "ㄓㄥˋ",
+     "pinyin": "zhèng"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "？",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "正",
+     "zhuyin": "ㄓㄥˋ",
+     "pinyin": "zhèng"
+    },
+    {
+     "c": "復",
+     "zhuyin": "ㄈㄨˋ",
+     "pinyin": "fù"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "奇",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "復",
+     "zhuyin": "ㄈㄨˋ",
+     "pinyin": "fù"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "妖",
+     "zhuyin": "ㄧㄠ",
+     "pinyin": "yāo",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "難道就沒有一個端正不變的標準嗎？端正的又變成怪異的，善良的又變成妖邪的。",
+   "english": "Is there nothing, then, that stays upright? What is upright turns round into the strange; what is good turns round into the uncanny.",
+   "notes": [
+    {
+     "term": "妖",
+     "zhuyin": "ㄧㄠ",
+     "pinyin": "yāo",
+     "gloss": "補字：據王弼本。反常、邪怪的事物。甲本這裡殘缺。2014年的整理者指出，乙本「人」字前面沒有這個字的位置，是抄寫的人漏了。嚴遵本也作「妖」，河上公本作「訞」，傅奕本作「祆」，都是同一個詞。",
+     "gloss_en": "Supplied from: the Wang Bi text. Something uncanny and evil. Usage: copy A is lost here. The 2014 editors point out that copy B has no room for the character before 人, so the scribe left it out. Yan Zun also has 妖; Heshang Gong 訞 and Fu Yi 祆 are other spellings of the same word."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。放在句首表示推測、反問，「難道、大概」；也可以當「它」，見爭議說明。",
+     "gloss_en": "Variant form: 亓 → 其. Here it gives the sentence a questioning tone, \"can it be that\". Usage: it can also be \"it\"; see the dispute note."
+    },
+    {
+     "term": "无正",
+     "zhuyin": "ㄨˊ ㄓㄥˋ",
+     "pinyin": "wú zhèng",
+     "gloss": "異體字：无 → 無。沒有「正」。「正」是端正、可以作標準的，見爭議說明。",
+     "gloss_en": "Variant form: 无 → 無. There is no 正, nothing upright to serve as a standard. Usage: see the dispute note."
+    },
+    {
+     "term": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě",
+     "gloss": "句末語氣詞。只有帛書有，王弼、河上公、嚴遵、傅奕本都沒有。標點是本書所加，這裡當作問句。",
+     "gloss_en": "Final particle. Usage: only the silk has it; none of the received texts does. The punctuation is ours, and we take the line as a question."
+    },
+    {
+     "term": "復",
+     "zhuyin": "ㄈㄨˋ",
+     "pinyin": "fù",
+     "gloss": "又、反過來，轉回到另一面。",
+     "gloss_en": "Again, turning back the other way."
+    },
+    {
+     "term": "奇",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "怪異、不正。河上公說是「詐也」。跟第五十七章「以畸用兵」的「畸（奇）」是同一個詞，王弼就用那一句來解釋。",
+     "gloss_en": "Strange, not upright. Usage: Heshang Gong: \"deceit\". The same word as the 畸 (奇) of 以畸用兵 in chapter 57, by which Wang Bi explains it."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「无正」有幾種講法。一、河上公：「謂人君不正其身，其無國也」，君主自己不端正；下面的人本來端正，也「復化上為詐也」，跟著學壞。二、王弼：「唯無可正舉，無可形名，悶悶然而天下大化」，不把任何東西標舉為「正」，反而是最好的治理；一旦「以正治國，則便復以奇用兵矣」，立一個正，就會引出奇。三、嚴遵：「失正則奇生而民惑」，丟掉了正，奇就出來。四、照上下文直讀（這是本書的讀法，不是哪一位注家的話）：禍福、正奇、善妖都會互相變，沒有固定的標準。河上公和嚴遵認為缺了「正」是壞事，王弼認為不立「正」是好事。本書照第四種，緊接「孰知亓極」。",
+   "disputed_note_en": "There are several ways to take 无正. (1) Heshang Gong: \"It means that the ruler does not make himself upright, and will have no state.\" Even those below who were upright \"turn in their turn, after those above, to deceit\". (2) Wang Bi: \"Only when there is nothing to hold up as upright, nothing to give form or name, all dim and blurred, is all under heaven greatly changed.\" Holding up nothing as \"upright\" is the best government; once one does \"govern the state by what is upright, one then comes round to using troops by what is strange\". (3) Yan Zun: \"Lose the upright, and the strange is born and the people are confused.\" (4) Read straight on from the lines before (our own reading, not one of the commentators'): calamity and fortune, upright and strange, good and uncanny all turn into one another, and no standard stays fixed. For Heshang Gong and Yan Zun the lack of 正 is a bad thing; for Wang Bi it is good to set up none. This book takes the fourth, which follows directly on \"who can tell how far that goes\".",
+   "textual_note": "亓（「无正」前）、復為奇。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。",
+   "textual_note_en": "Readings: 亓 (before 无正), 復為奇. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from ink offset on a lining sheet. We print them."
+  },
+  {
+   "id": "laozi58-004",
+   "paragraph": 2,
+   "text": "人之𢘻也，亓日固久矣。",
+   "chars": [
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "𢘻",
+     "zhuyin": "ㄇㄧˊ",
+     "pinyin": "mí"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "日",
+     "zhuyin": "ㄖˋ",
+     "pinyin": "rì"
+    },
+    {
+     "c": "固",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "久",
+     "zhuyin": "ㄐㄧㄡˇ",
+     "pinyin": "jiǔ"
+    },
+    {
+     "c": "矣",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "人的迷惑，日子本來就已經很久了。",
+   "english": "People have been astray, and the days of it have long been many.",
+   "notes": [
+    {
+     "term": "人之𢘻也",
+     "zhuyin": "ㄖㄣˊ ㄓ ㄇㄧˊ ㄧㄝˇ",
+     "pinyin": "rén zhī mí yě",
+     "gloss": "「之」放在主語「人」和謂語「𢘻」中間，「也」在後面停頓，把「人迷惑」變成話題：說到人的迷惑這件事。",
+     "gloss_en": "As for people's being astray. Usage: 之 between subject and predicate, with 也 as a pause, turns the clause into a topic."
+    },
+    {
+     "term": "𢘻",
+     "zhuyin": "ㄇㄧˊ",
+     "pinyin": "mí",
+     "gloss": "異體字：𢘻 → 迷。迷失、迷惑。這個字上面是「米」，下面是「心」；《說文》說「迷」是「从辵米聲」，兩字聲旁相同，一個從「心」，一個從「辵」（走路）。教育部辭典把「𢘻」列為「悉」的異體字，跟這裡無關。韓非子和王弼、河上公、嚴遵、傅奕本都作「迷」，1980年和2014年的整理者也這樣讀。韓非子說：「凡失其所欲之路而妄行者之謂迷」。",
+     "gloss_en": "Variant form: 𢘻 → 迷. To lose one's way, be confused. Usage: written with 米 above 心 \"heart\"; 迷 has the same phonetic 米 with the part for walking. The dictionary lists 𢘻 only as a variant of 悉, which has nothing to do with this. Han Feizi and all the received texts have 迷."
+    },
+    {
+     "term": "亓日",
+     "zhuyin": "ㄑㄧˊ ㄖˋ",
+     "pinyin": "qí rì",
+     "gloss": "異體字：亓 → 其。它的日子，迷惑的時間。",
+     "gloss_en": "Variant form: 亓 → 其. Its days: how long it has gone on."
+    },
+    {
+     "term": "固",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù",
+     "gloss": "本來、確實，加強語氣，不是「堅固」。韓非子引作「其日故以久矣」。",
+     "gloss_en": "Indeed, all along. Usage: an adverb here, not \"solid\"."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "迷惑的是誰？河上公說是君主：「言人君迷惑失正以來，其日已固久」，照應他上面說的君主不正。韓非子說是大多數人：「衆人之所不能至於其所欲至也，自天地之剖判以至于今」，想要富貴長壽，卻走錯了路。王弼泛說「言人之迷惑失道，固久矣」，並說不能再拿「正」和「善」去要求他們。原文只說「人」，本書泛指人。",
+   "disputed_note_en": "Who is astray? For Heshang Gong it is the ruler: \"It says that since the ruler of men went astray and lost what is upright, the days have already been long\", in line with his view above that the ruler is not upright. For Han Feizi it is most people: \"That the many cannot get to where they want to get has been so from the parting of heaven and earth until now\"; they want wealth, honor and long life and take the wrong road. Wang Bi speaks generally: \"It says that people's confusion and losing of the Way have indeed lasted long\", and adds that one cannot now take them to task with \"upright\" and \"good\". The text only says 人 \"people\", and this book leaves it general.",
+   "textual_note": "人、𢘻。「人」：維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，今照印。「𢘻」：維基文庫作「悉」；1980年和2014年兩種整理本都印作「米」下加「心」的字，讀作「迷」。帛書照片上這個字太小，看不清楚。今從兩種整理本。",
+   "textual_note_en": "Readings: 人, 𢘻. 人: Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it from ink offset on a lining sheet, and we print it. 𢘻: Wikisource has 悉; the 1980 and 2014 editions both print 米 over 心 and read it as 迷. On the silk photograph the character is too small to make out. We follow the two editions."
+  },
+  {
+   "id": "laozi58-005",
+   "paragraph": 3,
+   "text": "是以方而不割，兼而不劌，直而不紲，光而不眺。",
+   "chars": [
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "方",
+     "zhuyin": "ㄈㄤ",
+     "pinyin": "fāng"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "割",
+     "zhuyin": "ㄍㄜ",
+     "pinyin": "gē"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "兼",
+     "zhuyin": "ㄌㄧㄢˊ",
+     "pinyin": "lián"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "劌",
+     "zhuyin": "ㄍㄨㄟˋ",
+     "pinyin": "guì"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "直",
+     "zhuyin": "ㄓˊ",
+     "pinyin": "zhí"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "紲",
+     "zhuyin": "ㄙˋ",
+     "pinyin": "sì"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "光",
+     "zhuyin": "ㄍㄨㄤ",
+     "pinyin": "guāng"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "眺",
+     "zhuyin": "ㄧㄠˋ",
+     "pinyin": "yào"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "所以要方正而不割人，有稜角而不刺傷人，正直而不放肆，明亮而不耀眼。",
+   "english": "And so there is squareness that slices nothing, an edge that wounds no one, straightness that does not push its way, light that dazzles no one.",
+   "notes": [
+    {
+     "term": "是以",
+     "zhuyin": "ㄕˋ ㄧˇ",
+     "pinyin": "shì yǐ",
+     "gloss": "因此。王弼、河上公、傅奕本下面有「聖人」兩字，帛書沒有；韓非子的引文和嚴遵本也沒有；據金琪然的論文，北大漢簡同樣沒有。乙本沒有說是誰。",
+     "gloss_en": "For this reason. Usage: the Wang Bi, Heshang Gong and Fu Yi texts go on with 聖人 \"the sage\"; the silk does not, nor do Han Feizi and Yan Zun, nor, according to a paper by the modern scholar Jin Qiran, the Peking University bamboo text. Copy B does not say who is meant."
+    },
+    {
+     "term": "方",
+     "zhuyin": "ㄈㄤ",
+     "pinyin": "fāng",
+     "gloss": "方正。本來說形狀：有直的邊；用在人身上是品行端正。韓非子說是「内外相應也，言行相稱也」。",
+     "gloss_en": "Square; of a person, upright and correct. Usage: Han Feizi: inside and outside agree, words and deeds match."
+    },
+    {
+     "term": "割",
+     "zhuyin": "ㄍㄜ",
+     "pinyin": "gē",
+     "gloss": "切開、割傷。方的東西有角，會割人；下面三句都是這樣，前面是好的品質，「而不」後面是它容易帶來的害處。",
+     "gloss_en": "To cut. Usage: square things have corners that cut. Each of the four lines names a good quality and then, after 而不 \"yet not\", the harm it easily does."
+    },
+    {
+     "term": "兼",
+     "zhuyin": "ㄌㄧㄢˊ",
+     "pinyin": "lián",
+     "gloss": "通假：兼 → 廉。稜角、邊；用在人身上是清廉，有操守。讀ㄌㄧㄢˊ，不讀ㄐㄧㄢ。「兼」是合併，跟這裡無關；《說文》說「廉」是「从广兼聲」。韓非子和王弼、河上公、嚴遵、傅奕本都作「廉」。教育部「廉」有「旁邊、側邊」一義。",
+     "gloss_en": "Loan character: 兼 → 廉. An edge, a corner; of a person, clean-handed. Read ㄌㄧㄢˊ, not ㄐㄧㄢ. Usage: 兼 \"to combine\" is the phonetic part of 廉. Han Feizi and all the received texts have 廉."
+    },
+    {
+     "term": "劌",
+     "zhuyin": "ㄍㄨㄟˋ",
+     "pinyin": "guì",
+     "gloss": "刺傷、割傷。《說文》：「劌，利傷也。」帛書這個字的字形少見，2014年的整理者讀作「劌」，1980年的整理者讀作「刺」，意思相近。王弼、嚴遵、傅奕本和《淮南子．道應訓》的引文作「劌」，河上公本作「害」，韓非子作「穢」。",
+     "gloss_en": "To wound with something sharp. Usage: the silk has a rare form, read as 劌 by the 2014 editors and as 刺 \"to stab\" by those of 1980. Wang Bi, Yan Zun, Fu Yi and the Huainanzi have 劌, Heshang Gong 害 \"to harm\", Han Feizi 穢 \"dirt\"."
+    },
+    {
+     "term": "紲",
+     "zhuyin": "ㄙˋ",
+     "pinyin": "sì",
+     "gloss": "通假：紲 → 肆。放縱、伸張。讀ㄙˋ，不讀ㄒㄧㄝˋ。《說文》：「紲，系也。」本來是繩索、綁住，意思正好相反，所以是借音，1980年的整理者說兩字音近。韓非子和王弼、河上公、嚴遵、傅奕本都作「肆」。河上公：「肆，申也。」",
+     "gloss_en": "Loan character: 紲 → 肆. To let oneself go, stretch out over others; read ㄙˋ, not ㄒㄧㄝˋ. Usage: 紲 is properly \"a cord, to tie\", almost the opposite, so it is borrowed for its sound. Han Feizi and all the received texts have 肆."
+    },
+    {
+     "term": "眺",
+     "zhuyin": "ㄧㄠˋ",
+     "pinyin": "yào",
+     "gloss": "通假：眺 → 耀。光線刺眼、炫耀。讀ㄧㄠˋ，不讀ㄊㄧㄠˋ。「眺」本來跟眼睛有關，《說文》：「眺，目不正也。」這裡是借音。韓非子和嚴遵、傅奕本作「耀」，王弼本作「燿」，河上公本作「曜」，是同一個詞。",
+     "gloss_en": "Loan character: 眺 → 耀. To dazzle, show off; read ㄧㄠˋ, not ㄊㄧㄠˋ. Usage: 眺, properly of the eyes not looking straight, is borrowed for its sound. Han Feizi, Yan Zun and Fu Yi have 耀, Wang Bi 燿, Heshang Gong 曜, all the same word."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「兼（廉）」是稜角還是清廉？王弼：「廉，清廉也；劌，傷也」，用清廉去帶人民，但不拿清廉去傷人。河上公也說「聖人廉清」。韓非子說是「必生死之命也，輕恬資財也」，看輕錢財和生死，他的下半句又作「不穢」。照物的形狀講，「廉」是邊、稜，《禮記．聘義》說玉「廉而不劌，義也」，玉有稜角卻不傷人；方和割，廉和劌，直和肆，光和耀，都是先說一件器物的樣子，再說它傷人的地方。四句的用意，韓非子說是有道的人自己做得到，但不拿來羞辱別人，因為跟大多數人作對，「非全身長生之道也」；王弼說是引導萬物而不強迫，「不攻而使復之也」。白話用「稜角」，保留器物的比喻，清廉的意思也包含在裡面。",
+   "disputed_note_en": "Is 兼 (廉) an edge, or honesty? Wang Bi: \"廉 is clean and incorrupt; 劌 is to wound\": lead the people by being clean, but do not use one's cleanness to wound them. Heshang Gong too says that \"the sage is incorrupt and clean\". Han Feizi explains it as \"holding firm in matters of life and death, and thinking lightly of goods\", and the second half of his line has 不穢 \"not dirty\". But as the shape of a thing 廉 is a side or an edge. The Book of Rites, \"The Meaning of Missions\", says of jade: \"it has edges and yet does not wound: that is rightness.\" Squareness and slicing, edge and wound, straightness and stretching out, light and dazzle: each pair names how an object is, and then how it hurts. As to the point of the four lines, Han Feizi says that those who have the Way possess these qualities but do not shame others with them, since to make enemies of the many \"is not the way to keep oneself whole and live long\". Wang Bi says it is to guide things without force: \"not to attack them, but let them come back\". This book translates \"edge\" and so keeps the image of an object; the sense of honesty is contained in it.",
+   "textual_note": "劌。維基文庫和1980年整理本作「刺」；2014年整理本印的字形，左邊是「末」，右邊是「刂」，讀作「劌」。帛書照片上這個字太小，不能確定。2014年的字形電腦打不出來，今印讀出的「劌」，存疑。",
+   "textual_note_en": "Reading: 劌. Wikisource and the 1980 edition have 刺; the 2014 edition prints a form with 末 on the left and 刂 on the right, and reads it as 劌. On the silk photograph the character is too small to decide. The 2014 form cannot be typed, so we print 劌, the word read; uncertain."
+  }
+ ],
+ "paragraph_count": 3
+}

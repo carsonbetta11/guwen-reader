@@ -1,0 +1,807 @@
+{
+ "id": "laozi62",
+ "order": 62,
+ "section": "德經",
+ "title": "道者萬物之注也",
+ "title_full": "道者萬物之注也（今本第六十二章）",
+ "title_en": "Lord to the Ten Thousand Things",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。維基文庫和1980年整理本留作缺文、而2014年整理本從反印墨跡或殘片讀出的字，從2014年整理本，並在校字中說明。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（注、𤨷、賀、鄉、共、四、胃、與等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章補了「棄之有」和「者」，據甲本；其中「之」甲本也殘缺，據王弼本。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《淮南子》〈道應訓〉、〈人間訓〉，《春秋左氏傳》：維基文庫。《禮記》〈禮運〉、〈王制〉及鄭玄注據教育部《重編國語辭典修訂本》所引。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-30"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi62-001",
+   "paragraph": 1,
+   "text": "道者，萬物之注也，善人之𤨷也，不善人之所保也。",
+   "chars": [
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "萬",
+     "zhuyin": "ㄨㄢˋ",
+     "pinyin": "wàn"
+    },
+    {
+     "c": "物",
+     "zhuyin": "ㄨˋ",
+     "pinyin": "wù"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "注",
+     "zhuyin": "ㄓㄨˇ",
+     "pinyin": "zhǔ"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "𤨷",
+     "zhuyin": "ㄅㄠˇ",
+     "pinyin": "bǎo"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "所",
+     "zhuyin": "ㄙㄨㄛˇ",
+     "pinyin": "suǒ"
+    },
+    {
+     "c": "保",
+     "zhuyin": "ㄅㄠˇ",
+     "pinyin": "bǎo"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "道，是萬物的主人，是善人的珍寶，是不善的人用來保全自己的依靠。",
+   "english": "The Way is lord to the ten thousand things; it is the treasure of good people, and what people who are not good hold to and are kept safe by.",
+   "notes": [
+    {
+     "term": "……者，……也",
+     "zhuyin": "ㄓㄜˇ ㄧㄝˇ",
+     "pinyin": "zhě yě",
+     "gloss": "下定義的句式：「……，就是……」。一個「道者」管到後面三個「也」：主、寶、所保，說的都是道。甲本也有這三個「也」；王弼、河上公、嚴遵本都沒有。",
+     "gloss_en": "X is Y: the pattern for a definition. Usage: the one 道者 \"the Way\" is the subject of all three lines that end in 也. Copy A has the three 也 as well; the Wang Bi, Heshang Gong and Yan Zun texts have none."
+    },
+    {
+     "term": "注",
+     "zhuyin": "ㄓㄨˇ",
+     "pinyin": "zhǔ",
+     "gloss": "或通假：注 → 主。主人、作主的一方。讀ㄓㄨˇ，不讀ㄓㄨˋ。「注」本來是把水灌進去，《說文》：「注，灌也。从水主聲。」聲旁就是「主」。甲本也寫「注」；1980年的整理者讀作「主」。王弼、河上公、嚴遵、傅奕本都作「奧」，見爭議說明。本書依1980年的整理者讀「主」。",
+     "gloss_en": "Possible loan: 注 → 主. Lord, the one in charge; read ㄓㄨˇ, not ㄓㄨˋ. Usage: 注 is \"to pour in\", with 主 as its phonetic part. Copy A has 注 too, and the 1980 editors read it as 主. The received texts have 奧; see the dispute note. This book follows 主."
+    },
+    {
+     "term": "𤨷",
+     "zhuyin": "ㄅㄠˇ",
+     "pinyin": "bǎo",
+     "gloss": "異體字：𤨷 → 寶。珍寶、寶貝。這個字左邊是「玉」（寫作「王」），右邊是「葆」少了「亻」；教育部辭典沒有收，照「寶」讀ㄅㄠˇ。王弼、河上公、嚴遵本作「寶」。它跟下一行的「保」同音，意思不同：善人拿道當「寶」，不善的人靠道來「保」。",
+     "gloss_en": "Variant form: 𤨷 → 寶. A treasure. Usage: written with \"jade\" on the left; the dictionary does not list it, and we read it as 寶, which the Wang Bi, Heshang Gong and Yan Zun texts have. It sounds like 保 in the next line but is another word: the good treasure the Way, the others are kept safe by it."
+    },
+    {
+     "term": "善人",
+     "zhuyin": "ㄕㄢˋ ㄖㄣˊ",
+     "pinyin": "shàn rén",
+     "gloss": "善良的人、有德的人。河上公：「善人以道為身寶，不敢違也。」",
+     "gloss_en": "Good people. Usage: Heshang Gong says they treat the Way as the treasure of their own person."
+    },
+    {
+     "term": "所保",
+     "zhuyin": "ㄙㄨㄛˇ ㄅㄠˇ",
+     "pinyin": "suǒ bǎo",
+     "gloss": "所依靠來保全自己的東西。「所」加動詞，變成「……的東西」。「保」有守住、依靠的意思。河上公：「道者，不善人之保倚也。」王弼：「保以全也」，靠它得以保全。",
+     "gloss_en": "What one holds to for safety. Usage: 所 before a verb means \"that which one …\". 保 is to keep, and also to rely on; Heshang Gong explains it as leaning on something for protection."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "有兩處。一、「注」還是「奧」？通行各本都作「奧」，教育部說本來是「房室的西南隅」，也指「室內深處」。王弼：「奧，猶曖也。可得庇蔭之辭。」道像可以躲進去得到庇護的地方。河上公：「奧，藏也。道為萬物之藏，無所不容也。」道像收藏萬物的倉庫。帛書兩本卻都作「注」。1980年的整理者讀作「主」，並舉出《禮記．禮運》「人情以為田，故人以為奧也」，鄭玄注：「奧，猶主也。田無主則荒。」可見古人也用「主」來解釋「奧」：照這樣看，帛書和通行本說的是同一個意思，道是萬物的主。也可以不改字，照「注」的本義講，道是萬物流注過去的地方，像上一章的「下流」；不過古代的注家沒有這樣說的。二、不善的人怎麼對待道？多數本子作「所保」：不善的人也靠道保全。嚴遵本卻作「不善人之所不保」，不善的人不肯守住道；他接著說這種人要吃了苦頭，才「改容而易節，與君子同」。本書第一處讀「主」，第二處依帛書作「所保」，跟下文「人之不善，何棄之有」相合。",
+   "disputed_note_en": "There are two points. First, 注 or 奧? The received texts all have 奧, which the dictionary explains as the south-west corner of a room and, more widely, its inner depth. Wang Bi: \"奧 is like 曖 'dim, covered'. It is a word for where one can find shelter.\" The Way is a place to take cover in. Heshang Gong: \"奧 is a store. The Way is the store of the ten thousand things; there is nothing it does not hold.\" But both silk copies have 注. The 1980 editors read it as 主 \"lord, the one in charge\", and point to the Book of Rites (\"Liyun\"), \"human feelings are taken as the field, and so people take him as its 奧\", where Zheng Xuan notes: \"奧 is like 主. A field without its owner runs wild.\" So 奧 too was once explained by 主; seen in this way, silk and received text say the same, that the Way is lord of the ten thousand things. One could also keep 注 as it stands, \"to pour\": the Way as the place toward which all things run, like the low ground of the chapter before; but no early commentator says so. Second, how do those who are not good stand toward the Way? Most texts have 所保: they too are kept safe by it. Yan Zun's text has 所不保, \"what those who are not good do not keep\"; he goes on to say that such people must suffer first, and then \"change their looks and alter their conduct and are the same as people of noble character\". This book reads 主 in the first place and keeps the silk's 所保 in the second, which agrees with the line further on, that no one is thrown away for not being good.",
+   "textual_note": "𤨷、保。維基文庫「𤨷」作「保」；1980年和2014年兩種整理本都作「𤨷」，讀作「寶」。帛書照片上左邊的「玉」看得見，右邊筆畫擁擠。今作「𤨷」。後面的「保」，維基文庫作「葆」，兩種整理本都作「保」，今從之。",
+   "textual_note_en": "Readings: 𤨷, 保. For 𤨷 Wikisource has 保; the 1980 and 2014 editions both have 𤨷, read as 寶. On the silk photograph 玉 can be seen on the left, and the right side is crowded. We print 𤨷. For the later 保 Wikisource has 葆 and both editions 保; we follow the editions."
+  },
+  {
+   "id": "laozi62-002",
+   "paragraph": 1,
+   "text": "美言可以市，尊行可以賀人。",
+   "chars": [
+    {
+     "c": "美",
+     "zhuyin": "ㄇㄟˇ",
+     "pinyin": "měi"
+    },
+    {
+     "c": "言",
+     "zhuyin": "ㄧㄢˊ",
+     "pinyin": "yán"
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "市",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "尊",
+     "zhuyin": "ㄗㄨㄣ",
+     "pinyin": "zūn"
+    },
+    {
+     "c": "行",
+     "zhuyin": "ㄒㄧㄥˋ",
+     "pinyin": "xìng"
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "賀",
+     "zhuyin": "ㄐㄧㄚ",
+     "pinyin": "jiā"
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "美好的言詞可以拿去做買賣，受人尊敬的行為可以影響別人。",
+   "english": "Fine words will do for the marketplace; conduct that is honored reaches other people.",
+   "notes": [
+    {
+     "term": "美言",
+     "zhuyin": "ㄇㄟˇ ㄧㄢˊ",
+     "pinyin": "měi yán",
+     "gloss": "美好、動聽的言詞。",
+     "gloss_en": "Fine words, words that please."
+    },
+    {
+     "term": "市",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì",
+     "gloss": "做買賣、交易，是動詞。《說文》：「市，買賣所之也。」本來指買賣的地方。",
+     "gloss_en": "To trade; a verb. Usage: from the noun \"market\"."
+    },
+    {
+     "term": "尊行",
+     "zhuyin": "ㄗㄨㄣ ㄒㄧㄥˋ",
+     "pinyin": "zūn xìng",
+     "gloss": "受人尊敬的品行。「行」讀ㄒㄧㄥˋ，行為、品行；陸德明也注「下孟反」，是去聲。河上公：「人有尊貴之行」。",
+     "gloss_en": "Conduct that is honored. Usage: 行 is read ㄒㄧㄥˋ, \"conduct\"; Lu Deming's reading agrees."
+    },
+    {
+     "term": "賀",
+     "zhuyin": "ㄐㄧㄚ",
+     "pinyin": "jiā",
+     "gloss": "通假：賀 → 加。加到……上面，對別人起作用。讀ㄐㄧㄚ，不讀ㄏㄜˋ。「賀」平常是祝賀，跟這裡無關；《說文》「賀」是「从貝加聲」，聲旁就是「加」。證據：王弼、河上公、嚴遵本都作「加」，《淮南子》兩次引用也作「加」；1980年和2014年的整理者都這樣讀。",
+     "gloss_en": "Loan character: 賀 → 加. To be laid upon, to have an effect on; read ㄐㄧㄚ, not ㄏㄜˋ. Usage: 賀 \"to congratulate\" has 加 as its phonetic part. The Wang Bi, Heshang Gong and Yan Zun texts and the Huainanzi have 加, and the editors of 1980 and 2014 read it so."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "有兩個問題。一、怎麼斷句？王弼、河上公、嚴遵本跟帛書一樣，作「美言可以市，尊行可以加人」。《淮南子》〈道應〉和〈人間〉兩次引用，卻都作「美言可以市尊，美行可以加人」：多一個「美」字，「尊」屬上句，好話可以換來尊貴，好行為可以高出別人。〈人間〉用它來說明，趙襄子論功行賞，把守禮的高赫排在有戰功的張孟談前面。帛書沒有第二個「美」；沒有它，「美言」對「尊行」最整齊，所以帛書比較支持通行本的斷法。二、是稱讚還是貶低？王弼說這兩句是講道的好處：讚美它，「則可以奪眾貨之賈」，價值勝過各種貨物；尊崇它、實行它，「則千里之外應之」。河上公卻往低處說：「美言者獨可於市耳」，好話只能在市場上用用；「加，別也」，尊貴的行為能使人跟一般人不同，但「未足以尊道」，還不足以尊崇道。本書照帛書斷句；「加人」依王弼，是影響到別人。",
+   "disputed_note_en": "There are two questions. First, where do the lines divide? The Wang Bi, Heshang Gong and Yan Zun texts agree with the silk: \"fine words can trade, honored conduct can be laid upon others\". But the Huainanzi quotes the lines twice, in \"Responses of the Way\" and \"Among Others\", as 美言可以市尊，美行可以加人, \"fine words can buy honor, fine conduct can set one above others\", with a second 美 \"fine\" and with 尊 \"honor\" in the first line. \"Among Others\" uses it to explain why Zhao Xiangzi, handing out rewards, put Gao He, who had kept to courtesy, before Zhang Mengtan, who had won the war. The silk has no second 美; without it, \"fine words\" is most evenly matched by \"honored conduct\", and so the silk favors the received division. Second, praise or belittling? For Wang Bi the lines tell what the Way is good for. Speak well of it, and \"it can carry off the price of all other goods\"; honor it and practice it, and \"from beyond a thousand li there is an answer\". Heshang Gong takes them low: \"Fine words are good only for the market\"; and \"加 is to be set apart\": honored conduct can set a person apart from the ordinary, but it \"is not yet enough to honor the Way\". This book divides as the silk does, and for the second line follows Wang Bi: such conduct has an effect on others."
+  },
+  {
+   "id": "laozi62-003",
+   "paragraph": 1,
+   "text": "人之不善，何〔棄之有〕？",
+   "chars": [
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "何",
+     "zhuyin": "ㄏㄜˊ",
+     "pinyin": "hé"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "棄",
+     "zhuyin": "ㄑㄧˋ",
+     "pinyin": "qì",
+     "fill": true
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "fill": true
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "？",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "人就算不善，又有什麼好拋棄的呢？",
+   "english": "Though a person is not good, what is there to throw away?",
+   "notes": [
+    {
+     "term": "棄之有",
+     "zhuyin": "ㄑㄧˋ ㄓ ㄧㄡˇ",
+     "pinyin": "qì zhī yǒu",
+     "gloss": "補字：據甲本。「棄」是拋棄；整個句式見下一條。甲本留有「棄」和「有」，中間的「之」也殘缺，據王弼本補；河上公、嚴遵、傅奕本也有「之」。",
+     "gloss_en": "Supplied from: silk copy A. To throw away. Usage: copy A keeps 棄 and 有; the 之 between them is lost there too and comes from the Wang Bi text. The other received texts also have it."
+    },
+    {
+     "term": "何……之有",
+     "zhuyin": "ㄏㄜˊ ㄓ ㄧㄡˇ",
+     "pinyin": "hé zhī yǒu",
+     "gloss": "「有何……」的倒裝：有什麼……呢？表示反問，意思是「沒有」。「何棄」提到「有」的前面，中間用「之」標出來。現代還說「何難之有」。",
+     "gloss_en": "What … is there? Usage: 有何棄 turned round for emphasis, with 之 marking the object that has been moved to the front; a rhetorical question that means \"there is none\"."
+    },
+    {
+     "term": "人之不善",
+     "zhuyin": "ㄖㄣˊ ㄓ ㄅㄨˋ ㄕㄢˋ",
+     "pinyin": "rén zhī bù shàn",
+     "gloss": "人不善這件事、人不善的時候。帛書「人」字後面有重複號「﹦」：前一句「可以賀人」和這一句的「人之不善」，「人」只寫一次，要讀兩次。「之」放在主語和謂語中間，不是「人的」。甲本後面多一個「也」。",
+     "gloss_en": "That a person is not good. Usage: the silk writes 人 once with the repeat mark ﹦, so it is read twice: it closes the sentence above and opens this one. 之 between subject and predicate makes the clause a topic. Copy A adds 也."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "這句回應開頭的「不善人之所保」。王弼：「不善當保道以免放。」不善的人應當守住道，才能免於被放逐。河上公從在上者來說：「人雖不善，當以道化之。」要用道去感化他，不是把他丟開。第四十九章說不善的人也以善相待，是同一個意思。",
+   "commentary_en": "This answers the opening, where the Way keeps safe those who are not good. Wang Bi: \"Those who are not good should hold to the Way and so be spared banishment.\" Heshang Gong looks at it from the side of those who govern: \"Though people are not good, one should transform them by the Way\", and not cast them off. Chapter 49, where those who are not good are met with good too, has the same thought."
+  },
+  {
+   "id": "laozi62-004",
+   "paragraph": 2,
+   "text": "故立天子，置三鄉，雖有共之璧以先四馬，不若坐而進此。",
+   "chars": [
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "立",
+     "zhuyin": "ㄌㄧˋ",
+     "pinyin": "lì"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "子",
+     "zhuyin": "ㄗˇ",
+     "pinyin": "zǐ"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "置",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì"
+    },
+    {
+     "c": "三",
+     "zhuyin": "ㄙㄢ",
+     "pinyin": "sān"
+    },
+    {
+     "c": "鄉",
+     "zhuyin": "ㄑㄧㄥ",
+     "pinyin": "qīng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "雖",
+     "zhuyin": "ㄙㄨㄟ",
+     "pinyin": "suī"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "共",
+     "zhuyin": "ㄍㄨㄥˇ",
+     "pinyin": "gǒng"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "璧",
+     "zhuyin": "ㄅㄧˋ",
+     "pinyin": "bì",
+     "br": "half"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "先",
+     "zhuyin": "ㄒㄧㄢˋ",
+     "pinyin": "xiàn"
+    },
+    {
+     "c": "四",
+     "zhuyin": "ㄙˋ",
+     "pinyin": "sì"
+    },
+    {
+     "c": "馬",
+     "zhuyin": "ㄇㄚˇ",
+     "pinyin": "mǎ"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "若",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "坐",
+     "zhuyin": "ㄗㄨㄛˋ",
+     "pinyin": "zuò"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "進",
+     "zhuyin": "ㄐㄧㄣˋ",
+     "pinyin": "jìn"
+    },
+    {
+     "c": "此",
+     "zhuyin": "ㄘˇ",
+     "pinyin": "cǐ"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "所以立天子、設三卿的時候，即使有雙手合抱的大璧，走在四匹馬拉的車子前面，也不如坐著把這個道獻上。",
+   "english": "So when a Son of Heaven is set up and the three ministers are put in place, there may be a jade disk that fills both arms, going ahead of a team of four, and it is still not so good as to sit and offer this.",
+   "notes": [
+    {
+     "term": "鄉",
+     "zhuyin": "ㄑㄧㄥ",
+     "pinyin": "qīng",
+     "gloss": "通假：鄉 → 卿。大臣。讀ㄑㄧㄥ，不讀ㄒㄧㄤ。「鄉」平常是鄉里，跟官名無關。《說文》說這兩個字都用「皀」作聲旁。證據：甲本作「三卿」。王弼、河上公、嚴遵、傅奕本作「三公」。",
+     "gloss_en": "Loan character: 鄉 → 卿. A minister; read ㄑㄧㄥ, not ㄒㄧㄤ. Usage: 鄉 is properly \"district\". The Shuowen gives both characters the same phonetic part, 皀. Copy A has 三卿; the received texts have 三公 \"three dukes\"."
+    },
+    {
+     "term": "三鄉",
+     "zhuyin": "ㄙㄢ ㄑㄧㄥ",
+     "pinyin": "sān qīng",
+     "gloss": "三位最高的大臣。教育部說「三卿」是司徒、司馬、司空，引《禮記．王制》：「大國三卿，皆命於天子。」通行本的「三公」則是天子身邊最高的三個官。",
+     "gloss_en": "The three chief ministers. Usage: the dictionary names them as the ministers of the people, of war and of works. The 三公 of the received texts are the three highest officers beside the Son of Heaven."
+    },
+    {
+     "term": "共",
+     "zhuyin": "ㄍㄨㄥˇ",
+     "pinyin": "gǒng",
+     "gloss": "或通假：共 → 拱。兩手合抱，形容璧很大。讀ㄍㄨㄥˇ。《說文》「拱」是「从手共聲」。甲本也寫「共」；王弼、河上公、嚴遵、傅奕本作「拱璧」，沒有「之」。2014年的整理者則認為「共」是專名，見爭議說明；本書依各傳本讀「拱」。",
+     "gloss_en": "Possible loan: 共 → 拱. To clasp with both arms, said of a very large jade; read ㄍㄨㄥˇ. Usage: 共 is the phonetic part of 拱. The received texts have 拱璧. The 2014 editors take 共 as a proper name; see the dispute note. This book follows 拱."
+    },
+    {
+     "term": "璧",
+     "zhuyin": "ㄅㄧˋ",
+     "pinyin": "bì",
+     "gloss": "扁圓形、中間有孔的玉器，古代貴重的禮物。",
+     "gloss_en": "A flat round jade with a hole in the middle, a costly gift."
+    },
+    {
+     "term": "以先",
+     "zhuyin": "ㄧˇ ㄒㄧㄢˋ",
+     "pinyin": "yǐ xiàn",
+     "gloss": "用來走在……的前面。古人送禮，先送上較輕的一件，再送重禮。《左傳．僖公三十三年》，鄭國商人弦高犒賞秦軍，「以乘韋先，牛十二，犒師」，先送四張熟皮，再送十二頭牛。「先」依陸德明「悉薦反」讀ㄒㄧㄢˋ，領先、帶頭。",
+     "gloss_en": "To go ahead of. Usage: with formal gifts the lighter piece was sent first and the main gift followed; in the Zuozhuan a merchant sends four hides ahead of twelve oxen. Read ㄒㄧㄢˋ \"to lead\", as Lu Deming has it."
+    },
+    {
+     "term": "四",
+     "zhuyin": "ㄙˋ",
+     "pinyin": "sì",
+     "gloss": "古今字：四 → 駟。同拉一輛車的四匹馬。「駟」是從「四」分出來的字，加「馬」專指四匹馬；《說文》：「駟，一乘也。从馬四聲。」甲本也寫「四」；王弼、河上公、嚴遵本作「駟馬」。",
+     "gloss_en": "Older form: 四 → 駟. A team of four horses. Usage: 駟 was formed from 四 \"four\" by adding \"horse\". Copy A also has 四; the Wang Bi, Heshang Gong and Yan Zun texts have 駟."
+    },
+    {
+     "term": "不若",
+     "zhuyin": "ㄅㄨˋ ㄖㄨㄛˋ",
+     "pinyin": "bù ruò",
+     "gloss": "不如、比不上。王弼、河上公、嚴遵本作「不如」。",
+     "gloss_en": "Not as good as. Usage: the received texts have 不如, with the same meaning."
+    },
+    {
+     "term": "坐而進此",
+     "zhuyin": "ㄗㄨㄛˋ ㄦˊ ㄐㄧㄣˋ ㄘˇ",
+     "pinyin": "zuò ér jìn cǐ",
+     "gloss": "坐著獻上這個。「進」是呈獻；「此」指道，王弼：「此道，上之所云也。」王弼、河上公、嚴遵本作「坐進此道」。大璧、車馬要排場，獻上道只要坐著說。",
+     "gloss_en": "To sit and offer this. Usage: 進 is \"to present\"; 此 \"this\" is the Way, which the received texts write out (此道). The jade and the horses need a procession; the Way can be offered sitting down."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "有兩處。一、「共之璧」是什麼璧？王弼、河上公、嚴遵、傅奕本作「拱璧」，王弼解作「拱抱寶璧」，兩手合抱的大璧；《左傳．襄公二十八年》也有「與我其拱璧」的話。帛書兩本都多一個「之」字，作「共之璧」。2014年的整理者因此認為「共」是專名，像「和氏之璧」一樣，是某一塊有名的璧。二、獻給誰？王弼說立天子、置三公是「尊其位、重其人，所以為道也」，與其獻車馬寶璧，「不如坐而進此道也」；照上文，應當是獻給天子和大臣。嚴遵卻說是在上位的人去請賢者：言行不好，「雖執大璧、操珍物而進之」，賢者也不會來。河上公把立天子、置三公說成「欲使教化不善之人」，跟上一句連起來。本書「共」依各傳本讀「拱」，加上「之」也講得通：合抱的璧；「進」照字面譯作獻上，不說獻給誰。",
+   "disputed_note_en": "There are two points. First, what jade is 共之璧? The received texts have 拱璧, which Wang Bi explains as a precious disk one clasps in one's arms; the Zuozhuan (28th year of Duke Xiang) also has the words \"give me his 拱璧\". But both silk copies have one more character, 之: 共之璧. The 2014 editors therefore take 共 as a proper name, so that this is one famous jade, like the \"jade of He\" (和氏之璧). Second, to whom is it offered? Wang Bi says that setting up the Son of Heaven and the three dukes is \"to honor their positions and give weight to the persons, and it is done for the sake of the Way\"; rather than present jade and horses, \"it is better to sit and offer this Way\". From the context the gift is for the ruler and the ministers. Yan Zun turns it round: those above are seeking worthy people, and if their words and conduct are not good, then \"though they hold a great jade disk, grasp rare things and present them\", the worthy will not come. Heshang Gong says the offices are there \"to teach and transform the people who are not good\", which ties the line to the one before. This book reads 拱 with the received texts; it also goes with 之, \"a jade of an armful\". 進 is translated as it stands, \"to offer\", without saying to whom.",
+   "textual_note": "故、共之。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。",
+   "textual_note_en": "Readings: 故, 共之. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from ink offset on a lining sheet. We print them."
+  },
+  {
+   "id": "laozi62-005",
+   "paragraph": 3,
+   "text": "古之所以貴此〔者〕何也？不胃求以得，有罪以免與？故為天下貴。",
+   "chars": [
+    {
+     "c": "古",
+     "zhuyin": "ㄍㄨˇ",
+     "pinyin": "gǔ"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "所",
+     "zhuyin": "ㄙㄨㄛˇ",
+     "pinyin": "suǒ"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "貴",
+     "zhuyin": "ㄍㄨㄟˋ",
+     "pinyin": "guì"
+    },
+    {
+     "c": "此",
+     "zhuyin": "ㄘˇ",
+     "pinyin": "cǐ"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "何",
+     "zhuyin": "ㄏㄜˊ",
+     "pinyin": "hé"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "？",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi"
+    },
+    {
+     "c": "求",
+     "zhuyin": "ㄑㄧㄡˊ",
+     "pinyin": "qiú"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "得",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "罪",
+     "zhuyin": "ㄗㄨㄟˋ",
+     "pinyin": "zuì"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "免",
+     "zhuyin": "ㄇㄧㄢˇ",
+     "pinyin": "miǎn"
+    },
+    {
+     "c": "與",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú"
+    },
+    {
+     "c": "？",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "貴",
+     "zhuyin": "ㄍㄨㄟˋ",
+     "pinyin": "guì"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "古人看重這個，是為了什麼呢？不就是說，有所求的人靠它就能得到，有罪的人靠它就能免罪嗎？所以它是天下最尊貴的。",
+   "english": "Why did the people of old honor this? Is it not said that those who seek will by it receive, and those with guilt will by it be let off? And so it is what all under heaven honors most.",
+   "notes": [
+    {
+     "term": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě",
+     "gloss": "補字：據甲本。放在「何也」前面，把前面的話變成一個話題：「……的原因，是什麼呢」。乙本這個位置其實有一個殘字，看不清楚；2014年的整理者覺得不像「者」，可能是「道」，但不能確定。王弼、河上公、嚴遵、傅奕本作「此道者」，兩個字都有。",
+     "gloss_en": "Supplied from: silk copy A. Usage: it turns the words before it into a topic: \"the reason why …, what is it?\" Copy B does have a character here, but it cannot be made out; to the 2014 editors it does not look like 者 and may be 道, though they are not certain. The received texts have both, 此道者."
+    },
+    {
+     "term": "所以",
+     "zhuyin": "ㄙㄨㄛˇ ㄧˇ",
+     "pinyin": "suǒ yǐ",
+     "gloss": "……的原因。不是現代表示結果的「所以」。",
+     "gloss_en": "The reason why. Usage: not the modern conjunction \"so\"."
+    },
+    {
+     "term": "貴",
+     "zhuyin": "ㄍㄨㄟˋ",
+     "pinyin": "guì",
+     "gloss": "前一個「貴」是動詞，看重；後一個在「為天下貴」裡，是天下所尊貴的。",
+     "gloss_en": "To honor, prize. Usage: a verb the first time; in 為天下貴 it is \"what is honored\"."
+    },
+    {
+     "term": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "gloss": "通假：胃 → 謂。說。「胃」平常是腸胃，和說話無關；《說文》「謂」是「从言胃聲」，聲旁就是「胃」。甲本也寫「胃」；王弼、嚴遵、傅奕本作「曰」，也是「說」。",
+     "gloss_en": "Loan character: 胃 → 謂. To say. Usage: 胃 \"stomach\" is the phonetic part of 謂. Copy A also has 胃; the Wang Bi, Yan Zun and Fu Yi texts have 曰, also \"to say\"."
+    },
+    {
+     "term": "求以得",
+     "zhuyin": "ㄑㄧㄡˊ ㄧˇ ㄉㄜˊ",
+     "pinyin": "qiú yǐ dé",
+     "gloss": "去求，靠它就能得到。「以」後面省去「之」，指道；「有罪以免」的「以」也一樣。嚴遵、傅奕本次序相同；王弼、河上公本作「以求得」。",
+     "gloss_en": "To seek and by it to get. Usage: after 以 the word 之 \"it\", the Way, is left out; so too in 有罪以免. The Yan Zun and Fu Yi texts have the same order; the Wang Bi and Heshang Gong texts have 以求得."
+    },
+    {
+     "term": "免",
+     "zhuyin": "ㄇㄧㄢˇ",
+     "pinyin": "miǎn",
+     "gloss": "免去、逃脫，這裡指免罪、免罰。",
+     "gloss_en": "To escape, be let off, here from guilt or punishment."
+    },
+    {
+     "term": "與",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú",
+     "gloss": "通假：與 → 歟。句末的疑問語氣詞，跟前面的「不」配合，成為反問「不是……嗎」。讀ㄩˊ，不讀ㄩˇ。「與」平常是給予、和，跟疑問語氣無關，是借音；教育部說此義同「歟」。王弼、傅奕本作「邪」，河上公本作「耶」。",
+     "gloss_en": "Loan character: 與 → 歟. Sentence-final question particle; read ㄩˊ, not ㄩˇ. Usage: with 不 in front it makes a rhetorical question, \"is it not …?\" The Wang Bi and Fu Yi texts have 邪, the Heshang Gong text 耶."
+    },
+    {
+     "term": "為天下貴",
+     "zhuyin": "ㄨㄟˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄍㄨㄟˋ",
+     "pinyin": "wéi tiān xià guì",
+     "gloss": "是天下所尊貴的。第五十六章也用這句話結尾，那裡說的是人，這裡說的是道。",
+     "gloss_en": "Is what all under heaven honors. Usage: chapter 56 closes with the same words; there they are about a person, here about the Way."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "有兩處。一、「不胃」還是「不日」？帛書兩本作「不胃」（不謂），王弼、嚴遵、傅奕本作「不曰」，都是「不是說……嗎」，後面是一句古人說過的話。河上公本卻作「不日」，他說是「不日日遠行求索，近得之於身」，不必天天跑遠路去找，在自己身上就能得到。「曰」和「日」字形很像；帛書寫的是「胃」，不可能是「日」，可見在帛書裡是說話的意思。二、「有罪以免」免的是什麼罪？王弼照字面講：「以求則得求，以免則得免，無所而不施」，要什麼得什麼，要免罪就免罪。河上公不說是真的犯了罪，而是「遭亂世，闇君妄行形誅」（「形」是「刑」的訛字），碰上昏君亂用刑罰，修道就能逃過一死。本書依帛書和王弼：這樣正好回到開頭，不善的人也靠道得到保全。",
+   "disputed_note_en": "There are two points. First, 不胃 or 不日? Both silk copies have 不胃 (不謂) and the Wang Bi, Yan Zun and Fu Yi texts 不曰, all meaning \"is it not said that …?\", with a saying of the ancients after it. Heshang Gong's text has 不日 \"not daily\", and he explains: \"they did not day after day go far to search for it; they got it close by, in themselves.\" 曰 \"say\" and 日 \"day\" look much alike; but the silk's 胃 cannot be 日, which shows that on the silk the word is about saying. Second, what guilt is one let off? Wang Bi takes it as it stands: \"Use it to seek, and what is sought is got; use it to escape, and escape is got; there is nowhere it does not work.\" Heshang Gong does not think of real crimes but of \"meeting with a disordered age, when a benighted ruler deals out punishments at will\"; one who tends the Way can then escape death. This book follows the silk and Wang Bi. The chapter so comes back to its opening: those who are not good are kept safe by the Way too.",
+   "textual_note": "之所以貴此、何也。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。「此」和「何」中間還有一個字，2014年的整理者看不清楚，覺得不像「者」，可能是「道」，但不能確定；今據甲本補「者」，存疑。",
+   "textual_note_en": "Readings: 之所以貴此, 何也. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from ink offset on a lining sheet. We print them. One more character stands between 此 and 何. The 2014 editors cannot make it out: it does not look to them like 者 and may be 道, but this is not certain. We supply 者 from copy A; uncertain."
+  }
+ ],
+ "paragraph_count": 3
+}

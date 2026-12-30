@@ -391,3 +391,11 @@ Everything above applies, with the same look and features. Only these things are
 - 52 不棘: the translation "no rescue" follows the received 救 for now, and the notes say so; 棘 as "urgent" is well supported but no source settles the whole line.
 - 54: copy B's gap is too short for 以鄉觀鄉, which we still fill from 甲本 by the fixed rule and say so; likewise the 也 in 51 生而弗有也.
 - Repeat marks: 55 不道 (the phrase); 56 言.
+
+**Chapters 57 to 62** (published 2026-12-30): 29 sentences, 21 disputed. Text settled from 維基文庫, 1980, 2014 and the photographs before annotating, as for 51 to 56.
+- Disputed: 57, 3 of 4 (之 = 治/持; 奇物, 法物; 欲不欲/無欲). 58, 5 of 5 (國/邦 and 夬夬; 極; 无正; who is astray; 廉). 59, 4 of 5 (嗇; 服; 有國之母; 氐/蒂). 60, 2 of 4 (不傷人/弗傷; who the two are and where 德 goes). 61, 3 of 6 (交, and how 天下之牝 and 天下之交 divide; 於; the second 取). 62, 4 of 5 (注/奧, 所保; 市尊/尊行; 共之璧, to whom it is offered; 不胃/不日).
+- 校字: 57 s3, s4; 58 all five (閔, written 門 with 糸 inside; the skipped words in 福禍; 復為奇; 人, 𢘻; 劌); 59 s2 to s5 (探, 氐); 60 s3, s4; 61 s1, s4 to s6 (并); 62 s1 (𤨷, 保), s4, s5 (the character between 此 and 何 is there but unreadable: 者 is our fill).
+- 58: no words were torn away between the two 福 lines; the scribe skipped them, and 妖 too. Both are still filled in 〔 〕, with a note that says so.
+- Zhuyin exceptions: 之 (= 治) ㄓˋ, 畸 ㄑㄧˊ, 才 (= 哉) ㄗㄞ, 又 (= 有) ㄧㄡˇ, 夬 ㄑㄩㄝ, 𢘻 ㄇㄧˊ, 兼 (58) ㄌㄧㄢˊ, 紲 ㄙˋ, 眺 ㄧㄠˋ, 探 ㄕㄣ, 朕 ㄕㄥˋ, 注 ㄓㄨˇ, 𤨷 ㄅㄠˇ, 賀 ㄐㄧㄚ, 鄉 ㄑㄧㄥ, 𦔻 ㄕㄥˋ. No card: 𢘻 (the 教育部 lists it only as a variant of 悉, another word). 𤨷 borrows the card of 寶.
+- Repeat marks: 58 閔, 屯, 察; 59 蚤服, 重積, 不克, 莫知亓極, 有國 (phrases); 61 小國; 62 人.
+- 畸 (57) and 奇 (58) are one word, "strange", and the notes point to each other.

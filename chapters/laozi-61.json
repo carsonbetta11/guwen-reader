@@ -1,0 +1,916 @@
+{
+ "id": "laozi61",
+ "order": 61,
+ "section": "德經",
+ "title": "大國者下流也",
+ "title_full": "大國者下流也（今本第六十一章）",
+ "title_en": "Where the Water Runs Down To",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。維基文庫和1980年整理本留作缺文、而2014年整理本從反印墨跡或殘片讀出的字，從2014年整理本，並在校字中說明。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（朕、亓、并等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章補了「流」、「小」、「或」、「過」四個字，都據甲本；甲本寫「邦」的地方，依乙本寫「國」。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-30"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi61-001",
+   "paragraph": 1,
+   "text": "大國者，下〔流〕也，天下之牝也。",
+   "chars": [
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "國",
+     "zhuyin": "ㄍㄨㄛˊ",
+     "pinyin": "guó"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "流",
+     "zhuyin": "ㄌㄧㄡˊ",
+     "pinyin": "liú",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "牝",
+     "zhuyin": "ㄆㄧㄣˋ",
+     "pinyin": "pìn"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "大國，是水往下流、匯集起來的低處，是天下的雌性。",
+   "english": "A great state is where the water runs down to; it is the female of all under heaven.",
+   "notes": [
+    {
+     "term": "流",
+     "zhuyin": "ㄌㄧㄡˊ",
+     "pinyin": "liú",
+     "gloss": "補字：據甲本。水流。「下流」是水往下流去的低處；王弼、河上公本也有這個字。",
+     "gloss_en": "Supplied from: silk copy A. A stream, to flow. Usage: with 下 it means the low place that water runs down to. The Wang Bi and Heshang Gong texts have it too."
+    },
+    {
+     "term": "大國",
+     "zhuyin": "ㄉㄚˋ ㄍㄨㄛˊ",
+     "pinyin": "dà guó",
+     "gloss": "大的諸侯國。甲本作「大邦」。一般認為乙本改「邦」為「國」，是避漢高祖劉邦的名字。",
+     "gloss_en": "A large state ruled by a lord. Usage: copy A has 大邦. The usual explanation is that 邦, the name of the Han founder Liu Bang (劉邦), was avoided."
+    },
+    {
+     "term": "……者，……也",
+     "zhuyin": "ㄓㄜˇ ㄧㄝˇ",
+     "pinyin": "zhě yě",
+     "gloss": "下定義、作判斷的句式：「……，就是……」。這裡一個「者」後面接兩個「也」，說了大國兩件事。",
+     "gloss_en": "X is Y: the pattern for a definition. Usage: here one 者 is followed by two 也, so two things are said of the great state."
+    },
+    {
+     "term": "下流",
+     "zhuyin": "ㄒㄧㄚˋ ㄌㄧㄡˊ",
+     "pinyin": "xià liú",
+     "gloss": "河的下游、低處，不是罵人的「下流」。王弼：「江海居大而處下，則百川流之，大國居大而處下，則天下流之」。大海因為低，百川才流進去。",
+     "gloss_en": "The lower course of a river, the low ground where waters gather; not the modern insult \"low, indecent\". Usage: Wang Bi compares the great state to rivers and seas, into which all streams run because they lie low."
+    },
+    {
+     "term": "牝",
+     "zhuyin": "ㄆㄧㄣˋ",
+     "pinyin": "pìn",
+     "gloss": "雌性的動物，跟「牡」相對；比喻安靜、柔順、在下的一方。王弼：「靜而不求，物自歸之也。」",
+     "gloss_en": "Female, of animals; the opposite of 牡. Usage: a figure for the side that is still, yielding and below."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "句子的次序跟通行本不同：王弼、河上公、傅奕本在「下流」後面先說「天下之交」，再說「天下之牝」；帛書兩本先說「牝」，後說「交」。這會改變斷句，見下一句的爭議說明。",
+   "commentary_en": "The order differs from the received one. After \"low ground\", the Wang Bi, Heshang Gong and Fu Yi texts have 天下之交 first and 天下之牝 second; both silk copies have 牝 \"female\" first and 交 after it. This changes how the lines divide; see the dispute note on the next sentence.",
+   "textual_note": "者、下、也（「下流」後）、天下之。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。",
+   "textual_note_en": "Readings: 者, 下, 也 (after 下流), 天下之. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from ink offset on a lining sheet. We print them."
+  },
+  {
+   "id": "laozi61-002",
+   "paragraph": 1,
+   "text": "天下之交也，牝恆以靜朕牡。為亓靜也，故宜為下也。",
+   "chars": [
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "交",
+     "zhuyin": "ㄐㄧㄠ",
+     "pinyin": "jiāo"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "牝",
+     "zhuyin": "ㄆㄧㄣˋ",
+     "pinyin": "pìn"
+    },
+    {
+     "c": "恆",
+     "zhuyin": "ㄏㄥˊ",
+     "pinyin": "héng"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "靜",
+     "zhuyin": "ㄐㄧㄥˋ",
+     "pinyin": "jìng"
+    },
+    {
+     "c": "朕",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng"
+    },
+    {
+     "c": "牡",
+     "zhuyin": "ㄇㄨˇ",
+     "pinyin": "mǔ"
+    },
+    {
+     "c": "。",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "靜",
+     "zhuyin": "ㄐㄧㄥˋ",
+     "pinyin": "jìng"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "宜",
+     "zhuyin": "ㄧˊ",
+     "pinyin": "yí"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "天下雌雄相交的時候，雌的總是憑著安靜勝過雄的。因為她安靜，所以適合處在下面。",
+   "english": "Wherever under heaven the two come together, the female, by keeping still, always gets the better of the male. It is because she keeps still that the place below is right for her.",
+   "notes": [
+    {
+     "term": "天下之交也",
+     "zhuyin": "ㄊㄧㄢ ㄒㄧㄚˋ ㄓ ㄐㄧㄠ ㄧㄝˇ",
+     "pinyin": "tiān xià zhī jiāo yě",
+     "gloss": "天下雌雄交合的時候。「之」放在主語和動詞中間，「也」表示停頓，合起來提出一個話題，跟「𦔻人之在天下也」（第四十九章）同一種句式。「交」在這裡是雌雄交配；通行本的注家講成交會，見爭議說明。",
+     "gloss_en": "In the mating of all under heaven. Usage: 之 between subject and verb, with 也 marking a pause, sets up a topic, \"when all under heaven mates\". The commentators on the received text take 交 as a place where people meet; see the dispute note."
+    },
+    {
+     "term": "恆",
+     "zhuyin": "ㄏㄥˊ",
+     "pinyin": "héng",
+     "gloss": "總是、永遠。甲本也作「恆」；王弼、河上公、傅奕本作「常」，意思一樣。一般認為漢代人避文帝劉恆的名字才改成「常」。",
+     "gloss_en": "Always. Usage: copy A also has 恆; the Wang Bi, Heshang Gong and Fu Yi texts have 常, with the same meaning. The usual explanation is that 恆, the personal name of Emperor Wen of Han, was avoided."
+    },
+    {
+     "term": "朕",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng",
+     "gloss": "通假：朕 → 勝。勝過。讀ㄕㄥˋ，不讀ㄓㄣˋ。「朕」平常是「我」，跟這裡無關；《說文》「勝」是「从力朕聲」，聲旁就是「朕」。證據：甲本和王弼、河上公本都作「勝」。第四十五章也這樣寫。",
+     "gloss_en": "Loan character: 朕 → 勝. To get the better of; read ㄕㄥˋ, not ㄓㄣˋ. Usage: 朕 \"I\" is the phonetic part of 勝. Copy A and the Wang Bi and Heshang Gong texts have 勝. Chapter 45 has the same spelling."
+    },
+    {
+     "term": "牡",
+     "zhuyin": "ㄇㄨˇ",
+     "pinyin": "mǔ",
+     "gloss": "雄性的動物。王弼：「雄躁動貪欲，雌常以靜，故能勝雄也。」",
+     "gloss_en": "Male, of animals. Usage: for Wang Bi the male is restless and greedy, and so the still female gets the better of him."
+    },
+    {
+     "term": "為",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "gloss": "因為，讀ㄨㄟˋ。「為亓靜也」跟後面的「故」呼應：因為……，所以……。最後「為下」的「為」讀ㄨㄟˊ，是「做、處在」。",
+     "gloss_en": "Because; read ㄨㄟˋ. Usage: it pairs with 故 \"therefore\". The 為 in 為下 is read ㄨㄟˊ, \"to be\"."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。她，指牝。",
+     "gloss_en": "Variant form: 亓 → 其. She, the female."
+    },
+    {
+     "term": "宜",
+     "zhuyin": "ㄧˊ",
+     "pinyin": "yí",
+     "gloss": "適合、應當。王弼、河上公本作「以靜為下」，沒有「宜」，也沒有「為……故……」，因果關係不如帛書清楚。",
+     "gloss_en": "To be fitting. Usage: the Wang Bi and Heshang Gong texts have only 以靜為下 \"by stillness is below\"; the silk states the reasoning in full: because …, therefore it is fitting."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "關鍵是「交」字。一、通行本作「天下之交，天下之牝」，「交」和「牝」都是在說大國。王弼：「天下所歸會也」；河上公：「大國，天下士民之所交會」，大國是天下人來往聚集的地方。嚴遵本作「天下之所交」，他說是諸侯都想結交的國家。二、帛書兩本都先說「天下之牝」，再說「天下之交也」；乙本在「牝」後面用「也」收住，甲本沒有這個「也」，「交」寫作「郊」。照這個次序，1980年和2014年的整理者都把「天下之交也」歸到下一句，「交」是雌雄交合：天下雌雄相交，雌的總以安靜取勝，正好引出下面的「牝」和「牡」。帛書沒有標點，單看字句，也可以把「天下之交也」接在前面，當作大國的第三個說明。本書依整理者斷句：這樣「交」和「牝、牡」連成一個意思，通行本的次序看不出這層關係。",
+   "disputed_note_en": "Everything turns on 交. (1) The received texts have \"the 交 of all under heaven, the female of all under heaven\", and both describe the great state. Wang Bi: \"where all under heaven come home and meet\"; Heshang Gong: \"The great state is where the gentlemen and people of all under heaven come together.\" Yan Zun's text has 天下之所交, and he explains it as the state that all the lords wish to have as their friend. (2) Both silk copies first have \"the female of all under heaven\" and only then 天下之交也. Copy B closes the first with 也; copy A does not, and writes 郊 for 交. With this order, the editors of 1980 and 2014 both join 天下之交也 to what follows and take 交 as the mating of female and male: whenever the two mate, the female wins by stillness. This leads straight into the words \"female\" and \"male\". The silk has no punctuation, and by the words alone 天下之交也 could also go with what comes before, as a third thing said of the great state. This book divides as the editors do: 交, \"female\" and \"male\" then make one thought, which the received order hides."
+  },
+  {
+   "id": "laozi61-003",
+   "paragraph": 2,
+   "text": "故大國以下〔小〕國，則取小國；小國以下大國，則取於大國。",
+   "chars": [
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "國",
+     "zhuyin": "ㄍㄨㄛˊ",
+     "pinyin": "guó"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "小",
+     "zhuyin": "ㄒㄧㄠˇ",
+     "pinyin": "xiǎo",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "國",
+     "zhuyin": "ㄍㄨㄛˊ",
+     "pinyin": "guó"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "則",
+     "zhuyin": "ㄗㄜˊ",
+     "pinyin": "zé"
+    },
+    {
+     "c": "取",
+     "zhuyin": "ㄑㄩˇ",
+     "pinyin": "qǔ"
+    },
+    {
+     "c": "小",
+     "zhuyin": "ㄒㄧㄠˇ",
+     "pinyin": "xiǎo"
+    },
+    {
+     "c": "國",
+     "zhuyin": "ㄍㄨㄛˊ",
+     "pinyin": "guó"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "小",
+     "zhuyin": "ㄒㄧㄠˇ",
+     "pinyin": "xiǎo"
+    },
+    {
+     "c": "國",
+     "zhuyin": "ㄍㄨㄛˊ",
+     "pinyin": "guó"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "國",
+     "zhuyin": "ㄍㄨㄛˊ",
+     "pinyin": "guó"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "則",
+     "zhuyin": "ㄗㄜˊ",
+     "pinyin": "zé"
+    },
+    {
+     "c": "取",
+     "zhuyin": "ㄑㄩˇ",
+     "pinyin": "qǔ"
+    },
+    {
+     "c": "於",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "國",
+     "zhuyin": "ㄍㄨㄛˊ",
+     "pinyin": "guó"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "所以大國對小國謙下，就能得到小國；小國對大國謙下，就能被大國接納。",
+   "english": "And so, when a great state puts itself beneath a small one, it wins the small one; when a small state puts itself beneath a great one, it is won by the great one.",
+   "notes": [
+    {
+     "term": "小",
+     "zhuyin": "ㄒㄧㄠˇ",
+     "pinyin": "xiǎo",
+     "gloss": "補字：據甲本。跟「大」相對。甲本作「大邦□下小□」，「小」字還在。",
+     "gloss_en": "Supplied from: silk copy A. Small. Usage: 小 is preserved in copy A, though the characters around it are damaged."
+    },
+    {
+     "term": "小國，小國",
+     "zhuyin": "ㄒㄧㄠˇ ㄍㄨㄛˊ ㄒㄧㄠˇ ㄍㄨㄛˊ",
+     "pinyin": "xiǎo guó xiǎo guó",
+     "gloss": "帛書只寫一次「小國」，兩個字後面各加重複號「﹦」（小﹦國﹦），表示整個詞再讀一次：「則取小國；小國以下大國」。後一個「小國」開始新的一句。甲本也用重複號，寫作「小﹦邦﹦」。",
+     "gloss_en": "The silk writes 小國 once, with the repeat mark ﹦ after each of the two characters, so that the whole phrase is read again: 小國；小國. Usage: the second one opens a new clause. Copy A uses repeat marks here too."
+    },
+    {
+     "term": "以下",
+     "zhuyin": "ㄧˇ ㄒㄧㄚˋ",
+     "pinyin": "yǐ xià",
+     "gloss": "用（自己的身分）去居於……之下。「下」是動詞，處在別人下面、謙讓，不是方位「以下」。王弼：「大國以下，猶云以大國下小國。」",
+     "gloss_en": "To put oneself beneath, with (one's greatness or smallness). Usage: 下 is a verb, \"to go below, defer to\"; not the modern 以下 \"below\". Wang Bi spells it out: \"with a great state to go beneath a small state\"."
+    },
+    {
+     "term": "則",
+     "zhuyin": "ㄗㄜˊ",
+     "pinyin": "zé",
+     "gloss": "就。前面是做法，後面是結果；兩句句式相同。",
+     "gloss_en": "Then. Usage: it joins what is done to what comes of it, twice in the same pattern."
+    },
+    {
+     "term": "取",
+     "zhuyin": "ㄑㄩˇ",
+     "pinyin": "qǔ",
+     "gloss": "得到、贏得，不一定是武力奪取。王弼解釋「則取小國」：「小國則附之」，小國自己來歸附。",
+     "gloss_en": "To get, win over; not necessarily by force. Usage: Wang Bi explains that the small state attaches itself."
+    },
+    {
+     "term": "取於",
+     "zhuyin": "ㄑㄩˇ ㄩˊ",
+     "pinyin": "qǔ yú",
+     "gloss": "被……取得。動詞後面加「於」，常表示被動，「於」引出是誰做的。帛書只在第二句用「於」，甲本也一樣：大國是「取」，小國是「取於」。",
+     "gloss_en": "To be won by. Usage: 於 after a verb often marks the passive and names the one who acts. Both silk copies have 於 only in the second line: the great state wins, the small state is won."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "差別在一個「於」字。一、帛書兩本：大國「取小國」，小國「取於大國」。大國得到小國，小國被大國接納，主動和被動分得很清楚。二、王弼、河上公本兩句都沒有「於」，第二句作「則取大國」，字面上變成小國得到大國。河上公順著這個意思，說「此言國無大小，能持謙畜人，則無過失也」，大國小國做的是同一件事；王弼卻注「大國納之也」，大國接納它，意思仍跟帛書一樣。三、嚴遵本這兩句也沒有「於」，可是下文作「或下而取於人」，他的說明也分成「上而取人者」和「下而取於人者」，也是一個主動、一個被動。四、傅奕本兩句都有「於」，作「取於小國」、「取於大國」，主動和被動的對比就不見了。本書依帛書。",
+   "disputed_note_en": "The difference lies in one word, 於. (1) In both silk copies the great state 取 \"wins\" the small one, and the small state 取於 \"is won by\" the great one: active and passive are kept apart. (2) The Wang Bi and Heshang Gong texts have no 於 in either line, and the second reads 則取大國, on the face of it \"then it wins the great state\". Heshang Gong goes along with this: \"It says that a state, whether great or small, will be without fault if it can hold to modesty and care for people\"; both do the same thing. But Wang Bi's note is \"the great state takes it in\", which agrees with the silk. (3) Yan Zun's text too lacks 於 here, but his next line has 或下而取於人, \"or goes below and is won by others\", and his explanation sets \"those who are above and win others\" against \"those who are below and are won by others\": again one active, one passive. (4) Fu Yi's text has 於 in both lines, and the contrast disappears. This book follows the silk."
+  },
+  {
+   "id": "laozi61-004",
+   "paragraph": 2,
+   "text": "故或下以取，〔或〕下而取。",
+   "chars": [
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "或",
+     "zhuyin": "ㄏㄨㄛˋ",
+     "pinyin": "huò"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "取",
+     "zhuyin": "ㄑㄩˇ",
+     "pinyin": "qǔ"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "或",
+     "zhuyin": "ㄏㄨㄛˋ",
+     "pinyin": "huò",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "取",
+     "zhuyin": "ㄑㄩˇ",
+     "pinyin": "qǔ"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "所以有的處在下面來取得別人，有的處在下面而被別人取得。",
+   "english": "So some go below in order to win, and some go below and are won.",
+   "notes": [
+    {
+     "term": "或",
+     "zhuyin": "ㄏㄨㄛˋ",
+     "pinyin": "huò",
+     "gloss": "補字：據甲本。有的。跟前一個「或」相對：前一個指大國，這一個指小國。",
+     "gloss_en": "Supplied from: silk copy A. Some, the other. Usage: it answers the first 或: that one is the great state, this one the small."
+    },
+    {
+     "term": "或……或……",
+     "zhuyin": "ㄏㄨㄛˋ ㄏㄨㄛˋ",
+     "pinyin": "huò huò",
+     "gloss": "有的……，有的……。「或」是代詞，不是「或者」。",
+     "gloss_en": "Some …, others … Usage: 或 is a pronoun here, not \"or\"."
+    },
+    {
+     "term": "下以取",
+     "zhuyin": "ㄒㄧㄚˋ ㄧˇ ㄑㄩˇ",
+     "pinyin": "xià yǐ qǔ",
+     "gloss": "處在下面，用這個來取得。「以」後面省去「之」，指「下」這個辦法。說的是大國。",
+     "gloss_en": "To go below and by that means to win. Usage: after 以 the word 之 \"it\" is left out. This is the great state."
+    },
+    {
+     "term": "下而取",
+     "zhuyin": "ㄒㄧㄚˋ ㄦˊ ㄑㄩˇ",
+     "pinyin": "xià ér qǔ",
+     "gloss": "處在下面而被取得。這裡的「取」沒有被動的標記，要從上一句「取於大國」看出來，見爭議說明；跟前半句只差「以」和「而」一個字。說的是小國。",
+     "gloss_en": "To go below and be won. Usage: nothing marks the passive here; it is clear from 取於大國 in the sentence above. Only 以 and 而 tell the two halves apart. This is the small state."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "後半句的「取」，是取得別人，還是被別人取得？一、嚴遵本把省去的話寫了出來，作「或下而取之，或下而取於人」：一個取別人，一個被人取。二、河上公把兩句看成同一件事：「下者謂大國以下小國，小國以下大國，更以義相取。」大國小國都居下，憑著道義互相取得對方，沒有主動和被動的分別；這跟他那個本子的上一句作「則取大國」相合。三、王弼只說共同點：「言唯修卑下，然後乃各得其所。」只有做到謙卑居下，才能各自得到該有的位置。本書照被動講，因為帛書上一句明明寫了「取於大國」。",
+   "disputed_note_en": "Does the second 取 mean to win others, or to be won by them? (1) Yan Zun's text writes out what is left unsaid: \"Some go below and win them, some go below and are won by others.\" One wins, one is won. (2) Heshang Gong takes the two halves as the same thing: \"Going below means that the great state goes beneath the small and the small state goes beneath the great; each in turn wins the other by doing right.\" There is then no active and passive side, which fits the line before in his text, 則取大國 \"then it wins the great state\". (3) Wang Bi says only what the two have in common: \"It says that only by cultivating lowliness does each then find its proper place.\" This book reads the second half as passive, because the line before, on the silk, plainly has 取於大國 \"is won by the great one\".",
+   "textual_note": "以取。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。",
+   "textual_note_en": "Reading: 以取. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. We print it."
+  },
+  {
+   "id": "laozi61-005",
+   "paragraph": 3,
+   "text": "故大國者不過欲并畜人，小國不〔過〕欲入事人。",
+   "chars": [
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "國",
+     "zhuyin": "ㄍㄨㄛˊ",
+     "pinyin": "guó"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě",
+     "br": "half"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "過",
+     "zhuyin": "ㄍㄨㄛˋ",
+     "pinyin": "guò"
+    },
+    {
+     "c": "欲",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù"
+    },
+    {
+     "c": "并",
+     "zhuyin": "ㄅㄧㄥˋ",
+     "pinyin": "bìng"
+    },
+    {
+     "c": "畜",
+     "zhuyin": "ㄒㄩˋ",
+     "pinyin": "xù"
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "小",
+     "zhuyin": "ㄒㄧㄠˇ",
+     "pinyin": "xiǎo"
+    },
+    {
+     "c": "國",
+     "zhuyin": "ㄍㄨㄛˊ",
+     "pinyin": "guó",
+     "br": "half"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "過",
+     "zhuyin": "ㄍㄨㄛˋ",
+     "pinyin": "guò",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "欲",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù"
+    },
+    {
+     "c": "入",
+     "zhuyin": "ㄖㄨˋ",
+     "pinyin": "rù"
+    },
+    {
+     "c": "事",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "所以大國不過是想把別人都收攏來養護，小國不過是想進去侍奉別人。",
+   "english": "What a great state wants, then, is no more than to gather others in and look after them; what a small state wants is no more than to go in and serve.",
+   "notes": [
+    {
+     "term": "過",
+     "zhuyin": "ㄍㄨㄛˋ",
+     "pinyin": "guò",
+     "gloss": "補字：據甲本。超過。「不過」就是不超過、只是。乙本前一個「不過」的「過」還在，補的是後一個。",
+     "gloss_en": "Supplied from: silk copy A. To go beyond; 不過 is \"no more than, only\". Usage: the 過 in the line on the great state survives in copy B; only the second one is supplied."
+    },
+    {
+     "term": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě",
+     "gloss": "放在主語後面，表示停頓。甲本大國、小國後面都有「者」；王弼、河上公、嚴遵、傅奕本都沒有，也沒有開頭的「故」。",
+     "gloss_en": "Marks a pause after the subject. Usage: copy A has it after both the great and the small state; the received texts have neither this 者 nor the opening 故."
+    },
+    {
+     "term": "并",
+     "zhuyin": "ㄅㄧㄥˋ",
+     "pinyin": "bìng",
+     "gloss": "合在一起、全部收進來，讀ㄅㄧㄥˋ。甲本和王弼、河上公、嚴遵、傅奕本都作「兼」，意思相近；《說文》：「兼，并也。」",
+     "gloss_en": "To bring together, take in all at once; read ㄅㄧㄥˋ. Usage: copy A and the received texts have 兼, which the Shuowen explains by this very word 并."
+    },
+    {
+     "term": "畜",
+     "zhuyin": "ㄒㄩˋ",
+     "pinyin": "xù",
+     "gloss": "養育、養護，讀ㄒㄩˋ，不讀ㄔㄨˋ（牲畜）。河上公說「牧畜之」，像放牧一樣養著，語氣比較不客氣。",
+     "gloss_en": "To feed, rear, look after; read ㄒㄩˋ, not ㄔㄨˋ \"livestock\". Usage: Heshang Gong says \"to herd and rear them\", which sounds less gentle."
+    },
+    {
+     "term": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén",
+     "gloss": "別人、別國的人。兩個「人」都是跟自己相對的別人。",
+     "gloss_en": "Others, the people of other states; both times."
+    },
+    {
+     "term": "事",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì",
+     "gloss": "侍奉，是動詞，不是「事情」。「入事」是進到大國裡面去侍奉。河上公：「使為臣僕。」",
+     "gloss_en": "To serve; a verb, not \"affair\". Usage: 入事 is to enter the great state's circle and serve it."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "嚴遵設想雙方各要什麼。大國想要的是「不戰而壞人之邑，不攻而降人之城」，不打仗就得到別人的城邑。小國想要的是有靠山：遇到災害，「則大國憂之」；鄰國來犯，「則大國救之」。雙方的願望可以同時實現，下一句就接著這樣說。",
+   "commentary_en": "Yan Zun imagines what each side is after. The great state would like to \"break others' towns without war and bring down their cities without attack\". The small state wants someone to lean on: when disaster strikes, \"the great state worries for it\"; when a neighbor threatens, \"the great state rescues it\". The two wishes can come true together, and that is how the next sentence goes on.",
+   "textual_note": "過（第一個）、并。「過」：維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，今照印。「并」：維基文庫作「並」；1980年和2014年兩種整理本都作「并」，今從之。",
+   "textual_note_en": "Readings: 過 (the first one), 并. 過: Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it from ink offset on a lining sheet, and we print it. 并: Wikisource has 並; the 1980 and 2014 editions both have 并, and we follow them."
+  },
+  {
+   "id": "laozi61-006",
+   "paragraph": 3,
+   "text": "夫皆得亓欲，則大者宜為下。",
+   "chars": [
+    {
+     "c": "夫",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "皆",
+     "zhuyin": "ㄐㄧㄝ",
+     "pinyin": "jiē"
+    },
+    {
+     "c": "得",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "欲",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "則",
+     "zhuyin": "ㄗㄜˊ",
+     "pinyin": "zé"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "宜",
+     "zhuyin": "ㄧˊ",
+     "pinyin": "yí"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "要是雙方都得到自己想要的，那麼大的一方應當處在下面。",
+   "english": "Now if both are to have their wish, it falls to the greater to be the one below.",
+   "notes": [
+    {
+     "term": "夫",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú",
+     "gloss": "放在句首，引起下文，沒有實在的意思，讀ㄈㄨˊ。",
+     "gloss_en": "Opening particle, \"now\". Usage: read ㄈㄨˊ."
+    },
+    {
+     "term": "皆",
+     "zhuyin": "ㄐㄧㄝ",
+     "pinyin": "jiē",
+     "gloss": "都，指大國和小國。甲本和嚴遵本也作「皆得」；王弼、河上公本作「兩者各得」，傅奕本也是，意思一樣。",
+     "gloss_en": "Both, all: the great state and the small. Usage: copy A and Yan Zun's text also have 皆; the other received texts have 兩者各 \"the two each\"."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。他們自己的。",
+     "gloss_en": "Variant form: 亓 → 其. Their own."
+    },
+    {
+     "term": "欲",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù",
+     "gloss": "想要的東西，這裡是名詞；上一句的「欲」是動詞「想要」。王弼、河上公、嚴遵、傅奕本作「所欲」。",
+     "gloss_en": "What one wants; a noun here, while in the sentence above 欲 is the verb \"to want\". Usage: the received texts have 所欲."
+    },
+    {
+     "term": "宜為下",
+     "zhuyin": "ㄧˊ ㄨㄟˊ ㄒㄧㄚˋ",
+     "pinyin": "yí wéi xià",
+     "gloss": "應當處在下面。跟前面說「牝」的「故宜為下也」同樣的話，回到開頭：大國就是「天下之牝」。",
+     "gloss_en": "Ought to be below. Usage: the same words as those said of the female above, which brings the chapter back to its opening, where the great state is the female of all under heaven."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "雙方都要謙下，為什麼單說大的？王弼：「小國修下自全而已，不能令天下歸之，大國修下則天下歸之。」小國居下，只能保全自己；大國居下，天下都來歸附。嚴遵說得更實際：「水動下流，人動趨利」，形勢本來就是往低處走的。",
+   "commentary_en": "Both should go below, so why name only the greater? Wang Bi: \"When a small state cultivates lowliness it merely keeps itself whole and cannot make all under heaven come to it; when a great state cultivates lowliness, all under heaven come to it.\" Yan Zun adds a plain observation: \"Water, when it moves, runs downward; people, when they move, go after advantage.\"",
+   "textual_note": "皆得。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。",
+   "textual_note_en": "Reading: 皆得. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. We print it."
+  }
+ ],
+ "paragraph_count": 3
+}

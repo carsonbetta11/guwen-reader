@@ -1,0 +1,684 @@
+{
+ "id": "laozi59",
+ "order": 59,
+ "section": "德經",
+ "title": "治人事天",
+ "title_full": "治人事天（今本第五十九章）",
+ "title_en": "Ordering People, Serving Heaven",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。維基文庫和1980年整理本留作缺文、而2014年整理本從反印墨跡或殘片讀出的字，從2014年整理本，並在校字中說明。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（蚤、胃、探、氐等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺或漏抄、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；甲本本章前半全部殘缺，本章「德，則无」和「无」都據王弼本，依乙本的習慣寫「无」。帛上的重複號「﹦」，本書把字句重寫出來。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《韓非子．解老》：維基文庫。《呂氏春秋》一句據教育部辭典所引。郭店竹簡乙組有本章，「備」字據金琪然〈《韓非子》的《解老》《喻老》引《老子》考〉（《文獻語言學》7，2019）。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-30"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi59-001",
+   "paragraph": 1,
+   "text": "治人事天，莫若嗇。",
+   "chars": [
+    {
+     "c": "治",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì"
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "事",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "莫",
+     "zhuyin": "ㄇㄛˋ",
+     "pinyin": "mò"
+    },
+    {
+     "c": "若",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "嗇",
+     "zhuyin": "ㄙㄜˋ",
+     "pinyin": "sè"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "治理人民、奉事上天，沒有比儉省愛惜更好的了。",
+   "english": "For ordering people and serving heaven, there is nothing to match thrift.",
+   "notes": [
+    {
+     "term": "治人",
+     "zhuyin": "ㄓˋ ㄖㄣˊ",
+     "pinyin": "zhì rén",
+     "gloss": "治理人民。韓非子另有講法，見爭議說明。",
+     "gloss_en": "To govern people. Usage: Han Feizi explains it differently; see the dispute note."
+    },
+    {
+     "term": "事",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì",
+     "gloss": "侍奉，動詞，不是「事情」。河上公說是「用也」，順著天道做事。",
+     "gloss_en": "To serve; a verb here, not \"affair\". Usage: Heshang Gong takes it as \"to use\" the way of heaven."
+    },
+    {
+     "term": "莫若",
+     "zhuyin": "ㄇㄛˋ ㄖㄨㄛˋ",
+     "pinyin": "mò ruò",
+     "gloss": "沒有什麼比得上。「莫」是「沒有什麼」，「若」是「比得上、像」。韓非子和嚴遵本作「莫如」，意思一樣。",
+     "gloss_en": "Nothing comes up to. Usage: 莫 is \"nothing, no one\", 若 \"to equal\". Han Feizi and Yan Zun have 莫如, the same."
+    },
+    {
+     "term": "嗇",
+     "zhuyin": "ㄙㄜˋ",
+     "pinyin": "sè",
+     "gloss": "愛惜、節省，不隨便耗用，在這裡是好的意思，不是「小氣」。《說文》把它跟收藏糧食連在一起，並說「故田夫謂之嗇夫」，所以也有跟農事相關的意思。見爭議說明。",
+     "gloss_en": "To be sparing, not to use things up; said in praise here, not \"stingy\". Usage: the Shuowen ties the word to storing grain and to the farmer. See the dispute note."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「嗇」是什麼？一、韓非子說是愛惜精神：「嗇之者，愛其精神，嗇其智識也」。他連「治人」、「事天」也照自己身上講：「治人」是動靜思慮有節制，「事天」是不把天生的聰明用盡，因為用盡了，「盲聾悖狂之禍至」。二、河上公分兩面：「治國者當愛民財，不為奢泰。治身者當愛精氣，不為放逸。」三、王弼說是農夫：「農人之治田務，去其殊類，歸於齊一也」，像種田一樣拔掉雜草，除掉荒廢的根源，讓莊稼自然生長。四、陸德明說「河上云：貪也」，跟今天河上公本的「愛惜也」不同。嚴遵說「治國之道，生民之本，嗇為祖宗」，君主減少自己的享用，也是節省一路。本書譯作愛惜、儉省，下文的「積德」就是省下來才積得多。",
+   "disputed_note_en": "What is 嗇? (1) For Han Feizi it is to spare one's spirit: \"To be sparing is to cherish one's vital spirit and to spare one's understanding.\" He takes even \"ordering people\" and \"serving heaven\" as things done in one's own person: the first is measure in movement and thought, the second not using up the keenness heaven has given, for if one uses it up, \"the calamities of blindness, deafness and madness arrive\". (2) Heshang Gong sees two sides: \"Whoever governs a state should be sparing of the people's goods and not extravagant. Whoever governs the body should be sparing of vital essence and breath and not dissolute.\" (3) For Wang Bi it is the farmer: \"When farmers work their fields, they remove what is of another kind and bring all to one.\" One pulls out the weeds and the causes of neglect, and the crop grows of itself. (4) Lu Deming reports \"the Heshang text says: greedy\", unlike the \"to cherish and spare\" of the Heshang Gong text we have today. Yan Zun says that \"for the way to govern a state, for the root of the people's life, sparing is the first ancestor\": the ruler cuts down on his own comforts, which is thrift again. This book translates \"thrift\"; the \"laying up of virtue\" below is what being sparing makes possible."
+  },
+  {
+   "id": "laozi59-002",
+   "paragraph": 1,
+   "text": "夫唯嗇，是以蚤服，蚤服是胃重積德。",
+   "chars": [
+    {
+     "c": "夫",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "唯",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "嗇",
+     "zhuyin": "ㄙㄜˋ",
+     "pinyin": "sè"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "蚤",
+     "zhuyin": "ㄗㄠˇ",
+     "pinyin": "zǎo"
+    },
+    {
+     "c": "服",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "蚤",
+     "zhuyin": "ㄗㄠˇ",
+     "pinyin": "zǎo"
+    },
+    {
+     "c": "服",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú",
+     "br": "half"
+    },
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi"
+    },
+    {
+     "c": "重",
+     "zhuyin": "ㄔㄨㄥˊ",
+     "pinyin": "chóng"
+    },
+    {
+     "c": "積",
+     "zhuyin": "ㄐㄧ",
+     "pinyin": "jī"
+    },
+    {
+     "c": "德",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "正因為儉省愛惜，所以能及早順服；及早順服，就叫做一層又一層地積德。",
+   "english": "It is just because of thrift that one gives way early; giving way early is what is meant by laying up virtue, layer upon layer.",
+   "notes": [
+    {
+     "term": "夫唯",
+     "zhuyin": "ㄈㄨˊ ㄨㄟˊ",
+     "pinyin": "fú wéi",
+     "gloss": "正因為。常跟後面的「是以」配合：正因為這樣，所以那樣。「夫」讀ㄈㄨˊ，不讀ㄈㄨ。",
+     "gloss_en": "Just because. Usage: pairs with 是以 \"therefore\". 夫 is read ㄈㄨˊ."
+    },
+    {
+     "term": "是以",
+     "zhuyin": "ㄕˋ ㄧˇ",
+     "pinyin": "shì yǐ",
+     "gloss": "因此。韓非子、嚴遵、傅奕本也作「是以」；王弼、河上公本作「是謂」，變成「嗇就叫做早服」。",
+     "gloss_en": "Therefore. Usage: Han Feizi, Yan Zun and Fu Yi also have 是以; Wang Bi and Heshang Gong have 是謂, which makes thrift and \"giving way early\" one and the same."
+    },
+    {
+     "term": "蚤服",
+     "zhuyin": "ㄗㄠˇ ㄈㄨˊ",
+     "pinyin": "zǎo fú",
+     "gloss": "通假：蚤 → 早。及早順服。「蚤」本來是跳蚤，跟「早」同音，所以借用；韓非子和嚴遵本也寫「蚤」，王弼、河上公、傅奕本作「早」。「服」是順從；順從什麼，見爭議說明。帛書只寫一次「蚤服」，兩個字後面都有重複號「﹦」，表示整個詞再讀一次：「蚤服，蚤服」。",
+     "gloss_en": "Loan character: 蚤 → 早. To give way early. Usage: 蚤 \"flea\" sounds the same as 早; Han Feizi and Yan Zun also write 蚤. 服 is \"to submit, comply\"; to what, see the dispute note. The silk writes 蚤服 once, each character with the repeat mark ﹦, so the whole phrase is read again."
+    },
+    {
+     "term": "是胃",
+     "zhuyin": "ㄕˋ ㄨㄟˋ",
+     "pinyin": "shì wèi",
+     "gloss": "通假：胃 → 謂。這就叫做。「是」是「這」。「謂」以「胃」為聲旁，同音借用。傅奕、王弼、河上公本作「謂之」，韓非子作「是謂」。",
+     "gloss_en": "Loan character: 胃 → 謂. This is called. Usage: 是 is \"this\"; 胃 \"stomach\" is the phonetic part of 謂. Han Feizi has 是謂, the Wang Bi, Heshang Gong and Fu Yi texts 謂之."
+    },
+    {
+     "term": "重積",
+     "zhuyin": "ㄔㄨㄥˊ ㄐㄧ",
+     "pinyin": "chóng jī",
+     "gloss": "一再積累。「重」讀ㄔㄨㄥˊ，重疊；陸德明音「直容反」。不是「重視」的ㄓㄨㄥˋ。",
+     "gloss_en": "To store up again and again. Usage: 重 is read ㄔㄨㄥˊ \"layer on layer\", as Lu Deming's sound gloss shows, not ㄓㄨㄥˋ \"heavy\"."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「服」是什麼？一、韓非子說是順從道理：「夫能嗇也，是從於道而服於理者也」；一般人碰到禍患還不知道退，聖人在禍患出現以前就順從了，所以說「早」。二、河上公說是得到：「早，先也。服，得也」，「能先得天道也」。三、王弼說是回到常態：「早服，常也」。陸德明所見的王弼本作「早復」，他注「音服」；「復」是返回，跟王弼說的「常」正好相合。四、據金琪然的論文，郭店竹簡這個字寫作「備」，讀作「服」；如果就照「備」字講，就是及早準備。這幾種講法，早一步是相同的，不同的是做什麼：順從、得到、返回、準備。本書依韓非子，這是最早的解釋。",
+   "disputed_note_en": "What is 服? (1) For Han Feizi it is to submit to the pattern of things: \"To be able to be sparing is to follow the Way and submit to its pattern.\" Ordinary people do not draw back even in the midst of trouble; the sage complies before any trouble has shown itself, and that is why it says \"early\". (2) For Heshang Gong it is to obtain: \"'Early' is first; 服 is to get\", \"one can be the first to obtain the way of heaven\". (3) For Wang Bi it is a return to the constant: \"早服 is the constant.\" The Wang Bi text that Lu Deming saw had 早復, and he notes that 復 is to be read like 服; 復 is \"to return\", which fits Wang Bi's \"constant\" well. (4) According to Jin Qiran's paper, the Guodian bamboo text writes 備 here, to be read as 服; taken as written, 備 would mean to prepare early. All agree on being early; they differ on what is done: to submit, obtain, return or prepare. This book follows Han Feizi, whose explanation is the oldest.",
+   "textual_note": "德。維基文庫和1980年整理本都當作缺字；2014年整理本據殘片讀出，是乙本自己的文字。今照印。",
+   "textual_note_en": "Reading: 德. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from a loose fragment. We print it."
+  },
+  {
+   "id": "laozi59-003",
+   "paragraph": 1,
+   "text": "重積〔德，則无〕不克，〔无〕不克則莫知亓極，莫知亓極，可以有國。",
+   "chars": [
+    {
+     "c": "重",
+     "zhuyin": "ㄔㄨㄥˊ",
+     "pinyin": "chóng"
+    },
+    {
+     "c": "積",
+     "zhuyin": "ㄐㄧ",
+     "pinyin": "jī"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "德",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé",
+     "fill": true
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "則",
+     "zhuyin": "ㄗㄜˊ",
+     "pinyin": "zé",
+     "fill": true
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "克",
+     "zhuyin": "ㄎㄜˋ",
+     "pinyin": "kè"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "克",
+     "zhuyin": "ㄎㄜˋ",
+     "pinyin": "kè",
+     "br": "half"
+    },
+    {
+     "c": "則",
+     "zhuyin": "ㄗㄜˊ",
+     "pinyin": "zé"
+    },
+    {
+     "c": "莫",
+     "zhuyin": "ㄇㄛˋ",
+     "pinyin": "mò"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "極",
+     "zhuyin": "ㄐㄧˊ",
+     "pinyin": "jí"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "莫",
+     "zhuyin": "ㄇㄛˋ",
+     "pinyin": "mò"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "極",
+     "zhuyin": "ㄐㄧˊ",
+     "pinyin": "jí"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "國",
+     "zhuyin": "ㄍㄨㄛˊ",
+     "pinyin": "guó"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "一層又一層地積德，就沒有什麼不能克服；沒有什麼不能克服，就沒有人知道他的盡頭；沒有人知道他的盡頭，就可以保有國家。",
+   "english": "Lay up virtue layer upon layer, and there is nothing one does not overcome; when there is nothing one does not overcome, no one knows how far one reaches; when no one knows how far one reaches, one may have charge of a state.",
+   "notes": [
+    {
+     "term": "德，則无",
+     "zhuyin": "ㄉㄜˊ ㄗㄜˊ ㄨˊ",
+     "pinyin": "dé zé wú",
+     "gloss": "補字：據王弼本。甲本這一段全部殘缺。王弼本寫「無」，本書依乙本的習慣寫「无」。",
+     "gloss_en": "Supplied from: the Wang Bi text. \"Virtue, then nothing\". Usage: copy A is lost in this whole passage. Wang Bi writes 無; we write 无, as copy B does."
+    },
+    {
+     "term": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "gloss": "補字：據王弼本。沒有什麼。乙本「不克」後面有重複號，「无」的重複號應該也在破損的地方。",
+     "gloss_en": "Supplied from: the Wang Bi text. \"Nothing\". Usage: 不克 has its repeat marks in copy B; the mark for 无 was presumably on the part that is lost."
+    },
+    {
+     "term": "重積",
+     "zhuyin": "ㄔㄨㄥˊ ㄐㄧ",
+     "pinyin": "chóng jī",
+     "gloss": "一再積累，承接上一句。帛書用重複號「﹦」：上一句末尾和這一句開頭只寫一次。「不克」、「莫知亓極」也是這樣，每個字後面有「﹦」，整句再讀一次。這種一句的結尾變成下一句開頭的寫法，現在叫「頂真」。",
+     "gloss_en": "To store up again and again, taking up the sentence above. Usage: the silk writes the phrase once with repeat marks ﹦; so too 不克 and 莫知亓極. The end of each line becomes the start of the next, like links in a chain."
+    },
+    {
+     "term": "无不克",
+     "zhuyin": "ㄨˊ ㄅㄨˋ ㄎㄜˋ",
+     "pinyin": "wú bù kè",
+     "gloss": "異體字：无 → 無。「无不」是雙重否定：沒有不能，就是都能。「克」是戰勝，河上公本寫「剋」，說「剋，勝也」。",
+     "gloss_en": "Variant form: 无 → 無. Nothing that one does not overcome. Usage: 无不 is a double negative, \"everything\". 克 is \"to overcome, win\"; Heshang Gong's text writes 剋."
+    },
+    {
+     "term": "莫",
+     "zhuyin": "ㄇㄛˋ",
+     "pinyin": "mò",
+     "gloss": "沒有人。",
+     "gloss_en": "No one."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。他的，指積德的人；兩個都是。",
+     "gloss_en": "Variant form: 亓 → 其. His or her, of the one who stores up virtue; both."
+    },
+    {
+     "term": "極",
+     "zhuyin": "ㄐㄧˊ",
+     "pinyin": "jí",
+     "gloss": "盡頭、限度。韓非子說「衆人莫見其端末」，看不到開頭和結尾；河上公說是「己德之窮極」，德的盡頭；王弼說「道無窮也」，指的是道。",
+     "gloss_en": "Limit, furthest end. Usage: Heshang Gong takes it as the end of one's virtue, Wang Bi as that of the Way, which has none."
+    },
+    {
+     "term": "有國",
+     "zhuyin": "ㄧㄡˇ ㄍㄨㄛˊ",
+     "pinyin": "yǒu guó",
+     "gloss": "保有國家，不失去它。韓非子說，得到了國家又丟掉，「不可謂能有其國」。",
+     "gloss_en": "To hold a state and not lose it. Usage: Han Feizi says that whoever has a state and then loses it cannot be said to have it."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "韓非子把每一環都補上原因：積德精神就安靜，安靜就平和，平和就計劃得當，「計得而後能御萬物，能御萬物則戰易勝敵」；做法深遠，別人看不出頭尾，所以「莫知其極」。王弼從反面說：「以有窮而莅國，非能有國也。」用有限的東西去治國，是保不住國的。",
+   "commentary_en": "Han Feizi fills in a reason at each link. Virtue laid up makes the spirit still, stillness makes harmony, harmony makes plans turn out right; \"when plans turn out right one can manage the ten thousand things, and when one can manage them one easily defeats the enemy in war\". The method reaches so far that others see neither its beginning nor its end, and so \"no one knows its limit\". Wang Bi puts it the other way round: \"To oversee a state with what can be exhausted is not to be able to have a state.\"",
+   "textual_note": "不克（兩次）、「莫知亓極」的「極」、可以（「有國」前）。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。",
+   "textual_note_en": "Readings: 不克 (twice), 極 in 莫知亓極, 可以 (before 有國). Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from ink offset on a lining sheet. We print them."
+  },
+  {
+   "id": "laozi59-004",
+   "paragraph": 2,
+   "text": "有國之母，可以長久。",
+   "chars": [
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "國",
+     "zhuyin": "ㄍㄨㄛˊ",
+     "pinyin": "guó"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "母",
+     "zhuyin": "ㄇㄨˇ",
+     "pinyin": "mǔ"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "長",
+     "zhuyin": "ㄔㄤˊ",
+     "pinyin": "cháng"
+    },
+    {
+     "c": "久",
+     "zhuyin": "ㄐㄧㄡˇ",
+     "pinyin": "jiǔ"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "有了國家的母親，就可以長久。",
+   "english": "With the mother of the state in one's keeping, one can last long.",
+   "notes": [
+    {
+     "term": "有國",
+     "zhuyin": "ㄧㄡˇ ㄍㄨㄛˊ",
+     "pinyin": "yǒu guó",
+     "gloss": "保有國家。帛書上句的「有國」只寫一次，兩個字後面都有重複號「﹦」，表示再讀一次：「可以有國，有國之母」。甲本也是這樣。怎麼斷，見爭議說明。",
+     "gloss_en": "To have a state. Usage: the silk writes 有國 once, each character with the repeat mark ﹦, so the phrase ends one sentence and opens the next. Copy A does the same. How the words divide is disputed; see the note."
+    },
+    {
+     "term": "母",
+     "zhuyin": "ㄇㄨˇ",
+     "pinyin": "mǔ",
+     "gloss": "母親，比喻根源、根本。韓非子和河上公都說是道，跟第五十二章「天下母」是同一個比喻。",
+     "gloss_en": "Mother: a figure for the source. Usage: Han Feizi and Heshang Gong both take it as the Way. The same figure as the \"mother of all under heaven\" in chapter 52."
+    },
+    {
+     "term": "可以",
+     "zhuyin": "ㄎㄜˇ ㄧˇ",
+     "pinyin": "kě yǐ",
+     "gloss": "可以憑這個。「以」是憑，後面省去了「此」。",
+     "gloss_en": "Can, by means of this. Usage: 以 still has its sense of \"by\", with the object left out."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "四個字怎麼斷？一、「有／國之母」：擁有「國之母」。王弼說「國之所以安謂之母」，國家靠它得到安定；河上公說「母，道也」，「人能保身中之道」，就可以長久；兩家都是說人擁有、保住這個「母」。二、「有國／之母」：「有國」這件事的母親。韓非子說「母者，道也」，又說道「生於所以有國之術」，就在保有國家的方法裡，所以叫做「有國之母」。帛書把「有國」重讀一次，跟上句「可以有國」連得很緊，韓非子的講法也有根據。照第二種，整句是「保有國家的根源可以長久」。本書依王弼、河上公，這樣才說得出是誰長久：有這位母親的人。",
+   "disputed_note_en": "How do the four characters divide? (1) 有 / 國之母: to have the mother of the state. Wang Bi: \"What a state is at peace by is called the mother.\" Heshang Gong: \"The mother is the Way\"; \"if one can keep the Way within the body\", one can last long. For both, the mother is something a person has and keeps. (2) 有國 / 之母: the mother of having a state. Han Feizi says \"the mother is the Way\"; it \"is born in the art by which one has a state\", and that is why it is called the mother of having a state. The silk repeats 有國 as a phrase and ties it closely to \"may have charge of a state\" just before, so there is support for Han Feizi as well. The line would then say that the source of keeping a state can last long. This book follows Wang Bi and Heshang Gong, since that also tells us who lasts: whoever has the mother.",
+   "textual_note": "以長。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。",
+   "textual_note_en": "Reading: 以長. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. We print it."
+  },
+  {
+   "id": "laozi59-005",
+   "paragraph": 2,
+   "text": "是胃探根固氐，長生久視之道也。",
+   "chars": [
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi"
+    },
+    {
+     "c": "探",
+     "zhuyin": "ㄕㄣ",
+     "pinyin": "shēn"
+    },
+    {
+     "c": "根",
+     "zhuyin": "ㄍㄣ",
+     "pinyin": "gēn"
+    },
+    {
+     "c": "固",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "氐",
+     "zhuyin": "ㄉㄧˇ",
+     "pinyin": "dǐ"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "長",
+     "zhuyin": "ㄔㄤˊ",
+     "pinyin": "cháng"
+    },
+    {
+     "c": "生",
+     "zhuyin": "ㄕㄥ",
+     "pinyin": "shēng"
+    },
+    {
+     "c": "久",
+     "zhuyin": "ㄐㄧㄡˇ",
+     "pinyin": "jiǔ"
+    },
+    {
+     "c": "視",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "這叫做把根扎深、把主根扎牢，是活得長久、眼睛一直看得見的道。",
+   "english": "This is called sending the roots down far and making the taproot fast: it is the way to live long and go on seeing.",
+   "notes": [
+    {
+     "term": "是胃",
+     "zhuyin": "ㄕˋ ㄨㄟˋ",
+     "pinyin": "shì wèi",
+     "gloss": "通假：胃 → 謂。這叫做。王弼、河上公、傅奕本都作「是謂」。",
+     "gloss_en": "Loan character: 胃 → 謂. This is called. Usage: the Wang Bi, Heshang Gong and Fu Yi texts have 是謂."
+    },
+    {
+     "term": "探",
+     "zhuyin": "ㄕㄣ",
+     "pinyin": "shēn",
+     "gloss": "通假：探 → 深。使它深，往深處扎；這裡是動詞。讀ㄕㄣ，不讀ㄊㄢˋ。「探」是伸手到遠處去拿，《說文》：「探，遠取之也。从手罙聲。」「深」是「从水罙聲」，聲旁相同。王弼、河上公、嚴遵、傅奕本都作「深」，韓非子作「深其根」。",
+     "gloss_en": "Loan character: 探 → 深. To make deep; a verb here. Read ㄕㄣ, not ㄊㄢˋ. Usage: 探 \"to reach for\" and 深 share the phonetic part 罙. The received texts have 深; Han Feizi quotes it as 深其根 \"deepen the root\"."
+    },
+    {
+     "term": "氐",
+     "zhuyin": "ㄉㄧˇ",
+     "pinyin": "dǐ",
+     "gloss": "古今字：氐 → 柢。樹根，主根。教育部說「氐」是「根本、基礎」，同「柢」；《說文》：「柢，木根也。从木氐聲。」後來加「木」專指樹根。韓非子分得很清楚：「直根者，書之所謂柢也」，直直往下的是柢，向旁邊伸展的叫「曼根」。王弼、傅奕本作「柢」，河上公、嚴遵本作「蒂」，見爭議說明。",
+     "gloss_en": "Older form: 氐 → 柢. The main root of a tree. Usage: 柢 is 氐 \"base\" with 木 \"tree\" added. Han Feizi distinguishes the straight root, 柢, from the spreading ones. Wang Bi and Fu Yi have 柢; Heshang Gong and Yan Zun have 蒂 \"fruit stem\"; see the dispute note."
+    },
+    {
+     "term": "固",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù",
+     "gloss": "使它牢固，動詞，跟「探（深）」並列。",
+     "gloss_en": "To make firm; a verb, parallel to 探 (深)."
+    },
+    {
+     "term": "久視",
+     "zhuyin": "ㄐㄧㄡˇ ㄕˋ",
+     "pinyin": "jiǔ shì",
+     "gloss": "長久地看，眼睛不閉，也就是一直活著；不是「盯著看很久」。教育部說「長生不老」，引《呂氏春秋》「莫不欲長生久視」，可見是當時的常用語。",
+     "gloss_en": "To go on seeing for a long time, that is, to stay alive; not \"to stare\". Usage: the dictionary quotes the same phrase from the Annals of Lü Buwei, so it was a common expression."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "一、「氐（柢）」還是「蒂」？王弼、傅奕本和韓非子作「柢」，樹的主根，根和柢都在地下。河上公、嚴遵本作「蒂」，果實和枝子相連的地方：河上公說「如樹根不深則拔，蒂不堅則落」，一個怕拔起來，一個怕掉下來。帛書乙本作「氐」，支持「柢」；陸德明也作「柢」，又說「亦作蔕」。二、說的是身體還是國家？河上公說是養生：「人能以氣為根，以精為蒂」，要深藏氣，守住精。韓非子說根是「祿」，柢是「德」：「柢固則生長，根深則視久」，俸祿保得久，生命也長。王弼在上一句說「重積德是唯圖其根，然後營末，乃得其終也」，偏向治國。本章從「治人事天」說起，兩方面都有，白話照樹根的比喻直譯。",
+   "disputed_note_en": "(1) 氐 (柢) or 蒂? Wang Bi, Fu Yi and Han Feizi have 柢, the main root of a tree, so that both words are below ground. Heshang Gong and Yan Zun have 蒂, the stem by which a fruit hangs. Heshang Gong: \"It is like a tree: if the roots are not deep it is pulled out, if the stem is not firm the fruit drops.\" Copy B has 氐 and so supports 柢; Lu Deming also has 柢 and adds that it is \"also written 蔕\". (2) Is this about the body or the state? For Heshang Gong it is the care of life: \"One can take the breath as the root and vital essence as the stem\", hiding the one deep within and guarding the other. Han Feizi takes the spreading roots as one's income and the taproot as one's virtue: \"when the taproot is firm, life is long; when the roots are deep, sight lasts.\" Wang Bi, on the sentence before, says \"to lay up virtue again and again is to plan only for the root and then tend the branches, and so one reaches the end\", which leans toward the state. The chapter began with \"ordering people and serving heaven\" and has room for both; our translation keeps to the image of the tree.",
+   "textual_note": "探、氐。「探」：維基文庫和1980年整理本都當作缺字，1980年整理本補「深」；2014年整理本據襯頁上的反印墨跡讀出，今照印。「氐」：維基文庫作「氏」；1980年和2014年兩種整理本都作「氐」。帛書照片上這個字的上部破損。今從兩種整理本。",
+   "textual_note_en": "Readings: 探, 氐. 探: Wikisource and the 1980 edition treat this as lost, and the 1980 edition supplies 深; the 2014 edition reads 探 from ink offset on a lining sheet, and we print it. 氐: Wikisource has 氏; the 1980 and 2014 editions both have 氐. On the silk photograph the top of the character is torn. We follow the two editions."
+  }
+ ],
+ "paragraph_count": 2
+}

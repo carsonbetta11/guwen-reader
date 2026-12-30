@@ -1,0 +1,533 @@
+{
+ "id": "laozi60",
+ "order": 60,
+ "section": "德經",
+ "title": "治大國若亨小鮮",
+ "title_full": "治大國若亨小鮮（今本第六十章）",
+ "title_en": "Stewing Little Fish",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。維基文庫和1980年整理本留作缺文、而2014年整理本從反印墨跡或殘片讀出的字，從2014年整理本，並在校字中說明。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（亨、立、亓、𦔻等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章只補了一個「亦」字，據甲本。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《韓非子．解老》、《淮南子．齊俗訓》：維基文庫。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-30"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi60-001",
+   "paragraph": 1,
+   "text": "治大國若亨小鮮。",
+   "chars": [
+    {
+     "c": "治",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "國",
+     "zhuyin": "ㄍㄨㄛˊ",
+     "pinyin": "guó",
+     "br": "half"
+    },
+    {
+     "c": "若",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "亨",
+     "zhuyin": "ㄆㄥ",
+     "pinyin": "pēng"
+    },
+    {
+     "c": "小",
+     "zhuyin": "ㄒㄧㄠˇ",
+     "pinyin": "xiǎo"
+    },
+    {
+     "c": "鮮",
+     "zhuyin": "ㄒㄧㄢ",
+     "pinyin": "xiān"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "治理大國，就像煮小魚。",
+   "english": "Order a great state as you would stew little fish.",
+   "notes": [
+    {
+     "term": "治",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì",
+     "gloss": "治理。王弼、傅奕本開頭和帛書一樣；韓非子、河上公、嚴遵本作「治大國者」，多一個「者」。甲本這一章開頭殘缺。",
+     "gloss_en": "To govern, put in order. Usage: Han Feizi and the Heshang Gong and Yan Zun texts have 者 after 國, \"one who governs\"; copy A is lost here."
+    },
+    {
+     "term": "若",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò",
+     "gloss": "好像、如同。把治國和煮魚兩件大小懸殊的事放在一起比。",
+     "gloss_en": "Like, as. Usage: it sets a very large task beside a very small one."
+    },
+    {
+     "term": "亨",
+     "zhuyin": "ㄆㄥ",
+     "pinyin": "pēng",
+     "gloss": "古今字：亨 → 烹。煮。讀ㄆㄥ，不讀ㄏㄥ。「亨」是「烹」本來的寫法，後來才加上「火」（灬），專門表示煮；陸德明注王弼本的「烹」，就說「不當加火」。韓非子和王弼、河上公、嚴遵、傅奕本都作「烹」。",
+     "gloss_en": "Older form: 亨 → 烹. To boil, cook in water; read ㄆㄥ, not ㄏㄥ. Usage: 亨 is the earlier way of writing the word, and 烹 has \"fire\" (灬) added. Lu Deming says that the fire \"should not be added\". All the received texts have 烹."
+    },
+    {
+     "term": "小鮮",
+     "zhuyin": "ㄒㄧㄠˇ ㄒㄧㄢ",
+     "pinyin": "xiǎo xiān",
+     "gloss": "小魚。「鮮」是名詞「魚」，不是「新鮮」。河上公：「鮮，魚。」為什麼用小魚來比？小魚肉嫩，一翻動就碎。",
+     "gloss_en": "Small fish. Usage: 鮮 is a noun here, \"fish\", not \"fresh\". Small fish are tender and break up when they are turned."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "早期各家都從「不要亂動」來講，著眼點不同。韓非子指法令：「烹小鮮而數撓之，則賊其澤；治大國而數變法，則民苦之。」老是翻攪，會傷了魚的光澤；老是改變法令，百姓就受苦。河上公說得像食譜：「烹小魚不去腸、不去鱗、不敢撓，恐其糜也。」怕魚煮爛了，所以內臟、鱗片都不去，也不敢攪。王弼：「不擾也，躁則多害，靜則全真」。《淮南子．齊俗》卻提醒，同一句話，人人各取所需：「為寬裕者曰勿數撓，為刻削者曰致其鹹酸而已矣。」寬厚的人聽到的是不要常翻動，苛刻的人聽到的是只要把鹹酸調夠。",
+   "commentary_en": "The early readers all start from leaving things undisturbed, each with something different in view. Han Feizi thinks of laws: \"If you stew little fish and keep stirring them, you spoil their gloss; if you govern a great state and keep changing the laws, the people suffer for it.\" Heshang Gong sounds like a recipe: \"When stewing small fish one does not gut them, does not scale them, and does not dare to stir, for fear that they turn to mush.\" Wang Bi: \"It means not to disturb. Restlessness does much harm; stillness keeps what is genuine whole.\" But the Huainanzi, \"Equalizing Customs\", warns that people hear in the line what suits them: \"The lenient say it means not to stir too often; the harsh say it means only to get the salt and the sour right.\""
+  },
+  {
+   "id": "laozi60-002",
+   "paragraph": 1,
+   "text": "以道立天下，亓鬼不神。",
+   "chars": [
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "立",
+     "zhuyin": "ㄌㄧˋ",
+     "pinyin": "lì"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "鬼",
+     "zhuyin": "ㄍㄨㄟˇ",
+     "pinyin": "guǐ"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "神",
+     "zhuyin": "ㄕㄣˊ",
+     "pinyin": "shén"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "用道來統治天下，那裡的鬼就不顯威靈。",
+   "english": "Watch over all under heaven by the Way, and its ghosts work no wonders.",
+   "notes": [
+    {
+     "term": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "gloss": "用、憑著。「以道」就是憑著道。",
+     "gloss_en": "By means of, with. Usage: 以道 \"by the Way\" goes before the verb."
+    },
+    {
+     "term": "立",
+     "zhuyin": "ㄌㄧˋ",
+     "pinyin": "lì",
+     "gloss": "古今字：立 → 蒞。親自到場、統治。這裡不是「建立天下」。「立」本來是站著；到場統治這個意思，後來另外造字，《說文》作「䇐」，解作「臨也」，裡面還有「立」。陸德明注「莅」（「蒞」的異體字）：「古無此字，說文作䇐。」證據：韓非子和王弼本作「莅」，河上公、傅奕本作「蒞」；嚴遵本這個字殘缺，甲本也殘缺。",
+     "gloss_en": "Older form: 立 → 蒞. To be present over, preside over, rule. Usage: not \"to establish all under heaven\". 立 is \"to stand\"; a separate character was made later for the sense \"to stand over\". Han Feizi and the Wang Bi text have 莅, a variant of 蒞; the Heshang Gong and Fu Yi texts have 蒞."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。那裡的，指天下。教育部辭典說「亓」是「其的古字」。",
+     "gloss_en": "Variant form: 亓 → 其. Its, that is, of all under heaven. Usage: an old way of writing 其."
+    },
+    {
+     "term": "鬼",
+     "zhuyin": "ㄍㄨㄟˇ",
+     "pinyin": "guǐ",
+     "gloss": "鬼。古人認為死者變成鬼，能使活人生病、遭禍。",
+     "gloss_en": "Ghosts. Usage: the dead were believed to become ghosts who could bring sickness and misfortune on the living."
+    },
+    {
+     "term": "神",
+     "zhuyin": "ㄕㄣˊ",
+     "pinyin": "shén",
+     "gloss": "顯靈、發揮神奇的力量。這裡當動詞用，不是「神明」；看前面的「不」就知道，「不」後面接動詞或形容詞。下一句「亓神」的「神」才是名詞，指這種力量。",
+     "gloss_en": "To show uncanny power, work wonders. Usage: a verb here, not \"a god\", as the 不 in front of it shows. In the next sentence, in 亓神, it is a noun for that power."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "鬼為什麼不顯靈？韓非子從人這邊說：聖人在上，人民欲望少，身體健康，又不犯法，「夫内無痤疽癉痔之害，而外無刑罰法誅之禍者，其輕恬鬼也甚」，沒病沒災的人不把鬼當一回事。河上公從鬼那邊說：「則鬼不敢以其精神犯人也」，是鬼不敢來犯。",
+   "commentary_en": "Why do the ghosts work no wonders? Han Feizi looks at the people. With a sage above them they want little, keep well and do not break the law, and \"those who have no harm from boils and sores within, and no calamity of punishment and penalty without, think very little of ghosts\". Heshang Gong looks at the ghosts: they \"do not dare to trouble people with their spirit power\"."
+  },
+  {
+   "id": "laozi60-003",
+   "paragraph": 2,
+   "text": "非亓鬼不神也，亓神不傷人也；非亓神不傷人也，𦔻人〔亦〕弗傷也。",
+   "chars": [
+    {
+     "c": "非",
+     "zhuyin": "ㄈㄟ",
+     "pinyin": "fēi"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "鬼",
+     "zhuyin": "ㄍㄨㄟˇ",
+     "pinyin": "guǐ"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "神",
+     "zhuyin": "ㄕㄣˊ",
+     "pinyin": "shén"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "神",
+     "zhuyin": "ㄕㄣˊ",
+     "pinyin": "shén"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "傷",
+     "zhuyin": "ㄕㄤ",
+     "pinyin": "shāng"
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "非",
+     "zhuyin": "ㄈㄟ",
+     "pinyin": "fēi"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "神",
+     "zhuyin": "ㄕㄣˊ",
+     "pinyin": "shén"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "傷",
+     "zhuyin": "ㄕㄤ",
+     "pinyin": "shāng"
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "𦔻",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng"
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "亦",
+     "zhuyin": "ㄧˋ",
+     "pinyin": "yì",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "弗",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "傷",
+     "zhuyin": "ㄕㄤ",
+     "pinyin": "shāng"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "不是那裡的鬼不顯威靈，而是它們的威靈不傷害人；不只是它們的威靈不傷害人，聖人也不傷害人。",
+   "english": "It is not that the ghosts work no wonders, but that the wonders they work do not hurt people. It is not only that the wonders they work do not hurt people: the sage does not hurt them either.",
+   "notes": [
+    {
+     "term": "亦",
+     "zhuyin": "ㄧˋ",
+     "pinyin": "yì",
+     "gloss": "補字：據甲本。也。聖人和鬼一樣，也不傷人。王弼、河上公、嚴遵、傅奕本和韓非子的引文也都有「亦」。",
+     "gloss_en": "Supplied from: silk copy A. Also, too. Usage: it puts the sage beside the ghosts. All the received texts and Han Feizi's quotation have it."
+    },
+    {
+     "term": "非……也",
+     "zhuyin": "ㄈㄟ ㄧㄝˇ",
+     "pinyin": "fēi yě",
+     "gloss": "不是……。「非」否定後面整件事，「也」收住這半句，下半句再說實際情形。第二次照文意要讀成「不只是」，見爭議說明。韓非子引第一句也有「也」（非其鬼不神也），王弼、河上公、嚴遵、傅奕本都省去。",
+     "gloss_en": "It is not that … Usage: 非 denies the whole statement that follows, 也 closes it, and the next line says how things really are. The second time the sense calls for \"it is not only that\"; see the dispute note. Han Feizi's quotation of the first line keeps 也; the received texts drop it."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。「亓鬼」的「亓」是那裡的，指天下；「亓神」的「亓」是它們的，指鬼。",
+     "gloss_en": "Variant form: 亓 → 其. In 亓鬼 it means \"its\", of all under heaven; in 亓神 \"their\", of the ghosts."
+    },
+    {
+     "term": "神",
+     "zhuyin": "ㄕㄣˊ",
+     "pinyin": "shén",
+     "gloss": "「不神」的「神」是動詞，顯威靈；「亓神」的「神」是名詞，鬼的威靈、力量。同一個字在一句裡換了詞性。",
+     "gloss_en": "In 不神 a verb, \"to work wonders\"; in 亓神 a noun, the ghosts' uncanny power. Usage: one character, two parts of speech in the same sentence."
+    },
+    {
+     "term": "𦔻",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng",
+     "gloss": "異體字：𦔻 → 聖。聖人的「聖」，少寫了下面的部分，只有「耳」和「口」，第四十九章也這樣寫。甲本和王弼、河上公、嚴遵、傅奕本都作「聖人」。教育部辭典沒有收這個字形。",
+     "gloss_en": "Variant form: 𦔻 → 聖. Sage. Usage: a short way of writing 聖 with only 耳 \"ear\" and 口 \"mouth\", as in chapter 49. Copy A and all the received texts have 聖人."
+    },
+    {
+     "term": "弗",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú",
+     "gloss": "不。「弗」後面的動詞常省去賓語，「弗傷」就是「不傷他們」，指上面的「人」。甲本也作「弗傷」；王弼、嚴遵、傅奕本作「不傷人」，把「人」寫出來，韓非子引作「不傷民」；河上公本只作「不傷」。",
+     "gloss_en": "Not. Usage: 弗 often stands before a verb whose object is left out: \"does not hurt them\", that is, people. Copy A also has 弗傷. The Wang Bi, Yan Zun and Fu Yi texts write the object out, 不傷人, and Han Feizi has 不傷民."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "兩個「非……也」句式一樣，第二個卻不能照第一個的意思讀。第一個是真的否定：不是鬼沒有威靈。第二個如果也是真的否定，就變成「不是它們的威靈不傷人」，和上一句「亓神不傷人也」矛盾。一、王弼把兩件事並列：「道洽則神不傷人」，「道洽則聖人亦不傷人」，道普遍了，鬼神和聖人都不傷人。照這樣讀，第二個「非」是「不只是」，後面的「亦」正好配合。二、河上公把第二個也當真的否定，並說出因果：「非鬼神不能傷害人。以聖人在位不傷害人，故鬼不敢干之也。」不是鬼沒有能力傷人，是因為聖人不傷人，鬼才不敢來犯。三、韓非子講的是互相傷害：鬼作祟使人生病，是鬼傷人；人把鬼趕走，是人傷鬼；人民犯法是民傷上，君上用刑是上傷民。人民不犯法，君上就不用刑，所以「聖人亦不傷民」。本書依王弼，因為「亦」字說明是在同一件事上再加一個。",
+   "disputed_note_en": "The two \"it is not that\" lines have the same form, but the second cannot be read quite like the first. The first is a real denial: it is not that the ghosts have no power. If the second were also a real denial, it would say \"it is not the case that their power does not hurt people\", against the words just before it. (1) Wang Bi sets two facts side by side: \"When the Way reaches everywhere, the spirits do not hurt people\"; \"when the Way reaches everywhere, the sage does not hurt people either.\" The second 非 is then \"it is not only that\", which goes well with 亦 \"also\". (2) Heshang Gong takes the second as a real denial too, and finds a cause in it: \"It is not that ghosts and spirits are unable to harm people. Because the sage on the throne does not harm people, the ghosts do not dare to interfere with them.\" (3) Han Feizi speaks of harm in both directions. Ghosts haunt people and make them ill: that is ghosts hurting people. People drive the ghosts out: that is people hurting ghosts. When the people break the law they hurt those above, and when those above punish they hurt the people. If the people do not break the law, those above do not punish, and so \"the sage does not hurt the people either\". This book follows Wang Bi, because 亦 \"also\" adds one more case of the same thing.",
+   "textual_note": "𦔻人。維基文庫和1980年整理本都當作缺字；2014年整理本據殘片讀出，是乙本自己的文字。今照印。",
+   "textual_note_en": "Reading: 𦔻人. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from a loose fragment. We print it."
+  },
+  {
+   "id": "laozi60-004",
+   "paragraph": 2,
+   "text": "夫兩不相傷，故德交歸焉。",
+   "chars": [
+    {
+     "c": "夫",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "兩",
+     "zhuyin": "ㄌㄧㄤˇ",
+     "pinyin": "liǎng"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "相",
+     "zhuyin": "ㄒㄧㄤ",
+     "pinyin": "xiāng"
+    },
+    {
+     "c": "傷",
+     "zhuyin": "ㄕㄤ",
+     "pinyin": "shāng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "德",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "交",
+     "zhuyin": "ㄐㄧㄠ",
+     "pinyin": "jiāo"
+    },
+    {
+     "c": "歸",
+     "zhuyin": "ㄍㄨㄟ",
+     "pinyin": "guī"
+    },
+    {
+     "c": "焉",
+     "zhuyin": "ㄧㄢ",
+     "pinyin": "yān"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "鬼神和聖人兩方面都不傷害人，所以兩方的德一起匯聚過來。",
+   "english": "Now when neither of the two does any hurt, virtue from both sides comes home together.",
+   "notes": [
+    {
+     "term": "夫",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú",
+     "gloss": "放在句首，引起下文，沒有實在的意思，讀ㄈㄨˊ。嚴遵本沒有這個字。",
+     "gloss_en": "Opening particle, \"now\". Usage: read ㄈㄨˊ."
+    },
+    {
+     "term": "兩",
+     "zhuyin": "ㄌㄧㄤˇ",
+     "pinyin": "liǎng",
+     "gloss": "兩方。指哪兩方，見爭議說明；本書依王弼，指鬼神和聖人。",
+     "gloss_en": "The two, both sides. Usage: which two is disputed; this book follows Wang Bi: the spirits and the sage."
+    },
+    {
+     "term": "相",
+     "zhuyin": "ㄒㄧㄤ",
+     "pinyin": "xiāng",
+     "gloss": "平常是「互相」；依王弼的講法，這裡說的是兩方都不傷「人」，不是兩方彼此不打架。",
+     "gloss_en": "Usually \"each other\". Usage: on Wang Bi's reading, what the two do not hurt is people, not one another."
+    },
+    {
+     "term": "德",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé",
+     "gloss": "德，從道得來的力量和好處。韓非子在這裡說得很實際：人民興旺、積蓄多，叫有德；精神不亂，也叫有德。",
+     "gloss_en": "Virtue, the power and good that come from the Way. Usage: Han Feizi is concrete here: a growing people with full stores has \"virtue\", and so has a mind that is not in disorder."
+    },
+    {
+     "term": "交",
+     "zhuyin": "ㄐㄧㄠ",
+     "pinyin": "jiāo",
+     "gloss": "一起、從兩邊同時。教育部有「雜合、一齊」和「互相、彼此」兩義。",
+     "gloss_en": "Together, from both sides at once. Usage: an adverb before the verb 歸."
+    },
+    {
+     "term": "歸焉",
+     "zhuyin": "ㄍㄨㄟ ㄧㄢ",
+     "pinyin": "guī yān",
+     "gloss": "歸向那裡。「焉」等於「於之」，歸到「那裡」；那裡是誰，見爭議說明。",
+     "gloss_en": "To come home to it, or to them. Usage: 焉 stands for 於之 \"to that\"; to whom or what is disputed."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「兩」是誰，德歸給誰，早期說法都不同。一、韓非子說是兩對關係：「上不與民相害，而人不與鬼相傷」，君上和人民、人和鬼都不互相傷害；德歸給人民：「言其德上下交盛而俱歸於民也。」二、王弼說兩方是鬼神和聖人：「神不傷人，聖人亦不傷人」，「故曰，兩不相傷也」；德歸到道：「神聖合道，交歸之也。」三、河上公說「鬼與聖人俱兩不相傷也」，又說人在陽間、鬼神在陰間各得其所，人保全性命，鬼保全精神，「故德交歸焉」，好處雙方都有。四、嚴遵說「鬼神降其澤，聖人流其恩」，恩澤歸給萬物。本書的「兩」依王弼，因為上文正好說了鬼神和聖人兩方；德歸給誰，原文只說「焉」，白話和英文也不說破。",
+   "disputed_note_en": "Who are \"the two\", and to whom does the virtue come? The early readers all differ. (1) Han Feizi finds two pairs: \"those above do no harm to the people and the people none to them, and people and ghosts do not hurt each other\". The virtue goes to the people: \"It says that virtue flourishes above and below alike and all of it comes to the people.\" (2) For Wang Bi the two are the spirits and the sage: \"the spirits do not hurt people, and the sage does not hurt people either\"; \"and so it says that the two do no hurt\". The virtue comes back to the Way: \"Spirits and sage are at one with the Way, and together come home to it.\" (3) Heshang Gong says \"ghosts and sage both alike do not hurt each other\", and adds that people have their place in the light and the spirits theirs in the dark; people keep their lives whole and ghosts their spirit, \"and so virtue comes home on both sides\": both gain. (4) Yan Zun says \"the spirits send down their bounty and the sage lets kindness flow\", and it goes to the ten thousand things. For \"the two\" this book follows Wang Bi, since the lines before have just named these two, the spirits and the sage. To whom the virtue comes the text leaves at 焉 \"there\", and so do our translations.",
+   "textual_note": "不。維基文庫和1980年整理本都當作缺字；2014年整理本據圖版上的殘筆讀出，是乙本自己的文字。今照印。",
+   "textual_note_en": "Reading: 不. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from traces of ink on the plate. We print it."
+  }
+ ],
+ "paragraph_count": 2
+}

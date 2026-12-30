@@ -6,7 +6,7 @@
  "title_full": "不出於戶（今本第四十七章）",
  "title_en": "Not a Step Past the Door",
  "source": {
-  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（亓、弗等），不改為通行字；標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章「牖，以」據甲本，其餘據王弼本。",
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（亓、弗、𧠹、籋等），不改為通行字；標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章「牖，以」據甲本，其餘據王弼本。",
   "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。韓非子〈喻老〉、《淮南子》〈道應訓〉〈主術訓〉、《呂氏春秋．君守》、《說文解字》：維基文庫。郭店竹簡沒有本章。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-30"
@@ -16,7 +16,7 @@
   {
    "id": "laozi47-001",
    "paragraph": 1,
-   "text": "不出於戶，以知天下。不窺於〔牖，以〕知天道。",
+   "text": "不出於戶，以知天下。不𧠹於〔牖，以〕知天道。",
    "chars": [
     {
      "c": "不",
@@ -74,7 +74,7 @@
      "pinyin": "bù"
     },
     {
-     "c": "窺",
+     "c": "𧠹",
      "zhuyin": "ㄎㄨㄟ",
      "pinyin": "kuī"
     },
@@ -153,11 +153,11 @@
      "gloss_en": "And thereby. Usage: links \"not going out\" with \"knowing\". Han Feizi and Fu Yi's text have 可以 \"can\"."
     },
     {
-     "term": "窺",
+     "term": "𧠹",
      "zhuyin": "ㄎㄨㄟ",
      "pinyin": "kuī",
-     "gloss": "從小孔或縫隙往外看。乙本寫的是一個罕見的字，1980年的整理者讀作「窺」；照片上字形看不準，本書直接印「窺」。甲本這裡作「規」，《說文》「窺」字「从穴規聲」；河上公、傅奕本作「窺」，王弼、嚴遵本作「闚」。",
-     "gloss_en": "To peep out. Usage: copy B writes a rare character which the 1980 editors read as 窺. Its shape cannot be made out for certain on the photograph, so we print 窺. Copy A has 規, the phonetic part of 窺; the received texts have 窺 or 闚."
+     "gloss": "異體字：𧠹 → 窺。從小孔或縫隙往外看。乙本這個字左邊是「圭」，右邊是「見」，1980年和2014年的整理者都讀作「窺」。教育部辭典沒有收這個字形。甲本這裡作「規」，《說文》「窺」字「从穴規聲」；河上公、傅奕本作「窺」，王弼、嚴遵本作「闚」。",
+     "gloss_en": "Variant form: 𧠹 → 窺. To peep out. Usage: copy B writes 圭 beside 見 \"see\"; the editors of 1980 and 2014 both read it as 窺. The dictionary does not list this form. Copy A has 規, the phonetic part of 窺; the received texts have 窺 or 闚."
     },
     {
      "term": "天道",
@@ -171,13 +171,13 @@
    "disputed_note": "",
    "commentary": "為什麼不出門就能知道？各家說法不同。王弼：「事有宗，而物有主」，萬事萬物有共同的根本，抓住它就不必到處跑。河上公：「以己身知人身，以己家知人家」，由自己推想別人。韓非子說「此言神明之不離其實也」，精神不要跑到外面去。《淮南子．主術訓》說君主住在深宮，卻能知道天下，是因為「乘眾人之智」，用了大家的智慧。",
    "commentary_en": "How can one know without going out? Each has a different answer. Wang Bi: \"Affairs have their ancestor and things have their master\"; all things share one root, and whoever holds it need not run about. Heshang Gong: \"By his own self he knows the selves of others, by his own family he knows the families of others\"; he reasons from himself to others. Han Feizi: \"This says that the spirit does not leave its own substance\"; the mind should not stray outside. The Huainanzi says that a ruler deep in his palace can know all under heaven because he \"rides on the wisdom of the many\".",
-   "textual_note": "窺。維基文庫作「窺」，1980年釋文作一個罕見字，讀作「窺」；照片上字形看不準，印「窺」，存疑。",
-   "textual_note_en": "Reading: 窺. Wikisource has 窺; the 1980 edition has a rare character, read as 窺. Its shape is not clear on the photograph, so we print 窺; uncertain."
+   "textual_note": "𧠹。維基文庫作「窺」；1980年和2014年兩種整理本都印作「𧠹」，讀作「窺」。帛書照片上字形看不準，今從兩種整理本。",
+   "textual_note_en": "Reading: 𧠹. Wikisource has 窺; the 1980 and 2014 editions both print 𧠹 and read it as 窺. Its shape is not clear on the silk photograph; we follow the two editions."
   },
   {
    "id": "laozi47-002",
    "paragraph": 1,
-   "text": "亓出彌遠者，亓知彌〔少〕。",
+   "text": "亓出籋遠者，亓知籋〔少〕。",
    "chars": [
     {
      "c": "亓",
@@ -190,7 +190,7 @@
      "pinyin": "chū"
     },
     {
-     "c": "彌",
+     "c": "籋",
      "zhuyin": "ㄇㄧˊ",
      "pinyin": "mí"
     },
@@ -220,7 +220,7 @@
      "pinyin": "zhī"
     },
     {
-     "c": "彌",
+     "c": "籋",
      "zhuyin": "ㄇㄧˊ",
      "pinyin": "mí"
     },
@@ -261,17 +261,17 @@
      "gloss_en": "Variant form: 亓 → 其. His, their; both in this sentence."
     },
     {
-     "term": "彌",
+     "term": "籋",
      "zhuyin": "ㄇㄧˊ",
      "pinyin": "mí",
-     "gloss": "更加、越。這句兩個「彌」，乙本寫的都是一個罕見的字，1980年的整理者讀作「彌」；照片上字形看不準，本書直接印「彌」。甲本和王弼、河上公、嚴遵本也都作「彌」。",
-     "gloss_en": "More, ever more. Usage: both times copy B writes a rare character which the 1980 editors read as 彌. Its shape cannot be made out for certain on the photograph, so we print 彌, as in copy A and the received texts."
+     "gloss": "通假：籋 → 彌。更加、越。這句兩個「籋」都是。讀ㄇㄧˊ，不讀ㄋㄧㄝˋ。「籋」平常是鑷子，跟這裡的意思無關。1980年的整理者印作「籋」；2014年的整理者印的字形，下面還多一個「土」；兩家都讀作「彌」。「籋」和「彌」都含有「爾」這個部分，所以能借用。證據：王弼、河上公、嚴遵本都作「彌」，傅奕本作「镾」，也含有「爾」。",
+     "gloss_en": "Loan character: 籋 → 彌. More, ever more; read ㄇㄧˊ, not ㄋㄧㄝˋ, both times. Usage: 籋 by itself means \"tweezers\". The 1980 edition prints 籋, the 2014 edition a form with an extra 土 at the bottom; both read it as 彌. The two characters share the part 爾. The Wang Bi, Heshang Gong and Yan Zun texts have 彌; Fu Yi's has 镾, also with the part 爾."
     },
     {
-     "term": "彌遠……彌少",
+     "term": "籋遠……籋少",
      "zhuyin": "ㄇㄧˊ ㄩㄢˇ ㄇㄧˊ ㄕㄠˇ",
      "pinyin": "mí yuǎn mí shǎo",
-     "gloss": "「彌……彌……」就是「越……越……」。",
+     "gloss": "「籋（彌）……籋（彌）……」就是「越……越……」。",
      "gloss_en": "The farther … the less. Usage: a fixed pattern, like modern 越…越…."
     },
     {
@@ -286,8 +286,8 @@
    "disputed_note": "",
    "commentary": "王弼：「若其不知，出愈遠愈迷也」，沒抓住根本，走得越遠越迷路。韓非子和《淮南子》都舉楚國的白公勝：他一心想著作亂，拄反了馬鞭，尖頭刺穿臉，血流到地上都不知道。韓非子說：「此言智周乎遠，則所遺在近也。」心思全在遠處，丟掉的就是眼前的。",
    "commentary_en": "Wang Bi: \"If he does not know it, the farther he goes the more he is lost.\" Han Feizi and the Huainanzi both tell of Sheng, Duke of Bai, in Chu. His mind was so taken up with plotting revolt that he leaned on his whip the wrong way round; the point went through his face and the blood ran to the ground, and he did not notice. Han Feizi: \"This says that when wisdom ranges over what is far, what is left behind is what is near.\"",
-   "textual_note": "彌（兩處）。維基文庫作「彌」，1980年釋文作一個罕見字，讀作「彌」；照片上字形看不準，印「彌」，存疑。",
-   "textual_note_en": "Reading: 彌 (twice). Wikisource has 彌; the 1980 edition has a rare character, read as 彌. Its shape is not clear on the photograph, so we print 彌; uncertain."
+   "textual_note": "籋（兩處）。維基文庫作「彌」；1980年整理本印作「籋」，2014年整理本印的字形下面還多一個「土」，兩種都讀作「彌」。後一個字形電腦打不出來，帛書照片也看不準，今作「籋」。",
+   "textual_note_en": "Reading: 籋 (twice). Wikisource has 彌; the 1980 edition prints 籋, the 2014 edition a form with an extra 土 at the bottom, and both read it as 彌. The 2014 form cannot be typed and the silk photograph is not clear, so we print 籋."
   },
   {
    "id": "laozi47-003",

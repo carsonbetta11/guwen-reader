@@ -6,7 +6,7 @@
  "title_full": "昔得一者（今本第三十九章）",
  "title_en": "These Came by the One",
  "source": {
-  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法，不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本沒有、由本書補上的字：先據甲本，甲本也殘缺時才據王弼本或傅奕本；本章兩處都據甲本。帛書兩本都沒有「萬物得一以生」和「萬物無以生將恐滅」兩句，不補。",
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法，不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本沒有、由本書補上的字：先據甲本，甲本也殘缺時才據王弼本或傅奕本；本章兩處都據甲本。帛書兩本都沒有「萬物得一以生」和「萬物無以生將恐滅」兩句，不補。",
   "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《莊子．至樂》據王先謙《莊子集解》。現代學者的說法據劉天華、劉梓寧討論本章「玉」「石」的論文（《中國道教》2023年第6期）查證，高亨、張松如的意見由該文轉引；劉師培、高延第的意見由朱謙之《老子校釋》轉引；王念孫的意見見《讀書雜志餘編》（維基文庫）。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-30"
@@ -439,7 +439,7 @@
   {
    "id": "laozi39-003",
    "paragraph": 2,
-   "text": "神毋〔已霝將〕恐歇，谷毋已〔盈〕將渴，侯王毋已貴以高將恐蹶。",
+   "text": "神毋〔已霝將〕恐歇，谷毋已〔盈〕將渴，侯王毋已貴以高將恐欮。",
    "chars": [
     {
      "c": "神",
@@ -585,7 +585,7 @@
      "pinyin": "kǒng"
     },
     {
-     "c": "蹶",
+     "c": "欮",
      "zhuyin": "ㄐㄩㄝˊ",
      "pinyin": "jué"
     },
@@ -654,19 +654,19 @@
      "gloss_en": "Noble and high. Usage: 以 here joins two adjectives, like 而 \"and\"."
     },
     {
-     "term": "蹶",
+     "term": "欮",
      "zhuyin": "ㄐㄩㄝˊ",
      "pinyin": "jué",
-     "gloss": "跌倒，比喻垮臺、失去地位。河上公：「將恐顛蹶失其位」。讀ㄐㄩㄝˊ，不讀ㄐㄩㄝˇ（踢）。",
-     "gloss_en": "To stumble and fall; here, to lose one's position. Usage: read ㄐㄩㄝˊ; read ㄐㄩㄝˇ it means \"to kick\"."
+     "gloss": "通假：欮 → 蹶。跌倒，比喻垮臺、失去地位。河上公：「將恐顛蹶失其位」。「蹶」的聲旁是「厥」，「厥」裡面正有「欮」；乙本只寫「欮」，沒有「足」旁。證據：王弼、河上公本都作「蹶」，1980年和2014年的整理者也都讀作「蹶」。教育部辭典沒有收「欮」。「蹶」在這裡讀ㄐㄩㄝˊ，不讀ㄐㄩㄝˇ（踢）。",
+     "gloss_en": "Loan character: 欮 → 蹶. To stumble and fall; here, to lose one's position. Usage: 欮 is the part inside 厥, which gives 蹶 its sound; copy B writes only this part, without 足 \"foot\". The Wang Bi and Heshang Gong texts have 蹶, and the editors of 1980 and 2014 both read it so. The dictionary does not list 欮. Read ㄐㄩㄝˊ; read ㄐㄩㄝˇ, 蹶 means \"to kick\"."
     }
    ],
    "disputed": false,
    "disputed_note": "",
    "commentary": "河上公：「言侯王當屈己以下人，汲汲求賢，不可但欲貴高於人無已時」。前面四句都是比喻，要說的是最後這一句：地位高的人一味求高，就會摔下來。",
    "commentary_en": "Heshang Gong: \"It means that lords and kings should humble themselves below others and be eager in seeking the worthy; they must not simply wish to be nobler and higher than others without any time of stopping.\" The four earlier lines lead up to this last one: those in high position who want nothing but height will fall.",
-   "textual_note": "蹶。維基文庫作「蹶」；1980年釋文印的是另一個字形，讀作「蹶」。帛書照片上看不到「足」旁，整個字形無法確認；今依兩種釋文的讀法作「蹶」，字形存疑。",
-   "textual_note_en": "Reading: 蹶. Wikisource has 蹶; the 1980 edition prints a different form and reads it as 蹶. The silk photograph shows no 足 part, but the exact form cannot be made out. We print the word both transcriptions agree on; the written form is uncertain."
+   "textual_note": "欮。維基文庫作「蹶」；1980年和2014年兩種整理本都印作「欮」，讀作「蹶」。帛書照片上也看不到「足」旁。今作「欮」。",
+   "textual_note_en": "Reading: 欮. Wikisource has 蹶; the 1980 and 2014 editions both print 欮 and read it as 蹶. The silk photograph shows no 足 part either. We print 欮."
   },
   {
    "id": "laozi39-004",
@@ -917,8 +917,8 @@
    ],
    "disputed": false,
    "disputed_note": "",
-   "textual_note": "穀。維基文庫作「穀」；1980年釋文印的是另一個字形，讀作「穀」。帛書照片上，乙本的字不清楚；甲本第四十二章同一個詞很清楚，沒有右邊的「殳」。今依兩種釋文的讀法作「穀」，乙本字形存疑。",
-   "textual_note_en": "Reading: 穀. Wikisource has 穀; the 1980 edition prints a different form and reads it as 穀. In the silk photographs copy B is unclear here, but copy A writes the same word clearly in chapter 42, without the right-hand part 殳. We print the word both transcriptions agree on; the form in copy B is uncertain."
+   "textual_note": "穀。維基文庫作「穀」；1980年和2014年兩種整理本印的都是沒有右邊「殳」的寫法，讀作「穀」。這個字形電腦打不出來，今印「穀」。",
+   "textual_note_en": "Reading: 穀. Wikisource has 穀; the 1980 and 2014 editions both print a form without the right-hand part 殳 and read it as 穀. That form cannot be typed, so we print 穀."
   },
   {
    "id": "laozi39-006",

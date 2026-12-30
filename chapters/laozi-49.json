@@ -6,7 +6,7 @@
  "title_full": "聖人恆无心（今本第四十九章）",
  "title_en": "At All Times Without a Mind",
  "source": {
-  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（省、生、欱、亓等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章「聖」和第二句的「之」、「德」據王弼本，其餘據甲本。帛上的重複號「﹦」，本書把字重寫出來。",
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（省、生、欱、亓等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章「聖」和第二句的「之」、「德」據王弼本，其餘據甲本。帛上的重複號「﹦」，本書把字重寫出來。",
   "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。韓非子〈解老〉〈喻老〉沒有解釋本章，郭店竹簡沒有本章。「𦔻」（聖）字形的旁證，見蕭旭對同一卷帛書〈國次〉的校補（復旦大學出土文獻與古文字研究中心網站）。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-30"
@@ -562,8 +562,8 @@
    "disputed_note_en": "There are two questions. First, what does 歙歙 describe? Wang Bi says \"the mind has nothing it is set on\", no position fixed beforehand. Heshang Gong's text has 怵怵 and explains \"always fearful, and in wealth and rank not daring to be proud or lavish\", that is, on guard and afraid. Yan Zun's text has 惵惵, which is also a word for being afraid; Lu Deming cites a Master Gu who likewise says \"looking endangered and afraid\". Fu Yi's text has 殲梟焉, of which it is hard to make sense. Second, where does the line divide? Yan Zun's 惵惵為天下渾心 can be read in one breath. But both silk copies have 焉 after the doubled word, and Wang Bi's note also says \"toward all under heaven the sage is 歙歙焉\" and \"for all under heaven makes the mind cloudy\", each with its own 焉. So there should be a pause after 焉, and two things are said: the sage has no fixed views; and for the sake of all under heaven he or she does not draw lines too sharply. Wang Bi explains the second as \"intending neither to favor nor to reject\". This book follows Wang Bi.",
    "commentary": "河上公把「渾其心」講得很生動：「若愚闇不通也」，看起來像又笨又不明白。這是為了百姓才這樣，不是真的糊塗。",
    "commentary_en": "Heshang Gong gives a lively picture of the clouded mind: \"as if dull and dim and not understanding\". The sage does this for the people's sake and is not really muddled.",
-   "textual_note": "𦔻、欱。維基文庫作「聖」、「歙」，1980年釋文作一個罕見字（讀作「聖」）和「欱」；據帛書照片作「𦔻」、「欱」。",
-   "textual_note_en": "Readings: 𦔻, 欱. Wikisource has 聖 and 歙; the 1980 edition has a rare character, read as 聖, and 欱. The silk photograph supports 𦔻 and 欱."
+   "textual_note": "𦔻、欱。維基文庫作「聖」、「歙」；1980年和2014年兩種整理本都作「𦔻」（讀作「聖」）、「欱」（讀作「歙」），帛書照片也相合。",
+   "textual_note_en": "Readings: 𦔻, 欱. Wikisource has 聖 and 歙; the 1980 and 2014 editions both have 𦔻 (read as 聖) and 欱 (read as 歙), and the silk photograph agrees."
   },
   {
    "id": "laozi49-005",

@@ -36,7 +36,7 @@ C: 河上公：「言天當有陰陽弛張，晝夜更用」。有晴也有陰�
 CE: Heshang Gong: "It means that heaven should have yin and yang, slackening and tightening, with day and night taking turns." Heaven is heaven because it has clear and cloudy, day and night; to want only its bright side, without ever a stop, would ruin it.
 
 ---
-T: ^神毋〔已霝將〕恐歇，/^谷毋已〔盈〕將渴，/^侯王毋已貴以高將恐蹶。
+T: ^神毋〔已霝將〕恐歇，/^谷毋已〔盈〕將渴，/^侯王毋已貴以高將恐欮。
 Z: ㄕㄣˊ ㄨˊ ㄧˇ ㄌㄧㄥˊ ㄐㄧㄤ ㄎㄨㄥˇ ㄒㄧㄝ ㄍㄨˇ ㄨˊ ㄧˇ ㄧㄥˊ ㄐㄧㄤ ㄐㄧㄝˊ ㄏㄡˊ ㄨㄤˊ ㄨˊ ㄧˇ ㄍㄨㄟˋ ㄧˇ ㄍㄠ ㄐㄧㄤ ㄎㄨㄥˇ ㄐㄩㄝˊ
 B: 神不停地靈妙下去，恐怕就要衰竭；山谷不停地充盈下去，就要枯乾；侯王不停地尊貴而高高在上，恐怕就要跌倒。
 E: if the spirits were potent without ever stopping, they would, I fear, give out; if the valley were full without ever stopping, it would run dry; if lords and kings were noble and high without ever stopping, they would, I fear, take a fall.
@@ -48,11 +48,11 @@ N: 毋已|ㄨˊ ㄧˇ|不停止，同上文。這三句王弼等本也都作「�
 N: 歇|ㄒㄧㄝ|衰竭、消散，不是現代的「休息」。教育部收有「竭盡、凋零、衰敗」一義。河上公：「將恐虛歇不為神」。乙本「恐」字照片上只剩殘筆，據維基文庫和1980年兩種釋文，和甲本相合。|To give out, fade away. Usage: not the modern "to take a rest". Only traces of 恐 remain on the silk; the reading agrees with copy A.
 N: 渴|ㄐㄧㄝˊ|古今字：渴 → 竭。乾涸、水盡。讀ㄐㄧㄝˊ，不讀ㄎㄜˇ。「水盡」原是「渴」字自己的意思，教育部「渴」讀ㄐㄧㄝˊ時解作「乾涸、枯竭」，引《廣韻》「渴，水盡也」；後來這個意思多寫成「竭」，「渴」專指口渴。王弼等本作「竭」，甲本也寫「渴」。|Older form: 渴 → 竭. To run dry; read ㄐㄧㄝˊ, not ㄎㄜˇ. Usage: "water used up" is an old sense of 渴 itself; later 竭 took it over and 渴 was left with "thirsty".
 N: 貴以高|ㄍㄨㄟˋ ㄧˇ ㄍㄠ|尊貴而且高高在上。「以」在這裡連接兩個形容詞，相當於「而」。甲本這裡殘缺；王弼、河上公本作「侯王無以貴高」，傅奕本作「王侯無以為貞，而貴高」。|Noble and high. Usage: 以 here joins two adjectives, like 而 "and".
-N: 蹶|ㄐㄩㄝˊ|跌倒，比喻垮臺、失去地位。河上公：「將恐顛蹶失其位」。讀ㄐㄩㄝˊ，不讀ㄐㄩㄝˇ（踢）。|To stumble and fall; here, to lose one's position. Usage: read ㄐㄩㄝˊ; read ㄐㄩㄝˇ it means "to kick".
+N: 欮|ㄐㄩㄝˊ|通假：欮 → 蹶。跌倒，比喻垮臺、失去地位。河上公：「將恐顛蹶失其位」。「蹶」的聲旁是「厥」，「厥」裡面正有「欮」；乙本只寫「欮」，沒有「足」旁。證據：王弼、河上公本都作「蹶」，1980年和2014年的整理者也都讀作「蹶」。教育部辭典沒有收「欮」。「蹶」在這裡讀ㄐㄩㄝˊ，不讀ㄐㄩㄝˇ（踢）。|Loan character: 欮 → 蹶. To stumble and fall; here, to lose one's position. Usage: 欮 is the part inside 厥, which gives 蹶 its sound; copy B writes only this part, without 足 "foot". The Wang Bi and Heshang Gong texts have 蹶, and the editors of 1980 and 2014 both read it so. The dictionary does not list 欮. Read ㄐㄩㄝˊ; read ㄐㄩㄝˇ, 蹶 means "to kick".
 C: 河上公：「言侯王當屈己以下人，汲汲求賢，不可但欲貴高於人無已時」。前面四句都是比喻，要說的是最後這一句：地位高的人一味求高，就會摔下來。
 CE: Heshang Gong: "It means that lords and kings should humble themselves below others and be eager in seeking the worthy; they must not simply wish to be nobler and higher than others without any time of stopping." The four earlier lines lead up to this last one: those in high position who want nothing but height will fall.
-K: 蹶。維基文庫作「蹶」；1980年釋文印的是另一個字形，讀作「蹶」。帛書照片上看不到「足」旁，整個字形無法確認；今依兩種釋文的讀法作「蹶」，字形存疑。
-KE: Reading: 蹶. Wikisource has 蹶; the 1980 edition prints a different form and reads it as 蹶. The silk photograph shows no 足 part, but the exact form cannot be made out. We print the word both transcriptions agree on; the written form is uncertain.
+K: 欮。維基文庫作「蹶」；1980年和2014年兩種整理本都印作「欮」，讀作「蹶」。帛書照片上也看不到「足」旁。今作「欮」。
+KE: Reading: 欮. Wikisource has 蹶; the 1980 and 2014 editions both print 欮 and read it as 蹶. The silk photograph shows no 足 part either. We print 欮.
 
 @p3
 T: 故必貴以賤為本，/必高矣而以下為基。
@@ -77,8 +77,8 @@ N: 自胃|ㄗˋ ㄨㄟˋ|通假：胃 → 謂。自稱。「謂」在這裡是�
 N: 孤|ㄍㄨ|古代王侯的自稱。本義是沒有父親或父母的孩子。|"The orphan", a ruler's humble word for himself. Usage: literally a fatherless child.
 N: 寡|ㄍㄨㄚˇ|古代王侯的自稱，也說「寡人」。本義是少；也指死了丈夫的婦女。|"The bereft one", a ruler's humble word for himself, also 寡人. Usage: literally "few"; also a widow.
 N: 不穀|ㄅㄨˋ ㄍㄨˇ|教育部：「古代君侯自稱不善的謙詞。」「穀」在這裡是「善」。河上公本寫「不轂」（轂是車輪中心、輻條會聚的地方），解作「喻不能如車轂為眾輻所湊」，是另一種講法；王弼本作「穀」；帛書的字形見最後的校字。|"The not-good one", a ruler's humble word for himself. Usage: 穀 here means "good". Heshang Gong's text has 轂 "wheel hub" and explains: one who cannot be, like a hub, the place where all the spokes gather.
-K: 穀。維基文庫作「穀」；1980年釋文印的是另一個字形，讀作「穀」。帛書照片上，乙本的字不清楚；甲本第四十二章同一個詞很清楚，沒有右邊的「殳」。今依兩種釋文的讀法作「穀」，乙本字形存疑。
-KE: Reading: 穀. Wikisource has 穀; the 1980 edition prints a different form and reads it as 穀. In the silk photographs copy B is unclear here, but copy A writes the same word clearly in chapter 42, without the right-hand part 殳. We print the word both transcriptions agree on; the form in copy B is uncertain.
+K: 穀。維基文庫作「穀」；1980年和2014年兩種整理本印的都是沒有右邊「殳」的寫法，讀作「穀」。這個字形電腦打不出來，今印「穀」。
+KE: Reading: 穀. Wikisource has 穀; the 1980 and 2014 editions both print a form without the right-hand part 殳 and read it as 穀. That form cannot be typed, so we print 穀.
 
 ---
 T: 此亓賤之本與？~非也？

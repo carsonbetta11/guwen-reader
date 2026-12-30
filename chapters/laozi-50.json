@@ -6,7 +6,7 @@
  "title_full": "出生入死（今本第五十章）",
  "title_en": "Coming Out, Going In",
  "source": {
-  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（僮、辟、蚤、亓等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章「出」、「徒十有三，死」、「亓刃」和最後一句的「夫」據王弼本，其餘據甲本。帛上的重複號「﹦」，本書把字重寫出來。",
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（僮、辟、蚤、亓等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章「出」、「徒十有三，死」、「亓刃」和最後一句的「夫」據王弼本，其餘據甲本。帛上的重複號「﹦」，本書把字重寫出來。",
   "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《韓非子．解老》，《淮南子》〈原道訓〉、〈精神訓〉：維基文庫。郭店竹簡沒有本章；北大漢簡的異文和陳劍《老子譯注》對「生生」的解釋，據金琪然〈《韓非子》的《解老》《喻老》引《老子》考〉（《文獻語言學》7，2019）所引。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-30"
@@ -775,8 +775,8 @@
    "disputed_note": "",
    "commentary": "韓非子說，爪和角不只野獸才有：「民獨知兕虎之有爪角也，而莫知萬物之盡有爪角也，不免於萬物之害。」風露、刑法、爭鬥、貪吃好色引起的病，都有它們的「爪角」。所以真正的保護不是鎧甲，而是不去招惹這些傷害。",
    "commentary_en": "Han Feizi says that beasts are not the only things with claws and horns: \"People know only that rhinoceros and tiger have claws and horns. None of them knows that all the ten thousand things have claws and horns, and so they do not escape the harm of the ten thousand things.\" Wind and dew, the penal law, quarrels, the illnesses that come of indulgence all have their claws and horns. The real protection is not armor but giving such harm no occasion.",
-   "textual_note": "椯（補字）。維基文庫作「投」，1980年釋文作「椯」，讀作「揣」；甲本照片支持「椯」。",
-   "textual_note_en": "Reading: 椯 (supplied from copy A). Wikisource has 投, the 1980 edition 椯, read as 揣; the photograph of copy A supports 椯."
+   "textual_note": "椯（補字）。維基文庫作「投」；1980年和2014年兩種整理本都作「椯」，1980年整理本讀作「揣」。甲本照片也支持「椯」。",
+   "textual_note_en": "Reading: 椯 (supplied from copy A). Wikisource has 投; the 1980 and 2014 editions both have 椯, which the 1980 edition reads as 揣. The photograph of copy A supports 椯."
   },
   {
    "id": "laozi50-006",

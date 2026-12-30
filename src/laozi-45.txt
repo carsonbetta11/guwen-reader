@@ -16,19 +16,19 @@ C: 王弼：「隨物而成，不為一象，故若缺也。」真正完整的�
 CE: Wang Bi: "It completes by following things and does not make itself into one single image, and so it seems to lack something." What is truly whole completes things as they are and does not set into one fixed shape, so it always looks as if something were missing. Heshang Gong thinks instead of a ruler who "puts out his name and hides his praise", as though he were damaged and incomplete.
 
 ---
-T: 〔大〕盈如沖，~亓〔用不窘〕。
-Z: ㄉㄚˋ ㄧㄥˊ ㄖㄨˊ ㄔㄨㄥ ㄑㄧˊ ㄩㄥˋ ㄅㄨˋ ㄐㄩㄥˇ
-B: 最充滿的好像空虛，它的作用卻不會困乏。
-E: What is most full looks hollow, yet in use it is never hard pressed.
+T: 〔大〕盈如沖，~亓〔用不窮〕。
+Z: ㄉㄚˋ ㄧㄥˊ ㄖㄨˊ ㄔㄨㄥ ㄑㄧˊ ㄩㄥˋ ㄅㄨˋ ㄑㄩㄥˊ
+B: 最充滿的好像空虛，它的作用卻沒有窮盡。
+E: What is most full looks hollow, yet in use it does not come to an end.
 N: 大|ㄉㄚˋ|補字：據甲本。最。王弼等本也都有這個字。|Supplied from: silk copy A. Most, in the highest degree. Usage: the received texts have it too.
-N: 用不窘|ㄩㄥˋ ㄅㄨˋ ㄐㄩㄥˇ|補字：據甲本。用起來不會困乏、不會不夠用。教育部「窘」解作「困迫、受困」。甲本這個字寫得很特別：維基文庫作「窮」，1980年的整理者讀作「窘」，照片上看不準，本書從1980年的讀法，存疑。王弼、河上公、嚴遵、傅奕本作「窮」，是沒有盡頭；兩個字在這裡意思相近。|Supplied from: silk copy A. In use it is not hard pressed, does not run short. Usage: copy A writes an unusual character. Wikisource reads 窮, the 1980 editors 窘; the photograph does not settle it, and we follow the 1980 reading, which remains uncertain. The received texts have 窮 "to come to an end", close in sense here.
+N: 用不窮|ㄩㄥˋ ㄅㄨˋ ㄑㄩㄥˊ|補字：據甲本。用起來沒有窮盡，不會用完。教育部「窮」解作「終極、盡頭」。甲本這個字寫作「𡩫」（「宀」下面一個「郡」）：1980年的整理者讀作「窘」，困乏、不夠用；2014年的整理者讀作「窮」，沒有盡頭。王弼、河上公、嚴遵、傅奕本都作「窮」，本書從2014年的讀法。兩個讀法在這裡意思相近。|Supplied from: silk copy A. In use it does not come to an end. Usage: copy A writes 𡩫, 郡 under a roof 宀. The 1980 editors read it as 窘 "hard pressed, short of means", the 2014 editors as 窮 "to come to an end". The received texts have 窮, and we follow the 2014 reading. The two are close in sense here.
 N: 盈|ㄧㄥˊ|充滿。傅奕本作「滿」。|Full. Usage: Fu Yi's text has 滿.
 N: 沖|ㄔㄨㄥ|通假：沖 → 盅。空虛。「盅」本來指器皿中間是空的，《說文》：「盅：器虛也。」，並引《老子》「道盅而用之」；傅奕本這裡正作「盅」。「沖」《說文》解作「涌搖也」，是水湧動，跟空虛無關；兩字都以「中」為聲旁，所以借用。「盅」今天讀ㄓㄨㄥ，只當小杯子講；「空虛」的意思後來都寫「沖」，讀ㄔㄨㄥ（如教育部「太沖」解作「虛靜無為」），本書照這個音。|Loan character: 沖 → 盅. Empty, hollow. Usage: the Shuowen defines 盅 as a vessel being empty and quotes a line of the Laozi with it; Fu Yi's text has 盅 here. 沖 was "water surging". Today 盅 is read ㄓㄨㄥ and means only "small cup", while the sense "empty" is written 沖 and read ㄔㄨㄥ.
 N: 亓|ㄑㄧˊ|異體字：亓 → 其。它的，指「大盈」。|Variant form: 亓 → 其. Its. Usage: points back to 大盈.
 C: 王弼：「大盈充足，隨物而與，無所愛矜，故若沖也。」（「愛矜」是捨不得。）最充滿的隨時都在給出去，一點也不吝惜，所以看起來像空的，卻永遠用不完。
 CE: Wang Bi: "The great fullness has plenty and gives to things as they come, sparing nothing; and so it seems empty." What is fullest is always giving itself away and keeps nothing back. That is why it looks empty, and why it never runs out.
-K: 窘（補字）。維基文庫作「窮」，1980年釋文讀作「窘」；甲本照片看不準，從1980年釋文，存疑。
-KE: Reading: 窘 (supplied from copy A). Wikisource has 窮, the 1980 edition reads 窘; the photograph does not settle it. We follow the 1980 edition; uncertain.
+K: 窮（補字）。維基文庫作「窮」。甲本的字形是「𡩫」：1980年整理本讀作「窘」，2014年整理本讀作「窮」。2014年的整理者又根據印在對面襯頁上的反印墨跡，認為乙本這裡也寫「窮」。今作「窮」，和王弼等本相合。
+KE: Reading: 窮 (supplied from copy A). Wikisource has 窮. Copy A writes 𡩫, which the 1980 edition reads as 窘 and the 2014 edition as 窮. From ink offset onto the facing sheet, the 2014 editors also read 窮 here in copy B itself. We print 窮, which agrees with the received texts.
 
 ---
 T: 〔大直如詘，/大〕巧如拙，/〔大贏如〕絀。
@@ -45,8 +45,8 @@ D: 第三句各本不同，意思也不同。帛書是「大贏如絀」：最�
 DE: The third line differs between texts, and in meaning too. The silk has 大贏如絀: what has the greatest surplus looks short. The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have 大辯若訥: the best speaker looks slow of speech. The Hanshi waizhuan, from the early Western Han, already quotes Laozi with "the greatly straight seems bent, the greatly eloquent seems slow of speech, the greatly skilled seems clumsy". Yan Zun's text also has the line on eloquence, yet after "great skill" his explanation says "… and yet seems short; it gains and seems to lose", with the silk's word 絀. So both wordings were known in the Han. They may be connected through shape and sound: the dictionary quotes an old commentary on the Records of the Historian in which Xu Guang says that "the character 訥 is often written 詘", and 詘 and 絀 share the phonetic part 出. That is only a guess. Further, Wang Bi's text adds a line after each of the three: 其用不居 "in use it does not stay in one place", 其用不輟 "in use it does not stop", 其用不差 "in use it does not go wrong". Copy A and the Heshang Gong, Yan Zun and Fu Yi texts have none of them. This book follows the silk text.
 C: 《淮南子．道應訓》用一個找馬的故事說明「大直若屈，大巧若拙」：秦穆公派人去找千里馬，那人回報說是一匹黃色的公馬，牽來一看，卻是黑色的母馬。穆公以為他外行，伯樂卻說他看的是「天機」，「得其精而忘其粗」：抓住了精髓，忘了表面。馬到了，果然是千里馬。
 CE: The Huainanzi explains "great straightness seems bent, great skill seems clumsy" with a story about finding a horse. Duke Mu of Qin sent a man out to look for a horse that could run a thousand li. The man reported a yellow stallion; what was brought back was a black mare. The duke thought that he knew nothing about horses. But Bo Le, the great judge of horses, said that what the man looks at is "the working of heaven": he "gets the essence and forgets the coarse outside". When the horse came, it was indeed a horse of a thousand li.
-K: 拙。維基文庫作「掘」，1980年釋文作「拙」；據帛書照片作「拙」。
-KE: Reading: 拙. Wikisource has 掘, the 1980 edition 拙; the silk photograph supports 拙.
+K: 拙。維基文庫作「掘」；1980年和2014年兩種整理本都作「拙」，帛書照片也支持「拙」。
+KE: Reading: 拙. Wikisource has 掘; the 1980 and 2014 editions both have 拙, and the silk photograph supports it.
 
 @p2
 T: 趮朕寒，/〔靚勝炅〕。

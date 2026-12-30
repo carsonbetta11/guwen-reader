@@ -6,7 +6,7 @@
  "title_full": "大成若缺（今本第四十五章）",
  "title_en": "Whole, with a Piece Gone",
  "source": {
-  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（趮、朕、絀等），不改為通行字；標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章補字全部據甲本。",
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（趮、朕、絀等），不改為通行字；標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章補字全部據甲本。",
   "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。韓非子〈解老〉〈喻老〉沒有解釋本章。《韓詩外傳》卷九、《淮南子》〈道應訓〉〈詮言訓〉、《呂氏春秋．君守》、《說文解字》：維基文庫。「躁勝寒，靜勝熱」的現代討論和郭店竹簡的文字，據白奚〈《老子》「躁勝寒，靜勝熱」釋義新探〉（《哲學研究》2008年第3期），蔣錫昌、嚴靈峰、陳鼓應的意見也據該文轉述。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-30"
@@ -131,7 +131,7 @@
   {
    "id": "laozi45-002",
    "paragraph": 1,
-   "text": "〔大〕盈如沖，亓〔用不窘〕。",
+   "text": "〔大〕盈如沖，亓〔用不窮〕。",
    "chars": [
     {
      "c": "〔",
@@ -189,9 +189,9 @@
      "fill": true
     },
     {
-     "c": "窘",
-     "zhuyin": "ㄐㄩㄥˇ",
-     "pinyin": "jiǒng",
+     "c": "窮",
+     "zhuyin": "ㄑㄩㄥˊ",
+     "pinyin": "qióng",
      "fill": true
     },
     {
@@ -203,8 +203,8 @@
      "zhuyin": ""
     }
    ],
-   "baihua": "最充滿的好像空虛，它的作用卻不會困乏。",
-   "english": "What is most full looks hollow, yet in use it is never hard pressed.",
+   "baihua": "最充滿的好像空虛，它的作用卻沒有窮盡。",
+   "english": "What is most full looks hollow, yet in use it does not come to an end.",
    "notes": [
     {
      "term": "大",
@@ -214,11 +214,11 @@
      "gloss_en": "Supplied from: silk copy A. Most, in the highest degree. Usage: the received texts have it too."
     },
     {
-     "term": "用不窘",
-     "zhuyin": "ㄩㄥˋ ㄅㄨˋ ㄐㄩㄥˇ",
-     "pinyin": "yòng bù jiǒng",
-     "gloss": "補字：據甲本。用起來不會困乏、不會不夠用。教育部「窘」解作「困迫、受困」。甲本這個字寫得很特別：維基文庫作「窮」，1980年的整理者讀作「窘」，照片上看不準，本書從1980年的讀法，存疑。王弼、河上公、嚴遵、傅奕本作「窮」，是沒有盡頭；兩個字在這裡意思相近。",
-     "gloss_en": "Supplied from: silk copy A. In use it is not hard pressed, does not run short. Usage: copy A writes an unusual character. Wikisource reads 窮, the 1980 editors 窘; the photograph does not settle it, and we follow the 1980 reading, which remains uncertain. The received texts have 窮 \"to come to an end\", close in sense here."
+     "term": "用不窮",
+     "zhuyin": "ㄩㄥˋ ㄅㄨˋ ㄑㄩㄥˊ",
+     "pinyin": "yòng bù qióng",
+     "gloss": "補字：據甲本。用起來沒有窮盡，不會用完。教育部「窮」解作「終極、盡頭」。甲本這個字寫作「𡩫」（「宀」下面一個「郡」）：1980年的整理者讀作「窘」，困乏、不夠用；2014年的整理者讀作「窮」，沒有盡頭。王弼、河上公、嚴遵、傅奕本都作「窮」，本書從2014年的讀法。兩個讀法在這裡意思相近。",
+     "gloss_en": "Supplied from: silk copy A. In use it does not come to an end. Usage: copy A writes 𡩫, 郡 under a roof 宀. The 1980 editors read it as 窘 \"hard pressed, short of means\", the 2014 editors as 窮 \"to come to an end\". The received texts have 窮, and we follow the 2014 reading. The two are close in sense here."
     },
     {
      "term": "盈",
@@ -246,8 +246,8 @@
    "disputed_note": "",
    "commentary": "王弼：「大盈充足，隨物而與，無所愛矜，故若沖也。」（「愛矜」是捨不得。）最充滿的隨時都在給出去，一點也不吝惜，所以看起來像空的，卻永遠用不完。",
    "commentary_en": "Wang Bi: \"The great fullness has plenty and gives to things as they come, sparing nothing; and so it seems empty.\" What is fullest is always giving itself away and keeps nothing back. That is why it looks empty, and why it never runs out.",
-   "textual_note": "窘（補字）。維基文庫作「窮」，1980年釋文讀作「窘」；甲本照片看不準，從1980年釋文，存疑。",
-   "textual_note_en": "Reading: 窘 (supplied from copy A). Wikisource has 窮, the 1980 edition reads 窘; the photograph does not settle it. We follow the 1980 edition; uncertain."
+   "textual_note": "窮（補字）。維基文庫作「窮」。甲本的字形是「𡩫」：1980年整理本讀作「窘」，2014年整理本讀作「窮」。2014年的整理者又根據印在對面襯頁上的反印墨跡，認為乙本這裡也寫「窮」。今作「窮」，和王弼等本相合。",
+   "textual_note_en": "Reading: 窮 (supplied from copy A). Wikisource has 窮. Copy A writes 𡩫, which the 1980 edition reads as 窘 and the 2014 edition as 窮. From ink offset onto the facing sheet, the 2014 editors also read 窮 here in copy B itself. We print 窮, which agrees with the received texts."
   },
   {
    "id": "laozi45-003",
@@ -404,8 +404,8 @@
    "disputed_note_en": "The third line differs between texts, and in meaning too. The silk has 大贏如絀: what has the greatest surplus looks short. The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have 大辯若訥: the best speaker looks slow of speech. The Hanshi waizhuan, from the early Western Han, already quotes Laozi with \"the greatly straight seems bent, the greatly eloquent seems slow of speech, the greatly skilled seems clumsy\". Yan Zun's text also has the line on eloquence, yet after \"great skill\" his explanation says \"… and yet seems short; it gains and seems to lose\", with the silk's word 絀. So both wordings were known in the Han. They may be connected through shape and sound: the dictionary quotes an old commentary on the Records of the Historian in which Xu Guang says that \"the character 訥 is often written 詘\", and 詘 and 絀 share the phonetic part 出. That is only a guess. Further, Wang Bi's text adds a line after each of the three: 其用不居 \"in use it does not stay in one place\", 其用不輟 \"in use it does not stop\", 其用不差 \"in use it does not go wrong\". Copy A and the Heshang Gong, Yan Zun and Fu Yi texts have none of them. This book follows the silk text.",
    "commentary": "《淮南子．道應訓》用一個找馬的故事說明「大直若屈，大巧若拙」：秦穆公派人去找千里馬，那人回報說是一匹黃色的公馬，牽來一看，卻是黑色的母馬。穆公以為他外行，伯樂卻說他看的是「天機」，「得其精而忘其粗」：抓住了精髓，忘了表面。馬到了，果然是千里馬。",
    "commentary_en": "The Huainanzi explains \"great straightness seems bent, great skill seems clumsy\" with a story about finding a horse. Duke Mu of Qin sent a man out to look for a horse that could run a thousand li. The man reported a yellow stallion; what was brought back was a black mare. The duke thought that he knew nothing about horses. But Bo Le, the great judge of horses, said that what the man looks at is \"the working of heaven\": he \"gets the essence and forgets the coarse outside\". When the horse came, it was indeed a horse of a thousand li.",
-   "textual_note": "拙。維基文庫作「掘」，1980年釋文作「拙」；據帛書照片作「拙」。",
-   "textual_note_en": "Reading: 拙. Wikisource has 掘, the 1980 edition 拙; the silk photograph supports 拙."
+   "textual_note": "拙。維基文庫作「掘」；1980年和2014年兩種整理本都作「拙」，帛書照片也支持「拙」。",
+   "textual_note_en": "Reading: 拙. Wikisource has 掘; the 1980 and 2014 editions both have 拙, and the silk photograph supports it."
   },
   {
    "id": "laozi45-004",

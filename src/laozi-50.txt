@@ -74,8 +74,8 @@ N: 蚤|ㄓㄠˇ|通假：蚤 → 爪。爪子。讀ㄓㄠˇ，不讀ㄗㄠˇ。�
 N: 无所容亓刃|ㄨˊ ㄙㄨㄛˇ ㄖㄨㄥˊ ㄑㄧˊ ㄖㄣˋ|補字：據甲本。沒有地方容得下它的刀刃。甲本只剩「无所容」，「亓刃」據王弼本補，依乙本習慣寫「亓」；和空隙相合。|Supplied from: silk copy A. Has no spot that would take its blade. Usage: copy A keeps only 无所容; the last two characters come from the Wang Bi text, with 亓 as copy B writes it.
 C: 韓非子說，爪和角不只野獸才有：「民獨知兕虎之有爪角也，而莫知萬物之盡有爪角也，不免於萬物之害。」風露、刑法、爭鬥、貪吃好色引起的病，都有它們的「爪角」。所以真正的保護不是鎧甲，而是不去招惹這些傷害。
 CE: Han Feizi says that beasts are not the only things with claws and horns: "People know only that rhinoceros and tiger have claws and horns. None of them knows that all the ten thousand things have claws and horns, and so they do not escape the harm of the ten thousand things." Wind and dew, the penal law, quarrels, the illnesses that come of indulgence all have their claws and horns. The real protection is not armor but giving such harm no occasion.
-K: 椯（補字）。維基文庫作「投」，1980年釋文作「椯」，讀作「揣」；甲本照片支持「椯」。
-KE: Reading: 椯 (supplied from copy A). Wikisource has 投, the 1980 edition 椯, read as 揣; the photograph of copy A supports 椯.
+K: 椯（補字）。維基文庫作「投」；1980年和2014年兩種整理本都作「椯」，1980年整理本讀作「揣」。甲本照片也支持「椯」。
+KE: Reading: 椯 (supplied from copy A). Wikisource has 投; the 1980 and 2014 editions both have 椯, which the 1980 edition reads as 揣. The photograph of copy A supports 椯.
 
 ---
 T: 〔夫何故〕也？~以亓无〔死地焉〕。

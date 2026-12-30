@@ -56,8 +56,8 @@ D: 有兩個問題。一、「歙歙」是什麼樣子？王弼說「心無所�
 DE: There are two questions. First, what does 歙歙 describe? Wang Bi says "the mind has nothing it is set on", no position fixed beforehand. Heshang Gong's text has 怵怵 and explains "always fearful, and in wealth and rank not daring to be proud or lavish", that is, on guard and afraid. Yan Zun's text has 惵惵, which is also a word for being afraid; Lu Deming cites a Master Gu who likewise says "looking endangered and afraid". Fu Yi's text has 殲梟焉, of which it is hard to make sense. Second, where does the line divide? Yan Zun's 惵惵為天下渾心 can be read in one breath. But both silk copies have 焉 after the doubled word, and Wang Bi's note also says "toward all under heaven the sage is 歙歙焉" and "for all under heaven makes the mind cloudy", each with its own 焉. So there should be a pause after 焉, and two things are said: the sage has no fixed views; and for the sake of all under heaven he or she does not draw lines too sharply. Wang Bi explains the second as "intending neither to favor nor to reject". This book follows Wang Bi.
 C: 河上公把「渾其心」講得很生動：「若愚闇不通也」，看起來像又笨又不明白。這是為了百姓才這樣，不是真的糊塗。
 CE: Heshang Gong gives a lively picture of the clouded mind: "as if dull and dim and not understanding". The sage does this for the people's sake and is not really muddled.
-K: 𦔻、欱。維基文庫作「聖」、「歙」，1980年釋文作一個罕見字（讀作「聖」）和「欱」；據帛書照片作「𦔻」、「欱」。
-KE: Readings: 𦔻, 欱. Wikisource has 聖 and 歙; the 1980 edition has a rare character, read as 聖, and 欱. The silk photograph supports 𦔻 and 欱.
+K: 𦔻、欱。維基文庫作「聖」、「歙」；1980年和2014年兩種整理本都作「𦔻」（讀作「聖」）、「欱」（讀作「歙」），帛書照片也相合。
+KE: Readings: 𦔻, 欱. Wikisource has 聖 and 歙; the 1980 and 2014 editions both have 𦔻 (read as 聖) and 欱 (read as 歙), and the silk photograph agrees.
 
 ---
 T: 〔百〕生皆注亓〔耳目焉，/聖人皆咳之〕。

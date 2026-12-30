@@ -43,8 +43,8 @@ N: 不穀|ㄅㄨˋ ㄍㄨˇ|不善。「穀」本來是糧食，也有「美善�
 N: 以|ㄧˇ|用、拿。後面省去了「之」：「以之自名」，用這些詞來稱呼自己。|To use. Usage: the object 之 "these words" is left out.
 C: 河上公：「孤寡不轂者，不祥之名，而王公以為稱者，處謙卑，法空虛和柔。」這是不吉利的稱呼，地位最高的人卻拿來稱自己，是要守住謙卑，效法空虛柔和。
 CE: Heshang Gong: "'Orphaned, alone, no hub' are ill-omened names; that kings and dukes take them as their titles is in order to stay humble and to model themselves on what is empty, harmonious and soft."
-K: 唯、穀。「唯」：維基文庫和1980年釋文都有；帛書照片上只剩邊緣的殘筆，認不出來，今從兩種釋文，存疑。「穀」：維基文庫作「穀」，1980年釋文印的是另一個字形，讀作「穀」；照片上乙本不清楚，甲本這一句很清楚，沒有右邊的「殳」。今依兩種釋文的讀法作「穀」，乙本字形存疑。
-KE: Readings: 唯, 穀. 唯: in both Wikisource and the 1980 edition; the silk photograph shows only slivers at the edge, too little to read. We follow the two transcriptions; uncertain. 穀: Wikisource has 穀; the 1980 edition prints a different form and reads it as 穀. Copy B is unclear in the photograph; copy A is clear in this line and lacks the right-hand part 殳. We print the word both transcriptions agree on; the form in copy B is uncertain.
+K: 唯、穀。「唯」：維基文庫、1980年和2014年的整理本都有；帛書照片上只剩邊緣的殘筆，今從各本。「穀」：維基文庫作「穀」；1980年和2014年兩種整理本印的都是沒有右邊「殳」的寫法，讀作「穀」。這個字形電腦打不出來，今印「穀」。
+KE: Readings: 唯, 穀. 唯: in Wikisource and in the 1980 and 2014 editions; the silk photograph shows only slivers at the edge. We follow the editions. 穀: Wikisource has 穀; the 1980 and 2014 editions both print a form without the right-hand part 殳 and read it as 穀. That form cannot be typed, so we print 穀.
 
 ---
 T: 〔勿或〕〔益之而〕云，/云之而益。

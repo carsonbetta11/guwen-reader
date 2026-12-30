@@ -73,6 +73,7 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 .pyc{display:none;font-family:"Iowan Old Style","Palatino","Georgia",serif;letter-spacing:0}
 :root[data-py=on] .pyc{display:inline}
 .colophon{margin-top:56px;padding-top:20px;border-top:1px solid var(--rule);font-size:14px;color:var(--soft);display:grid;gap:6px;max-width:68ch}
+.colophon a{color:inherit}
 .colophon b{color:var(--ink);font-weight:500}
 
 /* study panel */
@@ -309,7 +310,7 @@ const renderChapter=()=>{
  const src=chap.source||{};
  $('#main').innerHTML='<div class="title"><h1>'+esc(chap.title)+'</h1></div>'+
   '<div class="text">'+paras.filter(Boolean).map(p=>'<p class="para">'+p.join('')+'</p>').join('')+'</div>'+
-  '<div class="colophon"><div><b>底本</b>　'+esc(src.text)+'</div><div><b>注疏</b>　'+esc(src.commentary)+'</div><div><b>注音</b>　'+esc(src.zhuyin)+'</div><div><b>拼音</b>　由上列已核對的注音逐音節轉成漢語拼音（不從漢字另行推斷），再與教育部辭典所列拼音逐一比對。</div><div><b>繁簡</b>　側欄的簡體由 OpenCC（opencc-js，MIT 授權）自臺灣繁體轉換；正文一律繁體。</div><div><b>字卡</b>　教育部《重編國語辭典修訂本》，CC BY-ND 3.0 TW；中文釋義原文照錄，英文為本書所加。</div><div>白話與英文為本書自譯。</div></div>';
+  '<div class="colophon"><div><b>底本</b>　'+esc(src.text)+'</div><div><b>注疏</b>　'+esc(src.commentary)+'</div><div><b>注音</b>　'+esc(src.zhuyin)+'</div><div><b>拼音</b>　由上列已核對的注音逐音節轉成漢語拼音（不從漢字另行推斷），再與教育部辭典所列拼音逐一比對。</div><div><b>繁簡</b>　側欄的簡體由 OpenCC（opencc-js）自臺灣繁體轉換；正文、字卡與所引教育部釋義一律繁體。</div><div><b>字卡</b>　教育部《重編國語辭典修訂本》，CC BY-ND 3.0 TW；中文釋義原文照錄，英文為本書所加。</div><div><b>字型</b>　全字庫正楷體（TW-Kai），國家發展委員會，政府資料開放授權條款第1版。</div><div>白話與英文為本書自譯。</div><div><a href="credits.html">來源與授權・Sources and licences</a></div></div>';
  document.title=chap.title+'・莊子 Reader';
  renderMenu(); cur=-1; pinned=false; renderPanel();
 };
@@ -373,12 +374,16 @@ new MutationObserver(()=>{if(cur>=0)renderPanel();}).observe(root,{attributes:tr
 /* sidebar: 繁/简 (OpenCC, Taiwan standard -> Simplified; the main text always stays Traditional) and copy */
 let occ=null, occP=null;
 const loadOCC=()=>occP||(occP=new Promise((res,rej)=>{const sc=document.createElement('script');sc.src='lib/opencc-t2cn.js';sc.onload=()=>{try{occ=OpenCC.Converter({from:'tw',to:'cn'});res(occ);}catch(e){rej(e);}};sc.onerror=()=>{occP=null;rej(new Error('load'));};document.head.appendChild(sc);}));
+/* 教育部 definitions must never be shown in simplified form (their 使用說明): the 字卡 is never converted,
+   and definitions quoted after 「教育部」 in the notes keep their traditional characters */
+const moeSpans=s=>{const out=[],re=/教育部/g;let m;while((m=re.exec(s))){let d=0,st0=-1,i=m.index;for(;i<s.length;i++){const ch=s[i];if(ch==='「'){if(!d++)st0=i;}else if(ch==='」'){if(d&&!--d)out.push([st0,i+1]);}else if(!d&&/[。；\n]/.test(ch))break;}re.lastIndex=Math.max(i,m.index+3);}return out;};
+const convKeep=s=>{const v=occ(s),sp=moeSpans(s);if(!sp.length)return v;if(v.length!==s.length)return s;let r='',p=0;for(const [a,b] of sp){r+=v.slice(p,a)+s.slice(a,b);p=b;}return r+v.slice(p);};
 const convTree=(rootEl)=>{
  // the classical sentence: convert as one string so OpenCC sees whole words, then put each character back
  rootEl.querySelectorAll('.orig').forEach(o=>{const hs=[...o.querySelectorAll('.ch .h')];const src=hs.map(h=>h.textContent).join('');const out=[...occ(src)];if(out.length===hs.length)hs.forEach((h,i)=>h.textContent=out[i]);else hs.forEach(h=>h.textContent=occ(h.textContent));});
  const w=document.createTreeWalker(rootEl,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('[lang=en],.z,.py,.pyc,.orig')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
  const ns=[];while(w.nextNode())ns.push(w.currentNode);
- ns.forEach(n=>{const v=occ(n.nodeValue);if(v!==n.nodeValue)n.nodeValue=v;});
+ ns.forEach(n=>{const v=convKeep(n.nodeValue);if(v!==n.nodeValue)n.nodeValue=v;});
  rootEl.querySelectorAll('[lang="zh-Hant"]').forEach(e=>e.setAttribute('lang','zh-Hans'));
 };
 const applySC=rootEl=>{
@@ -412,7 +417,7 @@ const ccHTML=c=>{
   if(r.s) h+='<ol>'+r.s.map(([p,zh,en])=>'<li>'+(p?'<span class="pos" title="'+esc(P[p]||'')+'">'+esc(p)+(P[p]?' '+esc(P[p]):'')+'</span>':'')+'<span lang="zh-Hant">'+esc(zh)+'</span>'+(en?'<span class="e" lang="en">'+esc(en)+'</span>':'')+'</li>').join('')+'</ol>';
   h+='</div>';
  }
- return h+'<p class="src">教育部《重編國語辭典修訂本》</p>';
+ return h+'<p class="src">教育部《重編國語辭典修訂本》・英文為本書所加，非官方翻譯</p>';
 };
 /* the card never covers its character: below it, else above it, else (short screens) beside it */
 let ccAt=0;
@@ -446,7 +451,7 @@ const showCC=async el=>{
  document.querySelectorAll('.ch.cc-on').forEach(e=>e.classList.remove('cc-on'));
  ccFor=el; el.classList.add('cc-on');
  const c=el.dataset.c||el.querySelector('.h').textContent;
- const fill=()=>{cc.innerHTML=ccHTML(c); if(el.closest('.panel')) applySC(cc); else cc.removeAttribute('lang');};
+ const fill=()=>{cc.innerHTML=ccHTML(c); cc.setAttribute('lang','zh-Hant');};
  fill(); cc.hidden=false; cc.scrollTop=0; placeCC(el);
  if(!DICT){await loadDict(); if(ccFor===el){fill(); placeCC(el);}}
 };

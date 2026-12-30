@@ -607,7 +607,7 @@ N: 乎哉|ㄏㄨ ㄗㄞ|疑問加感嘆的語氣詞連用。|Stacked final parti
 T: 彼是莫得其偶，謂之道樞。
 Z: ㄅㄧˇ ㄕˋ ㄇㄛˋ ㄉㄜˊ ㄑㄧˊ ㄡˇ ㄨㄟˋ ㄓ ㄉㄠˋ ㄕㄨ
 B: 「那」和「這」都找不到與自己相對的一方，這叫做道的樞紐。
-E: Where that and this no longer find their opposites: this is called the pivot of the Way.
+E: That and this are each left without a counterpart, and this is named the pivot of the Way.
 N: 偶|ㄡˇ|相對的一方。郭象、成疏：「偶，對也。」|Counterpart, opposite.
 N: 道樞|ㄉㄠˋ ㄕㄨ|道的樞紐。「樞」是門的轉軸；郭象：「樞，要也。」教育部「樞」釋為「中心部分、重要關鍵」，正引本句。宋末元初羅勉道《南華真經循本》說：「彼是不對立，則無是非矣，此謂之道樞」；清代郭嵩燾（郭慶藩《莊子集釋》引）說：「是非兩化而道存焉，故曰道樞。」|The pivot of the Way. Usage: 樞 is the pivot on which a door turns. Guo Songtao (Qing): right and wrong both dissolve and the Way remains.
 C: 郭象：「彼是相對，而聖人兩順之。故無心者與物冥，而未嘗有對於天下也。」
@@ -1800,7 +1800,7 @@ CE: Cheng Xuanying: "Since waking and dreaming have no fixed certainty, how coul
 T: 周與胡蝶，則必有分矣，此之謂物化。
 Z: ㄓㄡ ㄩˇ ㄏㄨˊ ㄉㄧㄝˊ ㄗㄜˊ ㄅㄧˋ ㄧㄡˇ ㄈㄣ ㄧˇ ㄘˇ ㄓ ㄨㄟˋ ㄨˋ ㄏㄨㄚˋ
 B: 莊周和蝴蝶，一定是有分別的，這就叫做「物化」。
-E: Between Zhou and the butterfly there must be some distinction. This is called the transformation of things.
+E: Yet Zhou and a butterfly are surely divided from one another; this is what is meant by things transforming.
 N: 與|ㄩˇ|和、跟（連詞，不是上句的語氣詞）。|And (conjunction). Usage: here 與 links two nouns, unlike the question particle above.
 N: 分|ㄈㄣ|分別、界限。成疏：「亦不無崖分也」。|Distinction, division.
 N: 物化|ㄨˋ ㄏㄨㄚˋ|萬物之間的轉化，此物化為彼物。成疏：「故知生死往來，物理之變化也。」|The transformation of things: one thing turning into another.

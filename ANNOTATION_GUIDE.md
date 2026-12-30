@@ -1,4 +1,4 @@
-# 莊子 Reader — Annotation Guide
+# 古文 Reader — Annotation Guide
 
 Where the project stands, what comes next and ideas for later: [ROADMAP.md](ROADMAP.md).
 
@@ -48,7 +48,7 @@ src/                       authoring source and scripts (NOT loaded by the page;
 
 **Raw sources (Chris, 2026-12-29).** With every chapter, commit every fetched file under `sources/` and add its terms to `CREDITS.md`. Remove modern editors' collation notes and prefaces from any digital edition before committing it (copyright). Never commit a modern translation or commentary. A source whose terms forbid republishing is not committed: tell Chris.
 
-**Where the app lives (since 2026-12-29).** GitHub repository `carsonbetta11/zhuangzi-reader`, branch `main`; GitHub Pages serves it at https://carsonbetta11.github.io/zhuangzi-reader/. "Publish" means commit and push to `main` (the repository root is the site, plus this guide and `src/`), wait for the Pages build, then check the live page. The old claude.ai artifact is a frozen copy from before the move: do not add chapters to it. The repository is public and is meant as a gift to Taoists and Chinese learners. It holds everything, raw sources included (under `sources/`, left out of the website by `_config.yml`); never commit anything personal.
+**Where the app lives (since 2026-12-29).** GitHub repository `carsonbetta11/guwen-reader`, branch `main`; GitHub Pages serves it at https://carsonbetta11.github.io/guwen-reader/. "Publish" means commit and push to `main` (the repository root is the site, plus this guide and `src/`), wait for the Pages build, then check the live page. The old claude.ai artifact is a frozen copy from before the move: do not add chapters to it. The repository is public and is meant as a gift to Taoists and Chinese learners. It holds everything, raw sources included (under `sources/`, left out of the website by `_config.yml`); never commit anything personal.
 
 **Working from the repository alone.** Clone it. The scripts expect a `site/` folder beside `src/`, so in a scratch folder copy `index.html`, `chapters/`, `fonts/` and `lib/` into `site/` and `src/` into `src/`, run `python3 -I src/build.py` etc. as in §8, then copy the results back into the clone and push. `chapters/index.json` keeps its order lists on one line each: insert new entries as text instead of rewriting the file with a JSON tool.
 

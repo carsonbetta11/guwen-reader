@@ -11,7 +11,7 @@ for c,z,t,zh in W:
     L.append([zh,E[c][i]]); o.append((c,z,t,zh,E[c][i]))
 assert all(cnt[c]==len(E[c]) for c in cnt) and set(cnt)==set(E),(cnt,)
 for c,b in V.items(): d[c]=json.loads(json.dumps(d[b])); 
-O=json.load(open('/home/user/zhuangzi-reader/src/dict/dict-en.json'))
+O=json.load(open('/home/user/guwen-reader/src/dict/dict-en.json'))
 for c in ['慈','儉','捨','配','威','狎','虆','宵','褱','尚']:
     for z,L in O[c].items():
         if c in('宵','褱','尚'): L=[x for x in L if '(=' in x[1]]

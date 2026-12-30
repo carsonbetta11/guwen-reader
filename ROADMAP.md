@@ -2,7 +2,7 @@
 
 Start here after a long break, or if you are an AI tool that has never seen this project. Last updated 2026-12-30. Update it whenever something below is finished, decided or dropped.
 
-**What this is:** a free reading site for the 老子 and the 莊子, for intermediate to advanced learners of Chinese: https://carsonbetta11.github.io/zhuangzi-reader/. Each sentence has zhuyin or pinyin, modern Chinese, English, word notes, disputed readings, commentary and dictionary cards. Everything needed to continue is in this repository.
+**What this is:** a free reading site for the 老子 and the 莊子, for intermediate to advanced learners of Chinese: https://carsonbetta11.github.io/guwen-reader/. Each sentence has zhuyin or pinyin, modern Chinese, English, word notes, disputed readings, commentary and dictionary cards. Everything needed to continue is in this repository.
 
 ## Where it stands
 
@@ -12,6 +12,8 @@ Start here after a long break, or if you are an AI tool that has never seen this
 | 莊子, Inner Chapters | 逍遙遊, 齊物論, 養生主, 人間世 | 德充符, 大宗師, 應帝王 |
 
 The reader itself is complete: search, two fonts, light and dark, a first-visit guide, phone and tablet layouts.
+
+**The old address.** Until 2026-12-30 this repository was called `zhuangzi-reader`. A second, tiny repository now has that name and only sends visitors on to the same page and chapter here, so links people have already shared keep working. It must stay, with its GitHub Pages turned on. Never put the reader in it.
 
 ## Next, already agreed
 

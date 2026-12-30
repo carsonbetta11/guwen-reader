@@ -12,6 +12,8 @@ licence.
 
 NOT covered by this licence (each keeps its own terms, see CREDITS.md):
 - the classical source texts and commentaries, and everything under sources/
+- passages quoted from other people's works inside the chapters and the study
+  notes (commentators, modern scholars, the 教育部 dictionary)
 - the 教育部 dictionary data, including its definitions in chapters/dict.json,
   and the English renderings of those definitions (chapters/dict.json,
   src/dict/dict-en.json)

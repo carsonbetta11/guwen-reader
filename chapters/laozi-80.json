@@ -1,0 +1,700 @@
+{
+ "id": "laozi80",
+ "order": 80,
+ "section": "德經",
+ "title": "小國寡民",
+ "title_full": "小國寡民（今本第八十章）",
+ "title_en": "A Little State, Not Many People",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。維基文庫和1980年整理本留作缺文、而2014年整理本從反印墨跡、殘片或殘筆讀出的字，從2014年整理本，並在校字中說明。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（又、周、无、亓等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章只補了「聲相」兩個字，據甲本。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《莊子．胠篋》、《史記．貨殖列傳》、《淮南子．齊俗訓》、《易傳．繫辭下》：維基文庫。「十百人器」和「遠徙」的現代討論，據白奚〈「小國寡民」與老子的社會改造方案〉（《安徽大學學報（哲學社會科學版）》2000年第4期），俞樾、張松如、高明的說法都由此文轉引；1980年和2014年整理者的意見，據兩書的注釋。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-30"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi80-001",
+   "paragraph": 1,
+   "text": "小國寡民，使有十百人器而勿用，使民重死而遠徙。",
+   "chars": [
+    {
+     "c": "小",
+     "zhuyin": "ㄒㄧㄠˇ",
+     "pinyin": "xiǎo"
+    },
+    {
+     "c": "國",
+     "zhuyin": "ㄍㄨㄛˊ",
+     "pinyin": "guó"
+    },
+    {
+     "c": "寡",
+     "zhuyin": "ㄍㄨㄚˇ",
+     "pinyin": "guǎ"
+    },
+    {
+     "c": "民",
+     "zhuyin": "ㄇㄧㄣˊ",
+     "pinyin": "mín"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "使",
+     "zhuyin": "ㄕˇ",
+     "pinyin": "shǐ"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "十",
+     "zhuyin": "ㄕˊ",
+     "pinyin": "shí"
+    },
+    {
+     "c": "百",
+     "zhuyin": "ㄅㄞˇ",
+     "pinyin": "bǎi"
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "器",
+     "zhuyin": "ㄑㄧˋ",
+     "pinyin": "qì",
+     "br": "half"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "勿",
+     "zhuyin": "ㄨˋ",
+     "pinyin": "wù"
+    },
+    {
+     "c": "用",
+     "zhuyin": "ㄩㄥˋ",
+     "pinyin": "yòng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "使",
+     "zhuyin": "ㄕˇ",
+     "pinyin": "shǐ"
+    },
+    {
+     "c": "民",
+     "zhuyin": "ㄇㄧㄣˊ",
+     "pinyin": "mín"
+    },
+    {
+     "c": "重",
+     "zhuyin": "ㄓㄨㄥˋ",
+     "pinyin": "zhòng"
+    },
+    {
+     "c": "死",
+     "zhuyin": "ㄙˇ",
+     "pinyin": "sǐ",
+     "br": "half"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "遠",
+     "zhuyin": "ㄩㄢˋ",
+     "pinyin": "yuàn"
+    },
+    {
+     "c": "徙",
+     "zhuyin": "ㄒㄧˇ",
+     "pinyin": "xǐ"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "小小的國家，少少的人民。讓那裡有能抵十人、百人的器具，卻不要去用；讓人民把死看得很重，遠遠避開遷徙這種事。",
+   "english": "A little state, with not many people in it. Let there be tools that do the work of ten or a hundred, and let them not be used; let the people take death as a weighty matter, and stay well clear of moving away.",
+   "notes": [
+    {
+     "term": "小國寡民",
+     "zhuyin": "ㄒㄧㄠˇ ㄍㄨㄛˊ ㄍㄨㄚˇ ㄇㄧㄣˊ",
+     "pinyin": "xiǎo guó guǎ mín",
+     "gloss": "國家小，人民少。「寡」是少，不是「寡婦」的寡。甲本作「小邦寡民」，乙本作「國」；一般認為是避漢高祖劉邦的名字。這四個字後來成了成語。",
+     "gloss_en": "A small state with few people. Usage: 寡 is \"few\" here, not \"widow\". Copy A has 邦 for 國; the change is usually explained as avoiding the name of the Han founder, Liu Bang."
+    },
+    {
+     "term": "使",
+     "zhuyin": "ㄕˇ",
+     "pinyin": "shǐ",
+     "gloss": "讓、叫。它管到自己這一行的行尾：第一個管「有十百人器而勿用」，第二個管「民重死而遠徙」。下一句的「又周車」、「有甲兵」前面沒有「使」，說的是那裡的情形；到「使民復結繩」又用一個「使」，提出另一件要做的事；這個「使」也可以一直管到後面的「甘亓食……安亓居」。",
+     "gloss_en": "To let, to have (someone do). Usage: each 使 governs its own line to the end. The lines about boats and weapons in the next sentence have no 使 and describe how things are there; a new 使 then opens the line about knots, and it can be taken to reach on through the four short lines about food, clothes, customs and homes."
+    },
+    {
+     "term": "十百人器",
+     "zhuyin": "ㄕˊ ㄅㄞˇ ㄖㄣˊ ㄑㄧˋ",
+     "pinyin": "shí bǎi rén qì",
+     "gloss": "抵得上十人、百人的器具。「器」是用具。甲本作「十百人之器」，多一個「之」，意思更清楚。王弼、嚴遵、傅奕本作「什伯之器」，沒有「人」字，講法就多了，見爭議說明。",
+     "gloss_en": "Tools worth ten or a hundred people. Usage: 器 is a tool or implement. Copy A has 十百人之器, with 之, which makes the link plainer. Wang Bi, Yan Zun and Fu Yi have 什伯之器, without 人 \"people\"; see the dispute note."
+    },
+    {
+     "term": "勿用",
+     "zhuyin": "ㄨˋ ㄩㄥˋ",
+     "pinyin": "wù yòng",
+     "gloss": "不要去用它。「勿」是「不要」，帶有禁止的語氣，後面常省去賓語「它」。甲本用「毋」，也是「不要」；王弼等本作「不用」，只是說不用。",
+     "gloss_en": "Do not use them. Usage: 勿 forbids, \"do not\", and often leaves out the object \"it, them\". Copy A has 毋, also \"do not\"; the received texts have the plain 不 \"not\"."
+    },
+    {
+     "term": "重死",
+     "zhuyin": "ㄓㄨㄥˋ ㄙˇ",
+     "pinyin": "zhòng sǐ",
+     "gloss": "把死看得很重，也就是愛惜生命，不輕易冒險。「重」是動詞，「以……為重」。河上公說「重死而貪生」，王弼說「惟身是寶」。",
+     "gloss_en": "To treat death as a weighty matter, that is, to value one's life and not risk it lightly. Usage: 重 \"heavy\" is used as a verb, \"to regard as weighty\"."
+    },
+    {
+     "term": "遠徙",
+     "zhuyin": "ㄩㄢˋ ㄒㄧˇ",
+     "pinyin": "yuàn xǐ",
+     "gloss": "遠離遷徙，不搬走。「徙」是搬遷。「遠」在這裡當動詞，避開、不接近，讀ㄩㄢˋ，不讀ㄩㄢˇ，跟《論語》「敬鬼神而遠之」的「遠」一樣。帛書沒有「不」字，見爭議說明。甲本寫成「遠送」，一般認為「送」是「徙」的誤字。",
+     "gloss_en": "To keep away from moving house. Usage: 徙 is \"to move, migrate\". 遠 is a verb here, \"to keep at a distance\", read ㄩㄢˋ, not ㄩㄢˇ \"far\". The silk has no 不 \"not\"; see the dispute note. Copy A has 送, usually taken as a slip for 徙."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "一、「十百人器」是什麼？王弼、嚴遵、傅奕本作「什伯之器」。王弼沒有說是哪一種器具。「什伯」是軍隊十人、百人的編制，所以清代俞樾說這是兵器，現代學者張松如則說是各種器具（據白奚的論文）。河上公本多一個「人」字，斷作「使有什伯，人之器而不用」：前半是把人民編組，後半是不徵調人民，不誤農時。帛書兩本都有「人」，白奚認為解作兵器就講不通，應是功效十倍、百倍的器械；2014年的整理者贊成高明相近的講法，並認為傳世本漏了「人」字；1980年的整理者則想到禮器。本書依前一種，因為下文另有「甲兵」。二、「遠徙」還是「不遠徙」？王弼、河上公、嚴遵、傅奕本都有「不」，「遠」是「遠近」的遠：不搬到遠處去。帛書兩本都沒有「不」。據白奚引述，高明把「遠」讀作動詞「疏遠、離開」，認為後來的人誤解成「遠近」，才加上「不」字。1980年的整理者也把「遠」看作動詞，和「重」並列。本書也依動詞的讀法，因為如果把「遠」當「遠近」，就成了要人民搬到遠處去，跟下文「安亓居」、「不相往來」矛盾。",
+   "disputed_note_en": "(1) What are the 十百人器? Wang Bi, Yan Zun and Fu Yi have 什伯之器. Wang Bi does not say what kind they are. 什伯 are army units of ten and of a hundred, and so, according to a paper by Bai Xi, the Qing scholar Yu Yue took these as weapons, while the modern scholar Zhang Songru takes them as utensils of every kind. Heshang Gong's text has 人 \"people\" as well, and he divides it \"let there be units of ten and a hundred; the people's tools are not used\": the first half puts the people into units, the second says that the ruler does not call people up and take them from the farming season. Both silk copies have 人; Bai Xi holds that \"weapons\" then no longer works, and takes the words as devices that multiply work ten or a hundred times. The editors of 2014 agree with the modern scholar Gao Ming, who likewise explains them as tools that do the work of ten or a hundred people, and they think that 人 dropped out of the received texts; the editors of 1980 think of ritual vessels. This book reads \"tools that do the work of many\"; for armor and weapons are named separately just below. (2) 遠徙 or 不遠徙? Wang Bi, Heshang Gong, Yan Zun and Fu Yi all have 不 \"not\": the people do not move far, with 遠 as \"far\". Neither silk copy has 不. As Bai Xi reports, Gao Ming reads 遠 as a verb, \"to keep away from, leave alone\", and holds that later people misunderstood 遠 as \"far\" and for that reason added 不. The editors of 1980 also take 遠 as a verb, side by side with 重. This book also reads a verb, because with 遠 as \"far\" the line would have the people move far away, against \"restful the homes they live in\" and the last line of the chapter.",
+   "commentary": "這是真的小國，還是比喻？王弼認為是舉例：「國既小，民又寡，尚可使反古，況國大民眾乎？」小國都能回到古代的樣子，大國更可以。河上公認為是態度：「聖人雖治大國，猶以為小，儉約不奢泰。民雖眾，猶若寡少，不敢勞之也。」國家再大，也當作小國來治，不敢勞動人民。嚴遵則真的從小國的處境說起：夾在大國中間，「小國者危亡之樞而安寧之機也」，危險和安寧都從這裡轉出來。",
+   "commentary_en": "Is this a real small state, or a figure? For Wang Bi it is an example: \"If the state is small and its people few, and even so it can be brought back to antiquity, how much more a large state with many people!\" For Heshang Gong it is an attitude: \"Though the sage governs a great state, he treats it as small and is frugal, not extravagant. Though the people are many, he treats them as few and does not dare to wear them out.\" Yan Zun starts from the actual plight of a small state caught between large ones: \"a small state is the pivot of danger and ruin, and the trigger of peace\"; it can turn either way."
+  },
+  {
+   "id": "laozi80-002",
+   "paragraph": 1,
+   "text": "又周車无所乘之，有甲兵无所陳之。使民復結繩而用之。",
+   "chars": [
+    {
+     "c": "又",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "周",
+     "zhuyin": "ㄓㄡ",
+     "pinyin": "zhōu"
+    },
+    {
+     "c": "車",
+     "zhuyin": "ㄔㄜ",
+     "pinyin": "chē",
+     "br": "half"
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "所",
+     "zhuyin": "ㄙㄨㄛˇ",
+     "pinyin": "suǒ"
+    },
+    {
+     "c": "乘",
+     "zhuyin": "ㄔㄥˊ",
+     "pinyin": "chéng"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "甲",
+     "zhuyin": "ㄐㄧㄚˇ",
+     "pinyin": "jiǎ"
+    },
+    {
+     "c": "兵",
+     "zhuyin": "ㄅㄧㄥ",
+     "pinyin": "bīng",
+     "br": "half"
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "所",
+     "zhuyin": "ㄙㄨㄛˇ",
+     "pinyin": "suǒ"
+    },
+    {
+     "c": "陳",
+     "zhuyin": "ㄔㄣˊ",
+     "pinyin": "chén"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "。",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "使",
+     "zhuyin": "ㄕˇ",
+     "pinyin": "shǐ"
+    },
+    {
+     "c": "民",
+     "zhuyin": "ㄇㄧㄣˊ",
+     "pinyin": "mín"
+    },
+    {
+     "c": "復",
+     "zhuyin": "ㄈㄨˋ",
+     "pinyin": "fù"
+    },
+    {
+     "c": "結",
+     "zhuyin": "ㄐㄧㄝˊ",
+     "pinyin": "jié"
+    },
+    {
+     "c": "繩",
+     "zhuyin": "ㄕㄥˊ",
+     "pinyin": "shéng",
+     "br": "half"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "用",
+     "zhuyin": "ㄩㄥˋ",
+     "pinyin": "yòng"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "有船有車，卻沒有要坐著去的地方；有鎧甲兵器，卻沒有要擺開它的地方。讓人民回到在繩子上打結、用它來記事的日子。",
+   "english": "There are boats and carts, and nowhere to ride them to; there are armor and weapons, and nowhere to draw them up. Let the people go back to tying knots in rope, and make use of that.",
+   "notes": [
+    {
+     "term": "又",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu",
+     "gloss": "通假：又 → 有。存在、擁有。讀ㄧㄡˇ，不讀ㄧㄡˋ。《說文》說「有」是「从月又聲」，「又」是「有」的聲旁。同一句後面「有甲兵」就寫「有」，可見是同一個詞；甲本兩處都作「有」。王弼、河上公、嚴遵、傅奕本作「雖有」，多一個「雖」（即使）。",
+     "gloss_en": "Loan character: 又 → 有. There are. Read ㄧㄡˇ, not ㄧㄡˋ. Usage: 又 \"again\" is the phonetic part of 有. The next line of the same sentence writes 有, and copy A has 有 both times. The received texts have 雖有 \"even though there are\"."
+    },
+    {
+     "term": "周車",
+     "zhuyin": "ㄓㄡ ㄔㄜ",
+     "pinyin": "zhōu chē",
+     "gloss": "通假：周 → 舟。船和車。「周」和「舟」同音，所以借用，意思沒有關係：《說文》「周，密也」，「舟，船也」。證據是後面的「車」和「乘」，還有王弼、河上公、嚴遵、傅奕本都作「舟輿」（「輿」也是車）。甲本次序相反，作「車周」，也寫「周」。",
+     "gloss_en": "Loan character: 周 → 舟. Boats and carts. Usage: 周 \"close, complete\" and 舟 \"boat\" sound the same. The received texts have 舟輿, 輿 being another word for a cart. Copy A has the two in the other order, 車周, also written with 周."
+    },
+    {
+     "term": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "gloss": "異體字：无 → 無。沒有；兩個都是。",
+     "gloss_en": "Variant form: 无 → 無. There is not; both in this sentence."
+    },
+    {
+     "term": "所",
+     "zhuyin": "ㄙㄨㄛˇ",
+     "pinyin": "suǒ",
+     "gloss": "「所」加動詞，變成名詞性的詞組：「所乘之」是坐它去的地方、用它的場合。「无所乘之」就是用不上。「之」指前面的船車、兵器。",
+     "gloss_en": "Usage: 所 before a verb makes a noun phrase: \"where, or the occasion on which, one rides them\". 无所乘之 is thus \"there is no place for riding them\". 之 is \"them\"."
+    },
+    {
+     "term": "甲兵",
+     "zhuyin": "ㄐㄧㄚˇ ㄅㄧㄥ",
+     "pinyin": "jiǎ bīng",
+     "gloss": "鎧甲和兵器。「兵」是武器，不是士兵。",
+     "gloss_en": "Armor and weapons. Usage: 兵 means \"weapon\" here, not \"soldier\"."
+    },
+    {
+     "term": "陳",
+     "zhuyin": "ㄔㄣˊ",
+     "pinyin": "chén",
+     "gloss": "排列、擺開，把軍備擺出來準備打仗。河上公說用不上的原因是「無怨惡於天下」。",
+     "gloss_en": "To set out, array for battle. Usage: Heshang Gong says there is no need, since the state has no enemies under heaven."
+    },
+    {
+     "term": "復",
+     "zhuyin": "ㄈㄨˋ",
+     "pinyin": "fù",
+     "gloss": "回到、恢復。陸德明「音服，又扶又反」，有兩個讀音：前一個是返回，後一個是「再、又」。兩個意思在這裡都通。王弼本這一句作「使人復結繩」，「民」作「人」。",
+     "gloss_en": "To go back to. Usage: Lu Deming gives two old readings, one for \"return\" and one for \"again\"; either sense fits."
+    },
+    {
+     "term": "結繩",
+     "zhuyin": "ㄐㄧㄝˊ ㄕㄥˊ",
+     "pinyin": "jié shéng",
+     "gloss": "在繩子上打結來記事，是傳說中文字發明以前的辦法。《易傳．繫辭下》：「上古結繩而治，後世聖人易之以書契。」書契就是文字。",
+     "gloss_en": "To tie knots in rope as a record. Usage: said to be how things were recorded before writing. The Appended Statements of the Changes says that later sages replaced the knots with writing."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "〈繫辭〉把文字代替結繩當作進步，這裡卻要走回去。河上公說為什麼：「去文反質，信無欺也」，去掉文飾，回到樸實，人守信用，不會互相欺騙，打個結就夠了。嚴遵說得更具體：「結繩而識期，素情而語事」，打結記住約定的日子，照實說事情。東西不是沒有，是用不上：他說「家有舟輿，無所運乘。戶有甲兵，無所施力」，船車兵器家家都有。",
+   "commentary_en": "The Appended Statements treats the change from knots to writing as progress; here the road runs the other way. Heshang Gong says why: \"Put away ornament and return to plainness; there is trust and no deceit.\" Where people keep their word, a knot is enough. Yan Zun is more concrete: \"They tie knots to keep dates in mind, and speak of matters just as they are.\" It is not that the things are lacking; there is no call for them. \"Each family has boats and carts, and nowhere to drive them; each house has armor and weapons, and nothing to use force on.\""
+  },
+  {
+   "id": "laozi80-003",
+   "paragraph": 2,
+   "text": "甘亓食，美亓服，樂亓俗，安亓居。",
+   "chars": [
+    {
+     "c": "甘",
+     "zhuyin": "ㄍㄢ",
+     "pinyin": "gān"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "食",
+     "zhuyin": "ㄕˊ",
+     "pinyin": "shí"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "美",
+     "zhuyin": "ㄇㄟˇ",
+     "pinyin": "měi"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "服",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "樂",
+     "zhuyin": "ㄌㄜˋ",
+     "pinyin": "lè"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "俗",
+     "zhuyin": "ㄙㄨˊ",
+     "pinyin": "sú"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "安",
+     "zhuyin": "ㄢ",
+     "pinyin": "ān"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "居",
+     "zhuyin": "ㄐㄩ",
+     "pinyin": "jū"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "覺得自己的食物香甜，覺得自己的衣服好看，喜歡自己的風俗，安於自己的住處。",
+   "english": "Sweet to them is the food they have, handsome the clothes they wear, a joy the customs they keep, restful the homes they live in.",
+   "notes": [
+    {
+     "term": "甘、美、樂、安",
+     "zhuyin": "ㄍㄢ ㄇㄟˇ ㄌㄜˋ ㄢ",
+     "pinyin": "gān měi lè ān",
+     "gloss": "這四行沒有自己的主語，說的還是上一句的「民」；上一句的「使民」（讓人民）也可以一直管到這裡。四行句式相同，到下一句的「鄰國」換了主語，才告一段落。",
+     "gloss_en": "Find sweet, find handsome, enjoy, be at ease in. Usage: these four lines have no subject of their own. It is still the people of the sentence above, and its 使民 \"let the people\" can be taken to reach this far. The run ends when the next sentence starts with a new subject, 鄰國."
+    },
+    {
+     "term": "甘、美",
+     "zhuyin": "ㄍㄢ ㄇㄟˇ",
+     "pinyin": "gān měi",
+     "gloss": "覺得……甘甜、覺得……美好。「甘」和「美」本來是形容詞，後面帶了賓語，就變成動詞，意思是「認為它怎麼樣」，文法上叫「意動」。所以不是把食物弄甜，也不一定是食物真的特別好。",
+     "gloss_en": "To find sweet, to find beautiful. Usage: an adjective with an object after it can become a verb meaning \"to regard as\". The food need not be special; the people find it so."
+    },
+    {
+     "term": "樂、安",
+     "zhuyin": "ㄌㄜˋ ㄢ",
+     "pinyin": "lè ān",
+     "gloss": "喜歡、以……為樂；安於、住得安心。用法和「甘」、「美」一樣。「樂」讀ㄌㄜˋ，陸德明「音洛」。",
+     "gloss_en": "To take joy in; to be at ease in. Usage: used in the same way as 甘 and 美. 樂 is read ㄌㄜˋ."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。他們自己的，指上一句的「民」；四個都是。教育部辭典說「亓」是「其的古字」。",
+     "gloss_en": "Variant form: 亓 → 其. Their own, the people's; all four. Usage: an old way of writing 其."
+    },
+    {
+     "term": "食、服",
+     "zhuyin": "ㄕˊ ㄈㄨˊ",
+     "pinyin": "shí fú",
+     "gloss": "食物、衣服，在這裡都是名詞。",
+     "gloss_en": "Food; clothes. Usage: both are nouns here, not \"to eat\" and \"to obey\"."
+    },
+    {
+     "term": "俗",
+     "zhuyin": "ㄙㄨˊ",
+     "pinyin": "sú",
+     "gloss": "風俗習慣，《說文》：「俗，習也。」不是「俗氣」。帛書兩本和《莊子．胠篋》、嚴遵本的次序是食、服、俗、居；王弼、河上公本「居」在「俗」前；傅奕本和《史記》引文沒有「居」，作「安其俗，樂其業」，多了職業。",
+     "gloss_en": "Customs. Usage: not \"vulgar\". The two silk copies, the Zhuangzi and Yan Zun have the order food, clothes, customs, homes; Wang Bi and Heshang Gong put homes before customs; Fu Yi and the Records of the Historian have customs and work, with no homes."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "河上公認為這四樣本來都很簡單：「甘其蔬食」，「美其惡衣」，「安其茅茨」（茅草屋），「樂其質樸之俗」。不是東西好，是人滿足。他說「不漁食百姓也」，又像是在說君主自己先吃得簡單，不搜刮百姓。王弼對整段只說四個字：「無所欲求」。嚴遵說「無味為甘」，「無文為好」，沒有滋味就是甜，沒有花紋就是好看。《莊子．胠篋》也有這幾句，說的卻是伏戲、神農這些古帝王的「至德之世」，是過去的事；老子這裡用「使」，是現在要做的事。",
+   "commentary_en": "Heshang Gong takes all four as plain things: \"they find their greens sweet\", \"their poor clothes handsome\", they are at ease in \"their thatched huts\", and glad of \"their simple customs\". It is not that the things are fine but that the people are content. When he adds \"and does not prey on the common people\", he seems to have the ruler in mind too, who first eats simply himself. Wang Bi has only four characters for the whole passage: \"There is nothing they desire or seek.\" Yan Zun: \"what has no flavor is sweet\", \"what has no pattern is fine\". The Zhuangzi, \"Rifling Trunks\", has these lines too, but tells them of an \"age of perfect virtue\" under ancient rulers such as Fuxi and Shennong, long past; the Laozi, with its 使 \"let\", speaks of something to be done."
+  },
+  {
+   "id": "laozi80-004",
+   "paragraph": 2,
+   "text": "鄰國相望，雞犬之〔聲相〕聞，民至老死不相往來。",
+   "chars": [
+    {
+     "c": "鄰",
+     "zhuyin": "ㄌㄧㄣˊ",
+     "pinyin": "lín"
+    },
+    {
+     "c": "國",
+     "zhuyin": "ㄍㄨㄛˊ",
+     "pinyin": "guó"
+    },
+    {
+     "c": "相",
+     "zhuyin": "ㄒㄧㄤ",
+     "pinyin": "xiāng"
+    },
+    {
+     "c": "望",
+     "zhuyin": "ㄨㄤˋ",
+     "pinyin": "wàng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "雞",
+     "zhuyin": "ㄐㄧ",
+     "pinyin": "jī"
+    },
+    {
+     "c": "犬",
+     "zhuyin": "ㄑㄩㄢˇ",
+     "pinyin": "quǎn"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "聲",
+     "zhuyin": "ㄕㄥ",
+     "pinyin": "shēng",
+     "fill": true
+    },
+    {
+     "c": "相",
+     "zhuyin": "ㄒㄧㄤ",
+     "pinyin": "xiāng",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "聞",
+     "zhuyin": "ㄨㄣˊ",
+     "pinyin": "wén"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "民",
+     "zhuyin": "ㄇㄧㄣˊ",
+     "pinyin": "mín"
+    },
+    {
+     "c": "至",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì"
+    },
+    {
+     "c": "老",
+     "zhuyin": "ㄌㄠˇ",
+     "pinyin": "lǎo"
+    },
+    {
+     "c": "死",
+     "zhuyin": "ㄙˇ",
+     "pinyin": "sǐ",
+     "br": "half"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "相",
+     "zhuyin": "ㄒㄧㄤ",
+     "pinyin": "xiāng"
+    },
+    {
+     "c": "往",
+     "zhuyin": "ㄨㄤˇ",
+     "pinyin": "wǎng"
+    },
+    {
+     "c": "來",
+     "zhuyin": "ㄌㄞˊ",
+     "pinyin": "lái"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "鄰近的國家互相看得見，雞和狗的叫聲互相聽得到，人民卻一直到老、到死，都不互相來往。",
+   "english": "The next state is near enough to see, its roosters and dogs near enough to hear, and still the people grow old and die without going back and forth.",
+   "notes": [
+    {
+     "term": "聲相",
+     "zhuyin": "ㄕㄥ ㄒㄧㄤ",
+     "pinyin": "shēng xiāng",
+     "gloss": "補字：據甲本。叫聲；互相。甲本整句作「雞狗之聲相聞」，王弼、河上公、嚴遵、傅奕本作「雞犬之聲相聞」。",
+     "gloss_en": "Supplied from: silk copy A. \"Sound\"; \"each other\". Usage: the whole line in copy A is 雞狗之聲相聞; the received texts have 雞犬之聲相聞."
+    },
+    {
+     "term": "相望",
+     "zhuyin": "ㄒㄧㄤ ㄨㄤˋ",
+     "pinyin": "xiāng wàng",
+     "gloss": "互相看得見。「望」是向遠處看，不是「希望」。這是說兩國離得很近，河上公說「相去近也」。",
+     "gloss_en": "To be in sight of each other. Usage: 望 is \"to look into the distance\", not \"to hope\". The point is how near the two are."
+    },
+    {
+     "term": "犬",
+     "zhuyin": "ㄑㄩㄢˇ",
+     "pinyin": "quǎn",
+     "gloss": "狗。甲本和《史記》引文作「狗」，《莊子．胠篋》作「雞狗之音」，意思一樣。",
+     "gloss_en": "Dog. Usage: copy A, the Zhuangzi and the Records of the Historian have 狗, the same animal."
+    },
+    {
+     "term": "聞",
+     "zhuyin": "ㄨㄣˊ",
+     "pinyin": "wén",
+     "gloss": "聽見，不是用鼻子聞。「相聞」是互相聽得到。",
+     "gloss_en": "To hear, not \"to smell\". Usage: 相聞 is \"can be heard by each other\"."
+    },
+    {
+     "term": "至",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì",
+     "gloss": "到、直到。「至老死」就是一輩子。",
+     "gloss_en": "To, until. Usage: 至老死 \"until old age and death\" means a whole lifetime."
+    },
+    {
+     "term": "往來",
+     "zhuyin": "ㄨㄤˇ ㄌㄞˊ",
+     "pinyin": "wǎng lái",
+     "gloss": "來往、交往。「往」是去，「來」是來。現在的成語「老死不相往來」就出自這裡，多用來說兩方斷絕交往；這裡沒有不和的意思。",
+     "gloss_en": "To go and come, have dealings. Usage: a modern idiom taken from this line is used of people who have broken off with each other; here there is no quarrel."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "為什麼不來往？河上公說「其無情欲」，沒有想要的東西。《淮南子．齊俗》也說「鄰國相望，雞狗之音相聞」，接著說「足跡不接諸侯之境」，是因為「皆各得其所安」，在自己的地方就安好了。司馬遷寫〈貨殖列傳〉，記載做生意致富的人，開頭先引這一段，引文前面還有「至治之極」（治理得最好的時候），傅奕本也有這四個字，帛書兩本沒有。接著他就反對：「必用此為務，輓近世涂民耳目，則幾無行矣。」人的耳目早就習慣好聽好看的東西，到近代還要塞住人民的耳目照這樣做，幾乎行不通。",
+   "commentary_en": "Why do they not go back and forth? Heshang Gong: \"They have no passions or desires\"; there is nothing they want from there. The Huainanzi, \"Equalizing Customs\", also has neighboring states in sight of each other and within hearing of each other's roosters and dogs, and goes on that \"footprints did not reach the borders of the other lords\" because \"each had found the place where they were at peace\". Sima Qian opens his chapter on people who grew rich by trade with this very passage. His quotation begins with \"the height of perfect order\", as does Fu Yi's text; neither silk copy has these words. Then he disagrees: \"If one insisted on making this one's task, and in recent times stopped up the ears and eyes of the people, it could hardly be carried out at all.\" Ears and eyes have long been used to what is pleasant.",
+   "textual_note": "鄰。帛書寫的是另一種字形，下面是「文」：1980年整理本上面印作「吅」，2014年整理本印作「厸」，都讀作「鄰」。帛書照片上看得見「文」上面有兩個小形，但分不清是哪一種。今印「鄰」。",
+   "textual_note_en": "Reading: 鄰. The silk has another form of the character, with 文 below: the 1980 edition prints 吅 above it, the 2014 edition 厸, and both read it as 鄰. On the silk photograph two small shapes can be seen above 文, but not which they are. We print 鄰."
+  }
+ ],
+ "paragraph_count": 2
+}

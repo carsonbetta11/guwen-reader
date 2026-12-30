@@ -1,0 +1,104 @@
+# 老子・德道經 第六十三章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 為无為，/事〔无事，/味无未〕。
+Z: ㄨㄟˊ ㄨˊ ㄨㄟˊ ㄕˋ ㄨˊ ㄕˋ ㄨㄟˋ ㄨˊ ㄨㄟˋ
+B: 所做的，是不刻意作為；所忙的，是不生事；所品嘗的，是沒有味道的東西。
+E: For your doing, do nothing; for your work, make no work; for your flavour, take what has no flavour.
+N: 无事，味无未|ㄨˊ ㄕˋ ㄨㄟˋ ㄨˊ ㄨㄟˋ|補字：據甲本。乙本從這裡一直殘缺到下面「為大」；甲本這五個字完整，最後一個字就寫作「未」，本書照原樣補上。|Supplied from: silk copy A. "(For work) no work; taste no taste". Usage: copy B is lost from here as far as 為大 below. Copy A has these five characters whole and writes 未 at the end, which we keep.
+N: 為无為|ㄨㄟˊ ㄨˊ ㄨㄟˊ|異體字：无 → 無。第一個「為」是動詞「做」，後面的「无為」是做的內容：不刻意作為。三個「无」都一樣。「為」都讀ㄨㄟˊ。|Variant form: 无 → 無. To do non-doing. Usage: the first 為 is the verb, 无為 "not forcing things" its object. The same 无 comes three times. 為 is read ㄨㄟˊ, "to do".
+N: 事无事|ㄕˋ ㄨˊ ㄕˋ|第一個「事」是動詞「從事、做」，後面的「无事」是不生事、不勞煩人，第四十八、五十七章也有這個詞。三個短句都是這樣：同一個字先當動詞，再當名詞。|To work at making no work. Usage: the first 事 is a verb, "to work at"; 无事 is "to make no work of things", as in chapters 48 and 57. All three phrases are built this way: the same word first as verb, then as noun.
+N: 味|ㄨㄟˋ|品嘗，動詞。教育部收有「品嘗」一義。|To taste, a verb here.
+N: 未|ㄨㄟˋ|通假：未 → 味。味道，名詞。「味」以「未」為聲旁，《說文》：「味：滋味也。从口未聲。」所以借用；同一句裡動詞寫「味」，名詞寫「未」。王弼、河上公、嚴遵、傅奕本都作「味」。|Loan character: 未 → 味. Flavour, a noun. Usage: 未 "not yet" is the phonetic part of 味. In this one phrase copy A writes 味 for the verb and 未 for the noun. All the received texts have 味.
+C: 沒有味道的東西怎麼品嘗？王弼說是「以恬淡為味」，把清淡當作味道，並說這三件事是「治之極也」，治理的最高境界。河上公講的是用心：「深思遠慮，味道意也」，細細體會道的意思。「事無事」他也講得很實際：「預有備，除煩省事也」，事先有準備，就省去了麻煩。
+CE: How does one taste what has no flavour? Wang Bi: "to take the calm and bland as one's flavour"; and he calls the three together "the utmost of good order". Heshang Gong thinks of the mind: "To think deeply and far ahead, and taste the meaning of the Way." He is practical about making no work: "Be prepared beforehand, get rid of bother and save trouble."
+K: 事（「為无為」後）。維基文庫和1980年整理本都當作缺字；2014年整理本據圖版上的殘筆讀出，是乙本自己的文字。今照印。
+KE: Reading: 事 (after 為无為). Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from traces of ink on the plate. We print it.
+
+---
+T: 〔大小多少，/報怨以德〕。
+Z: ㄉㄚˋ ㄒㄧㄠˇ ㄉㄨㄛ ㄕㄠˇ ㄅㄠˋ ㄩㄢˋ ㄧˇ ㄉㄜˊ
+B: 怨恨不管是大是小、是多是少，都用德來回應。
+E: Let grudges be great or small, many or few: answer them with virtue.
+N: 大小多少，報怨以德|ㄉㄚˋ ㄒㄧㄠˇ ㄉㄨㄛ ㄕㄠˇ ㄅㄠˋ ㄩㄢˋ ㄧˇ ㄉㄜˊ|補字：據甲本。乙本這一句全部殘缺，甲本完整。王弼、河上公、嚴遵、傅奕本也都一樣。|Supplied from: silk copy A. Usage: the whole sentence is lost in copy B and whole in copy A. All the received texts have the same words.
+N: 大小多少|ㄉㄚˋ ㄒㄧㄠˇ ㄉㄨㄛ ㄕㄠˇ|四個形容詞排在一起，沒有動詞，所以各家講法差別很大，見爭議說明。|Great, small, many, few. Usage: four adjectives in a row and no verb, which is why the explanations differ so much; see the dispute note.
+N: 報|ㄅㄠˋ|回應、酬答。可以是報恩，也可以是報仇。|To answer, to give back. Usage: for good or for ill.
+N: 怨|ㄩㄢˋ|仇恨、怨恨，名詞。|Grudge, resentment; a noun.
+N: 以德|ㄧˇ ㄉㄜˊ|用德。「以」是「用」；「以德」放在動詞後面，等於「以德報怨」。|With virtue. Usage: 以 is "with"; the phrase follows the verb here, but the sense is the same as 以德報怨.
+D: 有兩個問題。第一，「大小多少」只有四個形容詞，沒有說要做什麼。一、跟「怨」連起來：王弼說「小怨則不足以報，大怨則天下之所欲誅，順天下之所同者，德也」；唐代李榮也說怨仇有大小多少（據馮國超的論文所引）。二、自成一句：河上公說「欲大反小，欲多反少，自然之道也」，想要大的反而得到小的，想要多的反而得到少的。三、把小的看成大的、少的看成多的：馮國超說率先這樣講的應該是宋代的司馬光。這和下文從「易」和「細」下手正好相接。第二，怎樣才算「報怨以德」？賈誼的故事是用善意回應怨恨（見注疏）；王弼卻說小怨不必報，大怨就順著天下人共同的心意去懲罰；河上公和嚴遵要怨根本不發生。馮國超又提到，郭店竹簡這裡只有「大小之多易必多難」，有學者認為「報怨以德」本來不在這一章，也有學者認為是竹簡漏抄；帛書甲本已經有了。本書把「大小多少」和「怨」連起來讀，「以德」依賈誼的講法。
+DE: There are two questions. First, 大小多少 is four adjectives, and nothing says what is to be done with them. (1) Join them to the grudges. Wang Bi: "A small grudge is not worth answering; a great one is something all under heaven wishes to punish. To go along with what all under heaven share is virtue." Li Rong (Tang) also speaks of grudges as great or small, few or many (as quoted in a paper by Feng Guochao). (2) Take them as a sentence of their own. Heshang Gong: "Wish for the great and it turns out small, wish for much and it turns out little: such is the way of what is so of itself." (3) Look on the small as great and on the few as many. Feng says that Sima Guang (Song) should be the first to have explained it so. This leads well into the lines below, which begin from the easy and the slight. Second, what counts as answering grudges with virtue? In Jia Yi's story it is to meet a grudge with kindness (see the commentary). Wang Bi says instead that small grudges need no answer, and that great ones are punished in keeping with the shared wish of all under heaven. Heshang Gong and Yan Zun would have no grudge arise at all. Feng also notes that the Guodian bamboo text has only 大小之多易必多難 here; some scholars think that 報怨以德 did not at first belong in this chapter, others that the bamboo copyist left something out. Silk copy A already has it. This book reads the four words with "grudges", and takes "with virtue" as Jia Yi does.
+C: 賈誼《新書．退讓》用一個故事解釋「報怨以德」。楚國人嫉妒梁國邊亭的瓜種得好，夜裡去弄壞了。梁國的宋就不准部下報復，反而叫人每夜偷偷去替楚國人澆瓜，兩國因此和好。《論語．憲問》裡，有人問孔子「以德報怨，何如」，孔子反問「何以報德」，主張「以直報怨，以德報德」。《論語》沒有說這話出自老子。河上公和嚴遵則往前推一步，要讓怨根本不發生：「修道行善，絕禍於未生也」；「報怨未萌」。
+CE: Jia Yi's New Writings, "Yielding", explains "answer grudges with virtue" by a story. Men of Chu envied the fine melons at a border post of Liang and spoiled them by night. Song Jiu of Liang forbade his men to take revenge; he had them go secretly every night and water the melons of Chu, and the two states became friends. In the Analects someone asks Confucius, "What about answering a grudge with virtue?" He asks in return, "With what, then, will you answer virtue?" and would rather "answer a grudge with what is straight, and virtue with virtue". The Analects does not say that the words come from Laozi. Heshang Gong and Yan Zun go a step further back, so that no grudge arises at all: "Practise the Way and do good, and cut off calamity before it is born"; "answer grudges before they sprout".
+
+---
+T: 〔圖難乎亓易，/為大〕乎亓細也。
+Z: ㄊㄨˊ ㄋㄢˊ ㄏㄨ ㄑㄧˊ ㄧˋ ㄨㄟˊ ㄉㄚˋ ㄏㄨ ㄑㄧˊ ㄒㄧˋ ㄧㄝˇ
+B: 對付困難的事，要在它還容易的地方下手；做大事，要在它還細小的地方下手。
+E: Take thought for what is hard in the place where it is easy; work at what is great in the place where it is slight.
+N: 圖難乎亓易，為大|ㄊㄨˊ ㄋㄢˊ ㄏㄨ ㄑㄧˊ ㄧˋ ㄨㄟˊ ㄉㄚˋ|補字：據甲本。甲本只到「圖難乎亓」，下面殘缺，「易，為大」三個字據王弼本補。|Supplied from: silk copy A. Usage: copy A breaks off after 圖難乎亓; the three characters 易，為大 come from the Wang Bi text.
+N: 圖|ㄊㄨˊ|考慮、謀劃，動詞，不是「圖畫」。|To plan, take thought for; a verb, not "picture".
+N: 乎|ㄏㄨ|在、從，等於「於」，不是句末的疑問詞。甲本和乙本都用「乎」；王弼、河上公、嚴遵本作「於」，傅奕本「乎」和「於」都有（圖難乎，於其易）。|In, at, the same as 於; not the question particle. Usage: both silk copies have 乎; the Wang Bi, Heshang Gong and Yan Zun texts have 於, and Fu Yi's has both.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。它的。前一個指難事，後一個指大事。|Variant form: 亓 → 其. Its. Usage: the first is of the hard thing, the second of the great one.
+N: 易|ㄧˋ|容易，跟「難」相對。讀ㄧˋ，陸德明音「以豉反」。這裡當名詞，指容易的階段。|Easy; here a noun, the stage at which a thing is still easy. Usage: the opposite of 難.
+N: 細|ㄒㄧˋ|細小，跟「大」相對；這裡指事情剛開始、還很小的時候。|Fine, slight; here the stage at which a thing is still small. Usage: the opposite of 大.
+C: 韓非子說：「有形之類，大必起於小；行久之物，族必起於少。」大的從小的來，多的從少的來，所以要趁細小的時候控制。他舉的例子很有名：「千丈之堤，以螻蟻之穴潰」，千丈長的堤防會因為螻蛄和螞蟻的洞而崩潰。又說扁鵲四次見蔡桓公，病一開始在皮膚，桓公不信；等到病進了骨髓，扁鵲就逃走了，桓公終於病死。〈難三〉則拿這兩句講政治：「明君見小姦於微，故民無大謀」。
+CE: Han Feizi: "Among things that have shape, the great must arise from the small; among things that last, the many must arise from the few." So they are to be mastered while still slight. His example is famous: "A dyke of a thousand fathoms gives way through the holes of mole crickets and ants." He also tells how the physician Bian Que warned Lord Huan of Cai, when the illness was still in the skin; the lord would not believe him, and when it had reached the marrow Bian Que fled and the lord died. The chapter "Objections, Three" applies the lines to politics: "The clear-sighted ruler sees small wickedness while it is faint, and so the people have no great plots."
+
+---
+T: 天下之難~作〔於〕易，/天下之大~作〔於細〕。
+Z: ㄊㄧㄢ ㄒㄧㄚˋ ㄓ ㄋㄢˊ ㄗㄨㄛˋ ㄩˊ ㄧˋ ㄊㄧㄢ ㄒㄧㄚˋ ㄓ ㄉㄚˋ ㄗㄨㄛˋ ㄩˊ ㄒㄧˋ
+B: 天下的難事，是從容易的地方興起的；天下的大事，是從細小的地方興起的。
+E: Whatever is hard under heaven starts up out of something easy; whatever is great under heaven starts up out of something slight.
+N: 於|ㄩˊ|補字：據甲本。從。引出事情開始的地方。|Supplied from: silk copy A. Out of, from. Usage: it brings in the place where a thing begins.
+N: 於細|ㄩˊ ㄒㄧˋ|補字：據甲本。從細小的地方。|Supplied from: silk copy A. Out of the slight.
+N: 難、大|ㄋㄢˊ ㄉㄚˋ|這裡當名詞用：難的事、大的事。帛書兩本都不加「事」字；王弼、河上公、嚴遵、傅奕本和韓非子的引文作「難事」、「大事」。|Used as nouns: what is hard, what is great. Usage: neither silk copy adds 事 "affair"; the received texts and Han Feizi's quotation have 難事 and 大事.
+N: 作|ㄗㄨㄛˋ|興起、開始出現。《說文》：「作，起也。」不是「製作」。王弼、河上公、傅奕本和韓非子作「必作」，多一個「必」字；帛書兩本和嚴遵本沒有。|To arise, start up; not "to make". Usage: the Wang Bi, Heshang Gong and Fu Yi texts and Han Feizi have 必作 "must arise"; the two silk copies and Yan Zun have no 必.
+C: 河上公：「從易生難，從細生著。」難的從容易的生出來，顯著的從細小的生出來。嚴遵用水來比：大事將要興起，就像水從山裡出來，「始於潤濕」，起初只是一點濕，後來「以成江海，深大不測」。
+CE: Heshang Gong: "Out of the easy the hard is born, out of the slight the conspicuous." Yan Zun compares it to water coming out of a mountain: it "begins as a dampness", and in the end it "makes rivers and seas, deep and great beyond measure".
+K: 難作、作（「大」後）。維基文庫都當作缺字，1980年整理本據文意補出；2014年整理本印作乙本自己的文字，其中「難作」是據圖版上的殘筆讀出的。今照印。
+KE: Readings: 難作, 作 (after 大). Wikisource treats these as lost, and the 1980 edition supplies them; the 2014 edition prints them as copy B's own text, reading 難作 from traces of ink on the plate. We print them.
+
+---
+T: 〔是以聖人~冬不為大，/故能成亓大〕。
+Z: ㄕˋ ㄧˇ ㄕㄥˋ ㄖㄣˊ ㄓㄨㄥ ㄅㄨˋ ㄨㄟˊ ㄉㄚˋ ㄍㄨˋ ㄋㄥˊ ㄔㄥˊ ㄑㄧˊ ㄉㄚˋ
+B: 所以聖人始終不去做大的，因此能成就他的大。
+E: And so the sage to the very end does nothing great, and for that very reason can bring what is great to completion.
+N: 是以聖人冬不為大，故能成亓大|ㄕˋ ㄧˇ ㄕㄥˋ ㄖㄣˊ ㄓㄨㄥ ㄅㄨˋ ㄨㄟˊ ㄉㄚˋ ㄍㄨˋ ㄋㄥˊ ㄔㄥˊ ㄑㄧˊ ㄉㄚˋ|補字：據甲本。乙本這一句全部殘缺。甲本到「故能」為止，「聖」和「冬」是甲本的寫法；最後三個字據王弼本「成其大」補，「其」依乙本的習慣寫「亓」。|Supplied from: silk copy A. Usage: the whole sentence is lost in copy B. Copy A goes as far as 故能, and 聖 and 冬 are its spellings. The last three characters come from the Wang Bi text, 成其大, with 亓 for 其 as copy B writes it.
+N: 冬|ㄓㄨㄥ|通假：冬 → 終。始終、從頭到尾。讀ㄓㄨㄥ，不讀ㄉㄨㄥ。「終」以「冬」為聲旁，《說文》：「从糸冬聲」。王弼、河上公、嚴遵、傅奕本都作「終」。|Loan character: 冬 → 終. To the end, from first to last. Read ㄓㄨㄥ, not ㄉㄨㄥ. Usage: 冬 "winter" is the phonetic part of 終. All the received texts have 終.
+N: 為大|ㄨㄟˊ ㄉㄚˋ|做大的。跟上面「為大乎亓細也」的「為大」是同一個詞：大事要在細小的時候做，所以聖人始終沒有在「做大事」。「為」讀ㄨㄟˊ。河上公另有講法，見爭議說明。|To do what is great. Usage: the same words as in 為大乎亓細也 above: great work is done while it is slight, so the sage is never seen doing anything great. Heshang Gong reads it differently; see the dispute note.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。他的，指聖人。|Variant form: 亓 → 其. The sage's own.
+D: 「不為大」是不做什麼？一、不去做大事。照上文「為大乎亓細也」讀，聖人在事情還小的時候就做了，所以從頭到尾沒有在做大事，大事卻成了。嚴遵說「是以聖人之建功名也；微，故能顯」，從隱微處做起，所以能夠顯著，和這個講法相合。二、不把自己當作大。河上公說「處謙虛，天下共歸之也」，聖人謙虛，天下人就都來歸附；這樣，「大」說的是聖人自己。本書依第一種，因為同一章裡「為大」前後應該是一個意思。
+DE: What is it that the sage does not do? (1) Great things. Read with 為大乎亓細也 above, the sage acts while a thing is still small, and so is never at work on anything great, and yet the great thing is done. Yan Zun: "In this way the sage builds a work and a name: it is faint, and so it can become manifest." This agrees with such a reading. (2) The sage does not count as great in his or her own eyes. Heshang Gong: "Stay modest, and all under heaven come over together." The greatness is then the sage's own. This book follows (1), because 為大 should mean the same thing both times in one chapter.
+
+@p2
+T: 夫輕若~〔必寡〕信，/多易~必多難。
+Z: ㄈㄨˊ ㄑㄧㄥ ㄋㄨㄛˋ ㄅㄧˋ ㄍㄨㄚˇ ㄒㄧㄣˋ ㄉㄨㄛ ㄧˋ ㄅㄧˋ ㄉㄨㄛ ㄋㄢˊ
+B: 輕易答應人，一定很少守信用；把很多事看得容易，一定會碰到很多困難。
+E: A yes that comes lightly is sure to be poorly kept; whoever takes much to be easy is sure to meet much that is hard.
+N: 必寡|ㄅㄧˋ ㄍㄨㄚˇ|補字：據王弼本。一定很少。「寡」是少。甲本這裡也殘缺；河上公、嚴遵、傅奕本也有這兩個字。|Supplied from: the Wang Bi text. Sure to be little. Usage: 寡 is "few, little". Copy A is lost here too; the other received texts also have the two characters.
+N: 夫|ㄈㄨˊ|放在句首，引起下文，沒有實在的意思，讀ㄈㄨˊ。|Opening particle, "now". Usage: read ㄈㄨˊ.
+N: 輕|ㄑㄧㄥ|輕易、不慎重，修飾後面的動詞。河上公：「不重言也」，不把說話當一回事。|Lightly, without care. Usage: it modifies the verb that follows.
+N: 若|ㄋㄨㄛˋ|通假：若 → 諾。答應。讀ㄋㄨㄛˋ，不讀ㄖㄨㄛˋ。「若」平常是「好像」、「如果」；「諾」以「若」為聲旁，《說文》：「从言若聲」，所以可以只寫「若」。王弼、河上公、嚴遵、傅奕本都作「諾」；甲本這裡殘缺。|Loan character: 若 → 諾. To say yes, promise. Read ㄋㄨㄛˋ, not ㄖㄨㄛˋ. Usage: 若 "like, if" is the phonetic part of 諾. All the received texts have 諾; copy A is lost here.
+N: 信|ㄒㄧㄣˋ|信用，說到做到。成語「輕諾寡信」就出自這一句。|Good faith, keeping one's word. Usage: the idiom 輕諾寡信 comes from this line.
+N: 易|ㄧˋ|看得容易，動詞；「多易」是把很多事看得容易。嚴遵說是「心多所易者」。|To take as easy; a verb here. Usage: 多易 is to take many things as easy.
+N: 難|ㄋㄢˊ|困難，跟「易」相對，讀ㄋㄢˊ。陸德明讀去聲，那就是「災難」，見爭議說明。|What is hard, the opposite of 易. Usage: read ㄋㄢˊ. Lu Deming reads it ㄋㄢˋ, "calamity"; see the dispute note.
+D: 「多難」是困難多，還是災難多？陸德明給「必多難」注音「乃旦反」，讀ㄋㄢˋ，就是災難。河上公說「不慎患也」，不小心防備禍患，下一句又說「聖人終生無患難之事」，也偏向災禍。如果和「易」相對，就讀ㄋㄢˊ，是困難：把事情看得容易的人，到頭來樣樣都難。嚴遵說「心多所易者，難積而變不可推也」，難處越積越多，變化就無法推測，兩種讀法都說得通。王弼解釋下一句說「尚難於細易」，前面「圖難乎亓易」和「天下之難作於易」也都以難、易相對，所以本書讀ㄋㄢˊ，下一句的「難」也一樣。
+DE: Is 多難 much that is hard, or many calamities? Lu Deming's sound gloss on this line makes it ㄋㄢˋ, "calamity". Heshang Gong says "this is not taking care about trouble", and on the next sentence that "the sage all life long has nothing of trouble and calamity", which leans the same way. Set against 易 "easy" it is ㄋㄢˊ, "hard": those who take things as easy find in the end that everything is hard. Yan Zun says that for one "whose mind takes many things as easy, the 難 pile up and the changes cannot be foreseen", which fits either. Wang Bi, on the next sentence, speaks of still finding "the slight and the easy hard", and the lines above, on planning for the hard in the easy and on the hard arising out of the easy, also set 難 against 易; so this book reads ㄋㄢˊ, here and in the next sentence.
+
+---
+T: 是以𦔻人~猷〔難〕之，/故〔終於无難〕。
+Z: ㄕˋ ㄧˇ ㄕㄥˋ ㄖㄣˊ ㄧㄡˊ ㄋㄢˊ ㄓ ㄍㄨˋ ㄓㄨㄥ ㄩˊ ㄨˊ ㄋㄢˊ
+B: 所以連聖人都把事情看得難，因此到最後沒有難事。
+E: And so even the sage finds things hard, and for that reason comes out in the end at nothing hard.
+N: 難|ㄋㄢˊ|補字：據甲本。看作難，動詞；「難之」是把它當作難事。王弼、河上公、嚴遵、傅奕本也都有這個字。|Supplied from: silk copy A. To regard as hard; a verb, with 之 "it" as object. Usage: all the received texts have it too.
+N: 終於无難|ㄓㄨㄥ ㄩˊ ㄨˊ ㄋㄢˊ|補字：據甲本。最後到了沒有難事的地步。「終」是動詞「結束」，「於」是「在」，合起來是「結束在」，不是現代說「總算」的「終於」。王弼、河上公、傅奕本作「終無難矣」，嚴遵本作「終無難」，都沒有「於」。|Supplied from: silk copy A. To end in having nothing hard. Usage: 終 is the verb "to end" and 於 is "in, at"; not the modern word 終於 "at last". The Wang Bi, Heshang Gong and Fu Yi texts have 終無難矣 and Yan Zun 終無難, without 於.
+N: 𦔻|ㄕㄥˋ|異體字：𦔻 → 聖。聖人的「聖」，只寫「耳」和「口」，沒有下面的部分，第四十九章也這樣寫；教育部辭典沒有這個字形。王弼、河上公、嚴遵、傅奕本都作「聖人」。上面「是以聖人冬不為大」是據甲本補的，所以那裡寫「聖」。|Variant form: 𦔻 → 聖. The sage. Usage: a short way of writing 聖 with only 耳 "ear" and 口 "mouth", as in chapter 49. The 聖人 earlier in this chapter is supplied from copy A, which writes 聖.
+N: 猷|ㄧㄡˊ|異體字：猷 → 猶。尚且、連……都。兩個字都由「酋」和「犬」（犭）組成，只是左右換了位置；後來「猷」多用來寫「謀略」，「猶」用來寫「尚且、好像」。甲本也作「猷」；王弼、河上公、嚴遵、傅奕本都作「猶」。|Variant form: 猷 → 猶. Even, still. Usage: both are made of 酋 and 犬 "dog" (犭), placed the other way round; later 猷 was kept mostly for "plan" and 猶 for "still, like". Copy A also has 猷, and all the received texts have 猶.
+N: 之|ㄓ|它，指事情，尤其是上面說的容易的、細小的事。|It: things, and above all the easy and slight things spoken of before.
+N: 无|ㄨˊ|異體字：无 → 無。沒有。|Variant form: 无 → 無. To not have.
+D: 聖人怎麼會覺得難？一、王弼把「猶」講成「尚且」：「以聖人之才猶尚難於細易，況非聖人之才而欲忽於此乎」，有聖人的才能，對細小容易的事尚且覺得難，何況才能不如聖人的人，怎麼可以忽視？二、河上公說的是行動慎重：「聖人動作舉事，猶進退，重難之，欲塞其源也」，聖人每做一件事，進退都看得很重、很難，想把禍患的源頭堵住。王弼要人跟聖人比，河上公只說聖人自己怎麼做。「無難」也跟著不同：河上公說是「終生無患難之事」，一輩子沒有災禍，那就讀ㄋㄢˋ；照上文難、易相對來讀，是最後沒有難辦的事。本書依王弼，「猷」譯作「連……都」。
+DE: How can a sage find things hard? (1) Wang Bi takes 猶 as "even": "With a sage's talent one still finds the slight and the easy hard; how then could one without a sage's talent wish to neglect them?" (2) Heshang Gong speaks of acting with care: "When the sage moves or takes up an affair, going forward and drawing back are treated as weighty and hard, for the sage wishes to stop up the source." Wang Bi measures the rest of us against the sage; Heshang Gong only says how the sage acts. The ending differs with them. For Heshang Gong it is to "have nothing of trouble and calamity all life long", and 難 would be read ㄋㄢˋ; read with the pair hard and easy above, it is that in the end nothing is hard to do. This book follows Wang Bi and translates 猷 as "even".
+K: 猷。維基文庫和1980年整理本都當作缺字；2014年整理本據圖版上的殘筆讀出，是乙本自己的文字。今照印。帛書照片上只看得見一點殘筆。
+KE: Reading: 猷. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from traces of ink on the plate. We print it. On the silk photograph we could see only a trace.

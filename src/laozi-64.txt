@@ -1,0 +1,131 @@
+# 老子・德道經 第六十四章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 〔亓安也，~易持也；/亓未兆，~易謀；/亓脆，~易泮；/亓微，~易散〕。
+Z: ㄑㄧˊ ㄢ ㄧㄝˇ ㄧˋ ㄔˊ ㄧㄝˇ ㄑㄧˊ ㄨㄟˋ ㄓㄠˋ ㄧˋ ㄇㄡˊ ㄑㄧˊ ㄘㄨㄟˋ ㄧˋ ㄆㄢˋ ㄑㄧˊ ㄨㄟˊ ㄧˋ ㄙㄢˋ
+B: 局面安定的時候，容易保持；還沒有出現徵兆的時候，容易謀劃；還脆弱的時候，容易分開；還微小的時候，容易散去。
+E: While all is calm, it is easy to keep it so; before any sign has shown, it is easy to plan; while a thing is brittle, it is easy to break apart; while it is faint, it is easy to scatter.
+N: 亓安也，易持也；亓未兆，易謀；亓脆，易泮；亓微，易散|ㄑㄧˊ ㄢ ㄧㄝˇ ㄧˋ ㄔˊ ㄧㄝˇ ㄑㄧˊ ㄨㄟˋ ㄓㄠˋ ㄧˋ ㄇㄡˊ ㄑㄧˊ ㄘㄨㄟˋ ㄧˋ ㄆㄢˋ ㄑㄧˊ ㄨㄟˊ ㄧˋ ㄙㄢˋ|補字：據甲本。乙本這一章從開頭到「合抱之」全部殘缺，原來缺了多少字也不能確定；1980年整理本補了文字，2014年整理本認為沒有哪一種本子確定合得上，就空著不補。本書照固定的辦法補：甲本留有「亓安也，易持也」和「兆易謀」，其餘據王弼本，「其」依乙本的習慣寫「亓」。|Supplied from: silk copy A. Usage: copy B is lost from the start of the chapter as far as 合抱之, and how many characters are missing is not certain. The 1980 edition fills the gap; the 2014 edition leaves it open, because no known text is sure to fit. We fill it by our usual rule: copy A keeps 亓安也，易持也 and 兆易謀, and the rest comes from the Wang Bi text, with 亓 for 其 as copy B writes it.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。它，指局面、事情；四個「亓」一樣，都放在「……的時候」的開頭。|Variant form: 亓 → 其. It: the state of things. Usage: the same in all four phrases, each time opening "while it is …".
+N: 持|ㄔˊ|保持、守住，不是「拿著」。河上公說是「易守持也」。|To keep, maintain; not "to hold in the hand".
+N: 兆|ㄓㄠˋ|徵兆，這裡是動詞「顯出徵兆」。本來是燒龜甲占卜時出現的裂紋。韓非子引這兩句，每句末尾都有「也」。|A sign, omen; here a verb, "to show signs". Usage: properly the crack that appears when a tortoise shell is burnt for divination.
+N: 脆|ㄘㄨㄟˋ|脆弱、容易破碎。陸德明說河上公本作「膬」，教育部說「膬」同「脆」；今天的河上公本也作「脆」。|Brittle, fragile. Usage: Lu Deming reports 膬, the same word, for the Heshang Gong text; the text we have today has 脆.
+N: 泮|ㄆㄢˋ|分開、散開。《詩經》用來說冰融化。傅奕本作「判」，也是分開；河上公、嚴遵本作「破」。|To come apart. Usage: the Book of Songs uses it of melting ice. Fu Yi's text has 判, also "to divide"; Heshang Gong and Yan Zun have 破 "to break".
+C: 韓非子用兩段歷史解釋前兩句。晉國公子重耳逃亡經過鄭國，鄭君不肯以禮相待，叔瞻勸他好好對待，不然就殺掉，鄭君都不聽；晉國向虞國借路去攻打虢國，宮之奇勸阻，虞君也不聽。後來鄭國被攻破，虞國滅亡。勸告的時候局面還安定，正是「易持」、「易謀」的時候。王弼把四句合起來看：「此四者，皆說慎終也」，沒有出事也不能不守住，事情還小也不能不去化解，因為「無而弗持則生有焉，微而不散則生大焉」。
+CE: Han Feizi explains the first two lines from history. When Prince Chong'er of Jin came through Zheng in exile, its ruler would not treat him properly; Shu Zhan urged him to treat the prince well or else to kill him, and he did neither. When Jin asked Yu for passage to attack Guo, Gong Zhiqi advised against it, and the ruler of Yu did not listen. In the end Zheng was broken into and Yu perished. When the advice was given all was still calm, just the time when keeping and planning are easy. Wang Bi takes the four lines together: "These four all speak of care for the end." One must keep hold though nothing has happened, and scatter a thing though it is small, for "if there is nothing and one does not keep hold, something is born; if it is faint and one does not scatter it, something great is born".
+
+---
+T: 〔為之於未有，/治之於未亂〕。
+Z: ㄨㄟˊ ㄓ ㄩˊ ㄨㄟˋ ㄧㄡˇ ㄓˋ ㄓ ㄩˊ ㄨㄟˋ ㄌㄨㄢˋ
+B: 要在事情還沒有出現的時候就去做，要在還沒有混亂的時候就去治理。
+E: Act on it where there is nothing yet; put it in order where there is no disorder yet.
+N: 為之於未有，治之於未亂|ㄨㄟˊ ㄓ ㄩˊ ㄨㄟˋ ㄧㄡˇ ㄓˋ ㄓ ㄩˊ ㄨㄟˋ ㄌㄨㄢˋ|補字：據王弼本。甲本這裡也全部殘缺。河上公本文字相同；嚴遵本沒有兩個「於」，傅奕本作「為之乎其未有，治之未亂」。|Supplied from: the Wang Bi text. Usage: copy A is lost here too. The Heshang Gong text is the same; Yan Zun has no 於 in either line, and Fu Yi has 為之乎其未有，治之未亂.
+N: 為|ㄨㄟˊ|做、處理，讀ㄨㄟˊ。「之」指事情。|To act on, deal with. Usage: read ㄨㄟˊ; 之 "it" is the matter in hand.
+N: 於|ㄩˊ|在……的時候。|At the time when.
+N: 未有|ㄨㄟˋ ㄧㄡˇ|還沒有出現。「未」是「還沒有」，跟「不」不同：現在沒有，以後可能有。|Not there yet. Usage: 未 is "not yet", unlike 不 "not": it may still come.
+N: 治|ㄓˋ|治理、整理好，跟「亂」相對。|To put in order, the opposite of 亂 "disorder".
+C: 王弼把這兩句對應到上面四句：「為之於未有」是「謂其安未兆也」，「治之於未亂」是「謂微脆也」。前一句說還沒有跡象，後一句說已經有了一點，但還微小脆弱。河上公則說「治身治國於未亂之時，當豫閉其門也」，修身和治國都要預先把門關好。
+CE: Wang Bi matches these two lines to the four above: the first "means while it is calm and no sign has shown", the second "means while it is faint and brittle". In the first there is no trace yet; in the second there is a little, still small and weak. Heshang Gong: "In governing the body and governing the state, while there is no disorder yet one should shut the gate beforehand."
+
+@p2
+T: 〔合抱之〕木，~作於毫末；/九成之臺，~作於𥸕土；/百千之高，~始於足下。
+Z: ㄏㄜˊ ㄅㄠˋ ㄓ ㄇㄨˋ ㄗㄨㄛˋ ㄩˊ ㄏㄠˊ ㄇㄛˋ ㄐㄧㄡˇ ㄔㄥˊ ㄓ ㄊㄞˊ ㄗㄨㄛˋ ㄩˊ ㄌㄟˊ ㄊㄨˇ ㄅㄞˇ ㄑㄧㄢ ㄓ ㄍㄠ ㄕˇ ㄩˊ ㄗㄨˊ ㄒㄧㄚˋ
+B: 兩臂才能合抱的大樹，是從毫毛尖那麼小的東西長起的；九層的高臺，是從一筐一筐的土堆起的；成百上千的高處，是從腳底下開始的。
+E: A tree that fills both arms rises from something like the tip of a hair; a terrace of nine tiers rises from basketfuls of earth; a height that runs to the hundreds and thousands starts beneath the foot.
+N: 合抱之|ㄏㄜˊ ㄅㄠˋ ㄓ|補字：據王弼本。「合抱」是兩臂圍起來那麼粗。甲本這裡也殘缺。河上公、嚴遵本文字相同，傅奕本「抱」寫作「袌」。|Supplied from: the Wang Bi text. As thick as two arms can circle. Usage: copy A is lost here too. The Heshang Gong and Yan Zun texts are the same; Fu Yi writes 袌 for 抱.
+N: 作|ㄗㄨㄛˋ|興起、開始，跟第六十三章「作於易」的「作」一樣。帛書兩本這裡都用「作」；王弼、河上公、嚴遵、傅奕本第一句作「生」，第二句作「起」。|To arise, as in 作於易 in chapter 63. Usage: the silk uses 作 in both lines; the received texts have 生 "grow" in the first and 起 "rise" in the second.
+N: 毫末|ㄏㄠˊ ㄇㄛˋ|毫毛的尖端，比喻極細小的東西，這裡指剛冒出來的樹芽。|The tip of a fine hair, a figure for something tiny; here the sprout of the tree.
+N: 九成|ㄐㄧㄡˇ ㄔㄥˊ|九層。「成」是一層，不是現代「百分之九十」的意思。《呂氏春秋．音初》也有「九成之臺」。甲本和傅奕本也作「成」，王弼、河上公本作「層」，嚴遵本作「重」。|Of nine tiers. Usage: 成 is one storey or tier; not the modern "ninety per cent". The Annals of Lü Buwei also has 九成之臺. Copy A and Fu Yi have 成, Wang Bi and Heshang Gong 層, Yan Zun 重.
+N: 臺|ㄊㄞˊ|用土築起的高臺，可以登上去眺望。|A raised terrace built of earth, from which one can look out.
+N: 𥸕|ㄌㄟˊ|異體字：𥸕 → 虆。裝土的筐子，讀ㄌㄟˊ。「𥸕」從竹，「虆」從艸，下面都是「纍」；教育部以「虆」為「蔂」的異體字，解作「古人用來盛土的一種竹器」。《孟子．滕文公上》說用「虆梩」掩埋死者，也是運土的器具。王弼、河上公、傅奕本作「累」，見爭議說明。|Variant form: 𥸕 → 虆. A basket for carrying earth, read ㄌㄟˊ. Usage: 𥸕 has "bamboo" on top and 虆 "grass", both over 纍. The dictionary lists 虆 under 蔂, a bamboo vessel for earth, and Mencius speaks of 虆梩, tools for moving earth, in a burial. The Wang Bi, Heshang Gong and Fu Yi texts have 累; see the dispute note.
+N: 百千|ㄅㄞˇ ㄑㄧㄢ|成百上千，形容數目大。後面沒有寫出長度單位，見爭議說明。|Hundreds and thousands, a large number. Usage: no unit of length is given; see the dispute note.
+N: 足下|ㄗㄨˊ ㄒㄧㄚˋ|腳底下。不是用來稱呼對方的「足下」。|Beneath the foot. Usage: not the polite form of address 足下 "you, sir".
+D: 第三句各本說的是兩回事。一、登高：帛書甲本作「百仁之高」，「仁」就是「仞」（一仞八尺，一說七尺），嚴遵本作「百仞之高」，他的解說還說它高到「幹於青霄」，碰到青天；乙本作「百千之高」，說的也是高。二、走遠路：王弼、河上公、傅奕本作「千里之行」，河上公說「從近至遠」。今天人人會說的是第二種。乙本的「千」從哪裡來？1980年的整理者認為是「仁」（仞）的誤寫，2014年的整理者懷疑原來是「百人」；都是推測。「千」在照片上很清楚，所以本書照字面譯作「成百上千的高處」。第二句的「𥸕土」也有不同：乙本從竹，是一筐一筐的土；甲本作「羸土」，只能看出讀音相近；王弼、河上公、傅奕本作「累土」，嚴遵本作「壘土」，可以講成堆積的土：陸德明注音「劣被反」（ㄌㄟˇ，堆積），河上公說「從卑立高」。但「累」也可能同樣是借來寫土筐的，不能確定。
+DE: In the third line the texts speak of two different things. (1) Climbing high. Silk copy A has 百仁之高, where 仁 stands for 仞 (a measure of eight feet, some say seven), and Yan Zun has 百仞之高, "a height of a hundred ren"; his essay says that it reaches up to the blue sky. Copy B has 百千之高, again a height. (2) Going far. The Wang Bi, Heshang Gong and Fu Yi texts have 千里之行, "a walk of a thousand li", and Heshang Gong says "from the near to the far". This is the version everyone knows today. Where does the 千 of copy B come from? The editors of 1980 take it as a slip for 仁 (仞); those of 2014 suspect that it goes back to 百人. Both are guesses. 千 is clear on the photograph, so this book translates it as it stands, "a height that runs to the hundreds and thousands". The earth in the second line also differs. Copy B writes 𥸕 with "bamboo", earth by the basket. Copy A has 羸土, which tells us only that the sound was similar. The Wang Bi, Heshang Gong and Fu Yi texts have 累土 and Yan Zun 壘土, which can be taken as heaped earth: Lu Deming's sound gloss makes 累 ㄌㄟˇ, "to pile up", and Heshang Gong says "from the low one sets up the high". But 累 may itself have been borrowed to write the basket; this is not certain.
+K: 𥸕、千、下。「𥸕」：維基文庫作「欙」；1980年和2014年兩種整理本都作「𥸕」，讀作「虆」。帛書照片上筆畫很密，大致相合，但不能確定；今從兩種整理本。「千」：各本釋文相同，照片上很清楚；1980年的整理者認為是「仁」（仞）的誤字，2014年的整理者懷疑原來是「百人」，今照帛書印「千」。「下」：維基文庫作「不」；兩種整理本都作「下」，照片上也是「下」。
+KE: Readings: 𥸕, 千, 下. 𥸕: Wikisource has 欙; the 1980 and 2014 editions both have 𥸕, read as 虆. On the silk photograph the strokes are dense and fit this, but do not prove it; we follow the two editions. 千: all the transcriptions agree and the photograph is clear. The 1980 editors take it as a slip for 仁 (仞), and the 2014 editors suspect that the text once had 百人; we print 千 as the silk has it. 下: Wikisource has 不; both editions have 下, and so does the photograph.
+
+@p3
+T: 為之者敗之，/執者失之。
+Z: ㄨㄟˊ ㄓ ㄓㄜˇ ㄅㄞˋ ㄓ ㄓˊ ㄓㄜˇ ㄕ ㄓ
+B: 刻意去做的人，會把它弄壞；緊抓不放的人，會失去它。
+E: To work at it is to wreck it; to grip it is to lose it.
+N: 為之者|ㄨㄟˊ ㄓ ㄓㄜˇ|刻意去做它的人。「為」讀ㄨㄟˊ，是「無為」的「為」。王弼、河上公、嚴遵、傅奕本都作「為者」，沒有「之」；帛書下句也只說「執者」。|One who works at it on purpose. Usage: 為 is the word in 无為, read ㄨㄟˊ. The received texts have 為者 without 之, and in the next line the silk too has just 執者.
+N: 敗之|ㄅㄞˋ ㄓ|弄壞它。「敗」後面有「之」，是「使它敗壞」，不是自己失敗。|To ruin it. Usage: with the object 之, 敗 is "to spoil something", not "to be defeated".
+N: 執|ㄓˊ|抓住不放。河上公說是「執利」，抓住利益。|To grip, hold on to. Usage: Heshang Gong thinks of holding on to gain.
+C: 王弼把這兩句接在上文後面講：應該在事情還微小的時候就謹慎處理，如果「以施為治之，形名執之」，用刻意的措施和名分法令去管，「反生事原，巧辟滋作，故敗失也」，反而生出事端。《淮南子．原道》把同樣的話用在天下上：「故天下神器，不可為也，為者敗之，執者失之。」
+CE: Wang Bi ties these lines to what came before. One should take care while a thing is faint; if instead one "governs it with deliberate measures and holds it with forms and names", that is, with titles and rules, this "gives rise to the very source of trouble, cunning and crookedness multiply, and so there is wreck and loss". The Huainanzi, "Tracing the Way", says the same words of all under heaven: "All under heaven is a vessel of the spirits and cannot be worked at; who works at it wrecks it, who grips it loses it."
+
+---
+T: 是以𦔻人无為也，~〔故无敗；/无執也，~故无失也〕。
+Z: ㄕˋ ㄧˇ ㄕㄥˋ ㄖㄣˊ ㄨˊ ㄨㄟˊ ㄧㄝˇ ㄍㄨˋ ㄨˊ ㄅㄞˋ ㄨˊ ㄓˊ ㄧㄝˇ ㄍㄨˋ ㄨˊ ㄕ ㄧㄝˇ
+B: 所以聖人不刻意作為，因此不會弄壞什麼；不抓住什麼，因此不會失去什麼。
+E: And so the sage does nothing, and so wrecks nothing; grips nothing, and so loses nothing.
+N: 故无敗；无執也，故无失也|ㄍㄨˋ ㄨˊ ㄅㄞˋ ㄨˊ ㄓˊ ㄧㄝˇ ㄍㄨˋ ㄨˊ ㄕ ㄧㄝˇ|補字：據甲本。第一個「故」甲本也殘缺，據王弼本補。甲本「无敗」後面還有一個缺字，可能是「也」，不能確定，所以不補。|Supplied from: silk copy A. Usage: the first 故 is lost in copy A too and comes from the Wang Bi text. After 无敗 copy A has one more lost character, perhaps 也; since this is not certain, we do not supply it.
+N: 𦔻|ㄕㄥˋ|異體字：𦔻 → 聖。聖人的「聖」，只寫「耳」和「口」，沒有下面的部分，第四十九、六十三章也這樣寫；教育部辭典沒有這個字形。王弼、河上公、嚴遵、傅奕本都作「聖人」。|Variant form: 𦔻 → 聖. The sage. Usage: a short way of writing 聖 with only 耳 "ear" and 口 "mouth", as in chapters 49 and 63. All the received texts have 聖人.
+N: 无為|ㄨˊ ㄨㄟˊ|異體字：无 → 無。不刻意作為，正好跟上句的「為之」相反。這一句四個「无」都是「無」。|Variant form: 无 → 無. Non-action, not forcing things: the opposite of 為之 in the line before. Usage: all four 无 in this sentence are the same word.
+N: 也|ㄧㄝˇ|放在前半句末尾，停頓一下，再用「故」說出結果。王弼、河上公、嚴遵、傅奕本都沒有「也」。|A pause after the first half, before 故 "so" gives the result. Usage: the received texts have no 也 here.
+N: 无執|ㄨˊ ㄓˊ|不抓住什麼。|To grip nothing.
+C: 河上公把「無執」講成把東西給出去：「聖人有德以教愚，有財以與貧，無所執藏，故無所失於人也。」德拿來教人，財拿來幫助窮人，自己不藏東西，當然也就沒有東西可以失去。嚴遵用蓋高臺和長大樹來比：聖人做事，「猶工匠之造高臺，而天地之生巨木，自然而已」。
+CE: Heshang Gong takes "gripping nothing" as giving away: "The sage has virtue and teaches the simple with it, has wealth and gives it to the poor. Nothing is held on to or hidden away, and so nothing is lost to others." Whoever keeps nothing back has nothing to lose. Yan Zun goes back to the terrace and the tree: the sage acts "as the craftsman makes a high terrace and heaven and earth grow a huge tree: it is so of itself, and that is all".
+K: 也（「无為」後）。維基文庫和1980年整理本都當作缺字；2014年整理本據圖版上的殘筆讀出，是乙本自己的文字。今照印。
+KE: Reading: 也 (after 无為). Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from traces of ink on the plate. We print it.
+
+---
+T: 民之從事也，/恆於亓成而敗之。
+Z: ㄇㄧㄣˊ ㄓ ㄘㄨㄥˊ ㄕˋ ㄧㄝˇ ㄏㄥˊ ㄩˊ ㄑㄧˊ ㄔㄥˊ ㄦˊ ㄅㄞˋ ㄓ
+B: 人民做事情，總是在事情要完成的時候把它弄壞。
+E: When the people go about their work, it is always just as it comes to completion that they wreck it.
+N: 民之從事也|ㄇㄧㄣˊ ㄓ ㄘㄨㄥˊ ㄕˋ ㄧㄝˇ|人民做事情這件事。「之」放在主語和動詞中間，把一句話變成話題，「也」在這裡停頓。王弼、河上公、嚴遵、傅奕本沒有「也」。|The people's going about their work. Usage: 之 between subject and verb turns the clause into a topic, and 也 marks the pause. The received texts have no 也.
+N: 從事|ㄘㄨㄥˊ ㄕˋ|做事。河上公：「從，為也。」|To work at an affair. Usage: Heshang Gong explains 從 as "to do".
+N: 恆|ㄏㄥˊ|總是、經常。甲本也作「恆」；王弼、河上公、嚴遵、傅奕本都作「常」，意思一樣。一般認為漢代人避文帝劉恆的名字才改成「常」。|Always. Usage: copy A also has 恆; the received texts have 常, with the same meaning. The usual explanation is that 恆 was avoided because it was the personal name of Emperor Wen of Han.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。它，指所做的事。|Variant form: 亓 → 其. Its: of the thing being done.
+N: 成|ㄔㄥˊ|完成。甲本作「成事」。王弼、河上公、嚴遵本作「幾成」，傅奕本作「其幾成」，「幾」是「將近」，把「快要完成」說得更清楚；帛書兩本都沒有「幾」。|To be completed. Usage: copy A has 成事. The Wang Bi, Heshang Gong and Yan Zun texts have 幾成 and Fu Yi's 其幾成, where 幾 "nearly" makes it plain that the work is not quite done. Neither silk copy has 幾.
+N: 敗之|ㄅㄞˋ ㄓ|弄壞它，跟上面「為之者敗之」的「敗之」一樣。|To wreck it, as in 為之者敗之 above.
+C: 為什麼偏偏在快成功的時候失敗？王弼只說「不慎終也」，不能謹慎到最後。河上公說得具體：「常於功德幾成，而貪位好名，奢泰盈滿而自敗之也」，快成功了，就貪圖地位和名聲，奢侈自滿，自己毀了它。
+CE: Why just when success is near? Wang Bi says only: "They do not take care over the end." Heshang Gong is concrete: "Always when merit and virtue are nearly complete, they become greedy for rank and fond of fame, extravagant and full of themselves, and wreck it by their own doing."
+
+---
+T: 故曰：/慎冬若始，/則无敗事矣。
+Z: ㄍㄨˋ ㄩㄝ ㄕㄣˋ ㄓㄨㄥ ㄖㄨㄛˋ ㄕˇ ㄗㄜˊ ㄨˊ ㄅㄞˋ ㄕˋ ㄧˇ
+B: 所以說：對待結尾，要像對待開頭一樣謹慎，就不會有失敗的事了。
+E: And so it is said: guard the end the way you guard the start, and there will be no wrecked work.
+N: 故曰|ㄍㄨˋ ㄩㄝ|所以說。引出一句結論或現成的話。王弼、河上公、嚴遵、傅奕本都沒有這兩個字。|And so it is said. Usage: it brings in a conclusion or a saying. The received texts lack both characters.
+N: 慎|ㄕㄣˋ|小心、慎重。|To be careful about.
+N: 冬|ㄓㄨㄥ|通假：冬 → 終。結尾，跟「始」相對。讀ㄓㄨㄥ，不讀ㄉㄨㄥ。「冬」是「終」的聲旁，《說文》：「从糸冬聲」。甲本和王弼、河上公、嚴遵、傅奕本都作「終」。|Loan character: 冬 → 終. The end, the opposite of 始 "start". Read ㄓㄨㄥ, not ㄉㄨㄥ. Usage: 冬 "winter" is the phonetic part of 終. Copy A and all the received texts have 終.
+N: 若|ㄖㄨㄛˋ|像。甲本也作「若」；王弼、河上公、嚴遵、傅奕本作「如」，意思一樣。這裡讀ㄖㄨㄛˋ，跟第六十三章借作「諾」的「若」不同。|Like. Usage: copy A also has 若; the received texts have 如, the same. Here it is read ㄖㄨㄛˋ, unlike the 若 in chapter 63 that stands for 諾.
+N: 无|ㄨˊ|異體字：无 → 無。沒有。|Variant form: 无 → 無. There is no.
+N: 敗事|ㄅㄞˋ ㄕˋ|失敗的事、被弄壞的事。|Work that is wrecked.
+N: 矣|ㄧˇ|了，肯定的語氣。王弼、河上公、嚴遵本沒有這個字，傅奕本有。|A final particle that makes the statement firm. Usage: Fu Yi's text has it; Wang Bi, Heshang Gong and Yan Zun do not.
+
+@p4
+T: 是以𦔻人~欲不欲，/而不貴難得之貨；/學不學，/復眾人之所過。
+Z: ㄕˋ ㄧˇ ㄕㄥˋ ㄖㄣˊ ㄩˋ ㄅㄨˋ ㄩˋ ㄦˊ ㄅㄨˋ ㄍㄨㄟˋ ㄋㄢˊ ㄉㄜˊ ㄓ ㄏㄨㄛˋ ㄒㄩㄝˊ ㄅㄨˋ ㄒㄩㄝˊ ㄈㄨˋ ㄓㄨㄥˋ ㄖㄣˊ ㄓ ㄙㄨㄛˇ ㄍㄨㄛˋ
+B: 所以聖人想要的就是不想要，不看重難得的財物；學的就是不學，回到眾人走過頭而錯過的地方。
+E: And so what the sage wants is not to want, and the sage does not prize goods that are hard to get; what the sage learns is not to learn, going back to what the many have gone past.
+N: 𦔻|ㄕㄥˋ|異體字：𦔻 → 聖。聖人的「聖」，只寫「耳」和「口」，說明見上面「是以𦔻人无為也」一句。|Variant form: 𦔻 → 聖. The sage; see the note on 是以𦔻人无為也 above.
+N: 欲不欲|ㄩˋ ㄅㄨˋ ㄩˋ|想要的就是「不想要」：第一個「欲」是動詞，後面的「不欲」是它的對象。第五十七章乙本也有「我欲不欲」。另一種講法見爭議說明。|To want not-wanting. Usage: the first 欲 is the verb, 不欲 its object. Chapter 57 of copy B also has 我欲不欲. For another reading see the dispute note.
+N: 而|ㄦˊ|連接前後兩件事：因為「欲不欲」，所以「不貴」。甲本和韓非子的引文也有「而」；王弼、河上公、嚴遵、傅奕本沒有。|And so: joins the two halves. Usage: copy A and Han Feizi's quotation have it too; the received texts do not.
+N: 貴|ㄍㄨㄟˋ|看重、當作貴重，動詞。|To prize; a verb.
+N: 難得之貨|ㄋㄢˊ ㄉㄜˊ ㄓ ㄏㄨㄛˋ|難以得到的財物，像玉石。「貨」是財物的總稱，不只是商品。|Goods that are hard to get, such as jade. Usage: 貨 is wealth of every kind, not only merchandise.
+N: 學不學|ㄒㄩㄝˊ ㄅㄨˋ ㄒㄩㄝˊ|學的就是「不學」，句式和「欲不欲」一樣。各家講法不同，見爭議說明。|To learn not-learning. Usage: built like 欲不欲. The explanations differ; see the dispute note.
+N: 復|ㄈㄨˋ|返、回到。《爾雅》：「復，返也。」韓非子引作「復歸」，傅奕本作「以復」；甲本前面有「而」字。見爭議說明。|To go back to. Usage: Han Feizi quotes it as 復歸 and Fu Yi has 以復; copy A has 而 in front. See the dispute note.
+N: 過|ㄍㄨㄛˋ|經過、走過頭。「所過」是走過頭而錯過的地方。也可以講成「過錯」，見爭議說明。|To pass by, go past. Usage: 所過 is what one has gone past and missed. It can also be "fault"; see the dispute note.
+D: 一、「欲不欲，學不學」：韓非子說學的正是「不學」。宋國鄉下人獻玉給子罕，子罕說「爾以玉爲寶，我以不受子玉爲寶」；王壽背著書走路，聽徐馮說「知者不藏書」，就把書燒了，「是學不學也」。河上公說是跟眾人相反：「聖人欲人所不欲」、「聖人學人所不能學」，眾人學「智詐」，聖人學「自然」；聖人還是有所欲、有所學。王弼又說：「不學而能者，自然也，喻於不學者，過也。」「喻」字照字面講不通，這裡當作「踰」（超過）來讀：不必學就會的，是自然；超過「不學」，就是過失。二、「復眾人之所過」：韓非子說「此世之所過也，而王壽復之」，世人錯過的，他回頭去取，「復」是返回。王弼說「以復眾人之過」，「過」是過失，「復」是挽回。河上公說眾人「過本為末，過實為華」，越過根本去追求末節，「復之者，使反本也」，是聖人讓眾人回到根本。本書依韓非子，回去的是聖人自己。
+DE: (1) 欲不欲 and 學不學. For Han Feizi what is learned is precisely "not learning". A countryman of Song offered jade to Zihan, who said: "You take the jade as your treasure; I take not accepting your jade as mine." Wang Shou was walking along with his books on his back; when Xu Feng told him that "one who knows does not store up books", he burned them, and "this is to learn not to learn". For Heshang Gong the sage does the opposite of others: "The sage wants what others do not want", "the sage learns what others cannot learn"; they learn "cleverness and deceit", the sage "what is so of itself". So there is still something wanted and something learned. Wang Bi says: "What one can do without learning is so of itself; to go beyond not learning is a fault" (the text has 喻 "to make clear", which gives no sense here; we read it as 踰 "to go beyond"). (2) 復眾人之所過. Han Feizi: "This is what the world goes past, and Wang Shou went back to it"; 復 is to return. Wang Bi: "to restore the faults of the many"; 過 is a fault, and 復 makes it good. Heshang Gong says that the many "go past the root and make for the branch tips, go past the fruit and make for the flower", and "to bring them back is to make them return to the root": the sage leads the others back. This book follows Han Feizi: the one who goes back is the sage.
+
+---
+T: 能輔萬物之自然，/而弗敢為。
+Z: ㄋㄥˊ ㄈㄨˇ ㄨㄢˋ ㄨˋ ㄓ ㄗˋ ㄖㄢˊ ㄦˊ ㄈㄨˊ ㄍㄢˇ ㄨㄟˊ
+B: 能夠輔助萬物，讓它們自己就這樣，而不敢去刻意作為。
+E: The sage can lend support to the ten thousand things in being so of themselves, and does not dare to do it for them.
+N: 能|ㄋㄥˊ|能夠，主語是上一句的「𦔻人」。甲本也作「能」；王弼、河上公、嚴遵、傅奕本作「以」，見爭議說明。|To be able to; the subject is still the sage of the last sentence. Usage: copy A also has 能; the received texts have 以. See the dispute note.
+N: 輔|ㄈㄨˇ|輔助、從旁幫忙。教育部說「輔」又指車兩旁的夾木，也是從旁支撐的東西。|To support, help from the side. Usage: the word is also used of the poles that brace the two sides of a cart.
+N: 萬物|ㄨㄢˋ ㄨˋ|天地間的一切。|The ten thousand things, everything there is.
+N: 自然|ㄗˋ ㄖㄢˊ|自己就這樣。「自」是自己，「然」是這樣。不是現代說的「大自然」，第五十一章也有這個詞。|So of itself. Usage: 自 "of itself" + 然 "so"; not the modern "Nature". Also in chapter 51.
+N: 弗|ㄈㄨˊ|不。「弗」後面的動詞常省去賓語，「弗敢為」就是「不敢替它們做」。甲本也作「弗」；王弼、河上公、嚴遵、傅奕本作「不」。|Not. Usage: 弗 often implies an object that is left out: "does not dare to do it". Copy A also has 弗; the received texts have 不.
+N: 為|ㄨㄟˊ|刻意去做，是「无為」的「為」，讀ㄨㄟˊ。|To do on purpose, the word in 无為. Usage: read ㄨㄟˊ.
+D: 聖人和萬物的關係，關鍵在第一個字和「輔」。一、「能輔」（帛書兩本）：聖人有能力輔助萬物，卻不敢替萬物作主；自成一句。二、「以輔」（王弼、河上公、嚴遵、傅奕本）：前面做的那些事，目的就是輔助萬物，跟上一句連在一起；河上公說「教人反本實者，欲以輔助萬物自然之性也」。三、「恃」（韓非子）：引作「恃萬物之自然而不敢爲也」，不是聖人幫助萬物，是聖人依靠萬物。他說宋國有人用象牙刻楮樹葉，三年才刻成一片，混在真葉裡分不出來；列子說，如果天地也要三年才長一片葉子，有葉子的東西就很少了。所以「隨自然，則臧獲有餘」，順著自然，連奴僕也做得到。本書照帛書。
+DE: How the sage stands to the ten thousand things turns on the first character and on 輔. (1) 能輔 (both silk copies): the sage is able to support them, but does not dare to take over from them; a sentence of its own. (2) 以輔 (the Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts): all that went before is done in order to support them, so this belongs with the last sentence. Heshang Gong: "To teach people to go back to the root and the fruit is to wish to help the nature of the ten thousand things, which is so of itself." (3) 恃 (Han Feizi), "to rely on": he quotes "relying on the ten thousand things being so of themselves, and not daring to act". Here the sage does not help things but depends on them. He tells of a man of Song who carved a paper-mulberry leaf in ivory; it took three years, and among real leaves no one could tell it apart. Liezi said that if heaven and earth took three years to make one leaf, few things would have any. And so, "going along with what is so of itself, even bondservants have more than enough". This book follows the silk.

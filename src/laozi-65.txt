@@ -1,0 +1,77 @@
+# 老子・德道經 第六十五章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 古之為道者，/非以明〔民也，/將以〕愚之也。
+Z: ㄍㄨˇ ㄓ ㄨㄟˊ ㄉㄠˋ ㄓㄜˇ ㄈㄟ ㄧˇ ㄇㄧㄥˊ ㄇㄧㄣˊ ㄧㄝˇ ㄐㄧㄤ ㄧˇ ㄩˊ ㄓ ㄧㄝˇ
+B: 古代實行道的人，不是用道來讓人民變得精明，而是要用道來讓他們變得愚樸。
+E: Those at work on the Way in times of old used it not to make the people sharp, but to make simple folk of them.
+N: 民也，將以|ㄇㄧㄣˊ ㄧㄝˇ ㄐㄧㄤ ㄧˇ|補字：據甲本。人民；將要用它來……。乙本這四個字殘缺，甲本完整。王弼、河上公、嚴遵、傅奕本這裡沒有「也」。|Supplied from: silk copy A. "The people; would use it to". Usage: four characters are lost in copy B and whole in copy A. The received texts have no 也 here.
+N: 為道|ㄨㄟˊ ㄉㄠˋ|實行道、在道上下功夫。「為」讀ㄨㄟˊ，做。王弼、河上公、嚴遵、傅奕本作「善為道」，多一個「善」，變成「善於」實行道的人；帛書兩本都沒有「善」。甲本開頭多「故曰」兩字，沒有「古之」。|To practice the Way, be at work on it. Usage: 為 is read ㄨㄟˊ, "to do". The received texts have 善為道, "those skilled at practicing the Way"; neither silk copy has 善. Copy A opens with 故曰 "so it is said" and has no 古之 "of old".
+N: 非以……將以……|ㄈㄟ ㄧˇ ㄐㄧㄤ ㄧˇ|不是用來……，而是要用來……。「以」是「用」，後面省去了「之」，指道。「將」是「要、打算」。|Not to use it for this, but to use it for that. Usage: 以 is "to use", with its object, the Way, left out; 將 is "to intend to".
+N: 明|ㄇㄧㄥˊ|這裡當動詞，後面帶賓語「民」：使人民「明」。「明」平常是好話，這裡指的是精明、會用心機。王弼：「明謂多見巧詐，蔽其樸也。」|To make sharp, knowing. Usage: an adjective used as a verb with an object, "to make the people 明". 明 is usually praise; here Wang Bi explains it as seeing a great deal of craft and deceit.
+N: 愚之|ㄩˊ ㄓ|使他們「愚」。用法和「明民」相同；「之」是他們，指人民。這個「愚」是純樸還是愚笨，見爭議說明。|To make them 愚. Usage: built like 明民; 之 is "them", the people. Whether 愚 means simple and honest or stupid is disputed; see the dispute note.
+D: 「愚」平常是罵人的話，這裡卻是目標，所以歷來爭論很多。一、王弼、河上公都不把它講成愚弄人民。王弼：「愚謂無知守真，順自然也。」河上公：「使質樸不詐偽。」這樣，「愚」的反面不是聰明，而是巧詐。二、嚴遵說得更直接：古代帝王「非以生知起事，開世導俗，務以明民也。將以塗民耳目，塞民之心，使民不得知，歸之自然也。」目的也是回到自然，做法卻是把人民的耳目和心都塞住。三、後來有人從這裡看到愚民政策。據現代學者丁四新的論文，晚清康有為在《論語注》裡就認為，讓人民愚昧是老子的方法，孔子的學問最厭惡它。只看原文，「愚之」是統治者使人民如此，沒有說明「愚」是好是壞。本書白話依王弼、河上公，用「愚樸」，因為下一句說難治的原因是「知」（智巧），「愚」正和它相對。
+DE: 愚 is usually an insult, and here it is the aim; hence a long argument. (1) Neither Wang Bi nor Heshang Gong takes it as fooling the people. Wang Bi: "愚 means to be without knowing, to keep to what is genuine, and to go along with what is so of itself." Heshang Gong: "to make them plain and honest, not deceitful". The opposite of 愚 is then not intelligence but craftiness. (2) Yan Zun is blunter. The emperors and kings of old "did not use inborn knowledge to start undertakings, open up the age and lead its customs, striving to make the people sharp. They meant to plaster over the people's ears and eyes and stop up the people's hearts, so that the people could not know, and to bring them home to what is so of itself." The goal is again what is natural, but the means is to block the people's senses and minds. (3) Later readers have found here a policy of keeping the people ignorant. According to a paper by the modern scholar Ding Sixin, Kang Youwei (late Qing), in his commentary on the Analects, held that keeping the people ignorant was Laozi's method, and one that the teaching of Confucius deeply abhors. The text alone says only that the ruler makes the people so; it does not say whether 愚 is good or bad. Our 白話 follows Wang Bi and Heshang Gong, because the next sentence finds the cause of trouble in 知 "cleverness", to which 愚 is the opposite.
+K: 愚。維基文庫當作缺字，1980年整理本據文意補出；2014年整理本據黏在襯頁上的殘片讀出，是乙本自己的文字。今照印。
+KE: Reading: 愚. Wikisource treats this as lost, and the 1980 edition supplies it; the 2014 edition reads it in copy B itself, from a scrap stuck to a lining sheet. We print it.
+
+---
+T: 夫民之難治也，~以亓知也。
+Z: ㄈㄨˊ ㄇㄧㄣˊ ㄓ ㄋㄢˊ ㄓˋ ㄧㄝˇ ㄧˇ ㄑㄧˊ ㄓˋ ㄧㄝˇ
+B: 人民之所以難治理，是因為他們有智巧。
+E: Now what makes the people hard to put in order is their cleverness.
+N: 夫|ㄈㄨˊ|放在句首，引起下文，沒有實在的意思，讀ㄈㄨˊ。甲本和王弼、河上公、嚴遵、傅奕本都沒有這個字。|Opening particle, "now". Usage: read ㄈㄨˊ. Copy A and the received texts do not have it.
+N: 民之難治也|ㄇㄧㄣˊ ㄓ ㄋㄢˊ ㄓˋ ㄧㄝˇ|人民難治理這件事。「之」放在「民」和「難治」中間，把一句話變成一個話題；「也」在這裡停頓一下，後面才說原因。「難」讀ㄋㄢˊ，不容易。|The people's being hard to govern. Usage: 之 between subject and predicate turns the statement into a topic; 也 marks a pause before the reason is given.
+N: 以|ㄧˇ|因為。「……也，以……也」是先說結果、再說原因的句式。|Because of. Usage: the pattern "…也，以…也" gives the fact first and then its cause.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。他們的，指人民。教育部辭典說「亓」是「其的古字」。|Variant form: 亓 → 其. Their, the people's. Usage: an old way of writing 其.
+N: 知|ㄓˋ|古今字：知 → 智。智巧、心機。讀ㄓˋ，不讀ㄓ。「智」是從「知」分出來的字。帛書兩本只說「知」；王弼、河上公本作「智多」，傅奕本作「多知」，變成智巧「太多」才難治；嚴遵本作「以其知之」。|Older form: 知 → 智. Cleverness, craft; read ㄓˋ, not ㄓ. Usage: both silk copies blame cleverness itself. The Wang Bi and Heshang Gong texts (智多) and Fu Yi's (多知) say "because they have so much of it"; Yan Zun's has 以其知之.
+C: 為什麼有智巧就難治？嚴遵一步一步推下去：「民知則欲生，欲生則事始」，有了事就爭功名，然後「忿爭起則大姦生，大姦生則難治矣」。源頭不只在人民，他把這樣引起的大亂歸給「上好智能而教萬民也」，在上位的人喜歡智巧，又教給了人民。
+CE: Why should cleverness make people hard to govern? Yan Zun follows it step by step: "When the people are clever, desires are born; when desires are born, undertakings begin." With undertakings come rivalry for merit and fame, and then "when angry strife arises, great wickedness is born; when great wickedness is born, they are hard to govern". Nor does it start with the people alone: the great disorder that follows he puts down to "those above being fond of cleverness and skill and teaching it to the ten thousand people".
+
+---
+T: 故以知知國，~國之賊也；/以不知知國，~國之德也。
+Z: ㄍㄨˋ ㄧˇ ㄓˋ ㄓ ㄍㄨㄛˊ ㄍㄨㄛˊ ㄓ ㄗㄟˊ ㄧㄝˇ ㄧˇ ㄅㄨˋ ㄓˋ ㄓ ㄍㄨㄛˊ ㄍㄨㄛˊ ㄓ ㄉㄜˊ ㄧㄝˇ
+B: 所以用智巧來治理國家，是國家的禍害；用不智巧來治理國家，是國家的德。
+E: So to run a state by being clever is the ruin of the state; to run a state by not being clever is the virtue of the state.
+N: 知知國，國|ㄓˋ ㄓ ㄍㄨㄛˊ ㄍㄨㄛˊ|帛書在「知」和「國」後面各加一個重複號「﹦」，表示前面的字再讀一次：「以知﹦國﹦之賊也」讀成「以知知國，國之賊也」。後半「以不知﹦國﹦」也一樣。甲本前半用同樣的符號，「國」寫作「邦」；後半「知」後面也有「﹦」，「邦」以下殘缺。|In the silk, 知 and 國 each carry the repeat mark ﹦, meaning that the character before it is read again: 以知﹦國﹦之賊也 is 以知知國，國之賊也. Usage: the second half is written the same way. Copy A has the same marks in the first half, with 邦 for 國; its second half is broken after 邦.
+N: 以知、以不知|ㄧˇ ㄓˋ ㄧˇ ㄅㄨˋ ㄓˋ|古今字：知 → 智。用智巧、用「不智巧」。這是每半句的第一個「知」，讀ㄓˋ，不讀ㄓ。韓非子〈難三〉引前半句，就寫「以智治國」。「不」只否定「知」，見爭議說明。|Older form: 知 → 智. By cleverness; by not being clever. Usage: this is the first 知 of each half, read ㄓˋ, not ㄓ. Han Feizi quotes the first half with 智. 不 negates only 知; see the dispute note.
+N: 知國|ㄓ ㄍㄨㄛˊ|主持、治理國家。這是每半句的第二個「知」，是動詞，讀ㄓ。教育部「知」有「掌管、主持」一義，引《國語．越語》：「吾與之共知越國之政。」韓非子引文和王弼、河上公、嚴遵、傅奕本都作「治國」。|To run, have charge of a state. Usage: the second 知 of each half, a verb read ㄓ. The 教育部 dictionary lists the sense "to be in charge of". Han Feizi's quotation and all the received texts have 治 "to govern" instead.
+N: 賊|ㄗㄟˊ|禍害、敗壞的人或事，不是現代的「小偷」。《說文》：「賊，敗也。」|What ruins or does harm. Usage: not the modern "thief".
+N: 德|ㄉㄜˊ|德，這裡指從道得來的好處，和「賊」相對。帛書兩本都作「德」；王弼、河上公、嚴遵、傅奕本作「福」。用「德」字，正好接到下一句的「玄德」。|Virtue, the good that comes from the Way; the opposite of 賊 here. Usage: both silk copies have 德; the received texts have 福 "good fortune". With 德 the line leads on to 玄德 in the next sentence.
+C: 「用智巧」是誰在用？韓非子說的是君主自己。子產（春秋時鄭國的執政大臣）靠耳目聰明去查壞人，韓非子引了前半句，說「其子産之謂矣」：一個人的智巧，管不完那麼多事。河上公說的是用人：「使智慧之人治國之政事」，這種人會「妄作威福」。王弼說的是統治者和人民鬥智：「以巧術防民之偽，民知其術，防隨而避之」，在上的人防得越巧，人民躲得越巧。
+CE: Whose cleverness is it? Han Feizi means the ruler's own. Zichan, chief minister of the state of Zheng, relied on sharp eyes and ears to catch wrongdoers; Han Feizi quotes the first half and says, "this describes Zichan": one person's cleverness cannot cover so many things. Heshang Gong means the choice of ministers: "to have clever people run the state's affairs"; such people "take it on themselves to punish and reward". Wang Bi means a battle of wits between ruler and people: "He uses crafty arts to guard against the people's falseness; the people know his arts, and as he guards, they dodge." The craftier the guard, the craftier the dodge.
+D: 問題有兩個。第一，重複號怎麼讀。「知﹦國﹦」把兩個字各讀兩次，成為「知知國，國」。韓非子和王弼等本的「以智治國，國之賊」正是這樣斷，所以第一個「知」是「智」，第二個在「治」的位置。如果把第二個「知」照平常的意思講，就是「用智巧去了解國家」，字面也通，但和「治國」的本子不合。第二，「不」否定什麼。王弼、河上公、嚴遵本作「不以智治國」（傅奕本「智」作「知」），否定整件事：不拿智巧來治國。帛書兩本作「以不知知國」，「不」放在「以」後面，只否定「知」：拿「不智巧」來治國。前者只是不用一種方法，後者把「不智巧」本身當作方法。嚴遵說「教以不知，導以無形」，意思倒接近帛書。本書依帛書的字序。
+DE: There are two questions. First, how the repeat marks are to be read. 知﹦國﹦ gives each character twice, 知知國，國. Han Feizi and the received texts divide in just this way, "to govern the state by cleverness is the ruin of the state", so the first 知 is 智 "cleverness" and the second stands where they have 治 "govern". With the second 知 in its everyday sense the line would be "to know the state by cleverness"; that is possible as it stands, but it does not agree with the texts that have 治. Second, what 不 "not" denies. The Wang Bi, Heshang Gong and Yan Zun texts have 不以智治國 (Fu Yi's writes 知 for 智), which denies the whole: not to use cleverness to govern. Both silk copies have 以不知知國, with 不 after 以, which denies only 知: to govern by means of not being clever. The one gives up a method; the other makes "not being clever" itself the method. Yan Zun's own words, "he teaches them by not-knowing and leads them by what has no shape", come close to the silk. This book follows the silk's word order.
+
+@p2
+T: 恆知此兩者，~亦稽式也。/恆知稽式，~是胃玄德。
+Z: ㄏㄥˊ ㄓ ㄘˇ ㄌㄧㄤˇ ㄓㄜˇ ㄧˋ ㄐㄧ ㄕˋ ㄧㄝˇ ㄏㄥˊ ㄓ ㄐㄧ ㄕˋ ㄕˋ ㄨㄟˋ ㄒㄩㄢˊ ㄉㄜˊ
+B: 一直知道這兩件事，也就是法則；一直知道這個法則，這就叫做玄德，幽深而看不見的德。
+E: Always to know these two is itself a pattern to measure by; always to know that pattern: this is what is meant by virtue in the dark.
+N: 恆|ㄏㄥˊ|一直、永遠。甲本兩處也都作「恆」。王弼、河上公、嚴遵本第一處沒有這個字，第二處作「常」；傅奕本第一處作「常」，第二處作「能」。一般認為漢代人避文帝劉恆的名字，才把「恆」改成「常」。|Always. Usage: copy A also has 恆 both times. The Wang Bi, Heshang Gong and Yan Zun texts have nothing in the first place and 常 in the second; Fu Yi's has 常 and then 能 "be able to". The usual explanation for 常 is that 恆, the personal name of Emperor Wen of Han, was avoided.
+N: 知|ㄓ|知道、明白，是動詞，讀ㄓ。這裡不是「智」，因為後面有賓語「此兩者」。|To know. Usage: a verb read ㄓ, not 智, since it has an object, 此兩者.
+N: 此兩者|ㄘˇ ㄌㄧㄤˇ ㄓㄜˇ|這兩件事，指上一句說的：用智巧治國是禍害，用不智巧治國是德。河上公：「兩者謂智與不智也。」|These two things: that governing by cleverness is ruin, and that governing without it is virtue. Usage: 者 after a number sums up what has just been listed.
+N: 亦|ㄧˋ|也、也就是。加強肯定的語氣。|Also, indeed. Usage: here it strengthens the statement, "is itself".
+N: 稽式|ㄐㄧ ㄕˋ|法則、可以拿來衡量的標準。教育部「稽」有「準則、楷模」一義，就引這一章；「式」是法則、模範。甲本和王弼、傅奕本也作「稽式」；河上公、嚴遵本作「楷式」，也是眾人效法的準則。王弼卻把「稽」解作「同」：「今古之所同，則而不可廢」，古今都一樣的法則。|A pattern, a standard to measure by. Usage: the 教育部 dictionary cites this chapter for 稽 "standard"; 式 is "model, rule". The Heshang Gong and Yan Zun texts have 楷式, also "model". Wang Bi explains 稽 as "the same": a rule that past and present share.
+N: 胃|ㄨㄟˋ|通假：胃 → 謂。叫做、稱為。「是胃」就是「這叫做」。「胃」平常是腸胃，和說話無關；「謂」以「胃」為聲旁，兩字同音，所以借用。甲本作「此胃」，也寫「胃」；王弼、河上公、嚴遵、傅奕本作「是謂玄德」。|Loan character: 胃 → 謂. To be called; 是胃 is "this is called". Usage: 胃 "stomach" is the phonetic part of 謂. Copy A has 此胃, also with 胃; the received texts have 是謂.
+N: 玄德|ㄒㄩㄢˊ ㄉㄜˊ|幽深而看不見的德，第五十一章也有這個詞。帛書「玄」和「德」後面各有一個重複號「﹦」，表示「玄德」這個詞要再讀一次：一次在這句的末尾，一次在下一句的開頭。|Virtue in the dark, deep and hidden from sight; the term is also in chapter 51. Usage: in the silk 玄 and 德 each carry the repeat mark ﹦, so the whole word is read twice: once here at the end, and once at the start of the next sentence.
+C: 第五十一章的「玄德」是「生而弗有」的德，這裡的「玄德」是治國不靠智巧的德：都是有德，卻不顯露出來。為什麼叫「玄」？嚴遵說是「眾世莫見」，世人都看不見。河上公說「玄，天也」，所以玄德是「與天同德」。
+CE: In chapter 51 virtue in the dark is to let things live and lay no claim to them; here it is to govern without relying on cleverness. In both, the virtue is there but does not show itself. Why "dark"? Yan Zun says that "no one in the world sees it". Heshang Gong says "玄 is heaven", so that virtue in the dark is "to share the same virtue as heaven".
+K: 稽。2014年整理本印的字形，左邊是「禾」，右邊下面是「甘」，不是「旨」，電腦打不出來；1980年整理本和維基文庫都作「稽」。今印「稽」。
+KE: Reading: 稽. The 2014 edition prints a form with 禾 on the left and 甘, not 旨, at the lower right, which cannot be typed; the 1980 edition and Wikisource have 稽. We print 稽.
+
+---
+T: 玄德深矣，~遠矣，/〔與〕物反也，/乃至大順。
+Z: ㄒㄩㄢˊ ㄉㄜˊ ㄕㄣ ㄧˇ ㄩㄢˇ ㄧˇ ㄩˇ ㄨˋ ㄈㄢˇ ㄧㄝˇ ㄋㄞˇ ㄓˋ ㄉㄚˋ ㄕㄨㄣˋ
+B: 玄德真深啊，真遠啊，和萬物的方向相反，這才達到最大的順。
+E: Virtue in the dark is deep indeed, is far indeed; it goes the opposite way from things, and only then arrives at the great going-along.
+N: 玄德|ㄒㄩㄢˊ ㄉㄜˊ|幽深而看不見的德。這兩個字在帛書上沒有再寫，是由上一句末尾「玄﹦德﹦」的重複號「﹦」讀出來的。|Virtue in the dark. Usage: the silk does not write the two characters again; they are read from the repeat mark ﹦ after each character of 玄德 at the end of the sentence before.
+N: 矣|ㄧˇ|句末語氣詞，加強肯定，帶感嘆的意思。「深矣，遠矣」就是「真深啊，真遠啊」。|Final particle that affirms strongly. Usage: with an adjective it has the force of an exclamation, "deep indeed".
+N: 與|ㄩˇ|補字：據甲本。和、跟。讀ㄩˇ。王弼、河上公、嚴遵、傅奕本也都有「與」。|Supplied from: silk copy A. With, from. Usage: read ㄩˇ. All the received texts have it too.
+N: 反|ㄈㄢˇ|或通假：反 → 返。相反。本書依河上公、嚴遵，照本字「反」講；王弼講成回到真樸，那就是「返」，返回，兩字同音，「返」原本就寫作「反」。見爭議說明。甲本這個字殘缺。|Possible loan: 反 → 返. Opposite, contrary. Usage: this book follows Heshang Gong and Yan Zun and takes it as written. Wang Bi takes it as going back to what is genuine, which is 返 "to return", a word first written 反. The character is lost in copy A.
+N: 乃|ㄋㄞˇ|於是、這才。王弼、河上公本作「然後乃」，傅奕本作「乃復」，嚴遵本沒有「乃」字。|Then, only then. Usage: the Wang Bi and Heshang Gong texts have 然後乃, Fu Yi's 乃復; Yan Zun's lacks 乃.
+N: 大順|ㄉㄚˋ ㄕㄨㄣˋ|最大的順，完全順著自然。河上公：「順天理也。」教育部「大順」有「自然」一義。「順」和「反」相對：表面上走反方向，結果反而最順。|The great going-along: full accord with what is so of itself. Usage: 順 "to go along with" is set against 反 "to go against". What seems contrary turns out to be most in accord.
+D: 關鍵是「反」字。一、王弼：「反其真也。」這是回到真樸，「反」等於「返」；照這個講法，「與物」就是「和萬物一起」（王弼自己沒有解釋「與物」）。二、河上公：「玄德之人與萬物反異，萬物欲益己，玄德施與人也。」別人都想對自己有好處，有玄德的人卻給別人，「反」是相反，「與物」是「跟萬物相比」。三、嚴遵也說玄德是「反物之務」，和萬物所追求的相反。兩種講法都能接到「大順」：王弼是回到本來的樣子，所以順；河上公說「玄德與萬物反異，故能至大順」，和世俗相反，所以順著天理。本書依河上公、嚴遵，因為「反」和「順」前後對照，而且上文說的「不智巧」正和一般人的想法相反。
+DE: Everything turns on 反. (1) Wang Bi: "It goes back to what is genuine." 反 is then 返 "return", and on this reading 與物 would be "together with things", though Wang Bi himself does not explain 與物. (2) Heshang Gong: "People of virtue in the dark are contrary to and different from the ten thousand things: the ten thousand things want to benefit themselves, and virtue in the dark gives to others." 反 is "opposite", and 與物 is "compared with things". (3) Yan Zun also says that this virtue "goes contrary to what things busy themselves with". Both readings can lead on to "the great going-along". For Wang Bi, to be back in one's first state is to be in accord. Heshang Gong says "virtue in the dark is contrary to and different from the ten thousand things, and so it can arrive at the great going-along": against the world's ways, and for that reason along with the pattern of heaven. This book follows Heshang Gong and Yan Zun, because 反 "against" and 順 "along" then answer each other, and because "not being clever" in the lines above is itself the opposite of what most people think.

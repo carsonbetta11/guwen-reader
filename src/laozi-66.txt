@@ -1,0 +1,64 @@
+# 老子・德道經 第六十六章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 江海所以能~為百浴王〔者，/以〕亓善下之也，/是以能~為百浴王。
+Z: ㄐㄧㄤ ㄏㄞˇ ㄙㄨㄛˇ ㄧˇ ㄋㄥˊ ㄨㄟˊ ㄅㄞˇ ㄍㄨˇ ㄨㄤˊ ㄓㄜˇ ㄧˇ ㄑㄧˊ ㄕㄢˋ ㄒㄧㄚˋ ㄓ ㄧㄝˇ ㄕˋ ㄧˇ ㄋㄥˊ ㄨㄟˊ ㄅㄞˇ ㄍㄨˇ ㄨㄤˊ
+B: 江海能夠成為百谷之王的原因，是它們善於處在百谷的下面，因此能成為百谷之王。
+E: What lets river and sea be king to a hundred valleys is their skill at staying below them; that is how they can be king to a hundred valleys.
+N: 者，以|ㄓㄜˇ ㄧˇ|補字：據甲本。……的原因，是因為。王弼、河上公、嚴遵、傅奕本也都有這兩個字。|Supplied from: silk copy A. "The reason is that". Usage: all the received texts have these two characters.
+N: 善|ㄕㄢˋ|善於、擅長。甲本和王弼、河上公、傅奕本也有「善」；嚴遵本作「以其下之」，沒有這個字。|To be skilled at. Usage: copy A and the Wang Bi, Heshang Gong and Fu Yi texts have it too; Yan Zun's does not.
+N: 所以……者，以……也|ㄙㄨㄛˇ ㄧˇ ㄓㄜˇ ㄧˇ ㄧㄝˇ|「……的原因，是因為……」。這裡的「所以」不是現代的「因此」，而是「憑什麼、為什麼」。要說「因此」，古文用「是以」，下面第三行就是。|The reason why …, is that …. Usage: 所以 here is "that by which", not the modern "therefore". For "therefore" the text has 是以, in the third line.
+N: 浴|ㄍㄨˇ|通假：浴 → 谷。山谷，有水流出的地方。讀ㄍㄨˇ，不讀ㄩˋ。「浴」平常是洗澡，和山谷無關；它以「谷」為聲旁，所以可以借用。《說文》：「泉出通川爲谷」，泉水流出來、通到河裡的地方叫谷。甲本也寫「浴」，王弼、河上公、嚴遵本作「谷」，和第三十九、四十一章是同樣的情形。|Loan character: 浴 → 谷. Valley, with the stream that runs out of it; read ㄍㄨˇ, not ㄩˋ. Usage: 浴 "to bathe" has 谷 as its phonetic part. The same spelling is found in chapters 39 and 41 and in copy A.
+N: 王|ㄨㄤˊ|王，眾人歸向的人。《說文》：「王：天下所歸往也。」河上公用同樣的意思解釋江海：「江海以卑，故眾流歸之，若民歸就王。」|King, the one to whom people go of themselves. Usage: the Shuowen explains the word as "the one to whom all under heaven go". Heshang Gong likewise: streams go to river and sea as the people go to a king.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。它們，指江海。教育部辭典說「亓」是「其的古字」。|Variant form: 亓 → 其. They, river and sea. Usage: an old way of writing 其.
+N: 下之|ㄒㄧㄚˋ ㄓ|處在它們的下面。「下」是動詞，「之」指百谷。|To be below them. Usage: 下 is a verb with an object; 之 stands for the hundred valleys.
+C: 江海並沒有做什麼事來當王。嚴遵說它們「清靜處下，虛以待之，無為無求而百川自為來也」，江海只是低，水就自己來了。《淮南子．說山》也有相近的話，多推了一步：「江、河所以能長百谷者，能下之也。夫惟能下之，是以能上之。」能在下面，所以能在上面；這正是下一句要說的。
+CE: River and sea do nothing to make themselves king. Yan Zun says that "clear and still they stay below, and wait empty; they do nothing and ask for nothing, and the hundred streams come of themselves". They are merely low, and the water comes. The Huainanzi, in the chapter 說山, has something similar and goes one step further: "What lets the Jiang and the He be chief of the hundred valleys is that they can be below them. Just because they can be below them, they can be above them." That is what the next sentence has to say.
+K: 王（「浴」後）、善。維基文庫當作缺字，1980年整理本沒有當作乙本自己的文字；2014年整理本據圖版上的殘筆讀出「王」，據黏在襯頁上的殘片讀出「善」。今照印。
+KE: Readings: 王 (after 浴), 善. Wikisource treats these as lost, and the 1980 edition does not print them as copy B's own text; the 2014 edition reads 王 from traces of ink on the plate and 善 from a scrap stuck to a lining sheet. We print them.
+
+@p2
+T: 是以𦔻人~之欲上民也，/必以亓言下之；/亓欲先民也，/必以亓身後之。
+Z: ㄕˋ ㄧˇ ㄕㄥˋ ㄖㄣˊ ㄓ ㄩˋ ㄕㄤˋ ㄇㄧㄣˊ ㄧㄝˇ ㄅㄧˋ ㄧˇ ㄑㄧˊ ㄧㄢˊ ㄒㄧㄚˋ ㄓ ㄑㄧˊ ㄩˋ ㄒㄧㄢˋ ㄇㄧㄣˊ ㄧㄝˇ ㄅㄧˋ ㄧˇ ㄑㄧˊ ㄕㄣ ㄏㄡˋ ㄓ
+B: 因此聖人想要處在人民的上面，一定用自己的言語對人民表示謙下；想要走在人民的前面，一定把自己放在人民的後面。
+E: And so when the sage wishes to be above the people, it must be with words that go beneath them; when the sage wishes to be ahead of the people, it must be with a self that stays behind them.
+N: 𦔻人|ㄕㄥˋ ㄖㄣˊ|異體字：𦔻 → 聖。懂得道的最高統治者。「聖」只寫「耳」和「口」，第四十九章也這樣寫；教育部辭典沒有這個字形。河上公、嚴遵、傅奕本作「聖人」；維基文庫的王弼本這裡沒有這兩個字，到下一句才出現「聖人」。|Variant form: 𦔻 → 聖. The sage, one who rules by the Way. Usage: 聖 written with only 耳 "ear" and 口 "mouth", as in chapter 49. The Heshang Gong, Yan Zun and Fu Yi texts have 聖人 here; the Wang Bi text on Wikisource names the sage only in the next sentence.
+N: 𦔻人之欲上民也|ㄕㄥˋ ㄖㄣˊ ㄓ ㄩˋ ㄕㄤˋ ㄇㄧㄣˊ ㄧㄝˇ|聖人想要處在人民上面的時候。「之」放在主語「𦔻人」和「欲」中間，讓這半句不能獨立，等後面把話說完；「也」表示停頓。下面「亓欲先民也」句式相同，用「亓」代替「𦔻人之」。|When the sage wishes to be above the people. Usage: 之 between subject and verb makes the clause depend on what follows, and 也 marks the pause. In 亓欲先民也 below, 亓 takes the place of 𦔻人之.
+N: 上、下、先、後|ㄕㄤˋ ㄒㄧㄚˋ ㄒㄧㄢˋ ㄏㄡˋ|四個字都當動詞用，後面都帶賓語：在民之上、在他們之下、在民之先、在他們之後。「先」依教育部「領導、率導」一義讀ㄒㄧㄢˋ。「下」是謙下，把別人看得比自己高。|To be above, be beneath, go ahead of, stay behind. Usage: words of place used as verbs, each with an object. 先 in the sense "to lead" is read ㄒㄧㄢˋ. To 下 someone is to treat that person as higher than oneself.
+N: 必以|ㄅㄧˋ ㄧˇ|一定用、一定憑著。「以」後面是憑藉的東西：「亓言」，自己的話；「亓身」，自己。兩次的句式一樣。嚴遵本兩處都沒有「必」。|Must do it by means of. Usage: 以 brings in the means: his or her words, then his or her own person. The pattern is used twice. Yan Zun's text lacks 必 both times.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。聖人自己（的）；三個都是。王弼、河上公、嚴遵本沒有「亓言」、「亓身」的「亓」。|Variant form: 亓 → 其. The sage, the sage's own; all three. Usage: the Wang Bi, Heshang Gong and Yan Zun texts leave it out before 言 and 身.
+N: 下之、後之|ㄒㄧㄚˋ ㄓ ㄏㄡˋ ㄓ|「之」是他們，指人民。例如侯王自稱「孤、寡、不穀」（第三十九章），就是在言語上「下之」。河上公解釋「後之」：「先人而後己也。」|To go beneath them, to stay behind them. Usage: 之 is "them", the people. The lords and kings of chapter 39 who call themselves "orphaned" and "not good" are an example of words that go beneath.
+C: 聖人放低自己，是為了要當王嗎？照字面，「欲上民」是目的，「以亓言下之」是做法，像是一種手段。河上公也說「欲在民之上也」。嚴遵卻把主動的一方換成人民：「非尚民也，民尚之也；非先民也，民先之也」，不是聖人要在人民之上，是人民把他放在上面。第一句的江海就是這樣：江海沒有要當王，水自己流來。
+CE: Does the sage stoop in order to rule? On the face of it "wishes to be above the people" is the aim and "words that go beneath them" the means, which sounds like a tactic. Heshang Gong too says "wishing to be above the people". Yan Zun makes the people the ones who act: "It is not a matter of being above the people; the people set the sage above. It is not a matter of being ahead of the people; the people set the sage ahead." That is how it was with river and sea in the first sentence: they do not set out to be king; the water comes to them of itself.
+
+---
+T: 故居上~而民弗重也，/居前~而民弗害。/天下皆樂誰~而弗猒也。
+Z: ㄍㄨˋ ㄐㄩ ㄕㄤˋ ㄦˊ ㄇㄧㄣˊ ㄈㄨˊ ㄓㄨㄥˋ ㄧㄝˇ ㄐㄩ ㄑㄧㄢˊ ㄦˊ ㄇㄧㄣˊ ㄈㄨˊ ㄏㄞˋ ㄊㄧㄢ ㄒㄧㄚˋ ㄐㄧㄝ ㄌㄜˋ ㄊㄨㄟ ㄦˊ ㄈㄨˊ ㄧㄢˋ ㄧㄝˇ
+B: 所以聖人處在上面，人民不覺得沉重；處在前面，人民不覺得有害。天下人都樂意推舉他，而不厭倦。
+E: So the sage dwells above, and the people do not feel a weight; dwells in front, and the people do not feel a harm. All under heaven are glad to push such a one forward, and they do not grow weary of it.
+N: 居|ㄐㄩ|處在。主語還是上一句的聖人，這裡省去了。甲本先說「居前」，再說「居上」，次序和乙本相反。王弼、河上公、傅奕本作「處」，嚴遵本第一處作「在」。|To dwell, be placed. Usage: the subject, left out, is still the sage of the sentence before. Copy A has the two lines in the other order, "in front" first. The Wang Bi, Heshang Gong and Fu Yi texts have 處; Yan Zun's has 在 in the first line.
+N: 重|ㄓㄨㄥˋ|覺得沉重。形容詞當動詞用：「弗重」是不覺得他重，不覺得是負擔。讀ㄓㄨㄥˋ。嚴遵：「戴之而不以為重」，頂著他，卻不覺得重。|To feel as heavy. Usage: an adjective used as a verb, "to find someone heavy". Yan Zun: the people carry the sage on their heads and do not feel it as heavy.
+N: 弗|ㄈㄨˊ|不。「弗」後面的動詞常省去賓語，「弗重」、「弗害」、「弗猒」都可以補一個「之」（他）。王弼、河上公、嚴遵、傅奕本多作「不」；傅奕本「弗重」也作「弗」。|Not. Usage: 弗 often implies an object that is left out, here "him or her", after all three verbs. The received texts mostly have 不; Fu Yi's also has 弗 in 弗重.
+N: 害|ㄏㄞˋ|覺得有害、當成禍患。用法和上面的「重」一樣。另有「傷害他」的講法，見爭議說明。|To feel as a harm. Usage: used like 重 above. Another reading is "to harm the sage"; see the dispute note.
+N: 皆|ㄐㄧㄝ|都。只有乙本有這個字；甲本和王弼、河上公、嚴遵、傅奕本都沒有。|All. Usage: only copy B has this word; copy A and the received texts do not.
+N: 誰|ㄊㄨㄟ|通假：誰 → 推。推舉、擁戴，把他往前推。讀ㄊㄨㄟ，不讀ㄕㄟˊ。「誰」平常問「什麼人」，和推舉無關；《說文》「誰」是「从言隹聲」，「推」是「从手隹聲」，兩字聲旁相同，所以借用。甲本寫「隼」，字裡也有「隹」；王弼、河上公、嚴遵、傅奕本都作「推」。河上公：「天下樂推進以為主。」|Loan character: 誰 → 推. To push forward, put at the head; read ㄊㄨㄟ, not ㄕㄟˊ. Usage: 誰 "who" and 推 have the same phonetic part, 隹. Copy A writes 隼, which also contains 隹; all the received texts have 推.
+N: 猒|ㄧㄢˋ|古今字：猒 → 厭。厭倦。「猒」本來是吃飽，《說文》：「猒：飽也。」吃得太飽就不想再吃，所以有厭倦的意思；後來這兩個意思多寫作「厭」。傅奕本也作「猒」，王弼、河上公、嚴遵本作「厭」。第五十三章「猒食」用的是「吃飽」的意思。|Older form: 猒 → 厭. To grow weary of. Usage: 猒 is "to have eaten one's fill", and from that "to have had enough of"; the word was later written 厭. In chapter 53, 猒食, it still means "to eat one's fill".
+D: 「民弗害」是誰害誰？原文「害」後面沒有賓語，所以有兩種講法。一、嚴遵：「民以安，故後之而不以為患。」人民安心跟在後面，不把他當成禍患。「害」是「覺得有害」，和上一行的「重」（覺得沉重）用法相同。二、河上公：聖人在前面，「不以光明蔽後，民親之若父母，無有欲害之心也。」人民不想傷害他，「害」是人民對聖人做的事。王弼對這一句沒有注。「弗」後面常省去「之」，所以兩種講法在文法上都通：不以之為害，或不害之。本書依嚴遵，因為「弗重」和「弗害」兩行平行，應該用同一種方式講。
+DE: Who would be harming whom in 民弗害? The verb has no object in the text, and there are two readings. (1) Yan Zun: "The people are at peace through this, and so they follow behind and do not think it a calamity." 害 is "to feel as a harm", used just like 重 "to feel as heavy" in the line before. (2) Heshang Gong: the sage in front "does not use brightness to put those behind in the shade; the people are as close to the sage as to father and mother, and have no thought of wishing to do harm". 害 is then something the people might do to the sage. Wang Bi has no note on this line. Since 弗 often implies an object left out, the grammar allows both: "do not find the sage harmful" or "do not harm the sage". This book follows Yan Zun, because the lines 弗重 and 弗害 are parallel and should be read in the same way.
+
+@p3
+T: 不以亓无爭與？/故天下莫能與爭。
+Z: ㄅㄨˋ ㄧˇ ㄑㄧˊ ㄨˊ ㄓㄥ ㄩˊ ㄍㄨˋ ㄊㄧㄢ ㄒㄧㄚˋ ㄇㄛˋ ㄋㄥˊ ㄩˇ ㄓㄥ
+B: 這不是因為他沒有爭奪嗎？所以天下沒有人能和他爭。
+E: Is it not because there is no contending in such a one? And so no one under heaven is able to contend with such a one.
+N: 不以……與|ㄅㄨˋ ㄧˇ ㄩˊ|通假：與 → 歟。「不是因為……嗎？」是反問，意思是「正是因為」。「與」在這裡是句末的疑問語氣詞，讀ㄩˊ，不讀ㄩˇ；它平常是給予、和，這裡是借音，教育部說此義同「歟」。甲本作「非以……與」，也是反問。傅奕本作「不以其不爭」，少了「與」，照上下文也要當反問讀；王弼、河上公本作「以其不爭」，直接說原因，意思一樣；嚴遵本作「非以爭」，是「不是靠爭奪」。|Loan character: 與 → 歟. "Is it not because …?", which means that it is. Usage: 與 is here a final question particle read ㄩˊ, not ㄩˇ. Copy A has 非以 … 與, also a rhetorical question. Fu Yi's 不以其不爭 lacks 與 but has to be read as one too. Wang Bi and Heshang Gong have the plain statement 以其不爭 "because of not contending", with the same sense; Yan Zun has 非以爭 "it is not by contending".
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。他，指聖人。|Variant form: 亓 → 其. He or she, the sage.
+N: 无爭|ㄨˊ ㄓㄥ|異體字：无 → 無。沒有爭奪。甲本作「無諍」，用「諍」代替「爭」；王弼、河上公、傅奕本作「不爭」，是「不去爭」。|Variant form: 无 → 無. To have no contending. Usage: copy A writes 諍 for 爭. The Wang Bi, Heshang Gong and Fu Yi texts have 不爭, "does not contend".
+N: 莫|ㄇㄛˋ|沒有人。「莫」本身就包含「沒有」和「人」兩個意思。|No one. Usage: a single word that is both "not" and "anyone".
+N: 與爭|ㄩˇ ㄓㄥ|和他爭。這個「與」是「和、跟」，讀ㄩˇ，後面省去「之」（他）；王弼、河上公、嚴遵、傅奕本作「與之爭」。同一句裡兩個「與」，讀音和意思都不同。|To contend with him or her. Usage: this 與 is "with", read ㄩˇ, with its object 之 left out; the received texts have 與之爭. The two 與 in this sentence are different words.
+C: 不爭，為什麼別人就不能跟他爭？河上公說「言人皆有為，無有與吾爭無為」，人人忙著有所作為，沒有人來搶「無為」。至於「不爭」本身，他連著上一句講：天下人不厭倦聖人，「是由聖人不與人爭先後也」，因為他不搶先後的位置。嚴遵的結尾更有意思：「無以天下為，故天下爭為之臣。」他不想拿天下來做什麼，天下人反而爭著當他的臣子。
+CE: Why should not contending leave others unable to contend? Heshang Gong: "It says that everyone is busy doing, and there is no one to contend with me over doing nothing." The not contending itself he ties to the sentence before: that all under heaven do not weary of the sage "is because the sage does not contend with others over who is first and who is last". Yan Zun's ending has a twist: "The sage has no use to make of all under heaven, and so all under heaven contend to be the sage's ministers."
+K: 以。維基文庫當作缺字，1980年整理本據文意補出；2014年整理本據圖版上的殘筆讀出，是乙本自己的文字。帛書照片上這裡是一個破洞，我們沒有看見「以」。今從2014年整理本，存疑。
+KE: Reading: 以. Wikisource treats this as lost, and the 1980 edition supplies it; the 2014 edition reads it in copy B itself, from traces of ink on the plate. On the silk photograph there is a hole here and we could not see 以. We follow the 2014 edition; uncertain.

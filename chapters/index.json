@@ -245,6 +245,48 @@
      "title": "道者萬物之注也",
      "title_en": "Lord to the Ten Thousand Things",
      "file": "chapters/laozi-62.json"
+    },
+    {
+     "id": "laozi63",
+     "order": 63,
+     "title": "為无為",
+     "title_en": "Making No Work",
+     "file": "chapters/laozi-63.json"
+    },
+    {
+     "id": "laozi64",
+     "order": 64,
+     "title": "亓安也易持也",
+     "title_en": "Where the Many Went Past",
+     "file": "chapters/laozi-64.json"
+    },
+    {
+     "id": "laozi65",
+     "order": 65,
+     "title": "古之為道者",
+     "title_en": "Simple Folk",
+     "file": "chapters/laozi-65.json"
+    },
+    {
+     "id": "laozi66",
+     "order": 66,
+     "title": "江海",
+     "title_en": "River and Sea Below the Valleys",
+     "file": "chapters/laozi-66.json"
+    },
+    {
+     "id": "laozi80",
+     "order": 80,
+     "title": "小國寡民",
+     "title_en": "A Little State, Not Many People",
+     "file": "chapters/laozi-80.json"
+    },
+    {
+     "id": "laozi81",
+     "order": 81,
+     "title": "信言不美",
+     "title_en": "Words Fit to Be Trusted",
+     "file": "chapters/laozi-81.json"
     }
    ]
   }

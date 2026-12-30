@@ -399,3 +399,12 @@ Everything above applies, with the same look and features. Only these things are
 - Zhuyin exceptions: 之 (= 治) ㄓˋ, 畸 ㄑㄧˊ, 才 (= 哉) ㄗㄞ, 又 (= 有) ㄧㄡˇ, 夬 ㄑㄩㄝ, 𢘻 ㄇㄧˊ, 兼 (58) ㄌㄧㄢˊ, 紲 ㄙˋ, 眺 ㄧㄠˋ, 探 ㄕㄣ, 朕 ㄕㄥˋ, 注 ㄓㄨˇ, 𤨷 ㄅㄠˇ, 賀 ㄐㄧㄚ, 鄉 ㄑㄧㄥ, 𦔻 ㄕㄥˋ. No card: 𢘻 (the 教育部 lists it only as a variant of 悉, another word). 𤨷 borrows the card of 寶.
 - Repeat marks: 58 閔, 屯, 察; 59 蚤服, 重積, 不克, 莫知亓極, 有國 (phrases); 61 小國; 62 人.
 - 畸 (57) and 奇 (58) are one word, "strange", and the notes point to each other.
+
+**Chapters 63, 64, 65, 66, 80, 81** (published 2026-12-30): 32 sentences, 15 disputed. Text settled from 維基文庫, 1980, 2014 and the photographs as above. In the silk, 80 and 81 follow 66; 67 comes after 81.
+- Disputed: 63, 4 of 7 (大小多少 and 報怨以德; 不為大; 多難; 猷難之). 64, 3 of 9 (百千之高 against 千里之行, 𥸕土; 學不學 and 復…所過; 能輔). 65, 3 of 5 (愚; 以不知知國; 反). 66, 1 of 4 (民弗害). 80, 1 of 4 (十百人器; 遠徙 without 不). 81, 3 of 3 (多/辯; 既; 人之道).
+- 校字: 63 s1 (事), s4 (難作, 作), s7 (猷); 64 s3 (𥸕, 千, 下), s5 (也); 65 s1 (愚), s4 (稽); 66 s1 (王, 善), s4 (以); 80 s4 (鄰).
+- 64: copy B's opening is lost for an unknown length, and no known copy's wording is sure to fit it. It is still filled by the fixed rule, with a note that says so. 千 is clear on the photograph and is translated as it stands.
+- A fill that runs over several sentences must be closed and opened again in each `T:` line (`〔…〕。` / `〔…〕`): `build.py` starts each sentence outside a fill and reports no error.
+- Zhuyin exceptions: 冬 ㄓㄨㄥ, 若 (= 諾, 63) ㄋㄨㄛˋ, 𥸕 ㄌㄟˊ, 浴 ㄍㄨˇ, 誰 (= 推) ㄊㄨㄟ, 又 (= 有) ㄧㄡˇ, 𦔻 ㄕㄥˋ. 𥸕 borrows the card of 蔂.
+- Repeat marks: 65 知國, 玄德 (phrases); 81 美, 博, 多.
+- Long lines without punctuation get a `~` too, so that they fold on a phone (使有十百人器~而勿用).

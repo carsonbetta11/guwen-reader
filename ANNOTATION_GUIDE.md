@@ -428,6 +428,6 @@ Everything above applies, with the same look and features. Only these things are
 - 76: the character before 信 is 骨 + 恆, in no dictionary and not typable: 恆 is printed, marked 存疑, and glossed "stiff" as a guess. 兢 is read provisionally as 㮓 "come to an end" (1980); 2014 leaves it open.
 - 單 in 73 s3 stands for two words, 戰 and 坦. 78 s1 writes 無 in full, like 69 s3.
 - Fills longer than the gap, kept by the rule and said so: 74 吾將, 77 有以取, 78 也, 79 夫. In 78 the fills combine 甲本 with 傅奕本 (而攻, 先; 之能); the note names both.
-- Zhuyin exceptions: 男 ㄩㄥˇ, 栝 ㄏㄨㄛˊ, 亞 ㄨˋ, 單 ㄓㄢˋ and ㄊㄢˇ, 朕 ㄕㄥˋ, 𧙔 ㄏㄨㄟ, 䂂 ㄐㄩˋ, 畸 ㄑㄧˊ, 又 ㄧㄡˇ, 𨁑 ㄕㄨㄟˋ, 生 (百生) ㄒㄧㄥˋ, 信 ㄕㄣ, 椊 ㄘㄨㄟˋ, 𣒞 ㄎㄨ, 兢 ㄍㄥˋ, 酉 ㄧㄡˊ, 印 ㄧˋ, 云 ㄙㄨㄣˇ, 訽 ㄍㄡˋ, 禾 ㄏㄜˊ, 芥 ㄑㄧˋ, 勶 ㄔㄜˋ, 𦔻 ㄕㄥˋ. Cards borrowed: 𧙔 恢, 䂂 懼, 𨁑 稅, 椊 脆, 𣒞 枯, 勶 徹, 訽 詬. No card: 㮓.
+- Zhuyin exceptions: 男 ㄩㄥˇ, 栝 ㄏㄨㄛˊ, 亞 ㄨˋ, 單 ㄓㄢˋ and ㄊㄢˇ, 朕 ㄕㄥˋ, 𧙔 ㄏㄨㄟ, 䂂 ㄐㄩˋ, 畸 ㄑㄧˊ, 又 ㄧㄡˇ, 𨁑 ㄕㄨㄟˋ, 生 (百生) ㄒㄧㄥˋ, 信 ㄕㄣ, 椊 ㄘㄨㄟˋ, 𣒞 ㄎㄨ, 兢 ㄍㄥˋ, 酉 ㄧㄡˊ, 印 ㄧˋ, 云 ㄙㄨㄣˇ, 訽 ㄍㄡˋ, 禾 ㄏㄜˊ, 芥 ㄑㄧˋ, 勶 ㄔㄜˋ, 𦔻 ㄕㄥˋ. Cards borrowed: 𧙔 恢, 䂂 懼, 椊 脆, 𣒞 枯, 勶 徹, 訽 詬. No card: 㮓, 𨁑 (its card shows 稅 as a possible loan and must not repeat it as its own meaning).
 - Repeat marks: 73 𧙔.
 - After 79 the silk has the title 《德》 and the scribe's count 三千卌一 (3,041); the chapter `source` note says so.

@@ -102,7 +102,7 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 
 /* study panel */
 .panel{font-size:16px}
-@media(min-width:1080px){.panel{position:sticky;top:calc(env(safe-area-inset-top,0px) + var(--hb,64px) + 10px);align-self:start}
+@media(min-width:1000px){.panel{position:sticky;top:calc(env(safe-area-inset-top,0px) + var(--hb,64px) + 10px);align-self:start}
  .panel .card{display:flex;flex-direction:column;padding:0;overflow:hidden;max-height:calc(100vh - var(--hb,64px) - 36px);max-height:calc(100dvh - var(--hb,64px) - 36px)}
  .cbody{flex:1 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain;padding:20px 22px 24px}}
 .card{background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:20px 22px 24px}
@@ -161,8 +161,8 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
 /* a finger swipes up; a mouse wheel scrolls down */
 @media not all and (hover:hover) and (pointer:fine){.panel.tour-p .card::after{content:"⌃";line-height:50px}}
 /* wide windows (guide §9): the page grows with the window, keeping the margins it has at about 1200px, and most of
-   the extra width goes to the notes, in one column. Nothing below 1080px changes. */
-@media(min-width:1080px){
+   the extra width goes to the notes, in one column. Where the panel is a bottom sheet instead, nothing here applies. */
+@media(min-width:1000px){
  .wrap{padding-left:max(min(5vw,64px),env(safe-area-inset-left,0px));padding-right:max(min(5vw,64px),env(safe-area-inset-right,0px))}
  .bar,.stage,#tour{max-width:2200px}
  .stage{grid-template-columns:minmax(0,1fr) clamp(400px,calc(400px + (100vw - 1200px) * .8),860px)}
@@ -170,7 +170,7 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
  .panel .orig.dup{display:none}
  .panel .orig.dup+.sec{border-top:0;padding-top:0;margin-top:0}
 }
-@media(max-width:1079px){
+@media(max-width:999.98px){
  .panel{position:fixed;left:0;right:0;bottom:0;z-index:30;transform:translateY(105%);transition:transform .25s ease;padding:0 max(3vw,10px,env(safe-area-inset-right,0px)) 0 max(3vw,10px,env(safe-area-inset-left,0px))}
  .panel.open{transform:none}
  .panel .card{display:flex;flex-direction:column;height:var(--sh,48dvh);max-height:calc(100dvh - var(--hb,64px));min-height:120px;padding:0;overflow:hidden;border-bottom:0;border-radius:14px 14px 0 0;box-shadow:0 -6px 24px rgb(0 0 0 / .12)}
@@ -261,7 +261,7 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
 /* a small tablet held upright: keep the bar on one row */
 @media(min-width:601px) and (max-width:819px){.bar{column-gap:10px}.tools{column-gap:10px}.srch input{width:96px}.srch input:focus{width:170px}}
 /* small screens: leave room for the text between the guide bar and the sheet */
-@media(max-width:1079px) and (max-height:760px){:root[data-tour] .panel .card{height:38dvh}}
+@media(max-width:999.98px) and (max-height:760px){:root[data-tour] .panel .card{height:38dvh}}
 #chapList li button{width:100%;display:grid;grid-template-columns:2.2em 1fr;align-items:baseline;gap:8px;text-align:left;padding:10px 10px;border-radius:8px}
 #chapList li button:hover:not(:disabled){background:var(--hl)}
 #chapList li button[aria-current=true]{background:var(--pin)}
@@ -346,7 +346,7 @@ const NUM='〇一二三四五六七八九十';
 const cn=n=>n<=10?NUM[n]:n<20?'十'+(n%10?NUM[n%10]:''):NUM[Math.floor(n/10)]+'十'+(n%10?NUM[n%10]:'');
 let manifest=null, chap=null, cur=-1, pinned=false;
 const fine=matchMedia('(hover:hover) and (pointer:fine)');
-const wide=matchMedia('(min-width:1080px)');
+const wide=matchMedia('(min-width:1000px)');
 
 /* verse (老子): one statement per line where every line of the chapter fits the column; otherwise fold each line at its turn.
    Measured, not guessed from the device: the panel, zhuyin, pinyin and text size all change what fits */
@@ -419,8 +419,8 @@ $('#fsDown').onclick=()=>{st.fs=Math.max(18,curFs()-2);save();keepPlace(apply);}
 apply();
 
 /* resizing a wide window reflows the text by many lines, so hold the reader's place: remember a character (or the
-   chosen sentence) and where it sits, and put it back after the width changes. Below 1080px on both sides of the
-   change nothing is moved. */
+   chosen sentence) and where it sits, and put it back after the width changes. With the bottom sheet on both sides of
+   the change nothing is moved. */
 {let w=0,wasWide=wide.matches,anchor=null,heldY=null,t=0,pw=0;
 const pick=()=>{
  if($('#main').clientWidth!==w)return; // a resize not yet handled: keep the old anchor

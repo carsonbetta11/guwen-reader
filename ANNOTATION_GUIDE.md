@@ -322,6 +322,12 @@ Everything above applies, with the same look and features. Only these things are
 
 **Filled gaps.** Characters lost or cancelled in 乙本 are supplied by a fixed rule: 甲本 first; only if 甲本 is broken too, 傅奕本 or 王弼本. In `T:` they stand in 〔 〕 (shown in a softer ink; `build.py` sets `"fill": true`). Each 〔…〕 needs an `N:` note whose term is the supplied text and whose gloss starts `補字：據甲本。` (傅奕本 / 王弼本) and gloss_en `Supplied from: `; the build fails without it. If the space on the silk does not fit the supplied text, follow the rule anyway and say so in the note.
 
+**Repeat marks (Chris, 2026-12-30).** Where the silk writes ﹦ after a character instead of writing it again, `T:` prints the character in full (祿﹦ → 祿祿; 道生一﹦生二 → 道生一，一生二). No 〔 〕, because the mark itself is on the silk.
+- 字詞 says so in Chinese and English, in the note on that word: call it 重複號「﹦」, "the repeat mark ﹦", and say that the character before it is read again. One note may cover several marks in a sentence.
+- Marks on neighbouring characters can repeat the whole phrase (玄﹦德﹦ → 玄德，玄德), not each character by itself. Decide by the sense and the other copies.
+- If a mark could be read in more than one way, 爭議 gives each reading.
+- For every chapter, list each ﹦ in the 乙本 transcription, check it on the photograph, and see that it is printed out and has its note. 38 to 44 have seven: 39 祿, 硌; 40 有; 42 一, 二, 三, 云.
+
 **Lines and stanzas (Chris, 2026-12-30).** 老子 is set in lines like a poem, not in blocks. The silk runs on without breaks, so this is our own arrangement and the chapter `source` note says so. Rule:
 - **Where the lines fit (computers, most tablets): one complete statement per line**, a claim with its result (上德不德，是以有德；), so that parallel statements stack and the reader sees what changes between them. Break inside a statement only when it is too long (keep a line to about 12 characters) or when the parallel lies within it (居亓實/而不居亓華). A topic or lead-in to parallel lines stands alone (夫禮者，/…, 是以大丈夫/…).
 - **Where they do not fit (phones, large type, the side panel): the mechanical version**, the same lines folded at every punctuation mark, with no indent: every line starts at the left edge so the characters stand in columns (Chris, 2026-12-30).

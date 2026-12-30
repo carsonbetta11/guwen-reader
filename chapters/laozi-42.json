@@ -127,8 +127,8 @@
      "term": "生",
      "zhuyin": "ㄕㄥ",
      "pinyin": "shēng",
-     "gloss": "產生、生出。四個「生」是同一個動詞，前一項是產生者，後一項是被產生的。乙本在「一、二、三」後面用了重複記號﹦，表示這個字要讀兩次，所以「道生一﹦生二﹦生三﹦生……」就是「道生一，一生二，二生三，三生……」。",
-     "gloss_en": "To give rise to, give birth to. Usage: the silk writes 一, 二 and 三 only once each, followed by the mark ﹦, which means \"read this character twice\"."
+     "gloss": "產生、生出。四個「生」是同一個動詞，前一項是產生者，後一項是被產生的。乙本在「一、二、三」後面用了重複號「﹦」，表示這個字要讀兩次，所以「道生一﹦生二﹦生三﹦生……」就是「道生一，一生二，二生三，三生……」。",
+     "gloss_en": "To give rise to, give birth to. Usage: the silk writes 一, 二 and 三 only once each, followed by the repeat mark ﹦, which means \"read this character twice\"."
     }
    ],
    "disputed": true,
@@ -586,8 +586,8 @@
      "term": "云",
      "zhuyin": "ㄙㄨㄣˇ",
      "pinyin": "sǔn",
-     "gloss": "通假：云 → 損。減少。讀ㄙㄨㄣˇ，不讀ㄩㄣˊ；兩個「云」都是這個字，帛上寫作「云﹦」，﹦表示重讀一次。「云」平常是「說」，跟減少無關，是借音：「損」的右邊是「員」，「員」也讀ㄩㄣˊ，和「云」同音。證據：甲本這裡寫「損」，王弼、河上公、傅奕本也作「損」。教育部辭典「云」沒有這個音義。",
-     "gloss_en": "Loan character: 云 → 損. To lessen, diminish; both are read ㄙㄨㄣˇ, not ㄩㄣˊ. Usage: 云 \"to say\" is borrowed for its sound: the right side of 損 is 員, which can also be read ㄩㄣˊ. Copy A and the received texts write 損. The dictionary does not list this use."
+     "gloss": "通假：云 → 損。減少。讀ㄙㄨㄣˇ，不讀ㄩㄣˊ；兩個「云」都是這個字，帛上寫作「云﹦」，「﹦」是重複號，表示前一個字再讀一次。「云」平常是「說」，跟減少無關，是借音：「損」的右邊是「員」，「員」也讀ㄩㄣˊ，和「云」同音。證據：甲本這裡寫「損」，王弼、河上公、傅奕本也作「損」。教育部辭典「云」沒有這個音義。",
+     "gloss_en": "Loan character: 云 → 損. To lessen, diminish; both are read ㄙㄨㄣˇ, not ㄩㄣˊ. Usage: 云 \"to say\" is borrowed for its sound: the right side of 損 is 員, which can also be read ㄩㄣˊ. Copy A and the received texts write 損. The dictionary does not list this use. The silk writes 云 once, with the repeat mark ﹦ after it."
     },
     {
      "term": "益",

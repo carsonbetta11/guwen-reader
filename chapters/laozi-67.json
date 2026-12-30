@@ -624,8 +624,16 @@
     },
     {
      "c": "敢",
-     "zhuyin": "ㄍㄨˋ",
-     "pinyin": "gù"
+     "zhuyin": "ㄍㄢˇ",
+     "pinyin": "gǎn",
+     "lo": [
+      [
+       "疑為誤字",
+       "故",
+       "故",
+       "ㄍㄨˋ"
+      ]
+     ]
     },
     {
      "c": "能",
@@ -745,10 +753,10 @@
     },
     {
      "term": "敢",
-     "zhuyin": "ㄍㄨˋ",
-     "pinyin": "gù",
-     "gloss": "「故」的錯字。所以。讀ㄍㄨˋ，不讀ㄍㄢˇ。上下兩行都是「故能」，甲本這裡也作「故能廣」，韓非子和王弼、河上公、嚴遵、傅奕本都作「故」；兩個字右邊相同，容易寫錯，下一行又正好有「不敢」。照「敢能廣」講不通。",
-     "gloss_en": "A slip for 故. Therefore; read ㄍㄨˋ, not ㄍㄢˇ. Usage: the lines before and after have 故能, and copy A, Han Feizi and the received texts all have 故 here. The two characters share their right-hand side, and 不敢 stands in the next line. 敢 \"to dare\" makes no sense here."
+     "zhuyin": "ㄍㄢˇ",
+     "pinyin": "gǎn",
+     "gloss": "疑為誤字：敢 → 故 ㄍㄨˋ。帛書寫的是「敢」，照字面「敢能廣」是「敢能夠寬廣」，講不通；原意是「故」，所以。1980年和2014年兩種整理本都當作「故」的誤字。上下兩行都是「故能」，甲本這裡也作「故能廣」，韓非子和王弼、河上公、嚴遵、傅奕本都作「故」。兩個字右邊相同，容易寫錯，下一行又正好有「不敢」。正文和注音照帛書的「敢」，白話和英文照「故」譯。",
+     "gloss_en": "Probable slip: 敢 → 故 ㄍㄨˋ. The silk has 敢 \"to dare\", and 敢能廣, literally \"dares to be able to reach wide\", makes no sense; what was meant is 故 \"therefore\". Usage: the 1980 and 2014 editions both take 敢 as a slip for 故. The lines before and after have 故能, and copy A, Han Feizi and the received texts all have 故 here. The two characters share their right-hand side, and 不敢 stands in the next line. The text and its zhuyin keep 敢; the translations follow 故."
     },
     {
      "term": "廣",
@@ -765,6 +773,20 @@
      "gloss_en": "Chief of the 成器, literally \"finished vessels\". Usage: 長 is read ㄓㄤˇ, \"head, chief\". What the vessels are is disputed; see the dispute note. Copy A and Han Feizi have 成事長. The received texts have 能成器長, without 為 \"to be\"."
     }
    ],
+   "slip": {
+    "baihua": [
+     [
+      16,
+      2
+     ]
+    ],
+    "english": [
+     [
+      69,
+      8
+     ]
+    ]
+   },
    "disputed": true,
    "disputed_note": "「成器長」是什麼？一、王弼本沒有「為」，他解釋說：「立成器為天下利，為物之長也」。「成器」是做成的、對天下有用的器物，「長」是萬物的首長。二、河上公說「成器長，謂得道人也。我能為得道人之長也」，「器」指的是人，我能當得道的人的首長。三、甲本和韓非子作「成事長」，不是「器」。韓非子說「處大官之謂爲成事長」，就是擔任大官，主管事情。斷句也有不同的可能：傳世本的「能成器長」，可以讀成「能成／器長」（成為器的首長），也可以讀成「能／成器長」；乙本多一個「為」，「為」已經是「成為」，所以「成器」是一個詞，「長」是它的首長。本書照乙本譯出「成器」，不替它決定是物還是人。",
    "disputed_note_en": "What is 成器長? (1) The Wang Bi text lacks 為, and Wang Bi explains: one \"sets up finished vessels for the profit of all under heaven, and is chief over things\". The finished vessels are things made and of use to all, and the chief is chief over things. (2) Heshang Gong: \"成器長 means people who have attained the Way: I can be chief over the people who have attained the Way.\" The vessels are people. (3) Copy A and Han Feizi have 成事長, with 事 \"affairs\" for 器. Han Feizi says that \"to hold high office is what is meant by being 成事長\": to be in charge of affairs. The division is open too. The received 能成器長 can be read 能成／器長, \"can become chief of the vessels\", or 能／成器長. Copy B has 為, which already means \"to be\"; so 成器 is one term, and 長 is its chief. This book translates \"finished vessels\" as copy B has it, and does not decide whether they are things or people.",

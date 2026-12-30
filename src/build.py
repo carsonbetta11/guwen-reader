@@ -7,21 +7,32 @@ def is_han(ch):
     return unicodedata.category(ch) == 'Lo' and not ('㄀' <= ch <= 'ㄯ')
 sents, para, cur, errs = [], 0, None, []
 LOAN = re.compile(r'(或通假|通假|古今字|異體字)：(.) → (.)。')
+SLIP = re.compile(r'疑為誤字：(.) → (.)(?:（(.)）)? ?([ㄅ-ㄩ]+[ˊˇˋ]?)。')  # a probable scribal slip (guide §11)
 def mark_loans(sid, chars, notes, only):
     """Put each 通假 label (guide §5a) on the characters it covers, so their 字卡 shows the word meant (guide §9).
     A label covers every occurrence in the sentence read as the note reads it; LN: narrows that."""
     for n in notes:
         hans = [c for c in n['term'] if is_han(c)]
         nz = n['zhuyin'].replace('、', ' ').split()
-        for kind, a, b in LOAN.findall(n['gloss']):
+        labels = [(k, a, [k, b]) for k, a, b in LOAN.findall(n['gloss'])]
+        labels += [('疑為誤字', a, ['疑為誤字', b, w or b, z]) for a, b, w, z in SLIP.findall(n['gloss'])]
+        if '疑為誤字：' in n['gloss'] and not SLIP.match(n['gloss']): errs.append(f"{sid} slip label shape: {n['gloss'][:20]}")
+        for kind, a, lab in labels:
             occ = [c for c in chars if c['c'] == a and c['zhuyin']]
             if a in only:
                 occ = [occ[i - 1] for i in only[a]]
             elif a in hans and len(nz) == len(hans):
                 occ = [c for c in occ if c['zhuyin'] == nz[hans.index(a)]]
-            if not occ: errs.append(f'{sid} loan {a} → {b} covers no character')
+            if not occ: errs.append(f'{sid} label {a} → {lab[1]} covers no character')
             for c in occ:
-                if [kind, b] not in c.setdefault('lo', []): c['lo'].append([kind, b])
+                if lab not in c.setdefault('lo', []): c['lo'].append(lab)
+def slip_marks(v):
+    """{…} in B: / E: marks the words that follow a corrected slip -> (plain text, [[start, length], …] in UTF-16 units, as the page counts)."""
+    out, spans = '', []
+    for i, part in enumerate(re.split('[{}]', v)):
+        if i % 2: spans.append([len(out.encode('utf-16-le')) // 2, len(part.encode('utf-16-le')) // 2])
+        out += part
+    return out, spans
 def flush():
     global cur
     if cur and cur.get('T'):
@@ -85,8 +96,11 @@ for i, s in enumerate(sents, 1):
             # note zhuyin must agree with the sentence's zhuyin when the term occurs verbatim
             pass
     mark_loans(sid, chars, s['N'], s.get('LN', {}))
+    slips = sum(n['gloss'].startswith('疑為誤字：') for n in s['N'])
+    (bz, bm), (ez, em) = slip_marks(s.get('B', '')), slip_marks(s.get('E', ''))
+    if not (len(bm) == len(em) == slips): errs.append(f'{sid} slip labels and {{…}} marks in B and E do not match')
     rec = {'id': sid, 'paragraph': s['p'], 'text': re.sub('[/~^]', '', s['T']), 'chars': chars,
-           'baihua': s['B'], 'english': s['E'], 'notes': s['N'],
+           'baihua': bz, 'english': ez, 'notes': s['N'], **({'slip': {'baihua': bm, 'english': em}} if slips else {}),
            'disputed': bool(s.get('D')), 'disputed_note': s.get('D', '')}
     if s.get('D'):
         if not s.get('DE'): errs.append(f'{sid} disputed note without DE (English)')

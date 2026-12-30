@@ -42,11 +42,11 @@ CE: This answers the opening, where the Way keeps safe those who are not good. W
 
 @p2
 T: 故立天子，~置三鄉，/雖有共之璧~以先四馬，/不若坐而進此。
-Z: ㄍㄨˋ ㄌㄧˋ ㄊㄧㄢ ㄗˇ ㄓˋ ㄙㄢ ㄑㄧㄥ ㄙㄨㄟ ㄧㄡˇ ㄍㄨㄥˇ ㄓ ㄅㄧˋ ㄧˇ ㄒㄧㄢˋ ㄙˋ ㄇㄚˇ ㄅㄨˋ ㄖㄨㄛˋ ㄗㄨㄛˋ ㄦˊ ㄐㄧㄣˋ ㄘˇ
-B: 所以立天子、設三卿的時候，即使有雙手合抱的大璧，走在四匹馬拉的車子前面，也不如坐著把這個道獻上。
-E: So when a Son of Heaven is set up and the three ministers are put in place, there may be a jade disk that fills both arms, going ahead of a team of four, and it is still not so good as to sit and offer this.
-N: 鄉|ㄑㄧㄥ|通假：鄉 → 卿。大臣。讀ㄑㄧㄥ，不讀ㄒㄧㄤ。「鄉」平常是鄉里，跟官名無關。《說文》說這兩個字都用「皀」作聲旁。證據：甲本作「三卿」。王弼、河上公、嚴遵、傅奕本作「三公」。|Loan character: 鄉 → 卿. A minister; read ㄑㄧㄥ, not ㄒㄧㄤ. Usage: 鄉 is properly "district". The Shuowen gives both characters the same phonetic part, 皀. Copy A has 三卿; the received texts have 三公 "three dukes".
-N: 三鄉|ㄙㄢ ㄑㄧㄥ|三位最高的大臣。教育部說「三卿」是司徒、司馬、司空，引《禮記．王制》：「大國三卿，皆命於天子。」通行本的「三公」則是天子身邊最高的三個官。|The three chief ministers. Usage: the dictionary names them as the ministers of the people, of war and of works. The 三公 of the received texts are the three highest officers beside the Son of Heaven.
+Z: ㄍㄨˋ ㄌㄧˋ ㄊㄧㄢ ㄗˇ ㄓˋ ㄙㄢ ㄒㄧㄤ ㄙㄨㄟ ㄧㄡˇ ㄍㄨㄥˇ ㄓ ㄅㄧˋ ㄧˇ ㄒㄧㄢˋ ㄙˋ ㄇㄚˇ ㄅㄨˋ ㄖㄨㄛˋ ㄗㄨㄛˋ ㄦˊ ㄐㄧㄣˋ ㄘˇ
+B: 所以立天子、設三{卿}的時候，即使有雙手合抱的大璧，走在四匹馬拉的車子前面，也不如坐著把這個道獻上。
+E: So when a Son of Heaven is set up and the three {ministers} are put in place, there may be a jade disk that fills both arms, going ahead of a team of four, and it is still not so good as to sit and offer this.
+N: 鄉|ㄒㄧㄤ|疑為誤字：鄉 → 卿 ㄑㄧㄥ。帛書寫的是「鄉」，照字面「三鄉」是「三個鄉里」，跟上文「立天子」接不上；原意是「卿」，大臣。1980年和2014年兩種整理本都當作「卿」的誤字，甲本正作「三卿」。《說文》說兩個字都用「皀」作聲旁，字形也接近。王弼、河上公、嚴遵、傅奕本作「三公」。正文和注音照帛書的「鄉」，白話和英文照「卿」譯。|Probable slip: 鄉 → 卿 ㄑㄧㄥ. The silk has 鄉 "district", and 三鄉, literally "three districts", does not fit after "a Son of Heaven is set up"; what was meant is 卿 "minister". Usage: the 1980 and 2014 editions both take 鄉 as a slip for 卿, and copy A has 三卿. The Shuowen gives both characters the same phonetic part, 皀, and they look alike. The received texts have 三公 "three dukes". The text and its zhuyin keep 鄉; the translations follow 卿.
+N: 三鄉|ㄙㄢ ㄒㄧㄤ|就是「三卿」：三位最高的大臣。教育部說「三卿」是司徒、司馬、司空，引《禮記．王制》：「大國三卿，皆命於天子。」通行本的「三公」則是天子身邊最高的三個官。|Meant as 三卿, the three chief ministers. Usage: the dictionary names them as the ministers of the people, of war and of works. The 三公 of the received texts are the three highest officers beside the Son of Heaven.
 N: 共|ㄍㄨㄥˇ|或通假：共 → 拱。兩手合抱，形容璧很大。讀ㄍㄨㄥˇ。《說文》「拱」是「从手共聲」。甲本也寫「共」；王弼、河上公、嚴遵、傅奕本作「拱璧」，沒有「之」。2014年的整理者則認為「共」是專名，見爭議說明；本書依各傳本讀「拱」。|Possible loan: 共 → 拱. To clasp with both arms, said of a very large jade; read ㄍㄨㄥˇ. Usage: 共 is the phonetic part of 拱. The received texts have 拱璧. The 2014 editors take 共 as a proper name; see the dispute note. This book follows 拱.
 N: 璧|ㄅㄧˋ|扁圓形、中間有孔的玉器，古代貴重的禮物。|A flat round jade with a hole in the middle, a costly gift.
 N: 以先|ㄧˇ ㄒㄧㄢˋ|用來走在……的前面。古人送禮，先送上較輕的一件，再送重禮。《左傳．僖公三十三年》，鄭國商人弦高犒賞秦軍，「以乘韋先，牛十二，犒師」，先送四張熟皮，再送十二頭牛。「先」依陸德明「悉薦反」讀ㄒㄧㄢˋ，領先、帶頭。|To go ahead of. Usage: with formal gifts the lighter piece was sent first and the main gift followed; in the Zuozhuan a merchant sends four hides ahead of twelve oxen. Read ㄒㄧㄢˋ "to lead", as Lu Deming has it.

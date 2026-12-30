@@ -49,14 +49,15 @@ KE: Reading: 𤥯 (twice). Wikisource has 保 both times; the 1980 and 2014 edit
 
 ---
 T: 夫茲，~故能男；/檢，~敢能廣；/不敢為天下先，/故能為成器長。
-Z: ㄈㄨˊ ㄘˊ ㄍㄨˋ ㄋㄥˊ ㄩㄥˇ ㄐㄧㄢˇ ㄍㄨˋ ㄋㄥˊ ㄍㄨㄤˇ ㄅㄨˋ ㄍㄢˇ ㄨㄟˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄒㄧㄢ ㄍㄨˋ ㄋㄥˊ ㄨㄟˊ ㄔㄥˊ ㄑㄧˋ ㄓㄤˇ
-B: 因為慈愛，所以能勇敢；因為儉省，所以能寬廣；因為不敢走在天下人的前面，所以能成為「成器」（已經做成的器物）的首長。
-E: Now it is tender care that lets one be brave; it is sparing use that lets one reach wide; it is not daring to go ahead of all under heaven that lets one be chief over the finished vessels.
+Z: ㄈㄨˊ ㄘˊ ㄍㄨˋ ㄋㄥˊ ㄩㄥˇ ㄐㄧㄢˇ ㄍㄢˇ ㄋㄥˊ ㄍㄨㄤˇ ㄅㄨˋ ㄍㄢˇ ㄨㄟˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄒㄧㄢ ㄍㄨˋ ㄋㄥˊ ㄨㄟˊ ㄔㄥˊ ㄑㄧˋ ㄓㄤˇ
+B: 因為慈愛，所以能勇敢；因為儉省，{所以}能寬廣；因為不敢走在天下人的前面，所以能成為「成器」（已經做成的器物）的首長。
+E: Now it is tender care that lets one be brave; it is sparing use that {lets one} reach wide; it is not daring to go ahead of all under heaven that lets one be chief over the finished vessels.
 N: 夫|ㄈㄨˊ|放在句首，引起下文，沒有實在的意思，讀ㄈㄨˊ。傅奕本也有這個字；王弼、河上公、嚴遵本沒有。|Opening particle, "now". Usage: read ㄈㄨˊ. Fu Yi's text has it too; the Wang Bi, Heshang Gong and Yan Zun texts do not.
 N: 茲|ㄘˊ|通假：茲 → 慈。慈愛。說明見上一句。|Loan character: 茲 → 慈. Tender love. Usage: see the sentence above.
 N: 男|ㄩㄥˇ|異體字：男 → 勇。勇敢。讀ㄩㄥˇ，不讀ㄋㄢˊ。帛書這個字上面是「田」，下面是「力」，樣子正好和「男人」的「男」一樣，但是意思是「勇」；為什麼這樣寫，還沒有定論。甲本下文作「勇」，韓非子和王弼、河上公、嚴遵、傅奕本這裡也都作「勇」。|Variant form: 男 → 勇. Brave; read ㄩㄥˇ, not ㄋㄢˊ. Usage: the character on the silk has 田 over 力, which happens to be the shape of 男 "man", but the word is 勇. Why it was written so is not settled. Copy A has 勇 below, and Han Feizi and the received texts have it here.
 N: 檢|ㄐㄧㄢˇ|通假：檢 → 儉。儉省。說明見上一句。|Loan character: 檢 → 儉. Sparing use. Usage: see the sentence above.
-N: 敢|ㄍㄨˋ|「故」的錯字。所以。讀ㄍㄨˋ，不讀ㄍㄢˇ。上下兩行都是「故能」，甲本這裡也作「故能廣」，韓非子和王弼、河上公、嚴遵、傅奕本都作「故」；兩個字右邊相同，容易寫錯，下一行又正好有「不敢」。照「敢能廣」講不通。|A slip for 故. Therefore; read ㄍㄨˋ, not ㄍㄢˇ. Usage: the lines before and after have 故能, and copy A, Han Feizi and the received texts all have 故 here. The two characters share their right-hand side, and 不敢 stands in the next line. 敢 "to dare" makes no sense here.
+N: 敢|ㄍㄢˇ|疑為誤字：敢 → 故 ㄍㄨˋ。帛書寫的是「敢」，照字面「敢能廣」是「敢能夠寬廣」，講不通；原意是「故」，所以。1980年和2014年兩種整理本都當作「故」的誤字。上下兩行都是「故能」，甲本這裡也作「故能廣」，韓非子和王弼、河上公、嚴遵、傅奕本都作「故」。兩個字右邊相同，容易寫錯，下一行又正好有「不敢」。正文和注音照帛書的「敢」，白話和英文照「故」譯。|Probable slip: 敢 → 故 ㄍㄨˋ. The silk has 敢 "to dare", and 敢能廣, literally "dares to be able to reach wide", makes no sense; what was meant is 故 "therefore". Usage: the 1980 and 2014 editions both take 敢 as a slip for 故. The lines before and after have 故能, and copy A, Han Feizi and the received texts all have 故 here. The two characters share their right-hand side, and 不敢 stands in the next line. The text and its zhuyin keep 敢; the translations follow 故.
+LN: 敢=1
 N: 廣|ㄍㄨㄤˇ|寬廣，用得開、施得遠。王弼：「節儉愛費，天下不匱，故能廣也」，節省費用，天下不缺，所以能寬廣。|Wide, reaching far. Usage: Wang Bi explains that where spending is held back, all under heaven has no lack, and so one can reach wide.
 N: 成器長|ㄔㄥˊ ㄑㄧˋ ㄓㄤˇ|「成器」的首長。「長」讀ㄓㄤˇ，首領，不讀ㄔㄤˊ；《釋文》「器長」注「張丈反」。「成器」字面是已經做成的器物，指什麼，見爭議說明。甲本作「成事長」，韓非子也一樣。王弼、河上公、嚴遵、傅奕本作「故能成器長」，沒有「為」。|Chief of the 成器, literally "finished vessels". Usage: 長 is read ㄓㄤˇ, "head, chief". What the vessels are is disputed; see the dispute note. Copy A and Han Feizi have 成事長. The received texts have 能成器長, without 為 "to be".
 C: 慈愛的人怎麼會勇敢？韓非子這樣解釋：慈母一心要孩子好，就會仔細想辦法，想透了就不猶豫，「不疑之謂勇」。儉省怎麼會寬廣？他說「智士儉用其財則家富」，又說「人君重戰其卒則民衆，民衆則國廣」：君主愛惜士兵，不輕易打仗，人民就多，國土就廣。捨不得浪費，才有東西可以給出去。

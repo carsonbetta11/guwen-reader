@@ -26,7 +26,8 @@ for f in sorted(glob.glob(os.path.join(SITE, '[0-9][0-9]-*.json')) + glob.glob(o
             if ch['zhuyin']:
                 use[(ch['c'], ch['zhuyin'])] += 1
                 if ch['c'] not in order: order.append(ch['c'])
-            for _, b in ch.get('lo', []):  # the word a loan character stands for needs a card too (guide §9)
+            for l in ch.get('lo', []):  # the word a loan or slip stands for needs a card too (guide §9); a slip's word is third: 千 → 仁（仞）
+                b = l[2] if len(l) > 2 else l[1]
                 if b not in order: order.append(b)
 en = json.load(open(os.path.join(HERE, 'dict-en.json')))
 def sel(ds):

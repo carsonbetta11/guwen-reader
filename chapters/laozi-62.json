@@ -440,12 +440,14 @@
     },
     {
      "c": "鄉",
-     "zhuyin": "ㄑㄧㄥ",
-     "pinyin": "qīng",
+     "zhuyin": "ㄒㄧㄤ",
+     "pinyin": "xiāng",
      "lo": [
       [
-       "通假",
-       "卿"
+       "疑為誤字",
+       "卿",
+       "卿",
+       "ㄑㄧㄥ"
       ]
      ]
     },
@@ -557,17 +559,17 @@
    "notes": [
     {
      "term": "鄉",
-     "zhuyin": "ㄑㄧㄥ",
-     "pinyin": "qīng",
-     "gloss": "通假：鄉 → 卿。大臣。讀ㄑㄧㄥ，不讀ㄒㄧㄤ。「鄉」平常是鄉里，跟官名無關。《說文》說這兩個字都用「皀」作聲旁。證據：甲本作「三卿」。王弼、河上公、嚴遵、傅奕本作「三公」。",
-     "gloss_en": "Loan character: 鄉 → 卿. A minister; read ㄑㄧㄥ, not ㄒㄧㄤ. Usage: 鄉 is properly \"district\". The Shuowen gives both characters the same phonetic part, 皀. Copy A has 三卿; the received texts have 三公 \"three dukes\"."
+     "zhuyin": "ㄒㄧㄤ",
+     "pinyin": "xiāng",
+     "gloss": "疑為誤字：鄉 → 卿 ㄑㄧㄥ。帛書寫的是「鄉」，照字面「三鄉」是「三個鄉里」，跟上文「立天子」接不上；原意是「卿」，大臣。1980年和2014年兩種整理本都當作「卿」的誤字，甲本正作「三卿」。《說文》說兩個字都用「皀」作聲旁，字形也接近。王弼、河上公、嚴遵、傅奕本作「三公」。正文和注音照帛書的「鄉」，白話和英文照「卿」譯。",
+     "gloss_en": "Probable slip: 鄉 → 卿 ㄑㄧㄥ. The silk has 鄉 \"district\", and 三鄉, literally \"three districts\", does not fit after \"a Son of Heaven is set up\"; what was meant is 卿 \"minister\". Usage: the 1980 and 2014 editions both take 鄉 as a slip for 卿, and copy A has 三卿. The Shuowen gives both characters the same phonetic part, 皀, and they look alike. The received texts have 三公 \"three dukes\". The text and its zhuyin keep 鄉; the translations follow 卿."
     },
     {
      "term": "三鄉",
-     "zhuyin": "ㄙㄢ ㄑㄧㄥ",
-     "pinyin": "sān qīng",
-     "gloss": "三位最高的大臣。教育部說「三卿」是司徒、司馬、司空，引《禮記．王制》：「大國三卿，皆命於天子。」通行本的「三公」則是天子身邊最高的三個官。",
-     "gloss_en": "The three chief ministers. Usage: the dictionary names them as the ministers of the people, of war and of works. The 三公 of the received texts are the three highest officers beside the Son of Heaven."
+     "zhuyin": "ㄙㄢ ㄒㄧㄤ",
+     "pinyin": "sān xiāng",
+     "gloss": "就是「三卿」：三位最高的大臣。教育部說「三卿」是司徒、司馬、司空，引《禮記．王制》：「大國三卿，皆命於天子。」通行本的「三公」則是天子身邊最高的三個官。",
+     "gloss_en": "Meant as 三卿, the three chief ministers. Usage: the dictionary names them as the ministers of the people, of war and of works. The 三公 of the received texts are the three highest officers beside the Son of Heaven."
     },
     {
      "term": "共",
@@ -612,6 +614,20 @@
      "gloss_en": "To sit and offer this. Usage: 進 is \"to present\"; 此 \"this\" is the Way, which the received texts write out (此道). The jade and the horses need a procession; the Way can be offered sitting down."
     }
    ],
+   "slip": {
+    "baihua": [
+     [
+      8,
+      1
+     ]
+    ],
+    "english": [
+     [
+      48,
+      9
+     ]
+    ]
+   },
    "disputed": true,
    "disputed_note": "有兩處。一、「共之璧」是什麼璧？王弼、河上公、嚴遵、傅奕本作「拱璧」，王弼解作「拱抱寶璧」，兩手合抱的大璧；《左傳．襄公二十八年》也有「與我其拱璧」的話。帛書兩本都多一個「之」字，作「共之璧」。2014年的整理者因此認為「共」是專名，像「和氏之璧」一樣，是某一塊有名的璧。二、獻給誰？王弼說立天子、置三公是「尊其位、重其人，所以為道也」，與其獻車馬寶璧，「不如坐而進此道也」；照上文，應當是獻給天子和大臣。嚴遵卻說是在上位的人去請賢者：言行不好，「雖執大璧、操珍物而進之」，賢者也不會來。河上公把立天子、置三公說成「欲使教化不善之人」，跟上一句連起來。本書「共」依各傳本讀「拱」，加上「之」也講得通：合抱的璧；「進」照字面譯作獻上，不說獻給誰。",
    "disputed_note_en": "There are two points. First, what jade is 共之璧? The received texts have 拱璧, which Wang Bi explains as a precious disk one clasps in one's arms; the Zuozhuan (28th year of Duke Xiang) also has the words \"give me his 拱璧\". But both silk copies have one more character, 之: 共之璧. The 2014 editors therefore take 共 as a proper name, so that this is one famous jade, like the \"jade of He\" (和氏之璧). Second, to whom is it offered? Wang Bi says that setting up the Son of Heaven and the three dukes is \"to honor their positions and give weight to the persons, and it is done for the sake of the Way\"; rather than present jade and horses, \"it is better to sit and offer this Way\". From the context the gift is for the ruler and the ministers. Yan Zun turns it round: those above are seeking worthy people, and if their words and conduct are not good, then \"though they hold a great jade disk, grasp rare things and present them\", the worthy will not come. Heshang Gong says the offices are there \"to teach and transform the people who are not good\", which ties the line to the one before. This book reads 拱 with the received texts; it also goes with 之, \"a jade of an armful\". 進 is translated as it stands, \"to offer\", without saying to whom.",

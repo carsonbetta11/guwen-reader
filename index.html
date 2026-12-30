@@ -225,6 +225,10 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
 #cc .hd{display:flex;align-items:center;gap:12px;margin-bottom:6px}
 #cc .big{font-family:var(--text);font-size:40px;line-height:1}
 #cc .vn{font-size:13px;color:var(--soft)}
+#cc .vn.sp{color:var(--red)}
+#cc .wm{font-family:var(--text);font-size:26px;line-height:1;margin:0 2px 0 -8px;white-space:nowrap}
+.sl{text-decoration:underline dotted 1px var(--red);text-underline-offset:.25em}
+.sm{color:var(--red);font-size:.75em;line-height:0;margin-left:.08em}
 #cc .to{font-size:22px;color:var(--soft);margin:0 -4px}
 #cc h4.of{font-family:var(--text);font-size:24px;font-weight:400;margin:14px 0 2px;padding-top:8px;border-top:2px solid var(--rule)}
 #cc .hd+h4.of{margin-top:4px}
@@ -452,9 +456,9 @@ const renderPanel=()=>{
   '<button id="copy" title="複製這句原文" aria-label="複製這句原文">'+ICO_COPY+'</button><div class="seg" id="scSeg" role="group" aria-label="側欄字體：繁體或簡體"><button data-v="t" aria-pressed="'+(st.sc!=='s')+'" title="側欄用繁體字">繁</button><button data-v="s" aria-pressed="'+(st.sc==='s')+'" title="側欄用簡體字（正文維持繁體）">简</button></div>'+
   '<button id="prev" aria-label="上一句">‹</button><button id="next" aria-label="下一句">›</button></div>';
  h+='<div class="orig" lang="zh-Hant">'+charsHTML(s.chars)+'</div>';
- h+='<div class="sec"><h3>白話</h3><p class="bh">'+esc(s.baihua)+'</p></div>';
- h+='<div class="sec"><h3>English</h3><p class="en" lang="en">'+esc(s.english)+'</p></div>';
- if(s.notes&&s.notes.length) h+='<div class="sec"><h3>字詞</h3><dl class="notes">'+s.notes.map(n=>'<div><dt>'+esc(n.term)+'<span>'+esc(n.zhuyin)+'</span>'+(n.pinyin?'<span class="pyc" lang="zh-Latn-pinyin">'+esc(n.pinyin)+'</span>':'')+'</dt><dd>'+esc(n.gloss)+(n.gloss_en?'<span class="ge" lang="en">'+esc(n.gloss_en)+'</span>':'')+'</dd></div>').join('')+'</dl></div>';
+ h+='<div class="sec"><h3>白話</h3><p class="bh">'+withSlips(s.baihua,s.slip&&s.slip.baihua)+'</p></div>';
+ h+='<div class="sec"><h3>English</h3><p class="en" lang="en">'+withSlips(s.english,s.slip&&s.slip.english)+'</p></div>';
+ if(s.notes&&s.notes.length) h+='<div class="sec"><h3>字詞</h3><dl class="notes">'+s.notes.map(n=>'<div><dt>'+esc(n.term)+(n.gloss.startsWith('疑為誤字：')?STAR:'')+'<span>'+esc(n.zhuyin)+'</span>'+(n.pinyin?'<span class="pyc" lang="zh-Latn-pinyin">'+esc(n.pinyin)+'</span>':'')+'</dt><dd>'+esc(n.gloss)+(n.gloss_en?'<span class="ge" lang="en">'+esc(n.gloss_en)+'</span>':'')+'</dd></div>').join('')+'</dl></div>';
  if(s.disputed) h+='<div class="disp"><h3>爭議</h3><p>'+esc(s.disputed_note)+'</p>'+(s.disputed_note_en?'<p class="en" lang="en">'+esc(s.disputed_note_en)+'</p>':'')+'</div>';
  if(s.commentary) h+='<div class="sec cm"><h3>注疏</h3><p>'+esc(s.commentary)+'</p>'+(s.commentary_en?'<p class="en" lang="en">'+esc(s.commentary_en)+'</p>':'')+'</div>';
  if(s.textual_note) h+='<div class="tn"><p>校字：'+esc(s.textual_note)+'</p>'+(s.textual_note_en?'<p lang="en">'+esc(s.textual_note_en)+'</p>':'')+'</div>';
@@ -545,22 +549,30 @@ const ccEntry=(c,zy)=>{
   return h+'</div>';
  }).join('');
 };
+/* words of the translation that follow a corrected slip (疑為誤字, guide §11): a dotted line and a red *, which also stands by the 字詞 entry */
+const STAR='<sup class="sm" aria-hidden="true">*</sup>';
+const withSlips=(t,spans)=>{
+ let h='',at=0;
+ for(const [i,n] of spans||[]){h+=esc(t.slice(at,i))+'<span class="sl">'+esc(t.slice(i,i+n))+'</span>'+STAR;at=i+n;}
+ return h+esc(t.slice(at));
+};
 /* lo = the 通假 labels on this occurrence (guide §9): the card gives the word meant, 胃 → 謂.
-   A loan that is only possible (或通假) keeps the written character's entry as well. */
-const LOAN={'通假':'loan character','古今字':'older form','異體字':'variant form','或通假':'possible loan'};
+   A loan that is only possible (或通假) keeps the written character's entry as well, and so does a
+   scribal slip (疑為誤字): [kind, character, word meant, its zhuyin], 千 → 仁（仞）. */
+const LOAN={'通假':'loan character','古今字':'older form','異體字':'variant form','或通假':'possible loan','疑為誤字':'probable slip'};
 const ccHTML=(c,zy,lo)=>{
  const L=lo?lo.split(' ').map(x=>x.split(':')):[];
  const d=DICT&&DICT.chars[c], big=x=>'<span class="big" lang="zh-Hant">'+esc(x)+'</span>';
  let h='<div class="hd">'+big(c);
- if(L.length) h+='<span class="to" aria-hidden="true">→</span>'+L.map(([k,t])=>big(t)+(k==='或通假'?'<span class="to">？</span>':'')).join('<span class="to">/</span>')+
-  '<span class="vn">'+L.map(([k,t])=>(L.length>1?t+' ':'')+k+'・'+LOAN[k]).join('<br>')+'</span>';
+ if(L.length) h+='<span class="to" aria-hidden="true">→</span>'+L.map(([k,t,w])=>big(t)+(w&&w!==t?'<span class="wm" lang="zh-Hant">（'+esc(w)+'）</span>':'')+(k==='或通假'?'<span class="to">？</span>':'')).join('<span class="to">/</span>')+
+  '<span class="vn'+(L.some(l=>l[0]==='疑為誤字')?' sp':'')+'">'+L.map(([k,t])=>(L.length>1?t+' ':'')+k+'・'+LOAN[k]).join('<br>')+'</span>';
  else if(d&&d.variant_of) h+='<span class="vn">「'+esc(d.variant_of)+'」的異體字・variant of '+esc(d.variant_of)+'</span>';
  h+='<button class="x" aria-label="關閉字卡">✕</button></div>';
  if(!DICT) return h+'<p class="nt">字卡載入中…</p>';
  // the words meant first; the written character too when no loan is certain, or a word meant has no entry
- const chars=L.map(l=>l[1]);
- if(!L.length||L.every(l=>l[0]==='或通假')||chars.some(t=>!DICT.chars[t])) chars.push(c);
- h+=chars.map(x=>(chars.length>1?'<h4 class="of" lang="zh-Hant">'+esc(x)+'</h4>':'')+ccEntry(x,zy)).join('');
+ const chars=L.map(l=>l[2]||l[1]), zyOf=Object.fromEntries(L.filter(l=>l[3]).map(l=>[l[2],l[3]]));
+ if(!L.length||L.every(l=>l[0]==='或通假'||l[0]==='疑為誤字')||chars.some(t=>!DICT.chars[t])) chars.push(c);
+ h+=chars.map(x=>(chars.length>1?'<h4 class="of" lang="zh-Hant">'+esc(x)+'</h4>':'')+ccEntry(x,zyOf[x]||zy)).join('');
  return h+'<p class="src">教育部《重編國語辭典修訂本》・英文為本書所加，非官方翻譯</p>';
 };
 /* the card never covers its character: below it, else above it, else (short screens) beside it */

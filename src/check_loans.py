@@ -21,6 +21,17 @@ for d in docs:
                 if a not in s['text']: bad.append((s['id'], n['term'], f'{a} is not in the sentence'))
                 hans = [c for c in n['term'] if '\u3400' <= c]; z = n['zhuyin'].split()
                 if k in ('通假', '古今字') and a in hans and len(z) == len(hans): seen[a, z[hans.index(a)]].add(a + '→' + b)
+SLIP = re.compile(r'疑為誤字：(.) → (.)(?:（(.)）)? ?([ㄅ-ㄩ]+[ˊˇˋ]?)。')  # probable scribal slips (guide §11)
+for d in docs:
+    for s in d['sentences']:
+        for n in s['notes']:
+            if '疑為誤字：' not in n['gloss']: continue
+            m = SLIP.match(n['gloss'])
+            if not m: bad.append((s['id'], n['term'], 'slip label shape, or not at the start')); continue
+            a, b, w, z = m.groups()
+            if not n['gloss_en'].startswith(f"Probable slip: {a} → {b}{f' ({w})' if w else ''} {z}."): bad.append((s['id'], n['term'], 'English slip label'))
+            if P.search(n['gloss']): bad.append((s['id'], n['term'], 'loan label and slip label together'))
+            pairs['疑為誤字', a, w or b].append(s['id']); count['疑為誤字'] += 1
 print('labels', dict(count), 'total', sum(count.values()))
 print('PROBLEMS', len(bad)); [print(' ', *x) for x in bad]
 SKIP = set('而以無已')  # function words, nearly always themselves

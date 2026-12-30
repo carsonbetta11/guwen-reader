@@ -49,14 +49,11 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 .verse{text-align:start}
 .verse .s{display:block;width:fit-content;max-width:100%}
 .ln{display:block}
-.sg{display:block;padding-left:1.4em;text-indent:-1.4em}
-.sg+.sg{margin-left:1em}
-.ln .g{text-indent:0}
-.lead{display:inline-block;text-indent:0}
+.sg{display:block}
+.lead{display:inline-block}
 /* wide: every line fits, so each statement keeps to one line and its halves share a column (layoutVerse) */
 .vwide .ln{white-space:nowrap}
-.vwide .sg{display:inline-block;padding-left:0;text-indent:0}
-.vwide .sg+.sg{margin-left:0}
+.vwide .sg{display:inline-block}
 /* 白文: the main text run on without our punctuation, lines, stanzas or dispute rings (they show where sentences end) */
 .bw{margin-left:auto;height:34px;padding:0 14px;border:1px solid var(--rule);border-radius:999px;background:var(--paper);font-family:var(--kai);font-size:17px;letter-spacing:.06em}
 .bw:hover{background:var(--hl)}
@@ -64,7 +61,7 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 :root[data-bw=on] .text.vb{line-height:2.35;margin-bottom:1.15em;text-align:justify;text-justify:inter-character}
 :root[data-bw=on][data-zy=off] .text.vb{line-height:1.95}
 :root[data-bw=on][data-py=on] .text.vb{line-height:2.9}
-:root[data-bw=on] .vb :is(.verse,.s,.ln,.sg,.lead){display:inline;padding-left:0;margin-left:0;text-indent:0;white-space:normal}
+:root[data-bw=on] .vb :is(.verse,.s,.ln,.sg,.lead){display:inline;white-space:normal}
 :root[data-bw=on] .vb :is(.p,.dm){display:none}
 .title h1{font-family:var(--kai);font-weight:400;font-size:clamp(40px,7vw,60px);line-height:1.05;letter-spacing:.12em;margin:0}
 

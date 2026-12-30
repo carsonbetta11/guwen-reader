@@ -322,7 +322,7 @@ Everything above applies, with the same look and features. Only these things are
 
 **Lines and stanzas (Chris, 2026-12-30).** 道德經 is set in lines like a poem, not in blocks. The silk runs on without breaks, so this is our own arrangement and the chapter `source` note says so. Rule:
 - **Where the lines fit (computers, most tablets): one complete statement per line**, a claim with its result (上德不德，是以有德；), so that parallel statements stack and the reader sees what changes between them. Break inside a statement only when it is too long (keep a line to about 12 characters) or when the parallel lies within it (居亓實/而不居亓華). A topic or lead-in to parallel lines stands alone (夫禮者，/…, 是以大丈夫/…).
-- **Where they do not fit (phones, large type, the side panel): the mechanical version**, the same lines folded at every punctuation mark, the second part indented so that it still reads as one statement.
+- **Where they do not fit (phones, large type, the side panel): the mechanical version**, the same lines folded at every punctuation mark, with no indent: every line starts at the left edge so the characters stand in columns (Chris, 2026-12-30).
 - The page measures the column and picks one version for the whole chapter (`layoutVerse`); it never goes by device. In the wide version the second halves within a stanza share a column.
 - Every sentence starts a new line. A new stanza (`@pN`) starts where the thought turns (often 故, 夫, 是以), not after every sentence.
 - **Wherever a different break or different punctuation changes the meaning, 爭議 says so and gives the other reading** (for example 常無，欲以觀其妙 against 常無欲，以觀其妙). Look at the silk's own particles (也, 者, 矣) first: they often settle the division, and the note should say when they do.

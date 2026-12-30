@@ -1,62 +1,6 @@
 {
  "books": [
   {
-   "id": "zhuangzi",
-   "title": "莊子",
-   "section": "內篇",
-   "chapters": [
-    {
-     "id": "xiaoyaoyou",
-     "order": 1,
-     "title": "逍遙遊",
-     "title_en": "Roaming at Ease",
-     "file": "chapters/01-xiaoyaoyou.json"
-    },
-    {
-     "id": "qiwulun",
-     "order": 2,
-     "title": "齊物論",
-     "title_en": "On Seeing Things as Equal",
-     "file": "chapters/02-qiwulun.json"
-    },
-    {
-     "id": "yangshengzhu",
-     "order": 3,
-     "title": "養生主",
-     "title_en": "The Heart of Nurturing Life",
-     "file": "chapters/03-yangshengzhu.json"
-    },
-    {
-     "id": "renjianshi",
-     "order": 4,
-     "title": "人間世",
-     "title_en": "In the Human World",
-     "file": "chapters/04-renjianshi.json"
-    },
-    {
-     "id": "dechongfu",
-     "order": 5,
-     "title": "德充符",
-     "title_en": "Tokens of Abundant Virtue",
-     "file": null
-    },
-    {
-     "id": "dazongshi",
-     "order": 6,
-     "title": "大宗師",
-     "title_en": "The Great Ancestral Master",
-     "file": null
-    },
-    {
-     "id": "yingdiwang",
-     "order": 7,
-     "title": "應帝王",
-     "title_en": "Answering Emperors and Kings",
-     "file": null
-    }
-   ]
-  },
-  {
    "id": "laozi",
    "title": "老子",
    "section": "德道經（馬王堆帛書乙本）",
@@ -378,6 +322,62 @@
      "title": "禾大怨",
      "title_en": "Half of a Tally",
      "file": "chapters/laozi-79.json"
+    }
+   ]
+  },
+  {
+   "id": "zhuangzi",
+   "title": "莊子",
+   "section": "內篇",
+   "chapters": [
+    {
+     "id": "xiaoyaoyou",
+     "order": 1,
+     "title": "逍遙遊",
+     "title_en": "Roaming at Ease",
+     "file": "chapters/01-xiaoyaoyou.json"
+    },
+    {
+     "id": "qiwulun",
+     "order": 2,
+     "title": "齊物論",
+     "title_en": "On Seeing Things as Equal",
+     "file": "chapters/02-qiwulun.json"
+    },
+    {
+     "id": "yangshengzhu",
+     "order": 3,
+     "title": "養生主",
+     "title_en": "The Heart of Nurturing Life",
+     "file": "chapters/03-yangshengzhu.json"
+    },
+    {
+     "id": "renjianshi",
+     "order": 4,
+     "title": "人間世",
+     "title_en": "In the Human World",
+     "file": "chapters/04-renjianshi.json"
+    },
+    {
+     "id": "dechongfu",
+     "order": 5,
+     "title": "德充符",
+     "title_en": "Tokens of Abundant Virtue",
+     "file": null
+    },
+    {
+     "id": "dazongshi",
+     "order": 6,
+     "title": "大宗師",
+     "title_en": "The Great Ancestral Master",
+     "file": null
+    },
+    {
+     "id": "yingdiwang",
+     "order": 7,
+     "title": "應帝王",
+     "title_en": "Answering Emperors and Kings",
+     "file": null
     }
    ]
   }

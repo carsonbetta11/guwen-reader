@@ -298,7 +298,7 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
 </style>
 
 <header><div class="bar wrap">
- <button class="book" id="openMenu" aria-haspopup="dialog" aria-controls="menu">莊子 <small>內篇 ▾</small></button>
+ <button class="book" id="openMenu" aria-haspopup="dialog" aria-controls="menu">老子 <small>德經 ▾</small></button>
  <div class="tools">
   <div class="grp"><span class="lab">標音</span><div class="seg" id="zySeg" role="group" aria-label="標音：注音、拼音">
    <button data-v="zy" aria-pressed="true" title="注音（字的右側），可與拼音同時顯示">注</button><button data-v="py" aria-pressed="false" title="拼音（字的上方），可與注音同時顯示">拼</button><button data-v="off" aria-pressed="false" title="不顯示注音和拼音">關</button></div></div>
@@ -862,7 +862,7 @@ addEventListener('hashchange',()=>{const id=location.hash.slice(1);if(manifest&&
  try{manifest=await fetch('chapters/index.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json();});manifest.chapters=manifest.books.flatMap(b=>b.chapters.map(c=>({...c,book:b.id})));}
  catch(err){$('#main').innerHTML='<p class="err">無法載入篇目（'+esc(err.message)+'）。請重新整理頁面。</p>';return;}
  renderMenu();
- go(location.hash.slice(1)||st.chapter||'xiaoyaoyou',true);
+ go(location.hash.slice(1)||st.chapter||'laozi38',true); // no link, nothing read yet: 上德不德
 })();
 }
 </script>

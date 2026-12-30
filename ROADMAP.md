@@ -2,14 +2,14 @@
 
 Start here after a long break, or if you are an AI tool that has never seen this project. Last updated 2026-12-30. Update it whenever something below is finished, decided or dropped.
 
-**What this is:** a free reading site for the 莊子 and the 老子, for intermediate to advanced learners of Chinese: https://carsonbetta11.github.io/zhuangzi-reader/. Each sentence has zhuyin or pinyin, modern Chinese, English, word notes, disputed readings, commentary and dictionary cards. Everything needed to continue is in this repository.
+**What this is:** a free reading site for the 老子 and the 莊子, for intermediate to advanced learners of Chinese: https://carsonbetta11.github.io/zhuangzi-reader/. Each sentence has zhuyin or pinyin, modern Chinese, English, word notes, disputed readings, commentary and dictionary cards. Everything needed to continue is in this repository.
 
 ## Where it stands
 
 | Book | Done | Not started |
 |---|---|---|
-| 莊子, Inner Chapters | 逍遙遊, 齊物論, 養生主, 人間世 | 德充符, 大宗師, 應帝王 |
 | 老子 (Mawangdui silk copy B) | all of the 德經, chapters 38 to 81 | the 道經, chapters 1 to 37 |
+| 莊子, Inner Chapters | 逍遙遊, 齊物論, 養生主, 人間世 | 德充符, 大宗師, 應帝王 |
 
 The reader itself is complete: search, two fonts, light and dark, a first-visit guide, phone and tablet layouts.
 
@@ -31,6 +31,7 @@ Chris's own list. None of these has been started or designed.
 - **Other editions or versions of the 道德經.**
 - **Perhaps the 論語.**
 - **An introduction to the 老子** (its arrangement, order and title). Chris wants to write this themselves: do not draft it.
+- **A better homepage and an introduction to the whole project.** Chris will add these later. Until then a first-time visitor whose link names no chapter lands on 老子 38 (上德不德), as a stopgap. Chris writes the introductions: do not draft them.
 
 ## Small open points
 

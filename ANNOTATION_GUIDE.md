@@ -23,7 +23,7 @@ Reader: Chris reads modern Traditional Chinese at about C1 (NTU, Taiwan conventi
 ```
 index.html                 the reader (do not edit to add a chapter)
 fonts/tw-kai-subset.woff2  TW-Kai (全字庫正楷體) subset to the characters in use; REGENERATE with every chapter (§8 step 7)
-chapters/index.json        manifest: {"books": [...]}; 莊子 lists all seven Inner Chapters ("file": null = not added yet, shown greyed); 老子: §11
+chapters/index.json        manifest: {"books": [...]}, 老子 first, then 莊子; 莊子 lists all seven Inner Chapters ("file": null = not added yet, shown greyed); 老子: §11
 chapters/laozi-NN.json     老子・德道經, one file per chapter, NN = the familiar chapter number (§11)
 chapters/0N-<id>.json      one data file per chapter
 lib/opencc-t2cn.js         OpenCC converter (opencc-js 1.4.2, MIT; dictionaries Apache-2.0) for the sidebar 繁/简 switch; loaded only when 简 is chosen
@@ -383,6 +383,8 @@ Everything above applies, with the same look and features. Only these things are
 **Commentators.** Main voices: 韓非子〈解老〉〈喻老〉, 嚴遵《老子指歸》 (德經 only), 河上公, 想爾注 (only from the middle of chapter 3 to chapter 37), 王弼. Later ones only when a reading is very widely quoted, by name. Modern scholars only in notes on wording, substitutions and manuscripts. 河上公 and 王弼 comment on the received wording: say so where it differs from the silk. 維基文庫's 指歸 has modern corrections in （）【】: do not quote those spots. 郭店 (about 300 BC) holds only part of the text (no chapter 38).
 
 **Dating, checked 2026-12-30.** Tomb closed 168 BC. 甲本 writes 邦; 乙本 writes 國 instead but keeps 恆, so it is usually placed after 劉邦 became emperor and before 文帝. 北大漢簡: mid Western Han.
+
+**Order and first page (Chris, 2026-12-30).** 老子 comes before 莊子 wherever the books are listed (the picker and search results follow the order of `books` in `chapters/index.json`), since it is the foundational text. A first-time visitor whose link names no chapter lands on 老子 38 (上德不德), where the first-visit guide starts; a returning reader opens where they left off, and a link to a chapter opens that chapter. This is a stopgap until Chris adds a homepage and an introduction to the project.
 
 **Reader.** The heading of the chapter menu is the book picker (Chris, 2026-12-30): the book's title and section (老子's subtitle, in the same place as 莊子's 內篇) with a chevron, which drops down a list of every book in `chapters/index.json`, so a new book needs no page change. The current book is named only there. Picking a book lists its chapters and the menu stays open. It works by tap, click and keyboard (↑ ↓ Home End; Esc closes the list first, then the menu). 老子 chapters are a grid of familiar numbers in silk order. The chapter title is the opening words, with 今本第N章 beside it. Files: `src/laozi-NN.txt`, `src/meta-laozi-NN.json`, `chapters/laozi-NN.json`, id `laoziNN`; add the chapter to the book's `chapters` in `chapters/index.json`. Sources go in `sources/laozi/`.
 

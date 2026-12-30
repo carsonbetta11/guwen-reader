@@ -2,7 +2,7 @@
 
 A reading app for the Laozi (老子・德道經, usually known as the Daodejing, 道德經) from the Mawangdui silk manuscript B (帛書乙本), chapter by chapter, and for the Inner Chapters of the Zhuangzi (莊子內篇), made from public sources and offered to the Taoist community and to learners of Chinese.
 
-Live page: https://carsonbetta11.github.io/zhuangzi-reader/
+Live page: https://carsonbetta11.github.io/guwen-reader/
 
 **Coming back to this project, or continuing it with an AI tool? Start with [ROADMAP.md](ROADMAP.md):** where it stands, what comes next, ideas for later.
 

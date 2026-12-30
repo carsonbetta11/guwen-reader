@@ -3,19 +3,19 @@
 ---
 
 @p1
-T: 不出於戶，~以知天下。/不𧠹於〔牖，~以〕知天道。
+T: 不出於戶，~以知天下。/不𧠹於〔牖〕，~以知天道。
 Z: ㄅㄨˋ ㄔㄨ ㄩˊ ㄏㄨˋ ㄧˇ ㄓ ㄊㄧㄢ ㄒㄧㄚˋ ㄅㄨˋ ㄎㄨㄟ ㄩˊ ㄧㄡˇ ㄧˇ ㄓ ㄊㄧㄢ ㄉㄠˋ
 B: 不走出大門，就能知道天下的事；不從窗口往外看，就能知道天道。
 E: Not a step past the door, and in this way to know all under heaven; not a glance through the window, and in this way to know the way of heaven.
-N: 牖，以|ㄧㄡˇ ㄧˇ|補字：據甲本。「牖」是牆上的窗戶。王弼本這兩句沒有「以」字。|Supplied from: silk copy A. "Window; and so". Usage: 牖 is a window in a wall. Wang Bi's text has no 以 in these lines.
+N: 牖|ㄧㄡˇ|補字：據甲本。牆上的窗戶。|Supplied from: silk copy A. A window in a wall.
 N: 戶|ㄏㄨˋ|門。本來指單扇的門，泛指家門。「出」字照片上只剩殘筆，和各本相合。|Door. Usage: only traces of 出 before it remain on the silk; the reading agrees with the other texts.
-N: 以|ㄧˇ|而、因而，連接前後：不出門而能知道。韓非子〈喻老〉和傅奕本作「可以知天下」。|And thereby. Usage: links "not going out" with "knowing". Han Feizi and Fu Yi's text have 可以 "can".
+N: 以|ㄧˇ|而、因而，連接前後：不出門而能知道。韓非子〈喻老〉和傅奕本作「可以知天下」；王弼本這兩句沒有「以」字。|And thereby. Usage: links "not going out" with "knowing". Han Feizi and Fu Yi's text have 可以 "can"; Wang Bi's text has no 以 in either line.
 N: 𧠹|ㄎㄨㄟ|異體字：𧠹 → 窺。從小孔或縫隙往外看。乙本這個字左邊是「圭」，右邊是「見」，1980年和2014年的整理者都讀作「窺」。教育部辭典沒有收這個字形。甲本這裡作「規」，《說文》「窺」字「从穴規聲」；河上公、傅奕本作「窺」，王弼、嚴遵本作「闚」。|Variant form: 𧠹 → 窺. To peep out. Usage: copy B writes 圭 beside 見 "see"; the editors of 1980 and 2014 both read it as 窺. The dictionary does not list this form. Copy A has 規, the phonetic part of 窺; the received texts have 窺 or 闚.
 N: 天道|ㄊㄧㄢ ㄉㄠˋ|天運行的法則，教育部解作「天理、自然的法則」。王弼等本作「見天道」，帛書兩本和韓非子都作「知天道」。|The way of heaven, how nature works. Usage: Wang Bi's text has 見 "see" where both silk copies have 知 "know".
 C: 為什麼不出門就能知道？各家說法不同。王弼：「事有宗，而物有主」，萬事萬物有共同的根本，抓住它就不必到處跑。河上公：「以己身知人身，以己家知人家」，由自己推想別人。韓非子說「此言神明之不離其實也」，精神不要跑到外面去。《淮南子．主術訓》說君主住在深宮，卻能知道天下，是因為「乘眾人之智」，用了大家的智慧。
 CE: How can one know without going out? Each has a different answer. Wang Bi: "Affairs have their ancestor and things have their master"; all things share one root, and whoever holds it need not run about. Heshang Gong: "By his own self he knows the selves of others, by his own family he knows the families of others"; he reasons from himself to others. Han Feizi: "This says that the spirit does not leave its own substance"; the mind should not stray outside. The Huainanzi says that a ruler deep in his palace can know all under heaven because he "rides on the wisdom of the many".
-K: 𧠹。維基文庫作「窺」；1980年和2014年兩種整理本都印作「𧠹」，讀作「窺」。帛書照片上字形看不準，今從兩種整理本。
-KE: Reading: 𧠹. Wikisource has 窺; the 1980 and 2014 editions both print 𧠹 and read it as 窺. Its shape is not clear on the silk photograph; we follow the two editions.
+K: 以（知天道）。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。又，𧠹。維基文庫作「窺」；1980年和2014年兩種整理本都印作「𧠹」，讀作「窺」。帛書照片上字形看不準，今從兩種整理本。
+KE: Readings: 以 (知天道). Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. We print it. Also: 𧠹. Wikisource has 窺; the 1980 and 2014 editions both print 𧠹 and read it as 窺. Its shape is not clear on the silk photograph; we follow the two editions.
 
 ---
 T: 亓出籋遠者，/亓知籋〔少〕。

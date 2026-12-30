@@ -6,7 +6,7 @@
  "title_full": "天下有道（今本第四十六章）",
  "title_en": "The Horses Sent Home",
  "source": {
-  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（无等），不改為通行字；標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章「故知足之足」據王弼本，其餘據甲本。",
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（无等），不改為通行字；標點、分行和分段為本書所加；帛書原文連續書寫，不分行。前兩種釋文當作缺字，而2014年整理本據殘片、反印墨跡等讀出的字，照2014年整理本印，校字裡逐句說明。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章補字都據甲本。",
   "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。韓非子〈解老〉〈喻老〉、《韓詩外傳》卷九、《鹽鐵論．未通》、《文選》張衡〈東京賦〉及舊注、陸德明《經典釋文》、《說文解字》：維基文庫。郭店竹簡和北大漢簡的情況，據金琪然〈《韓非子》的《解老》《喻老》引《老子》考〉（《文獻語言學》第7輯，2019）。「恆」、「常」與避諱，據馬思勱（Thomas Michael）〈發掘老子現象學：重現時間性之道〉（《南國學術》第15卷第4期，2025）。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-30"
@@ -240,7 +240,7 @@
   {
    "id": "laozi46-003",
    "paragraph": 2,
-   "text": "罪莫大可欲，禍〔莫大於不知足，咎莫憯於欲得〕。",
+   "text": "罪莫大可欲，禍莫〔大於不知足，咎莫憯〕於欲利。",
    "chars": [
     {
      "c": "罪",
@@ -278,14 +278,13 @@
      "pinyin": "huò"
     },
     {
-     "c": "〔",
-     "zhuyin": ""
-    },
-    {
      "c": "莫",
      "zhuyin": "ㄇㄛˋ",
-     "pinyin": "mò",
-     "fill": true
+     "pinyin": "mò"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
     },
     {
      "c": "大",
@@ -341,41 +340,38 @@
      "fill": true
     },
     {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
      "c": "於",
      "zhuyin": "ㄩˊ",
-     "pinyin": "yú",
-     "fill": true
+     "pinyin": "yú"
     },
     {
      "c": "欲",
      "zhuyin": "ㄩˋ",
-     "pinyin": "yù",
-     "fill": true
+     "pinyin": "yù"
     },
     {
-     "c": "得",
-     "zhuyin": "ㄉㄜˊ",
-     "pinyin": "dé",
-     "fill": true
-    },
-    {
-     "c": "〕",
-     "zhuyin": ""
+     "c": "利",
+     "zhuyin": "ㄌㄧˋ",
+     "pinyin": "lì"
     },
     {
      "c": "。",
      "zhuyin": ""
     }
    ],
-   "baihua": "罪過沒有比引人貪求的東西更大的，災禍沒有比不知足更大的，過失沒有比一心想得到更慘痛的。",
-   "english": "No guilt is greater than what tempts desire; no disaster is greater than not knowing what is enough; no fault cuts deeper than the wish to get.",
+   "baihua": "罪過沒有比引人貪求的東西更大的，災禍沒有比不知足更大的，過失沒有比貪圖利益更慘痛的。",
+   "english": "No guilt is greater than what tempts desire; no disaster is greater than not knowing what is enough; no fault cuts deeper than the wish for gain.",
    "notes": [
     {
-     "term": "莫大於不知足，咎莫憯於欲得",
-     "zhuyin": "ㄇㄛˋ ㄉㄚˋ ㄩˊ ㄅㄨˋ ㄓ ㄗㄨˊ ㄐㄧㄡˋ ㄇㄛˋ ㄘㄢˇ ㄩˊ ㄩˋ ㄉㄜˊ",
-     "pinyin": "mò dà yú bù zhī zú jiù mò cǎn yú yù dé",
-     "gloss": "補字：據甲本。韓非子〈喻老〉引的文字也一樣。",
-     "gloss_en": "Supplied from: silk copy A. Usage: Han Feizi quotes the lines in the same words."
+     "term": "大於不知足，咎莫憯",
+     "zhuyin": "ㄉㄚˋ ㄩˊ ㄅㄨˋ ㄓ ㄗㄨˊ ㄐㄧㄡˋ ㄇㄛˋ ㄘㄢˇ",
+     "pinyin": "dà yú bù zhī zú jiù mò cǎn",
+     "gloss": "補字：據甲本。韓非子〈喻老〉引的這幾個字也一樣。",
+     "gloss_en": "Supplied from: silk copy A. Usage: Han Feizi quotes these words in the same form."
     },
     {
      "term": "莫大",
@@ -413,57 +409,50 @@
      "gloss_en": "Painful, bitter. Usage: the Wang Bi, Heshang Gong and Yan Zun texts have 大 \"great\" instead."
     },
     {
-     "term": "欲得",
-     "zhuyin": "ㄩˋ ㄉㄜˊ",
-     "pinyin": "yù dé",
-     "gloss": "想要得到、貪得。河上公：「欲得人物，利且貪也。」",
-     "gloss_en": "To want to get, to be grasping."
+     "term": "欲利",
+     "zhuyin": "ㄩˋ ㄌㄧˋ",
+     "pinyin": "yù lì",
+     "gloss": "貪圖利益。韓非子〈解老〉引作「咎莫憯於欲利」，和乙本一樣，並說人「不免於欲利之心」；甲本、〈喻老〉、王弼、河上公、嚴遵、傅奕本作「欲得」，想要得到。河上公：「欲得人物，利且貪也。」兩種文字意思相近。",
+     "gloss_en": "To want gain. Usage: Han Feizi's \"Explaining Laozi\" quotes the line with 欲利, like copy B; copy A, \"Illustrating Laozi\" and the received texts have 欲得 \"to want to get\". The two are close in sense."
     }
    ],
    "disputed": true,
    "disputed_note": "一、王弼本和嚴遵本沒有第一句，只從「不知足」說起；但是嚴遵的說解提到「可欲之故，非天下之罪也」，他也許見過這一句。帛書兩本、韓非子〈喻老〉、河上公本、傅奕本都有；陸德明《釋文》也注明河上公本多這一句。據現代學者金琪然的論文，郭店竹簡和北大漢簡也有，可見很早就有。二、文字有出入：韓非子〈解老〉引作「禍莫大於可欲」；《韓詩外傳》引作「罪莫大於多欲」，欲望太多；郭店竹簡據金琪然作「罪莫厚乎甚欲」，而且「咎」句排在「禍」句前面。照「多欲」、「甚欲」，錯在人的欲望過度；照「可欲」，錯在引誘人的東西。三、「可欲」又有兩種講法。〈解老〉說「邪心誘於可欲」，所以聖人不受外物引誘；〈喻老〉卻說狐、豹因為皮毛美而「自爲罪」，是自己有令人想要的東西，招來災難。河上公說是「好淫色也」。本書照帛書的「可欲」，大意依〈解老〉。",
    "disputed_note_en": "First, the Wang Bi and Yan Zun texts do not have the first line and begin with \"not knowing what is enough\". Yet Yan Zun's explanation says \"it is because of what can be desired, and is not the guilt of all under heaven\", so he may have known the line. Both silk copies, Han Feizi (\"Illustrating Laozi\"), the Heshang Gong text and Fu Yi's text have it, and Lu Deming's Shiwen (Tang) notes the extra line in the Heshang Gong text. According to a paper by the modern scholar Jin Qiran, the Guodian and Peking University bamboo texts have it too, so it is very old. Second, the wording varies. Han Feizi's \"Explaining Laozi\" quotes \"no disaster is greater than what can be desired\". The Hanshi waizhuan has \"no guilt is greater than many desires\". The Guodian text, according to Jin Qiran, has \"no guilt is weightier than extreme desire\", and puts the line on fault before the line on disaster. With \"many\" or \"extreme\" desire the wrong lies in a person's excess; with 可欲, in the thing that tempts. Third, 可欲 itself is taken in two ways. \"Explaining Laozi\" says that \"the crooked heart is lured by what can be desired\", and so the sage is not drawn by outside things. \"Illustrating Laozi\" says that the fox and the leopard, because of their beautiful fur, \"bring guilt upon themselves\": to have what others desire invites ruin. Heshang Gong says that it is \"to love lust and beauty\". This book keeps the silk's 可欲 and follows \"Explaining Laozi\" for the sense.",
-   "commentary": "韓非子〈喻老〉給每一句配一個故事。「不知足」是晉國的智伯：吞併了兩家，還要攻趙，結果兵敗身死，頭骨被漆成器皿。「欲得」是虞國國君：貪圖別人送的好馬和美玉，不聽勸諫，「故邦亡身死」。",
-   "commentary_en": "Han Feizi gives each line a story. For \"not knowing what is enough\" it is Zhibo of Jin: he had swallowed two other houses and went on to attack Zhao; he was defeated and killed, and his skull was lacquered and made into a vessel. For \"the wish to get\" it is the ruler of Yu: greedy for the fine horses and the jade he was offered, he would not listen to advice, \"and so his state was lost and he died\"."
+   "commentary": "韓非子〈喻老〉給每一句配一個故事。「不知足」是晉國的智伯：吞併了兩家，還要攻趙，結果兵敗身死，頭骨被漆成器皿。〈喻老〉的末句作「欲得」，講的是虞國國君：貪圖別人送的好馬和美玉，不聽勸諫，「故邦亡身死」。",
+   "commentary_en": "Han Feizi gives each line a story. For \"not knowing what is enough\" it is Zhibo of Jin: he had swallowed two other houses and went on to attack Zhao; he was defeated and killed, and his skull was lacquered and made into a vessel. For the last line, which it quotes as \"the wish to get\", it is the ruler of Yu: greedy for the fine horses and the jade he was offered, he would not listen to advice, \"and so his state was lost and he died\".",
+   "textual_note": "莫、於欲利。維基文庫和1980年整理本都當作缺字；2014年整理本據圖版上的殘筆、殘片和襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。1980年整理本補作「欲得」。",
+   "textual_note_en": "Readings: 莫, 於欲利. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from traces on the plate, a loose fragment and ink offset on a lining sheet. We print them. The 1980 edition had supplied 欲得."
   },
   {
    "id": "laozi46-004",
    "paragraph": 2,
-   "text": "〔故知足之足，恆〕足矣。",
+   "text": "故知足之足，恆足矣。",
    "chars": [
-    {
-     "c": "〔",
-     "zhuyin": ""
-    },
     {
      "c": "故",
      "zhuyin": "ㄍㄨˋ",
-     "pinyin": "gù",
-     "fill": true
+     "pinyin": "gù"
     },
     {
      "c": "知",
      "zhuyin": "ㄓ",
-     "pinyin": "zhī",
-     "fill": true
+     "pinyin": "zhī"
     },
     {
      "c": "足",
      "zhuyin": "ㄗㄨˊ",
-     "pinyin": "zú",
-     "fill": true
+     "pinyin": "zú"
     },
     {
      "c": "之",
      "zhuyin": "ㄓ",
-     "pinyin": "zhī",
-     "fill": true
+     "pinyin": "zhī"
     },
     {
      "c": "足",
      "zhuyin": "ㄗㄨˊ",
-     "pinyin": "zú",
-     "fill": true
+     "pinyin": "zú"
     },
     {
      "c": "，",
@@ -473,12 +462,7 @@
     {
      "c": "恆",
      "zhuyin": "ㄏㄥˊ",
-     "pinyin": "héng",
-     "fill": true
-    },
-    {
-     "c": "〕",
-     "zhuyin": ""
+     "pinyin": "héng"
     },
     {
      "c": "足",
@@ -499,13 +483,6 @@
    "english": "And so the enough that comes of knowing what is enough is enough for good.",
    "notes": [
     {
-     "term": "故知足之足，恆",
-     "zhuyin": "ㄍㄨˋ ㄓ ㄗㄨˊ ㄓ ㄗㄨˊ ㄏㄥˊ",
-     "pinyin": "gù zhī zú zhī zú héng",
-     "gloss": "補字：據甲本。甲本這裡也殘缺，只剩「恆」字，所以「故知足之足」五字據王弼本；河上公、嚴遵、傅奕本也一樣。",
-     "gloss_en": "Supplied from: silk copy A. Usage: copy A is damaged too and gives only 恆; 故知足之足 comes from the Wang Bi text, and the other received texts agree."
-    },
-    {
      "term": "知足之足",
      "zhuyin": "ㄓ ㄗㄨˊ ㄓ ㄗㄨˊ",
      "pinyin": "zhī zú zhī zú",
@@ -516,8 +493,8 @@
      "term": "恆",
      "zhuyin": "ㄏㄥˊ",
      "pinyin": "héng",
-     "gloss": "長久、永遠。王弼等本作「常」，意思相同。漢文帝名叫劉恆，一般認為是漢代人避諱，把「恆」改成「常」（如現代學者馬思勱）。",
-     "gloss_en": "Lasting, always. Usage: the received texts have 常, with the same meaning. The usual explanation is that Han copyists avoided 恆, the personal name of Emperor Wen (Liu Heng); so, for one, the modern scholar Thomas Michael."
+     "gloss": "長久、永遠。甲本也寫「恆」；王弼等本作「常」，意思相同。漢文帝名叫劉恆，一般認為是漢代人避諱，把「恆」改成「常」（如現代學者馬思勱）。",
+     "gloss_en": "Lasting, always. Usage: copy A has 恆 too; the received texts have 常, with the same meaning. The usual explanation is that Han copyists avoided 恆, the personal name of Emperor Wen (Liu Heng); so, for one, the modern scholar Thomas Michael."
     },
     {
      "term": "矣",
@@ -530,7 +507,9 @@
    "disputed": false,
    "disputed_note": "",
    "commentary": "嚴遵說，有井水喝，有田耕，能養家，跟大家一起過日子，「是足之足者也」，這就是足夠裡的足夠了。韓非子說：「不以欲自害，則邦不亡，身不死。」得到的東西會用完，「知道夠了」卻不會。",
-   "commentary_en": "Yan Zun says that to have a well to drink from, a field to till and a family to raise, living alongside other people \"is the enough of enough\". Han Feizi: \"If one does not harm oneself with desires, the state is not lost and one does not die.\" What one gets can run out; knowing that it is enough does not."
+   "commentary_en": "Yan Zun says that to have a well to drink from, a field to till and a family to raise, living alongside other people \"is the enough of enough\". Han Feizi: \"If one does not harm oneself with desires, the state is not lost and one does not die.\" What one gets can run out; knowing that it is enough does not.",
+   "textual_note": "故知足之足，恆。維基文庫和1980年整理本都當作缺字；2014年整理本據殘片、襯頁上的反印墨跡和殘筆讀出，是乙本自己的文字。今照印。",
+   "textual_note_en": "Reading: 故知足之足，恆. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from a loose fragment, ink offset on a lining sheet and traces of ink. We print it."
   }
  ],
  "paragraph_count": 2

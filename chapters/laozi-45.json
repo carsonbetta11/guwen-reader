@@ -6,7 +6,7 @@
  "title_full": "大成若缺（今本第四十五章）",
  "title_en": "Whole, with a Piece Gone",
  "source": {
-  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（趮、朕、絀等），不改為通行字；標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章補字全部據甲本。",
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（趮、朕、絀等），不改為通行字；標點、分行和分段為本書所加；帛書原文連續書寫，不分行。前兩種釋文當作缺字，而2014年整理本據殘片、反印墨跡等讀出的字，照2014年整理本印，校字裡逐句說明。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章補字全部據甲本。",
   "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。韓非子〈解老〉〈喻老〉沒有解釋本章。《韓詩外傳》卷九、《淮南子》〈道應訓〉〈詮言訓〉、《呂氏春秋．君守》、《說文解字》：維基文庫。「躁勝寒，靜勝熱」的現代討論和郭店竹簡的文字，據白奚〈《老子》「躁勝寒，靜勝熱」釋義新探〉（《哲學研究》2008年第3期），蔣錫昌、嚴靈峰、陳鼓應的意見也據該文轉述。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-30"
@@ -131,7 +131,7 @@
   {
    "id": "laozi45-002",
    "paragraph": 1,
-   "text": "〔大〕盈如沖，亓〔用不窮〕。",
+   "text": "〔大〕盈如沖，亓用不窮。",
    "chars": [
     {
      "c": "〔",
@@ -173,30 +173,19 @@
      "pinyin": "qí"
     },
     {
-     "c": "〔",
-     "zhuyin": ""
-    },
-    {
      "c": "用",
      "zhuyin": "ㄩㄥˋ",
-     "pinyin": "yòng",
-     "fill": true
+     "pinyin": "yòng"
     },
     {
      "c": "不",
      "zhuyin": "ㄅㄨˋ",
-     "pinyin": "bù",
-     "fill": true
+     "pinyin": "bù"
     },
     {
      "c": "窮",
      "zhuyin": "ㄑㄩㄥˊ",
-     "pinyin": "qióng",
-     "fill": true
-    },
-    {
-     "c": "〕",
-     "zhuyin": ""
+     "pinyin": "qióng"
     },
     {
      "c": "。",
@@ -217,8 +206,8 @@
      "term": "用不窮",
      "zhuyin": "ㄩㄥˋ ㄅㄨˋ ㄑㄩㄥˊ",
      "pinyin": "yòng bù qióng",
-     "gloss": "補字：據甲本。用起來沒有窮盡，不會用完。教育部「窮」解作「終極、盡頭」。甲本這個字寫作「𡩫」（「宀」下面一個「郡」）：1980年的整理者讀作「窘」，困乏、不夠用；2014年的整理者讀作「窮」，沒有盡頭。王弼、河上公、嚴遵、傅奕本都作「窮」，本書從2014年的讀法。兩個讀法在這裡意思相近。",
-     "gloss_en": "Supplied from: silk copy A. In use it does not come to an end. Usage: copy A writes 𡩫, 郡 under a roof 宀. The 1980 editors read it as 窘 \"hard pressed, short of means\", the 2014 editors as 窮 \"to come to an end\". The received texts have 窮, and we follow the 2014 reading. The two are close in sense here."
+     "gloss": "用起來沒有窮盡，不會用完。教育部「窮」解作「終極、盡頭」。王弼、河上公、嚴遵、傅奕本也都作「窮」。甲本這個字寫作「𡩫」（「宀」下面一個「郡」）：1980年的整理者讀作「窘」，困乏、不夠用；2014年的整理者讀作「窮」。兩個讀法在這裡意思相近。",
+     "gloss_en": "In use it does not come to an end. Usage: the received texts have 窮 too. Copy A writes 𡩫, 郡 under a roof 宀, which the 1980 editors read as 窘 \"hard pressed, short of means\" and the 2014 editors as 窮 \"to come to an end\". The two are close in sense here."
     },
     {
      "term": "盈",
@@ -246,56 +235,18 @@
    "disputed_note": "",
    "commentary": "王弼：「大盈充足，隨物而與，無所愛矜，故若沖也。」（「愛矜」是捨不得。）最充滿的隨時都在給出去，一點也不吝惜，所以看起來像空的，卻永遠用不完。",
    "commentary_en": "Wang Bi: \"The great fullness has plenty and gives to things as they come, sparing nothing; and so it seems empty.\" What is fullest is always giving itself away and keeps nothing back. That is why it looks empty, and why it never runs out.",
-   "textual_note": "窮（補字）。維基文庫作「窮」。甲本的字形是「𡩫」：1980年整理本讀作「窘」，2014年整理本讀作「窮」。2014年的整理者又根據印在對面襯頁上的反印墨跡，認為乙本這裡也寫「窮」。今作「窮」，和王弼等本相合。",
-   "textual_note_en": "Reading: 窮 (supplied from copy A). Wikisource has 窮. Copy A writes 𡩫, which the 1980 edition reads as 窘 and the 2014 edition as 窮. From ink offset onto the facing sheet, the 2014 editors also read 窮 here in copy B itself. We print 窮, which agrees with the received texts."
+   "textual_note": "用不窮。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。甲本這個字作「𡩫」：1980年整理本讀作「窘」，2014年整理本讀作「窮」。",
+   "textual_note_en": "Reading: 用不窮. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. We print it. Copy A writes 𡩫, which the 1980 edition reads as 窘 and the 2014 edition as 窮."
   },
   {
    "id": "laozi45-003",
    "paragraph": 1,
-   "text": "〔大直如詘，大〕巧如拙，〔大贏如〕絀。",
+   "text": "大巧如拙，大直如屈，大𦀚如絀。",
    "chars": [
     {
-     "c": "〔",
-     "zhuyin": ""
-    },
-    {
      "c": "大",
      "zhuyin": "ㄉㄚˋ",
-     "pinyin": "dà",
-     "fill": true
-    },
-    {
-     "c": "直",
-     "zhuyin": "ㄓˊ",
-     "pinyin": "zhí",
-     "fill": true
-    },
-    {
-     "c": "如",
-     "zhuyin": "ㄖㄨˊ",
-     "pinyin": "rú",
-     "fill": true
-    },
-    {
-     "c": "詘",
-     "zhuyin": "ㄑㄩ",
-     "pinyin": "qū",
-     "fill": true
-    },
-    {
-     "c": "，",
-     "zhuyin": "",
-     "br": "line"
-    },
-    {
-     "c": "大",
-     "zhuyin": "ㄉㄚˋ",
-     "pinyin": "dà",
-     "fill": true
-    },
-    {
-     "c": "〕",
-     "zhuyin": ""
+     "pinyin": "dà"
     },
     {
      "c": "巧",
@@ -318,30 +269,44 @@
      "br": "line"
     },
     {
-     "c": "〔",
-     "zhuyin": ""
-    },
-    {
      "c": "大",
      "zhuyin": "ㄉㄚˋ",
-     "pinyin": "dà",
-     "fill": true
+     "pinyin": "dà"
     },
     {
-     "c": "贏",
-     "zhuyin": "ㄧㄥˊ",
-     "pinyin": "yíng",
-     "fill": true
+     "c": "直",
+     "zhuyin": "ㄓˊ",
+     "pinyin": "zhí"
     },
     {
      "c": "如",
      "zhuyin": "ㄖㄨˊ",
-     "pinyin": "rú",
-     "fill": true
+     "pinyin": "rú"
     },
     {
-     "c": "〕",
-     "zhuyin": ""
+     "c": "屈",
+     "zhuyin": "ㄑㄩ",
+     "pinyin": "qū"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "𦀚",
+     "zhuyin": "ㄧㄥˊ",
+     "pinyin": "yíng"
+    },
+    {
+     "c": "如",
+     "zhuyin": "ㄖㄨˊ",
+     "pinyin": "rú"
     },
     {
      "c": "絀",
@@ -353,29 +318,15 @@
      "zhuyin": ""
     }
    ],
-   "baihua": "最直的好像彎曲，最靈巧的好像笨拙，最有餘的好像不足。",
-   "english": "What is most straight looks crooked, what is most skilled looks all thumbs, what is most in surplus looks to be running short.",
+   "baihua": "最靈巧的好像笨拙，最直的好像彎曲，最有餘的好像不足。",
+   "english": "What is most skilled looks all thumbs, what is most straight looks crooked, what is most in surplus looks to be running short.",
    "notes": [
     {
-     "term": "大直如詘，大",
-     "zhuyin": "ㄉㄚˋ ㄓˊ ㄖㄨˊ ㄑㄩ ㄉㄚˋ",
-     "pinyin": "dà zhí rú qū dà",
-     "gloss": "補字：據甲本。乙本這一段只剩幾塊鬆散的碎片，究竟缺了幾個字，量不準；原來也許還容得下一個四字句，1980年的整理者就在這裡補了「大辯如訥」。甲本這裡只有直、巧、贏三句，本書照甲本。",
-     "gloss_en": "Supplied from: silk copy A. Usage: copy B survives here only as loose fragments, and how much is lost cannot be measured safely. There may have been room for one more four-character phrase, and the editors of the 1980 edition supply 大辯如訥 here. Copy A has only the three phrases and we follow it."
-    },
-    {
-     "term": "大贏如",
-     "zhuyin": "ㄉㄚˋ ㄧㄥˊ ㄖㄨˊ",
-     "pinyin": "dà yíng rú",
-     "gloss": "補字：據甲本。乙本有一塊碎片上看得見「大」和另一個字的一部分，大概就是這裡的「大贏」。",
-     "gloss_en": "Supplied from: silk copy A. Usage: on one fragment of copy B 大 and part of another character can be seen, probably from this phrase."
-    },
-    {
-     "term": "詘",
-     "zhuyin": "ㄑㄩ",
-     "pinyin": "qū",
-     "gloss": "異體字：詘 → 屈。彎曲。教育部「詘」解作「彎曲」，說同「屈」；《說文》：「詘：詰詘也。」（曲折不直）。王弼、河上公、嚴遵本作「屈」，《韓詩外傳》引作「大直若詘」，跟甲本一樣。",
-     "gloss_en": "Variant form: 詘 → 屈. Bent. Usage: the dictionary treats the two as the same word in this sense. An early Han quotation also writes 詘."
+     "term": "大直如屈",
+     "zhuyin": "ㄉㄚˋ ㄓˊ ㄖㄨˊ ㄑㄩ",
+     "pinyin": "dà zhí rú qū",
+     "gloss": "最直的好像彎曲。「屈」是彎曲；甲本寫作「詘」，教育部說「詘」同「屈」。乙本先說「巧」、後說「直」；甲本、王弼、河上公、嚴遵、傅奕本都先說「直」、後說「巧」。次序不同，意思沒有差別。",
+     "gloss_en": "What is most straight looks bent. Usage: copy A writes 詘 for 屈, which the dictionary treats as the same word. Copy B puts skill before straightness; copy A and the received texts have straightness first. The meaning is the same."
     },
     {
      "term": "拙",
@@ -385,11 +336,11 @@
      "gloss_en": "Clumsy, the opposite of 巧 \"skilled\"."
     },
     {
-     "term": "贏",
+     "term": "𦀚",
      "zhuyin": "ㄧㄥˊ",
      "pinyin": "yíng",
-     "gloss": "有餘、盈餘，不是「打贏」。《說文》：「贏：有餘、賈利也。」本來指做買賣有得賺。",
-     "gloss_en": "Surplus. Usage: originally a trader's profit; here not \"to win\"."
+     "gloss": "通假：𦀚 → 贏。有餘、盈餘，不是「打贏」。讀ㄧㄥˊ。「𦀚」左邊是「糸」，右邊是聲旁「呈」，「呈」和「贏」今音押韻，所以借用。證據：甲本這裡寫「贏」，2014年的整理者也讀作「贏」。《說文》：「贏：有餘、賈利也。」本來指做買賣有得賺。教育部辭典沒有收「𦀚」。",
+     "gloss_en": "Loan character: 𦀚 → 贏. Surplus; read ㄧㄥˊ. Usage: 𦀚 is 糸 \"silk thread\" with the phonetic 呈, which rhymes with 贏. Copy A writes 贏, and the editors of 2014 read 𦀚 so. 贏 was originally a trader's profit; here it is not \"to win\". The dictionary does not list 𦀚."
     },
     {
      "term": "絀",
@@ -400,12 +351,12 @@
     }
    ],
    "disputed": true,
-   "disputed_note": "第三句各本不同，意思也不同。帛書是「大贏如絀」：最有餘的看起來不足。王弼、河上公、嚴遵、傅奕本作「大辯若訥」：最會說話的看起來不會說話。西漢初年的《韓詩外傳》引老子，已經是「大直若詘，大辯若訥，大巧若拙」。但是嚴遵的經文雖然作「大辯若訥」，他的說解在「大巧若拙」之後卻說「而若絀，得之若喪」（得到了卻像失去），「絀」字和帛書相合。可見漢代兩種文字都有。兩者也許有字形、字音上的關係：教育部辭典引南朝裴駰《史記集解》，徐廣說「『訥』字多作『詘』」，而「詘」和「絀」都以「出」為聲旁；不過這只是推測。另外，王弼本「其用不居」、「其用不輟」、「其用不差」三句（不停在一處、不會停止、不會出差錯），帛書甲本和河上公、嚴遵、傅奕本都沒有。本書照帛書。",
-   "disputed_note_en": "The third line differs between texts, and in meaning too. The silk has 大贏如絀: what has the greatest surplus looks short. The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have 大辯若訥: the best speaker looks slow of speech. The Hanshi waizhuan, from the early Western Han, already quotes Laozi with \"the greatly straight seems bent, the greatly eloquent seems slow of speech, the greatly skilled seems clumsy\". Yan Zun's text also has the line on eloquence, yet after \"great skill\" his explanation says \"… and yet seems short; it gains and seems to lose\", with the silk's word 絀. So both wordings were known in the Han. They may be connected through shape and sound: the dictionary quotes an old commentary on the Records of the Historian in which Xu Guang says that \"the character 訥 is often written 詘\", and 詘 and 絀 share the phonetic part 出. That is only a guess. Further, Wang Bi's text adds a line after each of the three: 其用不居 \"in use it does not stay in one place\", 其用不輟 \"in use it does not stop\", 其用不差 \"in use it does not go wrong\". Copy A and the Heshang Gong, Yan Zun and Fu Yi texts have none of them. This book follows the silk text.",
+   "disputed_note": "第三句各本不同，意思也不同。帛書是「大𦀚（贏）如絀」：最有餘的看起來不足。王弼、河上公、嚴遵、傅奕本作「大辯若訥」：最會說話的看起來不會說話。西漢初年的《韓詩外傳》引老子，已經是「大直若詘，大辯若訥，大巧若拙」。但是嚴遵的經文雖然作「大辯若訥」，他的說解在「大巧若拙」之後卻說「而若絀，得之若喪」（得到了卻像失去），「絀」字和帛書相合。可見漢代兩種文字都有。兩者也許有字形、字音上的關係：教育部辭典引南朝裴駰《史記集解》，徐廣說「『訥』字多作『詘』」，而「詘」和「絀」都以「出」為聲旁；不過這只是推測。另外，王弼本「其用不居」、「其用不輟」、「其用不差」三句（不停在一處、不會停止、不會出差錯），帛書甲本和河上公、嚴遵、傅奕本都沒有。本書照帛書。",
+   "disputed_note_en": "The third line differs between texts, and in meaning too. The silk has 大𦀚（贏）如絀: what has the greatest surplus looks short. The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have 大辯若訥: the best speaker looks slow of speech. The Hanshi waizhuan, from the early Western Han, already quotes Laozi with \"the greatly straight seems bent, the greatly eloquent seems slow of speech, the greatly skilled seems clumsy\". Yan Zun's text also has the line on eloquence, yet after \"great skill\" his explanation says \"… and yet seems short; it gains and seems to lose\", with the silk's word 絀. So both wordings were known in the Han. They may be connected through shape and sound: the dictionary quotes an old commentary on the Records of the Historian in which Xu Guang says that \"the character 訥 is often written 詘\", and 詘 and 絀 share the phonetic part 出. That is only a guess. Further, Wang Bi's text adds a line after each of the three: 其用不居 \"in use it does not stay in one place\", 其用不輟 \"in use it does not stop\", 其用不差 \"in use it does not go wrong\". Copy A and the Heshang Gong, Yan Zun and Fu Yi texts have none of them. This book follows the silk text.",
    "commentary": "《淮南子．道應訓》用一個找馬的故事說明「大直若屈，大巧若拙」：秦穆公派人去找千里馬，那人回報說是一匹黃色的公馬，牽來一看，卻是黑色的母馬。穆公以為他外行，伯樂卻說他看的是「天機」，「得其精而忘其粗」：抓住了精髓，忘了表面。馬到了，果然是千里馬。",
    "commentary_en": "The Huainanzi explains \"great straightness seems bent, great skill seems clumsy\" with a story about finding a horse. Duke Mu of Qin sent a man out to look for a horse that could run a thousand li. The man reported a yellow stallion; what was brought back was a black mare. The duke thought that he knew nothing about horses. But Bo Le, the great judge of horses, said that what the man looks at is \"the working of heaven\": he \"gets the essence and forgets the coarse outside\". When the horse came, it was indeed a horse of a thousand li.",
-   "textual_note": "拙。維基文庫作「掘」；1980年和2014年兩種整理本都作「拙」，帛書照片也支持「拙」。",
-   "textual_note_en": "Reading: 拙. Wikisource has 掘; the 1980 and 2014 editions both have 拙, and the silk photograph supports it."
+   "textual_note": "大、大直如屈、大𦀚如。維基文庫當作缺字；1980年整理本補作「大直如詘」和「大辯如訥」。2014年整理本據殘片和襯頁上的反印墨跡，讀出乙本自己的三句，次序是巧、直、𦀚，沒有「大辯如訥」。今從2014年整理本。又，拙。維基文庫作「掘」；1980年和2014年兩種整理本都作「拙」，帛書照片也支持「拙」。",
+   "textual_note_en": "Readings: 大, 大直如屈, 大𦀚如. Wikisource has a gap; the 1980 edition fills it with 大直如詘 and 大辯如訥. From loose fragments and ink offset on a lining sheet the 2014 edition reads copy B's own three lines, in the order skill, straightness, surplus, with no line on eloquence. We follow it. Also: 拙. Wikisource has 掘; the 1980 and 2014 editions both have 拙, and the silk photograph supports it."
   },
   {
    "id": "laozi45-004",

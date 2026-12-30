@@ -6,7 +6,7 @@
  "title_full": "上德不德（今本第三十八章）",
  "title_en": "Virtue That Makes Nothing of Itself",
  "source": {
-  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查圖版照片。以甲本及韓非子、嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（无、亓、句、后、乃、泊、罷），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺或塗去、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章兩處都據甲本。",
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。以甲本及韓非子、嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（无、亓、句、后、乃、泊、罷），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。前兩種釋文當作缺字，而2014年整理本據殘片、反印墨跡等讀出的字，照2014年整理本印，校字裡逐句說明。〔〕內是乙本殘缺或塗去、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章「義」據甲本。",
   "commentary": "《韓非子·解老》、嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。現代學者的說法據蕭振聲〈今本《老子》第三十八章疑義試釋〉（《臺大哲學論評》67，2024）、何澤恆〈老子「上德」「下德」義解及其相關問題〉（《成大中文學報》28，2010）查證，其他學者的意見由這兩篇轉引。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-30"
@@ -956,7 +956,7 @@
   {
    "id": "laozi38-009",
    "paragraph": 5,
-   "text": "是以大丈夫居〔亓厚而不〕居亓泊，居亓實而不居亓華。",
+   "text": "是以大丈夫居亓厚不居亓泊，居亓實而不居亓華。",
    "chars": [
     {
      "c": "是",
@@ -990,37 +990,20 @@
      "pinyin": "jū"
     },
     {
-     "c": "〔",
-     "zhuyin": ""
-    },
-    {
      "c": "亓",
      "zhuyin": "ㄑㄧˊ",
-     "pinyin": "qí",
-     "fill": true
+     "pinyin": "qí"
     },
     {
      "c": "厚",
      "zhuyin": "ㄏㄡˋ",
      "pinyin": "hòu",
-     "fill": true,
      "br": "line"
-    },
-    {
-     "c": "而",
-     "zhuyin": "ㄦˊ",
-     "pinyin": "ér",
-     "fill": true
     },
     {
      "c": "不",
      "zhuyin": "ㄅㄨˋ",
-     "pinyin": "bù",
-     "fill": true
-    },
-    {
-     "c": "〕",
-     "zhuyin": ""
+     "pinyin": "bù"
     },
     {
      "c": "居",
@@ -1092,11 +1075,11 @@
    "english": "This is why the great man settles where it is thick and not where it is thin, and stays by the fruit and not by the flower.",
    "notes": [
     {
-     "term": "亓厚而不",
-     "zhuyin": "ㄑㄧˊ ㄏㄡˋ ㄦˊ ㄅㄨˋ",
-     "pinyin": "qí hòu ér bù",
-     "gloss": "補字：據甲本。帛的上半幅和下半幅相接的地方破損，這幾個字不見了；甲本作「居亓厚而不居亓泊」。從照片估計，空隙大約只容得下三個字，1980年釋文也只補三個字，沒有「而」；乙本原來可能少一個字，例如沒有「而」（甲本下一句「居亓實不居亓華」就沒有「而」）。本書依「先據甲本」的原則補四個字，意思沒有差別。",
-     "gloss_en": "Supplied from: silk copy A. \"…its thick, and not…\". Usage: the silk is torn where its upper and lower halves meet. By our estimate from the photograph there is room for only about three characters, and the 1980 edition too supplies three, without 而; so copy B may have had one fewer (perhaps no 而). We print copy A's four; the meaning is the same."
+     "term": "不居",
+     "zhuyin": "ㄅㄨˋ ㄐㄩ",
+     "pinyin": "bù jū",
+     "gloss": "不處在。乙本前一句「不居亓泊」沒有「而」，後一句「而不居亓華」有「而」；甲本正好相反，作「居亓厚而不居亓泊，居亓實不居亓華」。有沒有「而」，意思沒有差別。",
+     "gloss_en": "Does not dwell in. Usage: copy B has no 而 \"and\" in the first pair (不居亓泊) and has it in the second (而不居亓華); copy A does it the other way round. The meaning is the same."
     },
     {
      "term": "大丈夫",
@@ -1116,8 +1099,8 @@
      "term": "亓",
      "zhuyin": "ㄑㄧˊ",
      "pinyin": "qí",
-     "gloss": "異體字：亓 → 其。它的；本句四個「亓」都是，包括補上的那一個。「亓」和「其」是同一個詞的兩種寫法，教育部辭典說「亓」是「其的古字」。",
-     "gloss_en": "Variant form: 亓 → 其. Its. Usage: an old way of writing 其; all four in this sentence are the same word, the supplied one included."
+     "gloss": "異體字：亓 → 其。它的；本句四個「亓」都是。「亓」和「其」是同一個詞的兩種寫法，教育部辭典說「亓」是「其的古字」。",
+     "gloss_en": "Variant form: 亓 → 其. Its. Usage: an old way of writing 其; all four in this sentence are the same word."
     },
     {
      "term": "泊",
@@ -1144,7 +1127,9 @@
    "disputed": false,
    "disputed_note": "",
    "commentary": "韓非子說，居厚不居薄就是「行情實而去禮貌也」：照真實的感情去做，不靠外表的禮數。河上公說，處厚是「處身於敦樸」，處實是「處忠信也」。",
-   "commentary_en": "Han Feizi says that to dwell in the thick and not the thin is \"to act on true feeling and do away with ritual show\". Heshang Gong says that to dwell in the thick is \"to place oneself in what is honest and plain\", and that to dwell in the fruit is \"to dwell in loyalty and trust\"."
+   "commentary_en": "Han Feizi says that to dwell in the thick and not the thin is \"to act on true feeling and do away with ritual show\". Heshang Gong says that to dwell in the thick is \"to place oneself in what is honest and plain\", and that to dwell in the fruit is \"to dwell in loyalty and trust\".",
+   "textual_note": "亓厚不。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。甲本這裡多一個「而」字。",
+   "textual_note_en": "Reading: 亓厚不. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. We print it. Copy A has one more character here, 而."
   },
   {
    "id": "laozi38-010",

@@ -104,19 +104,21 @@ DE: 前識 is explained in three ways. For Han Feizi it is jumping ahead of thin
 
 ---
 @p5
-T: 是以大丈夫/居〔亓厚/而不〕居亓泊，/居亓實/而不居亓華。
-Z: ㄕˋ ㄧˇ ㄉㄚˋ ㄓㄤˋ ㄈㄨ ㄐㄩ ㄑㄧˊ ㄏㄡˋ ㄦˊ ㄅㄨˋ ㄐㄩ ㄑㄧˊ ㄅㄛˊ ㄐㄩ ㄑㄧˊ ㄕˊ ㄦˊ ㄅㄨˋ ㄐㄩ ㄑㄧˊ ㄏㄨㄚ
+T: 是以大丈夫/居亓厚/不居亓泊，/居亓實/而不居亓華。
+Z: ㄕˋ ㄧˇ ㄉㄚˋ ㄓㄤˋ ㄈㄨ ㄐㄩ ㄑㄧˊ ㄏㄡˋ ㄅㄨˋ ㄐㄩ ㄑㄧˊ ㄅㄛˊ ㄐㄩ ㄑㄧˊ ㄕˊ ㄦˊ ㄅㄨˋ ㄐㄩ ㄑㄧˊ ㄏㄨㄚ
 B: 因此大丈夫立身在厚的地方，而不在薄的地方；守在果實這邊，而不在花朵那邊。
 E: This is why the great man settles where it is thick and not where it is thin, and stays by the fruit and not by the flower.
-N: 亓厚而不|ㄑㄧˊ ㄏㄡˋ ㄦˊ ㄅㄨˋ|補字：據甲本。帛的上半幅和下半幅相接的地方破損，這幾個字不見了；甲本作「居亓厚而不居亓泊」。從照片估計，空隙大約只容得下三個字，1980年釋文也只補三個字，沒有「而」；乙本原來可能少一個字，例如沒有「而」（甲本下一句「居亓實不居亓華」就沒有「而」）。本書依「先據甲本」的原則補四個字，意思沒有差別。|Supplied from: silk copy A. "…its thick, and not…". Usage: the silk is torn where its upper and lower halves meet. By our estimate from the photograph there is room for only about three characters, and the 1980 edition too supplies three, without 而; so copy B may have had one fewer (perhaps no 而). We print copy A's four; the meaning is the same.
+N: 不居|ㄅㄨˋ ㄐㄩ|不處在。乙本前一句「不居亓泊」沒有「而」，後一句「而不居亓華」有「而」；甲本正好相反，作「居亓厚而不居亓泊，居亓實不居亓華」。有沒有「而」，意思沒有差別。|Does not dwell in. Usage: copy B has no 而 "and" in the first pair (不居亓泊) and has it in the second (而不居亓華); copy A does it the other way round. The meaning is the same.
 N: 大丈夫|ㄉㄚˋ ㄓㄤˋ ㄈㄨ|不是現代「有男子氣概」的意思。韓非子：「謂其智之大也」；河上公：「大丈夫謂得道之君也」。「夫」讀ㄈㄨ。|The great man. Usage: not the modern "manly man". Han Feizi: one whose wisdom is great. Heshang Gong: the ruler who has attained the Way.
 N: 居|ㄐㄩ|處在、立身於。王弼、河上公本前面用「處」、後面用「居」，韓非子、傅奕本都用「處」；帛書四處都是「居」，意思相同。|To dwell in, take one's stand in. Usage: the received texts have 處 in some or all of these places, with the same meaning.
-N: 亓|ㄑㄧˊ|異體字：亓 → 其。它的；本句四個「亓」都是，包括補上的那一個。「亓」和「其」是同一個詞的兩種寫法，教育部辭典說「亓」是「其的古字」。|Variant form: 亓 → 其. Its. Usage: an old way of writing 其; all four in this sentence are the same word, the supplied one included.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。它的；本句四個「亓」都是。「亓」和「其」是同一個詞的兩種寫法，教育部辭典說「亓」是「其的古字」。|Variant form: 亓 → 其. Its. Usage: an old way of writing 其; all four in this sentence are the same word.
 N: 泊|ㄅㄛˊ|通假：泊 → 薄。淺薄，和「厚」相對，指上文的「忠信之泊」。|Loan character: 泊 → 薄. Thin, the opposite of 厚. Usage: points back to 忠信之泊.
 N: 實|ㄕˊ|果實，引申為實在、實質，和「華」（花）相對。|Fruit; also what is solid and real, in contrast to the flower.
 N: 華|ㄏㄨㄚ|古今字：華 → 花。花朵，比喻好看的外表，指上文的「道之華」。|Older form: 華 → 花. Flower, an image of outward show. Usage: points back to 道之華.
 C: 韓非子說，居厚不居薄就是「行情實而去禮貌也」：照真實的感情去做，不靠外表的禮數。河上公說，處厚是「處身於敦樸」，處實是「處忠信也」。
 CE: Han Feizi says that to dwell in the thick and not the thin is "to act on true feeling and do away with ritual show". Heshang Gong says that to dwell in the thick is "to place oneself in what is honest and plain", and that to dwell in the fruit is "to dwell in loyalty and trust".
+K: 亓厚不。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。甲本這裡多一個「而」字。
+KE: Reading: 亓厚不. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. We print it. Copy A has one more character here, 而.
 
 ---
 T: 故去罷而取此。

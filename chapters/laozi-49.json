@@ -6,7 +6,7 @@
  "title_full": "聖人恆无心（今本第四十九章）",
  "title_en": "At All Times Without a Mind",
  "source": {
-  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（省、生、欱、亓等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章「聖」和第二句的「之」、「德」據王弼本，其餘據甲本。帛上的重複號「﹦」，本書把字重寫出來。",
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（省、生、欱、亓等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。前兩種釋文當作缺字，而2014年整理本據殘片、反印墨跡等讀出的字，照2014年整理本印，校字裡逐句說明。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章第二句的「之」據王弼本，其餘據甲本。帛上的重複號「﹦」，本書把字重寫出來。",
   "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。韓非子〈解老〉〈喻老〉沒有解釋本章，郭店竹簡沒有本章。「𦔻」（聖）字形的旁證，見蕭旭對同一卷帛書〈國次〉的校補（復旦大學出土文獻與古文字研究中心網站）。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-30"
@@ -16,21 +16,12 @@
   {
    "id": "laozi49-001",
    "paragraph": 1,
-   "text": "〔聖〕人恆无心，以百省之心為心。",
+   "text": "𦔻人恆无心，以百省之心為心。",
    "chars": [
     {
-     "c": "〔",
-     "zhuyin": ""
-    },
-    {
-     "c": "聖",
+     "c": "𦔻",
      "zhuyin": "ㄕㄥˋ",
-     "pinyin": "shèng",
-     "fill": true
-    },
-    {
-     "c": "〕",
-     "zhuyin": ""
+     "pinyin": "shèng"
     },
     {
      "c": "人",
@@ -101,11 +92,11 @@
    "english": "The sage is at all times without a mind; the minds of the people serve in its place.",
    "notes": [
     {
-     "term": "聖",
+     "term": "𦔻",
      "zhuyin": "ㄕㄥˋ",
      "pinyin": "shèng",
-     "gloss": "補字：據王弼本。聖人，懂得道的最高統治者。乙本這個字殘缺，甲本也殘缺；河上公、嚴遵、傅奕本也都作「聖人」。",
-     "gloss_en": "Supplied from: the Wang Bi text. The sage, one who rules by the Way. Usage: the character is lost in both silk copies."
+     "gloss": "異體字：𦔻 → 聖。聖人，懂得道的最高統治者。「聖」字只寫「耳」和「口」，沒有下面的部分；說明見下面「𦔻人之在天下也」一句。王弼、河上公、嚴遵、傅奕本都作「聖人」，甲本這裡殘缺。",
+     "gloss_en": "Variant form: 𦔻 → 聖. The sage, one who rules by the Way. Usage: a short way of writing 聖; see the note on 𦔻人之在天下也 below. The received texts have 聖人; copy A is lost here."
     },
     {
      "term": "恆",
@@ -140,12 +131,14 @@
    "disputed_note": "乙本作「恆无心」，王弼、河上公、嚴遵、傅奕本作「無常心」；甲本這裡殘缺。次序一換，意思就不同。「無常心」是沒有固定不變的心：聖人還是有心，只是會隨著百姓改變。「恆无心」更徹底：聖人始終沒有自己的心，百姓的心就是他的心。有意思的是，河上公的經文是「無常心」，注卻說「聖人重改更，貴因循，若自無心」，說的正是「無心」；嚴遵也說聖人「建無身之身，懷無心之心」。兩家的解釋都和帛書相近。帛書「恆无心」三個字很清楚，本書照帛書。",
    "disputed_note_en": "Copy B has 恆无心; the Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have 無常心; copy A is lost here. The change of order changes the meaning. 無常心 is \"to have no constant mind\": the sage does have a mind, only it shifts with the people. 恆无心, \"constantly without a mind\", goes further: the sage never has a mind of his or her own, and the people's minds are the only one there is. Interestingly, Heshang Gong's text has 無常心, yet his note says \"the sage is slow to make changes and prizes going along with things, as if having no mind\", which is just \"without a mind\"; and Yan Zun says that the sage \"sets up a self that is without self and holds a mind that is without mind\". Both explanations come close to the silk. The three characters are clear in copy B, and this book follows them.",
    "commentary": "王弼只用了四個字：「動常因也」，一舉一動總是順著百姓。河上公：「百姓心之所便，聖人因而從之」，百姓心裡覺得方便的，聖人就跟著做。",
-   "commentary_en": "Wang Bi needs only four characters: \"in every movement always going along\". Heshang Gong: \"What the people in their minds find convenient, the sage goes along with and follows.\""
+   "commentary_en": "Wang Bi needs only four characters: \"in every movement always going along\". Heshang Gong: \"What the people in their minds find convenient, the sage goes along with and follows.\"",
+   "textual_note": "𦔻。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。2014年整理本讀作「聖」。",
+   "textual_note_en": "Reading: 𦔻. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. We print it. The 2014 edition takes it as 聖."
   },
   {
    "id": "laozi49-002",
    "paragraph": 2,
-   "text": "善〔者善之，不善者亦善之，德〕善也。",
+   "text": "善〔者善之，不善者亦善之〕，德善也。",
    "chars": [
     {
      "c": "善",
@@ -216,6 +209,10 @@
      "fill": true
     },
     {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
      "c": "，",
      "zhuyin": "",
      "br": "line"
@@ -223,12 +220,7 @@
     {
      "c": "德",
      "zhuyin": "ㄉㄜˊ",
-     "pinyin": "dé",
-     "fill": true
-    },
-    {
-     "c": "〕",
-     "zhuyin": ""
+     "pinyin": "dé"
     },
     {
      "c": "善",
@@ -249,11 +241,11 @@
    "english": "Those who are good are met with good; those who are not good are met with good too: such is the goodness of virtue.",
    "notes": [
     {
-     "term": "者善之，不善者亦善之，德",
-     "zhuyin": "ㄓㄜˇ ㄕㄢˋ ㄓ ㄅㄨˋ ㄕㄢˋ ㄓㄜˇ ㄧˋ ㄕㄢˋ ㄓ ㄉㄜˊ",
-     "pinyin": "zhě shàn zhī bù shàn zhě yì shàn zhī dé",
-     "gloss": "補字：據甲本。甲本作「善者善之，不善者亦善」，到這裡就斷了，最後的「之」和「德」據王弼本補。十個字，和乙本的空隙相合；下一句乙本自己還留著「德信也」，可見補「德」沒有問題。",
-     "gloss_en": "Supplied from: silk copy A. \"Those who (are good), treat them well; those who are not, treat them well too: virtue …\". Usage: copy A breaks off before the last 之 and 德, which come from the Wang Bi text. Ten characters fit the gap, and 德信也 survives in the next sentence of copy B."
+     "term": "者善之，不善者亦善之",
+     "zhuyin": "ㄓㄜˇ ㄕㄢˋ ㄓ ㄅㄨˋ ㄕㄢˋ ㄓㄜˇ ㄧˋ ㄕㄢˋ ㄓ",
+     "pinyin": "zhě shàn zhī bù shàn zhě yì shàn zhī",
+     "gloss": "補字：據甲本。甲本作「善者善之，不善者亦善」，到這裡就斷了，最後的「之」據王弼本補。九個字，和乙本的空隙相合。",
+     "gloss_en": "Supplied from: silk copy A. \"Those who (are good), treat them well; those who are not, treat them well too\". Usage: copy A breaks off before the last 之, which comes from the Wang Bi text. Nine characters fit the gap."
     },
     {
      "term": "善者",
@@ -278,8 +270,10 @@
     }
    ],
    "disputed": true,
-   "disputed_note": "有兩個問題。一、「善之」是好好待他，還是使他變善？王弼說「各因其用則善不失也」，又說「無棄人也」：各人有各人的用處，沒有一個人要丟掉，重點在接納。河上公把兩種人分開講：對善的人，是「因而善之」，順著他、好好待他；對不善的人，是感化：「百姓雖有不善者，聖人化之使善也」。嚴遵也說「善者至於大善，日深以明」，惡人則本性改變。二、「德善」的「德」。乙本下一句清楚寫著「德信也」，王弼、河上公本也作「德」，河上公解作「百姓德化」，百姓受到德的感化；嚴遵、傅奕本作「得」，意思變成「這樣就得到了善」；1980年帛書的整理者也這樣讀。「德」和「得」音同義近，王弼在第三十八章就說「德者，得也」。但是乙本別處要寫「得到」時用「得」（如第三十九章「得一」），所以這裡的「德」應當照本字講。本書依王弼：善和不善的人都好好對待，不丟掉任何人，這是德的善。",
-   "disputed_note_en": "There are two questions. First, does 善之 mean \"treat them well\" or \"make them good\"? Wang Bi says \"if each is taken according to their use, goodness is not lost\", and again \"no one is cast away\": everyone is of some use and nobody is to be thrown out; the stress is on acceptance. Heshang Gong separates the two kinds of people: with the good, the sage \"goes along and treats them well\"; with the rest it is transformation: \"Even if there are some among the people who are not good, the sage transforms them and makes them good.\" Yan Zun too says that \"the good reach great goodness, which deepens daily and grows bright\", while the nature of the bad is changed. Second, the word 德. Copy B clearly writes 德信也 in the next sentence, and the Wang Bi and Heshang Gong texts also have 德 \"virtue\", which Heshang Gong explains as \"the people are transformed by virtue\"; Yan Zun's and Fu Yi's texts have 得, \"and so goodness is obtained\", and the editors of the 1980 edition of the silk read it that way too. The two words sound the same and are close in meaning; Wang Bi himself says in chapter 38 that \"virtue is getting\". But when copy B means \"to get\" elsewhere it writes 得, as in \"got the One\" in chapter 39, so 德 here should be taken as written. This book follows Wang Bi: good and not good alike are treated well and no one is thrown away, and that is the goodness of virtue."
+   "disputed_note": "有兩個問題。一、「善之」是好好待他，還是使他變善？王弼說「各因其用則善不失也」，又說「無棄人也」：各人有各人的用處，沒有一個人要丟掉，重點在接納。河上公把兩種人分開講：對善的人，是「因而善之」，順著他、好好待他；對不善的人，是感化：「百姓雖有不善者，聖人化之使善也」。嚴遵也說「善者至於大善，日深以明」，惡人則本性改變。二、「德善」的「德」。乙本這裡有一塊殘片寫著「德」，下一句也清楚寫著「德信也」，王弼、河上公本也作「德」，河上公解作「百姓德化」，百姓受到德的感化；嚴遵、傅奕本作「得」，意思變成「這樣就得到了善」；1980年帛書的整理者也這樣讀。「德」和「得」音同義近，王弼在第三十八章就說「德者，得也」。但是乙本別處要寫「得到」時用「得」（如第三十九章「得一」），所以這裡的「德」應當照本字講。本書依王弼：善和不善的人都好好對待，不丟掉任何人，這是德的善。",
+   "disputed_note_en": "There are two questions. First, does 善之 mean \"treat them well\" or \"make them good\"? Wang Bi says \"if each is taken according to their use, goodness is not lost\", and again \"no one is cast away\": everyone is of some use and nobody is to be thrown out; the stress is on acceptance. Heshang Gong separates the two kinds of people: with the good, the sage \"goes along and treats them well\"; with the rest it is transformation: \"Even if there are some among the people who are not good, the sage transforms them and makes them good.\" Yan Zun too says that \"the good reach great goodness, which deepens daily and grows bright\", while the nature of the bad is changed. Second, the word 德. A loose fragment of copy B has 德 here, and the next sentence clearly has 德信也. The Wang Bi and Heshang Gong texts also have 德 \"virtue\", which Heshang Gong explains as \"the people are transformed by virtue\"; Yan Zun's and Fu Yi's texts have 得, \"and so goodness is obtained\", and the editors of the 1980 edition of the silk read it that way too. The two words sound the same and are close in meaning; Wang Bi himself says in chapter 38 that \"virtue is getting\". But when copy B means \"to get\" elsewhere it writes 得, as in \"got the One\" in chapter 39, so 德 here should be taken as written. This book follows Wang Bi: good and not good alike are treated well and no one is thrown away, and that is the goodness of virtue.",
+   "textual_note": "德。維基文庫和1980年整理本都當作缺字；2014年整理本據殘片讀出，是乙本自己的文字。今照印。1980年整理本據傅奕本等補作「得」。",
+   "textual_note_en": "Reading: 德. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from a loose fragment. We print it. The 1980 edition had supplied 得, after Fu Yi and others."
   },
   {
    "id": "laozi49-003",
@@ -568,7 +562,7 @@
   {
    "id": "laozi49-005",
    "paragraph": 3,
-   "text": "〔百〕生皆注亓〔耳目焉，聖人皆咳之〕。",
+   "text": "〔百〕生皆注亓〔耳目焉，聖〕人皆〔咳〕之。",
    "chars": [
     {
      "c": "〔",
@@ -638,16 +632,22 @@
      "fill": true
     },
     {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
      "c": "人",
      "zhuyin": "ㄖㄣˊ",
-     "pinyin": "rén",
-     "fill": true
+     "pinyin": "rén"
     },
     {
      "c": "皆",
      "zhuyin": "ㄐㄧㄝ",
-     "pinyin": "jiē",
-     "fill": true
+     "pinyin": "jiē"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
     },
     {
      "c": "咳",
@@ -656,14 +656,13 @@
      "fill": true
     },
     {
-     "c": "之",
-     "zhuyin": "ㄓ",
-     "pinyin": "zhī",
-     "fill": true
-    },
-    {
      "c": "〕",
      "zhuyin": ""
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
     },
     {
      "c": "。",
@@ -702,11 +701,11 @@
      "gloss_en": "Variant form: 亓 → 其. Their, the people's."
     },
     {
-     "term": "耳目焉，聖人皆咳之",
-     "zhuyin": "ㄦˇ ㄇㄨˋ ㄧㄢ ㄕㄥˋ ㄖㄣˊ ㄐㄧㄝ ㄏㄞˊ ㄓ",
-     "pinyin": "ěr mù yān shèng rén jiē hái zhī",
-     "gloss": "補字：據甲本。八個字，和乙本的空隙相合；甲本「聖人皆咳之」磨損得很厲害。",
-     "gloss_en": "Supplied from: silk copy A. \"… ears and eyes there, and the sage treats them all as children.\" Usage: eight characters fit the gap. In copy A 聖人皆咳之 is badly worn."
+     "term": "耳目焉，聖",
+     "zhuyin": "ㄦˇ ㄇㄨˋ ㄧㄢ ㄕㄥˋ",
+     "pinyin": "ěr mù yān shèng",
+     "gloss": "補字：據甲本。四個字，和乙本的空隙相合。",
+     "gloss_en": "Supplied from: silk copy A. \"… ears and eyes there; the sage\". Usage: four characters fit the gap."
     },
     {
      "term": "焉",
@@ -714,6 +713,13 @@
      "pinyin": "yān",
      "gloss": "於此，在他身上，指聖人。王弼、傅奕本沒有「焉」字。",
      "gloss_en": "\"On that\", here on the sage. Usage: 焉 stands for 於 plus a pronoun. The Wang Bi and Fu Yi texts lack it."
+    },
+    {
+     "term": "咳",
+     "zhuyin": "ㄏㄞˊ",
+     "pinyin": "hái",
+     "gloss": "補字：據甲本。乙本這個字的墨跡太模糊，看不出原來寫的是什麼；甲本作「咳」。意思見下一條。",
+     "gloss_en": "Supplied from: silk copy A. Usage: in copy B the ink of this character is too blurred to tell what it was; copy A has 咳. For the sense see the next note."
     },
     {
      "term": "咳",
@@ -727,7 +733,9 @@
    "disputed_note": "「咳」有兩種完全相反的講法。一、孩：聖人把百姓當小孩。河上公：「聖人愛念百姓如嬰孩赤子，長養之而不責望其報。」這是疼愛他們。王弼說「皆使和而無欲，如嬰兒也」，是讓百姓都平和、沒有欲望，像嬰兒一樣。兩家都讀「孩」，但一個說怎樣對待，一個說使他們變成怎樣。二、駭：嚴遵本作「聖人皆駭之」，驚動、震動，說解裡有「感動群生，振駭八極」，聖人使天下的人都受到震動。甲本、傅奕本作「咳」，也就是「孩」的另一種寫法，支持第一種。另外，百姓「注其耳目」，河上公說是「百姓皆用其耳目為聖人視聽也」，替聖人去看去聽；帛書甲本有「焉」（在他身上），是百姓都看著聖人、聽著聖人。本書依帛書的「焉」，「咳」依河上公。",
    "disputed_note_en": "咳 is read in two quite opposite ways. (1) 孩 \"child\": the sage sees the people as children. Heshang Gong: \"The sage loves and cares for the people like infants and newborn babes, rears them and does not look for repayment.\" That is tenderness. Wang Bi says \"they are all brought to harmony and freedom from desire, like infants\". Both read \"child\", but one speaks of how the people are treated, the other of what they become. (2) 駭 \"to startle\": Yan Zun's text has \"the sage startles them all\", and his explanation says \"moving all the living, shaking and startling the eight ends of the earth\"; the sage stirs everyone under heaven. Copy A and Fu Yi's text write 咳, another way of writing 孩, which supports the first. As for the people's ears and eyes, Heshang Gong says \"the people all use their ears and eyes to look and listen for the sage\"; copy A has 焉 \"on that one\", so that the people are all watching the sage and listening. This book follows the 焉 of the silk, and Heshang Gong for 咳.",
    "commentary": "王弼在這裡寫了一大段反對用聰明去監察百姓的話：「無所察焉，百姓何避，無所求焉，百姓何應，無避無應，則莫不用其情矣。」統治者不去查、不去要求，人民就不必躲、不必迎合，自然都拿出真心來。",
-   "commentary_en": "Wang Bi has a long passage here against using cleverness to keep watch on the people: \"If there is nothing the ruler pries into, what should the people avoid? If there is nothing the ruler demands, what should they respond to? With nothing to avoid and nothing to respond to, all will act from their true feelings.\" Do not spy and do not demand, and people need neither hide nor please."
+   "commentary_en": "Wang Bi has a long passage here against using cleverness to keep watch on the people: \"If there is nothing the ruler pries into, what should the people avoid? If there is nothing the ruler demands, what should they respond to? With nothing to avoid and nothing to respond to, all will act from their true feelings.\" Do not spy and do not demand, and people need neither hide nor please.",
+   "textual_note": "人皆、之。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。",
+   "textual_note_en": "Readings: 人皆, 之. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from ink offset on a lining sheet. We print them."
   }
  ],
  "paragraph_count": 3

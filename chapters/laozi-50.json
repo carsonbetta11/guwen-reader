@@ -6,7 +6,7 @@
  "title_full": "出生入死（今本第五十章）",
  "title_en": "Coming Out, Going In",
  "source": {
-  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（僮、辟、蚤、亓等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章「出」、「徒十有三，死」、「亓刃」和最後一句的「夫」據王弼本，其餘據甲本。帛上的重複號「﹦」，本書把字重寫出來。",
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（僮、辟、蚤、亓等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。前兩種釋文當作缺字，而2014年整理本據殘片、反印墨跡等讀出的字，照2014年整理本印，校字裡逐句說明。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章「兵无所容亓刃」的「亓」據王弼本，其餘據甲本。帛上的重複號「﹦」，本書把字重寫出來。",
   "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《韓非子．解老》，《淮南子》〈原道訓〉、〈精神訓〉：維基文庫。郭店竹簡沒有本章；北大漢簡的異文和陳劍《老子譯注》對「生生」的解釋，據金琪然〈《韓非子》的《解老》《喻老》引《老子》考〉（《文獻語言學》7，2019）所引。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-30"
@@ -16,21 +16,12 @@
   {
    "id": "laozi50-001",
    "paragraph": 1,
-   "text": "〔出〕生入死。",
+   "text": "出生入死。",
    "chars": [
-    {
-     "c": "〔",
-     "zhuyin": ""
-    },
     {
      "c": "出",
      "zhuyin": "ㄔㄨ",
-     "pinyin": "chū",
-     "fill": true
-    },
-    {
-     "c": "〕",
-     "zhuyin": ""
+     "pinyin": "chū"
     },
     {
      "c": "生",
@@ -59,8 +50,8 @@
      "term": "出",
      "zhuyin": "ㄔㄨ",
      "pinyin": "chū",
-     "gloss": "補字：據王弼本。出來、出現。這個字帛書兩本都殘缺；韓非子、河上公、嚴遵、傅奕本都作「出生入死」。",
-     "gloss_en": "Supplied from: the Wang Bi text. To come out, appear. Usage: the character is lost in both silk copies; Han Feizi and all the received texts have it."
+     "gloss": "出來、出現。韓非子、王弼、河上公、嚴遵、傅奕本也都作「出生入死」；甲本這個字殘缺。",
+     "gloss_en": "To come out, appear. Usage: Han Feizi and all the received texts have the same words; the character is lost in copy A."
     },
     {
      "term": "生入死",
@@ -72,12 +63,14 @@
    ],
    "disputed": true,
    "disputed_note": "四個字，早期就有不同講法。一、韓非子：「人始於生而卒於死。始之謂出，卒之謂入。」出是開始，入是結束，人從出生開始，到死亡結束。《淮南子．原道》也說「出生入死，自無蹠有，自有蹠無」（「蹠」是到），出是從沒有到有，入是從有回到沒有。二、王弼：「出生地，入死地。」這樣「出」就是離開：離開可以活的地方，走進會死的地方，說的是人自己找死，跟下文「死地」相連。三、河上公從養生講，說情欲離開五臟就活，情欲進入胸中就死：「出生，謂情欲出五內，魂靜魄定，故生。」本書依最早的韓非子。",
-   "disputed_note_en": "These four characters were already explained differently in early times. (1) Han Feizi: \"People begin in life and end in death. The beginning is called coming out, the end is called going in.\" A person's course starts with birth and closes with death. The Huainanzi, \"Tracing the Way to Its Source\", also says \"coming out into life and going into death: from nothing arriving at something, from something arriving at nothing\". (2) Wang Bi: \"They leave the ground of life and enter the ground of death.\" Here 出 is \"to leave\": people walk away from where they could live and into where they will die, and bring it on themselves. This ties in with \"the ground of death\" below. (3) Heshang Gong explains it by the care of one's life: when the desires leave the inner organs one lives, when they enter the breast one dies. \"Coming out, life: this means that the desires go out of the five organs, the cloud-soul is still and the bodily soul settled, and so one lives.\" This book follows Han Feizi, the earliest."
+   "disputed_note_en": "These four characters were already explained differently in early times. (1) Han Feizi: \"People begin in life and end in death. The beginning is called coming out, the end is called going in.\" A person's course starts with birth and closes with death. The Huainanzi, \"Tracing the Way to Its Source\", also says \"coming out into life and going into death: from nothing arriving at something, from something arriving at nothing\". (2) Wang Bi: \"They leave the ground of life and enter the ground of death.\" Here 出 is \"to leave\": people walk away from where they could live and into where they will die, and bring it on themselves. This ties in with \"the ground of death\" below. (3) Heshang Gong explains it by the care of one's life: when the desires leave the inner organs one lives, when they enter the breast one dies. \"Coming out, life: this means that the desires go out of the five organs, the cloud-soul is still and the bodily soul settled, and so one lives.\" This book follows Han Feizi, the earliest.",
+   "textual_note": "出。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。",
+   "textual_note_en": "Reading: 出. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. We print it."
   },
   {
    "id": "laozi50-002",
    "paragraph": 1,
-   "text": "生之〔徒十有三，死〕之徒十又三，而民生生，僮皆之死地之十有三。",
+   "text": "生之徒十又三，死之徒十又三，而民生生，僮皆之死地之十有三。",
    "chars": [
     {
      "c": "生",
@@ -90,32 +83,24 @@
      "pinyin": "zhī"
     },
     {
-     "c": "〔",
-     "zhuyin": ""
-    },
-    {
      "c": "徒",
      "zhuyin": "ㄊㄨˊ",
-     "pinyin": "tú",
-     "fill": true
+     "pinyin": "tú"
     },
     {
      "c": "十",
      "zhuyin": "ㄕˊ",
-     "pinyin": "shí",
-     "fill": true
+     "pinyin": "shí"
     },
     {
-     "c": "有",
+     "c": "又",
      "zhuyin": "ㄧㄡˋ",
-     "pinyin": "yòu",
-     "fill": true
+     "pinyin": "yòu"
     },
     {
      "c": "三",
      "zhuyin": "ㄙㄢ",
-     "pinyin": "sān",
-     "fill": true
+     "pinyin": "sān"
     },
     {
      "c": "，",
@@ -125,12 +110,7 @@
     {
      "c": "死",
      "zhuyin": "ㄙˇ",
-     "pinyin": "sǐ",
-     "fill": true
-    },
-    {
-     "c": "〕",
-     "zhuyin": ""
+     "pinyin": "sǐ"
     },
     {
      "c": "之",
@@ -241,13 +221,6 @@
    "english": "On the side of life there are thirteen; on the side of death there are thirteen; and when people set about living, every move they make goes toward the ground of death, the same thirteen.",
    "notes": [
     {
-     "term": "徒十有三，死",
-     "zhuyin": "ㄊㄨˊ ㄕˊ ㄧㄡˋ ㄙㄢ ㄙˇ",
-     "pinyin": "tú shí yòu sān sǐ",
-     "gloss": "補字：據王弼本。甲本這裡只剩一個「有」字；五個字和乙本的空隙相合。韓非子、河上公、傅奕本也都是這幾個字。前面的「之」只剩殘筆，據維基文庫釋文。",
-     "gloss_en": "Supplied from: the Wang Bi text. \"(Life's) followers are thirteen; death's (followers …)\". Usage: copy A keeps only 有 here. Five characters fit the gap. Only traces are left of the 之 before it."
-    },
-    {
      "term": "徒",
      "zhuyin": "ㄊㄨˊ",
      "pinyin": "tú",
@@ -258,8 +231,8 @@
      "term": "十有三",
      "zhuyin": "ㄕˊ ㄧㄡˋ ㄙㄢ",
      "pinyin": "shí yòu sān",
-     "gloss": "通假：有 → 又。十三，十又三。「有」讀ㄧㄡˋ，用在整數和零數之間；兩個「十有三」都是。乙本第二處寫的正是「十又三」；教育部說「有」讀ㄧㄡˋ時「用於整數與餘數之間，表示數目的附加」。王弼卻解作「十分有三分」，那樣「有」就照本字讀ㄧㄡˇ，見爭議說明。",
-     "gloss_en": "Loan character: 有 → 又. Thirteen, \"ten and three\"; read ㄧㄡˋ. Usage: this goes for both 十有三. In the second place copy B itself writes 十又三. Wang Bi reads \"three in ten\", with 有 as the ordinary verb; see the dispute note."
+     "gloss": "通假：有 → 又。十三，十又三。「有」讀ㄧㄡˋ，用在整數和零數之間。乙本前兩處寫的正是「十又三」，第三處才寫「十有三」；教育部說「有」讀ㄧㄡˋ時「用於整數與餘數之間，表示數目的附加」。王弼卻解作「十分有三分」，那樣「有」就照本字讀ㄧㄡˇ，見爭議說明。",
+     "gloss_en": "Loan character: 有 → 又. Thirteen, \"ten and three\"; read ㄧㄡˋ. Usage: in the first two places copy B itself writes 十又三. Wang Bi reads \"three in ten\", with 有 as the ordinary verb; see the dispute note."
     },
     {
      "term": "民",
@@ -291,29 +264,22 @@
     }
    ],
    "disputed": true,
-   "disputed_note": "「十有三」有兩大派。一、十三：韓非子說人身的大件是「四肢與九竅」，四加九是十三，活著時都屬於生，死了都屬於死。河上公說「言生死之類各有十三，謂九竅四關也」，也是十三。嚴遵則列出十三種做法：虛、無、清、靜……是生的一邊，實、有、濁、擾……是死的一邊；他又說四支九竅也是十三。二、十分之三：王弼說「十有三，猶云十分有三分」，十個人裡，三個走活路，三個走死路，三個本來想活卻走進死地。照韓非子，第三個「十三」還是同樣的四肢九竅，動個不停，就損耗到死。乙本中間寫「十又三」，字面就是十加三，對第一派有利；不過帛書「有」、「又」常互相代替，不能單靠這一點。斷句也有不同：乙本、甲本「民生生」後面接「僮（動）皆之死地」，韓非子引作「民之生，生而動，動皆之死地，之十有三」，傅奕本也是「生而動，動皆之死地」，成了活著就要動，一動就走向死地。本書依帛書斷句，數目依韓非子。",
-   "disputed_note_en": "There are two main camps on 十有三. (1) Thirteen. Han Feizi says that the main parts of the body are \"the four limbs and the nine openings\", four and nine making thirteen; in life they all belong to life, at death they all belong to death. Heshang Gong too: \"It means that the kinds of life and of death are thirteen each, namely the nine openings and the four gates.\" Yan Zun lists thirteen ways of acting: empty, without, clear, still and so on are on life's side; full, having, turbid, disturbed and so on are on death's; he adds that the limbs and openings are also thirteen. (2) Three in ten. Wang Bi says \"十有三 is like saying three parts out of ten\": of ten people three take the way of life, three take the way of death, and three want to live and yet walk onto the ground of death. In Han Feizi's reading the third thirteen are the same limbs and openings, which move without rest and are worn down until they die. In the middle copy B writes 十又三, literally \"ten and three\", which favors the first camp; but the silk often exchanges 有 and 又, so this alone does not decide it. The division also differs. In both silk copies 民生生 is followed by \"moving, all go to the ground of death\". Han Feizi quotes \"the people's life: living, they move, and moving, all go to the ground of death, the thirteen of it\", and Fu Yi's text is similar: to be alive is to move, and every move is toward death. This book divides as the silk does and follows Han Feizi for the number.",
+   "disputed_note": "「十有三」有兩大派。一、十三：韓非子說人身的大件是「四肢與九竅」，四加九是十三，活著時都屬於生，死了都屬於死。河上公說「言生死之類各有十三，謂九竅四關也」，也是十三。嚴遵則列出十三種做法：虛、無、清、靜……是生的一邊，實、有、濁、擾……是死的一邊；他又說四支九竅也是十三。二、十分之三：王弼說「十有三，猶云十分有三分」，十個人裡，三個走活路，三個走死路，三個本來想活卻走進死地。照韓非子，第三個「十三」還是同樣的四肢九竅，動個不停，就損耗到死。乙本前兩處寫「十又三」，字面就是十加三，對第一派有利；不過帛書「有」、「又」常互相代替，不能單靠這一點。斷句也有不同：乙本、甲本「民生生」後面接「僮（動）皆之死地」，韓非子引作「民之生，生而動，動皆之死地，之十有三」，傅奕本也是「生而動，動皆之死地」，成了活著就要動，一動就走向死地。本書依帛書斷句，數目依韓非子。",
+   "disputed_note_en": "There are two main camps on 十有三. (1) Thirteen. Han Feizi says that the main parts of the body are \"the four limbs and the nine openings\", four and nine making thirteen; in life they all belong to life, at death they all belong to death. Heshang Gong too: \"It means that the kinds of life and of death are thirteen each, namely the nine openings and the four gates.\" Yan Zun lists thirteen ways of acting: empty, without, clear, still and so on are on life's side; full, having, turbid, disturbed and so on are on death's; he adds that the limbs and openings are also thirteen. (2) Three in ten. Wang Bi says \"十有三 is like saying three parts out of ten\": of ten people three take the way of life, three take the way of death, and three want to live and yet walk onto the ground of death. In Han Feizi's reading the third thirteen are the same limbs and openings, which move without rest and are worn down until they die. In the first two places copy B writes 十又三, literally \"ten and three\", which favors the first camp; but the silk often exchanges 有 and 又, so this alone does not decide it. The division also differs. In both silk copies 民生生 is followed by \"moving, all go to the ground of death\". Han Feizi quotes \"the people's life: living, they move, and moving, all go to the ground of death, the thirteen of it\", and Fu Yi's text is similar: to be alive is to move, and every move is toward death. This book divides as the silk does and follows Han Feizi for the number.",
    "commentary": "嚴遵列的十三樣很值得看：生的一邊是「虛、無、清、靜、微、寡、柔、弱、卑、損、時、和、嗇」，死的一邊是「實、有、濁、擾、顯、眾、剛、強、高、滿、過、泰、費」，正好一一相反。",
-   "commentary_en": "Yan Zun's thirteen are worth a look. On life's side: \"empty, without, clear, still, faint, few, soft, weak, low, lessening, timely, harmonious, sparing\". On death's side: \"full, having, turbid, disturbed, showy, many, hard, strong, high, brimming, excessive, extravagant, wasteful\". They are opposites, one by one."
+   "commentary_en": "Yan Zun's thirteen are worth a look. On life's side: \"empty, without, clear, still, faint, few, soft, weak, low, lessening, timely, harmonious, sparing\". On death's side: \"full, having, turbid, disturbed, showy, many, hard, strong, high, brimming, excessive, extravagant, wasteful\". They are opposites, one by one.",
+   "textual_note": "徒十又三，死。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡和殘筆讀出，是乙本自己的文字。今照印。1980年整理本前一處補作「十有三」。",
+   "textual_note_en": "Reading: 徒十又三，死. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet and traces of ink. We print it. The 1980 edition had supplied 十有三 in the first place."
   },
   {
    "id": "laozi50-003",
    "paragraph": 1,
-   "text": "〔夫〕何故也？以亓生生。",
+   "text": "夫何故也？以亓生生。",
    "chars": [
-    {
-     "c": "〔",
-     "zhuyin": ""
-    },
     {
      "c": "夫",
      "zhuyin": "ㄈㄨˊ",
-     "pinyin": "fú",
-     "fill": true
-    },
-    {
-     "c": "〕",
-     "zhuyin": ""
+     "pinyin": "fú"
     },
     {
      "c": "何",
@@ -367,8 +333,8 @@
      "term": "夫",
      "zhuyin": "ㄈㄨˊ",
      "pinyin": "fú",
-     "gloss": "補字：據甲本。放在句首，引起下文，沒有實在的意思，讀ㄈㄨˊ。",
-     "gloss_en": "Supplied from: silk copy A. Opening particle, \"now then\". Usage: read ㄈㄨˊ."
+     "gloss": "放在句首，引起下文，沒有實在的意思，讀ㄈㄨˊ。",
+     "gloss_en": "Opening particle, \"now then\". Usage: read ㄈㄨˊ."
     },
     {
      "term": "何故",
@@ -403,7 +369,9 @@
    "disputed_note": "帛書和傳世本差「之厚」兩個字，毛病出在哪裡就不一樣。一、王弼、河上公、嚴遵、傅奕本作「以其生生之厚」：求活沒有錯，錯在太過度。河上公說「以其求生活之事太厚」，《淮南子．精神訓》也用「以其生生之厚」來解釋人為什麼活不到應有的壽命。二、帛書甲本作「以亓生生也」，乙本作「以亓生生」，都沒有「之厚」，也看不出殘缺：一心求活這件事本身，就把人帶向死地。王弼注下文時說「無以生為生，故無死地也」，不把活著當成目標，跟帛書這個說法很合。本書照帛書。",
    "disputed_note_en": "The silk and the received texts differ by two characters, 之厚 \"the lavishness of\", and this changes where the fault lies. (1) The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have 以其生生之厚, \"because of the lavishness with which they set about living\": seeking to live is not wrong, overdoing it is. Heshang Gong says \"because in seeking to live they go about it too lavishly\", and the Huainanzi, \"The Vital Spirit\", also uses 以其生生之厚 to explain why people do not live out their years. (2) Silk copy A has 以亓生生也 and copy B 以亓生生; neither has 之厚, and nothing is torn there: being set on living is itself what leads people to the ground of death. Wang Bi, in his note on the lines below, says that \"they do not take living as their aim in life, and so there is no ground of death\", which suits the silk well. This book follows the silk.",
    "commentary": "河上公照「之厚」解釋：「以其求生活之事太厚，違道忤天，妄行失紀。」《淮南子．精神訓》也用了「以其生生之厚」，接著說：「夫惟能無以生為者，則所以修得生也。」只有不拿活著當一回事的人，才能活得長。",
-   "commentary_en": "Heshang Gong explains the text with 之厚: \"Because in seeking to live they go about it too lavishly, they depart from the Way and go against heaven, act wildly and lose all rule.\" The Huainanzi, \"The Vital Spirit\", also uses the phrase and goes on: \"Only those who can do without making life their business get to live long.\""
+   "commentary_en": "Heshang Gong explains the text with 之厚: \"Because in seeking to live they go about it too lavishly, they depart from the Way and go against heaven, act wildly and lose all rule.\" The Huainanzi, \"The Vital Spirit\", also uses the phrase and goes on: \"Only those who can do without making life their business get to live long.\"",
+   "textual_note": "夫。維基文庫和1980年整理本都當作缺字；2014年整理本據殘片讀出，是乙本自己的文字。今照印。",
+   "textual_note_en": "Reading: 夫. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from a loose fragment. We print it."
   },
   {
    "id": "laozi50-004",
@@ -575,7 +543,7 @@
   {
    "id": "laozi50-005",
    "paragraph": 2,
-   "text": "兕无〔所椯亓角，虎无所昔〕亓蚤，兵〔无所容亓刃〕。",
+   "text": "兕无〔所椯亓角，虎无所昔〕亓蚤，兵〔无所容亓〕刃。",
    "chars": [
     {
      "c": "兕",
@@ -697,14 +665,13 @@
      "fill": true
     },
     {
-     "c": "刃",
-     "zhuyin": "ㄖㄣˋ",
-     "pinyin": "rèn",
-     "fill": true
-    },
-    {
      "c": "〕",
      "zhuyin": ""
+    },
+    {
+     "c": "刃",
+     "zhuyin": "ㄖㄣˋ",
+     "pinyin": "rèn"
     },
     {
      "c": "。",
@@ -764,50 +731,39 @@
      "gloss_en": "Loan character: 蚤 → 爪. Claw; read ㄓㄠˇ, not ㄗㄠˇ. Usage: 蚤 \"flea\" is borrowed for its sound. Copy A also writes 蚤; Han Feizi and the received texts have 爪."
     },
     {
-     "term": "无所容亓刃",
-     "zhuyin": "ㄨˊ ㄙㄨㄛˇ ㄖㄨㄥˊ ㄑㄧˊ ㄖㄣˋ",
-     "pinyin": "wú suǒ róng qí rèn",
-     "gloss": "補字：據甲本。沒有地方容得下它的刀刃。甲本只剩「无所容」，「亓刃」據王弼本補，依乙本習慣寫「亓」；和空隙相合。",
-     "gloss_en": "Supplied from: silk copy A. Has no spot that would take its blade. Usage: copy A keeps only 无所容; the last two characters come from the Wang Bi text, with 亓 as copy B writes it."
+     "term": "无所容亓",
+     "zhuyin": "ㄨˊ ㄙㄨㄛˇ ㄖㄨㄥˊ ㄑㄧˊ",
+     "pinyin": "wú suǒ róng qí",
+     "gloss": "補字：據甲本。沒有地方容得下它的（刀刃）。甲本只剩「无所容」，「亓」據王弼本補，依乙本習慣寫「亓」。",
+     "gloss_en": "Supplied from: silk copy A. Has no spot that would take its (blade). Usage: copy A keeps only 无所容; 其 comes from the Wang Bi text, written 亓 as in copy B."
     }
    ],
    "disputed": false,
    "disputed_note": "",
    "commentary": "韓非子說，爪和角不只野獸才有：「民獨知兕虎之有爪角也，而莫知萬物之盡有爪角也，不免於萬物之害。」風露、刑法、爭鬥、貪吃好色引起的病，都有它們的「爪角」。所以真正的保護不是鎧甲，而是不去招惹這些傷害。",
    "commentary_en": "Han Feizi says that beasts are not the only things with claws and horns: \"People know only that rhinoceros and tiger have claws and horns. None of them knows that all the ten thousand things have claws and horns, and so they do not escape the harm of the ten thousand things.\" Wind and dew, the penal law, quarrels, the illnesses that come of indulgence all have their claws and horns. The real protection is not armor but giving such harm no occasion.",
-   "textual_note": "椯（補字）。維基文庫作「投」；1980年和2014年兩種整理本都作「椯」，1980年整理本讀作「揣」。甲本照片也支持「椯」。",
-   "textual_note_en": "Reading: 椯 (supplied from copy A). Wikisource has 投; the 1980 and 2014 editions both have 椯, which the 1980 edition reads as 揣. The photograph of copy A supports 椯."
+   "textual_note": "刃。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。又，椯（補字）。維基文庫作「投」；1980年和2014年兩種整理本都作「椯」，1980年整理本讀作「揣」。甲本照片也支持「椯」。",
+   "textual_note_en": "Readings: 刃. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. We print it. Also: 椯 (supplied from copy A). Wikisource has 投; the 1980 and 2014 editions both have 椯, which the 1980 edition reads as 揣. The photograph of copy A supports 椯."
   },
   {
    "id": "laozi50-006",
    "paragraph": 2,
-   "text": "〔夫何故〕也？以亓无〔死地焉〕。",
+   "text": "夫何故也？以亓无死地焉也。",
    "chars": [
-    {
-     "c": "〔",
-     "zhuyin": ""
-    },
     {
      "c": "夫",
      "zhuyin": "ㄈㄨˊ",
-     "pinyin": "fú",
-     "fill": true
+     "pinyin": "fú"
     },
     {
      "c": "何",
      "zhuyin": "ㄏㄜˊ",
-     "pinyin": "hé",
-     "fill": true
+     "pinyin": "hé"
     },
     {
      "c": "故",
      "zhuyin": "ㄍㄨˋ",
-     "pinyin": "gù",
-     "fill": true
-    },
-    {
-     "c": "〕",
-     "zhuyin": ""
+     "pinyin": "gù"
     },
     {
      "c": "也",
@@ -835,30 +791,24 @@
      "pinyin": "wú"
     },
     {
-     "c": "〔",
-     "zhuyin": ""
-    },
-    {
      "c": "死",
      "zhuyin": "ㄙˇ",
-     "pinyin": "sǐ",
-     "fill": true
+     "pinyin": "sǐ"
     },
     {
      "c": "地",
      "zhuyin": "ㄉㄧˋ",
-     "pinyin": "dì",
-     "fill": true
+     "pinyin": "dì"
     },
     {
      "c": "焉",
      "zhuyin": "ㄧㄢ",
-     "pinyin": "yān",
-     "fill": true
+     "pinyin": "yān"
     },
     {
-     "c": "〕",
-     "zhuyin": ""
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
     },
     {
      "c": "。",
@@ -872,8 +822,8 @@
      "term": "夫何故",
      "zhuyin": "ㄈㄨˊ ㄏㄜˊ ㄍㄨˋ",
      "pinyin": "fú hé gù",
-     "gloss": "補字：據甲本。這是什麼緣故。甲本「何故也」前面殘缺，「夫」據王弼本補；傅奕本作「夫何故也」，和帛書一樣有「也」。問法和前面「夫何故也」相同，一個問人為什麼走向死地，一個問為什麼有人沒有死地。",
-     "gloss_en": "Supplied from: silk copy A. Why is that. Usage: copy A is torn before 何故也; 夫 comes from the Wang Bi text. The question echoes the earlier one: first why people go to the ground of death, now why some have none."
+     "gloss": "這是什麼緣故。問法和前面「夫何故也」相同，一個問人為什麼走向死地，一個問為什麼有人沒有死地。傅奕本也作「夫何故也」。",
+     "gloss_en": "Why is that. Usage: the question echoes the earlier one: first why people go to the ground of death, now why some have none. Fu Yi's text has the same words."
     },
     {
      "term": "以亓",
@@ -893,14 +843,23 @@
      "term": "死地焉",
      "zhuyin": "ㄙˇ ㄉㄧˋ ㄧㄢ",
      "pinyin": "sǐ dì yān",
-     "gloss": "補字：據甲本。會死的地方。「焉」是「在這裡、在他身上」；傅奕本和韓非子也有「焉」，王弼、河上公本沒有。",
-     "gloss_en": "Supplied from: silk copy A. The ground of death, with 焉 \"there, in them\". Usage: Fu Yi's text and Han Feizi also have 焉; the Wang Bi and Heshang Gong texts do not."
+     "gloss": "會死的地方。「焉」是「在這裡、在他身上」；甲本、傅奕本和韓非子也有「焉」，王弼、河上公本沒有。",
+     "gloss_en": "The ground of death, with 焉 \"there, in them\". Usage: copy A, Fu Yi's text and Han Feizi also have 焉; the Wang Bi and Heshang Gong texts do not."
+    },
+    {
+     "term": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě",
+     "gloss": "兩個「也」不同：前一個在問句末尾，相當於「呢」；後一個結束回答，表示說明原因。只有乙本有後一個「也」。",
+     "gloss_en": "Usage: the first 也 closes the question, the second closes the answer that gives the reason. Only copy B has the second one."
     }
    ],
    "disputed": false,
    "disputed_note": "",
    "commentary": "王弼：「善攝生者無以生為生，故無死地也。」不把活著當成目標去追，死就沒有地方下手。前面那些人「生生」，一心求活，反而都走向死地；這裡的人不求，反而沒有死地。韓非子則說：「不設備而必無害，天地之道理也。」不去防備也一定沒有害處，這是天地的道理。",
-   "commentary_en": "Wang Bi: \"Those good at nourishing life do not take living as their aim in life, and so there is no ground of death.\" When one does not chase after living, death has nowhere to take hold. The people described above, set on living, all go toward the ground of death; those here do not strive for it, and have no such ground. Han Feizi says: \"To make no defenses and yet surely come to no harm: this is the way and pattern of heaven and earth.\""
+   "commentary_en": "Wang Bi: \"Those good at nourishing life do not take living as their aim in life, and so there is no ground of death.\" When one does not chase after living, death has nowhere to take hold. The people described above, set on living, all go toward the ground of death; those here do not strive for it, and have no such ground. Han Feizi says: \"To make no defenses and yet surely come to no harm: this is the way and pattern of heaven and earth.\"",
+   "textual_note": "夫何故、死地焉也。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。",
+   "textual_note_en": "Readings: 夫何故, 死地焉也. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from ink offset on a lining sheet. We print them."
   }
  ],
  "paragraph_count": 2

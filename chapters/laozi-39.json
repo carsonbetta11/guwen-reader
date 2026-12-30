@@ -6,7 +6,7 @@
  "title_full": "昔得一者（今本第三十九章）",
  "title_en": "These Came by the One",
  "source": {
-  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法，不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本沒有、由本書補上的字：先據甲本，甲本也殘缺時才據王弼本或傅奕本；本章兩處都據甲本。帛書兩本都沒有「萬物得一以生」和「萬物無以生將恐滅」兩句，不補。",
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法，不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。前兩種釋文當作缺字，而2014年整理本據殘片、反印墨跡等讀出的字，照2014年整理本印，校字裡逐句說明。〔〕內是乙本沒有、由本書補上的字：先據甲本，甲本也殘缺時才據王弼本或傅奕本；本章兩處都據甲本。帛書兩本都沒有「萬物得一以生」和「萬物無以生將恐滅」兩句，不補。",
   "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《莊子．至樂》據王先謙《莊子集解》。現代學者的說法據劉天華、劉梓寧討論本章「玉」「石」的論文（《中國道教》2023年第6期）查證，高亨、張松如的意見由該文轉引；劉師培、高延第的意見由朱謙之《老子校釋》轉引；王念孫的意見見《讀書雜志餘編》（維基文庫）。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-30"
@@ -439,7 +439,7 @@
   {
    "id": "laozi39-003",
    "paragraph": 2,
-   "text": "神毋〔已霝將〕恐歇，谷毋已〔盈〕將渴，侯王毋已貴以高將恐欮。",
+   "text": "神毋已靈〔將〕恐歇，谷毋已〔盈〕將渴，侯王毋已貴以高將恐欮。",
    "chars": [
     {
      "c": "神",
@@ -453,20 +453,18 @@
      "pinyin": "wú"
     },
     {
-     "c": "〔",
-     "zhuyin": ""
-    },
-    {
      "c": "已",
      "zhuyin": "ㄧˇ",
-     "pinyin": "yǐ",
-     "fill": true
+     "pinyin": "yǐ"
     },
     {
-     "c": "霝",
+     "c": "靈",
      "zhuyin": "ㄌㄧㄥˊ",
-     "pinyin": "líng",
-     "fill": true
+     "pinyin": "líng"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
     },
     {
      "c": "將",
@@ -605,25 +603,25 @@
      "gloss_en": "The spirits, the valley, lords and kings. Usage: these three lines still depend on 胃 (謂 \"this means that\") in the sentence above; they are items three, four and five of the list that began with heaven and earth. Copy B does not write 胃 again, and nothing is missing; copy A repeats it before each line."
     },
     {
-     "term": "已霝將",
-     "zhuyin": "ㄧˇ ㄌㄧㄥˊ ㄐㄧㄤ",
-     "pinyin": "yǐ líng jiāng",
-     "gloss": "補字：據甲本。乙本「神毋」和「恐歇」之間殘缺三個字，甲本作「胃神毋已霝將恐歇」，字數正合。「已」是停止，「將」是就要。",
-     "gloss_en": "Supplied from: silk copy A. \"…stop being potent, would…\". Usage: three characters are lost here in copy B, and the three from copy A fit the gap."
+     "term": "將",
+     "zhuyin": "ㄐㄧㄤ",
+     "pinyin": "jiāng",
+     "gloss": "補字：據甲本。就要、快要。甲本整句作「胃神毋已霝將恐歇」。",
+     "gloss_en": "Supplied from: silk copy A. About to, would."
     },
     {
-     "term": "霝",
+     "term": "靈",
      "zhuyin": "ㄌㄧㄥˊ",
      "pinyin": "líng",
-     "gloss": "通假：霝 → 靈。靈妙，同上一句的「神得一以霝」。",
-     "gloss_en": "Loan character: 霝 → 靈. Potent, as in the line above."
+     "gloss": "靈妙。上一句「神得一以霝」用借字「霝」，這裡寫的卻是「靈」本字：2014年的整理者特別指出，這個字的墨跡不像上文的「霝」。甲本兩處都寫「霝」。",
+     "gloss_en": "Potent. Usage: the line above has the loan 霝, but here copy B writes 靈 itself; the editors of 2014 point out that the ink does not look like the 霝 above. Copy A writes 霝 in both places."
     },
     {
      "term": "盈",
      "zhuyin": "ㄧㄥˊ",
      "pinyin": "yíng",
-     "gloss": "補字：據甲本。甲本整句是「浴毋已盈將恐渴」。從照片上的間距看，乙本在「已」和「渴」之間只容得下「盈將」兩個字，所以抄手寫的是「將渴」，沒有「恐」，跟前後平行的四句不同。本書不補「恐」。",
-     "gloss_en": "Supplied from: silk copy A. Full. Usage: copy A has 將恐渴 here. By the spacing on the photograph copy B has room only for 盈將, so its scribe wrote 將渴 without 恐, unlike the four parallel lines. We do not add 恐."
+     "gloss": "補字：據甲本。充滿。甲本整句是「浴毋已盈將恐渴」，乙本在「已」和「渴」之間卻只有兩個字的位置，所以跟前後平行的四句不同，少了一個字。維基文庫和1980年釋文讀出「將」，那麼少的是「恐」；2014年的整理者認為殘筆太少，不能斷定少的是「盈」、「將」、「恐」哪一個。本書照前兩家，不補「恐」。",
+     "gloss_en": "Supplied from: silk copy A. Full. Usage: copy A has 盈將恐 here, but copy B has room for only two characters between 已 and 渴, so this line is one short of its four parallels. Wikisource and the 1980 edition read 將, which leaves 恐 as the missing word; the editors of 2014 find the traces too slight to tell which of the three is missing. We follow the first two and do not add 恐."
     },
     {
      "term": "毋已",
@@ -665,8 +663,8 @@
    "disputed_note": "",
    "commentary": "河上公：「言侯王當屈己以下人，汲汲求賢，不可但欲貴高於人無已時」。前面四句都是比喻，要說的是最後這一句：地位高的人一味求高，就會摔下來。",
    "commentary_en": "Heshang Gong: \"It means that lords and kings should humble themselves below others and be eager in seeking the worthy; they must not simply wish to be nobler and higher than others without any time of stopping.\" The four earlier lines lead up to this last one: those in high position who want nothing but height will fall.",
-   "textual_note": "欮。維基文庫作「蹶」；1980年和2014年兩種整理本都印作「欮」，讀作「蹶」。帛書照片上也看不到「足」旁。今作「欮」。",
-   "textual_note_en": "Reading: 欮. Wikisource has 蹶; the 1980 and 2014 editions both print 欮 and read it as 蹶. The silk photograph shows no 足 part either. We print 欮."
+   "textual_note": "已靈。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。「谷毋已」下面的「將」，維基文庫和1980年整理本都讀作「將」，2014年整理本認不出來；今存疑。又，欮。維基文庫作「蹶」；1980年和2014年兩種整理本都印作「欮」，讀作「蹶」。帛書照片上也看不到「足」旁。今作「欮」。",
+   "textual_note_en": "Readings: 已靈. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. We print it. After 谷毋已, Wikisource and the 1980 edition read 將, which the 2014 edition cannot make out; we keep it as uncertain. Also: 欮. Wikisource has 蹶; the 1980 and 2014 editions both print 欮 and read it as 蹶. The silk photograph shows no 足 part either. We print 欮."
   },
   {
    "id": "laozi39-004",

@@ -31,30 +31,36 @@ C: 河上公說，到了无為，就「當恬淡如嬰兒，無所造為也」�
 CE: Heshang Gong says that at the point of doing nothing one "should be calm and plain like an infant, with nothing one sets out to make or do". The lessening is not finished at one stroke: he explains "lessening again" as "the way to remove it gradually".
 
 ---
-T: 〔无為而无不為〕。
-Z: ㄨˊ ㄨㄟˊ ㄦˊ ㄨˊ ㄅㄨˋ ㄨㄟˊ
+T: 〔无為而无不〕為也。
+Z: ㄨˊ ㄨㄟˊ ㄦˊ ㄨˊ ㄅㄨˋ ㄨㄟˊ ㄧㄝˇ
 B: 不刻意去做，卻沒有一件事不做成。
 E: Nothing is done on purpose, and there is nothing that does not get done.
-N: 无為而无不為|ㄨˊ ㄨㄟˊ ㄦˊ ㄨˊ ㄅㄨˋ ㄨㄟˊ|補字：據王弼本。不刻意作為，卻沒有什麼做不成。帛書兩本這一句都殘缺，看不出原來寫的是什麼；「無」依乙本的習慣寫作「无」。見爭議說明。|Supplied from: the Wang Bi text. To do nothing on purpose, and yet leave nothing undone. Usage: both silk copies are lost here, so we cannot see what they had. We write 无 for 無, as copy B does. See the dispute note.
+N: 无為而无不|ㄨˊ ㄨㄟˊ ㄦˊ ㄨˊ ㄅㄨˋ|補字：據王弼本。「无為」是不刻意作為；「无不為」是沒有什麼做不成。乙本這一句只剩句末「為也」兩個字，甲本全部殘缺；「無」依乙本的習慣寫作「无」。見爭議說明。|Supplied from: the Wang Bi text. To do nothing on purpose, and yet leave nothing (undone). Usage: of this sentence copy B keeps only the last two characters, 為也, and copy A nothing. We write 无 for 無, as copy B does. See the dispute note.
+N: 也|ㄧㄝˇ|句末語氣詞，表示判斷、說明。王弼、河上公、嚴遵、傅奕本都沒有；《莊子．知北遊》引這一句，句末也有「也」。|A final particle, closing an explanation. Usage: the received texts lack it, but the Zhuangzi's quotation of the line also ends in 也.
 N: 无|ㄨˊ|異體字：无 → 無。沒有；這句兩個「无」都是。|Variant form: 无 → 無. Not, there is not; both in this sentence.
 N: 而|ㄦˊ|卻、然而，表示轉折：前半句說不做，後半句說都做成了。|And yet. Usage: marks the turn from "nothing done" to "nothing left undone".
 N: 无不|ㄨˊ ㄅㄨˋ|沒有不……的，兩個否定合起來就是「全部都」。|There is none that is not. Usage: two negatives make "every".
-D: 這是全書最有名的句子之一，可是帛書兩本正好都在這裡殘缺，原來的文字無法從帛書知道。一、「無不為」：沒有什麼做不成，講的是效果。王弼、河上公本作「無為而無不為」，傅奕本作「無為則無不為」；王弼說：「有為則有所失，故無為乃無所不為也。」《莊子．知北遊》已經引作「无爲而无不爲也」。據蕭振聲的論文，郭店竹簡（約公元前三百年）作「亡為而亡不為」，可見這種文字很早就有。二、「無以為」：沒有什麼目的，不為了什麼而做，講的是動機。嚴遵本作「至於無為而無以為」。帛書第三十八章「上德无為，而无以為也」也是這樣說，所以帛書在這裡也可能是「无以為」。兩種文字的字數一樣，看空隙的大小也分不出來。另外，據日本學者池田知久的論文，北大漢簡這一句也殘缺，他是據郭店本、王弼本等補的。本書依王弼本，也就是較早、較多的證據，補作「无不為」；但這不表示帛書原來一定如此。
-DE: This is one of the best-known lines in the book, and both silk copies happen to be lost just here, so the silk cannot tell us what it read. (1) 無不為, "there is nothing that does not get done", is about results. The Wang Bi and Heshang Gong texts have it, and Fu Yi's text too, with 則 "then" in place of 而; Wang Bi says: "Where there is doing, something is lost; so it is doing nothing that leaves nothing undone." The "Knowledge Wandered North" chapter of the Zhuangzi already quotes the line in this form. According to Xiao Zhensheng's paper, the Guodian bamboo text (about 300 BC) has 亡為而亡不為, the same words, so this reading is very old. (2) 無以為, "it has nothing for the sake of which it acts", is about motive. Yan Zun's text reads "until one comes to doing nothing, with nothing for the sake of which one acts". Chapter 38 on the silk says the same of highest virtue, 无為，而无以為也, so the silk may have had 无以為 here as well. The two readings have the same number of characters, and the size of the gap cannot decide between them. According to a paper by the Japanese scholar Ikeda Tomohisa, the Peking University bamboo text is damaged in this line too, and he fills it in from the Guodian, Wang Bi and other texts. This book follows the Wang Bi text, which has the earlier and the greater evidence behind it, and supplies 无不為; that does not prove that the silk read so.
+D: 這是全書最有名的句子之一，可是甲本這裡全部殘缺，乙本也只剩句末的「為也」，最要緊的那個字正好不見了。一、「無不為」：沒有什麼做不成，講的是效果。王弼、河上公本作「無為而無不為」，傅奕本作「無為則無不為」；王弼說：「有為則有所失，故無為乃無所不為也。」《莊子．知北遊》已經引作「无爲而无不爲也」。據蕭振聲的論文，郭店竹簡（約公元前三百年）作「亡為而亡不為」，可見這種文字很早就有。二、「無以為」：沒有什麼目的，不為了什麼而做，講的是動機。嚴遵本作「至於無為而無以為」。帛書第三十八章「上德无為，而无以為也」也是這樣說，所以帛書在這裡也可能是「无以為」。兩種文字的字數一樣，句末的「為也」又兩種都接得上，所以分不出來。另外，據日本學者池田知久的論文，北大漢簡這一句也殘缺，他是據郭店本、王弼本等補的。本書依王弼本，也就是較早、較多的證據，補作「无不為」；但這不表示帛書原來一定如此。
+DE: This is one of the best-known lines in the book, but copy A is lost here and copy B keeps only 為也 at the end; the character that matters most is just the one missing. (1) 無不為, "there is nothing that does not get done", is about results. The Wang Bi and Heshang Gong texts have it, and Fu Yi's text too, with 則 "then" in place of 而; Wang Bi says: "Where there is doing, something is lost; so it is doing nothing that leaves nothing undone." The "Knowledge Wandered North" chapter of the Zhuangzi already quotes the line in this form. According to Xiao Zhensheng's paper, the Guodian bamboo text (about 300 BC) has 亡為而亡不為, the same words, so this reading is very old. (2) 無以為, "it has nothing for the sake of which it acts", is about motive. Yan Zun's text reads "until one comes to doing nothing, with nothing for the sake of which one acts". Chapter 38 on the silk says the same of highest virtue, 无為，而无以為也, so the silk may have had 无以為 here as well. The two readings have the same number of characters, and the 為也 at the end fits both, so the silk cannot decide between them. According to a paper by the Japanese scholar Ikeda Tomohisa, the Peking University bamboo text is damaged in this line too, and he fills it in from the Guodian, Wang Bi and other texts. This book follows the Wang Bi text, which has the earlier and the greater evidence behind it, and supplies 无不為; that does not prove that the silk read so.
+K: 為也。維基文庫和1980年整理本都當作缺字；2014年整理本據殘片和襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。1980年整理本補作「為矣」。
+KE: Reading: 為也. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from a loose fragment and ink offset on a lining sheet. We print it. The 1980 edition had supplied 為矣.
 
 @p2
-T: 〔將欲〕取天下，~恆无事；/及亓有事也，/〔又不〕足以取天〔下矣〕。
-Z: ㄐㄧㄤ ㄩˋ ㄑㄩˇ ㄊㄧㄢ ㄒㄧㄚˋ ㄏㄥˊ ㄨˊ ㄕˋ ㄐㄧˊ ㄑㄧˊ ㄧㄡˇ ㄕˋ ㄧㄝˇ ㄧㄡˋ ㄅㄨˋ ㄗㄨˊ ㄧˇ ㄑㄩˇ ㄊㄧㄢ ㄒㄧㄚˋ ㄧˇ
-B: 想要治理天下，就要永遠不生事；等到他生起事來，就又不夠格治理天下了。
-E: If you would take all under heaven in hand, always keep from making work of it; once you are busy making work, you are no longer fit to take all under heaven in hand.
-N: 將欲|ㄐㄧㄤ ㄩˋ|補字：據傅奕本。想要、將要。乙本這裡殘缺，空隙容得下這兩個字；甲本也殘缺。嚴遵本也有「將欲」，王弼、河上公本沒有。|Supplied from: the Fu Yi text. To be about to, to want to. Usage: Yan Zun's text has these words too, and the gap on the silk has room for them; the Wang Bi and Heshang Gong texts lack them.
+T: 𦔻人之取天下，~恆无事；/及亓有事也，/有不足以取天下矣。
+Z: ㄕㄥˋ ㄖㄣˊ ㄓ ㄑㄩˇ ㄊㄧㄢ ㄒㄧㄚˋ ㄏㄥˊ ㄨˊ ㄕˋ ㄐㄧˊ ㄑㄧˊ ㄧㄡˇ ㄕˋ ㄧㄝˇ ㄧㄡˋ ㄅㄨˋ ㄗㄨˊ ㄧˇ ㄑㄩˇ ㄊㄧㄢ ㄒㄧㄚˋ ㄧˇ
+B: 聖人治理天下，永遠不生事；等到他生起事來，就又不夠格治理天下了。
+E: When the sage takes all under heaven in hand, it is always without making work of it; once work is made of it, that is no longer enough to take all under heaven in hand.
+N: 𦔻|ㄕㄥˋ|異體字：𦔻 → 聖。聖人的「聖」，只寫「耳」和「口」，第四十九章也這樣寫。傳世各本都沒有「聖人之」三個字：王弼、河上公本直接從「取天下」說起，嚴遵、傅奕本作「將欲取天下」；甲本這裡殘缺。|Variant form: 𦔻 → 聖. The sage; written with only 耳 "ear" and 口 "mouth", as in chapter 49. Usage: none of the received texts has 聖人之 here. The Wang Bi and Heshang Gong texts begin with 取天下, the Yan Zun and Fu Yi texts with 將欲 "if you would"; copy A is lost at this point.
+N: 之|ㄓ|放在主語「𦔻人」和動詞「取」中間，把「聖人取天下」變成話題：說到聖人治理天下這件事。第四十九章「𦔻人之在天下也」是同一種句式。|Usage: placed between subject and verb, 之 turns "the sage takes all under heaven" into the topic of the sentence, as in 𦔻人之在天下也 in chapter 49.
 N: 取|ㄑㄩˇ|治理。河上公：「取，治也。治天下當以無事，不當以勞煩也。」照字面是「拿、得到」，那就是「取得天下」；本書依河上公。|To govern, take charge of. Usage: so Heshang Gong. The plain sense is "to take, to get", which would give "to win all under heaven".
 N: 恆|ㄏㄥˊ|永遠、經常。甲本也是「恆」，王弼、河上公、嚴遵、傅奕本都作「常」，意思一樣。為什麼會改成「常」，常見的解釋是避漢文帝劉恆的名字；現代學者陳麗桂認為未必如此，更可能是傳本不同。|Always. Usage: the received texts have 常, with the same meaning. The usual explanation is that 恆, the personal name of Emperor Wen of Han, was avoided; the modern scholar Chen Ligui doubts this and thinks it more likely that different lines of copies are behind it.
 N: 无事|ㄨˊ ㄕˋ|異體字：无 → 無。不生事、不勞煩百姓，不是現代「沒事」的意思。王弼：「動常因也」，一舉一動都順著事物。|Variant form: 无 → 無. To make no business, not to trouble the people. Usage: not modern 沒事 "nothing is the matter".
 N: 及|ㄐㄧˊ|等到。|When it comes to the point that. Usage: opens a time clause.
 N: 亓|ㄑㄧˊ|異體字：亓 → 其。他，指治理天下的人。|Variant form: 亓 → 其. The one who governs.
-N: 又不|ㄧㄡˋ ㄅㄨˋ|補字：據傅奕本。又不、就不。王弼、河上公、嚴遵本沒有「又」字。|Supplied from: the Fu Yi text. Then in turn not. Usage: the Wang Bi, Heshang Gong and Yan Zun texts lack 又.
-N: 下矣|ㄒㄧㄚˋ ㄧˇ|補字：據傅奕本。「下」是「天下」的下；「矣」是句末語氣詞，表示情況變了，像現代的「了」。|Supplied from: the Fu Yi text. The end of 天下, with 矣. Usage: 矣 marks a changed situation, like modern 了.
+N: 有|ㄧㄡˋ|通假：有 → 又。又、就又。讀ㄧㄡˋ，不讀ㄧㄡˇ；上面「有事」的「有」照本字讀ㄧㄡˇ。證據：傅奕本這裡作「又不足以取天下矣」。王弼、河上公、嚴遵本沒有這個字。|Loan character: 有 → 又. Then in turn; read ㄧㄡˋ. Usage: Fu Yi's text has 又 here; the other received texts have no such word. The 有 of 有事 just before is the ordinary verb, ㄧㄡˇ.
+N: 矣|ㄧˇ|句末語氣詞，表示情況變了，像現代的「了」。傅奕本也有。|A final particle that marks a changed situation, like modern 了. Usage: Fu Yi's text has it too.
 N: 有事|ㄧㄡˇ ㄕˋ|生事、多事。王弼：「自己造也」，事情是自己造出來的。|To make business, to meddle. Usage: Wang Bi: one makes the business oneself.
 C: 河上公：「及其好有事，則政教煩，民不安」。政令和教化太繁瑣，人民就不安寧。王弼說這是「失統本也」，丟掉了統領一切的根本。
 CE: Heshang Gong: "Once one is fond of making business, government and teaching become troublesome and the people have no peace." Wang Bi says that this is "to lose the root that holds everything together".
+K: 𦔻人之、有不、下矣。維基文庫和1980年整理本都當作缺字；2014年整理本據殘片和襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。1980年整理本補作「將欲」、「又不」、「下矣」。
+KE: Readings: 𦔻人之, 有不, 下矣. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from a loose fragment and ink offset on a lining sheet. We print them. The 1980 edition had supplied 將欲, 又不 and 下矣.

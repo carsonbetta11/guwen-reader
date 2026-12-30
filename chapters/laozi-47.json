@@ -6,7 +6,7 @@
  "title_full": "不出於戶（今本第四十七章）",
  "title_en": "Not a Step Past the Door",
  "source": {
-  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（亓、弗、𧠹、籋等），不改為通行字；標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章「牖，以」據甲本，其餘據王弼本。",
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（亓、弗、𧠹、籋等），不改為通行字；標點、分行和分段為本書所加；帛書原文連續書寫，不分行。前兩種釋文當作缺字，而2014年整理本據殘片、反印墨跡等讀出的字，照2014年整理本印，校字裡逐句說明。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章「牖」據甲本，其餘據王弼本。",
   "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。韓非子〈喻老〉、《淮南子》〈道應訓〉〈主術訓〉、《呂氏春秋．君守》、《說文解字》：維基文庫。郭店竹簡沒有本章。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-30"
@@ -16,7 +16,7 @@
   {
    "id": "laozi47-001",
    "paragraph": 1,
-   "text": "不出於戶，以知天下。不𧠹於〔牖，以〕知天道。",
+   "text": "不出於戶，以知天下。不𧠹於〔牖〕，以知天道。",
    "chars": [
     {
      "c": "不",
@@ -94,6 +94,10 @@
      "fill": true
     },
     {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
      "c": "，",
      "zhuyin": "",
      "br": "half"
@@ -101,12 +105,7 @@
     {
      "c": "以",
      "zhuyin": "ㄧˇ",
-     "pinyin": "yǐ",
-     "fill": true
-    },
-    {
-     "c": "〕",
-     "zhuyin": ""
+     "pinyin": "yǐ"
     },
     {
      "c": "知",
@@ -132,11 +131,11 @@
    "english": "Not a step past the door, and in this way to know all under heaven; not a glance through the window, and in this way to know the way of heaven.",
    "notes": [
     {
-     "term": "牖，以",
-     "zhuyin": "ㄧㄡˇ ㄧˇ",
-     "pinyin": "yǒu yǐ",
-     "gloss": "補字：據甲本。「牖」是牆上的窗戶。王弼本這兩句沒有「以」字。",
-     "gloss_en": "Supplied from: silk copy A. \"Window; and so\". Usage: 牖 is a window in a wall. Wang Bi's text has no 以 in these lines."
+     "term": "牖",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu",
+     "gloss": "補字：據甲本。牆上的窗戶。",
+     "gloss_en": "Supplied from: silk copy A. A window in a wall."
     },
     {
      "term": "戶",
@@ -149,8 +148,8 @@
      "term": "以",
      "zhuyin": "ㄧˇ",
      "pinyin": "yǐ",
-     "gloss": "而、因而，連接前後：不出門而能知道。韓非子〈喻老〉和傅奕本作「可以知天下」。",
-     "gloss_en": "And thereby. Usage: links \"not going out\" with \"knowing\". Han Feizi and Fu Yi's text have 可以 \"can\"."
+     "gloss": "而、因而，連接前後：不出門而能知道。韓非子〈喻老〉和傅奕本作「可以知天下」；王弼本這兩句沒有「以」字。",
+     "gloss_en": "And thereby. Usage: links \"not going out\" with \"knowing\". Han Feizi and Fu Yi's text have 可以 \"can\"; Wang Bi's text has no 以 in either line."
     },
     {
      "term": "𧠹",
@@ -171,8 +170,8 @@
    "disputed_note": "",
    "commentary": "為什麼不出門就能知道？各家說法不同。王弼：「事有宗，而物有主」，萬事萬物有共同的根本，抓住它就不必到處跑。河上公：「以己身知人身，以己家知人家」，由自己推想別人。韓非子說「此言神明之不離其實也」，精神不要跑到外面去。《淮南子．主術訓》說君主住在深宮，卻能知道天下，是因為「乘眾人之智」，用了大家的智慧。",
    "commentary_en": "How can one know without going out? Each has a different answer. Wang Bi: \"Affairs have their ancestor and things have their master\"; all things share one root, and whoever holds it need not run about. Heshang Gong: \"By his own self he knows the selves of others, by his own family he knows the families of others\"; he reasons from himself to others. Han Feizi: \"This says that the spirit does not leave its own substance\"; the mind should not stray outside. The Huainanzi says that a ruler deep in his palace can know all under heaven because he \"rides on the wisdom of the many\".",
-   "textual_note": "𧠹。維基文庫作「窺」；1980年和2014年兩種整理本都印作「𧠹」，讀作「窺」。帛書照片上字形看不準，今從兩種整理本。",
-   "textual_note_en": "Reading: 𧠹. Wikisource has 窺; the 1980 and 2014 editions both print 𧠹 and read it as 窺. Its shape is not clear on the silk photograph; we follow the two editions."
+   "textual_note": "以（知天道）。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。又，𧠹。維基文庫作「窺」；1980年和2014年兩種整理本都印作「𧠹」，讀作「窺」。帛書照片上字形看不準，今從兩種整理本。",
+   "textual_note_en": "Readings: 以 (知天道). Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. We print it. Also: 𧠹. Wikisource has 窺; the 1980 and 2014 editions both print 𧠹 and read it as 窺. Its shape is not clear on the silk photograph; we follow the two editions."
   },
   {
    "id": "laozi47-002",

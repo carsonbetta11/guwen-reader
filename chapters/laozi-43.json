@@ -6,7 +6,7 @@
  "title_full": "天下之至柔（今本第四十三章）",
  "title_en": "The Softest Under Heaven",
  "source": {
-  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（无、閒等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章都據甲本，甲本自己殘缺的「之有」、「言之」、「天」再據王弼本。第二句前後乙本大約缺九個字，本書照甲本只補了七個字。",
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（无、閒等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。前兩種釋文當作缺字，而2014年整理本據殘片、反印墨跡等讀出的字，照2014年整理本印，校字裡逐句說明。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章都據甲本，甲本自己殘缺的「之有」、「言之」、「天」再據王弼本。「堅」到「无閒」之間乙本大約缺七個字，本書照甲本只補了五個字。",
   "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。韓非子〈解老〉〈喻老〉沒有解釋本章，郭店竹簡沒有本章。《淮南子．原道訓》引本章：維基文庫。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-30"
@@ -16,7 +16,7 @@
   {
    "id": "laozi43-001",
    "paragraph": 1,
-   "text": "天下之至〔柔〕，馳騁乎天下〔之致堅〕。",
+   "text": "天下之至柔，馳騁乎天下之至〔堅〕。",
    "chars": [
     {
      "c": "天",
@@ -39,18 +39,9 @@
      "pinyin": "zhì"
     },
     {
-     "c": "〔",
-     "zhuyin": ""
-    },
-    {
      "c": "柔",
      "zhuyin": "ㄖㄡˊ",
-     "pinyin": "róu",
-     "fill": true
-    },
-    {
-     "c": "〕",
-     "zhuyin": ""
+     "pinyin": "róu"
     },
     {
      "c": "，",
@@ -83,20 +74,18 @@
      "pinyin": "xià"
     },
     {
-     "c": "〔",
-     "zhuyin": ""
-    },
-    {
      "c": "之",
      "zhuyin": "ㄓ",
-     "pinyin": "zhī",
-     "fill": true
+     "pinyin": "zhī"
     },
     {
-     "c": "致",
+     "c": "至",
      "zhuyin": "ㄓˋ",
-     "pinyin": "zhì",
-     "fill": true
+     "pinyin": "zhì"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
     },
     {
      "c": "堅",
@@ -120,29 +109,22 @@
      "term": "柔",
      "zhuyin": "ㄖㄡˊ",
      "pinyin": "róu",
-     "gloss": "補字：據甲本。柔軟、柔弱，和「堅」相對。",
-     "gloss_en": "Supplied from: silk copy A. Soft, yielding, the opposite of 堅 \"hard\"."
+     "gloss": "柔軟、柔弱，和「堅」相對。",
+     "gloss_en": "Soft, yielding, the opposite of 堅 \"hard\"."
     },
     {
-     "term": "之致堅",
-     "zhuyin": "ㄓ ㄓˋ ㄐㄧㄢ",
-     "pinyin": "zhī zhì jiān",
-     "gloss": "補字：據甲本。乙本從這裡到下一句「无閒」之前，大約缺九個字；照甲本只補了七個，見下一句的說明。",
-     "gloss_en": "Supplied from: silk copy A. Of the utmost hardness. Usage: copy B has lost about nine characters from here to 无閒 in the next sentence; copy A supplies only seven. See the next sentence."
+     "term": "堅",
+     "zhuyin": "ㄐㄧㄢ",
+     "pinyin": "jiān",
+     "gloss": "補字：據甲本。堅硬。乙本從這個字到下一句「无閒」之前都殘缺，見下一句的說明。",
+     "gloss_en": "Supplied from: silk copy A. Hard. Usage: copy B is lost from here to just before 无閒 in the next sentence; see the note there."
     },
     {
      "term": "至",
      "zhuyin": "ㄓˋ",
      "pinyin": "zhì",
-     "gloss": "最、極。「至柔」是最柔的東西。形容詞在這裡當名詞用，後面省去了「者」或「物」。",
-     "gloss_en": "Most, utmost. Usage: 至柔 \"the softest\" stands for a thing, though no word for \"thing\" is written."
-    },
-    {
-     "term": "致",
-     "zhuyin": "ㄓˋ",
-     "pinyin": "zhì",
-     "gloss": "通假：致 → 至。最、極，跟前面的「至柔」的「至」是同一個詞。「致」平常是送達、招來；兩字同音，「致」又以「至」為聲旁，古書常常混用。證據：甲本同一句前面寫「至柔」，後面寫「致堅」，兩個詞正好相對；王弼、河上公、傅奕本都作「至堅」。",
-     "gloss_en": "Loan character: 致 → 至. Most, utmost, the same word as 至 just before. Usage: 致 \"to bring about\" has 至 as its phonetic part. Copy A writes 至柔 and then 致堅 in the same sentence; the received texts have 至 in both places."
+     "gloss": "最、極；兩個「至」都是。「至柔」是最柔的東西，「至堅」是最堅硬的東西：形容詞在這裡當名詞用，後面省去了「者」或「物」。甲本第二個寫作「致」，是同音借用。",
+     "gloss_en": "Most, utmost, in both places. Usage: 至柔 \"the softest\" and 至堅 \"the hardest\" stand for things, though no word for \"thing\" is written. Copy A writes the second one as 致, a loan of the same sound."
     },
     {
      "term": "馳騁",
@@ -162,7 +144,9 @@
    "disputed": false,
    "disputed_note": "",
    "commentary": "河上公舉水為例：「至柔者，水也。至堅者，金石也。水能貫堅入剛，無所不通。」王弼舉氣和水：「氣無所不入」。嚴遵說得更抽象，是「至柔無形」，並用聲響和影子作比喻：「響以無聲不可窮，影以無形不可極」。原文沒有說是什麼，這些都是舉例。",
-   "commentary_en": "Heshang Gong gives water as the example: \"The softest is water. The hardest is metal and stone. Water can bore through the hard and enter the rigid; there is nowhere it does not get through.\" Wang Bi names breath and water: \"There is nothing that breath does not enter.\" Yan Zun is more abstract: \"the softest has no form\", and he compares it to echo and shadow: \"an echo, being without voice, cannot be exhausted; a shadow, being without form, cannot be followed to its end\". The text itself does not say what it is; these are all examples."
+   "commentary_en": "Heshang Gong gives water as the example: \"The softest is water. The hardest is metal and stone. Water can bore through the hard and enter the rigid; there is nowhere it does not get through.\" Wang Bi names breath and water: \"There is nothing that breath does not enter.\" Yan Zun is more abstract: \"the softest has no form\", and he compares it to echo and shadow: \"an echo, being without voice, cannot be exhausted; a shadow, being without form, cannot be followed to its end\". The text itself does not say what it is; these are all examples.",
+   "textual_note": "柔、之至。維基文庫和1980年整理本都當作缺字；2014年整理本據圖版上的殘筆和襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。",
+   "textual_note_en": "Readings: 柔, 之至. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from traces of ink on the plate and offset on a lining sheet. We print them."
   },
   {
    "id": "laozi43-002",
@@ -223,8 +207,8 @@
      "term": "无有入於",
      "zhuyin": "ㄨˊ ㄧㄡˇ ㄖㄨˋ ㄩˊ",
      "pinyin": "wú yǒu rù yú",
-     "gloss": "補字：據甲本。乙本連同上一句大約缺九個字，照甲本補只有七個字；如果乙本像傅奕本那樣寫「出於无有，入於无閒」，就正好是九個字。所以乙本原來的字句可能和甲本不同，見爭議說明。",
-     "gloss_en": "Supplied from: silk copy A. Usage: about nine characters are missing in copy B here and in the last sentence, and copy A supplies seven. Wording like Fu Yi's, \"it comes out of 无有 and goes into 无閒\", would make exactly nine, so copy B may have read that way. See the dispute note."
+     "gloss": "補字：據甲本。乙本連同上一句的「堅」大約缺七個字，照甲本補只有五個字；如果乙本像傅奕本那樣寫「出於无有，入於无閒」，就正好是七個字，2014年的整理者也這樣推測。所以乙本原來的字句可能和甲本不同，見爭議說明。",
+     "gloss_en": "Supplied from: silk copy A. Usage: about seven characters are missing in copy B, counting the 堅 of the last sentence, and copy A supplies five. Wording like Fu Yi's, \"it comes out of 无有 and goes into 无閒\", would make exactly seven, and the editors of 2014 suppose the same; so copy B may have read that way. See the dispute note."
     },
     {
      "term": "无",
@@ -249,13 +233,13 @@
     }
    ],
    "disputed": true,
-   "disputed_note": "差別在有沒有「出於」。甲本作「無有入於無間」，王弼、河上公、嚴遵本作「無有入無間」：「無有」是主語，沒有形體的東西能進入沒有縫隙的地方。河上公說「無有謂道也」；嚴遵也說「夫道以無有之有，通無間，遊無理」。傅奕本作「出於無有，入於無間」：「無有」變成出發的地方，主語是上一句的「至柔」，它從什麼都沒有的地方出來，進入沒有縫隙的地方，這一句就要和上一句連成一氣讀。西漢的《淮南子．原道訓》引老聃的話，也作「出於無有，入於無間」，而且用來說水，可見這種文字漢初就有。乙本缺字的地方大約有九個字的空位，跟傅奕本的字數相合，可能原來就是這樣寫的。本書依固定的原則先據甲本，白話也依甲本。",
-   "disputed_note_en": "The difference is whether there is a \"comes out of\" (出於). Copy A has 無有入於無間, and Wang Bi, Heshang Gong and Yan Zun have 無有入無間: here 無有 \"what has no being\" is the subject, and a thing without form can enter where there is no gap. Heshang Gong says \"無有 means the Way\"; Yan Zun also says \"the Way, by having what has no being, passes through where there is no gap and wanders where there is no grain\". Fu Yi's text has 出於無有，入於無間, \"it comes out of where there is nothing and goes into where there is no gap\": now 無有 is the place it starts from, the subject is \"the softest\" of the sentence before, and this line has to be read together with that one. The Huainanzi (Western Han), quoting Laozi in its chapter on the Way, also has 出於無有，入於無間 and applies it to water, so this wording already existed in early Han times. The gap in copy B has room for about nine characters, which matches the length of Fu Yi's wording, so copy B may well have read that way. By its fixed rule this book supplies from copy A first, and our 白話 follows copy A."
+   "disputed_note": "差別在有沒有「出於」。甲本作「無有入於無間」，王弼、河上公、嚴遵本作「無有入無間」：「無有」是主語，沒有形體的東西能進入沒有縫隙的地方。河上公說「無有謂道也」；嚴遵也說「夫道以無有之有，通無間，遊無理」。傅奕本作「出於無有，入於無間」：「無有」變成出發的地方，主語是上一句的「至柔」，它從什麼都沒有的地方出來，進入沒有縫隙的地方，這一句就要和上一句連成一氣讀。西漢的《淮南子．原道訓》引老聃的話，也作「出於無有，入於無間」，而且用來說水，可見這種文字漢初就有。乙本缺字的地方，連上一句的「堅」大約有七個字的空位，跟傅奕本的字數相合，可能原來就是這樣寫的。本書依固定的原則先據甲本，白話也依甲本。",
+   "disputed_note_en": "The difference is whether there is a \"comes out of\" (出於). Copy A has 無有入於無間, and Wang Bi, Heshang Gong and Yan Zun have 無有入無間: here 無有 \"what has no being\" is the subject, and a thing without form can enter where there is no gap. Heshang Gong says \"無有 means the Way\"; Yan Zun also says \"the Way, by having what has no being, passes through where there is no gap and wanders where there is no grain\". Fu Yi's text has 出於無有，入於無間, \"it comes out of where there is nothing and goes into where there is no gap\": now 無有 is the place it starts from, the subject is \"the softest\" of the sentence before, and this line has to be read together with that one. The Huainanzi (Western Han), quoting Laozi in its chapter on the Way, also has 出於無有，入於無間 and applies it to water, so this wording already existed in early Han times. The gap in copy B has room for about seven characters, counting the 堅 of the sentence before, which matches the length of Fu Yi's wording, so copy B may well have read that way. By its fixed rule this book supplies from copy A first, and our 白話 follows copy A."
   },
   {
    "id": "laozi43-003",
    "paragraph": 1,
-   "text": "吾是以〔知无為之有益〕也。",
+   "text": "吾是以〔知无為之有〕益也。",
    "chars": [
     {
      "c": "吾",
@@ -308,14 +292,13 @@
      "fill": true
     },
     {
-     "c": "益",
-     "zhuyin": "ㄧˋ",
-     "pinyin": "yì",
-     "fill": true
-    },
-    {
      "c": "〕",
      "zhuyin": ""
+    },
+    {
+     "c": "益",
+     "zhuyin": "ㄧˋ",
+     "pinyin": "yì"
     },
     {
      "c": "也",
@@ -331,11 +314,18 @@
    "english": "That is how I know the good of doing nothing.",
    "notes": [
     {
-     "term": "知无為之有益",
-     "zhuyin": "ㄓ ㄨˊ ㄨㄟˊ ㄓ ㄧㄡˇ ㄧˋ",
-     "pinyin": "zhī wú wéi zhī yǒu yì",
+     "term": "知无為之有",
+     "zhuyin": "ㄓ ㄨˊ ㄨㄟˊ ㄓ ㄧㄡˇ",
+     "pinyin": "zhī wú wéi zhī yǒu",
      "gloss": "補字：據甲本。甲本的「之有」兩字也殘缺，再據王弼本補上；補的字數和乙本的空位相合。",
      "gloss_en": "Supplied from: silk copy A. Usage: 之有 is lost in copy A too and comes from the Wang Bi text. The number of characters fits the gap in copy B."
+    },
+    {
+     "term": "益",
+     "zhuyin": "ㄧˋ",
+     "pinyin": "yì",
+     "gloss": "好處、益處，名詞。",
+     "gloss_en": "Benefit, a noun here."
     },
     {
      "term": "是以",
@@ -362,12 +352,14 @@
    "disputed": false,
    "disputed_note": "",
    "commentary": "王弼：「虛無柔弱，無所不通」，「以此推之，故知無為之有益也」。河上公從萬物來說：「吾見道無為而萬物自化成」。",
-   "commentary_en": "Wang Bi: \"The empty, the formless, the soft and weak get through everywhere\"; \"reasoning from this, one knows that non-action is of benefit.\" Heshang Gong looks at living things: \"I see that the Way does nothing and the ten thousand things transform and complete themselves.\""
+   "commentary_en": "Wang Bi: \"The empty, the formless, the soft and weak get through everywhere\"; \"reasoning from this, one knows that non-action is of benefit.\" Heshang Gong looks at living things: \"I see that the Way does nothing and the ten thousand things transform and complete themselves.\"",
+   "textual_note": "益。維基文庫和1980年整理本都當作缺字；2014年整理本據圖版上的殘筆讀出，是乙本自己的文字。今照印。",
+   "textual_note_en": "Reading: 益. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from traces of ink on the plate. We print it."
   },
   {
    "id": "laozi43-004",
    "paragraph": 2,
-   "text": "不〔言之教，无為之益，天下希能及之〕矣。",
+   "text": "不〔言之教，无為之益，天〕下希能及之矣。",
    "chars": [
     {
      "c": "不",
@@ -437,38 +429,33 @@
      "fill": true
     },
     {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
      "c": "下",
      "zhuyin": "ㄒㄧㄚˋ",
-     "pinyin": "xià",
-     "fill": true
+     "pinyin": "xià"
     },
     {
      "c": "希",
      "zhuyin": "ㄒㄧ",
-     "pinyin": "xī",
-     "fill": true
+     "pinyin": "xī"
     },
     {
      "c": "能",
      "zhuyin": "ㄋㄥˊ",
-     "pinyin": "néng",
-     "fill": true
+     "pinyin": "néng"
     },
     {
      "c": "及",
      "zhuyin": "ㄐㄧˊ",
-     "pinyin": "jí",
-     "fill": true
+     "pinyin": "jí"
     },
     {
      "c": "之",
      "zhuyin": "ㄓ",
-     "pinyin": "zhī",
-     "fill": true
-    },
-    {
-     "c": "〕",
-     "zhuyin": ""
+     "pinyin": "zhī"
     },
     {
      "c": "矣",
@@ -484,11 +471,18 @@
    "english": "Teaching without a word, the good that comes of doing nothing: few under heaven can get that far.",
    "notes": [
     {
-     "term": "言之教，无為之益，天下希能及之",
-     "zhuyin": "ㄧㄢˊ ㄓ ㄐㄧㄠˋ ㄨˊ ㄨㄟˊ ㄓ ㄧˋ ㄊㄧㄢ ㄒㄧㄚˋ ㄒㄧ ㄋㄥˊ ㄐㄧˊ ㄓ",
-     "pinyin": "yán zhī jiào wú wéi zhī yì tiān xià xī néng jí zhī",
-     "gloss": "補字：據甲本。甲本的「言之」和「天」也殘缺，再據王弼本補上；乙本缺十三個字，補的字數相合。王弼、河上公本作「天下希及之」，沒有「能」字，句尾也沒有「矣」。",
-     "gloss_en": "Supplied from: silk copy A. Usage: 言之 and 天 are lost in copy A too and come from the Wang Bi text. Copy B lacks thirteen characters, which fits. The received text has no 能 \"can\" and no final 矣."
+     "term": "言之教，无為之益，天",
+     "zhuyin": "ㄧㄢˊ ㄓ ㄐㄧㄠˋ ㄨˊ ㄨㄟˊ ㄓ ㄧˋ ㄊㄧㄢ",
+     "pinyin": "yán zhī jiào wú wéi zhī yì tiān",
+     "gloss": "補字：據甲本。甲本的「言之」和「天」也殘缺，再據王弼本補上。",
+     "gloss_en": "Supplied from: silk copy A. Usage: 言之 and 天 are lost in copy A too and come from the Wang Bi text."
+    },
+    {
+     "term": "能",
+     "zhuyin": "ㄋㄥˊ",
+     "pinyin": "néng",
+     "gloss": "能夠。帛書兩本都作「希能及之矣」；王弼、河上公本作「天下希及之」，沒有「能」字，句尾也沒有「矣」。",
+     "gloss_en": "Can. Usage: both silk copies have 希能及之矣; the received text has no 能 \"can\" and no final 矣."
     },
     {
      "term": "不言之教",
@@ -529,7 +523,9 @@
    "disputed": false,
    "disputed_note": "",
    "commentary": "河上公認為這裡的「天下」專指君主：「天下，人主也」，能用無為來「治身治國」的君主很少。嚴遵說：「天地不言而四時行」，天地不說話，四季照樣運行，這就是「不言之教」的樣子。",
-   "commentary_en": "Heshang Gong takes \"under heaven\" here to mean rulers in particular: \"'Under heaven' means the lords of men\"; few of them can use non-action \"to govern the self and govern the state\". Yan Zun: \"Heaven and earth do not speak, and the four seasons go their round.\" That is what teaching without words looks like."
+   "commentary_en": "Heshang Gong takes \"under heaven\" here to mean rulers in particular: \"'Under heaven' means the lords of men\"; few of them can use non-action \"to govern the self and govern the state\". Yan Zun: \"Heaven and earth do not speak, and the four seasons go their round.\" That is what teaching without words looks like.",
+   "textual_note": "下希能及之。維基文庫和1980年整理本都當作缺字；2014年整理本據殘片和襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。",
+   "textual_note_en": "Reading: 下希能及之. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from a loose fragment and ink offset on a lining sheet. We print it."
   }
  ],
  "paragraph_count": 2

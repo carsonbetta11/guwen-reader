@@ -6,7 +6,7 @@
  "title_full": "反也者（今本第四十章）",
  "title_en": "The Motion of the Way",
  "source": {
-  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法，不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本沒有、由本書補上的字：先據甲本，甲本也殘缺時才據王弼本或傅奕本；本章「弱也」據甲本；「生」據王弼本，是乙本抄手漏寫，不是殘缺。這一章在帛書裡排在今本第四十一章後面。",
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法，不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。前兩種釋文當作缺字，而2014年整理本據殘片、反印墨跡等讀出的字，照2014年整理本印，校字裡逐句說明。〔〕內是乙本沒有、由本書補上的字：先據甲本，甲本也殘缺時才據王弼本或傅奕本；本章「弱也」據甲本。這一章在帛書裡排在今本第四十一章後面。",
   "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。郭店竹簡的異文和現代學者的說法據林建德〈《老子》有無觀之哲學新解〉、張祥龍討論郭店本「天下之物生於有／無」章的論文查證，其他學者的意見由後者轉引。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-30"
@@ -187,7 +187,7 @@
   {
    "id": "laozi40-003",
    "paragraph": 2,
-   "text": "天下之物生於有，有〔生〕於无。",
+   "text": "天下之物生於有，有生於无。",
    "chars": [
     {
      "c": "天",
@@ -235,18 +235,9 @@
      "pinyin": "yǒu"
     },
     {
-     "c": "〔",
-     "zhuyin": ""
-    },
-    {
      "c": "生",
      "zhuyin": "ㄕㄥ",
-     "pinyin": "shēng",
-     "fill": true
-    },
-    {
-     "c": "〕",
-     "zhuyin": ""
+     "pinyin": "shēng"
     },
     {
      "c": "於",
@@ -288,11 +279,11 @@
      "gloss_en": "What is there, what has form. Usage: the verb \"to have, there is\" used as a noun."
     },
     {
-     "term": "生",
-     "zhuyin": "ㄕㄥ",
-     "pinyin": "shēng",
-     "gloss": "補字：據王弼本。這裡帛沒有破損。乙本寫的是「有﹦於无」，「﹦」是重複號，表示前一個字再讀一次，所以是「有，有於无」，沒有「生」字，也沒有空位，是抄手漏寫了。甲本這裡殘缺；王弼、河上公、嚴遵、傅奕本都作「有生於無」。",
-     "gloss_en": "Supplied from: the Wang Bi text. To be born. Usage: the silk is not damaged here. It reads 有﹦於无, where ﹦ repeats the character before it: 有，有於无, with no 生 and no gap. The scribe left the word out. Copy A is lost here; all the received texts have 有生於無."
+     "term": "有生",
+     "zhuyin": "ㄧㄡˇ ㄕㄥ",
+     "pinyin": "yǒu shēng",
+     "gloss": "「生」是出生、產生，主語是前面的「有」。乙本「生於有」的「有」後面有重複號「﹦」，表示這個字要再讀一次：「生於有﹦生於无」就是「生於有，有生於无」。王弼、河上公、嚴遵、傅奕本也都作「有生於無」。甲本這裡殘缺。",
+     "gloss_en": "What is there is born. Usage: the silk writes 有 only once, with the repeat mark ﹦ after it, which means that it is read again: 生於有﹦生於无 is 生於有，有生於无. The received texts have the same words. Copy A is lost here."
     },
     {
      "term": "无",
@@ -303,8 +294,10 @@
     }
    ],
    "disputed": true,
-   "disputed_note": "「有」是不是從「無」生出來，各種本子說法不同。王弼、河上公、嚴遵、傅奕本是兩層：萬物生於有，有生於無。王弼：「有之所始，以無為本」。河上公：萬物從天地生，天地有形，所以說「生於有」；天地又從道生，「道無形，故言生於無也」。嚴遵也說「有生於無，實生於虛」。據現代學者林建德、張祥龍的論文，郭店竹簡只有一個「有」字：天下之物生於有，生於無；有和無並列，沒有哪一個在先。張祥龍整理各家意見：李零等人認為郭店本漏抄了第二個「有」（或漏了重複號），陳鼓應等人直接接受郭店本；張祥龍自己認為第二個「有」是後人加的。林建德則認為兩種說法只是著重點不同。帛書乙本有重複號，明明白白是兩個「有」，雖然漏了「生」字，仍應當是「有生於無」。本書照乙本，講成兩層。",
-   "disputed_note_en": "The texts differ on whether \"what is there\" is itself born from \"what is not there\". The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have two steps: things are born from what is there, and what is there is born from what is not there. Wang Bi: \"where what is there begins, it takes what is not there as its root.\" Heshang Gong: the ten thousand things are born from heaven and earth, which have form, hence \"born from what is there\"; heaven and earth in turn are born from the Way, and \"the Way has no form, and so it says born from what is not there\". Yan Zun too says \"what is there is born from what is not there, the solid is born from the empty\". According to papers by the modern scholars Lin Jiande and Zhang Xianglong, the Guodian bamboo text has the word 有 only once: the things of the world are born from what is there, born from what is not there; the two stand side by side and neither comes first. Zhang surveys the opinions: Li Ling and others think that the Guodian scribe left out a second 有 (or the repeat mark), while Chen Guying and others accept the Guodian text as it is; Zhang himself thinks that the second 有 was added later. Lin holds that the two statements differ only in emphasis. Copy B has the repeat mark, so it plainly has 有 twice, and although 生 was left out it must still mean \"what is there is born from what is not there\". This book follows copy B and takes the line as two steps."
+   "disputed_note": "「有」是不是從「無」生出來，各種本子說法不同。王弼、河上公、嚴遵、傅奕本是兩層：萬物生於有，有生於無。王弼：「有之所始，以無為本」。河上公：萬物從天地生，天地有形，所以說「生於有」；天地又從道生，「道無形，故言生於無也」。嚴遵也說「有生於無，實生於虛」。據現代學者林建德、張祥龍的論文，郭店竹簡只有一個「有」字：天下之物生於有，生於無；有和無並列，沒有哪一個在先。張祥龍整理各家意見：李零等人認為郭店本漏抄了第二個「有」（或漏了重複號），陳鼓應等人直接接受郭店本；張祥龍自己認為第二個「有」是後人加的。林建德則認為兩種說法只是著重點不同。帛書乙本有重複號，明明白白是兩個「有」，後面的「生」字也還看得見殘筆，所以就是「有生於無」。本書照乙本，講成兩層。",
+   "disputed_note_en": "The texts differ on whether \"what is there\" is itself born from \"what is not there\". The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have two steps: things are born from what is there, and what is there is born from what is not there. Wang Bi: \"where what is there begins, it takes what is not there as its root.\" Heshang Gong: the ten thousand things are born from heaven and earth, which have form, hence \"born from what is there\"; heaven and earth in turn are born from the Way, and \"the Way has no form, and so it says born from what is not there\". Yan Zun too says \"what is there is born from what is not there, the solid is born from the empty\". According to papers by the modern scholars Lin Jiande and Zhang Xianglong, the Guodian bamboo text has the word 有 only once: the things of the world are born from what is there, born from what is not there; the two stand side by side and neither comes first. Zhang surveys the opinions: Li Ling and others think that the Guodian scribe left out a second 有 (or the repeat mark), while Chen Guying and others accept the Guodian text as it is; Zhang himself thinks that the second 有 was added later. Lin holds that the two statements differ only in emphasis. Copy B has the repeat mark, so it plainly has 有 twice, and traces of the 生 after it can still be seen: \"what is there is born from what is not there\". This book follows copy B and takes the line as two steps.",
+   "textual_note": "生。維基文庫沒有這個字，作「有﹦於無」；1980年整理本當作缺字補出；2014年整理本指出圖版上還看得見這個字上部的殘筆。今照印。",
+   "textual_note_en": "Reading: 生. Wikisource lacks the character; the 1980 edition supplies it as lost; the 2014 edition points out that traces of its upper part can be seen on the plate. We print it."
   }
  ],
  "paragraph_count": 2

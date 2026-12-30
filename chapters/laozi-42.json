@@ -6,7 +6,7 @@
  "title_full": "道生一（今本第四十二章）",
  "title_en": "From the Way Comes One",
  "source": {
-  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（亞、云等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章「萬物」、「萬物負陰而抱陽」、「益之而」據王弼本，其餘據甲本。「故人之所教」兩句乙本全缺，約有十六個字的空位，本書補了十七個字。",
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（亞、云等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。前兩種釋文當作缺字，而2014年整理本據殘片、反印墨跡等讀出的字，照2014年整理本印，校字裡逐句說明。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章「負陰而抱陽」、「益之而」據王弼本，其餘據甲本。",
   "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。韓非子〈解老〉〈喻老〉沒有解釋本章，郭店竹簡沒有本章。北大漢簡「中氣以為和」據福田哲之〈簡帛『老子』諸本の系譜学的考察〉（《中国研究集刊》60，2015）所引。《淮南子》〈天文訓〉、〈精神訓〉引本章：維基文庫。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-30"
@@ -16,7 +16,7 @@
   {
    "id": "laozi42-001",
    "paragraph": 1,
-   "text": "道生一，一生二，二生三，三生〔萬物〕。",
+   "text": "道生一，一生二，二生三，三生萬物。",
    "chars": [
     {
      "c": "道",
@@ -89,24 +89,14 @@
      "pinyin": "shēng"
     },
     {
-     "c": "〔",
-     "zhuyin": ""
-    },
-    {
      "c": "萬",
      "zhuyin": "ㄨㄢˋ",
-     "pinyin": "wàn",
-     "fill": true
+     "pinyin": "wàn"
     },
     {
      "c": "物",
      "zhuyin": "ㄨˋ",
-     "pinyin": "wù",
-     "fill": true
-    },
-    {
-     "c": "〕",
-     "zhuyin": ""
+     "pinyin": "wù"
     },
     {
      "c": "。",
@@ -120,8 +110,8 @@
      "term": "萬物",
      "zhuyin": "ㄨㄢˋ ㄨˋ",
      "pinyin": "wàn wù",
-     "gloss": "補字：據王弼本。乙本從這裡到「中氣」一共缺了十一個字；甲本這一段也殘缺，所以依王弼本補上，補的字數正好合適。「萬物」是天地間所有的東西，「萬」表示極多，不是確切的數目。",
-     "gloss_en": "Supplied from: the Wang Bi text. The ten thousand things, that is, everything there is. Usage: copy B has lost eleven characters from here to 中氣, and copy A is lost here too; the supplied words fit the gap exactly. 萬 stands for \"very many\", not an exact number."
+     "gloss": "天地間所有的東西。「萬」表示極多，不是確切的數目。乙本「萬」和「物」後面各有一個重複號「﹦」：「萬﹦物﹦」要讀成「萬物，萬物」，後一個「萬物」開始下一句。甲本這一段殘缺。",
+     "gloss_en": "The ten thousand things, that is, everything there is; 萬 stands for \"very many\", not an exact number. Usage: the silk has the repeat mark ﹦ after both characters, 萬﹦物﹦, to be read 萬物，萬物; the second 萬物 opens the next sentence. Copy A is lost here."
     },
     {
      "term": "生",
@@ -133,28 +123,28 @@
    ],
    "disputed": true,
    "disputed_note": "一、二、三指什麼，原文沒有說，注家講法不同。河上公從氣來講：「道使所生者一也」，「一生陰與陽也」，二就是陰陽；三是「陰陽生和、清、濁三氣，分為天地人也」。嚴遵說，一是渾然一體、「無終無始」的「太初首者」；二是「神明」；三是「一清一濁，與和俱行」。西漢的《淮南子．天文訓》引這一段，也從陰陽講：「一而不生，故分而為陰陽，陰陽合和而萬物生」，單有一還不能生，要分成陰陽，陰陽相合，才有萬物。王弼不講氣，只講「無」和語言：「萬物萬形，其歸一也，何由致一，由於無也」；可是一說出「一」，就有了「一」和說它的「言」，「有言有一，非二如何」，再加起來，「有一有二，遂生乎三」。所以河上公、嚴遵、《淮南子》說的是萬物生成的過程，王弼說的是從無到有的道理，數到三為止，往後越數離道越遠。本書白話只照字面翻，不替讀者決定。",
-   "disputed_note_en": "The text does not say what one, two and three are, and the commentators differ. Heshang Gong explains them as breaths (qi): \"what the Way causes to be born is the one\"; \"the one gives birth to yin and yang\", so two is yin and yang; and three is \"yin and yang give birth to three breaths, the harmonious, the clear and the turbid, which divide to become heaven, earth and human beings\". For Yan Zun, one is an undivided whole, \"without end and without beginning\", \"the head of the great beginning\"; two is 神明, the \"spirit-like and luminous\"; three is \"one clear and one turbid, moving together with the harmonious\". The Huainanzi (Western Han), which quotes this passage in its chapter on the heavens, also explains it by yin and yang: \"one does not give birth, and so it divided and became yin and yang; yin and yang joined in harmony, and the ten thousand things were born\". One alone cannot give birth; only when it has divided and the two halves join do things come. Wang Bi speaks not of breaths but of non-being (無) and language: \"The ten thousand things have ten thousand shapes, but they come back to one. By what do they arrive at one? By non-being.\" Yet as soon as we say \"one\", there is the one and there is the word for it: \"there is the word and there is the one; what is that if not two?\" Add them up, and \"with one and two, three is then born\". So Heshang Gong, Yan Zun and the Huainanzi describe how things came to be, while Wang Bi describes the logic of passing from non-being to being; he stops counting at three, and the further one counts, the further one is from the Way. Our 白話 translates only the words and does not decide for the reader."
+   "disputed_note_en": "The text does not say what one, two and three are, and the commentators differ. Heshang Gong explains them as breaths (qi): \"what the Way causes to be born is the one\"; \"the one gives birth to yin and yang\", so two is yin and yang; and three is \"yin and yang give birth to three breaths, the harmonious, the clear and the turbid, which divide to become heaven, earth and human beings\". For Yan Zun, one is an undivided whole, \"without end and without beginning\", \"the head of the great beginning\"; two is 神明, the \"spirit-like and luminous\"; three is \"one clear and one turbid, moving together with the harmonious\". The Huainanzi (Western Han), which quotes this passage in its chapter on the heavens, also explains it by yin and yang: \"one does not give birth, and so it divided and became yin and yang; yin and yang joined in harmony, and the ten thousand things were born\". One alone cannot give birth; only when it has divided and the two halves join do things come. Wang Bi speaks not of breaths but of non-being (無) and language: \"The ten thousand things have ten thousand shapes, but they come back to one. By what do they arrive at one? By non-being.\" Yet as soon as we say \"one\", there is the one and there is the word for it: \"there is the word and there is the one; what is that if not two?\" Add them up, and \"with one and two, three is then born\". So Heshang Gong, Yan Zun and the Huainanzi describe how things came to be, while Wang Bi describes the logic of passing from non-being to being; he stops counting at three, and the further one counts, the further one is from the Way. Our 白話 translates only the words and does not decide for the reader.",
+   "textual_note": "萬物。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。兩個字後面都有重複號「﹦」。",
+   "textual_note_en": "Reading: 萬物. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. We print it. Both characters have the repeat mark ﹦."
   },
   {
    "id": "laozi42-002",
    "paragraph": 1,
-   "text": "〔萬物負陰而抱陽〕，〔中氣〕以為和。",
+   "text": "萬物〔負陰而抱陽〕，〔中氣〕以為和。",
    "chars": [
-    {
-     "c": "〔",
-     "zhuyin": ""
-    },
     {
      "c": "萬",
      "zhuyin": "ㄨㄢˋ",
-     "pinyin": "wàn",
-     "fill": true
+     "pinyin": "wàn"
     },
     {
      "c": "物",
      "zhuyin": "ㄨˋ",
-     "pinyin": "wù",
-     "fill": true
+     "pinyin": "wù"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
     },
     {
      "c": "負",
@@ -239,11 +229,18 @@
    "english": "The ten thousand things have yin at their backs and hold yang in their arms, and with the breath of the center they come into harmony.",
    "notes": [
     {
-     "term": "萬物負陰而抱陽",
-     "zhuyin": "ㄨㄢˋ ㄨˋ ㄈㄨˋ ㄧㄣ ㄦˊ ㄅㄠˋ ㄧㄤˊ",
-     "pinyin": "wàn wù fù yīn ér bào yáng",
+     "term": "萬物",
+     "zhuyin": "ㄨㄢˋ ㄨˋ",
+     "pinyin": "wàn wù",
+     "gloss": "同上一句。帛上沒有再寫一次，只用重複號「﹦」表示：「萬﹦物﹦」讀成「萬物，萬物」。",
+     "gloss_en": "The ten thousand things. Usage: the silk does not write the words again but shows them by the repeat marks ﹦ in 萬﹦物﹦ at the end of the sentence above."
+    },
+    {
+     "term": "負陰而抱陽",
+     "zhuyin": "ㄈㄨˋ ㄧㄣ ㄦˊ ㄅㄠˋ ㄧㄤˊ",
+     "pinyin": "fù yīn ér bào yáng",
      "gloss": "補字：據王弼本。甲、乙兩本這裡都殘缺。傅奕本「抱」寫作「袌」，意思一樣。",
-     "gloss_en": "Supplied from: the Wang Bi text. Both silk copies are lost here. The ten thousand things carry yin on their backs and embrace yang."
+     "gloss_en": "Supplied from: the Wang Bi text. To carry yin on the back and embrace yang. Usage: both silk copies are lost here."
     },
     {
      "term": "負",
@@ -285,7 +282,9 @@
    "disputed_note": "這個詞有三種寫法。甲本作「中氣」；據日本學者福田哲之的論文所引，北大漢簡（西漢）也作「中氣」；王弼、河上公、嚴遵本作「沖氣」，西漢的《淮南子．精神訓》引這一段也作「沖氣以為和」；傅奕本作「衝氣」。寫法不同，意思也可能不同。一、照「中」講，是居中調和的氣，使陰陽不偏。二、照「沖」講，是空虛柔和的氣：河上公說「萬物中皆有元氣，得以和柔」，就像「胸中有藏，骨中有髓，草木中有空虛與氣通」；王弼沒有解釋「沖」字，只說「雖有萬形，沖氣一焉」，萬物形狀各異，這一股氣卻是同一的。三、照傅奕本的「衝」字講，是衝撞、激盪：陰陽二氣互相激盪而成為和諧。甲本和北大漢簡是兩個早期抄本，都寫「中」，所以本書白話照「中」字講，取第一種。",
    "disputed_note_en": "This phrase is written in three ways. Silk copy A has 中氣; according to a paper by the Japanese scholar Fukuda Tetsuyuki, the Peking University bamboo text (Western Han) also has 中氣; Wang Bi, Heshang Gong and Yan Zun have 沖氣, and so does the Huainanzi (Western Han) when it quotes this passage; Fu Yi's text has 衝氣. The sense may change with the character. First, with 中 \"center\", it is a breath that stays in the middle and balances, so that yin and yang do not lean to one side. Second, with 沖, it is a breath that is empty and soft: Heshang Gong says that \"in all the ten thousand things there is the original breath, by which they can be harmonious and soft\", just as \"there are organs in the chest, marrow in the bones, and empty spaces in plants through which the breath passes\"; Wang Bi does not explain the word 沖; he says only that \"though there are ten thousand shapes, the 沖 breath is one in them\", so that things differ in form but share this one breath. Third, with Fu Yi's 衝 \"to rush, collide\", yin and yang surge against each other and so become harmony. Copy A and the Peking University text are two early manuscripts, and both write 中, so our 白話 takes the character as written and follows the first reading.",
    "commentary": "河上公、嚴遵都把這句話接到養生處世上。嚴遵說，萬物生下來就「背陰向陽，歸柔去剛」，能順利生長，是因為「含和柔弱而道無形也」。",
-   "commentary_en": "Heshang Gong and Yan Zun both carry this line over into how to live. Yan Zun says that from birth things \"turn their backs to yin and face yang, go home to the soft and leave the hard\", and that they thrive \"because they hold harmony within, are soft and weak, and their way is without form\"."
+   "commentary_en": "Heshang Gong and Yan Zun both carry this line over into how to live. Yan Zun says that from birth things \"turn their backs to yin and face yang, go home to the soft and leave the hard\", and that they thrive \"because they hold harmony within, are soft and weak, and their way is without form\".",
+   "textual_note": "萬物。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。帛上只寫重複號，見上一句。",
+   "textual_note_en": "Reading: 萬物. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. We print it. The silk has only the repeat marks; see the sentence above."
   },
   {
    "id": "laozi42-003",
@@ -605,46 +604,46 @@
   {
    "id": "laozi42-005",
    "paragraph": 3,
-   "text": "〔故人之所教，夕議而教人。〕",
+   "text": "是故人之所教，〔夕〕義而〔教人〕。",
    "chars": [
     {
-     "c": "〔",
-     "zhuyin": ""
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
     },
     {
      "c": "故",
      "zhuyin": "ㄍㄨˋ",
-     "pinyin": "gù",
-     "fill": true
+     "pinyin": "gù"
     },
     {
      "c": "人",
      "zhuyin": "ㄖㄣˊ",
-     "pinyin": "rén",
-     "fill": true
+     "pinyin": "rén"
     },
     {
      "c": "之",
      "zhuyin": "ㄓ",
-     "pinyin": "zhī",
-     "fill": true
+     "pinyin": "zhī"
     },
     {
      "c": "所",
      "zhuyin": "ㄙㄨㄛˇ",
-     "pinyin": "suǒ",
-     "fill": true
+     "pinyin": "suǒ"
     },
     {
      "c": "教",
      "zhuyin": "ㄐㄧㄠˋ",
-     "pinyin": "jiào",
-     "fill": true
+     "pinyin": "jiào"
     },
     {
      "c": "，",
      "zhuyin": "",
      "br": "line"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
     },
     {
      "c": "夕",
@@ -653,16 +652,22 @@
      "fill": true
     },
     {
-     "c": "議",
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "義",
      "zhuyin": "ㄧˋ",
-     "pinyin": "yì",
-     "fill": true
+     "pinyin": "yì"
     },
     {
      "c": "而",
      "zhuyin": "ㄦˊ",
-     "pinyin": "ér",
-     "fill": true
+     "pinyin": "ér"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
     },
     {
      "c": "教",
@@ -677,30 +682,37 @@
      "fill": true
     },
     {
-     "c": "。",
+     "c": "〕",
      "zhuyin": ""
     },
     {
-     "c": "〕",
+     "c": "。",
      "zhuyin": ""
     }
    ],
    "baihua": "所以別人所教的，我也斟酌過，再拿來教人。",
-   "english": "The things people teach, I too think through before I teach anyone.",
+   "english": "So the things people teach, I too think through before I teach anyone.",
    "notes": [
     {
-     "term": "故人之所教，夕議而教人。",
-     "zhuyin": "ㄍㄨˋ ㄖㄣˊ ㄓ ㄙㄨㄛˇ ㄐㄧㄠˋ ㄧˋ ㄧˋ ㄦˊ ㄐㄧㄠˋ ㄖㄣˊ",
-     "pinyin": "gù rén zhī suǒ jiào yì yì ér jiào rén",
-     "gloss": "補字：據甲本。甲本自己也缺了「之所」兩字，再據王弼本補上。乙本的空位大約有十六個字，這一句和下一句一共補了十七個字，所以乙本原來可能少一個字，或用字稍有不同。",
-     "gloss_en": "Supplied from: silk copy A. Usage: 之所 is lost in copy A as well and comes from the Wang Bi text. By our count copy B has room for about sixteen characters, and we supply seventeen in this sentence and the next, so its wording may have been slightly different."
+     "term": "夕",
+     "zhuyin": "ㄧˋ",
+     "pinyin": "yì",
+     "gloss": "補字：據甲本。也。乙本這個字的墨跡太模糊，認不出來，2014年的整理者估計是「亦」。",
+     "gloss_en": "Supplied from: silk copy A. Also. Usage: in copy B the ink of this character is too blurred to read; the editors of 2014 suppose 亦."
     },
     {
-     "term": "故",
-     "zhuyin": "ㄍㄨˋ",
-     "pinyin": "gù",
-     "gloss": "所以。「故人」在這裡不是「老朋友」，要讀成「故／人之所教」。",
-     "gloss_en": "Therefore. Usage: divide it 故 + 人之所教; not the word 故人 \"old friend\"."
+     "term": "教人",
+     "zhuyin": "ㄐㄧㄠˋ ㄖㄣˊ",
+     "pinyin": "jiào rén",
+     "gloss": "補字：據甲本。教導別人。乙本「教」字的墨跡也很模糊，「人」字殘缺。",
+     "gloss_en": "Supplied from: silk copy A. To teach others. Usage: in copy B 教 is only a blur and 人 is lost."
+    },
+    {
+     "term": "是故",
+     "zhuyin": "ㄕˋ ㄍㄨˋ",
+     "pinyin": "shì gù",
+     "gloss": "所以。甲本只作「故」。後面的「人」不要跟「故」連成「故人」（老朋友），要讀成「是故／人之所教」。",
+     "gloss_en": "Therefore. Usage: copy A has only 故. Divide it 是故 + 人之所教; not the word 故人 \"old friend\"."
     },
     {
      "term": "所教",
@@ -717,21 +729,23 @@
      "gloss_en": "Loan character: 夕 → 亦. Also; read ㄧˋ, not ㄒㄧˋ. Usage: 夕 \"evening\" is borrowed for its sound. The received texts have 亦 in this line. The dictionary does not list this use."
     },
     {
-     "term": "議",
+     "term": "義",
      "zhuyin": "ㄧˋ",
      "pinyin": "yì",
-     "gloss": "商量、斟酌。教育部列有「討論、商量」和「選擇、斟酌」兩個意思。這個字只見於甲本，王弼、河上公本這個位置的意思是用「我」來表達的（「我亦教之」）。「議」字裡含有「我」，也許有關係，但沒有直接證據；而且「議」後面緊接著「而」，當作動詞講比較順，所以本書照本字講，不標通假。句子的主語「我」是白話補出來的。見爭議說明。",
-     "gloss_en": "To discuss, weigh, consider. Usage: only copy A has this character; the received text says \"I also teach it\", with 我 \"I\". 議 contains 我, so the two may be connected, but there is no direct proof, and before 而 a verb fits better. This book takes it as written. The \"I\" in our translation is understood from context."
+     "gloss": "通假：義 → 議。商量、斟酌。「義」平常是正當的道理；「議」以「義」為聲旁，所以可以只寫「義」。證據：甲本這裡寫「議」，2014年的整理者也讀作「議」。教育部「議」列有「討論、商量」和「選擇、斟酌」兩個意思。王弼、河上公本這個位置用「我」（「我亦教之」）；「義」和「議」裡面都含有「我」，也許有關係，但沒有直接證據，而且後面緊接著「而」，當作動詞講比較順。句子的主語「我」是白話補出來的。見爭議說明。",
+     "gloss_en": "Loan character: 義 → 議. To discuss, weigh, consider. Usage: 義 \"what is right\" is the phonetic part of 議; copy A writes 議, and the editors of 2014 read 義 so. The received text says \"I also teach it\", with 我 \"I\"; both characters contain 我, so there may be a connection, but there is no direct proof, and before 而 a verb fits better. The \"I\" in our translation is understood from context."
     }
    ],
    "disputed": true,
-   "disputed_note": "一、文字不同。甲本是「夕議而教人」，王弼、河上公、嚴遵本是「人之所教，我亦教之」，傅奕本是「人之所以教我，亦我之所以教人」。甲本多了「議」，可以照字面講成斟酌過再教；別的本子沒有這一層意思，只說「我也教」。二、「我」教的跟別人教的一樣不一樣？王弼認為方向一致：「我之非強使人從之也，而用夫自然」，人們互相教導，說的也是違背了就會招來凶險。河上公認為正好相反，人之所教是「眾人所教，去弱為強，去柔為剛」，而我教眾人「使去強為弱」。嚴遵也說，眾人的教導是「化弱為強，去微歸顯」，「聖人之教則反之」。本書白話依甲本的字面，不說明教的內容是否相同；下一句的「強良者」可以幫助讀者判斷。",
-   "disputed_note_en": "First, the wording differs. Copy A has \"also weigh and teach others\"; Wang Bi, Heshang Gong and Yan Zun have \"what others teach, I also teach\"; Fu Yi's text has \"that by which others teach me is also that by which I teach others\". Copy A alone has 議, which can be taken literally as weighing the teaching before passing it on; the other texts lack this and say only \"I also teach\". Second, is what \"I\" teach the same as what others teach? For Wang Bi the two agree: \"it is not that I force people to follow it; I use what is so of itself\", and what people teach one another also says that whoever goes against it brings misfortune on himself. For Heshang Gong they are opposites: what others teach is \"what the crowd teaches: leave weakness and be strong, leave softness and be hard\", while I teach the crowd \"to leave strength and be weak\". Yan Zun likewise says that the crowd's teaching is to \"turn the weak into the strong, leave the subtle and go over to the conspicuous\", and \"the teaching of the sage is the reverse of this\". Our 白話 follows the words of copy A and does not say whether the content is the same; the \"people of brute force\" in the next sentence can help the reader judge."
+   "disputed_note": "一、文字不同。帛書是「夕（亦）義（議）而教人」（甲本寫「議」，乙本寫「義」；「夕」據甲本），王弼、河上公、嚴遵本是「人之所教，我亦教之」，傅奕本是「人之所以教我，亦我之所以教人」。帛書多了「義（議）」，可以照字面講成斟酌過再教；別的本子沒有這一層意思，只說「我也教」。二、「我」教的跟別人教的一樣不一樣？王弼認為方向一致：「我之非強使人從之也，而用夫自然」，人們互相教導，說的也是違背了就會招來凶險。河上公認為正好相反，人之所教是「眾人所教，去弱為強，去柔為剛」，而我教眾人「使去強為弱」。嚴遵也說，眾人的教導是「化弱為強，去微歸顯」，「聖人之教則反之」。本書白話依帛書的字面，不說明教的內容是否相同；下一句的「強良者」可以幫助讀者判斷。",
+   "disputed_note_en": "First, the wording differs. The silk has \"also weigh and teach others\"; Wang Bi, Heshang Gong and Yan Zun have \"what others teach, I also teach\"; Fu Yi's text has \"that by which others teach me is also that by which I teach others\". Only the silk copies have this word (議 in copy A, 義 in copy B), which can be taken literally as weighing the teaching before passing it on; the other texts lack this and say only \"I also teach\". Second, is what \"I\" teach the same as what others teach? For Wang Bi the two agree: \"it is not that I force people to follow it; I use what is so of itself\", and what people teach one another also says that whoever goes against it brings misfortune on himself. For Heshang Gong they are opposites: what others teach is \"what the crowd teaches: leave weakness and be strong, leave softness and be hard\", while I teach the crowd \"to leave strength and be weak\". Yan Zun likewise says that the crowd's teaching is to \"turn the weak into the strong, leave the subtle and go over to the conspicuous\", and \"the teaching of the sage is the reverse of this\". Our 白話 follows the words of the silk and does not say whether the content is the same; the \"people of brute force\" in the next sentence can help the reader judge.",
+   "textual_note": "是故人之所教、義而。維基文庫和1980年整理本都當作缺字；2014年整理本據殘片和襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。",
+   "textual_note_en": "Readings: 是故人之所教, 義而. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from a loose fragment and ink offset on a lining sheet. We print them."
   },
   {
    "id": "laozi42-006",
    "paragraph": 3,
-   "text": "〔故強良者不得死〕，吾將以〔為學〕父。",
+   "text": "〔故強良者不得〕死，吾將以為學父。",
    "chars": [
     {
      "c": "〔",
@@ -774,14 +788,13 @@
      "fill": true
     },
     {
-     "c": "死",
-     "zhuyin": "ㄙˇ",
-     "pinyin": "sǐ",
-     "fill": true
-    },
-    {
      "c": "〕",
      "zhuyin": ""
+    },
+    {
+     "c": "死",
+     "zhuyin": "ㄙˇ",
+     "pinyin": "sǐ"
     },
     {
      "c": "，",
@@ -804,24 +817,14 @@
      "pinyin": "yǐ"
     },
     {
-     "c": "〔",
-     "zhuyin": ""
-    },
-    {
      "c": "為",
      "zhuyin": "ㄨㄟˊ",
-     "pinyin": "wéi",
-     "fill": true
+     "pinyin": "wéi"
     },
     {
      "c": "學",
      "zhuyin": "ㄒㄩㄝˊ",
-     "pinyin": "xué",
-     "fill": true
-    },
-    {
-     "c": "〕",
-     "zhuyin": ""
+     "pinyin": "xué"
     },
     {
      "c": "父",
@@ -837,9 +840,9 @@
    "english": "And so people of brute force do not die as people should; I will make of them a father to learn from.",
    "notes": [
     {
-     "term": "故強良者不得死",
-     "zhuyin": "ㄍㄨˋ ㄑㄧㄤˊ ㄌㄧㄤˊ ㄓㄜˇ ㄅㄨˋ ㄉㄜˊ ㄙˇ",
-     "pinyin": "gù qiáng liáng zhě bù dé sǐ",
+     "term": "故強良者不得",
+     "zhuyin": "ㄍㄨˋ ㄑㄧㄤˊ ㄌㄧㄤˊ ㄓㄜˇ ㄅㄨˋ ㄉㄜˊ",
+     "pinyin": "gù qiáng liáng zhě bù dé",
      "gloss": "補字：據甲本。王弼、河上公、傅奕本沒有「故」，作「強梁者不得其死」，比甲本多一個「其」字，意思沒有差別。",
      "gloss_en": "Supplied from: silk copy A. Usage: the received texts lack 故 and have 其 before 死; the meaning is the same."
     },
@@ -858,11 +861,11 @@
      "gloss_en": "Not to get one's proper death, to die before one's time by violence. Usage: it does not mean \"cannot die\"."
     },
     {
-     "term": "為學",
-     "zhuyin": "ㄨㄟˊ ㄒㄩㄝˊ",
-     "pinyin": "wéi xué",
-     "gloss": "補字：據甲本。「為」讀ㄨㄟˊ，當作；和前面的「以」配合，「以（之）為學父」就是「把他當作學父」。要讀成「以為／學父」，不是「為學」（做學問）這個詞。前面的「吾將以」三字，乙本只剩殘跡。",
-     "gloss_en": "Supplied from: silk copy A. To be, serve as; learning. Usage: 為 goes with 以 before it: 以 (之) 為學父, \"take them as the father of learning\"; it is not the phrase 為學 \"to pursue learning\". Only traces remain of 吾將以."
+     "term": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi",
+     "gloss": "當作。和前面的「以」配合，「以（之）為學父」就是「把他當作學父」。要讀成「以為／學父」，不是「為學」（做學問）這個詞。前面的「吾將以」三字，乙本只剩殘跡。",
+     "gloss_en": "To be, serve as. Usage: 為 goes with 以 before it: 以 (之) 為學父, \"take them as the father of learning\"; it is not the phrase 為學 \"to pursue learning\". Only traces remain of 吾將以."
     },
     {
      "term": "學父",
@@ -873,10 +876,12 @@
     }
    ],
    "disputed": true,
-   "disputed_note": "「學父」和「教父」有兩層不同。一、文字：甲本和傅奕本是「學」，從學的人來說；王弼、河上公、嚴遵本是「教」，從教的人來說。二、「父」的意思：河上公說「老子以強梁之人為教，誡之始也」，「父」是開頭，教人就從這一條警戒教起；嚴遵也說「聖人悲之，以為教先」，把它放在教導的最前面。王弼說的是反面的老師：「舉其強梁不得其死以教邪」，「故得其違教之徒，適可以為教父也」，違背教導的人，正好拿來當老師。教育部辭典的「教師」和王弼這一說相近。本書白話依王弼，用甲本的「學」字。",
-   "disputed_note_en": "學父 and 教父 differ in two ways. First, the wording: copy A and Fu Yi's text have 學 \"learning\", from the learner's side; Wang Bi, Heshang Gong and Yan Zun have 教 \"teaching\", from the teacher's side. Second, the meaning of 父 \"father\". Heshang Gong says \"Laozi takes violent people for his teaching, as the beginning of his warnings\": the father is the beginning, and teaching starts from this warning. Yan Zun too says \"the sage grieves over them, and takes this as what comes first in teaching\". Wang Bi speaks of a teacher by bad example: \"he points to the violent, who do not get their proper death, in order to teach\", and \"so when one finds people who go against the teaching, they are just right to serve as the father of teaching\". The dictionary's gloss of 教父, \"teacher\", is close to Wang Bi. Our 白話 follows Wang Bi, with copy A's word 學.",
+   "disputed_note": "「學父」和「教父」有兩層不同。一、文字：帛書兩本和傅奕本是「學」，從學的人來說；王弼、河上公、嚴遵本是「教」，從教的人來說。二、「父」的意思：河上公說「老子以強梁之人為教，誡之始也」，「父」是開頭，教人就從這一條警戒教起；嚴遵也說「聖人悲之，以為教先」，把它放在教導的最前面。王弼說的是反面的老師：「舉其強梁不得其死以教邪」，「故得其違教之徒，適可以為教父也」，違背教導的人，正好拿來當老師。教育部辭典的「教師」和王弼這一說相近。本書白話依王弼，用帛書的「學」字。",
+   "disputed_note_en": "學父 and 教父 differ in two ways. First, the wording: both silk copies and Fu Yi's text have 學 \"learning\", from the learner's side; Wang Bi, Heshang Gong and Yan Zun have 教 \"teaching\", from the teacher's side. Second, the meaning of 父 \"father\". Heshang Gong says \"Laozi takes violent people for his teaching, as the beginning of his warnings\": the father is the beginning, and teaching starts from this warning. Yan Zun too says \"the sage grieves over them, and takes this as what comes first in teaching\". Wang Bi speaks of a teacher by bad example: \"he points to the violent, who do not get their proper death, in order to teach\", and \"so when one finds people who go against the teaching, they are just right to serve as the father of teaching\". The dictionary's gloss of 教父, \"teacher\", is close to Wang Bi. Our 白話 follows Wang Bi, with the silk's word 學.",
    "commentary": "嚴遵：「故強者離道，梁者去神，生主以退，安得長存？」逞強的人離開了道，生命也就待不久。他還舉秦、楚為例，說它們「專制而滅」。",
-   "commentary_en": "Yan Zun: \"So the strong leave the Way and the violent part from the spirit; the master of life withdraws, and how could they last long?\" He gives the states of Qin and Chu as examples, which \"ruled by force and perished\"."
+   "commentary_en": "Yan Zun: \"So the strong leave the Way and the violent part from the spirit; the master of life withdraws, and how could they last long?\" He gives the states of Qin and Chu as examples, which \"ruled by force and perished\".",
+   "textual_note": "死、為學。維基文庫和1980年整理本都當作缺字；2014年整理本據圖版上的殘筆和襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。",
+   "textual_note_en": "Readings: 死, 為學. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from traces of ink on the plate and offset on a lining sheet. We print them."
   }
  ],
  "paragraph_count": 3

@@ -405,8 +405,8 @@
      "term": "胃",
      "zhuyin": "ㄨㄟˋ",
      "pinyin": "wèi",
-     "gloss": "通假：胃 → 謂。說的是、意思是。「胃」平常是腸胃，和說話無關；「謂」以「胃」為聲旁，兩字同音，所以借用。帛書常這樣寫。甲本在下面五句每一句前面都有「胃」，乙本只寫一次，管到五句。",
-     "gloss_en": "Loan character: 胃 → 謂. To mean, to say. Usage: 胃 \"stomach\" is the phonetic part of 謂. Copy A repeats the word before every line; here it is written once and covers all five."
+     "gloss": "通假：胃 → 謂。意思是說。「胃」平常是腸胃，和說話無關；「謂」以「胃」為聲旁，兩字同音，所以借用，帛書常這樣寫。這個字只寫一次，卻管到下面五句：天、地，還有下一句的神、谷、侯王。它的作用像一個冒號，「意思是說：」，後面整串都是它要說的內容。古書沒有標點，要靠句式看出這一串還沒完：五句都是「某毋已怎樣，將（恐）怎樣」，句式不變，就還在「胃」的範圍裡；到「故」字換了句式，才另起一層意思。甲本在五句前面各寫一個「胃」（胃天、胃地、胃神、胃浴、胃侯王），意思一樣，可以作證。",
+     "gloss_en": "Loan character: 胃 → 謂. To mean, \"this means that\". Usage: 胃 \"stomach\" is the phonetic part of 謂. It is written once but governs five lines, like a colon before a list: \"this means: if heaven…, if earth…\", and on through the spirits, the valley, and lords and kings in the next sentence. The repeated pattern, \"X 毋已 …, 將（恐）…\", shows that the list is still going; 故 \"so\" then breaks the pattern and starts a new thought. Copy A writes 胃 again before each of the five lines, with the same meaning."
     },
     {
      "term": "毋已",
@@ -597,6 +597,13 @@
    "baihua": "神不停地靈妙下去，恐怕就要衰竭；山谷不停地充盈下去，就要枯乾；侯王不停地尊貴而高高在上，恐怕就要跌倒。",
    "english": "if the spirits were potent without ever stopping, they would, I fear, give out; if the valley were full without ever stopping, it would run dry; if lords and kings were noble and high without ever stopping, they would, I fear, take a fall.",
    "notes": [
+    {
+     "term": "神、谷、侯王",
+     "zhuyin": "ㄕㄣˊ ㄍㄨˇ ㄏㄡˊ ㄨㄤˊ",
+     "pinyin": "shén gǔ hóu wáng",
+     "gloss": "這三句仍然歸上一句的「胃」（謂，意思是說）管，接著天、地往下數，是同一串的第三、四、五項。乙本沒有再寫「胃」，不是漏字；甲本每一句前面都重寫一次，作「胃神」「胃浴」「胃侯王」。",
+     "gloss_en": "The spirits, the valley, lords and kings. Usage: these three lines still depend on 胃 (謂 \"this means that\") in the sentence above; they are items three, four and five of the list that began with heaven and earth. Copy B does not write 胃 again, and nothing is missing; copy A repeats it before each line."
+    },
     {
      "term": "已霝將",
      "zhuyin": "ㄧˇ ㄌㄧㄥˊ ㄐㄧㄤ",

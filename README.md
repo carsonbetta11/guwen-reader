@@ -1,4 +1,4 @@
-# 莊子 Reader
+# 古文 Reader
 
 A reading app for the Laozi (老子・德道經, usually known as the Daodejing, 道德經) from the Mawangdui silk manuscript B (帛書乙本), chapter by chapter, and for the Inner Chapters of the Zhuangzi (莊子內篇), made from public sources and offered to the Taoist community and to learners of Chinese.
 

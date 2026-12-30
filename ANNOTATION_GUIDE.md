@@ -1,4 +1,4 @@
-# 莊子 Reader — Annotation Guide
+# 古文 Reader — Annotation Guide
 
 Where the project stands, what comes next and ideas for later: [ROADMAP.md](ROADMAP.md).
 

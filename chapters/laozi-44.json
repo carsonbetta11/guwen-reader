@@ -1,0 +1,504 @@
+{
+ "id": "laozi44",
+ "order": 44,
+ "section": "德經",
+ "title": "名與身孰親",
+ "title_full": "名與身孰親（今本第四十四章）",
+ "title_en": "Your Name or Your Self",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，維基文庫釋文（底稿來源未註明），本書另據圖版照片核對；以甲本及嚴遵、河上公、王弼、傅奕各本互校。標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章乙本只剩開頭「名與」兩字，「甚愛必大費，多藏必厚亡」據王弼本，其餘據甲本。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。韓非子〈解老〉〈喻老〉沒有解釋本章，〈六反〉引了「知足不辱，知止不殆」兩句（維基文庫）；郭店竹簡有本章（甲組），但本書沒有查到可靠的釋文，所以不引它的文字。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-30"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi44-001",
+   "paragraph": 1,
+   "text": "名與〔身孰親？身與貨孰多？得與亡孰病？〕",
+   "chars": [
+    {
+     "c": "名",
+     "zhuyin": "ㄇㄧㄥˊ",
+     "pinyin": "míng"
+    },
+    {
+     "c": "與",
+     "zhuyin": "ㄩˇ",
+     "pinyin": "yǔ"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "身",
+     "zhuyin": "ㄕㄣ",
+     "pinyin": "shēn",
+     "fill": true
+    },
+    {
+     "c": "孰",
+     "zhuyin": "ㄕㄨˊ",
+     "pinyin": "shú",
+     "fill": true
+    },
+    {
+     "c": "親",
+     "zhuyin": "ㄑㄧㄣ",
+     "pinyin": "qīn",
+     "fill": true
+    },
+    {
+     "c": "？",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "身",
+     "zhuyin": "ㄕㄣ",
+     "pinyin": "shēn",
+     "fill": true
+    },
+    {
+     "c": "與",
+     "zhuyin": "ㄩˇ",
+     "pinyin": "yǔ",
+     "fill": true
+    },
+    {
+     "c": "貨",
+     "zhuyin": "ㄏㄨㄛˋ",
+     "pinyin": "huò",
+     "fill": true
+    },
+    {
+     "c": "孰",
+     "zhuyin": "ㄕㄨˊ",
+     "pinyin": "shú",
+     "fill": true
+    },
+    {
+     "c": "多",
+     "zhuyin": "ㄉㄨㄛ",
+     "pinyin": "duō",
+     "fill": true
+    },
+    {
+     "c": "？",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "得",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé",
+     "fill": true
+    },
+    {
+     "c": "與",
+     "zhuyin": "ㄩˇ",
+     "pinyin": "yǔ",
+     "fill": true
+    },
+    {
+     "c": "亡",
+     "zhuyin": "ㄨㄤˊ",
+     "pinyin": "wáng",
+     "fill": true
+    },
+    {
+     "c": "孰",
+     "zhuyin": "ㄕㄨˊ",
+     "pinyin": "shú",
+     "fill": true
+    },
+    {
+     "c": "病",
+     "zhuyin": "ㄅㄧㄥˋ",
+     "pinyin": "bìng",
+     "fill": true
+    },
+    {
+     "c": "？",
+     "zhuyin": ""
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "名聲和自身，哪一個更親近？自身和財貨，哪一個更貴重？得到和失去，哪一個更有害？",
+   "english": "Your name or your self, which is closer to you? Your self or your goods, which weighs more? Getting or losing, which does the harm?",
+   "notes": [
+    {
+     "term": "身孰親？身與貨孰多？得與亡孰病？",
+     "zhuyin": "ㄕㄣ ㄕㄨˊ ㄑㄧㄣ ㄕㄣ ㄩˇ ㄏㄨㄛˋ ㄕㄨˊ ㄉㄨㄛ ㄉㄜˊ ㄩˇ ㄨㄤˊ ㄕㄨˊ ㄅㄧㄥˋ",
+     "pinyin": "shēn shú qīn shēn yǔ huò shú duō dé yǔ wáng shú bìng",
+     "gloss": "補字：據甲本。乙本這一章只剩開頭「名與」兩個字，其餘全部殘缺；這一句甲本完整，王弼本文字也相同。",
+     "gloss_en": "Supplied from: silk copy A. Usage: of this whole chapter copy B keeps only the first two characters, 名與. Copy A is complete for this sentence, and the Wang Bi text has the same words."
+    },
+    {
+     "term": "名",
+     "zhuyin": "ㄇㄧㄥˊ",
+     "pinyin": "míng",
+     "gloss": "名聲、名譽。",
+     "gloss_en": "Fame, reputation. Usage: more than a personal name."
+    },
+    {
+     "term": "身",
+     "zhuyin": "ㄕㄣ",
+     "pinyin": "shēn",
+     "gloss": "自身、自己的生命，不只是身體。",
+     "gloss_en": "One's own self, one's life; more than the physical body."
+    },
+    {
+     "term": "孰",
+     "zhuyin": "ㄕㄨˊ",
+     "pinyin": "shú",
+     "gloss": "哪一個，用來在兩者之中比較；教育部釋為「誰」、「何」。句型「A與B孰……」就是「A 和 B，哪一個更……」。",
+     "gloss_en": "Which of the two. Usage: the pattern \"A與B孰X\" asks \"of A and B, which is more X?\""
+    },
+    {
+     "term": "親",
+     "zhuyin": "ㄑㄧㄣ",
+     "pinyin": "qīn",
+     "gloss": "親近、關係密切。王弼：「尚名好高，其身必疏。」看重名聲，就會和自己疏遠。",
+     "gloss_en": "Close, dear. Usage: Wang Bi sets it against 疏 \"distant\": whoever prizes fame grows distant from himself."
+    },
+    {
+     "term": "貨",
+     "zhuyin": "ㄏㄨㄛˋ",
+     "pinyin": "huò",
+     "gloss": "財物的總稱，不只是商品。",
+     "gloss_en": "Goods, wealth of every kind. Usage: wider than the modern \"merchandise\"."
+    },
+    {
+     "term": "多",
+     "zhuyin": "ㄉㄨㄛ",
+     "pinyin": "duō",
+     "gloss": "分量重、值得看重，不是問數量。教育部「多」字有「稱美、稱讚」和「勝、超過」的意思，和這裡相近。河上公、王弼則仍從數量去講，河上公說「財多則害身也」。",
+     "gloss_en": "To count for more, weigh more. Usage: not a question about quantity; 多 can also mean \"to prize\" and \"to surpass\"."
+    },
+    {
+     "term": "亡",
+     "zhuyin": "ㄨㄤˊ",
+     "pinyin": "wáng",
+     "gloss": "失去，和「得」相對；不是「死亡」。",
+     "gloss_en": "To lose, the opposite of 得 \"to get\". Usage: not \"to die\" here."
+    },
+    {
+     "term": "病",
+     "zhuyin": "ㄅㄧㄥˋ",
+     "pinyin": "bìng",
+     "gloss": "有害、造成損害，不是生病。教育部有「損害」一義。",
+     "gloss_en": "Harmful. Usage: not \"ill\"."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「得與亡孰病」的「得」和「亡」，各指得到什麼、失去什麼？王弼說得到的是利，失去的是自己：「得多利而亡其身，何者為病也。」嚴遵說兩邊都是名和貨，反而是得到的有害：「得名得貨，道德不居，神明不留」，失去名和貨，倒能得到道德和神明的幫助。河上公偏重「得」的一面：「好得利則病於行也」，一心求利就會損害品行。依王弼，這是在問利和命哪個要緊；依嚴遵，這是在說一般人以為失去才糟，其實得到才糟。原文只說「得」和「亡」，本書白話照字面翻，不補出是什麼。",
+   "disputed_note_en": "In \"getting or losing, which does the harm\", what is got and what is lost? For Wang Bi, what one gets is profit and what one loses is oneself: \"to gain much profit and lose one's own self: which of these is the harm?\" For Yan Zun both sides are about fame and goods, and it is the getting that harms: \"get fame and get goods, and the Way and its virtue will not dwell with you, the spirit-like and luminous will not stay\"; to lose them is to be helped by these powers. Heshang Gong stresses the side of getting: \"to be fond of gaining profit does harm to one's conduct.\" With Wang Bi the question is whether profit or life matters more; with Yan Zun the point is that people think losing is the bad thing, when really it is getting. The text says only \"getting\" and \"losing\", and our 白話 translates just that, without adding what."
+  },
+  {
+   "id": "laozi44-002",
+   "paragraph": 2,
+   "text": "〔甚愛必大費，多藏必厚亡。〕",
+   "chars": [
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "甚",
+     "zhuyin": "ㄕㄣˋ",
+     "pinyin": "shèn",
+     "fill": true
+    },
+    {
+     "c": "愛",
+     "zhuyin": "ㄞˋ",
+     "pinyin": "ài",
+     "fill": true
+    },
+    {
+     "c": "必",
+     "zhuyin": "ㄅㄧˋ",
+     "pinyin": "bì",
+     "fill": true
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà",
+     "fill": true
+    },
+    {
+     "c": "費",
+     "zhuyin": "ㄈㄟˋ",
+     "pinyin": "fèi",
+     "fill": true
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "多",
+     "zhuyin": "ㄉㄨㄛ",
+     "pinyin": "duō",
+     "fill": true
+    },
+    {
+     "c": "藏",
+     "zhuyin": "ㄘㄤˊ",
+     "pinyin": "cáng",
+     "fill": true
+    },
+    {
+     "c": "必",
+     "zhuyin": "ㄅㄧˋ",
+     "pinyin": "bì",
+     "fill": true
+    },
+    {
+     "c": "厚",
+     "zhuyin": "ㄏㄡˋ",
+     "pinyin": "hòu",
+     "fill": true
+    },
+    {
+     "c": "亡",
+     "zhuyin": "ㄨㄤˊ",
+     "pinyin": "wáng",
+     "fill": true
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "過分愛惜，必定大大耗費；儲藏得多，必定損失得重。",
+   "english": "Love a thing too much and it is sure to cost you dearly; store up much and you are sure to lose heavily.",
+   "notes": [
+    {
+     "term": "甚愛必大費，多藏必厚亡。",
+     "zhuyin": "ㄕㄣˋ ㄞˋ ㄅㄧˋ ㄉㄚˋ ㄈㄟˋ ㄉㄨㄛ ㄘㄤˊ ㄅㄧˋ ㄏㄡˋ ㄨㄤˊ",
+     "pinyin": "shèn ài bì dà fèi duō cáng bì hòu wáng",
+     "gloss": "補字：據王弼本。乙本這裡全缺，甲本只剩頭尾的「甚」和「亡」，中間缺八個字，正好合得上。王弼本前面還有「是故」（所以）兩字，甲本沒有，乙本的空位也容不下，所以不補。",
+     "gloss_en": "Supplied from: the Wang Bi text. Usage: copy B is lost here, and copy A keeps only the first character 甚 and the last 亡; the eight missing between them fit exactly. The Wang Bi text opens with 是故 \"therefore\"; copy A does not have it and copy B has no room for it, so we leave it out."
+    },
+    {
+     "term": "甚",
+     "zhuyin": "ㄕㄣˋ",
+     "pinyin": "shèn",
+     "gloss": "過分、過度。",
+     "gloss_en": "Too much, to excess. Usage: stronger than the modern \"very\"."
+    },
+    {
+     "term": "愛",
+     "zhuyin": "ㄞˋ",
+     "pinyin": "ài",
+     "gloss": "貪愛、捨不得，連上文看，指對名聲和財貨的執著。",
+     "gloss_en": "To be attached to, unable to let go of. Usage: from the lines before, fame and goods are meant."
+    },
+    {
+     "term": "費",
+     "zhuyin": "ㄈㄟˋ",
+     "pinyin": "fèi",
+     "gloss": "耗費、消耗。嚴遵本作「廢」，敗壞。見爭議說明。",
+     "gloss_en": "To spend, use up. Usage: Yan Zun's text has 廢 \"ruin\" instead; see the dispute note."
+    },
+    {
+     "term": "藏",
+     "zhuyin": "ㄘㄤˊ",
+     "pinyin": "cáng",
+     "gloss": "儲存、收藏。讀ㄘㄤˊ，動詞；不讀ㄗㄤˋ（倉庫）。",
+     "gloss_en": "To store up, hoard; read ㄘㄤˊ, a verb."
+    },
+    {
+     "term": "厚",
+     "zhuyin": "ㄏㄡˋ",
+     "pinyin": "hòu",
+     "gloss": "多、大、重，用來形容後面的「亡」。",
+     "gloss_en": "Heavy, great. Usage: it describes the loss, 亡."
+    },
+    {
+     "term": "亡",
+     "zhuyin": "ㄨㄤˊ",
+     "pinyin": "wáng",
+     "gloss": "失去、損失，跟上一句的「亡」同義。教育部收成語「多藏厚亡」，就出自這一句。",
+     "gloss_en": "To lose, loss, as in the last sentence. Usage: the idiom 多藏厚亡 comes from this line."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "愛的是什麼，「大費」又是耗費什麼，注家說法不同。河上公分兩樣講：「甚愛色，費精神。甚愛財，遇禍患。」王弼說的是只想自己占有：「甚愛不與物通，多藏不與物散」，不和別人流通，結果「求之者多，攻之者眾」，要的人、搶的人都多了，所以損失慘重。嚴遵認為連愛自己也算：過分愛惜自身（「甚愛其身」），一味勉強自己，結果是「以損其神」，傷了精神；他的本子作「甚愛必大廢」，不是耗費，而是敗壞。本書白話依王弼本的「費」，照字面講，不限定愛的是什麼。",
+   "disputed_note_en": "The commentators differ on what is loved and what the great cost is. Heshang Gong names two things: \"Love sex too much, and you spend your vital spirit. Love wealth too much, and you meet with disaster.\" Wang Bi speaks of keeping things to oneself: \"to love too much is not to let things circulate; to store up much is not to share things out\", and as a result \"those who want it are many, and those who attack for it are a crowd\", so the loss is heavy. For Yan Zun even loving oneself counts: \"to love one's own person too much\" and keep forcing oneself on is \"thereby to harm one's spirit\"; and his text reads 大廢 \"great ruin\", not \"great cost\". Our 白話 follows the Wang Bi text's 費 and translates it literally, without limiting what is loved.",
+   "commentary": "河上公說，財物藏得多，「生有攻劫之憂，死有掘塚探柩之患」：活著怕人來搶，死了怕人來盜墓。",
+   "commentary_en": "Heshang Gong says of those who store up much: \"Alive, they have the worry of being attacked and robbed; dead, they have the trouble of having their graves dug up and their coffins searched.\""
+  },
+  {
+   "id": "laozi44-003",
+   "paragraph": 2,
+   "text": "〔故知足不辱，知止不殆，可以長久。〕",
+   "chars": [
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù",
+     "fill": true
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "fill": true
+    },
+    {
+     "c": "足",
+     "zhuyin": "ㄗㄨˊ",
+     "pinyin": "zú",
+     "fill": true
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù",
+     "fill": true
+    },
+    {
+     "c": "辱",
+     "zhuyin": "ㄖㄨˋ",
+     "pinyin": "rù",
+     "fill": true
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "fill": true
+    },
+    {
+     "c": "止",
+     "zhuyin": "ㄓˇ",
+     "pinyin": "zhǐ",
+     "fill": true
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù",
+     "fill": true
+    },
+    {
+     "c": "殆",
+     "zhuyin": "ㄉㄞˋ",
+     "pinyin": "dài",
+     "fill": true
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě",
+     "fill": true
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "fill": true
+    },
+    {
+     "c": "長",
+     "zhuyin": "ㄔㄤˊ",
+     "pinyin": "cháng",
+     "fill": true
+    },
+    {
+     "c": "久",
+     "zhuyin": "ㄐㄧㄡˇ",
+     "pinyin": "jiǔ",
+     "fill": true
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "所以知道滿足，就不會受辱；知道停止，就不會遇到危險，可以因此長久。",
+   "english": "So whoever knows what is enough is not shamed, and whoever knows to stop is not endangered; by this one can last long.",
+   "notes": [
+    {
+     "term": "故知足不辱，知止不殆，可以長久。",
+     "zhuyin": "ㄍㄨˋ ㄓ ㄗㄨˊ ㄅㄨˋ ㄖㄨˋ ㄓ ㄓˇ ㄅㄨˋ ㄉㄞˋ ㄎㄜˇ ㄧˇ ㄔㄤˊ ㄐㄧㄡˇ",
+     "pinyin": "gù zhī zú bù rù zhī zhǐ bù dài kě yǐ cháng jiǔ",
+     "gloss": "補字：據甲本。甲本這一句完整。王弼、河上公本沒有開頭的「故」，嚴遵本有。",
+     "gloss_en": "Supplied from: silk copy A, which is complete here. Usage: Wang Bi and Heshang Gong lack the opening 故 \"so\"; Yan Zun's text has it."
+    },
+    {
+     "term": "知足",
+     "zhuyin": "ㄓ ㄗㄨˊ",
+     "pinyin": "zhī zú",
+     "gloss": "知道已經夠了，心裡滿足。「足」是足夠，不是腳。",
+     "gloss_en": "To know that one has enough. Usage: 足 means \"enough\" here, not \"foot\"."
+    },
+    {
+     "term": "不辱",
+     "zhuyin": "ㄅㄨˋ ㄖㄨˋ",
+     "pinyin": "bù rù",
+     "gloss": "不會受到羞辱。動詞「辱」在這裡是被動的意思。",
+     "gloss_en": "Not to be disgraced. Usage: passive in sense, though nothing in the wording marks it."
+    },
+    {
+     "term": "止",
+     "zhuyin": "ㄓˇ",
+     "pinyin": "zhǐ",
+     "gloss": "停止，適可而止。河上公：「知可止，則財利不累於身，聲色不亂於耳目，則身不危殆也。」",
+     "gloss_en": "To stop, to stop in time."
+    },
+    {
+     "term": "殆",
+     "zhuyin": "ㄉㄞˋ",
+     "pinyin": "dài",
+     "gloss": "危險，不是「幾乎」。教育部釋為「危險、不安」。",
+     "gloss_en": "Danger, to be in danger. Usage: not the other sense of 殆, \"almost, probably\"."
+    },
+    {
+     "term": "可以",
+     "zhuyin": "ㄎㄜˇ ㄧˇ",
+     "pinyin": "kě yǐ",
+     "gloss": "可以憑這個。「以」指前面的「知足」和「知止」，比現代的「可以」多一層「藉由」的意思。",
+     "gloss_en": "Can, by this means. Usage: two words, 可 \"can\" and 以 \"by means of (this)\"."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "韓非子〈六反〉引過這兩句，說：「夫以殆辱之故而不求於足之外者，老聃也。」因為怕危險和羞辱而不貪求更多，那是老聃才做得到的；他認為治國不能指望人民都像老聃。河上公：「人能知止足則福祿在己，治身者，神不勞；治國者，民不擾，故可長久。」嚴遵說知足的人「細名輕物」，把名和物都看得輕，所以沒有什麼能玷汙他；最後得到的是「逃利而利我追者也」：躲開利，利反而追上來。",
+   "commentary_en": "Han Feizi quotes these two lines (\"Six Contraries\") and says: \"To seek nothing beyond what is enough, because of danger and disgrace: that is Lao Dan.\" Only a Lao Dan can do that, he thinks, and one cannot govern by expecting the people all to be like him. Heshang Gong: \"If people can know when to stop and what is enough, good fortune rests with them. For one who governs the self, the spirit is not worn out; for one who governs a state, the people are not disturbed; and so it can last long.\" Yan Zun says that those who know what is enough \"count fame as small and things as light\", so that nothing can soil them; and in the end they are people who \"flee from profit, and profit comes chasing after them\"."
+  }
+ ],
+ "paragraph_count": 2
+}

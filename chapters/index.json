@@ -79,6 +79,48 @@
      "title": "上德不德",
      "title_en": "Virtue That Makes Nothing of Itself",
      "file": "chapters/laozi-38.json"
+    },
+    {
+     "id": "laozi39",
+     "order": 39,
+     "title": "昔得一者",
+     "title_en": "These Came by the One",
+     "file": "chapters/laozi-39.json"
+    },
+    {
+     "id": "laozi41",
+     "order": 41,
+     "title": "上士聞道",
+     "title_en": "Those Who Hear of the Way",
+     "file": "chapters/laozi-41.json"
+    },
+    {
+     "id": "laozi40",
+     "order": 40,
+     "title": "反也者",
+     "title_en": "The Motion of the Way",
+     "file": "chapters/laozi-40.json"
+    },
+    {
+     "id": "laozi42",
+     "order": 42,
+     "title": "道生一",
+     "title_en": "From the Way Comes One",
+     "file": "chapters/laozi-42.json"
+    },
+    {
+     "id": "laozi43",
+     "order": 43,
+     "title": "天下之至柔",
+     "title_en": "The Softest Under Heaven",
+     "file": "chapters/laozi-43.json"
+    },
+    {
+     "id": "laozi44",
+     "order": 44,
+     "title": "名與身孰親",
+     "title_en": "Your Name or Your Self",
+     "file": "chapters/laozi-44.json"
     }
    ]
   }

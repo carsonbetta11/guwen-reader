@@ -1,0 +1,40 @@
+# 老子・德道經 第四十章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 反也者，~道之動也。
+Z: ㄈㄢˇ ㄧㄝˇ ㄓㄜˇ ㄉㄠˋ ㄓ ㄉㄨㄥˋ ㄧㄝˇ
+B: 走向反面，是道的運動。
+E: Going over to the opposite: that is the motion of the Way.
+N: 反|ㄈㄢˇ|或通假：反 → 返。走向相反的一面。本書依王弼，照本字「反」（相反）講；另一種講法是「返」，返回，兩字同音，「返」原本就寫作「反」。見爭議說明。|Possible loan: 反 → 返. To turn to the opposite. Usage: this book follows Wang Bi and takes it as written; the other reading is 返 "to return", which was itself first written 反.
+N: 也者|ㄧㄝˇ ㄓㄜˇ|提出一個詞來解說，相當於「所謂……」。「反也者，道之動也」就是「反，是道之動」。王弼、河上公等本沒有兩個「也」，作「反者道之動」，意思不變。|Sets up a word to be explained: "as for …". Usage: 也 at the end closes the statement "A is B". The received texts drop both 也, with the same meaning.
+N: 道之動|ㄉㄠˋ ㄓ ㄉㄨㄥˋ|道的運動、道怎樣動。|The movement of the Way, how it moves.
+D: 「反」有三種講法。王弼講作相反、相對的一面：「高以下為基，貴以賤為本，有以無為用，此其反也」，事物都靠它的反面才成立。河上公講作根本：「反，本也。本者，道之所以動，動生萬物，背之則亡也」。嚴遵說「變化由反」、「為高者卑」，也是走向反面。第三種讀作「返」，返回；現代學者張祥龍認為「反」既有相對相反的意思，也有返回開頭的意思。這幾種講法並不完全衝突：王弼在這一章的最後也說「將欲全有，必反於無也」，那個「反」就是回到。本書白話依王弼對這一句的注，取「反面」的意思。
+DE: 反 is explained in three ways. Wang Bi takes it as the opposite side: "the high takes the low as its foundation, the noble takes the lowly as its root, what is there takes what is not there as its use: this is its 反"; each thing stands only by means of its opposite. Heshang Gong takes it as the root: "反 is the root. The root is that by which the Way moves; its movement gives birth to the ten thousand things, and whoever turns his back on it perishes." Yan Zun says "change comes by way of 反" and "what would be high is brought low", which is also going over to the opposite. The third reading is 返, to return; the modern scholar Zhang Xianglong holds that 反 means both standing opposed and going back to the first state. These do not wholly exclude one another: at the end of this same chapter Wang Bi says "if one wishes to keep whole what is there, one must go back to what is not there", and there 反 does mean "go back". Our 白話 follows Wang Bi's note on this line and takes the sense "the opposite".
+C: 帛書把這一章放在第四十一章後面、第四十二章前面。上一章列舉「明道如費，進道如退」等等，都是看起來相反的例子；這一章接著說「反也者，道之動也」，好像在作總結，再下去就是「道生一」。照帛書的次序讀，前後接得很緊。這是本書的觀察，不是早期注家的說法。
+CE: On the silk this chapter stands after chapter 41 and before chapter 42. The chapter before it lists cases of things that look like their opposites, "the lit way looks murky, the advancing way looks like retreat"; this one goes on, "going over to the opposite: that is the motion of the Way", as if to sum up, and next comes "the Way gives birth to the One". Read in the silk order, the three run closely together. This is our own observation, not something the early commentators say.
+
+---
+T: 〔弱也〕者，~道之用也。
+Z: ㄖㄨㄛˋ ㄧㄝˇ ㄓㄜˇ ㄉㄠˋ ㄓ ㄩㄥˋ ㄧㄝˇ
+B: 柔弱，是道的作用。
+E: Being soft and weak: that is the working of the Way.
+N: 弱也|ㄖㄨㄛˋ ㄧㄝˇ|補字：據甲本。乙本「者」字前面殘缺兩個字，甲本作「弱也者道之用也」，正好補上。|Supplied from: silk copy A. "Weakness, …". Usage: two characters are lost before 者 in copy B, and copy A has the whole line.
+N: 弱|ㄖㄨㄛˋ|柔弱、柔軟，在《老子》裡是好的特質，不是「能力差」。河上公：「柔弱者，道之所常用，故能常久。」|Weak, soft, yielding. Usage: in the Laozi this is a strength, not a defect.
+N: 用|ㄩㄥˋ|作用、功用，在這裡是名詞。|Use, the way something works. Usage: a noun here.
+C: 王弼：「柔弱同通，不可窮極。」堅硬的東西會折斷、會用完；柔弱的東西什麼地方都能通過，所以用不盡。
+CE: Wang Bi: "The soft and weak passes through everything alike and cannot be exhausted." What is hard breaks or is used up; what is soft and weak can get through anywhere, and so there is no end to its use.
+
+@p2
+T: 天下之物生於有，/有〔生〕於无。
+Z: ㄊㄧㄢ ㄒㄧㄚˋ ㄓ ㄨˋ ㄕㄥ ㄩˊ ㄧㄡˇ ㄧㄡˇ ㄕㄥ ㄩˊ ㄨˊ
+B: 天下的事物從「有」生出來，「有」從「無」生出來。
+E: The things of the world are born from what is there; what is there is born from what is not there.
+N: 天下之物|ㄊㄧㄢ ㄒㄧㄚˋ ㄓ ㄨˋ|天下的事物。傅奕本也這樣寫，王弼的注裡也說「天下之物」；王弼、河上公、嚴遵本的經文作「天下萬物」。|The things of the world. Usage: Fu Yi's text agrees; the Wang Bi, Heshang Gong and Yan Zun texts have 天下萬物 "the ten thousand things under heaven".
+N: 於|ㄩˊ|從。「生於有」就是「從有生出來」。|From. Usage: 生於 is "to be born from".
+N: 有|ㄧㄡˇ|存在的、有形的東西，在這裡當名詞用。河上公：「天地有形位，故言生於有也。」|What is there, what has form. Usage: the verb "to have, there is" used as a noun.
+N: 生|ㄕㄥ|補字：據王弼本。這裡帛沒有破損。乙本寫的是「有﹦於无」，「﹦」是重複號，表示前一個字再讀一次，所以是「有，有於无」，沒有「生」字，也沒有空位，是抄手漏寫了。甲本這裡殘缺；王弼、河上公、嚴遵、傅奕本都作「有生於無」。|Supplied from: the Wang Bi text. To be born. Usage: the silk is not damaged here. It reads 有﹦於无, where ﹦ repeats the character before it: 有，有於无, with no 生 and no gap. The scribe left the word out. Copy A is lost here; all the received texts have 有生於無.
+N: 无|ㄨˊ|異體字：无 → 無。沒有形體的，在這裡當名詞用。河上公認為就是道：「道無形，故言生於無也。」|Variant form: 无 → 無. What is not there, the formless; a noun here. Usage: Heshang Gong takes it as the Way, which has no form.
+D: 「有」是不是從「無」生出來，各種本子說法不同。王弼、河上公、嚴遵、傅奕本是兩層：萬物生於有，有生於無。王弼：「有之所始，以無為本」。河上公：萬物從天地生，天地有形，所以說「生於有」；天地又從道生，「道無形，故言生於無也」。嚴遵也說「有生於無，實生於虛」。據現代學者林建德、張祥龍的論文，郭店竹簡只有一個「有」字：天下之物生於有，生於無；有和無並列，沒有哪一個在先。張祥龍整理各家意見：李零等人認為郭店本漏抄了第二個「有」（或漏了重複號），陳鼓應等人直接接受郭店本；張祥龍自己認為第二個「有」是後人加的。林建德則認為兩種說法只是著重點不同。帛書乙本有重複號，明明白白是兩個「有」，雖然漏了「生」字，仍應當是「有生於無」。本書照乙本，講成兩層。
+DE: The texts differ on whether "what is there" is itself born from "what is not there". The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have two steps: things are born from what is there, and what is there is born from what is not there. Wang Bi: "where what is there begins, it takes what is not there as its root." Heshang Gong: the ten thousand things are born from heaven and earth, which have form, hence "born from what is there"; heaven and earth in turn are born from the Way, and "the Way has no form, and so it says born from what is not there". Yan Zun too says "what is there is born from what is not there, the solid is born from the empty". According to papers by the modern scholars Lin Jiande and Zhang Xianglong, the Guodian bamboo text has the word 有 only once: the things of the world are born from what is there, born from what is not there; the two stand side by side and neither comes first. Zhang surveys the opinions: Li Ling and others think that the Guodian scribe left out a second 有 (or the repeat mark), while Chen Guying and others accept the Guodian text as it is; Zhang himself thinks that the second 有 was added later. Lin holds that the two statements differ only in emphasis. Copy B has the repeat mark, so it plainly has 有 twice, and although 生 was left out it must still mean "what is there is born from what is not there". This book follows copy B and takes the line as two steps.

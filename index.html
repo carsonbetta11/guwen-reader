@@ -53,7 +53,7 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 .lead{display:inline-block}
 /* wide: every line fits, so each statement keeps to one line and its halves share a column (layoutVerse) */
 .vwide .ln{white-space:nowrap}
-.vwide .sg{display:inline-block}
+.vwide .sg{display:inline-block;width:max-content}
 /* 白文: the main text run on without our punctuation, lines, stanzas or dispute rings (they show where sentences end) */
 .bw{margin-left:auto;height:34px;padding:0 14px;border:1px solid var(--rule);border-radius:999px;background:var(--paper);font-family:var(--kai);font-size:17px;letter-spacing:.06em}
 .bw:hover{background:var(--hl)}

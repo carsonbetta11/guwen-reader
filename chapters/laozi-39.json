@@ -1,0 +1,1197 @@
+{
+ "id": "laozi39",
+ "order": 39,
+ "section": "德經",
+ "title": "昔得一者",
+ "title_full": "昔得一者（今本第三十九章）",
+ "title_en": "These Came by the One",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，維基文庫釋文（底稿來源未註明），本書另據圖版照片核對；以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法，不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本沒有、由本書補上的字：先據甲本，甲本也殘缺時才據王弼本或傅奕本；本章兩處都據甲本。帛書兩本都沒有「萬物得一以生」和「萬物無以生將恐滅」兩句，不補。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《莊子．至樂》據王先謙《莊子集解》。現代學者的說法據劉天華、劉梓寧討論本章「玉」「石」的論文（《中國道教》2023年第6期）查證，高亨、張松如的意見由該文轉引；劉師培、高延第的意見由朱謙之《老子校釋》轉引；王念孫的意見見《讀書雜志餘編》（維基文庫）。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-30"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi39-001",
+   "paragraph": 1,
+   "text": "昔得一者，天得一以清，地得一以寧，神得一以霝，浴得一盈，侯王得一以為天下正。",
+   "chars": [
+    {
+     "c": "昔",
+     "zhuyin": "ㄒㄧˊ",
+     "pinyin": "xí"
+    },
+    {
+     "c": "得",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "一",
+     "zhuyin": "ㄧ",
+     "pinyin": "yī"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān",
+     "al": true
+    },
+    {
+     "c": "得",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "一",
+     "zhuyin": "ㄧ",
+     "pinyin": "yī"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "清",
+     "zhuyin": "ㄑㄧㄥ",
+     "pinyin": "qīng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "地",
+     "zhuyin": "ㄉㄧˋ",
+     "pinyin": "dì",
+     "al": true
+    },
+    {
+     "c": "得",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "一",
+     "zhuyin": "ㄧ",
+     "pinyin": "yī"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "寧",
+     "zhuyin": "ㄋㄧㄥˊ",
+     "pinyin": "níng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "神",
+     "zhuyin": "ㄕㄣˊ",
+     "pinyin": "shén",
+     "al": true
+    },
+    {
+     "c": "得",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "一",
+     "zhuyin": "ㄧ",
+     "pinyin": "yī"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "霝",
+     "zhuyin": "ㄌㄧㄥˊ",
+     "pinyin": "líng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "浴",
+     "zhuyin": "ㄍㄨˇ",
+     "pinyin": "gǔ",
+     "al": true
+    },
+    {
+     "c": "得",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "一",
+     "zhuyin": "ㄧ",
+     "pinyin": "yī"
+    },
+    {
+     "c": "盈",
+     "zhuyin": "ㄧㄥˊ",
+     "pinyin": "yíng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "侯",
+     "zhuyin": "ㄏㄡˊ",
+     "pinyin": "hóu",
+     "al": true
+    },
+    {
+     "c": "王",
+     "zhuyin": "ㄨㄤˊ",
+     "pinyin": "wáng"
+    },
+    {
+     "c": "得",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "一",
+     "zhuyin": "ㄧ",
+     "pinyin": "yī"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "正",
+     "zhuyin": "ㄓㄥˋ",
+     "pinyin": "zhèng"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "從前得到「一」的：天得到一，因而清明；地得到一，因而安寧；神得到一，因而靈妙；山谷得到一，就充盈；侯王得到一，因而使天下平正。",
+   "english": "These came by the One long ago: heaven came by the One, and by it was clear; earth came by the One, and by it was at rest; the spirits came by the One, and by it were potent; the valley came by the One and was full; lords and kings came by the One, and by it made all under heaven level and true.",
+   "notes": [
+    {
+     "term": "昔得一者",
+     "zhuyin": "ㄒㄧˊ ㄉㄜˊ ㄧ ㄓㄜˇ",
+     "pinyin": "xí dé yī zhě",
+     "gloss": "從前得到「一」的那些。這是總提，下面逐一說明是哪些。甲本和王弼、河上公、傅奕本都作「昔之得一者」，乙本沒有「之」，意思不變。",
+     "gloss_en": "Those that came by the One long ago. Usage: a heading for the lines that follow; the other copies have 昔之得一者, with the same meaning."
+    },
+    {
+     "term": "一",
+     "zhuyin": "ㄧ",
+     "pinyin": "yī",
+     "gloss": "河上公說是「道之子」，嚴遵也說「一者，道之子」；王弼說是「數之始而物之極也」，數目的開端、萬物的極致。都不只是數目字。下文第四十二章說「道生一」。",
+     "gloss_en": "The One. Usage: not just a number. Heshang Gong and Yan Zun call it the child of the Way; Wang Bi, the beginning of number and the ultimate of things. Chapter 42 says that the Way gives birth to the One."
+    },
+    {
+     "term": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "gloss": "因而、憑這個。「得一以清」就是「得一，以之清」，省去了代詞。「浴得一盈」少一個「以」，甲本和其他本子這裡都有，意思相同。",
+     "gloss_en": "And by that, and so. Usage: short for 以之 \"by means of it\". The valley line lacks 以 in this copy; the others have it."
+    },
+    {
+     "term": "霝",
+     "zhuyin": "ㄌㄧㄥˊ",
+     "pinyin": "líng",
+     "gloss": "通假：霝 → 靈。靈妙、有神效。「霝」本來是降雨、雨落，跟「神靈」是兩個意思；「靈」字以「霝」為聲旁，兩字同音，所以借用。證據：王弼、河上公、嚴遵、傅奕本都作「靈」。甲本同樣寫「霝」。",
+     "gloss_en": "Loan character: 霝 → 靈. Potent, having spiritual power. Usage: 霝 \"rain falling\" is the phonetic part of 靈 and has the same sound; copy A writes it too."
+    },
+    {
+     "term": "浴",
+     "zhuyin": "ㄍㄨˇ",
+     "pinyin": "gǔ",
+     "gloss": "通假：浴 → 谷。山谷。讀ㄍㄨˇ，不讀ㄩˋ。「浴」平常是洗澡，和山谷無關；它以「谷」為聲旁，所以可以借用（「谷」字也另有ㄩˋ一音）。證據：乙本下一句同樣的位置就寫「谷」，王弼等本兩處都作「谷」；甲本兩處都寫「浴」。教育部辭典「浴」沒有這個音義。",
+     "gloss_en": "Loan character: 浴 → 谷. Valley; read ㄍㄨˇ, not ㄩˋ. Usage: 浴 \"to bathe\" has 谷 as its phonetic part. This very copy writes 谷 in the matching line below."
+    },
+    {
+     "term": "侯王",
+     "zhuyin": "ㄏㄡˊ ㄨㄤˊ",
+     "pinyin": "hóu wáng",
+     "gloss": "諸侯和天子，泛指統治者。",
+     "gloss_en": "Feudal lords and kings, rulers in general."
+    },
+    {
+     "term": "以為天下正",
+     "zhuyin": "ㄧˇ ㄨㄟˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄓㄥˋ",
+     "pinyin": "yǐ wéi tiān xià zhèng",
+     "gloss": "憑這個使天下平正。河上公：「言侯王得一故能為天下平正。」這裡的「以為」是「以之為」，不是現代的「以為」（認為）。甲本作「而以為正」，沒有「天下」兩字。「正」見爭議說明。",
+     "gloss_en": "And by it make all under heaven level and true. Usage: 以為 is 以之為 \"by this, make\", not the modern word \"to think\". Copy A has only 而以為正, without 天下."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這裡有兩處文字不同。一、王弼、河上公、嚴遵、傅奕本在「谷」和「侯王」之間多一句「萬物得一以生」，下文也多一句「萬物無以生將恐滅」；帛書兩本都沒有。河上公的注說「謂下六事也」，已經把萬物算在裡面。嚴遵本的經文雖然也有這兩句，他的說解卻說「凡此五者」，接著逐一講的是天、地、神、谷、侯王，沒有萬物，和帛書相合。有這兩句，「一」就直接管到所有的生命；沒有，就只說這五種。本書照帛書，不補。二、「正」，河上公本同，解作「平正」；王弼、嚴遵、傅奕本作「貞」。清代王念孫認為王弼本的「貞」是「正」的借字，而「正」是「君長之義，非平正之義也」：照他講，是侯王得到一，因而成為天下的君主，下文的「貴高」正好接著這個意思。帛書兩本都作「正」；嚴遵的說解也寫「侯王之性得一之正」，又說「萬物自正」。本書依河上公講。",
+   "disputed_note_en": "Two differences of wording. First, the Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have one more line between the valley and the kings, \"the ten thousand things came by the One, and by it lived\", and below another to match, \"if the ten thousand things had nothing by which to live, they would, I fear, perish\". Neither silk copy has them. Heshang Gong's note speaks of \"the six matters below\", so he already counts the ten thousand things. Yan Zun's text contains the lines too, but his explanation speaks of \"all these five\", and the five he then goes through one by one are heaven, earth, the spirits, the valley, and lords and kings, with no \"ten thousand things\", which agrees with the silk. With the two lines, the One reaches directly to every living thing; without them, only these five are named. This book follows the silk text and does not supply them. Second, 正: Heshang Gong's text has it too and explains it as \"level and true\"; the Wang Bi, Yan Zun and Fu Yi texts have 貞. Wang Niansun (Qing) holds that 貞 in the Wang Bi text is a loan for 正, and that 正 has \"the sense of ruler, not the sense of level and true\": on his reading lords and kings came by the One and so became the rulers of all under heaven, and \"noble and high\" further on picks this up. Both silk copies have 正; Yan Zun's explanation also writes \"the nature of lords and kings comes by the correctness of the One\", and says that \"the ten thousand things become correct of themselves\". This book follows Heshang Gong.",
+   "commentary": "王弼：「各是一物之生，所以為主也。」天、地、神、谷、侯王各不相同，讓它們成為自己的卻是同一個「一」。嚴遵說天「無心無意，無為無事，以順其性」：天並沒有刻意要清，清是得到一以後自然的樣子。",
+   "commentary_en": "Wang Bi: \"In each case it is what gives that thing its life, and so it is the master.\" Heaven, earth, the spirits, the valley and the kings are all different, yet what makes each of them itself is the same One. Yan Zun says of heaven that it is \"without mind and without intention, does nothing and has no business, and so goes along with its nature\": heaven does not set out to be clear; clearness is simply how it is once it has the One."
+  },
+  {
+   "id": "laozi39-002",
+   "paragraph": 2,
+   "text": "亓至也，胃天毋已清將恐蓮，地毋已寧將恐發，",
+   "chars": [
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "至",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān",
+     "al": true
+    },
+    {
+     "c": "毋",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "已",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "清",
+     "zhuyin": "ㄑㄧㄥ",
+     "pinyin": "qīng"
+    },
+    {
+     "c": "將",
+     "zhuyin": "ㄐㄧㄤ",
+     "pinyin": "jiāng"
+    },
+    {
+     "c": "恐",
+     "zhuyin": "ㄎㄨㄥˇ",
+     "pinyin": "kǒng"
+    },
+    {
+     "c": "蓮",
+     "zhuyin": "ㄌㄧㄝˋ",
+     "pinyin": "liè"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "地",
+     "zhuyin": "ㄉㄧˋ",
+     "pinyin": "dì",
+     "al": true
+    },
+    {
+     "c": "毋",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "已",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "寧",
+     "zhuyin": "ㄋㄧㄥˊ",
+     "pinyin": "níng"
+    },
+    {
+     "c": "將",
+     "zhuyin": "ㄐㄧㄤ",
+     "pinyin": "jiāng"
+    },
+    {
+     "c": "恐",
+     "zhuyin": "ㄎㄨㄥˇ",
+     "pinyin": "kǒng"
+    },
+    {
+     "c": "發",
+     "zhuyin": "ㄈㄚ",
+     "pinyin": "fā"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "把這個道理推到底，說的是：天不停地清下去，恐怕就要裂開；地不停地安寧下去，恐怕就要迸發；",
+   "english": "Carried to its end, this means: if heaven were clear without ever stopping, it would, I fear, split; if earth were at rest without ever stopping, it would, I fear, burst;",
+   "notes": [
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。它的，指上面說的這件事。教育部辭典說「亓」是「其的古字」。",
+     "gloss_en": "Variant form: 亓 → 其. Its. Usage: points back to what has just been said."
+    },
+    {
+     "term": "至",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì",
+     "gloss": "通假：至 → 致。推到底、推到極點。「致」有「極盡、窮究」的意思。兩字同音，「致」以「至」為聲旁，意思也相近：「至」是到達，「致」是使它到達。證據：甲本作「亓致之也」，王弼、河上公本作「其致之」。乙本照本字「至」（到了極點）講也通，意思差不多。",
+     "gloss_en": "Loan character: 至 → 致. To carry something to its end. Usage: 至 is \"to reach\", 致 \"to make reach\"; the sound is the same and copy A writes 致之. Read as written (\"at its extreme\") the sense is nearly the same."
+    },
+    {
+     "term": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "gloss": "通假：胃 → 謂。說的是、意思是。「胃」平常是腸胃，和說話無關；「謂」以「胃」為聲旁，兩字同音，所以借用。帛書常這樣寫。甲本在下面五句每一句前面都有「胃」，乙本只寫一次，管到五句。",
+     "gloss_en": "Loan character: 胃 → 謂. To mean, to say. Usage: 胃 \"stomach\" is the phonetic part of 謂. Copy A repeats the word before every line; here it is written once and covers all five."
+    },
+    {
+     "term": "毋已",
+     "zhuyin": "ㄨˊ ㄧˇ",
+     "pinyin": "wú yǐ",
+     "gloss": "不停止。「已」是停止，教育部引《詩經》「風雨如晦，雞鳴不已」；「毋」在這裡就是「不」。王弼、河上公等本作「無以」，是另一個意思，見爭議說明。",
+     "gloss_en": "Without stopping. Usage: 已 is \"to stop\", 毋 \"not\". The received texts have 無以 \"to have nothing by which\", which is a different statement; see the dispute note."
+    },
+    {
+     "term": "蓮",
+     "zhuyin": "ㄌㄧㄝˋ",
+     "pinyin": "liè",
+     "gloss": "通假：蓮 → 裂。裂開。讀ㄌㄧㄝˋ，不讀ㄌㄧㄢˊ。「蓮」平常是荷花，和「裂」的意思無關，是借音，兩字聲母相同。證據：王弼、河上公、嚴遵、傅奕本都作「裂」；甲本這個字殘缺。教育部辭典「蓮」沒有這個音義。",
+     "gloss_en": "Loan character: 蓮 → 裂. To split open; read ㄌㄧㄝˋ, not ㄌㄧㄢˊ. Usage: 蓮 \"lotus\" is borrowed for its sound. All the received texts have 裂; the character is lost in copy A."
+    },
+    {
+     "term": "發",
+     "zhuyin": "ㄈㄚ",
+     "pinyin": "fā",
+     "gloss": "或通假：發 → 廢。迸發、發洩。河上公：「將恐發洩不為地」，嚴遵說「為寧得發。山川崩絕」。本書照本字講，讀ㄈㄚ。清末民初的劉師培認為「發」是「廢」（ㄈㄟˋ）的省寫，意思是崩塌、毀壞；「廢」以「發」為聲旁。兩種講法都是大地毀壞。",
+     "gloss_en": "Possible loan: 發 → 廢. To burst forth, give vent. Usage: this book takes it as written, with Heshang Gong. Liu Shipei (late Qing to early Republic) reads it as 廢 ㄈㄟˋ \"to collapse\", a character that has 發 as its phonetic part."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「毋已」和「無以」一字之差，意思不同。帛書兩本作「毋已」：不停地清，清過了頭，就會裂開，毛病在不知停止。王弼、河上公、嚴遵、傅奕本作「無以」：沒有可以用來清的東西，也就是失去了「一」，才會裂開。有意思的是，河上公的經文是「無以」，注卻說「不可但欲清明無已時，將恐分裂不為天」，「無已時」正是帛書的意思。王弼說「用一以致清耳，非用清以清也」，只顧守著「清」本身就會裂；嚴遵說「使天有為，動不順一」，就會「為清得裂」。帛書的「已」會不會只是「以」的借字？兩本在這一章裡，「得一以清」都寫「以」，「毋已」都寫「已」，分得很清楚，應當是兩個詞。「亓至也」也有不同講法：王弼連著上文，說是「各以其一致此清、寧、靈、盈、生、貞」；河上公連著下文，說「致，誡也」，是告誡。帛書後面緊接著「胃」（謂），應當連下文。本書白話依帛書的「毋已」和河上公的注。",
+   "disputed_note_en": "毋已 and 無以 look alike but say different things. Both silk copies have 毋已: if heaven goes on being clear without stopping, it overdoes it and splits; the fault is not knowing when to stop. The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have 無以: if heaven has nothing by which to be clear, that is, if it loses the One, it splits. Interestingly, Heshang Gong's text has 無以, yet his note says \"it must not simply wish to be clear and bright without any time of stopping, or it would, I fear, split apart and not be heaven\"; \"without any time of stopping\" is just what the silk says. Wang Bi says \"it is the One that is used to bring about clearness; clearness is not used to be clear\": whoever only holds on to clearness itself will split. Yan Zun says \"suppose that heaven acted on purpose and its movement did not follow the One\", then \"aiming at clearness, it gets splitting\". Could 已 on the silk be no more than a loan for 以? In this chapter both copies write 以 in \"by it was clear\" and 已 in 毋已, and keep them apart, so they should be two different words. 亓至也 is also taken in different ways. Wang Bi joins it to what comes before: \"each by its One brings about this clearness, rest, potency, fullness, life and correctness.\" Heshang Gong joins it to what follows and says 致 \"is to warn\". On the silk the word 胃 \"it means\" comes straight after, so the phrase should go with what follows. Our 白話 follows the silk's 毋已 and Heshang Gong's note.",
+   "commentary": "河上公：「言天當有陰陽弛張，晝夜更用」。有晴也有陰，有白天也有黑夜，天才是天；只要清明的一面，不許它停，天就壞了。",
+   "commentary_en": "Heshang Gong: \"It means that heaven should have yin and yang, slackening and tightening, with day and night taking turns.\" Heaven is heaven because it has clear and cloudy, day and night; to want only its bright side, without ever a stop, would ruin it."
+  },
+  {
+   "id": "laozi39-003",
+   "paragraph": 2,
+   "text": "神毋〔已霝將〕恐歇，谷毋已〔盈〕將渴，侯王毋已貴以高將恐蹶。",
+   "chars": [
+    {
+     "c": "神",
+     "zhuyin": "ㄕㄣˊ",
+     "pinyin": "shén",
+     "al": true
+    },
+    {
+     "c": "毋",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "已",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "fill": true
+    },
+    {
+     "c": "霝",
+     "zhuyin": "ㄌㄧㄥˊ",
+     "pinyin": "líng",
+     "fill": true
+    },
+    {
+     "c": "將",
+     "zhuyin": "ㄐㄧㄤ",
+     "pinyin": "jiāng",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "恐",
+     "zhuyin": "ㄎㄨㄥˇ",
+     "pinyin": "kǒng"
+    },
+    {
+     "c": "歇",
+     "zhuyin": "ㄒㄧㄝ",
+     "pinyin": "xiē"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "谷",
+     "zhuyin": "ㄍㄨˇ",
+     "pinyin": "gǔ",
+     "al": true
+    },
+    {
+     "c": "毋",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "已",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "盈",
+     "zhuyin": "ㄧㄥˊ",
+     "pinyin": "yíng",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "將",
+     "zhuyin": "ㄐㄧㄤ",
+     "pinyin": "jiāng"
+    },
+    {
+     "c": "渴",
+     "zhuyin": "ㄐㄧㄝˊ",
+     "pinyin": "jié"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "侯",
+     "zhuyin": "ㄏㄡˊ",
+     "pinyin": "hóu",
+     "al": true
+    },
+    {
+     "c": "王",
+     "zhuyin": "ㄨㄤˊ",
+     "pinyin": "wáng"
+    },
+    {
+     "c": "毋",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "已",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "貴",
+     "zhuyin": "ㄍㄨㄟˋ",
+     "pinyin": "guì"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "高",
+     "zhuyin": "ㄍㄠ",
+     "pinyin": "gāo"
+    },
+    {
+     "c": "將",
+     "zhuyin": "ㄐㄧㄤ",
+     "pinyin": "jiāng"
+    },
+    {
+     "c": "恐",
+     "zhuyin": "ㄎㄨㄥˇ",
+     "pinyin": "kǒng"
+    },
+    {
+     "c": "蹶",
+     "zhuyin": "ㄐㄩㄝˊ",
+     "pinyin": "jué"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "神不停地靈妙下去，恐怕就要衰竭；山谷不停地充盈下去，就要枯乾；侯王不停地尊貴而高高在上，恐怕就要跌倒。",
+   "english": "if the spirits were potent without ever stopping, they would, I fear, give out; if the valley were full without ever stopping, it would run dry; if lords and kings were noble and high without ever stopping, they would, I fear, take a fall.",
+   "notes": [
+    {
+     "term": "已霝將",
+     "zhuyin": "ㄧˇ ㄌㄧㄥˊ ㄐㄧㄤ",
+     "pinyin": "yǐ líng jiāng",
+     "gloss": "補字：據甲本。乙本「神毋」和「恐歇」之間殘缺三個字，甲本作「胃神毋已霝將恐歇」，字數正合。「已」是停止，「將」是就要。",
+     "gloss_en": "Supplied from: silk copy A. \"…stop being potent, would…\". Usage: three characters are lost here in copy B, and the three from copy A fit the gap."
+    },
+    {
+     "term": "霝",
+     "zhuyin": "ㄌㄧㄥˊ",
+     "pinyin": "líng",
+     "gloss": "通假：霝 → 靈。靈妙，同上一句的「神得一以霝」。",
+     "gloss_en": "Loan character: 霝 → 靈. Potent, as in the line above."
+    },
+    {
+     "term": "盈",
+     "zhuyin": "ㄧㄥˊ",
+     "pinyin": "yíng",
+     "gloss": "補字：據甲本。甲本整句是「浴毋已盈將恐渴」。從照片上的間距看，乙本在「已」和「渴」之間只容得下「盈將」兩個字，所以抄手寫的是「將渴」，沒有「恐」，跟前後平行的四句不同。本書不補「恐」。",
+     "gloss_en": "Supplied from: silk copy A. Full. Usage: copy A has 將恐渴 here. By the spacing on the photograph copy B has room only for 盈將, so its scribe wrote 將渴 without 恐, unlike the four parallel lines. We do not add 恐."
+    },
+    {
+     "term": "毋已",
+     "zhuyin": "ㄨˊ ㄧˇ",
+     "pinyin": "wú yǐ",
+     "gloss": "不停止，同上文。這三句王弼等本也都作「無以」，見上一句的爭議說明。",
+     "gloss_en": "Without stopping, as above. Usage: here too the received texts have 無以; see the dispute note on the previous sentence."
+    },
+    {
+     "term": "歇",
+     "zhuyin": "ㄒㄧㄝ",
+     "pinyin": "xiē",
+     "gloss": "衰竭、消散，不是現代的「休息」。教育部收有「竭盡、凋零、衰敗」一義。河上公：「將恐虛歇不為神」。乙本「恐」字照片上只剩殘筆，據維基文庫釋文，和甲本相合。",
+     "gloss_en": "To give out, fade away. Usage: not the modern \"to take a rest\". Only traces of 恐 remain on the silk; the reading agrees with copy A."
+    },
+    {
+     "term": "渴",
+     "zhuyin": "ㄐㄧㄝˊ",
+     "pinyin": "jié",
+     "gloss": "古今字：渴 → 竭。乾涸、水盡。讀ㄐㄧㄝˊ，不讀ㄎㄜˇ。「水盡」原是「渴」字自己的意思，教育部「渴」讀ㄐㄧㄝˊ時解作「乾涸、枯竭」，引《廣韻》「渴，水盡也」；後來這個意思多寫成「竭」，「渴」專指口渴。王弼等本作「竭」，甲本也寫「渴」。",
+     "gloss_en": "Older form: 渴 → 竭. To run dry; read ㄐㄧㄝˊ, not ㄎㄜˇ. Usage: \"water used up\" is an old sense of 渴 itself; later 竭 took it over and 渴 was left with \"thirsty\"."
+    },
+    {
+     "term": "貴以高",
+     "zhuyin": "ㄍㄨㄟˋ ㄧˇ ㄍㄠ",
+     "pinyin": "guì yǐ gāo",
+     "gloss": "尊貴而且高高在上。「以」在這裡連接兩個形容詞，相當於「而」。甲本這裡殘缺；王弼、河上公本作「侯王無以貴高」，傅奕本作「王侯無以為貞，而貴高」。",
+     "gloss_en": "Noble and high. Usage: 以 here joins two adjectives, like 而 \"and\"."
+    },
+    {
+     "term": "蹶",
+     "zhuyin": "ㄐㄩㄝˊ",
+     "pinyin": "jué",
+     "gloss": "跌倒，比喻垮臺、失去地位。河上公：「將恐顛蹶失其位」。讀ㄐㄩㄝˊ，不讀ㄐㄩㄝˇ（踢）。",
+     "gloss_en": "To stumble and fall; here, to lose one's position. Usage: read ㄐㄩㄝˊ; read ㄐㄩㄝˇ it means \"to kick\"."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "河上公：「言侯王當屈己以下人，汲汲求賢，不可但欲貴高於人無已時」。前面四句都是比喻，要說的是最後這一句：地位高的人一味求高，就會摔下來。",
+   "commentary_en": "Heshang Gong: \"It means that lords and kings should humble themselves below others and be eager in seeking the worthy; they must not simply wish to be nobler and higher than others without any time of stopping.\" The four earlier lines lead up to this last one: those in high position who want nothing but height will fall."
+  },
+  {
+   "id": "laozi39-004",
+   "paragraph": 3,
+   "text": "故必貴以賤為本，必高矣而以下為基。",
+   "chars": [
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "必",
+     "zhuyin": "ㄅㄧˋ",
+     "pinyin": "bì"
+    },
+    {
+     "c": "貴",
+     "zhuyin": "ㄍㄨㄟˋ",
+     "pinyin": "guì"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "賤",
+     "zhuyin": "ㄐㄧㄢˋ",
+     "pinyin": "jiàn"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "本",
+     "zhuyin": "ㄅㄣˇ",
+     "pinyin": "běn"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "必",
+     "zhuyin": "ㄅㄧˋ",
+     "pinyin": "bì"
+    },
+    {
+     "c": "高",
+     "zhuyin": "ㄍㄠ",
+     "pinyin": "gāo"
+    },
+    {
+     "c": "矣",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "基",
+     "zhuyin": "ㄐㄧ",
+     "pinyin": "jī"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "所以，一定要尊貴的話，就得拿卑賤做根本；一定要高的話，就得拿低下做地基。",
+   "english": "So whoever is set on being noble takes the lowly as the root; whoever is set on being high takes what is below as the foundation.",
+   "notes": [
+    {
+     "term": "必",
+     "zhuyin": "ㄅㄧˋ",
+     "pinyin": "bì",
+     "gloss": "一定要。河上公的注說「言必欲尊貴，當以薄賤為本」，正好用來講這個「必」字；但王弼、河上公本的經文都沒有「必」，作「故貴以賤為本，高以下為基」。甲本兩句都有「必」。",
+     "gloss_en": "Must, be determined to. Usage: the received texts lack 必, but Heshang Gong's note, \"it means that if you are determined to be honored\", fits it exactly. Copy A has it in both lines."
+    },
+    {
+     "term": "以……為",
+     "zhuyin": "ㄧˇ ㄨㄟˊ",
+     "pinyin": "yǐ wéi",
+     "gloss": "拿……當作。「以賤為本」就是把賤當作根本。",
+     "gloss_en": "To take … as …. Usage: a fixed pattern: 以 A 為 B."
+    },
+    {
+     "term": "賤",
+     "zhuyin": "ㄐㄧㄢˋ",
+     "pinyin": "jiàn",
+     "gloss": "地位低，是「貴」的反面，沒有現代罵人的意思。",
+     "gloss_en": "Low in rank, the opposite of 貴. Usage: not a term of abuse here."
+    },
+    {
+     "term": "矣而",
+     "zhuyin": "ㄧˇ ㄦˊ",
+     "pinyin": "yǐ ér",
+     "gloss": "「矣」在這裡表示停頓，「而」是「就、則」。甲本前一句也有「而」，作「必貴而以賤為本」。",
+     "gloss_en": "矣 marks a pause and 而 means \"then\". Usage: \"if it must be high, then…\"."
+    },
+    {
+     "term": "基",
+     "zhuyin": "ㄐㄧ",
+     "pinyin": "jī",
+     "gloss": "地基。河上公：「猶築牆造功，因卑成高，下不堅固，後必傾危。」",
+     "gloss_en": "Foundation. Usage: Heshang Gong compares it to building a wall: it rises from what is low, and if the bottom is not firm it will topple."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "王弼：「清不足貴，盈不足多，貴在其母，而母無貴形。」清、盈、高、貴都是結果，可貴的是生出它們的「母」；而這個母，外表上看不出尊貴。",
+   "commentary_en": "Wang Bi: \"Clearness is not worth prizing, fullness is not worth esteeming; what is to be prized is the mother, and the mother has no noble form.\" Clearness, fullness, height and nobility are all results. What deserves to be prized is the mother that gives birth to them, and nothing about her outward look is noble."
+  },
+  {
+   "id": "laozi39-005",
+   "paragraph": 3,
+   "text": "夫是以侯王自胃孤、寡、不穀。",
+   "chars": [
+    {
+     "c": "夫",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "侯",
+     "zhuyin": "ㄏㄡˊ",
+     "pinyin": "hóu"
+    },
+    {
+     "c": "王",
+     "zhuyin": "ㄨㄤˊ",
+     "pinyin": "wáng"
+    },
+    {
+     "c": "自",
+     "zhuyin": "ㄗˋ",
+     "pinyin": "zì"
+    },
+    {
+     "c": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "br": "line"
+    },
+    {
+     "c": "孤",
+     "zhuyin": "ㄍㄨ",
+     "pinyin": "gū"
+    },
+    {
+     "c": "、",
+     "zhuyin": ""
+    },
+    {
+     "c": "寡",
+     "zhuyin": "ㄍㄨㄚˇ",
+     "pinyin": "guǎ"
+    },
+    {
+     "c": "、",
+     "zhuyin": ""
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "穀",
+     "zhuyin": "ㄍㄨˇ",
+     "pinyin": "gǔ"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "正因為這樣，侯王才自稱「孤」、「寡」、「不穀」。",
+   "english": "This is why lords and kings call themselves \"orphaned\", \"bereft\", \"not good\".",
+   "notes": [
+    {
+     "term": "夫是以",
+     "zhuyin": "ㄈㄨˊ ㄕˋ ㄧˇ",
+     "pinyin": "fú shì yǐ",
+     "gloss": "正因為這樣，所以。「夫」放在句首，提起下文，讀ㄈㄨˊ。",
+     "gloss_en": "It is for this reason that. Usage: 夫, read ㄈㄨˊ, is an opening particle."
+    },
+    {
+     "term": "自胃",
+     "zhuyin": "ㄗˋ ㄨㄟˋ",
+     "pinyin": "zì wèi",
+     "gloss": "通假：胃 → 謂。自稱。「謂」在這裡是稱呼、叫做。河上公、嚴遵、傅奕本作「自謂」，王弼本作「自稱」。",
+     "gloss_en": "Loan character: 胃 → 謂. To call oneself. Usage: 謂 here is \"to call, to name\"."
+    },
+    {
+     "term": "孤",
+     "zhuyin": "ㄍㄨ",
+     "pinyin": "gū",
+     "gloss": "古代王侯的自稱。本義是沒有父親或父母的孩子。",
+     "gloss_en": "\"The orphan\", a ruler's humble word for himself. Usage: literally a fatherless child."
+    },
+    {
+     "term": "寡",
+     "zhuyin": "ㄍㄨㄚˇ",
+     "pinyin": "guǎ",
+     "gloss": "古代王侯的自稱，也說「寡人」。本義是少；也指死了丈夫的婦女。",
+     "gloss_en": "\"The bereft one\", a ruler's humble word for himself, also 寡人. Usage: literally \"few\"; also a widow."
+    },
+    {
+     "term": "不穀",
+     "zhuyin": "ㄅㄨˋ ㄍㄨˇ",
+     "pinyin": "bù gǔ",
+     "gloss": "教育部：「古代君侯自稱不善的謙詞。」「穀」在這裡是「善」。河上公本寫「不轂」（轂是車輪中心、輻條會聚的地方），解作「喻不能如車轂為眾輻所湊」，是另一種講法；帛書兩本和王弼本都作「穀」。",
+     "gloss_en": "\"The not-good one\", a ruler's humble word for himself. Usage: 穀 here means \"good\". Heshang Gong's text has 轂 \"wheel hub\" and explains: one who cannot be, like a hub, the place where all the spokes gather."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": ""
+  },
+  {
+   "id": "laozi39-006",
+   "paragraph": 3,
+   "text": "此亓賤之本與？非也？",
+   "chars": [
+    {
+     "c": "此",
+     "zhuyin": "ㄘˇ",
+     "pinyin": "cǐ"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "賤",
+     "zhuyin": "ㄐㄧㄢˋ",
+     "pinyin": "jiàn"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "本",
+     "zhuyin": "ㄅㄣˇ",
+     "pinyin": "běn"
+    },
+    {
+     "c": "與",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú"
+    },
+    {
+     "c": "？",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "非",
+     "zhuyin": "ㄈㄟ",
+     "pinyin": "fēi"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "？",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "這就是他們拿卑賤做根本吧？難道不是嗎？",
+   "english": "Is this not their being rooted in the lowly? Is it not so?",
+   "notes": [
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。他們的，指侯王；也可以看成推測的語氣，「大概」。",
+     "gloss_en": "Variant form: 亓 → 其. Their, meaning the lords and kings; it can also be read as \"surely, I suppose\"."
+    },
+    {
+     "term": "賤之本",
+     "zhuyin": "ㄐㄧㄢˋ ㄓ ㄅㄣˇ",
+     "pinyin": "jiàn zhī běn",
+     "gloss": "字面上是「賤這個根本」。說法比傳世本簡略：王弼、河上公本作「此非以賤為本邪」，傅奕本作「是其以賤為本也」。本書依各本，講成「以賤為本」。甲本這裡殘缺，只看得到「此亓賤」和後面的「與非」。",
+     "gloss_en": "Literally \"the root that is the lowly\". Usage: a terser wording than the received 以賤為本 \"taking the lowly as the root\", which this book follows for the sense."
+    },
+    {
+     "term": "與",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú",
+     "gloss": "通假：與 → 歟。句末的疑問語氣詞，相當於「嗎、吧」。讀ㄩˊ，不讀ㄩˇ。「與」平常是給予、和，跟疑問語氣無關，是借音；教育部說此義同「歟」。甲本也寫「與」。河上公、王弼本這裡作「邪」，也是疑問語氣詞。",
+     "gloss_en": "Loan character: 與 → 歟. Sentence-final question particle; read ㄩˊ, not ㄩˇ. Usage: the received texts have 邪, another question particle."
+    },
+    {
+     "term": "非也",
+     "zhuyin": "ㄈㄟ ㄧㄝˇ",
+     "pinyin": "fēi yě",
+     "gloss": "不是嗎？「也」也可以放在問句的末尾，教育部收有「表示疑問的語氣」一義。王弼、河上公本作「非乎」，傅奕本作「非歟」，都是問句。見爭議說明。",
+     "gloss_en": "Is it not so? Usage: 也 can also close a question. The other texts have the plain question particles 乎 and 歟."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「非也」的語氣有不同講法。王弼本作「非乎」，傅奕本作「非歟」，都是反問：不是嗎？河上公本也作「非乎」，卻說是「嗟嘆之辭」，是感嘆，不是發問。帛書乙本作「非也」（甲本只剩「非」字），單看字面，「非也」也可以是肯定的判斷：「不是的。」那樣就成了自問自答，否定前面的話。不過各本都沒有這個意思，下文「故」字又接著往下推論，所以本書當反問講，標問號。",
+   "disputed_note_en": "The tone of 非也 is taken in different ways. The Wang Bi text has 非乎 and the Fu Yi text 非歟, both rhetorical questions: is it not so? Heshang Gong's text also has 非乎, but he calls it \"words of sighing\", an exclamation and not a question. Silk copy B has 非也 (only 非 is left in copy A). Taken by itself, 非也 could also be a flat statement, \"it is not\", and the text would then be asking a question and answering it with a denial. But none of the other texts carries that sense, and the next sentence goes on to draw a conclusion with 故 \"so\". This book therefore reads it as a rhetorical question and prints a question mark.",
+   "commentary": "河上公：「言侯王至尊貴，能以孤寡自稱，此非以賤為本乎」。地位最高的人，用的卻是最不幸的人的稱呼。",
+   "commentary_en": "Heshang Gong: \"It means that lords and kings are the most honored of all, and yet can call themselves orphaned and bereft; is this not taking the lowly as the root?\" Those in the highest place use the names of the most unfortunate."
+  },
+  {
+   "id": "laozi39-007",
+   "paragraph": 4,
+   "text": "故至數輿无輿。",
+   "chars": [
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "至",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì"
+    },
+    {
+     "c": "數",
+     "zhuyin": "ㄕㄨˇ",
+     "pinyin": "shǔ"
+    },
+    {
+     "c": "輿",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú"
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "輿",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "所以把車子的零件一件一件數到底，就沒有車子了。",
+   "english": "So count a carriage through, piece by piece, and there is no carriage.",
+   "notes": [
+    {
+     "term": "至",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì",
+     "gloss": "通假：至 → 致。去做、推到底。河上公本作「致」，解作「致，就也」。「至」和「致」的關係見上文「亓至也」。甲本和王弼、河上公、傅奕本這裡都作「致」。",
+     "gloss_en": "Loan character: 至 → 致. To go and do, to carry through. Usage: the other copies all have 致 here."
+    },
+    {
+     "term": "數",
+     "zhuyin": "ㄕㄨˇ",
+     "pinyin": "shǔ",
+     "gloss": "計算、一個一個數。讀ㄕㄨˇ，不讀ㄕㄨˋ。「數」又讀ㄕㄨㄛˋ，是「屢次」；如果後面讀作「譽」，這個意思也講得通，見爭議說明。",
+     "gloss_en": "To count one by one; read ㄕㄨˇ, not ㄕㄨˋ. Usage: 數 is also read ㄕㄨㄛˋ, \"again and again\", which would suit the reading 譽 \"praise\"."
+    },
+    {
+     "term": "輿",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú",
+     "gloss": "或通假：輿 → 譽。車子。本書照本字講；另一種講法認為是「譽」（ㄩˋ），稱譽、名聲，見爭議說明。甲本只寫「與」，「與」正是「譽」的聲旁，和「輿」的字形、讀音也相近，所以兩種讀法都說得通。王弼、嚴遵本作「輿」，河上公本作「車」，傅奕本作「譽」。",
+     "gloss_en": "Possible loan: 輿 → 譽. Carriage. Usage: this book takes it as written. The other reading is 譽 ㄩˋ \"praise, fame\"; copy A writes only 與, which is the phonetic part of 譽 and also close to 輿 in shape and sound."
+    },
+    {
+     "term": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "gloss": "異體字：无 → 無。沒有。",
+     "gloss_en": "Variant form: 无 → 無. To not have, there is not."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這句有「車」和「稱譽」兩種講法。河上公本作「致數車無車」，說「言人就車數之為輻、為輪、為轂、為衡、為轝，無有名為車者，故成為車」：每一個零件都不叫車，合起來才成為車，比喻侯王不用尊貴的名號稱呼自己，才能成就尊貴。嚴遵也用造車來講：「終身揳揳，卒不為輿，故能成輿」。王弼本作「輿」，說「貴乃以賤為本，高乃以下為基，故致數輿乃無輿也」，沒有解釋「輿」字。傅奕本作「致數譽，無譽」：一再求取稱譽，反而沒有稱譽。《莊子．至樂》有「至譽无譽」，最高的稱譽就是沒有稱譽；清代高延第據此認為原字是「譽」，「輿」和「車」都是後來弄錯的。兩種講法都接得上「貴以賤為本」。乙本寫的是「輿」，本書依河上公和嚴遵，講作車子。",
+   "disputed_note_en": "There are two readings, \"carriage\" and \"praise\". Heshang Gong's text has 車 \"cart\" and he says: \"It means that when people go up to a cart and count it over, there are the spokes, the wheels, the hub, the crossbar and the body, and nothing that is named 'cart'; and that is how it becomes a cart.\" No part is called a cart, yet together they make one; in the same way lords and kings do not name themselves by titles of honor, and so achieve honor. Yan Zun also speaks of cart-making: the builder \"knocks away all his life and never makes a carriage as such, and so is able to complete a carriage\". Wang Bi's text has 輿; he says \"the noble takes the lowly as its root, the high takes the low as its foundation; therefore, when one goes on to count the carriage, there is no carriage\", without explaining the word. Fu Yi's text has 譽: seek praise again and again, and there is no praise. The \"Utmost Happiness\" chapter of the Zhuangzi has \"the utmost praise is without praise\", and on that basis Gao Yandi (Qing) held that 譽 was the original word and that 輿 and 車 are later mistakes. Either reading follows well from \"the noble takes the lowly as its root\". Copy B writes 輿, and this book follows Heshang Gong and Yan Zun and takes it as a carriage."
+  },
+  {
+   "id": "laozi39-008",
+   "paragraph": 4,
+   "text": "是故不欲祿祿若玉，硌硌若石。",
+   "chars": [
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "欲",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù",
+     "br": "line"
+    },
+    {
+     "c": "祿",
+     "zhuyin": "ㄌㄨˋ",
+     "pinyin": "lù"
+    },
+    {
+     "c": "祿",
+     "zhuyin": "ㄌㄨˋ",
+     "pinyin": "lù"
+    },
+    {
+     "c": "若",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "玉",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "硌",
+     "zhuyin": "ㄌㄨㄛˋ",
+     "pinyin": "luò"
+    },
+    {
+     "c": "硌",
+     "zhuyin": "ㄌㄨㄛˋ",
+     "pinyin": "luò"
+    },
+    {
+     "c": "若",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "石",
+     "zhuyin": "ㄕˊ",
+     "pinyin": "shí"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "因此不想像玉那樣稀少珍貴，也不想像石頭那樣到處都是。",
+   "english": "And so they do not wish to be rare and prized as jade is, or common and strewn about as stones are.",
+   "notes": [
+    {
+     "term": "是故",
+     "zhuyin": "ㄕˋ ㄍㄨˋ",
+     "pinyin": "shì gù",
+     "gloss": "因此。王弼、河上公本沒有這兩個字。",
+     "gloss_en": "For this reason."
+    },
+    {
+     "term": "祿祿",
+     "zhuyin": "ㄌㄨˋ ㄌㄨˋ",
+     "pinyin": "lù lù",
+     "gloss": "通假：祿 → 琭。形容玉的樣子。河上公：「琭琭喻少」。「祿」平常是俸祿、福氣，和玉無關；兩字同音，聲旁都是「彔」，所以借用。王弼、河上公、嚴遵本作「琭琭」，傅奕本作「碌」。這類疊字是描寫樣子的詞，寫法不固定。現代學者高亨認為是玉美的樣子。乙本用重複號「﹦」寫第二個「祿」字；「玉」字照片上只剩殘筆，據維基文庫釋文，和各本相合。",
+     "gloss_en": "Loan character: 祿 → 琭. Said of jade: rare and prized (Heshang Gong takes it as \"few\"). Usage: 祿 \"official salary\" is borrowed for its sound. Doubled describing words like this had no fixed spelling; the modern scholar Gao Heng takes it as the beautiful look of jade."
+    },
+    {
+     "term": "硌硌",
+     "zhuyin": "ㄌㄨㄛˋ ㄌㄨㄛˋ",
+     "pinyin": "luò luò",
+     "gloss": "或通假：硌 → 落。形容石頭的樣子。河上公本作「落落」，解作「落落喻多」，到處都是，所以不值錢；本書依他講。王弼本作「珞珞」，教育部解作「石頭堅硬的樣子」。「硌」讀ㄌㄨㄛˋ時本來就是「山上的大石」，照本字講也通；三種寫法聲旁都是「各」。第二個「硌」也是用重複號寫的。",
+     "gloss_en": "Possible loan: 硌 → 落. Said of stones: many, lying everywhere (Heshang Gong, whose text has 落落). Usage: 硌 itself means \"big rocks on a hill\", so it also makes sense as written. The Wang Bi text has 珞珞, which the dictionary explains as \"hard, like stone\"."
+    },
+    {
+     "term": "若",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò",
+     "gloss": "好像。王弼、河上公、嚴遵本作「如」，意思相同。",
+     "gloss_en": "Like, as. Usage: the received texts have 如, with the same meaning."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「不欲」管到哪裡，講法不同。早期注家都說玉和石兩樣都不要。河上公：「言不欲如玉為人所貴，如石為人所賤，當處其中也」。嚴遵：「不為石，不為玉，常在玉石之間」。王弼也說玉和石「體盡於形，故不欲也」，好壞全露在外表。另一種講法很流行：玉貴石賤，既然「貴以賤為本」，就是不願像玉，寧可像石頭。現代學者張松如這樣講，並在兩句之間補上「而寧」的意思。乙本只有一個「不欲」，後面沒有「而」、「寧」一類的轉折字，所以本書依早期注家。",
+   "disputed_note_en": "The question is how far 不欲 \"do not wish\" reaches. The early commentators all say that neither jade nor stone is wanted. Heshang Gong: \"It means one does not wish to be prized by people as jade is, or held cheap by people as stone is; one should stay in between.\" Yan Zun: \"Not being stone, not being jade, always between jade and stone.\" Wang Bi too says of both that \"their substance is used up in their outward form, and so they are not wanted\": good and bad, all is on the surface. Another reading is very widespread: jade is noble and stone is lowly, and since \"the noble takes the lowly as its root\", the sense is that one does not wish to be like jade and would rather be like stone. The modern scholar Zhang Songru explains it so, understanding \"but rather\" between the two lines. Copy B has a single 不欲 and no word such as 而 \"but\" or 寧 \"rather\" after it, so this book follows the early commentators.",
+   "commentary": "河上公：「玉少故見貴，石多故見賤。」嚴遵也說「貴賤在於多少」：同樣是石頭一類的東西，只因為數量不同，就分出貴賤。",
+   "commentary_en": "Heshang Gong: \"Jade is scarce and so is prized; stones are many and so are held cheap.\" Yan Zun also says that \"noble and lowly lie in many and few\": jade and stone are of one kind, and only their numbers make one precious and the other cheap."
+  }
+ ],
+ "paragraph_count": 4
+}

@@ -1,0 +1,1066 @@
+{
+ "id": "laozi41",
+ "order": 41,
+ "section": "德經",
+ "title": "上士聞道",
+ "title_full": "上士聞道（今本第四十一章）",
+ "title_en": "Those Who Hear of the Way",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，維基文庫釋文（底稿來源未註明），本書另據圖版照片核對；以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法，不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本沒有、由本書補上的字：先據甲本，甲本也殘缺時才據王弼本或傅奕本；本章甲本除「道善」兩字外全部殘缺，四處都據王弼本。這一章在帛書裡排在今本第四十章前面。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《韓非子．喻老》：維基文庫；《莊子．寓言》據王先謙《莊子集解》。出土本子的異文和現代學者的說法據尚賢討論「堇」字的論文（復旦大學出土文獻與古文字研究中心網站）、呂鵬志、薛聰討論「堇」字兩種訓釋的論文（《哲學與文化》48卷2期，2021）、汪韶軍〈《老子》「大器△成」考辨〉、王博〈思想史視野中的《老子》文本變遷〉（《中國哲學史》2015年第4期）、寧鎮疆〈說《老子》的「建德若偷」〉（《老子學集刊》第八輯）查證；劉殿爵、裘錫圭、韓巍、陳柱、樓宇烈、高亨的意見由這幾篇轉引，俞樾、易順鼎、于省吾的意見由朱謙之《老子校釋》轉引。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-30"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi41-001",
+   "paragraph": 1,
+   "text": "上〔士聞〕道，堇能行之。",
+   "chars": [
+    {
+     "c": "上",
+     "zhuyin": "ㄕㄤˋ",
+     "pinyin": "shàng"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "士",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì",
+     "fill": true
+    },
+    {
+     "c": "聞",
+     "zhuyin": "ㄨㄣˊ",
+     "pinyin": "wén",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "堇",
+     "zhuyin": "ㄑㄧㄣˊ",
+     "pinyin": "qín"
+    },
+    {
+     "c": "能",
+     "zhuyin": "ㄋㄥˊ",
+     "pinyin": "néng"
+    },
+    {
+     "c": "行",
+     "zhuyin": "ㄒㄧㄥˊ",
+     "pinyin": "xíng"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "上等的士聽到道，勤勉而能照著去做。",
+   "english": "When the best of men hear of the Way, they work hard and are able to walk it.",
+   "notes": [
+    {
+     "term": "士聞",
+     "zhuyin": "ㄕˋ ㄨㄣˊ",
+     "pinyin": "shì wén",
+     "gloss": "補字：據王弼本。乙本這裡殘缺；甲本這一章除了「道善」兩個字以外全部殘缺，所以用王弼本補，傅奕、河上公、嚴遵本也都是「上士聞道」。下文「中士聞道」、「下士聞道」乙本還在，可見補這兩個字沒有問題。",
+     "gloss_en": "Supplied from: the Wang Bi text. \"man … hears\". Usage: copy A is lost for almost the whole chapter. The lines on the middling and the lowest, which survive in copy B, show that the wording is safe."
+    },
+    {
+     "term": "上士",
+     "zhuyin": "ㄕㄤˋ ㄕˋ",
+     "pinyin": "shàng shì",
+     "gloss": "上等的士人，教育部解作「賢士」。「士」原是有學識、可以任職的人；這裡分上、中、下三等，不是軍階。",
+     "gloss_en": "The best sort of educated man. Usage: 上士, 中士 and 下士 rank people here; they are not the modern army ranks."
+    },
+    {
+     "term": "堇",
+     "zhuyin": "ㄑㄧㄣˊ",
+     "pinyin": "qín",
+     "gloss": "或通假：堇 → 勤。勤勉、努力。讀ㄑㄧㄣˊ，不讀ㄐㄧㄣˇ。「勤」以「堇」為聲旁，所以可以只寫「堇」。證據：王弼、河上公、嚴遵、傅奕本都作「勤」。另一種講法是讀作「僅」（ㄐㄧㄣˇ），「只、勉強」，教育部辭典「堇」有這個用法，說通「僅」。見爭議說明。",
+     "gloss_en": "Possible loan: 堇 → 勤. Hard-working; read ㄑㄧㄣˊ, not ㄐㄧㄣˇ. Usage: 堇 is the phonetic part of 勤. The other reading is 僅 \"only just\", a use the dictionary does list for 堇."
+    },
+    {
+     "term": "行之",
+     "zhuyin": "ㄒㄧㄥˊ ㄓ",
+     "pinyin": "xíng zhī",
+     "gloss": "照著它去做、實踐它。「之」指道。",
+     "gloss_en": "To put it into practice, to walk it. Usage: 之 \"it\" is the Way."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "乙本作「堇能行之」，王弼、河上公、嚴遵本作「勤而行之」，傅奕本作「而勤行之」。據現代學者尚賢的論文，郭店竹簡作「堇能行於其中」，北大漢簡作「堇能行」，三種出土本子都寫「堇」，也都有「能」字。一、讀「勤」：上士努力，所以能實行。河上公：「自勤苦竭力而行之」。二、讀「僅」：連上士也只是勉強能夠實行，意思就變成道很難行。現代學者劉殿爵先提出這個讀法，呂鵬志、薛聰贊成，認為這樣不是貶低上士，而是顯出道的崇高。三、尚賢主張讀「隱」：上士聽了道，默默地在心裡實行。「堇」後面緊接著「能」，對讀「僅」有利；但是早期注家和傳世各本一致作「勤」，和下文中士的三心二意、下士的大笑也對得很整齊。本書依早期注家讀「勤」。",
+   "disputed_note_en": "Copy B has 堇能行之. The Wang Bi, Heshang Gong and Yan Zun texts have 勤而行之 \"work hard and practice it\", and Fu Yi's text has 而勤行之. According to a paper by the modern scholar Shang Xian, the Guodian bamboo text has 堇能行於其中 and the Peking University bamboo text 堇能行, so all three excavated texts write 堇 and all have the word 能 \"able\". (1) Read as 勤 \"hard-working\": the best men work hard and so are able to practice the Way. Heshang Gong: \"he toils and uses all his strength to practice it.\" (2) Read as 僅 \"only just\": even the best men are only just able to practice it, and the point becomes how hard the Way is. The modern scholar Liu Dianjue (D. C. Lau) first proposed this; Lü Pengzhi and Xue Cong agree, and hold that it does not belittle the best men but shows how lofty the Way is. (3) Shang Xian himself reads 隱 \"hidden\": having heard the Way, the best men practice it silently in their hearts. That 能 follows directly speaks for 僅. But the early commentators and all the received texts agree on 勤, and it makes a neat series with the wavering of the middling and the laughter of the lowest. This book follows the early commentators and reads 勤."
+  },
+  {
+   "id": "laozi41-002",
+   "paragraph": 1,
+   "text": "中士聞道，若存若亡。",
+   "chars": [
+    {
+     "c": "中",
+     "zhuyin": "ㄓㄨㄥ",
+     "pinyin": "zhōng"
+    },
+    {
+     "c": "士",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "聞",
+     "zhuyin": "ㄨㄣˊ",
+     "pinyin": "wén"
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "若",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "存",
+     "zhuyin": "ㄘㄨㄣˊ",
+     "pinyin": "cún"
+    },
+    {
+     "c": "若",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "亡",
+     "zhuyin": "ㄨㄤˊ",
+     "pinyin": "wáng"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "中等的士聽到道，好像存在，又好像失去了。",
+   "english": "When middling men hear of the Way, it is as if they had it, and as if they had lost it.",
+   "notes": [
+    {
+     "term": "若存若亡",
+     "zhuyin": "ㄖㄨㄛˋ ㄘㄨㄣˊ ㄖㄨㄛˋ ㄨㄤˊ",
+     "pinyin": "ruò cún ruò wáng",
+     "gloss": "好像在，又好像不在，教育部解作「似有若無」。「亡」是失去、不在，不是死亡。教育部注音ㄨㄤˊ，本書照用。",
+     "gloss_en": "As if there, as if gone. Usage: 亡 is \"lost, not there\", not \"to die\"; the dictionary reads it ㄨㄤˊ in this phrase."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "河上公說中士聽了道「欣然而存之」，可是「退見財色榮譽，惑於情欲，而覆亡之也」：當下很歡喜，回頭看見錢財和名聲，又把它丟了。",
+   "commentary_en": "Heshang Gong says that the middling man on hearing the Way \"gladly keeps it\", but \"when he goes back and sees wealth, beauty, glory and fame, he is confused by his desires and loses it again\". He is delighted at the time; then money and reputation catch his eye and it is gone."
+  },
+  {
+   "id": "laozi41-003",
+   "paragraph": 1,
+   "text": "下士聞道，大笑之。",
+   "chars": [
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "士",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "聞",
+     "zhuyin": "ㄨㄣˊ",
+     "pinyin": "wén"
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "笑",
+     "zhuyin": "ㄒㄧㄠˋ",
+     "pinyin": "xiào"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "下等的士聽到道，大聲嘲笑它。",
+   "english": "When the lowest men hear of the Way, they laugh out loud at it.",
+   "notes": [
+    {
+     "term": "下士",
+     "zhuyin": "ㄒㄧㄚˋ ㄕˋ",
+     "pinyin": "xià shì",
+     "gloss": "下等的士人，教育部解作「淺俗的人」。",
+     "gloss_en": "The lowest sort, shallow people. Usage: not the modern army rank."
+    },
+    {
+     "term": "大笑之",
+     "zhuyin": "ㄉㄚˋ ㄒㄧㄠˋ ㄓ",
+     "pinyin": "dà xiào zhī",
+     "gloss": "大大地嘲笑它。「之」指道，是「笑」的對象。",
+     "gloss_en": "To laugh loudly at it. Usage: 笑 takes an object here, \"to laugh at\"."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "河上公：「見道柔弱，謂之恐懼。見道質樸，謂之鄙陋。故大笑之。」下士把柔弱看成膽小，把樸素看成粗俗，所以覺得好笑。",
+   "commentary_en": "Heshang Gong: \"Seeing that the Way is soft and weak, he calls it fearful. Seeing that the Way is plain and simple, he calls it crude. So he laughs loudly at it.\" The lowest men take softness for cowardice and plainness for vulgarity, and find it funny."
+  },
+  {
+   "id": "laozi41-004",
+   "paragraph": 1,
+   "text": "弗笑，〔不足以〕為道。",
+   "chars": [
+    {
+     "c": "弗",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "笑",
+     "zhuyin": "ㄒㄧㄠˋ",
+     "pinyin": "xiào"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù",
+     "fill": true
+    },
+    {
+     "c": "足",
+     "zhuyin": "ㄗㄨˊ",
+     "pinyin": "zú",
+     "fill": true
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "不被嘲笑，就不足以算是道。",
+   "english": "If they did not laugh, it would not be good enough to count as the Way.",
+   "notes": [
+    {
+     "term": "弗",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú",
+     "gloss": "不。王弼等本作「不」。「弗」後面的動詞常常省去賓語，「弗笑」就是「不笑它」。",
+     "gloss_en": "Not. Usage: 弗 often stands before a verb whose object is left out: \"not laugh (at it)\". The received texts have 不."
+    },
+    {
+     "term": "不足以",
+     "zhuyin": "ㄅㄨˋ ㄗㄨˊ ㄧˇ",
+     "pinyin": "bù zú yǐ",
+     "gloss": "補字：據王弼本。不夠格、不能夠。乙本這裡撕裂，空隙正好容得下三個字；河上公、嚴遵、傅奕本也都是「不足以」，甲本全部殘缺。",
+     "gloss_en": "Supplied from: the Wang Bi text. Not enough to, not worthy to. Usage: the silk is torn here and the gap fits three characters."
+    },
+    {
+     "term": "為道",
+     "zhuyin": "ㄨㄟˊ ㄉㄠˋ",
+     "pinyin": "wéi dào",
+     "gloss": "算是道、稱得上道。「為」讀ㄨㄟˊ，是。河上公：「不足以名為道」。",
+     "gloss_en": "To be, to count as, the Way. Usage: 為 is read ㄨㄟˊ."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": ""
+  },
+  {
+   "id": "laozi41-005",
+   "paragraph": 2,
+   "text": "是以建言有之曰：明道如費，進道如退，夷道如類。",
+   "chars": [
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "建",
+     "zhuyin": "ㄐㄧㄢˋ",
+     "pinyin": "jiàn"
+    },
+    {
+     "c": "言",
+     "zhuyin": "ㄧㄢˊ",
+     "pinyin": "yán"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "曰",
+     "zhuyin": "ㄩㄝ",
+     "pinyin": "yuē"
+    },
+    {
+     "c": "：",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "明",
+     "zhuyin": "ㄇㄧㄥˊ",
+     "pinyin": "míng"
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "如",
+     "zhuyin": "ㄖㄨˊ",
+     "pinyin": "rú"
+    },
+    {
+     "c": "費",
+     "zhuyin": "ㄇㄟˋ",
+     "pinyin": "mèi"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "進",
+     "zhuyin": "ㄐㄧㄣˋ",
+     "pinyin": "jìn"
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "如",
+     "zhuyin": "ㄖㄨˊ",
+     "pinyin": "rú"
+    },
+    {
+     "c": "退",
+     "zhuyin": "ㄊㄨㄟˋ",
+     "pinyin": "tuì"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "夷",
+     "zhuyin": "ㄧˊ",
+     "pinyin": "yí"
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "如",
+     "zhuyin": "ㄖㄨˊ",
+     "pinyin": "rú"
+    },
+    {
+     "c": "類",
+     "zhuyin": "ㄌㄟˋ",
+     "pinyin": "lèi"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "因此立言的人有這樣的話：明亮的道好像昏暗，前進的道好像後退，平坦的道好像坎坷不平。",
+   "english": "And so those who set down sayings have this: the lit way looks murky, the advancing way looks like retreat, the level way looks full of bumps.",
+   "notes": [
+    {
+     "term": "是以",
+     "zhuyin": "ㄕˋ ㄧˇ",
+     "pinyin": "shì yǐ",
+     "gloss": "因此、所以。王弼等本作「故」。",
+     "gloss_en": "Therefore. Usage: the received texts have 故."
+    },
+    {
+     "term": "建言",
+     "zhuyin": "ㄐㄧㄢˋ ㄧㄢˊ",
+     "pinyin": "jiàn yán",
+     "gloss": "立言，也指立下的話，不是現代的「提出建議」。王弼：「建，猶立也。」河上公：「建，設也。」「建言有之曰」就是「立言的人說過這樣的話」，本書把下面到「道褒无名」都看作引來的話。嚴遵講法不同，把「有之」當成建言的內容：道很難懂，只有明白的人才「有」它。",
+     "gloss_en": "Sayings set down; those who set them down. Usage: not the modern \"to make a suggestion\". This book takes the quotation to run from here to 道褒无名. Yan Zun instead takes 有之 as what is said: only those who understand the Way \"have it\"."
+    },
+    {
+     "term": "如",
+     "zhuyin": "ㄖㄨˊ",
+     "pinyin": "rú",
+     "gloss": "好像。王弼等本這一段都作「若」，意思相同。",
+     "gloss_en": "To seem, be like. Usage: the received texts have 若 throughout."
+    },
+    {
+     "term": "費",
+     "zhuyin": "ㄇㄟˋ",
+     "pinyin": "mèi",
+     "gloss": "通假：費 → 昧。昏暗。讀ㄇㄟˋ，不讀ㄈㄟˋ。「費」平常是花費，和明暗無關，是借音，兩字韻母相同。證據：王弼、河上公、嚴遵、傅奕本都作「昧」，跟前面的「明」正好相反。甲本這裡殘缺；教育部辭典「費」沒有這個用法。",
+     "gloss_en": "Loan character: 費 → 昧. Dim, dark; read ㄇㄟˋ, not ㄈㄟˋ. Usage: 費 \"to spend\" is borrowed for its sound. All the received texts have 昧, the opposite of 明 \"bright\". The dictionary does not list this use."
+    },
+    {
+     "term": "夷",
+     "zhuyin": "ㄧˊ",
+     "pinyin": "yí",
+     "gloss": "平坦，不是「夷狄」的夷。河上公：「夷，平也。」",
+     "gloss_en": "Level, even. Usage: not the 夷 that names foreign peoples."
+    },
+    {
+     "term": "類",
+     "zhuyin": "ㄌㄟˋ",
+     "pinyin": "lèi",
+     "gloss": "或通假：類 → 纇。不平、有疙瘩。兩字同音。「纇」本來是絲線上的結，教育部解作「絲的纏結」，引申為不平。王弼、河上公、嚴遵本作「纇」；王弼：「纇，㘨也。」乙本和傅奕本作「類」。也有注家照「類」（同類、相似）講，見爭議說明。",
+     "gloss_en": "Possible loan: 類 → 纇. Knotty, rough. Usage: 纇 is a knot in silk thread, hence \"uneven\". Copy B and Fu Yi's text write 類; some commentators read that as written, \"like the rest\" (see the dispute note)."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "最後一個字有兩種講法。王弼讀「纇」，不平：「大夷之道，因物之性，不執平以割物，其平不見，乃更反若纇㘨也」。真正平的道順著萬物本來的高低，不硬把它們削平，所以看起來反而不平。河上公的經文也是「纇」，注卻照「類」講：「大道之人不自別殊，若多比類也」，不顯得與眾不同，看來跟大家一樣。嚴遵的說解也寫「夷道若類」。帛書乙本和傅奕本寫的正是「類」。「明」和「昧」、「進」和「退」都是相反的兩端，「夷」（平）也應當和「不平」相對，所以本書依王弼讀「纇」。三句的次序，王弼、河上公、嚴遵本和乙本相同；傅奕本「夷道」在「進道」前面。",
+   "disputed_note_en": "The last word is read in two ways. Wang Bi reads 纇 \"uneven\": \"The way that is greatly level goes along with the nature of things and does not hold on to levelness so as to cut things; its levelness is not seen, and so it seems on the contrary to be bumpy.\" A truly level way follows the natural ups and downs of things and does not pare them flat, and so it looks uneven. Heshang Gong's text also has 纇, but his note explains 類 \"kind, alike\": \"The man of the great Way does not set himself apart; he seems much like others of his kind.\" Yan Zun's explanation also writes 夷道若類. Silk copy B and Fu Yi's text have precisely 類. Bright and dim, forward and back are opposites, so \"level\" ought to stand against \"not level\"; this book therefore follows Wang Bi and reads 纇. As for the order of the three lines, the Wang Bi, Heshang Gong and Yan Zun texts agree with copy B; in Fu Yi's text the level way comes before the advancing way.",
+   "commentary": "王弼用本書別處的話解這幾句：明道是「光而不耀」，有光但不刺眼；進道是「後其身而身先」，把自己放在後面，反而走在前面。",
+   "commentary_en": "Wang Bi explains these lines with sayings from elsewhere in the book. The lit way \"gives light but does not dazzle\"; the advancing way is \"to put oneself last and so be first\"."
+  },
+  {
+   "id": "laozi41-006",
+   "paragraph": 2,
+   "text": "上德如浴，大白如辱，廣德如不足。",
+   "chars": [
+    {
+     "c": "上",
+     "zhuyin": "ㄕㄤˋ",
+     "pinyin": "shàng"
+    },
+    {
+     "c": "德",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "如",
+     "zhuyin": "ㄖㄨˊ",
+     "pinyin": "rú"
+    },
+    {
+     "c": "浴",
+     "zhuyin": "ㄍㄨˇ",
+     "pinyin": "gǔ"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "白",
+     "zhuyin": "ㄅㄞˊ",
+     "pinyin": "bái"
+    },
+    {
+     "c": "如",
+     "zhuyin": "ㄖㄨˊ",
+     "pinyin": "rú"
+    },
+    {
+     "c": "辱",
+     "zhuyin": "ㄖㄨˋ",
+     "pinyin": "rù"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "廣",
+     "zhuyin": "ㄍㄨㄤˇ",
+     "pinyin": "guǎng"
+    },
+    {
+     "c": "德",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "如",
+     "zhuyin": "ㄖㄨˊ",
+     "pinyin": "rú"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "足",
+     "zhuyin": "ㄗㄨˊ",
+     "pinyin": "zú"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "最上等的德好像山谷，最潔白的好像沾了污垢，廣大的德好像不夠。",
+   "english": "The highest virtue seems a valley, the purest white seems stained, wide virtue seems to fall short.",
+   "notes": [
+    {
+     "term": "浴",
+     "zhuyin": "ㄍㄨˇ",
+     "pinyin": "gǔ",
+     "gloss": "通假：浴 → 谷。山谷，低而且空。讀ㄍㄨˇ，不讀ㄩˋ。「浴」以「谷」為聲旁；王弼等本都作「谷」，和第三十九章「浴得一盈」是同樣的寫法。",
+     "gloss_en": "Loan character: 浴 → 谷. Valley, low and empty; read ㄍㄨˇ, not ㄩˋ. Usage: the same spelling as in chapter 39."
+    },
+    {
+     "term": "辱",
+     "zhuyin": "ㄖㄨˋ",
+     "pinyin": "rù",
+     "gloss": "污垢、弄髒，和「白」相對，不是「羞辱」。河上公：「大潔白之人若汙辱，不自彰顯。」傅奕本這裡印作「黑辱」兩個字。清末易順鼎引《儀禮》的注，說把白的染黑叫「辱」，所以正好跟「白」相對。",
+     "gloss_en": "Dirt, stain, the opposite of white; here not \"disgrace\". Usage: Yi Shunding (late Qing) points to an old commentary where 辱 is to dye white cloth black."
+    },
+    {
+     "term": "廣德",
+     "zhuyin": "ㄍㄨㄤˇ ㄉㄜˊ",
+     "pinyin": "guǎng dé",
+     "gloss": "廣大的德。王弼：「廣德不盈，廓然無形，不可滿也。」",
+     "gloss_en": "Wide, broad virtue."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "「大白如辱」夾在三句講「德」的話中間，看起來像插進來的，但是本書用的各種本子（乙本、王弼、河上公、嚴遵、傅奕）都在這個位置。《莊子．寓言》也說「大白若辱，盛德若不足」，跟這裡一樣是兩句相連。王弼用第二十八章解釋：「知其白，守其黑，大白然後乃得。」",
+   "commentary_en": "\"The purest white seems stained\" stands among three lines about virtue and looks like an intruder, but it is in this place in every text this book uses (copy B, Wang Bi, Heshang Gong, Yan Zun, Fu Yi). The \"Imputed Words\" chapter of the Zhuangzi also has \"the great white seems stained, abundant virtue seems not to suffice\", the same two lines side by side. Wang Bi explains it from chapter 28: \"Know the white, keep to the black; only then is the great white attained.\""
+  },
+  {
+   "id": "laozi41-007",
+   "paragraph": 2,
+   "text": "建德如〔偷〕，質〔真若渝〕。",
+   "chars": [
+    {
+     "c": "建",
+     "zhuyin": "ㄐㄧㄢˋ",
+     "pinyin": "jiàn"
+    },
+    {
+     "c": "德",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "如",
+     "zhuyin": "ㄖㄨˊ",
+     "pinyin": "rú"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "偷",
+     "zhuyin": "ㄊㄡ",
+     "pinyin": "tōu",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "質",
+     "zhuyin": "ㄓˊ",
+     "pinyin": "zhí"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "真",
+     "zhuyin": "ㄓㄣ",
+     "pinyin": "zhēn",
+     "fill": true
+    },
+    {
+     "c": "若",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò",
+     "fill": true
+    },
+    {
+     "c": "渝",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "建立起來的德好像在偷懶，質樸純真的好像會改變。",
+   "english": "Virtue well established seems to be idling; what is plain and true seems to waver.",
+   "notes": [
+    {
+     "term": "偷",
+     "zhuyin": "ㄊㄡ",
+     "pinyin": "tōu",
+     "gloss": "補字：據王弼本。偷懶、苟且，不是偷東西。教育部「偷」有「苟且敷衍」一義。乙本這裡殘缺，甲本也全部殘缺；河上公、嚴遵本也作「偷」，傅奕本作「媮」，「媮」也有苟且的意思。據現代學者寧鎮疆的論文，復旦大學整理帛書的學者從襯頁上印下的反字，看出乙本這個字原來寫作「揄」，當作「偷」讀；本書沒有看到那張襯頁，仍照王弼本補。",
+     "gloss_en": "Supplied from: the Wang Bi text. Slack, getting by; not \"to steal\". Usage: Fu Yi's text has 媮, which can also mean \"careless, getting by\". According to the modern scholar Ning Zhenjiang, the Fudan University editors could make out from a mirror-image offset on a lining sheet that copy B wrote 揄, to be read 偷. We have not seen that sheet and keep the Wang Bi character."
+    },
+    {
+     "term": "真若渝",
+     "zhuyin": "ㄓㄣ ㄖㄨㄛˋ ㄩˊ",
+     "pinyin": "zhēn ruò yú",
+     "gloss": "補字：據王弼本。乙本這裡殘缺三個字，甲本也全部殘缺。乙本在這一章凡是王弼作「若」的比喻句都寫「如」，所以原來可能是「真如渝」，意思一樣。傅奕本「渝」作「輸」。清末民初的劉師培和現代學者朱謙之認為「真」是「惪」（「德」的古字）的錯字，原來是「質德」，跟上文的「廣德」、「建德」一律；各本都作「真」，本書不改。",
+     "gloss_en": "Supplied from: the Wang Bi text. \"…and true seems to change\". Usage: where Wang Bi has 若 in these comparisons copy B writes 如, so it may well have had 真如渝, with the same meaning. Fu Yi's text has 輸 for 渝. Liu Shipei (late Qing to early Republic) and the modern scholar Zhu Qianzhi think 真 is a slip for 惪, an old form of 德 \"virtue\", in line with the phrases before it; all our texts have 真, and we keep it."
+    },
+    {
+     "term": "建",
+     "zhuyin": "ㄐㄧㄢˋ",
+     "pinyin": "jiàn",
+     "gloss": "或通假：建 → 健。建立。本書照本字講。清代俞樾認為應讀作「健」，剛健、強健，兩字同音，「健」以「建」為聲旁，見爭議說明。",
+     "gloss_en": "Possible loan: 建 → 健. To establish. Usage: this book takes it as written. Yu Yue (Qing) reads it as 健 \"vigorous\": see the dispute note."
+    },
+    {
+     "term": "質",
+     "zhuyin": "ㄓˊ",
+     "pinyin": "zhí",
+     "gloss": "質樸、樸實。「質」字照片上只剩殘筆，據維基文庫釋文，和各本相合。",
+     "gloss_en": "Plain, unadorned. Usage: only traces of the character remain on the silk; the reading agrees with the other texts."
+    },
+    {
+     "term": "渝",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú",
+     "gloss": "改變，如成語「始終不渝」。王弼：「質真者，不矜其真，故渝。」不誇耀自己的真，所以看起來像會變。河上公說是顏色變淺：「若五色有渝淺不明也」。",
+     "gloss_en": "To change. Usage: Wang Bi: one who does not boast of being true looks changeable. Heshang Gong: like colors that have faded and are no longer clear."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「建德如偷」有幾種講法。王弼說：「建德者，因物自然，不立不施，故若偷匹」，順著事物本來的樣子，不刻意建立什麼，看起來就像沒在做事。（他又說「偷，匹也」，這個解釋本身很難懂。）河上公把「偷」解作引誘、抽走：「建設道德之人，若可偷引使空虛也」，好像可以被人引走、變成空虛。嚴遵說「建德若偷，無所不成」，著重在結果。清代俞樾讀「建」為「健」：剛健的德反而好像偷惰，這樣「健」和「偷」正好相反，跟上面各句的形式一致；現代學者高亨贊成，不過把「偷」講成弱：強的德好像弱。乙本這裡寫「建」，「偷」字殘缺。本書「建」照本字，「偷」取苟且、偷懶的意思，大意依王弼。",
+   "disputed_note_en": "建德如偷 is explained in several ways. Wang Bi: \"One who establishes virtue goes along with what things are of themselves, setting nothing up and handing nothing out, and so seems 偷匹\"; he makes no point of building anything, and so appears to be doing nothing. (Wang Bi also glosses 偷 by 匹, \"ordinary, a match\", which is itself obscure.) Heshang Gong takes 偷 as luring or drawing away: \"one who sets up the Way and its virtue seems as if he could be drawn off and made empty.\" Yan Zun says \"established virtue seems idle, and there is nothing it does not complete\", with the stress on the result. Yu Yue (Qing) reads 建 as 健 \"vigorous\": vigorous virtue seems lazy, which makes a pair of opposites like the lines above; the modern scholar Gao Heng agrees, but takes 偷 as \"weak\": strong virtue that seems weak. Copy B has 建; the character 偷 is lost. This book takes 建 as written and 偷 as \"slack, idling\", following Wang Bi for the general sense."
+  },
+  {
+   "id": "laozi41-008",
+   "paragraph": 3,
+   "text": "大方无禺，大器免成，",
+   "chars": [
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "方",
+     "zhuyin": "ㄈㄤ",
+     "pinyin": "fāng"
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "禺",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "器",
+     "zhuyin": "ㄑㄧˋ",
+     "pinyin": "qì"
+    },
+    {
+     "c": "免",
+     "zhuyin": "ㄨㄢˇ",
+     "pinyin": "wǎn"
+    },
+    {
+     "c": "成",
+     "zhuyin": "ㄔㄥˊ",
+     "pinyin": "chéng"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "最大的方形沒有角，最大的器物很晚才完成，",
+   "english": "The great square shows no corner, the great vessel is late in its finishing,",
+   "notes": [
+    {
+     "term": "方",
+     "zhuyin": "ㄈㄤ",
+     "pinyin": "fāng",
+     "gloss": "方形，也指人方正、正直。河上公：「大方正之人，無委屈廉隅。」「大方」兩個字照片上只剩殘筆，據維基文庫釋文，和各本相合。",
+     "gloss_en": "Square; also upright, of a person. Usage: only traces of 大方 remain on the silk; the reading agrees with the other texts."
+    },
+    {
+     "term": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "gloss": "異體字：无 → 無。沒有。",
+     "gloss_en": "Variant form: 无 → 無. To not have."
+    },
+    {
+     "term": "禺",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú",
+     "gloss": "通假：禺 → 隅。角、角落。「禺」平常指區域，或一種長尾猿（讀ㄩˋ），和「角」無關；「隅」以「禺」為聲旁，所以可以只寫「禺」。證據：王弼、河上公、嚴遵、傅奕本都作「隅」。教育部辭典「禺」沒有這個用法。",
+     "gloss_en": "Loan character: 禺 → 隅. Corner. Usage: 禺 (a district; a kind of ape) is the phonetic part of 隅. All the received texts have 隅."
+    },
+    {
+     "term": "器",
+     "zhuyin": "ㄑㄧˋ",
+     "pinyin": "qì",
+     "gloss": "器物、器具。河上公拿宗廟裡的大禮器作比方：「大器之人，若九鼎瑚璉，不可卒成也。」",
+     "gloss_en": "Vessel, implement. Usage: Heshang Gong thinks of the great bronze and temple vessels, which cannot be made in a hurry."
+    },
+    {
+     "term": "免",
+     "zhuyin": "ㄨㄢˇ",
+     "pinyin": "wǎn",
+     "gloss": "或通假：免 → 晚。遲、晚。讀ㄨㄢˇ，不讀ㄇㄧㄢˇ。「晚」以「免」為聲旁，所以可以只寫「免」；王弼、河上公、嚴遵、傅奕本都作「晚」。另一種講法照本字「免」（免去、沒有），見爭議說明。成語「大器晚成」就從這裡來。",
+     "gloss_en": "Possible loan: 免 → 晚. Late; read ㄨㄢˇ, not ㄇㄧㄢˇ. Usage: 免 is the phonetic part of 晚. The other view reads 免 as written, \"to be free of, without\" (see the dispute note). The idiom 大器晚成 comes from this line."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "乙本作「免成」，甲本殘缺。據現代學者汪韶軍的論文，郭店竹簡作「曼成」，北大漢簡作「勉成」。一、讀「晚成」：《韓非子．喻老》引作「大器晚成」，嚴遵、河上公、王弼、傅奕本也都作「晚」。河上公說「不可卒成也」，王弼說「故必晚成也」。裘錫圭推測郭店的「曼」讀作「慢」，北大漢簡整理者韓巍認為「勉」應讀「晚」或「慢」，意思相近。二、讀「免成」，沒有完成：前後各句是「无禺」、「希聲」、「无刑」、「无名」，都帶否定，只有「晚成」不是。陳柱早在1928年就說「晚」是「免」的借字，「免成」就是無成；樓宇烈主張照「免」本字講；汪韶軍認為「曼」也有「無」的意思，「大器」不把成就當成就。讀「晚」有韓非子和歷代注家作證，讀「免」跟上下文更整齊，至今沒有定論。本書依韓非子和早期注家讀「晚」。",
+   "disputed_note_en": "Copy B has 免成; copy A is lost. According to a paper by the modern scholar Wang Shaojun, the Guodian bamboo text has 曼成 and the Peking University bamboo text 勉成. (1) Read as 晚成, \"late in its finishing\": the \"Illustrating Laozi\" chapter of the Han Feizi quotes the line with 晚, and the Yan Zun, Heshang Gong, Wang Bi and Fu Yi texts have it too. Heshang Gong says \"it cannot be completed in a hurry\", Wang Bi \"and so it is sure to be completed late\". Qiu Xigui suggests that the Guodian 曼 stands for 慢 \"slow\", and Han Wei, the editor of the Peking University text, holds that 勉 should be read 晚 \"late\" or 慢 \"slow\"; the sense is much the same. (2) Read as 免成, \"without completion\": the lines around it say \"no corners\", \"scarcely a sound\", \"no shape\", \"no name\", all with a negative in them, and only \"late in its finishing\" has none. As early as 1928 Chen Zhu said that 晚 is a loan for 免 and that 免成 means having no completion; Lou Yulie argues for taking 免 as written; Wang Shaojun holds that 曼 too can mean 無 \"without\", and that the great vessel does not treat its achievement as an achievement. \"Late\" has Han Feizi and the whole line of commentators behind it; \"without\" fits the surrounding lines more neatly. The question is not settled. This book follows Han Feizi and the early commentators and reads 晚.",
+   "commentary": "《韓非子．喻老》用楚莊王的故事說明這一句：莊王即位三年沒有任何作為，有人拿一隻三年不飛不鳴的鳥來暗示他；過了半年他親自處理政事，國家大治，最後稱霸天下。韓非子說他「不蚤見示，故有大功」（「蚤見」就是「早現」）：不急著表現，所以能成大功。",
+   "commentary_en": "The Han Feizi illustrates this line with King Zhuang of Chu. For three years after he came to rule he did nothing at all, and someone hinted at it with a riddle about a bird that for three years neither flew nor sang. Half a year later he took the government into his own hands, the state was well ordered, and in the end he became overlord of all under heaven. Han Feizi says that he \"did not show himself early, and so had great achievement\"."
+  },
+  {
+   "id": "laozi41-009",
+   "paragraph": 3,
+   "text": "大音希聲，天象无刑，道褒无名。",
+   "chars": [
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "音",
+     "zhuyin": "ㄧㄣ",
+     "pinyin": "yīn"
+    },
+    {
+     "c": "希",
+     "zhuyin": "ㄒㄧ",
+     "pinyin": "xī"
+    },
+    {
+     "c": "聲",
+     "zhuyin": "ㄕㄥ",
+     "pinyin": "shēng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "象",
+     "zhuyin": "ㄒㄧㄤˋ",
+     "pinyin": "xiàng"
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "刑",
+     "zhuyin": "ㄒㄧㄥˊ",
+     "pinyin": "xíng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "褒",
+     "zhuyin": "ㄅㄠ",
+     "pinyin": "bāo"
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "名",
+     "zhuyin": "ㄇㄧㄥˊ",
+     "pinyin": "míng"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "最大的樂音幾乎聽不見聲音，天的形象沒有形狀，道廣大而沒有名稱。",
+   "english": "the great music gives scarcely a sound, the image of heaven is without shape, the Way is vast and without a name.",
+   "notes": [
+    {
+     "term": "希聲",
+     "zhuyin": "ㄒㄧ ㄕㄥ",
+     "pinyin": "xī shēng",
+     "gloss": "古今字：希 → 稀。極細微的聲音，幾乎聽不見。「希」是稀少，不是「希望」；教育部說此義通「稀」，傅奕本就作「稀」。王弼：「聽之不聞名曰希」。教育部解「希聲」為「極細微的聲音」。",
+     "gloss_en": "Older form: 希 → 稀. A sound so faint that it is hardly heard. Usage: 希 is \"scarce\" here, not \"to hope\"."
+    },
+    {
+     "term": "天象",
+     "zhuyin": "ㄊㄧㄢ ㄒㄧㄤˋ",
+     "pinyin": "tiān xiàng",
+     "gloss": "天的形象。王弼、河上公、嚴遵、傅奕本都作「大象」，見爭議說明。這裡不是「觀天象」（看星象）的意思。",
+     "gloss_en": "The image of heaven. Usage: not the modern 天象 \"signs in the sky\". The received texts have 大象 \"the great image\"."
+    },
+    {
+     "term": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "gloss": "異體字：无 → 無。沒有；這句兩個「无」都是。",
+     "gloss_en": "Variant form: 无 → 無. To not have; both in this sentence."
+    },
+    {
+     "term": "刑",
+     "zhuyin": "ㄒㄧㄥˊ",
+     "pinyin": "xíng",
+     "gloss": "通假：刑 → 形。形狀。「刑」平常是刑罰，和形狀無關；兩字同音，所以借用。證據：王弼、河上公、嚴遵、傅奕本都作「形」。教育部辭典「刑」沒有列這個用法。",
+     "gloss_en": "Loan character: 刑 → 形. Shape. Usage: 刑 \"punishment\" is borrowed for its sound. All the received texts have 形."
+    },
+    {
+     "term": "褒",
+     "zhuyin": "ㄅㄠ",
+     "pinyin": "bāo",
+     "gloss": "廣大，不是「褒獎」。教育部「褒」有「大」一義，引《淮南子》「一人被之而不褒，萬人蒙之而不褊」。王弼等本作「隱」，是另一個意思，見爭議說明。「褒」和「名」兩個字照片上只剩殘筆，據維基文庫釋文。",
+     "gloss_en": "Vast, ample; not \"to praise\". Usage: the received texts have 隱 \"hidden\", a different word. Only traces of 褒 and 名 remain on the silk."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "有兩個字跟傳世本不同，意思也不同。一、「褒」：王弼、河上公、嚴遵、傅奕本作「道隱無名」，河上公：「道潛隱，使人無能指名也」，道藏著，所以叫不出名字。乙本作「褒」，是盛大：道太大了，沒有名字裝得下。據現代學者王博的論文，北大漢簡作「殷」；整理者韓巍說「褒」和「殷」都有盛大的意思，「隱」是「殷」的同音借字；王博推測「殷」變成「隱」最可能在東漢。二、「天象」：王弼等本作「大象」，跟「大方」、「大器」、「大音」一律。王博指出郭店竹簡和北大漢簡也作「天象」，可見乙本不是把「大」誤寫成「天」。嚴遵的說解講「道盛無號，德豐無謚」，也是盛大而沒有名號，跟「褒」的意思接近。本書兩處都照帛書。",
+   "disputed_note_en": "Two words differ from the received texts, and in meaning too. First, 褒. The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have \"the Way is hidden and has no name\"; Heshang Gong: \"the Way lies hidden, so that people cannot point to it and name it.\" Copy B has 褒 \"ample\": the Way is so vast that no name can hold it. According to a paper by the modern scholar Wang Bo, the Peking University bamboo text has 殷. Its editor Han Wei says that 褒 and 殷 both have the sense \"abundant, great\" and that 隱 is a loan for 殷, which sounded the same; Wang Bo thinks the change from 殷 to 隱 most likely happened in the Eastern Han. Second, 天象 \"the image of heaven\": the Wang Bi and other received texts have 大象 \"the great image\", in line with \"the great square\", \"the great vessel\" and \"the great music\". Wang Bo points out that the Guodian and Peking University bamboo texts also have 天象, so copy B's 天 is not a slip for 大. Yan Zun's explanation says \"the Way is abundant and has no title, virtue is plentiful and has no posthumous name\", again great and nameless, close in sense to 褒. This book follows the silk text in both places.",
+   "commentary": "王弼：「有聲則有分，有分則不宮而商矣，分則不能統眾」。發出一個音，就只是這個音，不能同時是別的音；能包含一切聲音的，反而聽不見。",
+   "commentary_en": "Wang Bi: \"Where there is sound there is division; where there is division, if it is not the note gong it is the note shang; and what is divided cannot hold the many together.\" Once a note sounds it is that note and no other; what can hold all sounds is not itself heard."
+  },
+  {
+   "id": "laozi41-010",
+   "paragraph": 3,
+   "text": "夫唯道，善始且善成。",
+   "chars": [
+    {
+     "c": "夫",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "唯",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "始",
+     "zhuyin": "ㄕˇ",
+     "pinyin": "shǐ"
+    },
+    {
+     "c": "且",
+     "zhuyin": "ㄑㄧㄝˇ",
+     "pinyin": "qiě"
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "成",
+     "zhuyin": "ㄔㄥˊ",
+     "pinyin": "chéng"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "只有道，善於開始，也善於完成。",
+   "english": "The Way alone: skilled at starting things, and skilled at finishing them too.",
+   "notes": [
+    {
+     "term": "夫唯",
+     "zhuyin": "ㄈㄨˊ ㄨㄟˊ",
+     "pinyin": "fú wéi",
+     "gloss": "只有、正是。「夫」放在句首，讀ㄈㄨˊ。",
+     "gloss_en": "It is only. Usage: 夫, read ㄈㄨˊ, is an opening particle."
+    },
+    {
+     "term": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn",
+     "gloss": "善於、擅長，不是善良。",
+     "gloss_en": "To be good at. Usage: here not \"kind, virtuous\"."
+    },
+    {
+     "term": "且",
+     "zhuyin": "ㄑㄧㄝˇ",
+     "pinyin": "qiě",
+     "gloss": "而且，連接「善始」和「善成」。",
+     "gloss_en": "And also."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "帛書乙本作「善始且善成」，王弼、河上公、嚴遵、傅奕本作「善貸且成」；甲本只剩「道善」兩個字。「貸」是施與，把東西借給、分給萬物。河上公：「言道善稟貸人精氣，且成就之也。」王弼：「貸之非唯供其乏而已，一貸之則足以永終其德，故曰善貸也。」照帛書，講的是道有始有終：萬物由它開始，也由它完成。照傳世本，講的是道的慷慨：給了萬物，又成全萬物。現代學者于省吾指出敦煌的一種抄本也作「始」，是「貸」的聲音轉變，並把「善始且成」解作善始善終。據王博的論文，北大漢簡則已經作「善貸且成」，可見兩種文字在西漢都有。另外，王弼的注最後說「故曰善成」，正好和帛書的「善成」兩字相同。本書照帛書。",
+   "disputed_note_en": "Silk copy B has \"good at beginning and good at completing\"; the Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have \"good at lending and completing\"; copy A keeps only the two characters 道善. 貸 \"to lend\" means to give out to the ten thousand things. Heshang Gong: \"It means that the Way is good at bestowing vital essence on people, and also completes them.\" Wang Bi: \"To lend is not only to supply what they lack; one lending is enough to fulfil their virtue for ever, and so it is called good at lending.\" In the silk text the point is that the Way carries through from start to finish: things begin by it and are completed by it. In the received text the point is its generosity: it gives to things and then brings them to completion. The modern scholar Yu Xingwu notes that one of the Dunhuang manuscripts also has 始, which he explains as a sound change from 貸, and he takes the line there as beginning well and ending well. The Peking University bamboo text, as Wang Bo quotes it, already has \"good at lending and completing\", so both wordings were current in the Western Han. Wang Bi's note, moreover, ends \"and so it is called good at completing\", with the same two characters 善成 as the silk. This book follows the silk text."
+  }
+ ],
+ "paragraph_count": 3
+}

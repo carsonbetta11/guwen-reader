@@ -4,7 +4,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet">
 <style>
-@font-face{font-family:"TW-Kai";src:url("fonts/tw-kai-subset.woff2?v=4c1b4d0aa0") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"TW-Kai";src:url("fonts/tw-kai-subset.woff2?v=156b4757d3") format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"TW-Kai ExtB";src:url("fonts/tw-kai-extb-subset.woff2?v=aa15b15240") format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+20000-3FFFF}
 /* VOICE everyday, contemplative: a book to sit with, not an app to operate
    IDEA a woodblock-printed thread-bound page: paper ground, ink text, vermilion editor's marks (朱批) for disputes
@@ -552,7 +552,7 @@ const ccHTML=(c,zy,lo)=>{
  const L=lo?lo.split(' ').map(x=>x.split(':')):[];
  const d=DICT&&DICT.chars[c], big=x=>'<span class="big" lang="zh-Hant">'+esc(x)+'</span>';
  let h='<div class="hd">'+big(c);
- if(L.length) h+='<span class="to" aria-hidden="true">→</span>'+L.map(([k,t])=>big(t)+(k==='或通假'?'<span class="to">？</span>':'')).join('')+
+ if(L.length) h+='<span class="to" aria-hidden="true">→</span>'+L.map(([k,t])=>big(t)+(k==='或通假'?'<span class="to">？</span>':'')).join('<span class="to">/</span>')+
   '<span class="vn">'+L.map(([k,t])=>(L.length>1?t+' ':'')+k+'・'+LOAN[k]).join('<br>')+'</span>';
  else if(d&&d.variant_of) h+='<span class="vn">「'+esc(d.variant_of)+'」的異體字・variant of '+esc(d.variant_of)+'</span>';
  h+='<button class="x" aria-label="關閉字卡">✕</button></div>';

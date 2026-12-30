@@ -10,7 +10,7 @@ usr/share/fonts/truetype/cns11643/TW-Kai-98_1.ttf; fetch the .deb from
 http://ports.ubuntu.com/ubuntu-ports/pool/multiverse/f/fonts-cns11643/fonts-cns11643-kai_103.1+20181001-1ubuntu1_all.deb
 (archive.ubuntu.com returns 403 from the cloud container; ports.ubuntu.com works) and unpack with dpkg-deb -x.
 Licence: 政府資料開放授權條款 (OGDL-TW 1.0, compatible with CC-BY-4.0), (c) 國家發展委員會."""
-import sys, glob, os
+import sys, glob, os, re, hashlib
 from fontTools import subset
 from fontTools.ttLib import TTFont
 ttf, site = sys.argv[1], sys.argv[2]
@@ -33,3 +33,13 @@ build(ttf, chars - rare, 'tw-kai-subset.woff2')
 extb = ttf.replace('TW-Kai-98_1', 'TW-Kai-Ext-B-98_1')
 if rare and os.path.exists(extb): build(extb, rare, 'tw-kai-extb-subset.woff2')
 elif rare: print('RARE CHARACTERS WITHOUT A FONT:', ''.join(sorted(rare)))
+# Browsers keep a font file for a while (GitHub Pages: 10 minutes), so a new chapter could be shown with the
+# old font and its new characters would be blank. Stamp each font's URL in index.html with a hash of its contents.
+page = os.path.join(site, 'index.html')
+html = open(page, encoding='utf-8').read()
+for name in ('tw-kai-subset.woff2', 'tw-kai-extb-subset.woff2'):
+    v = hashlib.sha256(open(os.path.join(site, 'fonts', name), 'rb').read()).hexdigest()[:10]
+    html, n = re.subn(r'url\("fonts/%s(\?v=[0-9a-f]*)?"\)' % re.escape(name), 'url("fonts/%s?v=%s")' % (name, v), html)
+    assert n == 1, 'font URL not found in index.html: ' + name
+    print('index.html ->', name + '?v=' + v)
+open(page, 'w', encoding='utf-8').write(html)

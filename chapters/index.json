@@ -287,6 +287,48 @@
      "title": "信言不美",
      "title_en": "Words Fit to Be Trusted",
      "file": "chapters/laozi-81.json"
+    },
+    {
+     "id": "laozi67",
+     "order": 67,
+     "title": "天下皆胃我大",
+     "title_en": "Great, and Like Nothing Else",
+     "file": "chapters/laozi-67.json"
+    },
+    {
+     "id": "laozi68",
+     "order": 68,
+     "title": "故善為士者不武",
+     "title_en": "A Match for Heaven",
+     "file": "chapters/laozi-68.json"
+    },
+    {
+     "id": "laozi69",
+     "order": 69,
+     "title": "用兵又言",
+     "title_en": "Guest, Not Host",
+     "file": "chapters/laozi-69.json"
+    },
+    {
+     "id": "laozi70",
+     "order": 70,
+     "title": "吾言易知",
+     "title_en": "Homespun and Jade",
+     "file": "chapters/laozi-70.json"
+    },
+    {
+     "id": "laozi71",
+     "order": 71,
+     "title": "知不知",
+     "title_en": "Not Knowing, and Knowing It",
+     "file": "chapters/laozi-71.json"
+    },
+    {
+     "id": "laozi72",
+     "order": 72,
+     "title": "民之不畏畏",
+     "title_en": "No Fear of the Fearsome",
+     "file": "chapters/laozi-72.json"
     }
    ]
   }

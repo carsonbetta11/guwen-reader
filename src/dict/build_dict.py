@@ -11,7 +11,7 @@ from pinyin import zy2py  # pinyin from the 教育部 zhuyin of each reading
 SITE = os.path.join(HERE, '..', '..', 'site', 'chapters')
 moe = json.load(open(sys.argv[1]))
 wl = sys.argv[sys.argv.index('--worklist') + 1] if '--worklist' in sys.argv else None
-VAR = {'湌': '餐', '穅': '糠', '园': '圓', '牀': '床', '猨': '猿', '鰌': '鰍', '鬭': '鬥', '迹': '跡', '蜋': '螂', '柤': '楂', '暤': '皞', '咶': '舐', '无': '無', '𦔻': '聖', '𧠹': '窺', '㙂': '兌', '芜': '蕪', '𧒒': '蜂', '𤨷': '寶', '𥸕': '蔂', '虆': '蔂'}  # variant forms whose entry only says 「X」的異體字
+VAR = {'湌': '餐', '穅': '糠', '园': '圓', '牀': '床', '猨': '猿', '鰌': '鰍', '鬭': '鬥', '迹': '跡', '蜋': '螂', '柤': '楂', '暤': '皞', '咶': '舐', '无': '無', '𦔻': '聖', '𧠹': '窺', '㙂': '兌', '芜': '蕪', '𧒒': '蜂', '𤨷': '寶', '𥸕': '蔂', '虆': '蔂', '𤥯': '寶', '𠇺': '狎'}  # variant forms whose entry only says 「X」的異體字
 DROP = re.compile(r'^(姓|.*部首之一|人名用字|地名用字|.*之又音|.*的異體字|.*之讀音|.*之語音)')
 KIND = {'又音': 'alternative reading of', '讀音': 'literary reading of', '語音': 'colloquial reading of'}
 POS = {'名':'n.','動':'v.','形':'adj.','副':'adv.','介':'prep.','連':'conj.','助':'part.','代':'pron.','歎':'interj.','綴':'affix','量':'meas.','擬':'onom.'}

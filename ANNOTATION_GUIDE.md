@@ -411,3 +411,12 @@ Everything above applies, with the same look and features. Only these things are
 - Zhuyin exceptions: 冬 ㄓㄨㄥ, 若 (= 諾, 63) ㄋㄨㄛˋ, 𥸕 ㄌㄟˊ, 浴 ㄍㄨˇ, 誰 (= 推) ㄊㄨㄟ, 又 (= 有) ㄧㄡˇ, 𦔻 ㄕㄥˋ. 𥸕 borrows the card of 蔂.
 - Repeat marks: 65 知國, 玄德 (phrases); 81 美, 博, 多.
 - Long lines without punctuation get a `~` too, so that they fold on a phone (使有十百人器~而勿用).
+
+**Chapters 67 to 72** (published 2026-12-30): 20 sentences, 14 disputed. Text settled from 維基文庫, 1980, 2014 and the photographs as above. In the silk they follow 81. No character here is recovered by 2014 alone.
+- Disputed: 67, 4 of 6 (大 and 肖; the cause runs the other way in copy B, 不宵 → 大; 成器長/成事長; 建, 如 and 垣). 68, 1 of 2 (肥天，古之極也). 69, 3 of 4 (行 and 乃; 無敵/輕敵; 哀). 70, 2 of 3 (who is 无知; 則我貴/則我者貴). 71, 2 of 2 (知不知; 病病). 72, 2 of 3 (畏/威; whose 居 and 生, 狎/狹).
+- 校字: 67 s3 (𤥯), s4 and s5 (男); 69 s3 (無, 𤥯, a crossed-out character); 72 s1 (the repeat mark after 畏), s2 (𠇺).
+- 男 in 67 (and 73) is how the silk's 勇 looks: 2014 prints 男, 1980 勇. We print 男, label it 異體字 and read it ㄩㄥˇ. 敢 in 檢，敢能廣 is a slip for 故: no label, read ㄍㄨˋ. 無 in 69 s3 is written in full on the silk, unlike the other 无.
+- 72 s2: 王弼, 河上公 and 嚴遵 all take 亓 as one's own, so the translation does; "the people's" is only mentioned.
+- 三寶 in English: tender care, sparing use, not daring to go ahead of all under heaven.
+- Zhuyin exceptions: 宵 ㄒㄧㄠˋ, 市 ㄔˊ, 茲 ㄘˊ, 檢 ㄐㄧㄢˇ, 男 ㄩㄥˇ, 敢 ㄍㄨˋ, 單 ㄓㄢˋ, 朕 ㄕㄥˋ, 肥 ㄆㄟˋ, 又 ㄧㄡˇ, 乃 ㄖㄥˊ, 依 ㄞ, 畏 (= 威) ㄨㄟ, 罷 ㄅㄧˇ. 𤥯 borrows the card of 寶, 𠇺 that of 狎.
+- Repeat marks: 67 大; 69 無敵 (phrase); 70 知; 71 知, 病; 72 畏.

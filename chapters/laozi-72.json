@@ -1,0 +1,579 @@
+{
+ "id": "laozi72",
+ "order": 72,
+ "section": "德經",
+ "title": "民之不畏畏",
+ "title_full": "民之不畏畏（今本第七十二章）",
+ "title_en": "No Fear of the Fearsome",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。維基文庫和1980年整理本留作缺文、而2014年整理本從反印墨跡、殘片或殘筆讀出的字，從2014年整理本，並在校字中說明。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（畏、𠇺、亓、猒、𦔻、罷等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。本章乙本完整，沒有補字。帛上的重複號「﹦」（畏），本書把字重寫出來。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-30"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi72-001",
+   "paragraph": 1,
+   "text": "民之不畏畏，則大畏將至矣。",
+   "chars": [
+    {
+     "c": "民",
+     "zhuyin": "ㄇㄧㄣˊ",
+     "pinyin": "mín"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "畏",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi"
+    },
+    {
+     "c": "畏",
+     "zhuyin": "ㄨㄟ",
+     "pinyin": "wēi",
+     "lo": [
+      [
+       "通假",
+       "威"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "則",
+     "zhuyin": "ㄗㄜˊ",
+     "pinyin": "zé"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "畏",
+     "zhuyin": "ㄨㄟ",
+     "pinyin": "wēi",
+     "lo": [
+      [
+       "通假",
+       "威"
+      ]
+     ]
+    },
+    {
+     "c": "將",
+     "zhuyin": "ㄐㄧㄤ",
+     "pinyin": "jiāng"
+    },
+    {
+     "c": "至",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì"
+    },
+    {
+     "c": "矣",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "人民不害怕威力的時候，更大的威力就要來到了。",
+   "english": "When the people have no fear of what is fearsome, then something greatly fearsome is on its way.",
+   "notes": [
+    {
+     "term": "民之不畏畏",
+     "zhuyin": "ㄇㄧㄣˊ ㄓ ㄅㄨˋ ㄨㄟˋ ㄨㄟ",
+     "pinyin": "mín zhī bù wèi wēi",
+     "gloss": "人民不害怕威力的時候。「之」放在主語「民」和「不畏畏」中間，讓這半句不能獨立，等下面的「則」把話說完。王弼、河上公、嚴遵、傅奕本都沒有「之」。",
+     "gloss_en": "When the people do not fear what is fearsome. Usage: 之 between subject and predicate makes the clause depend on what follows, here on 則 \"then\". The received texts do not have it."
+    },
+    {
+     "term": "畏",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "gloss": "害怕。這是第一個「畏」，動詞，照本字讀ㄨㄟˋ。帛書在它後面加一個重複號「﹦」，表示前面的字再讀一次：「不畏﹦」讀成「不畏畏」。甲本也有這個符號。",
+     "gloss_en": "To fear. Usage: the first 畏 is a verb and read as written, ㄨㄟˋ. In the silk it carries the repeat mark ﹦: the character before it is read again. Copy A has the mark too."
+    },
+    {
+     "term": "畏、大畏",
+     "zhuyin": "ㄨㄟ ㄉㄚˋ ㄨㄟ",
+     "pinyin": "wēi dà wēi",
+     "gloss": "通假：畏 → 威。威力、使人害怕的力量。這是第二個和第三個「畏」，是名詞，讀ㄨㄟ，不讀ㄨㄟˋ。兩個字聲音相近，意思也連得上：人所畏的就是威。王弼、河上公、嚴遵、傅奕本這兩處都作「威」。照本字講成「可怕的東西」，也通。",
+     "gloss_en": "Loan character: 畏 → 威. Power that inspires fear; read ㄨㄟ, not ㄨㄟˋ. Usage: the second and third 畏 are nouns. The two words are close in sound and in sense, since 威 is what people fear. All the received texts have 威. Read as written, \"what is to be feared\", the line also makes sense."
+    },
+    {
+     "term": "則",
+     "zhuyin": "ㄗㄜˊ",
+     "pinyin": "zé",
+     "gloss": "那就。連接條件和結果。",
+     "gloss_en": "Then. Usage: links the condition to its result."
+    },
+    {
+     "term": "將",
+     "zhuyin": "ㄐㄧㄤ",
+     "pinyin": "jiāng",
+     "gloss": "將要、快要。讀ㄐㄧㄤ。王弼、河上公、嚴遵、傅奕本都沒有這個字。",
+     "gloss_en": "About to. Usage: the received texts do not have it."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「威」是什麼？歷來講法不同。一、王弼說的是統治者的威權。在上位的人離開清靜，放縱欲望，專用威權，結果「威不能復制民，民不能堪其威，則上下大潰矣，天誅將至」：威嚇已經管不住人民，人民也受不了，上下一起崩潰。這樣，前一個「威」是君主的威嚇，後一個「大威」是整個國家的災禍。二、河上公說「威，害也」，「大害者，謂死亡也」：人不怕小的禍害，大的禍害就來，說的是每個人保養自己的生命。三、嚴遵也勸人從小處戒懼：「不畏於微，必畏於章」，細微的時候不怕，等到明顯了就一定會怕。他說要畏道、畏天、畏地、畏人、畏身。本書依王弼，因為句子說的是「民」，下一句也像是對在上位的人說的；「大畏」只照字面譯，不說定是什麼。",
+   "disputed_note_en": "What is this fearsome thing? (1) Wang Bi speaks of the ruler's power. When those above leave stillness, give rein to desire and rely on force, then \"force can no longer control the people, and the people can no longer bear the force; high and low break down together, and heaven's punishment is about to arrive\". The first 威 is the ruler's threats, and the great 威 is the ruin of the whole state. (2) Heshang Gong: \"威 is harm\", and \"the great harm is death\": people who do not fear small harms will meet the great one. He is speaking of how each person cares for his or her own life. (3) Yan Zun too urges caution in small things: \"Whoever does not fear it when it is faint is sure to fear it when it is plain.\" One should fear the Way, heaven, earth, other people, and one's own self. This book follows Wang Bi, because the sentence is about \"the people\" and the next one also seems to be addressed to those above. \"Greatly fearsome\" is left as it stands, without deciding what it is.",
+   "textual_note": "畏畏。維基文庫在「畏」後面印作一個圓點；1980年和2014年兩種整理本都認為是重複號。帛書照片上這裡有一個小記號，已經殘損。今從兩種整理本，印作「畏畏」。",
+   "textual_note_en": "Reading: 畏畏. After 畏 Wikisource prints a dot; the 1980 and 2014 editions both take it as the repeat mark. The silk photograph shows a small mark here, damaged. We follow the two editions and print 畏畏."
+  },
+  {
+   "id": "laozi72-002",
+   "paragraph": 1,
+   "text": "毋𠇺亓所居，毋猒亓所生。夫唯弗猒，是以不猒。",
+   "chars": [
+    {
+     "c": "毋",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "𠇺",
+     "zhuyin": "ㄒㄧㄚˊ",
+     "pinyin": "xiá",
+     "lo": [
+      [
+       "或通假",
+       "狎"
+      ]
+     ]
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "所",
+     "zhuyin": "ㄙㄨㄛˇ",
+     "pinyin": "suǒ"
+    },
+    {
+     "c": "居",
+     "zhuyin": "ㄐㄩ",
+     "pinyin": "jū"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "毋",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "猒",
+     "zhuyin": "ㄧㄢˋ",
+     "pinyin": "yàn",
+     "lo": [
+      [
+       "古今字",
+       "厭"
+      ]
+     ]
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "所",
+     "zhuyin": "ㄙㄨㄛˇ",
+     "pinyin": "suǒ"
+    },
+    {
+     "c": "生",
+     "zhuyin": "ㄕㄥ",
+     "pinyin": "shēng"
+    },
+    {
+     "c": "。",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "夫",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "唯",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "弗",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "猒",
+     "zhuyin": "ㄧㄢˋ",
+     "pinyin": "yàn",
+     "lo": [
+      [
+       "古今字",
+       "厭"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "猒",
+     "zhuyin": "ㄧㄢˋ",
+     "pinyin": "yàn",
+     "lo": [
+      [
+       "古今字",
+       "厭"
+      ]
+     ]
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "不要輕慢自己安身的地方，不要厭棄自己賴以生活的東西。正因為自己不厭棄，所以也不會被人厭棄。",
+   "english": "Do not make light of the place where you dwell; do not grow weary of what you live by. Just because you do not weary of it, no one wearies of you.",
+   "notes": [
+    {
+     "term": "毋",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "gloss": "不要。王弼、河上公、嚴遵、傅奕本作「無」，在這裡意思相同。王弼認為是勸在上位的人；河上公說的是每個人保養精神。",
+     "gloss_en": "Do not. Usage: the received texts have 無 in the same sense. For Wang Bi the advice is to those above; for Heshang Gong, to anyone who would care for the spirit."
+    },
+    {
+     "term": "𠇺",
+     "zhuyin": "ㄒㄧㄚˊ",
+     "pinyin": "xiá",
+     "gloss": "或通假：𠇺 → 狎。輕慢、不當一回事。教育部「狎」有「輕慢、輕忽」一義。這個字左邊是「亻」，右邊是「甲」，教育部辭典沒有收；《說文》「狎」是「从犬甲聲」，聲旁也是「甲」。甲本寫作「閘」，也从「甲」得聲。王弼、傅奕本作「狎」，《釋文》「戶甲反」；1980年和2014年的整理者也都讀作「狎」。河上公本作「狹」，是使它狹窄，讀音也是ㄒㄧㄚˊ，見爭議說明；嚴遵本作「挾」。",
+     "gloss_en": "Possible loan: 𠇺 → 狎. To treat lightly, take liberties with. Usage: the dictionary does not list 𠇺, which has 亻 \"person\" beside 甲. 甲 is also the phonetic part of 狎, and of copy A's 閘. The Wang Bi and Fu Yi texts have 狎, and the editors of 1980 and 2014 read it so. The Heshang Gong text has 狹 \"to make narrow\", which sounds the same today; see the dispute note. Yan Zun's has 挾."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。自己的；兩個都是。只看上下文，也可以指人民，見爭議說明。",
+     "gloss_en": "Variant form: 亓 → 其. One's own; both times. Usage: from the context alone it could also be \"the people's\"; see the dispute note."
+    },
+    {
+     "term": "所居、所生",
+     "zhuyin": "ㄙㄨㄛˇ ㄐㄩ ㄙㄨㄛˇ ㄕㄥ",
+     "pinyin": "suǒ jū suǒ shēng",
+     "gloss": "居住、安身的地方；賴以生活的東西。「所」放在動詞前面，把動詞變成名詞性的詞組。王弼不照字面講，說安身的地方是「清靜無為」，賴以生活的是「謙後不盈」。",
+     "gloss_en": "The place where one dwells; what one lives by. Usage: 所 before a verb makes a noun phrase out of it. Wang Bi does not take them literally: the dwelling is clear stillness, and the living is modestly staying behind."
+    },
+    {
+     "term": "猒",
+     "zhuyin": "ㄧㄢˋ",
+     "pinyin": "yàn",
+     "gloss": "古今字：猒 → 厭。厭棄、厭倦；三個都是。「猒」本來是吃飽，《說文》：「猒：飽也。」吃得太飽就不想再吃，所以有厭倦的意思，後來多寫作「厭」。讀ㄧㄢˋ，《釋文》「於豔反」。第六十六章「弗猒」也是這個意思。甲本前兩個也作「猒」，第三個殘缺；傅奕本作「猒」，王弼、河上公、嚴遵本作「厭」。《說文》把「厭」解作「笮」，就是壓迫，後來寫作「壓」（ㄧㄚ）；如果照這個意思，就是不要壓迫賴以生活的東西。",
+     "gloss_en": "Older form: 猒 → 厭. To be weary of, have no liking for; all three. Usage: 猒 is \"to have eaten one's fill\", and from that \"to have had enough of\". It has the same sense in chapter 66. Fu Yi's text also has 猒; the Wang Bi, Heshang Gong and Yan Zun texts have 厭. The Shuowen explains 厭 as \"to press down on\", later written 壓 (ㄧㄚ); the line could then be \"do not press down on what gives life\"."
+    },
+    {
+     "term": "夫唯",
+     "zhuyin": "ㄈㄨˊ ㄨㄟˊ",
+     "pinyin": "fú wéi",
+     "gloss": "正因為。跟後面的「是以」（因此）配合。「夫」讀ㄈㄨˊ，不讀ㄈㄨ。",
+     "gloss_en": "Just because. Usage: pairs with 是以 \"therefore\". 夫 is read ㄈㄨˊ."
+    },
+    {
+     "term": "弗猒、不猒",
+     "zhuyin": "ㄈㄨˊ ㄧㄢˋ ㄅㄨˋ ㄧㄢˋ",
+     "pinyin": "fú yàn bù yàn",
+     "gloss": "前後不是重複。「弗」後面常省去賓語，「弗猒」是「不厭棄它」，接著上一行說；「不猒」是結果，主語換了。王弼就把兩個分開講，前一個是「不自厭」，後一個是「天下莫之厭」，天下沒有人厭棄他。",
+     "gloss_en": "The two are not a repetition. Usage: 弗 often implies an object that is left out, so 弗猒 is \"not weary of it\", taking up the line before. 不猒 is the result, with a new subject. Wang Bi explains the second as \"no one under heaven is weary of such a one\"."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "一、「亓」（其）是誰的？早期注家都講成自己的。王弼說「清靜無為謂之居，謙後不盈謂之生」：在上位的人要安居在清靜和謙退裡，不要丟開它們，去「任其威權」。河上公說是「心居神」，心是精神住的地方，要寬柔，不要急狹；「生」靠的是精神。嚴遵說「不小其位而居之以敏，不薄所處而厚修其禮」，不要看不起自己的地位。不過上一句說的是「民」，只看上下文，「亓」也可以指人民：不要輕慢人民的住處和生計。本書查過的早期注家都沒有這樣講。二、「𠇺」讀「狎」還是「狹」？讀「狎」是輕慢；河上公本作「狹」，是使它狹窄。帛書兩本的字都从「甲」得聲，跟「狎」更近。三、最後是誰不猒？王弼說天下人不厭棄他；河上公說精神不厭棄這個人。本書三處都依王弼；下一句的「自知」、「自愛」，說的也是自己。",
+   "disputed_note_en": "(1) Whose is 亓 (其)? The early commentators all take it as one's own. Wang Bi: \"Clear stillness and doing nothing is called the dwelling; modestly staying behind and not being full is called the living.\" Those above should live settled in stillness and modesty, and not throw these away to \"rely on their power to overawe\". Heshang Gong explains the dwelling as \"the heart, where the spirit dwells\"; it should be wide and gentle, not cramped, and life depends on the spirit. Yan Zun: \"do not think your position small, but occupy it with diligence; do not think little of the place you are in, but be generous in keeping its courtesies\". But the sentence before speaks of \"the people\", and from the context alone 亓 could also be theirs: do not make light of where the people live and what they live by. None of the early commentators we consulted reads it so. (2) Is 𠇺 to be read 狎 or 狹? 狎 is \"to treat lightly\"; the Heshang Gong text has 狹, \"to make narrow\". The characters in both silk copies have the phonetic 甲, which is closer to 狎. (3) Who is not weary at the end? For Wang Bi, all under heaven do not weary of the one who acts so; for Heshang Gong, the spirit does not weary of the person. This book follows Wang Bi on all three points; the self-knowledge and self-love of the next sentence are also about oneself.",
+   "textual_note": "𠇺。維基文庫作「狹」；1980年和2014年兩種整理本都作「𠇺」，讀作「狎」。今從兩種整理本。",
+   "textual_note_en": "Reading: 𠇺. Wikisource has 狹; the 1980 and 2014 editions both have 𠇺, read as 狎. We follow the two editions."
+  },
+  {
+   "id": "laozi72-003",
+   "paragraph": 2,
+   "text": "是以𦔻人自知而不自見也，自愛而不自貴也。故去罷而取此。",
+   "chars": [
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "𦔻",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng",
+     "lo": [
+      [
+       "異體字",
+       "聖"
+      ]
+     ]
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén",
+     "br": "half"
+    },
+    {
+     "c": "自",
+     "zhuyin": "ㄗˋ",
+     "pinyin": "zì"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "自",
+     "zhuyin": "ㄗˋ",
+     "pinyin": "zì"
+    },
+    {
+     "c": "見",
+     "zhuyin": "ㄒㄧㄢˋ",
+     "pinyin": "xiàn",
+     "lo": [
+      [
+       "古今字",
+       "現"
+      ]
+     ]
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "自",
+     "zhuyin": "ㄗˋ",
+     "pinyin": "zì"
+    },
+    {
+     "c": "愛",
+     "zhuyin": "ㄞˋ",
+     "pinyin": "ài"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "自",
+     "zhuyin": "ㄗˋ",
+     "pinyin": "zì"
+    },
+    {
+     "c": "貴",
+     "zhuyin": "ㄍㄨㄟˋ",
+     "pinyin": "guì"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "去",
+     "zhuyin": "ㄑㄩˋ",
+     "pinyin": "qù"
+    },
+    {
+     "c": "罷",
+     "zhuyin": "ㄅㄧˇ",
+     "pinyin": "bǐ",
+     "lo": [
+      [
+       "通假",
+       "彼"
+      ]
+     ]
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "取",
+     "zhuyin": "ㄑㄩˇ",
+     "pinyin": "qǔ"
+    },
+    {
+     "c": "此",
+     "zhuyin": "ㄘˇ",
+     "pinyin": "cǐ"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "因此聖人了解自己，卻不顯露自己；愛惜自己，卻不抬高自己。所以捨棄那個，選取這個。",
+   "english": "And so the sage has self-knowledge and puts on no self-display, has self-love and takes on no self-importance; and so lets go of that and takes hold of this.",
+   "notes": [
+    {
+     "term": "𦔻人",
+     "zhuyin": "ㄕㄥˋ ㄖㄣˊ",
+     "pinyin": "shèng rén",
+     "gloss": "異體字：𦔻 → 聖。懂得道的最高統治者。「聖」只寫「耳」和「口」，第四十九、六十六章也這樣寫；教育部辭典沒有這個字形。王弼、河上公、嚴遵、傅奕本都作「聖人」。",
+     "gloss_en": "Variant form: 𦔻 → 聖. The sage, one who rules by the Way. Usage: 聖 written with only 耳 \"ear\" and 口 \"mouth\", as in chapters 49 and 66. All the received texts have 聖人."
+    },
+    {
+     "term": "自知、自愛",
+     "zhuyin": "ㄗˋ ㄓ ㄗˋ ㄞˋ",
+     "pinyin": "zì zhī zì ài",
+     "gloss": "了解自己、愛惜自己。「自」放在動詞前面，但意思是動詞的對象：「自知」是知道自己，不是自己去知道。「自見」、「自貴」也一樣。",
+     "gloss_en": "To know oneself, to hold oneself dear. Usage: 自 \"self\" stands before the verb but is its object. 自見 and 自貴 are built in the same way."
+    },
+    {
+     "term": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér",
+     "gloss": "卻、但是。前後意思相反，所以是轉折。傅奕本也有這兩個「而」；王弼、河上公、嚴遵本沒有。",
+     "gloss_en": "But. Usage: marks a contrast. Fu Yi's text has it too; the Wang Bi, Heshang Gong and Yan Zun texts do not."
+    },
+    {
+     "term": "見",
+     "zhuyin": "ㄒㄧㄢˋ",
+     "pinyin": "xiàn",
+     "gloss": "古今字：見 → 現。顯露、讓人看見。讀ㄒㄧㄢˋ，不讀ㄐㄧㄢˋ。「見」是看見，讓人看見就是顯現；兩個意思相關，古時都寫「見」，後來才另寫「現」。教育部「顯露、顯出」一義注明同「現」。王弼：「不自見其所知，以光耀行威也」，不把自己知道的顯露出來，去炫耀、逞威。",
+     "gloss_en": "Older form: 見 → 現. To show, let be seen; read ㄒㄧㄢˋ, not ㄐㄧㄢˋ. Usage: 見 \"to see\" also covered \"to be seen, appear\", which was later written 現. Wang Bi: not showing off what one knows in order to dazzle and overawe."
+    },
+    {
+     "term": "自貴",
+     "zhuyin": "ㄗˋ ㄍㄨㄟˋ",
+     "pinyin": "zì guì",
+     "gloss": "把自己看得高貴。「貴」是動詞，「以……為貴」。河上公：「不自貴高榮名於世」，不在世上抬高自己的名聲。",
+     "gloss_en": "To set oneself up as high and noble. Usage: 貴 \"noble\" is used as a verb, \"to regard as noble\"."
+    },
+    {
+     "term": "去",
+     "zhuyin": "ㄑㄩˋ",
+     "pinyin": "qù",
+     "gloss": "捨棄、除掉，不是現代的「前往」。",
+     "gloss_en": "To let go of, discard. Usage: not the modern \"to go to\"."
+    },
+    {
+     "term": "罷",
+     "zhuyin": "ㄅㄧˇ",
+     "pinyin": "bǐ",
+     "gloss": "通假：罷 → 彼。那個，指「自見」和「自貴」。讀ㄅㄧˇ，不讀ㄅㄚˋ。「罷」平常是停止，跟「那個」無關，是借音：「罷」又讀ㄆㄧˊ（通「疲」），「疲」和「彼」都以「皮」為聲旁。甲本這裡寫「被」，也以「皮」為聲旁；王弼、河上公、嚴遵、傅奕本都作「彼」。第三十八章也這樣寫。教育部辭典「罷」沒有這個音義。",
+     "gloss_en": "Loan character: 罷 → 彼. That, meaning self-display and self-importance; read ㄅㄧˇ, not ㄅㄚˋ. Usage: 罷 \"to stop\" is borrowed for its sound, as in chapter 38. Copy A writes 被, which has the same phonetic part, 皮, as 彼. The received texts have 彼."
+    },
+    {
+     "term": "此",
+     "zhuyin": "ㄘˇ",
+     "pinyin": "cǐ",
+     "gloss": "這個，指「自知」和「自愛」。河上公：「去彼自見、自貴，取此自知、自愛。」",
+     "gloss_en": "This, meaning self-knowledge and self-love. Usage: Heshang Gong explains \"that\" and \"this\" in the same way."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "「故去罷而取此」和第三十八章的結尾一模一樣，只是「那個」和「這個」換了內容。愛惜自己和抬高自己差在哪裡？河上公說「自愛其身以保精氣」，愛惜是保養，不需要別人看見；「自貴」卻要別人把自己放在上面。王弼把它接回上一句：「自貴則物狎厭居生」，統治者一抬高自己，人們就會輕慢、厭棄他安身立命的地方。",
+   "commentary_en": "\"Lets go of that and takes hold of this\" is word for word how chapter 38 ends; only what \"that\" and \"this\" stand for has changed. Where is the difference between self-love and self-importance? Heshang Gong speaks of \"holding one's own body dear, so as to keep the vital breath\": that is care, and needs no one to see it. Self-importance needs others to set one above them. Wang Bi ties it to the sentence before: \"If one makes oneself noble, others treat the dwelling and the living lightly and weary of them\", that is, once rulers raise themselves up, others scorn the very ground they stand on."
+  }
+ ],
+ "paragraph_count": 2
+}

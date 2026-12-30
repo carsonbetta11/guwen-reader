@@ -1,0 +1,323 @@
+{
+ "id": "laozi71",
+ "order": 71,
+ "section": "德經",
+ "title": "知不知",
+ "title_full": "知不知（今本第七十一章）",
+ "title_en": "Not Knowing, and Knowing It",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。維基文庫和1980年整理本留作缺文、而2014年整理本從反印墨跡、殘片或殘筆讀出的字，從2014年整理本，並在校字中說明。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（尚、𦔻、亓等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章只補「病」一個字，據甲本。帛上的重複號「﹦」（知、病），本書把字句重寫出來。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《韓非子．喻老》、《呂氏春秋．別類》、《淮南子．道應訓》〈人間訓〉：維基文庫。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-30"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi71-001",
+   "paragraph": 1,
+   "text": "知不知，尚矣；不知知，病矣。",
+   "chars": [
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "尚",
+     "zhuyin": "ㄕㄤˋ",
+     "pinyin": "shàng",
+     "lo": [
+      [
+       "或通假",
+       "上"
+      ]
+     ]
+    },
+    {
+     "c": "矣",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "病",
+     "zhuyin": "ㄅㄧㄥˋ",
+     "pinyin": "bìng"
+    },
+    {
+     "c": "矣",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "知道自己有所不知，這是最高明的；不知道，卻自以為知道，這是毛病。",
+   "english": "To know one's own not-knowing stands highest; not to know, and to take that for knowing, is an ailment.",
+   "notes": [
+    {
+     "term": "知不知",
+     "zhuyin": "ㄓ ㄅㄨˋ ㄓ",
+     "pinyin": "zhī bù zhī",
+     "gloss": "知道自己的「不知」。第一個「知」是動詞，「不知」是它的賓語。另有「知道，卻當作不知道」的講法，見爭議說明。",
+     "gloss_en": "To know one's own not-knowing. Usage: the first 知 is the verb and 不知 its object. For another reading, \"to know, and yet be as if not knowing\", see the dispute note."
+    },
+    {
+     "term": "尚",
+     "zhuyin": "ㄕㄤˋ",
+     "pinyin": "shàng",
+     "gloss": "或通假：尚 → 上。最上等、最高。「尚」和「上」同音，王弼、河上公、嚴遵本作「上」，《呂氏春秋．別類》也作「上」；甲本、傅奕本和《淮南子．道應訓》的引文作「尚」。「尚」照本字也講得通，是值得崇尚，意思相近，本書取「上」。",
+     "gloss_en": "Possible loan: 尚 → 上. Highest, best. Usage: the two sound the same. The Wang Bi, Heshang Gong and Yan Zun texts and the Lüshi chunqiu have 上; copy A, Fu Yi's text and the quotation in the Huainanzi have 尚. As written, 尚 \"to esteem\" gives a similar sense: \"is to be esteemed\"."
+    },
+    {
+     "term": "不知知",
+     "zhuyin": "ㄅㄨˋ ㄓ ㄓ",
+     "pinyin": "bù zhī zhī",
+     "gloss": "不知道，卻以為知道。帛書「知」字後面有重複號「﹦」（不知﹦病矣），表示再讀一次。甲本的重複號加在「不」和「知」兩個字後面，讀成「不知不知，病矣」，見爭議說明。",
+     "gloss_en": "Not to know, and take it for knowing. Usage: in the silk 知 carries the repeat mark ﹦, so it is read twice. Copy A has the mark after both 不 and 知, giving 不知不知; see the dispute note."
+    },
+    {
+     "term": "病",
+     "zhuyin": "ㄅㄧㄥˋ",
+     "pinyin": "bìng",
+     "gloss": "毛病、缺點，不是身體生病。教育部有「瑕疵、短處」一義。",
+     "gloss_en": "A fault, a failing. Usage: literally \"illness\", here not of the body."
+    },
+    {
+     "term": "矣",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "gloss": "句末語氣詞，表示肯定的判斷。王弼、河上公、嚴遵本兩處都沒有，傅奕本有。",
+     "gloss_en": "Final particle that states a firm judgment. Usage: Fu Yi's text has it both times; the Wang Bi, Heshang Gong and Yan Zun texts do not."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "短短兩句，斷法和講法卻不少。一、知道自己有所不知。《呂氏春秋．別類》：「知不知上矣。過者之患，不知而自以為知。」後半的「不知知」，就是不知道卻自以為知道。二、知道，卻像不知道。《淮南子．道應訓》引作「知而不知，尚矣；不知而知，病也」，兩個「而」把前後分成兩件事。河上公也這樣斷：「知道言不知，是乃德之上」，懂得道卻說不懂；「不知道言知，是乃德之病」。三、王弼把「不知」當動詞，「知」當賓語：「不知知之不足任則病也」，不懂得「知」是靠不住的，就是毛病。四、甲本後半是「不知不知，病矣」：不知道自己不知道，才是毛病；這樣，前半照第一種講最順。嚴遵說「知而絕知，不困於知」，懂得卻放下，接近第二種。本書依《呂氏春秋》，它在各家裡時代最早，前後兩半都講得通，甲本的後半也支持這樣講前半。",
+   "disputed_note_en": "The two lines are very short, and yet there are several ways to divide and explain them. (1) To know that there is something one does not know. The Lüshi chunqiu: \"To know not-knowing is highest. The trouble with those who go wrong is that they do not know and think that they know.\" 不知知 in the second half is then \"not to know, and think that one knows\". (2) To know, and be as if one did not. The Huainanzi quotes the lines with 而 \"and yet\" put in twice: \"to know and yet not know is to be esteemed; not to know and yet know is a fault\". Heshang Gong divides in the same way: \"to know the Way and say that one does not know: this is the height of virtue\"; \"not to know the Way and say that one knows: this is the fault of virtue\". (3) Wang Bi makes 不知 the verb and 知 its object: \"not to know that knowing is not to be relied on is a fault\". (4) Copy A has 不知不知 in the second half: not to know that one does not know is the fault. The first half then goes most naturally with (1). Yan Zun's \"to know and to cut off knowing, and so not be trapped by knowing\" comes near to (2). This book follows the Lüshi chunqiu: it is the earliest of these sources, it makes sense of both halves, and the second half of copy A supports this reading of the first.",
+   "commentary": "不知道，問題不大；以為知道才危險。《呂氏春秋》說「亡國僇民無已」，國家滅亡、人民遭殃，就因為事情常常看起來是這樣，其實不是。《淮南子》講了秦穆公的故事：他派兵走幾千里去偷襲鄭國，蹇叔勸他，說這樣瞞不住，他不聽，軍隊回程被晉國打得大敗。",
+   "commentary_en": "Not knowing is no great matter; thinking that one knows is the danger. The Lüshi chunqiu says that this is why \"states perish and people are slain without end\": things often look as if they were so, and are not. The Huainanzi tells the story of Duke Mu of Qin, who sent an army thousands of li to take Zheng by surprise. Jian Shu warned him that it could not be kept secret; he would not listen, and on its way home the army was crushed by Jin."
+  },
+  {
+   "id": "laozi71-002",
+   "paragraph": 1,
+   "text": "是以𦔻人之不〔病〕也，以亓病病也，是以不病。",
+   "chars": [
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "𦔻",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng",
+     "lo": [
+      [
+       "異體字",
+       "聖"
+      ]
+     ]
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén",
+     "br": "half"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "病",
+     "zhuyin": "ㄅㄧㄥˋ",
+     "pinyin": "bìng",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "病",
+     "zhuyin": "ㄅㄧㄥˋ",
+     "pinyin": "bìng"
+    },
+    {
+     "c": "病",
+     "zhuyin": "ㄅㄧㄥˋ",
+     "pinyin": "bìng"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "病",
+     "zhuyin": "ㄅㄧㄥˋ",
+     "pinyin": "bìng"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "因此聖人之所以沒有這個毛病，是因為聖人把這個毛病當作毛病，所以才沒有毛病。",
+   "english": "And so if the sage is free of this ailment, it is from seeing the ailment as an ailment; that is how the sage stays free of it.",
+   "notes": [
+    {
+     "term": "病",
+     "zhuyin": "ㄅㄧㄥˋ",
+     "pinyin": "bìng",
+     "gloss": "補字：據甲本。毛病，指上一句的「不知知」；這裡當動詞，有這個毛病。王弼、河上公、嚴遵、傅奕本也有「病」。",
+     "gloss_en": "Supplied from: silk copy A. The fault named in the sentence before; here a verb, \"to have this fault\". Usage: all the received texts have it too."
+    },
+    {
+     "term": "𦔻人",
+     "zhuyin": "ㄕㄥˋ ㄖㄣˊ",
+     "pinyin": "shèng rén",
+     "gloss": "異體字：𦔻 → 聖。懂得道的最高統治者。「聖」只寫「耳」和「口」，乙本常這樣寫。甲本和王弼、河上公、嚴遵、傅奕本都作「聖人」。",
+     "gloss_en": "Variant form: 𦔻 → 聖. The sage, one who rules by the Way. Usage: 聖 written with only 耳 \"ear\" and 口 \"mouth\", as often in copy B. Copy A and all the received texts have 聖人."
+    },
+    {
+     "term": "……之不病也，以……也",
+     "zhuyin": "ㄓ ㄅㄨˋ ㄅㄧㄥˋ ㄧㄝˇ ㄧˇ ㄧㄝˇ",
+     "pinyin": "zhī bù bìng yě yǐ yě",
+     "gloss": "「之所以不病，是因為……」。「之」放在「𦔻人」和「不病」中間，把這半句變成話題；「以」說出原因。第六十五章「民之難治也，以亓知也」是同樣的句式。",
+     "gloss_en": "That the sage is without the fault is because …. Usage: 之 turns the clause into a topic, and 以 brings in the reason; the same pattern as 民之難治也，以亓知也 in chapter 65."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。他，指聖人。",
+     "gloss_en": "Variant form: 亓 → 其. He or she, the sage."
+    },
+    {
+     "term": "病病",
+     "zhuyin": "ㄅㄧㄥˋ ㄅㄧㄥˋ",
+     "pinyin": "bìng bìng",
+     "gloss": "把毛病當作毛病。第一個「病」是動詞，「認為是毛病、為它憂慮」；第二個是名詞。帛書「病」後面有重複號「﹦」，表示再讀一次。《淮南子．人間訓》說一般人「利利而病病」，把利當作利、把害當作害，是同樣的造詞法。",
+     "gloss_en": "To see a fault as a fault. Usage: the first 病 is a verb, \"to regard as a fault, be troubled by\"; the second is the noun. In the silk the character is written once with the repeat mark ﹦ and read twice. The Huainanzi has the same construction in 利利而病病, \"to count profit as profit and harm as harm\"."
+    },
+    {
+     "term": "不病",
+     "zhuyin": "ㄅㄨˋ ㄅㄧㄥˋ",
+     "pinyin": "bù bìng",
+     "gloss": "沒有這個毛病。這句有兩個「不病」，並不是白白重複：前一個是要解釋的事實，後一個放在「是以」後面，是說完原因以後得到的結果。",
+     "gloss_en": "To be without the fault. Usage: it comes twice, and not idly: the first time it is the fact to be explained, the second time, after 是以 \"therefore\", the result that follows from the reason."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "早期的引文和注解，差別很大。一、韓非子〈喻老〉引作「聖人之不病也，以其不病，是以無病也」，原因是「不病」，不是「病病」。他舉越王勾踐為例：「越王之霸也不病宦」，勾踐去吳國當僕役，不把它當作苦事，後來成了霸主。這是不在意，帛書卻是很在意，兩者幾乎相反。二、河上公作「病病」，但他說聖人擔憂的是別人的毛病：「以其常苦眾人有此病」。三、照帛書的上下文，「病」就是上一句的「不知知」，聖人在意的是這種毛病出現在自己身上。另外，王弼、河上公、嚴遵、傅奕本在這句前面都多一句「夫唯病病，是以不病」，把同樣的話先說一遍；帛書乙本沒有，也沒有殘缺，甲本同樣直接從「是以聖人之不病」說起。本書照帛書，依第三種講法。",
+   "disputed_note_en": "Early quotations and comments differ widely. (1) Han Feizi (\"Illustrating Laozi\") quotes: \"The sage's having no ailment is because of not feeling it as an ailment, and so there is no ailment.\" The reason is 不病, not 病病. His example is King Goujian of Yue, who \"became overlord because he did not feel service as an ailment\": he was a servant in Wu and did not count it a hardship. That is not minding, while in the silk the sage minds very much; the two are nearly opposite. (2) Heshang Gong has 病病, but says that what troubles the sage is the fault in others: \"because the sage is always distressed that the many have this ailment\". (3) In the silk's own context the ailment is that of the sentence before, taking not-knowing for knowing, and the sage watches for it in himself or herself. Besides this, the Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts all have one more sentence before this one, 夫唯病病，是以不病, \"it is just by seeing the ailment as an ailment that one is without it\", which says the same thing in advance. Copy B does not have it, and nothing is torn there; copy A too begins directly with \"that the sage has no ailment\". This book prints the silk and follows (3).",
+   "commentary": "這和上一句連成一個道理：毛病是「不知知」，治法就是認出它來。能看見自己不知道，就已經是「知不知」了。",
+   "commentary_en": "This makes one argument with the sentence before. The ailment is to take not-knowing for knowing, and the cure is to recognize it. Whoever can see that has already reached the \"knowledge of one's own not-knowing\" of the first line."
+  }
+ ],
+ "paragraph_count": 1
+}

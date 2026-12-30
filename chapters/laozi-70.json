@@ -1,0 +1,571 @@
+{
+ "id": "laozi70",
+ "order": 70,
+ "section": "德經",
+ "title": "吾言易知",
+ "title_full": "吾言易知（今本第七十章）",
+ "title_en": "Homespun and Jade",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。維基文庫和1980年整理本留作缺文、而2014年整理本從反印墨跡、殘片或殘筆讀出的字，從2014年整理本，並在校字中說明。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（又、无、希、𦔻、被、褱等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。本章沒有需要補的字。帛上的重複號「﹦」（知），本書把字句重寫出來。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《淮南子．道應訓》：維基文庫。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-30"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi70-001",
+   "paragraph": 1,
+   "text": "吾言易知也，易行也；而天下莫之能知也，莫之能行也。",
+   "chars": [
+    {
+     "c": "吾",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "言",
+     "zhuyin": "ㄧㄢˊ",
+     "pinyin": "yán"
+    },
+    {
+     "c": "易",
+     "zhuyin": "ㄧˋ",
+     "pinyin": "yì"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "易",
+     "zhuyin": "ㄧˋ",
+     "pinyin": "yì"
+    },
+    {
+     "c": "行",
+     "zhuyin": "ㄒㄧㄥˊ",
+     "pinyin": "xíng"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià",
+     "br": "half"
+    },
+    {
+     "c": "莫",
+     "zhuyin": "ㄇㄛˋ",
+     "pinyin": "mò"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "能",
+     "zhuyin": "ㄋㄥˊ",
+     "pinyin": "néng"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "莫",
+     "zhuyin": "ㄇㄛˋ",
+     "pinyin": "mò"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "能",
+     "zhuyin": "ㄋㄥˊ",
+     "pinyin": "néng"
+    },
+    {
+     "c": "行",
+     "zhuyin": "ㄒㄧㄥˊ",
+     "pinyin": "xíng"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "我說的話容易懂，也容易實行；可是天下沒有人能懂它，沒有人能實行它。",
+   "english": "What I say is easy to know and easy to live by; and yet no one under heaven is able to know it, no one is able to live by it.",
+   "notes": [
+    {
+     "term": "易",
+     "zhuyin": "ㄧˋ",
+     "pinyin": "yì",
+     "gloss": "容易。甲本和王弼、河上公、嚴遵、傅奕本作「甚易」，非常容易；乙本沒有「甚」，也沒有殘缺。",
+     "gloss_en": "Easy. Usage: copy A and all the received texts have 甚易 \"very easy\". Copy B has no 甚, and nothing is torn there."
+    },
+    {
+     "term": "行",
+     "zhuyin": "ㄒㄧㄥˊ",
+     "pinyin": "xíng",
+     "gloss": "照著去做、實行，不是「走路」。第四十一章「堇能行之」也是這個用法。",
+     "gloss_en": "To put into practice. Usage: literally \"to walk\", as with the Way in chapter 41."
+    },
+    {
+     "term": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér",
+     "gloss": "可是，表示轉折：本來容易，結果卻沒有人做到。",
+     "gloss_en": "And yet. Usage: marks the turn from \"easy\" to \"no one can\"."
+    },
+    {
+     "term": "莫之能知",
+     "zhuyin": "ㄇㄛˋ ㄓ ㄋㄥˊ ㄓ",
+     "pinyin": "mò zhī néng zhī",
+     "gloss": "「莫能知之」的倒裝：沒有人能懂它。「莫」是「沒有人」；「之」指「吾言」。否定句裡，代詞「之」提到動詞前面。「莫之能行」也一樣。王弼、河上公、嚴遵本作「莫能知，莫能行」，沒有「之」。",
+     "gloss_en": "No one is able to know it. Usage: in a negative sentence the pronoun 之 \"it\" (my words) moves in front of the verb; the same in 莫之能行. The Wang Bi, Heshang Gong and Yan Zun texts leave 之 out."
+    },
+    {
+     "term": "天下",
+     "zhuyin": "ㄊㄧㄢ ㄒㄧㄚˋ",
+     "pinyin": "tiān xià",
+     "gloss": "天下的人。甲本、傅奕本作「人」。",
+     "gloss_en": "All under heaven, the people of the world. Usage: copy A and Fu Yi's text have 人 \"people\"."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "既然容易，為什麼沒有人能做到？河上公說容易在「省而易知，約而易行」，話少而簡單。他說難在人心：「人惡柔弱，好剛強也。」王弼也從人心找原因：「惑於躁欲」，所以不能懂；「迷於榮利」，所以不能行。話不難，是人想要的東西擋在前面。",
+   "commentary_en": "If it is easy, why can no one do it? Heshang Gong says that the words are \"few and so easy to know, brief and so easy to live by\". What is hard is the human heart: \"people dislike the soft and weak and are fond of the hard and strong.\" Wang Bi too looks there: people are \"confused by restless desire\", and so cannot know it, and \"led astray by honor and gain\", and so cannot live by it. The words are not hard; what people want stands in the way."
+  },
+  {
+   "id": "laozi70-002",
+   "paragraph": 1,
+   "text": "夫言又宗，事又君。夫唯无知也，是以不我知。",
+   "chars": [
+    {
+     "c": "夫",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "言",
+     "zhuyin": "ㄧㄢˊ",
+     "pinyin": "yán"
+    },
+    {
+     "c": "又",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu",
+     "lo": [
+      [
+       "通假",
+       "有"
+      ]
+     ]
+    },
+    {
+     "c": "宗",
+     "zhuyin": "ㄗㄨㄥ",
+     "pinyin": "zōng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "事",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "又",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu",
+     "lo": [
+      [
+       "通假",
+       "有"
+      ]
+     ]
+    },
+    {
+     "c": "君",
+     "zhuyin": "ㄐㄩㄣ",
+     "pinyin": "jūn"
+    },
+    {
+     "c": "。",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "夫",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "唯",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "lo": [
+      [
+       "異體字",
+       "無"
+      ]
+     ]
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "我",
+     "zhuyin": "ㄨㄛˇ",
+     "pinyin": "wǒ"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "言論有它的根源，事情有它的主宰。正因為人們不懂這一點，所以才不了解我。",
+   "english": "Now words go back to a forebear, and work answers to a lord. It is just because people do not know this that they do not know me.",
+   "notes": [
+    {
+     "term": "夫",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú",
+     "gloss": "放在句首，引起議論，讀ㄈㄨˊ。王弼、河上公、嚴遵、傅奕本和甲本第一行都沒有這個字；《淮南子．道應訓》引用時也沒有。",
+     "gloss_en": "Opening particle, \"now\", read ㄈㄨˊ. Usage: copy A and the received texts do not have it in the first line."
+    },
+    {
+     "term": "又",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu",
+     "gloss": "通假：又 → 有。有；兩個「又」都是。讀ㄧㄡˇ，不讀ㄧㄡˋ。「又」是「有」的聲旁；甲本和王弼、河上公、嚴遵、傅奕本都作「有」。上一章「用兵又言」也這樣寫。",
+     "gloss_en": "Loan character: 又 → 有. To have; both in this sentence. Read ㄧㄡˇ, not ㄧㄡˋ. Usage: 又 \"again\" is the phonetic part of 有, which copy A and all the received texts have. Chapter 69 has the same spelling."
+    },
+    {
+     "term": "宗",
+     "zhuyin": "ㄗㄨㄥ",
+     "pinyin": "zōng",
+     "gloss": "祖宗，引申為根源、根本。《說文》：「宗：尊祖廟也。」河上公說「我所言有宗祖根本」，指的是老子自己的話；王弼：「宗，萬物之宗也。」",
+     "gloss_en": "Ancestor; from that, source, what a thing comes down from. Usage: the Shuowen explains it as the ancestral temple. Heshang Gong takes the words to be Laozi's own. Wang Bi: the ancestor of the ten thousand things."
+    },
+    {
+     "term": "君",
+     "zhuyin": "ㄐㄩㄣ",
+     "pinyin": "jūn",
+     "gloss": "君主，引申為主宰。王弼：「君，萬物之主也。」傅奕本作「主」。甲本把兩個字對調，「宗」和「君」換了位置，作「言有君」、「事有宗」。",
+     "gloss_en": "Lord; from that, what governs a thing. Usage: Wang Bi: the master of the ten thousand things. Fu Yi's text has 主. Copy A changes the two round: words have their lord, work its ancestor."
+    },
+    {
+     "term": "夫唯……是以……",
+     "zhuyin": "ㄈㄨˊ ㄨㄟˊ ㄕˋ ㄧˇ",
+     "pinyin": "fú wéi shì yǐ",
+     "gloss": "正因為……，所以……。「夫唯」說原因，「是以」說結果。這種句式在《老子》裡很常見。",
+     "gloss_en": "Just because …, therefore …. Usage: 夫唯 gives the cause and 是以 the result; a common pattern in the Laozi."
+    },
+    {
+     "term": "无知",
+     "zhuyin": "ㄨˊ ㄓ",
+     "pinyin": "wú zhī",
+     "gloss": "異體字：无 → 無。沒有認識、不懂。「知」讀ㄓ。原文沒有說是誰不懂，見爭議說明。",
+     "gloss_en": "Variant form: 无 → 無. To have no understanding. Usage: 知 is read ㄓ. The text does not say who lacks it; see the dispute note."
+    },
+    {
+     "term": "不我知",
+     "zhuyin": "ㄅㄨˋ ㄨㄛˇ ㄓ",
+     "pinyin": "bù wǒ zhī",
+     "gloss": "「不知我」的倒裝：不了解我。否定句裡，代詞「我」提到動詞前面。王弼、河上公本也作「不我知」，嚴遵、傅奕本作「不吾知」，意思一樣。",
+     "gloss_en": "Do not know me. Usage: in a negative sentence the pronoun object 我 moves before the verb. Yan Zun's and Fu Yi's texts have 不吾知, with the same meaning."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「无知」的是誰？一、世人。王弼：「以其言有宗、事有君之故，故有知之人不得不知之也。」有認識的人一定會懂，所以不懂我的，是沒有認識的人。《淮南子．道應訓》引這幾句批評聽不懂孔子的白公，也是這個意思。二、河上公把原因放在「我」這邊：「是我德之暗，不見於外，窮極微妙，故無知也。」我的德幽暗，外面看不見，所以沒有人知道。三、嚴遵本的經文多了「我」字，作「唯我無知，是以不吾知」，沒有知識的成了「我」自己；他的說解也把「無知無欲」當作好事。帛書兩本都沒有「我」，也沒有寫出是誰。本書依王弼和《淮南子》，因為前面剛說「天下莫之能知」。",
+   "disputed_note_en": "Who is it that has no understanding? (1) People in general. Wang Bi: \"Since the words have their ancestor and the work has its lord, those who have understanding cannot fail to know them.\" So those who do not know me are those without understanding. The Huainanzi means the same when it applies these lines to the Duke of Bai, who could not follow Confucius. (2) Heshang Gong looks for the cause on the side of \"me\": \"It is that my virtue is dark, is not seen from outside, and is fine and subtle to the utmost; and so there is no knowing it.\" (3) Yan Zun's text has one more word, 我: \"It is just because I have no knowledge that people do not know me.\" The one without knowledge is now the speaker, and his essay too treats being \"without knowledge and without desire\" as good. Neither silk copy has 我 there, and neither says who is meant. This book follows Wang Bi and the Huainanzi, because the text has just said that no one under heaven is able to know it.",
+   "commentary": "《淮南子．道應訓》用這兩句說一個故事。白公問孔子可不可以說「微言」（不明說、只暗示的話）；孔子回答，懂得話的意思的人，「不以言言也」，不靠言語來說。白公沒聽懂，後來「死於浴室」。書裡引了老子這幾句，說「白公之謂也」：只聽見字句，沒有聽見話的根源。",
+   "commentary_en": "The Huainanzi, in its chapter 道應, tells a story to these lines. The Duke of Bai asks Confucius whether one can speak in hints. Confucius replies that people who know what words are for \"do not use words to speak\". The Duke does not understand, and later \"he died in the bathhouse\". The book then quotes these lines of Laozi and says, \"this describes the Duke of Bai\": he heard the words and not where they came from."
+  },
+  {
+   "id": "laozi70-003",
+   "paragraph": 2,
+   "text": "知者希，則我貴矣。是以𦔻人被褐而褱玉。",
+   "chars": [
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "希",
+     "zhuyin": "ㄒㄧ",
+     "pinyin": "xī",
+     "lo": [
+      [
+       "古今字",
+       "稀"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "則",
+     "zhuyin": "ㄗㄜˊ",
+     "pinyin": "zé"
+    },
+    {
+     "c": "我",
+     "zhuyin": "ㄨㄛˇ",
+     "pinyin": "wǒ"
+    },
+    {
+     "c": "貴",
+     "zhuyin": "ㄍㄨㄟˋ",
+     "pinyin": "guì"
+    },
+    {
+     "c": "矣",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "。",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "𦔻",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng",
+     "lo": [
+      [
+       "異體字",
+       "聖"
+      ]
+     ]
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén",
+     "br": "half"
+    },
+    {
+     "c": "被",
+     "zhuyin": "ㄆㄧ",
+     "pinyin": "pī",
+     "lo": [
+      [
+       "古今字",
+       "披"
+      ]
+     ]
+    },
+    {
+     "c": "褐",
+     "zhuyin": "ㄏㄜˊ",
+     "pinyin": "hé"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "褱",
+     "zhuyin": "ㄏㄨㄞˊ",
+     "pinyin": "huái",
+     "lo": [
+      [
+       "古今字",
+       "懷"
+      ]
+     ]
+    },
+    {
+     "c": "玉",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "懂的人很少，那麼我就很可貴了。因此聖人身上披著粗布衣，懷裡揣著玉。",
+   "english": "Those who know are few, and that makes me something rare and dear. And so the sage goes about in rough homespun, with jade tucked inside at the breast.",
+   "notes": [
+    {
+     "term": "知者",
+     "zhuyin": "ㄓ ㄓㄜˇ",
+     "pinyin": "zhī zhě",
+     "gloss": "懂的人。帛書「知」字後面有重複號「﹦」，表示前一個字再讀一次：「不我知﹦者希」就是「不我知。知者希」。王弼、河上公、嚴遵、傅奕本作「知我者」，見爭議說明。",
+     "gloss_en": "Those who know. Usage: in the silk 知 carries the repeat mark ﹦, so it is read twice: once to end the sentence before and once to open this one. The received texts have 知我者 \"those who know me\"; see the dispute note."
+    },
+    {
+     "term": "希",
+     "zhuyin": "ㄒㄧ",
+     "pinyin": "xī",
+     "gloss": "古今字：希 → 稀。少，不是「希望」。「希」本來就有「少」的意思，後來加上「禾」寫成「稀」；傅奕本這裡就作「稀」。河上公：「希，少也。」第四十三章也這樣寫。",
+     "gloss_en": "Older form: 希 → 稀. Few, rare; not \"to hope\". Usage: Fu Yi's text writes 稀. Chapter 43 has the same spelling."
+    },
+    {
+     "term": "則",
+     "zhuyin": "ㄗㄜˊ",
+     "pinyin": "zé",
+     "gloss": "那麼、就，連接前後兩件事。這個字也可以當動詞「效法」，見爭議說明。",
+     "gloss_en": "Then. Usage: 則 can also be a verb, \"to take as a model\"; see the dispute note."
+    },
+    {
+     "term": "貴",
+     "zhuyin": "ㄍㄨㄟˋ",
+     "pinyin": "guì",
+     "gloss": "貴重、難得。東西少了就貴重，不一定是地位高。",
+     "gloss_en": "Precious, hard to come by. Usage: precious because rare, not necessarily high in rank."
+    },
+    {
+     "term": "𦔻人",
+     "zhuyin": "ㄕㄥˋ ㄖㄣˊ",
+     "pinyin": "shèng rén",
+     "gloss": "異體字：𦔻 → 聖。懂得道的最高統治者。「聖」只寫「耳」和「口」，第四十九、六十六章也這樣寫；教育部辭典沒有這個字形。甲本和王弼、河上公、嚴遵、傅奕本都作「聖人」。",
+     "gloss_en": "Variant form: 𦔻 → 聖. The sage, one who rules by the Way. Usage: 聖 written with only 耳 \"ear\" and 口 \"mouth\", as in chapters 49 and 66. Copy A and all the received texts have 聖人."
+    },
+    {
+     "term": "被",
+     "zhuyin": "ㄆㄧ",
+     "pinyin": "pī",
+     "gloss": "古今字：被 → 披。披在身上、穿。讀ㄆㄧ，不讀ㄅㄟˋ。「被」本來是蓋在身上的被子，也有覆蓋的意思；「披衣」這個意思後來寫成「披」。教育部說「被」讀ㄆㄧ時通「披」，也收了「被褐懷玉」這個成語。《釋文》「被」注「音備」，那是ㄅㄟˋ，本書不從。",
+     "gloss_en": "Older form: 被 → 披. To have on one's back, to wear; read ㄆㄧ, not ㄅㄟˋ. Usage: 被 is a bed cover, and so \"to cover\"; for clothes thrown on, the word was later written 披. The idiom 被褐懷玉 comes from this line. The Shiwen gives a reading equal to ㄅㄟˋ, which this book does not use."
+    },
+    {
+     "term": "褐",
+     "zhuyin": "ㄏㄜˊ",
+     "pinyin": "hé",
+     "gloss": "粗布衣，窮人穿的衣服。《說文》：「一曰粗衣。」",
+     "gloss_en": "Coarse cloth, a poor person's clothes."
+    },
+    {
+     "term": "褱",
+     "zhuyin": "ㄏㄨㄞˊ",
+     "pinyin": "huái",
+     "gloss": "古今字：褱 → 懷。揣在懷裡。《說文》說「褱」是「从衣眔聲」，和衣服有關；「懷」是「念思也。从心褱聲」，加了「心」，指想念，後來兩個意思都寫「懷」。甲本也寫「褱」，王弼、河上公、嚴遵、傅奕本作「懷」。",
+     "gloss_en": "Older form: 褱 → 懷. To carry in the bosom, inside one's clothes. Usage: 褱 has 衣 \"clothes\" in it; 懷, with 心 \"heart\", was first \"to long for\" and later took over both senses. Copy A also writes 褱; the received texts have 懷."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "第一，誰貴重？乙本和傅奕本作「則我貴矣」（甲本還看得到「我貴矣」，同樣沒有「者」），「則」是「那麼」：懂的人少，我就貴重。王弼、河上公、嚴遵本作「則我者貴」，「我」後面有「者」，和「知我者」句式一樣，「則」就可以當動詞「效法」：效法我的人很可貴。不過王弼的注說「知我益希，我亦無匹」，懂我的人越少，我越沒有人能比，貴重的還是「我」，意思反而合乎帛書。河上公說「唯達道者乃能知我，故為貴也」，只有通達道的人才懂我，所以可貴；看起來是說懂的人可貴。第二，乙本「知者希」比傳世本少一個「我」，意思寬一些：懂的人少，沒有說懂什麼。2014年的整理者懷疑這裡漏抄了「我」；甲本這裡殘缺，無法對照。帛書沒有破損，本書照原樣。",
+   "disputed_note_en": "(1) Who is precious? Copy B and Fu Yi's text have 則我貴矣 (copy A still shows 我貴矣, also without 者), where 則 is \"then\": those who know are few, and so I am precious. The Wang Bi, Heshang Gong and Yan Zun texts have 則我者貴. With 者 after 我 the phrase is built like 知我者 \"those who know me\", and 則 can be the verb \"to take as a model\": those who model themselves on me are precious. Yet Wang Bi's comment says \"the fewer know me, the more I am without a peer\"; what is precious is still \"I\", which fits the silk better than his own text. Heshang Gong says \"only those who have reached the Way are able to know me, and so they are precious\", which seems to mean that the ones who know are precious. (2) Copy B's 知者希 has one 我 fewer than the received texts, and its sense is wider: those who know are few, without saying what they know. The editors of 2014 suspect that 我 was left out in copying; copy A is lost here and cannot help. Nothing is torn in copy B, and this book prints what stands there.",
+   "commentary": "王弼把這個形象和第五十六章連起來：「被褐者，同其塵，懷玉者，寶其真也。」穿粗布，是和塵土一樣；懷著玉，是珍惜自己的真。河上公說是「匿寶藏德，不以示人也」，把寶和德藏起來，不給人看。所以沒有人懂，不只因為世人看不清，也因為聖人不把玉拿出來。",
+   "commentary_en": "Wang Bi ties the image to chapter 56: \"To wear homespun is to be one with the dust; to carry jade is to treasure what is genuine in oneself.\" Heshang Gong: it is \"to hide the treasure and store away the virtue, and not show them to people\". So no one knows, not only because the world cannot see clearly, but also because the sage does not take out the jade."
+  }
+ ],
+ "paragraph_count": 2
+}

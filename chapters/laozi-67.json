@@ -1,0 +1,1263 @@
+{
+ "id": "laozi67",
+ "order": 67,
+ "section": "德經",
+ "title": "天下皆胃我大",
+ "title_full": "天下皆胃我大（今本第六十七章）",
+ "title_en": "Great, and Like Nothing Else",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。維基文庫和1980年整理本留作缺文、而2014年整理本從反印墨跡、殘片或殘筆讀出的字，從2014年整理本，並在校字中說明。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（胃、宵、亓、𤥯、市、茲、檢、男、單、朕等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。帛書在「檢」後面把「故」誤寫成「敢」，照原樣印出。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章只補一個「皆」字，甲本這裡也殘缺，所以據王弼本。帛上的重複號「﹦」（大），本書把字重寫出來。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《韓非子．解老》：維基文庫。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-30"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi67-001",
+   "paragraph": 1,
+   "text": "天下〔皆〕胃我大，大而不宵。",
+   "chars": [
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "皆",
+     "zhuyin": "ㄐㄧㄝ",
+     "pinyin": "jiē",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "lo": [
+      [
+       "通假",
+       "謂"
+      ]
+     ]
+    },
+    {
+     "c": "我",
+     "zhuyin": "ㄨㄛˇ",
+     "pinyin": "wǒ"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "宵",
+     "zhuyin": "ㄒㄧㄠˋ",
+     "pinyin": "xiào",
+     "lo": [
+      [
+       "通假",
+       "肖"
+      ]
+     ]
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "天下人都說我大，大，卻什麼都不像。",
+   "english": "All under heaven say that I am great: great, and like nothing else there is.",
+   "notes": [
+    {
+     "term": "皆",
+     "zhuyin": "ㄐㄧㄝ",
+     "pinyin": "jiē",
+     "gloss": "補字：據王弼本。都。甲本這裡也殘缺，所以用王弼本補；河上公、傅奕本也有「皆」，嚴遵本沒有。",
+     "gloss_en": "Supplied from: the Wang Bi text. All. Usage: copy A is broken here too. The Heshang Gong and Fu Yi texts also have the word; Yan Zun's does not."
+    },
+    {
+     "term": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "gloss": "通假：胃 → 謂。說。「胃」平常是腸胃，和說話無關；《說文》「謂」是「从言胃聲」，聲旁就是「胃」，所以借用。王弼、河上公、嚴遵、傅奕本都作「謂」。",
+     "gloss_en": "Loan character: 胃 → 謂. To say. Usage: 胃 \"stomach\" is the phonetic part of 謂, which all the received texts have."
+    },
+    {
+     "term": "我",
+     "zhuyin": "ㄨㄛˇ",
+     "pinyin": "wǒ",
+     "gloss": "說話的人自稱。指老子自己，還是指他說的道，各家講法不同，見爭議說明。",
+     "gloss_en": "I, the speaker. Usage: whether this is Laozi or the Way he speaks of is disputed; see the dispute note."
+    },
+    {
+     "term": "大，大",
+     "zhuyin": "ㄉㄚˋ ㄉㄚˋ",
+     "pinyin": "dà dà",
+     "gloss": "帛書在「大」後面加一個重複號「﹦」，表示前面的字再讀一次：「胃我大﹦而不宵」讀成「胃我大，大而不宵」。前一個「大」結束「天下」的話，後一個「大」開始說這個「大」是什麼樣子。",
+     "gloss_en": "In the silk 大 carries the repeat mark ﹦: the character before it is read again. Usage: the first 大 ends what all under heaven say; the second begins the description of this greatness."
+    },
+    {
+     "term": "宵",
+     "zhuyin": "ㄒㄧㄠˋ",
+     "pinyin": "xiào",
+     "gloss": "通假：宵 → 肖。像、相似。讀ㄒㄧㄠˋ，不讀ㄒㄧㄠ。「宵」平常是夜晚，和相像無關；《說文》說它是「肖聲」，聲旁就是「肖」，所以借用。甲本下文也寫「宵」；王弼、河上公、嚴遵、傅奕本都作「肖」。《說文》：「肖：骨肉相似也。」本來指孩子長得像父母。另一種講法是「賢能」，見爭議說明。",
+     "gloss_en": "Loan character: 宵 → 肖. To resemble, take after; read ㄒㄧㄠˋ, not ㄒㄧㄠ. Usage: 宵 \"night\" has 肖 as its phonetic part. Copy A also writes 宵 below; the received texts have 肖. The Shuowen explains 肖 as the likeness between blood relations. For the other sense, \"able, worthy\", see the dispute note."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "一、「我」是誰？王弼本作「我道大」，大的是道；河上公說「天下謂我德大」，大的是老子的德；嚴遵說的是「聖人似不肖」。帛書只說「我大」，沒有「道」字。二、「不肖」是什麼意思？「肖」可以是「像」，「不肖」就是什麼都不像；也可以是「賢能」，「不肖」就是沒有才能，現代還說「不肖子孫」。河上公取第二種：「肖，善也」，老子有大德，卻「佯愚似不肖」，裝傻，看起來沒有才能。嚴遵也把「肖」說成世俗稱讚的能幹。王弼沒有解釋「肖」字，只說「肖，則失其所以為大矣」。三、傳世各本都有「似」，「似不肖」是「看起來不肖」；乙本作「大而不宵」，沒有「似」，是直接說它「不肖」，沒有假裝的意思。所以本書取「不像任何東西」。「我」照字面譯，不補「道」或「德」。",
+   "disputed_note_en": "(1) Who is \"I\"? The Wang Bi text has 我道大: what is great is the Way. Heshang Gong says \"all under heaven say that my virtue is great\": what is great is Laozi's virtue. Yan Zun speaks of the sage: \"the sage seems 不肖\". The silk says only \"I am great\", without the word \"Way\". (2) What is 不肖? 肖 can be \"to resemble\", and 不肖 is then \"resembling nothing\". It can also be \"able, worthy\", and 不肖 is then \"good for nothing\", as in the modern phrase for unworthy descendants. Heshang Gong takes the second: \"肖 is good\"; Laozi has great virtue but \"plays the fool and seems 不肖\". Yan Zun too uses 肖 for the kind of ability the world praises. Wang Bi does not gloss the word; he says only that \"if it were 肖, it would lose what makes it great\". (3) All the received texts have 似 \"to seem\": \"seems 不肖\". Copy B has no 似. It says outright that this greatness is 不肖, with no hint of pretending. This book therefore takes it as \"resembling nothing\", and leaves \"I\" as it stands, adding neither \"Way\" nor \"virtue\"."
+  },
+  {
+   "id": "laozi67-002",
+   "paragraph": 1,
+   "text": "夫唯不宵，故能大。若宵，久矣亓細也夫。",
+   "chars": [
+    {
+     "c": "夫",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "唯",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "宵",
+     "zhuyin": "ㄒㄧㄠˋ",
+     "pinyin": "xiào",
+     "lo": [
+      [
+       "通假",
+       "肖"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "能",
+     "zhuyin": "ㄋㄥˊ",
+     "pinyin": "néng"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "。",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "若",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "宵",
+     "zhuyin": "ㄒㄧㄠˋ",
+     "pinyin": "xiào",
+     "lo": [
+      [
+       "通假",
+       "肖"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "久",
+     "zhuyin": "ㄐㄧㄡˇ",
+     "pinyin": "jiǔ"
+    },
+    {
+     "c": "矣",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "細",
+     "zhuyin": "ㄒㄧˋ",
+     "pinyin": "xì"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "夫",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "正因為什麼都不像，所以才能大。如果像什麼東西，它早就是渺小的了！",
+   "english": "It is just because I am like nothing else that I am able to be great. Had I been like some other thing, I would have turned out small, and that long ago!",
+   "notes": [
+    {
+     "term": "夫唯",
+     "zhuyin": "ㄈㄨˊ ㄨㄟˊ",
+     "pinyin": "fú wéi",
+     "gloss": "正因為。常跟後面的「故」或「是以」配合：正因為這樣，所以那樣。「夫」讀ㄈㄨˊ，不讀ㄈㄨ。",
+     "gloss_en": "Just because. Usage: pairs with 故 or 是以 \"therefore\". 夫 is read ㄈㄨˊ."
+    },
+    {
+     "term": "宵",
+     "zhuyin": "ㄒㄧㄠˋ",
+     "pinyin": "xiào",
+     "gloss": "通假：宵 → 肖。像、相似。兩個「宵」都是，說明見上一句。",
+     "gloss_en": "Loan character: 宵 → 肖. To resemble, take after; both times. Usage: see the sentence above."
+    },
+    {
+     "term": "若",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò",
+     "gloss": "如果。提出一個跟事實相反的假設。",
+     "gloss_en": "If. Usage: here it brings in a supposition that is contrary to fact."
+    },
+    {
+     "term": "久矣亓細也夫",
+     "zhuyin": "ㄐㄧㄡˇ ㄧˇ ㄑㄧˊ ㄒㄧˋ ㄧㄝˇ ㄈㄨˊ",
+     "pinyin": "jiǔ yǐ qí xì yě fú",
+     "gloss": "「亓細也久矣」倒過來說：它渺小，已經很久了。把「久矣」提到前面，語氣更強。王弼：「久矣其細，猶曰其細久矣。」甲本作「細久矣」，沒有倒裝，意思相同。",
+     "gloss_en": "\"Long since, its being small!\" Usage: inverted for emphasis from 亓細也久矣. Wang Bi explains it in this way, and copy A has the plain order, 細久矣."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。它，指前面說的「大」的那個。教育部辭典說「亓」是「其的古字」。",
+     "gloss_en": "Variant form: 亓 → 其. It, the one called great. Usage: an old way of writing 其."
+    },
+    {
+     "term": "細",
+     "zhuyin": "ㄒㄧˋ",
+     "pinyin": "xì",
+     "gloss": "微小，和「大」相反。《說文》：「細：微也。」",
+     "gloss_en": "Tiny, slight; the opposite of 大. Usage: not \"thin\" or \"fine\" here."
+    },
+    {
+     "term": "也夫",
+     "zhuyin": "ㄧㄝˇ ㄈㄨˊ",
+     "pinyin": "yě fú",
+     "gloss": "句末語氣詞連用，帶感嘆，像現代的「啊」。「夫」讀ㄈㄨˊ。",
+     "gloss_en": "Two final particles together, giving the tone of an exclamation. Usage: 夫 is read ㄈㄨˊ."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "一、因果的方向相反。乙本說「夫唯不宵，故能大」：因為什麼都不像，所以大。甲本作「夫唯□，故不宵」，缺了一個字；王弼、河上公、傅奕本作「夫唯大，故似不肖」（嚴遵本也一樣）：因為大，所以看起來不肖。照乙本，「不像」是原因，「大」是結果；照其他各本正好倒過來。後面一句「若宵，久矣亓細也夫」說，像了什麼就小了，跟乙本的次序接得很緊。二、後一句怎麼斷？王弼把「久」和「細」連起來講，是早就渺小了。河上公本斷作「若肖久矣。其細也夫」，成了兩件事：聰明善辯的人，由來已久；這種人「唯如小人，非長者」。甲本作「若宵，細久矣」，嚴遵本作「若肖，久其小矣」，「久」和「細、小」都在同一句裡，支持王弼。本書依乙本的文字和王弼的斷法。",
+   "disputed_note_en": "(1) Cause and result run opposite ways. Copy B says \"just because I am like nothing else, I am able to be great\". Copy A has 夫唯□，故不宵, with one character lost. The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have 夫唯大，故似不肖, \"just because of being great, I seem 不肖\". In copy B unlikeness is the cause and greatness the result; in the others it is the other way round. The line that follows, \"had I been like some other thing, I would have turned out small\", fits closely with copy B's order. (2) How is the second half divided? Wang Bi joins 久 \"long\" to 細 \"small\": it would long have been small. The Heshang Gong text divides it into two statements, 若肖久矣。其細也夫: clever and well-spoken people have been around for a long time, and such people \"are only like small-minded people, not like worthy elders\". Copy A has 若宵，細久矣 and Yan Zun's text 若肖，久其小矣; in both, 久 \"long\" and \"small\" stand in one statement, which supports Wang Bi. This book follows the wording of copy B and Wang Bi's division."
+  },
+  {
+   "id": "laozi67-003",
+   "paragraph": 2,
+   "text": "我恆有三𤥯，市而𤥯之：一曰茲，二曰檢，三曰不敢為天下先。",
+   "chars": [
+    {
+     "c": "我",
+     "zhuyin": "ㄨㄛˇ",
+     "pinyin": "wǒ"
+    },
+    {
+     "c": "恆",
+     "zhuyin": "ㄏㄥˊ",
+     "pinyin": "héng"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "三",
+     "zhuyin": "ㄙㄢ",
+     "pinyin": "sān"
+    },
+    {
+     "c": "𤥯",
+     "zhuyin": "ㄅㄠˇ",
+     "pinyin": "bǎo",
+     "lo": [
+      [
+       "異體字",
+       "寶"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "市",
+     "zhuyin": "ㄔˊ",
+     "pinyin": "chí",
+     "lo": [
+      [
+       "通假",
+       "持"
+      ]
+     ]
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "𤥯",
+     "zhuyin": "ㄅㄠˇ",
+     "pinyin": "bǎo",
+     "lo": [
+      [
+       "異體字",
+       "寶"
+      ]
+     ]
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "：",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "一",
+     "zhuyin": "ㄧ",
+     "pinyin": "yī"
+    },
+    {
+     "c": "曰",
+     "zhuyin": "ㄩㄝ",
+     "pinyin": "yuē"
+    },
+    {
+     "c": "茲",
+     "zhuyin": "ㄘˊ",
+     "pinyin": "cí",
+     "lo": [
+      [
+       "通假",
+       "慈"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "二",
+     "zhuyin": "ㄦˋ",
+     "pinyin": "èr"
+    },
+    {
+     "c": "曰",
+     "zhuyin": "ㄩㄝ",
+     "pinyin": "yuē"
+    },
+    {
+     "c": "檢",
+     "zhuyin": "ㄐㄧㄢˇ",
+     "pinyin": "jiǎn",
+     "lo": [
+      [
+       "通假",
+       "儉"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "三",
+     "zhuyin": "ㄙㄢ",
+     "pinyin": "sān"
+    },
+    {
+     "c": "曰",
+     "zhuyin": "ㄩㄝ",
+     "pinyin": "yuē"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "敢",
+     "zhuyin": "ㄍㄢˇ",
+     "pinyin": "gǎn",
+     "br": "half"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "先",
+     "zhuyin": "ㄒㄧㄢ",
+     "pinyin": "xiān"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "我一直有三件寶，握持著它們，把它們當作寶。第一件叫慈愛，第二件叫儉省，第三件叫不敢走在天下人的前面。",
+   "english": "At all times there are three treasures with me, kept in hand and treasured. The first is called tender care, the second sparing use, the third not daring to go ahead of all under heaven.",
+   "notes": [
+    {
+     "term": "恆",
+     "zhuyin": "ㄏㄥˊ",
+     "pinyin": "héng",
+     "gloss": "一直、永遠。甲本也有「恆」；王弼、河上公、嚴遵、傅奕本這裡都沒有這個字，也沒有「常」。",
+     "gloss_en": "Always. Usage: copy A also has 恆. The received texts have neither 恆 nor 常 here."
+    },
+    {
+     "term": "𤥯",
+     "zhuyin": "ㄅㄠˇ",
+     "pinyin": "bǎo",
+     "gloss": "異體字：𤥯 → 寶。珍寶、寶貝。字的左邊是「玉」（寫作「王」），右邊是「呆」，這個「呆」不是「呆板」的呆；教育部辭典沒有收這個字，照「寶」讀ㄅㄠˇ。甲本作「葆」，王弼、河上公、嚴遵、傅奕本都作「寶」。第六十二章「善人之𤨷」是同一個詞，寫法稍有不同。",
+     "gloss_en": "Variant form: 𤥯 → 寶. A treasure. Usage: written with \"jade\" on the left; the dictionary does not list it. Copy A has 葆, the received texts 寶. Chapter 62 writes the same word 𤨷."
+    },
+    {
+     "term": "市",
+     "zhuyin": "ㄔˊ",
+     "pinyin": "chí",
+     "gloss": "通假：市 → 持。拿著、守住不放。讀ㄔˊ，不讀ㄕˋ。「市」平常是買賣的地方，和握持無關，是借音：依《說文》，「持」从「寺」得聲，「寺」和「市」又都从「之」得聲。王弼、河上公、嚴遵、傅奕本都作「持」。教育部辭典「市」沒有這個音義。",
+     "gloss_en": "Loan character: 市 → 持. To hold on to; read ㄔˊ, not ㄕˋ. Usage: 市 \"market\" is borrowed for its sound: according to the Shuowen both characters go back to 之 as phonetic. All the received texts have 持."
+    },
+    {
+     "term": "𤥯之",
+     "zhuyin": "ㄅㄠˇ ㄓ",
+     "pinyin": "bǎo zhī",
+     "gloss": "異體字：𤥯 → 寶。把它們當作寶。同一個字，上一行是名詞，這裡後面有賓語「之」，所以是動詞。韓非子、傅奕本作「持而寶之」，也是這個意思；王弼、河上公、嚴遵本作「持而保之」，是「守住它」，河上公說「抱持而保倚」，抱著它、依靠它。甲本作「葆之」，兩種都可以讀。乙本用了跟名詞一樣的字，所以本書讀作「寶」。",
+     "gloss_en": "Variant form: 𤥯 → 寶. To treasure them. Usage: the same character is a noun in the line above and here, with the object 之, a verb. Han Feizi and Fu Yi also have 寶之; the Wang Bi, Heshang Gong and Yan Zun texts have 保之, \"keep them safe\". Copy A's 葆之 could be either. Copy B uses one character for noun and verb, and so we read 寶 both times."
+    },
+    {
+     "term": "茲",
+     "zhuyin": "ㄘˊ",
+     "pinyin": "cí",
+     "gloss": "通假：茲 → 慈。慈愛，像母親疼愛孩子。讀ㄘˊ，不讀ㄗ。「茲」平常是「此、這」，和慈愛無關；《說文》「慈」是「从心兹聲」，聲旁就是「茲」。甲本也寫「茲」；王弼、河上公、嚴遵、傅奕本都作「慈」。乙本的「茲」不只有一種讀法：第五十四章讀「哉」，第五十七章讀「滋」，要看上下文。",
+     "gloss_en": "Loan character: 茲 → 慈. Tender love, as of a mother for a child; read ㄘˊ, not ㄗ. Usage: 茲 \"this\" is the phonetic part of 慈. Copy A also has 茲, the received texts 慈. In this silk copy 茲 stands for other words elsewhere: 哉 in chapter 54, 滋 in chapter 57."
+    },
+    {
+     "term": "檢",
+     "zhuyin": "ㄐㄧㄢˇ",
+     "pinyin": "jiǎn",
+     "gloss": "通假：檢 → 儉。節省、不浪費。「檢」平常是查驗，本來指書函上的題簽；兩字都以「僉」為聲旁，讀音相同，所以借用。甲本也寫「檢」；王弼、河上公、嚴遵、傅奕本都作「儉」。《說文》：「儉：約也」，有節制的意思。",
+     "gloss_en": "Loan character: 檢 → 儉. Sparing, not wasteful. Usage: 檢 \"to inspect\" has the same phonetic part, 僉, and the same sound. Copy A also has 檢, the received texts 儉."
+    },
+    {
+     "term": "為天下先",
+     "zhuyin": "ㄨㄟˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄒㄧㄢ",
+     "pinyin": "wéi tiān xià xiān",
+     "gloss": "做天下的第一個，走在所有人前面。「為」讀ㄨㄟˊ，是「當、做」；「先」在這裡是名詞。河上公解釋「不敢為天下先」：「執謙退，不為倡始也」，保持謙讓，不帶頭發起。",
+     "gloss_en": "To be the first of all under heaven. Usage: 為 is read ㄨㄟˊ, \"to be\"; 先 is a noun here. Heshang Gong explains the phrase as holding back and not being the one who starts things."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "三件寶都是收斂的：慈是疼惜別人，儉是少用，不敢為天下先是讓到後面。河上公說慈是「愛百姓若赤子」，說的是在上位的人怎樣對待人民。韓非子不只說對人，還推到做事：「聖人之於萬事也，盡如慈母之爲弱子慮也」，對每一件事，都像慈母替幼小的孩子打算那樣細心。",
+   "commentary_en": "All three treasures hold back: the first cares for others, the second uses little, the third gives way. Heshang Gong explains tender care as \"loving the people like a newborn child\", thinking of how those above treat the people. Han Feizi carries it over from people to undertakings: \"The sage's way with the ten thousand affairs is in everything like a loving mother's planning for a small child.\"",
+   "textual_note": "𤥯（兩處）。維基文庫都作「保」；1980年和2014年兩種整理本都作「𤥯」，讀作「寶」。今從兩種整理本。",
+   "textual_note_en": "Reading: 𤥯 (twice). Wikisource has 保 both times; the 1980 and 2014 editions both have 𤥯, read as 寶. We follow the two editions."
+  },
+  {
+   "id": "laozi67-004",
+   "paragraph": 2,
+   "text": "夫茲，故能男；檢，敢能廣；不敢為天下先，故能為成器長。",
+   "chars": [
+    {
+     "c": "夫",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "茲",
+     "zhuyin": "ㄘˊ",
+     "pinyin": "cí",
+     "lo": [
+      [
+       "通假",
+       "慈"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "能",
+     "zhuyin": "ㄋㄥˊ",
+     "pinyin": "néng"
+    },
+    {
+     "c": "男",
+     "zhuyin": "ㄩㄥˇ",
+     "pinyin": "yǒng",
+     "lo": [
+      [
+       "異體字",
+       "勇"
+      ]
+     ]
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "檢",
+     "zhuyin": "ㄐㄧㄢˇ",
+     "pinyin": "jiǎn",
+     "lo": [
+      [
+       "通假",
+       "儉"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "敢",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "能",
+     "zhuyin": "ㄋㄥˊ",
+     "pinyin": "néng"
+    },
+    {
+     "c": "廣",
+     "zhuyin": "ㄍㄨㄤˇ",
+     "pinyin": "guǎng"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "敢",
+     "zhuyin": "ㄍㄢˇ",
+     "pinyin": "gǎn"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "先",
+     "zhuyin": "ㄒㄧㄢ",
+     "pinyin": "xiān"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "能",
+     "zhuyin": "ㄋㄥˊ",
+     "pinyin": "néng"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "成",
+     "zhuyin": "ㄔㄥˊ",
+     "pinyin": "chéng"
+    },
+    {
+     "c": "器",
+     "zhuyin": "ㄑㄧˋ",
+     "pinyin": "qì"
+    },
+    {
+     "c": "長",
+     "zhuyin": "ㄓㄤˇ",
+     "pinyin": "zhǎng"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "因為慈愛，所以能勇敢；因為儉省，所以能寬廣；因為不敢走在天下人的前面，所以能成為「成器」（已經做成的器物）的首長。",
+   "english": "Now it is tender care that lets one be brave; it is sparing use that lets one reach wide; it is not daring to go ahead of all under heaven that lets one be chief over the finished vessels.",
+   "notes": [
+    {
+     "term": "夫",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú",
+     "gloss": "放在句首，引起下文，沒有實在的意思，讀ㄈㄨˊ。傅奕本也有這個字；王弼、河上公、嚴遵本沒有。",
+     "gloss_en": "Opening particle, \"now\". Usage: read ㄈㄨˊ. Fu Yi's text has it too; the Wang Bi, Heshang Gong and Yan Zun texts do not."
+    },
+    {
+     "term": "茲",
+     "zhuyin": "ㄘˊ",
+     "pinyin": "cí",
+     "gloss": "通假：茲 → 慈。慈愛。說明見上一句。",
+     "gloss_en": "Loan character: 茲 → 慈. Tender love. Usage: see the sentence above."
+    },
+    {
+     "term": "男",
+     "zhuyin": "ㄩㄥˇ",
+     "pinyin": "yǒng",
+     "gloss": "異體字：男 → 勇。勇敢。讀ㄩㄥˇ，不讀ㄋㄢˊ。帛書這個字上面是「田」，下面是「力」，樣子正好和「男人」的「男」一樣，但是意思是「勇」；為什麼這樣寫，還沒有定論。甲本下文作「勇」，韓非子和王弼、河上公、嚴遵、傅奕本這裡也都作「勇」。",
+     "gloss_en": "Variant form: 男 → 勇. Brave; read ㄩㄥˇ, not ㄋㄢˊ. Usage: the character on the silk has 田 over 力, which happens to be the shape of 男 \"man\", but the word is 勇. Why it was written so is not settled. Copy A has 勇 below, and Han Feizi and the received texts have it here."
+    },
+    {
+     "term": "檢",
+     "zhuyin": "ㄐㄧㄢˇ",
+     "pinyin": "jiǎn",
+     "gloss": "通假：檢 → 儉。儉省。說明見上一句。",
+     "gloss_en": "Loan character: 檢 → 儉. Sparing use. Usage: see the sentence above."
+    },
+    {
+     "term": "敢",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù",
+     "gloss": "「故」的錯字。所以。讀ㄍㄨˋ，不讀ㄍㄢˇ。上下兩行都是「故能」，甲本這裡也作「故能廣」，韓非子和王弼、河上公、嚴遵、傅奕本都作「故」；兩個字右邊相同，容易寫錯，下一行又正好有「不敢」。照「敢能廣」講不通。",
+     "gloss_en": "A slip for 故. Therefore; read ㄍㄨˋ, not ㄍㄢˇ. Usage: the lines before and after have 故能, and copy A, Han Feizi and the received texts all have 故 here. The two characters share their right-hand side, and 不敢 stands in the next line. 敢 \"to dare\" makes no sense here."
+    },
+    {
+     "term": "廣",
+     "zhuyin": "ㄍㄨㄤˇ",
+     "pinyin": "guǎng",
+     "gloss": "寬廣，用得開、施得遠。王弼：「節儉愛費，天下不匱，故能廣也」，節省費用，天下不缺，所以能寬廣。",
+     "gloss_en": "Wide, reaching far. Usage: Wang Bi explains that where spending is held back, all under heaven has no lack, and so one can reach wide."
+    },
+    {
+     "term": "成器長",
+     "zhuyin": "ㄔㄥˊ ㄑㄧˋ ㄓㄤˇ",
+     "pinyin": "chéng qì zhǎng",
+     "gloss": "「成器」的首長。「長」讀ㄓㄤˇ，首領，不讀ㄔㄤˊ；《釋文》「器長」注「張丈反」。「成器」字面是已經做成的器物，指什麼，見爭議說明。甲本作「成事長」，韓非子也一樣。王弼、河上公、嚴遵、傅奕本作「故能成器長」，沒有「為」。",
+     "gloss_en": "Chief of the 成器, literally \"finished vessels\". Usage: 長 is read ㄓㄤˇ, \"head, chief\". What the vessels are is disputed; see the dispute note. Copy A and Han Feizi have 成事長. The received texts have 能成器長, without 為 \"to be\"."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「成器長」是什麼？一、王弼本沒有「為」，他解釋說：「立成器為天下利，為物之長也」。「成器」是做成的、對天下有用的器物，「長」是萬物的首長。二、河上公說「成器長，謂得道人也。我能為得道人之長也」，「器」指的是人，我能當得道的人的首長。三、甲本和韓非子作「成事長」，不是「器」。韓非子說「處大官之謂爲成事長」，就是擔任大官，主管事情。斷句也有不同的可能：傳世本的「能成器長」，可以讀成「能成／器長」（成為器的首長），也可以讀成「能／成器長」；乙本多一個「為」，「為」已經是「成為」，所以「成器」是一個詞，「長」是它的首長。本書照乙本譯出「成器」，不替它決定是物還是人。",
+   "disputed_note_en": "What is 成器長? (1) The Wang Bi text lacks 為, and Wang Bi explains: one \"sets up finished vessels for the profit of all under heaven, and is chief over things\". The finished vessels are things made and of use to all, and the chief is chief over things. (2) Heshang Gong: \"成器長 means people who have attained the Way: I can be chief over the people who have attained the Way.\" The vessels are people. (3) Copy A and Han Feizi have 成事長, with 事 \"affairs\" for 器. Han Feizi says that \"to hold high office is what is meant by being 成事長\": to be in charge of affairs. The division is open too. The received 能成器長 can be read 能成／器長, \"can become chief of the vessels\", or 能／成器長. Copy B has 為, which already means \"to be\"; so 成器 is one term, and 長 is its chief. This book translates \"finished vessels\" as copy B has it, and does not decide whether they are things or people.",
+   "commentary": "慈愛的人怎麼會勇敢？韓非子這樣解釋：慈母一心要孩子好，就會仔細想辦法，想透了就不猶豫，「不疑之謂勇」。儉省怎麼會寬廣？他說「智士儉用其財則家富」，又說「人君重戰其卒則民衆，民衆則國廣」：君主愛惜士兵，不輕易打仗，人民就多，國土就廣。捨不得浪費，才有東西可以給出去。",
+   "commentary_en": "How does tender care make one brave? Han Feizi explains: a loving mother is set on her child's good, so she thinks hard about what to do, and once she has thought it through she does not hesitate; \"not to hesitate is called brave\". And how does sparing use reach wide? \"When wise people are sparing with their goods, the household grows rich\"; and \"when a ruler is slow to send soldiers into battle, the people are many, and when the people are many, the state is wide\". Only one who hates waste has something left to give.",
+   "textual_note": "男。維基文庫和1980年整理本作「勇」；2014年整理本印作「男」，讀作「勇」。帛書照片上，上面像「田」，下面是「力」，大致可以確定。今印「男」。",
+   "textual_note_en": "Reading: 男. Wikisource and the 1980 edition have 勇; the 2014 edition prints 男 and reads it as 勇. On the silk photograph the upper part looks like 田 and the lower part is 力; we are fairly sure. We print 男."
+  },
+  {
+   "id": "laozi67-005",
+   "paragraph": 3,
+   "text": "今舍亓茲，且男；舍亓檢，且廣；舍亓後，且先，則死矣。",
+   "chars": [
+    {
+     "c": "今",
+     "zhuyin": "ㄐㄧㄣ",
+     "pinyin": "jīn"
+    },
+    {
+     "c": "舍",
+     "zhuyin": "ㄕㄜˇ",
+     "pinyin": "shě",
+     "lo": [
+      [
+       "古今字",
+       "捨"
+      ]
+     ]
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "茲",
+     "zhuyin": "ㄘˊ",
+     "pinyin": "cí",
+     "lo": [
+      [
+       "通假",
+       "慈"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "且",
+     "zhuyin": "ㄑㄧㄝˇ",
+     "pinyin": "qiě"
+    },
+    {
+     "c": "男",
+     "zhuyin": "ㄩㄥˇ",
+     "pinyin": "yǒng",
+     "lo": [
+      [
+       "異體字",
+       "勇"
+      ]
+     ]
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "舍",
+     "zhuyin": "ㄕㄜˇ",
+     "pinyin": "shě",
+     "lo": [
+      [
+       "古今字",
+       "捨"
+      ]
+     ]
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "檢",
+     "zhuyin": "ㄐㄧㄢˇ",
+     "pinyin": "jiǎn",
+     "lo": [
+      [
+       "通假",
+       "儉"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "且",
+     "zhuyin": "ㄑㄧㄝˇ",
+     "pinyin": "qiě"
+    },
+    {
+     "c": "廣",
+     "zhuyin": "ㄍㄨㄤˇ",
+     "pinyin": "guǎng"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "舍",
+     "zhuyin": "ㄕㄜˇ",
+     "pinyin": "shě",
+     "lo": [
+      [
+       "古今字",
+       "捨"
+      ]
+     ]
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "後",
+     "zhuyin": "ㄏㄡˋ",
+     "pinyin": "hòu"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "且",
+     "zhuyin": "ㄑㄧㄝˇ",
+     "pinyin": "qiě"
+    },
+    {
+     "c": "先",
+     "zhuyin": "ㄒㄧㄢ",
+     "pinyin": "xiān"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "則",
+     "zhuyin": "ㄗㄜˊ",
+     "pinyin": "zé"
+    },
+    {
+     "c": "死",
+     "zhuyin": "ㄙˇ",
+     "pinyin": "sǐ"
+    },
+    {
+     "c": "矣",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "現在捨棄慈愛，卻還要勇敢；捨棄儉省，卻還要寬廣；捨棄退後，卻還要領先，那就死定了。",
+   "english": "Now to give up tender care and still be brave, to give up sparing use and still reach wide, to give up staying behind and still be ahead: that is death.",
+   "notes": [
+    {
+     "term": "今",
+     "zhuyin": "ㄐㄧㄣ",
+     "pinyin": "jīn",
+     "gloss": "現在。用來從道理轉到眼前的情形；河上公說是「今世人」，現在世上的人。",
+     "gloss_en": "Now, these days. Usage: turns from the principle to how things are; Heshang Gong takes it as \"the people of today\"."
+    },
+    {
+     "term": "舍",
+     "zhuyin": "ㄕㄜˇ",
+     "pinyin": "shě",
+     "gloss": "古今字：舍 → 捨。捨棄、放下。三個「舍」都是。讀ㄕㄜˇ，不讀ㄕㄜˋ；《釋文》：「音捨」。《說文》：「捨：釋也。从手舍聲。」本來只寫「舍」，後來加「手」寫成「捨」，專指放下。甲本、王弼本也作「舍」；河上公、傅奕本作「捨」，嚴遵本作「釋」，也是放下。",
+     "gloss_en": "Older form: 舍 → 捨. To give up, let go; all three. Usage: read ㄕㄜˇ, not ㄕㄜˋ. 捨 is 舍 with \"hand\" added. Copy A and the Wang Bi text also have 舍; the Heshang Gong and Fu Yi texts have 捨, Yan Zun's 釋, also \"let go\"."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。他的、自己的。三個都是。傅奕本也有「其」；王弼、嚴遵本沒有，河上公本只在他的注裡有。",
+     "gloss_en": "Variant form: 亓 → 其. One's, one's own; all three. Usage: Fu Yi's text also has 其; the Wang Bi, Heshang Gong and Yan Zun texts leave it out."
+    },
+    {
+     "term": "茲",
+     "zhuyin": "ㄘˊ",
+     "pinyin": "cí",
+     "gloss": "通假：茲 → 慈。慈愛。",
+     "gloss_en": "Loan character: 茲 → 慈. Tender love."
+    },
+    {
+     "term": "且",
+     "zhuyin": "ㄑㄧㄝˇ",
+     "pinyin": "qiě",
+     "gloss": "卻還、而且還。三行都用它，表示丟了根本，還要那個結果。王弼另有講法：「且，猶取也」，照他的意思，是捨棄慈愛而去求取勇敢。兩種講法的結論一樣。",
+     "gloss_en": "And still, and yet. Usage: in all three lines, wanting the result without its root. Wang Bi explains it differently, as 取 \"to go after\": to give up tender care and go after bravery. The conclusion is the same."
+    },
+    {
+     "term": "男",
+     "zhuyin": "ㄩㄥˇ",
+     "pinyin": "yǒng",
+     "gloss": "異體字：男 → 勇。勇敢。說明見上一句；甲本這裡作「勇」。",
+     "gloss_en": "Variant form: 男 → 勇. Brave. Usage: see the sentence above; copy A has 勇 here."
+    },
+    {
+     "term": "檢",
+     "zhuyin": "ㄐㄧㄢˇ",
+     "pinyin": "jiǎn",
+     "gloss": "通假：檢 → 儉。儉省。甲本漏了「舍亓檢且廣」這一行。",
+     "gloss_en": "Loan character: 檢 → 儉. Sparing use. Usage: copy A leaves out this line, 舍亓檢且廣."
+    },
+    {
+     "term": "後",
+     "zhuyin": "ㄏㄡˋ",
+     "pinyin": "hòu",
+     "gloss": "退在後面，這裡當名詞用，就是上文的「不敢為天下先」。河上公說是「後己」，把自己放在後面。",
+     "gloss_en": "Staying behind; a noun here. Usage: it sums up \"not daring to go ahead of all under heaven\". Heshang Gong: putting oneself behind."
+    },
+    {
+     "term": "則死矣",
+     "zhuyin": "ㄗㄜˊ ㄙˇ ㄧˇ",
+     "pinyin": "zé sǐ yǐ",
+     "gloss": "那就死了。「矣」表示事情一定會這樣。這一行總結上面三行。甲本作「則必死矣」，多一個「必」，語氣更重；嚴遵本也作「則死矣」；王弼、河上公本只有「死矣」；傅奕本作「是謂入死門」。",
+     "gloss_en": "Then it is death. Usage: 矣 marks it as certain. The line sums up all three before it. Copy A has 則必死矣, with 必 \"surely\"."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "「勇、廣、先」本身並沒有被否定，錯在丟了它們的來源。河上公說捨了慈就「但為勇武」，只剩下武力；捨了儉就「但為奢泰」，只剩下奢侈。沒有慈愛的勇敢只是逞強，這樣的人，河上公說是「動入死地」，一動就走進死地。",
+   "commentary_en": "Bravery, wide reach and being ahead are not themselves condemned; the fault lies in throwing away where they come from. Heshang Gong says that without tender care there is \"only martial daring\", and without sparing use \"only extravagance\". Bravery without care is mere force, and people like that, he says, \"with every move enter the ground of death\".",
+   "textual_note": "男。維基文庫和1980年整理本作「勇」；2014年整理本印作「男」，讀作「勇」。今印「男」，同第四句。",
+   "textual_note_en": "Reading: 男. Wikisource and the 1980 edition have 勇; the 2014 edition prints 男 and reads it as 勇. We print 男, as in sentence 4."
+  },
+  {
+   "id": "laozi67-006",
+   "paragraph": 3,
+   "text": "夫茲，以單則朕，以守則固。天將建之，如以茲垣之。",
+   "chars": [
+    {
+     "c": "夫",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "茲",
+     "zhuyin": "ㄘˊ",
+     "pinyin": "cí",
+     "lo": [
+      [
+       "通假",
+       "慈"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "單",
+     "zhuyin": "ㄓㄢˋ",
+     "pinyin": "zhàn",
+     "lo": [
+      [
+       "通假",
+       "戰"
+      ]
+     ]
+    },
+    {
+     "c": "則",
+     "zhuyin": "ㄗㄜˊ",
+     "pinyin": "zé"
+    },
+    {
+     "c": "朕",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng",
+     "lo": [
+      [
+       "通假",
+       "勝"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "守",
+     "zhuyin": "ㄕㄡˇ",
+     "pinyin": "shǒu"
+    },
+    {
+     "c": "則",
+     "zhuyin": "ㄗㄜˊ",
+     "pinyin": "zé"
+    },
+    {
+     "c": "固",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "。",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "將",
+     "zhuyin": "ㄐㄧㄤ",
+     "pinyin": "jiāng"
+    },
+    {
+     "c": "建",
+     "zhuyin": "ㄐㄧㄢˋ",
+     "pinyin": "jiàn"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "如",
+     "zhuyin": "ㄖㄨˊ",
+     "pinyin": "rú"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "茲",
+     "zhuyin": "ㄘˊ",
+     "pinyin": "cí",
+     "lo": [
+      [
+       "通假",
+       "慈"
+      ]
+     ]
+    },
+    {
+     "c": "垣",
+     "zhuyin": "ㄩㄢˊ",
+     "pinyin": "yuán"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "慈愛，用它來作戰就能得勝，用它來防守就能牢固。上天要樹立一個人，就好像用慈愛築牆把他圍護起來。",
+   "english": "As for tender care: go to battle with it, and you get the better of the other side; stand guard with it, and you hold firm. When heaven means to raise someone up, it is as though it walled that person round with tender care.",
+   "notes": [
+    {
+     "term": "夫",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú",
+     "gloss": "放在句首，提出「茲」這個話題。讀ㄈㄨˊ。",
+     "gloss_en": "Opening particle, bringing in 茲 as the topic. Usage: read ㄈㄨˊ."
+    },
+    {
+     "term": "茲",
+     "zhuyin": "ㄘˊ",
+     "pinyin": "cí",
+     "gloss": "通假：茲 → 慈。慈愛。兩個「茲」都是。",
+     "gloss_en": "Loan character: 茲 → 慈. Tender love; both times."
+    },
+    {
+     "term": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "gloss": "用、憑著。「以單」、「以守」的「以」後面省去了「之」，指慈：用慈來作戰、用慈來防守。最後一行「以茲」就把它說出來了。",
+     "gloss_en": "With, by means of. Usage: after the first two 以 the object, tender care, is left out; in the last line it is written, 以茲."
+    },
+    {
+     "term": "單",
+     "zhuyin": "ㄓㄢˋ",
+     "pinyin": "zhàn",
+     "gloss": "通假：單 → 戰。作戰。讀ㄓㄢˋ，不讀ㄉㄢ。「單」平常是單獨，和作戰無關；《說文》「戰」是「从戈單聲」，聲旁就是「單」，所以可以只寫「單」。韓非子和王弼、河上公、嚴遵本都作「戰」。傅奕本作「陳」，是擺開陣勢，王弼的注也說「以陳則勝」。",
+     "gloss_en": "Loan character: 單 → 戰. To do battle; read ㄓㄢˋ, not ㄉㄢ. Usage: 單 \"single\" is the phonetic part of 戰, which Han Feizi and the Wang Bi, Heshang Gong and Yan Zun texts have. Fu Yi's has 陳 \"to draw up in ranks\"."
+    },
+    {
+     "term": "朕",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng",
+     "gloss": "通假：朕 → 勝。得勝。讀ㄕㄥˋ，不讀ㄓㄣˋ。「朕」平常是「我」，跟這裡無關；《說文》「勝」是「从力朕聲」，聲旁就是「朕」。甲本和王弼、河上公、嚴遵本都作「勝」；傅奕本作「正」。第四十五、六十一章也這樣寫。",
+     "gloss_en": "Loan character: 朕 → 勝. To win, get the better of; read ㄕㄥˋ, not ㄓㄣˋ. Usage: 朕 \"I\" is the phonetic part of 勝, which copy A and the Wang Bi, Heshang Gong and Yan Zun texts have. The same spelling is found in chapters 45 and 61."
+    },
+    {
+     "term": "固",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù",
+     "gloss": "牢固，守得住。河上公：「以守衛則堅固。」",
+     "gloss_en": "Firm, able to hold. Usage: an adjective here, \"solid\", not the adverb \"indeed\"."
+    },
+    {
+     "term": "建",
+     "zhuyin": "ㄐㄧㄢˋ",
+     "pinyin": "jiàn",
+     "gloss": "樹立、使他站立起來。「之」是他，指上天要樹立的人。甲本也作「建」；王弼、河上公、嚴遵、傅奕本都作「救」，救助。",
+     "gloss_en": "To set up, establish. Usage: 之 is the one whom heaven sets up. Copy A also has 建; the received texts have 救 \"to rescue\"."
+    },
+    {
+     "term": "如",
+     "zhuyin": "ㄖㄨˊ",
+     "pinyin": "rú",
+     "gloss": "好像。甲本寫作「女」，也是「如」。王弼、河上公、嚴遵、傅奕本都沒有這個字。也可以講成「如果」，見爭議說明。",
+     "gloss_en": "As though. Usage: copy A writes 女, which stands for the same word. The received texts do not have it. It could also be \"if\"; see the dispute note."
+    },
+    {
+     "term": "垣",
+     "zhuyin": "ㄩㄢˊ",
+     "pinyin": "yuán",
+     "gloss": "牆；這裡當動詞，築牆圍起來保護。《說文》：「垣：牆也。」甲本也作「垣」；韓非子和王弼、河上公、嚴遵、傅奕本都作「衛」，保衛，意思相近，但沒有牆的形象。",
+     "gloss_en": "A wall; here a verb, to wall round and so protect. Usage: copy A also has 垣. Han Feizi and the received texts have 衛 \"to guard\", close in sense but without the picture of a wall."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "最後兩行，帛書和傳世本用字不同，慈是誰的慈也有不同講法。一、帛書兩本作「天將建之，如以茲垣之」：上天「樹立」他，用慈當「牆」圍著他；王弼、河上公、嚴遵、傅奕本作「天將救之，以慈衛之」：上天「救助」他，用慈「保衛」他。「救」是已經有了危難，「建」沒有這個意思。二、慈從哪裡來？河上公說上天要救助善人，「必與慈仁之性，使能自營助也」：天給他慈愛的本性，讓他能幫助自己。韓非子卻說「若以慈衛之也，事必萬全」：用慈來保衛的是人自己，「若」是「如果」。三、帛書多一個「如」，可以是「好像」：天沒有真的築牆，慈就像一道牆；也可以像韓非子的「若」，是「如果」。但是「如果」放在這裡，後面沒有結果的句子。所以本書取「好像」，用慈圍護的主語仍然是天。",
+   "disputed_note_en": "In the last two lines the silk and the received texts differ in wording, and readers differ on whose tender care it is. (1) Both silk copies have 天將建之，如以茲垣之: heaven \"sets up\" a person, with care for a \"wall\". The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have 天將救之，以慈衛之: heaven \"rescues\" and \"guards\". \"Rescue\" supposes a danger already there; \"set up\" does not. (2) Where does the care come from? Heshang Gong says that when heaven means to rescue good people it \"is sure to give them a caring and humane nature, so that they can help themselves\". Han Feizi says, \"If one guards it with tender care, the affair is sure to be wholly safe\": here it is the person who does the guarding, and 若 is \"if\". (3) The silk has one word more, 如. It may be \"as though\": heaven builds no real wall, but care is like one. Or it may be \"if\", like Han Feizi's 若. But an \"if\" here would have no clause to follow it. This book therefore takes \"as though\", with heaven still the one that builds the wall.",
+   "commentary": "慈愛怎麼能打勝仗？王弼說「相慜而不避於難，故勝也」：彼此憐惜，有難就不逃避，所以勝。河上公說「百姓親附，並心一意」，人民親近歸附，同心合力。韓非子分成兩件事：「慈於士吏則戰勝敵，慈於器械則城堅固」，愛惜士兵和官吏就能戰勝，愛惜器械，城就守得住。",
+   "commentary_en": "How can tender care win a battle? Wang Bi: \"They feel for one another and do not run from danger, and so they win.\" Heshang Gong: \"the people draw close and are of one heart and one mind\". Han Feizi makes two things of it: \"be caring toward soldiers and officers, and you defeat the enemy in battle; be caring toward weapons and gear, and the city wall is solid\"."
+  }
+ ],
+ "paragraph_count": 3
+}

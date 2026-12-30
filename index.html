@@ -173,9 +173,19 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"Iowan Old Style","Pala
 .menu[hidden]{display:none}
 .menu .veil{flex:1;background:rgb(0 0 0 / .28)}
 .menu nav{order:-1;width:min(340px,86vw);background:var(--paper);border-right:1px solid var(--rule);padding:calc(env(safe-area-inset-top,0px) + 24px) 22px 24px max(22px,env(safe-area-inset-left,0px));overflow:auto}
-.menu h2{font-family:var(--kai);font-weight:400;font-size:28px;letter-spacing:.1em;margin:0 0 4px}
-.bkseg{display:inline-flex;margin:0 0 18px;font-family:var(--kai)}
-.bkseg button{height:36px;padding:0 16px;font-size:18px;letter-spacing:.06em}
+.menu h2{font-weight:400;margin:0 0 4px}
+.bkpick{position:relative}
+.bkpick h2 button{display:flex;align-items:center;flex-wrap:wrap;gap:0 10px;margin-left:-8px;padding:4px 8px;border-radius:8px;text-align:left;font-family:var(--kai);font-size:28px;letter-spacing:.1em}
+.bkpick h2 button:hover,.bkpick h2 button[aria-expanded=true]{background:var(--hl)}
+.bkpick span,.bkpick small{white-space:nowrap}
+.bkpick small{font-size:16px;color:var(--soft)}
+.bkpick svg{flex:none;color:var(--soft)}
+.bkpick button[aria-expanded=true] svg{transform:rotate(180deg)}
+.bkpick ul{position:absolute;z-index:1;left:-8px;right:0;top:100%;margin:4px 0 0;padding:6px;list-style:none;display:grid;gap:2px;background:var(--paper);border:1px solid var(--rule);border-radius:12px;box-shadow:0 8px 24px rgb(0 0 0 / .22);max-height:60dvh;overflow:auto}
+.bkpick ul[hidden]{display:none}
+.bkpick li button{width:100%;min-height:44px;display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;padding:8px 10px;border-radius:8px;text-align:left;font-family:var(--kai);font-size:22px;letter-spacing:.08em}
+.bkpick li button:hover{background:var(--hl)}
+.bkpick li button[aria-current=true]{background:var(--pin)}
 .menu h3{font-family:var(--kai);font-weight:400;font-size:18px;letter-spacing:.1em;margin:18px 0 8px}
 .menu .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:4px}
 .menu .grid button{height:44px;border-radius:8px;font-size:16px;font-variant-numeric:tabular-nums}
@@ -185,13 +195,13 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"Iowan Old Style","Pala
 .menu .grid button:disabled{cursor:default;opacity:.42}
 .menu .note{font-size:13px;color:var(--soft);margin:0 0 18px}
 .menu ol{list-style:none;margin:0;padding:0;display:grid;gap:4px}
-.menu li button{width:100%;display:grid;grid-template-columns:2.2em 1fr;align-items:baseline;gap:8px;text-align:left;padding:10px 10px;border-radius:8px}
-.menu li button:hover:not(:disabled){background:var(--hl)}
-.menu li button[aria-current=true]{background:var(--pin)}
-.menu li .n{font-family:var(--kai);color:var(--soft);font-size:16px}
-.menu li .t{font-family:var(--kai);font-size:22px;letter-spacing:.08em}
-.menu li .e{grid-column:2;font-size:12px;color:var(--soft)}
-.menu li button:disabled{cursor:default;opacity:.42}
+#chapList li button{width:100%;display:grid;grid-template-columns:2.2em 1fr;align-items:baseline;gap:8px;text-align:left;padding:10px 10px;border-radius:8px}
+#chapList li button:hover:not(:disabled){background:var(--hl)}
+#chapList li button[aria-current=true]{background:var(--pin)}
+#chapList li .n{font-family:var(--kai);color:var(--soft);font-size:16px}
+#chapList li .t{font-family:var(--kai);font-size:22px;letter-spacing:.08em}
+#chapList li .e{grid-column:2;font-size:12px;color:var(--soft)}
+#chapList li button:disabled{cursor:default;opacity:.42}
 .err{color:var(--red);font-size:15px}
 
 /* character card (字卡): a general dictionary entry for one character */
@@ -242,7 +252,7 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"Iowan Old Style","Pala
 
 <div class="menu" id="menu" hidden role="dialog" aria-modal="true" aria-label="篇目">
  <div class="veil" id="veil"></div>
- <nav><div class="seg bkseg" id="bookSeg" role="group" aria-label="書"></div><h2 id="bookName"></h2><p class="note">灰色的篇目尚未加入。</p><div id="chapList"></div></nav>
+ <nav><div class="bkpick" id="bkpick"><h2><button id="bookBtn" aria-expanded="false" aria-controls="bookList"></button></h2><ul id="bookList" aria-label="選書" hidden></ul></div><p class="note">灰色的篇目尚未加入。</p><div id="chapList"></div></nav>
 </div>
 
 <script>
@@ -369,19 +379,34 @@ const charsHTML=(chars,end='')=>{
 let shown=null; // the book whose chapters the menu lists
 const bookOf=c=>manifest.books.find(b=>b.id===c.book);
 const curBook=()=>chap?bookOf(manifest.chapters.find(c=>c.id===chap.id)):manifest.books[0];
-const openMenu=()=>{if(manifest){shown=curBook();renderMenu();}$('#menu').hidden=false;const b=$('#chapList button[aria-current=true]')||$('#chapList button:not(:disabled)');b&&b.focus();};
+const showBooks=o=>{$('#bookList').hidden=!o;$('#bookBtn').setAttribute('aria-expanded',o);};
+const openMenu=()=>{showBooks(false);if(manifest){shown=curBook();renderMenu();}$('#menu').hidden=false;const b=$('#chapList button[aria-current=true]')||$('#chapList button:not(:disabled)');b&&b.focus();};
 const closeMenu=()=>{$('#menu').hidden=true;$('#openMenu').focus();};
 $('#openMenu').onclick=openMenu; $('#veil').onclick=closeMenu;
 const renderMenu=()=>{
  const b=shown||curBook(), attr=c=>(c&&c.file?' data-id="'+esc(c.id)+'"':' disabled')+(c&&chap&&chap.id===c.id?' aria-current="true"':'');
- $('#bookSeg').innerHTML=manifest.books.map(x=>'<button data-b="'+esc(x.id)+'" aria-pressed="'+(x===b)+'">'+esc(x.title)+'</button>').join('');
- $('#bookName').textContent=b.title+'・'+b.section;
+ const name=x=>'<span>'+esc(x.title)+'</span> <small>'+esc(x.section)+'</small>';
+ $('#bookBtn').innerHTML=name(b)+'<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+ $('#bookList').innerHTML=manifest.books.map(x=>'<li><button data-b="'+esc(x.id)+'"'+(x===b?' aria-current="true"':'')+'>'+name(x)+'</button></li>').join('');
  $('#chapList').innerHTML=b.parts
   // 道德經: chapters in the order of the manuscript, under their familiar numbers
   ?b.parts.map(p=>'<h3>'+esc(p.title)+'</h3><div class="grid">'+p.order.map(n=>{const c=b.chapters.find(x=>x.order===n);return '<button'+attr(c)+' aria-label="第'+cn(n)+'章'+(c?'　'+esc(c.title):'')+'">'+n+'</button>';}).join('')+'</div>').join('')
   :'<ol>'+b.chapters.map(c=>'<li><button'+attr(c)+'><span class="n">'+cn(c.order)+'</span><span class="t">'+esc(c.title)+'</span><span class="e">'+esc(c.title_en||'')+(c.file?'':'・尚未加入')+'</span></button></li>').join('')+'</ol>';
 };
-$('#bookSeg').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;shown=manifest.books.find(x=>x.id===t.dataset.b);renderMenu();$('#bookSeg button[aria-pressed=true]').focus();});
+// book drop-down: lists every book in chapters/index.json
+const bookItem=()=>$('#bookList button[aria-current=true]')||$('#bookList button');
+$('#bookBtn').onclick=()=>showBooks($('#bookList').hidden);
+$('#bookList').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;shown=manifest.books.find(x=>x.id===t.dataset.b);renderMenu();showBooks(false);$('#bookBtn').focus();});
+$('#bkpick').addEventListener('keydown',e=>{const open=!$('#bookList').hidden;
+ if(e.key==='Escape'&&open){e.stopPropagation();showBooks(false);$('#bookBtn').focus();return;}
+ if(!['ArrowDown','ArrowUp','Home','End'].includes(e.key))return;
+ e.preventDefault();
+ if(!open){showBooks(true);bookItem().focus();return;}
+ const a=[...$('#bookList').querySelectorAll('button')],i=a.indexOf(document.activeElement);
+ a[e.key==='Home'?0:e.key==='End'?a.length-1:i<0?0:(i+(e.key==='ArrowDown'?1:-1)+a.length)%a.length].focus();
+});
+$('#bkpick').addEventListener('focusout',e=>{if(e.relatedTarget&&!$('#bkpick').contains(e.relatedTarget))showBooks(false);});
+$('#menu').addEventListener('click',e=>{if(!e.target.closest('#bkpick'))showBooks(false);});
 $('#chapList').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;closeMenu();go(b.dataset.id);});
 
 /* reading view */

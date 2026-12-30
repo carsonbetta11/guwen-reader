@@ -335,6 +335,6 @@ Everything above applies, with the same look and features. Only these things are
 
 **Dating, checked 2026-12-30.** Tomb closed 168 BC. 甲本 writes 邦; 乙本 writes 國 instead but keeps 恆, so it is usually placed after 劉邦 became emperor and before 文帝. 北大漢簡: mid Western Han.
 
-**Reader.** The chapter menu has a 莊子 / 道德經 switch; 道德經 chapters are a grid of familiar numbers in silk order. The chapter title is the opening words, with 今本第N章 beside it. Files: `src/laozi-NN.txt`, `src/meta-laozi-NN.json`, `chapters/laozi-NN.json`, id `laoziNN`; add the chapter to the book's `chapters` in `chapters/index.json`. Sources go in `sources/laozi/`.
+**Reader.** The heading of the chapter menu is the book picker (Chris, 2026-12-30): the book's title and section with a chevron, which drops down a list of every book in `chapters/index.json`, so a new book needs no page change. The current book is named only there. Picking a book lists its chapters and the menu stays open. It works by tap, click and keyboard (↑ ↓ Home End; Esc closes the list first, then the menu). 道德經 chapters are a grid of familiar numbers in silk order. The chapter title is the opening words, with 今本第N章 beside it. Files: `src/laozi-NN.txt`, `src/meta-laozi-NN.json`, `chapters/laozi-NN.json`, id `laoziNN`; add the chapter to the book's `chapters` in `chapters/index.json`. Sources go in `sources/laozi/`.
 
 **Chapter 38** (approved and published 2026-12-30): 10 sentences, 6 disputed (不德; 無以為/無不為 and the missing 下德 sentence; 有以為; 攘臂而乃之; 失道而后德; 前識). Zhuyin exceptions: 句 ㄏㄡˋ, 乃 ㄖㄥˊ, 罷 ㄅㄧˇ.

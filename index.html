@@ -161,23 +161,14 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
 /* a finger swipes up; a mouse wheel scrolls down */
 @media not all and (hover:hover) and (pointer:fine){.panel.tour-p .card::after{content:"⌃";line-height:50px}}
 /* wide windows (guide §9): the page grows with the window, keeping the margins it has at about 1200px, and most of
-   the extra width goes to the notes, which split into two columns once there is room. Nothing below 1080px changes. */
+   the extra width goes to the notes, in one column. Nothing below 1080px changes. */
 @media(min-width:1080px){
  .wrap{padding-left:max(min(5vw,64px),env(safe-area-inset-left,0px));padding-right:max(min(5vw,64px),env(safe-area-inset-right,0px))}
  .bar,.stage,#tour{max-width:2200px}
  .stage{grid-template-columns:minmax(0,1fr) clamp(400px,calc(400px + (100vw - 1200px) * .8),860px)}
  #sr{right:calc(max(0px,(100% - 2200px) / 2) + min(5vw,64px))}
- .panel .card{container-type:inline-size}
  .panel .orig.dup{display:none}
  .panel .orig.dup+.sec{border-top:0;padding-top:0;margin-top:0}
- @container (min-width:640px){
-  .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);column-gap:28px;align-items:start}
-  .pb{border-left:1px solid var(--rule);padding-left:28px;align-self:stretch}
-  .pb>:first-child{border-top:0;padding-top:0;margin-top:0}
-  .pb>.disp:first-child{padding-top:8px}
-  /* 原文 and the translations stay in view while the notes scroll, when they fit */
-  .pa.stick{position:sticky;top:0}
- }
 }
 @media(max-width:1079px){
  .panel{position:fixed;left:0;right:0;bottom:0;z-index:30;transform:translateY(105%);transition:transform .25s ease;padding:0 max(3vw,10px,env(safe-area-inset-right,0px)) 0 max(3vw,10px,env(safe-area-inset-left,0px))}
@@ -448,8 +439,7 @@ new ResizeObserver(()=>{const n=$('#main').clientWidth;if(n===w)return;const fir
  }
  wasWide=wide.matches;
 }).observe($('#main'));
-new ResizeObserver(()=>{const n=$('#panel').clientWidth;if(n!==pw){pw=n;layoutVerse($('#card .orig'));fitPanel();}}).observe($('#panel'));
-addEventListener('resize',()=>fitPanel());}
+new ResizeObserver(()=>{const n=$('#panel').clientWidth;if(n!==pw){pw=n;layoutVerse($('#card .orig'));}}).observe($('#panel'));}
 if(document.fonts)document.fonts.addEventListener('loadingdone',layoutAll);
 
 /* zhuyin */
@@ -555,16 +545,13 @@ const renderPanel=()=>{
   '<button id="copy" title="複製這句原文" aria-label="複製這句原文">'+ICO_COPY+'</button><div class="seg" id="scSeg" role="group" aria-label="側欄字體：繁體或簡體"><button data-v="t" aria-pressed="'+(st.sc!=='s')+'" title="側欄用繁體字">繁</button><button data-v="s" aria-pressed="'+(st.sc==='s')+'" title="側欄用簡體字（正文維持繁體）">简</button></div>'+
   '<button id="prev" aria-label="上一句">‹</button><button id="next" aria-label="下一句">›</button></div>';
  // .dup: beside the text the panel's 原文 only repeats it, so it is hidden there (not in 白文, where it shows the punctuation)
- let a='<div class="orig'+(chap.verse&&st.bw?'':' dup')+'" lang="zh-Hant">'+charsHTML(s.chars)+'</div>';
- a+='<div class="sec"><h3>白話</h3><p class="bh">'+withSlips(s.baihua,s.slip&&s.slip.baihua)+'</p></div>';
- a+='<div class="sec"><h3>English</h3><p class="en" lang="en">'+withSlips(s.english,s.slip&&s.slip.english)+'</p></div>';
- let b='';
- if(s.notes&&s.notes.length) b+='<div class="sec"><h3>字詞</h3><dl class="notes">'+s.notes.map(n=>'<div><dt>'+(n.gloss.startsWith('疑為誤字：')?'<span class="sl">'+esc(n.term)+'</span>':esc(n.term))+'<span>'+esc(n.zhuyin)+'</span>'+(n.pinyin?'<span class="pyc" lang="zh-Latn-pinyin">'+esc(n.pinyin)+'</span>':'')+'</dt><dd>'+esc(n.gloss)+(n.gloss_en?'<span class="ge" lang="en">'+esc(n.gloss_en)+'</span>':'')+'</dd></div>').join('')+'</dl></div>';
- if(s.disputed) b+='<div class="disp"><h3>爭議</h3><p>'+esc(s.disputed_note)+'</p>'+(s.disputed_note_en?'<p class="en" lang="en">'+esc(s.disputed_note_en)+'</p>':'')+'</div>';
- if(s.commentary) b+='<div class="sec cm"><h3>注疏</h3><p>'+esc(s.commentary)+'</p>'+(s.commentary_en?'<p class="en" lang="en">'+esc(s.commentary_en)+'</p>':'')+'</div>';
- if(s.textual_note) b+='<div class="tn"><p>校字：'+esc(s.textual_note)+'</p>'+(s.textual_note_en?'<p lang="en">'+esc(s.textual_note_en)+'</p>':'')+'</div>';
- // 原文 and translations, then the notes: one column, or side by side where the panel is wide (fitPanel)
- h+='<div'+(b?' class="two"':'')+'><div class="pa">'+a+'</div>'+(b?'<div class="pb">'+b+'</div>':'')+'</div>';
+ h+='<div class="orig'+(chap.verse&&st.bw?'':' dup')+'" lang="zh-Hant">'+charsHTML(s.chars)+'</div>';
+ h+='<div class="sec"><h3>白話</h3><p class="bh">'+withSlips(s.baihua,s.slip&&s.slip.baihua)+'</p></div>';
+ h+='<div class="sec"><h3>English</h3><p class="en" lang="en">'+withSlips(s.english,s.slip&&s.slip.english)+'</p></div>';
+ if(s.notes&&s.notes.length) h+='<div class="sec"><h3>字詞</h3><dl class="notes">'+s.notes.map(n=>'<div><dt>'+(n.gloss.startsWith('疑為誤字：')?'<span class="sl">'+esc(n.term)+'</span>':esc(n.term))+'<span>'+esc(n.zhuyin)+'</span>'+(n.pinyin?'<span class="pyc" lang="zh-Latn-pinyin">'+esc(n.pinyin)+'</span>':'')+'</dt><dd>'+esc(n.gloss)+(n.gloss_en?'<span class="ge" lang="en">'+esc(n.gloss_en)+'</span>':'')+'</dd></div>').join('')+'</dl></div>';
+ if(s.disputed) h+='<div class="disp"><h3>爭議</h3><p>'+esc(s.disputed_note)+'</p>'+(s.disputed_note_en?'<p class="en" lang="en">'+esc(s.disputed_note_en)+'</p>':'')+'</div>';
+ if(s.commentary) h+='<div class="sec cm"><h3>注疏</h3><p>'+esc(s.commentary)+'</p>'+(s.commentary_en?'<p class="en" lang="en">'+esc(s.commentary_en)+'</p>':'')+'</div>';
+ if(s.textual_note) h+='<div class="tn"><p>校字：'+esc(s.textual_note)+'</p>'+(s.textual_note_en?'<p lang="en">'+esc(s.textual_note_en)+'</p>':'')+'</div>';
  card.innerHTML=h;
  layoutVerse(card.querySelector('.orig'));
  $('#prev').disabled=cur===0; $('#next').disabled=cur===chap.sentences.length-1;
@@ -572,19 +559,6 @@ const renderPanel=()=>{
  $('#copy').onclick=()=>copyText(origText()||s.text,$('#copy'));
  $('#scSeg').onclick=e=>{const b=e.target.closest('button');if(!b)return;st.sc=b.dataset.v;save();renderPanel();if(!cc.hidden&&ccFor&&!document.contains(ccFor))hideCC();};
  applySC(card);
- fitPanel();
-};
-/* two columns: 爭議 goes under the translations, which evens the columns (in one column it stays after 字詞), and the
-   left column is held in place if all of it fits in the panel */
-const fitPanel=()=>{
- const two=$('#card .two'); if(!two)return;
- const a=two.querySelector('.pa'), b=two.querySelector('.pb'), d=two.querySelector('.disp');
- const split=getComputedStyle(two).display==='grid';
- if(d){
-  if(split&&d.parentNode===b&&b.children.length>1)a.appendChild(d);
-  else if(!split&&d.parentNode===a)b.insertBefore(d,b.querySelector('.cm,.tn'));
- }
- a.classList.toggle('stick',a.offsetHeight<innerHeight-$('header').offsetHeight-84);
 };
 const mark=()=>{
  document.querySelectorAll('.text .s.on,.text .s.pinned').forEach(e=>e.classList.remove('on','pinned'));

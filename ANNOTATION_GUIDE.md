@@ -320,6 +320,14 @@ Everything above applies, with the same look and features. Only these things are
 
 **Filled gaps.** Characters lost or cancelled in 乙本 are supplied by a fixed rule: 甲本 first; only if 甲本 is broken too, 傅奕本 or 王弼本. In `T:` they stand in 〔 〕 (shown in a softer ink; `build.py` sets `"fill": true`). Each 〔…〕 needs an `N:` note whose term is the supplied text and whose gloss starts `補字：據甲本。` (傅奕本 / 王弼本) and gloss_en `Supplied from: `; the build fails without it. If the space on the silk does not fit the supplied text, follow the rule anyway and say so in the note.
 
+**Lines and stanzas (Chris, 2026-12-30).** 道德經 is set in lines like a poem, not in blocks. The silk runs on without breaks, so this is our own arrangement and the chapter `source` note says so. Rule:
+- One line per phrase: break at every punctuation mark (上德无為，/而无以為也。). This also keeps lines short enough for a phone.
+- A longer phrase without punctuation is divided where its parallel halves turn (居亓實/而不居亓華), and a short lead-in to parallel lines stands alone (是以大丈夫/…). A 〔…〕 may run over a line break.
+- Every sentence starts a new line. A new stanza (`@pN`) starts where the thought turns (often 故, 夫, 是以), not after every sentence.
+- A break never decides a disputed division silently: if commentators divide the words differently, say so in 爭議.
+- In `T:` a `/` marks the end of a line; `"verse": true` in the meta file turns the layout on. `build.py` sets `"br": true` on the last character of the line and keeps the `/` out of `text`. 莊子 stays prose.
+- Sentences are numbered through the whole chapter, not per stanza. 白話 and English stay as running sentences.
+
 **Commentators.** Main voices: 韓非子〈解老〉〈喻老〉, 嚴遵《老子指歸》 (德經 only), 河上公, 想爾注 (only from the middle of chapter 3 to chapter 37), 王弼. Later ones only when a reading is very widely quoted, by name. Modern scholars only in notes on wording, substitutions and manuscripts. 河上公 and 王弼 comment on the received wording: say so where it differs from the silk. 維基文庫's 指歸 has modern corrections in （）【】: do not quote those spots. 郭店 (about 300 BC) holds only part of the text (no chapter 38).
 
 **Dating, checked 2026-12-30.** Tomb closed 168 BC. 甲本 writes 邦; 乙本 writes 國 instead but keeps 恆, so it is usually placed after 劉邦 became emperor and before 文帝. 北大漢簡: mid Western Han.

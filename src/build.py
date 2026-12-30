@@ -33,12 +33,15 @@ for raw in open(SRC, encoding='utf-8'):
 flush()
 out = []
 for i, s in enumerate(sents, 1):
+    if '/' in s['T'] and not META.get('verse'): errs.append(f'line break in a prose chapter: {s["T"][:20]}')
     sid = f"{META['id']}-{i:03d}"
     zs = s.get('Z','').split()
     for z in zs:
         if not BOPO.match(z): errs.append(f'{sid} bad zhuyin {z}')
     chars, zi, fill = [], 0, False
     for ch in s['T']:
+        if ch == '/':  # line of verse ends here (道德經)
+            chars[-1]['br'] = True; continue
         if ch in '〔〕': fill = ch == '〔'
         if is_han(ch):
             z = zs[zi] if zi < len(zs) else '?'; zi += 1
@@ -47,7 +50,7 @@ for i, s in enumerate(sents, 1):
             chars.append({'c': ch, 'zhuyin': ''})
     if zi != len(zs): errs.append(f'{sid} count mismatch: {zi} han vs {len(zs)} zhuyin :: {s["T"]}')
     # every filled gap 〔…〕 (道德經) needs a 字詞 note that names its source
-    for g in re.findall(r'〔(.*?)〕', s['T']):
+    for g in re.findall(r'〔(.*?)〕', s['T'].replace('/', '')):
         if not any(n['term'] == g and re.match(r'補字：據(甲本|傅奕本|王弼本)。', n['gloss']) and n['gloss_en'].startswith('Supplied from: ') for n in s['N']):
             errs.append(f'{sid} filled gap 〔{g}〕 without its 補字 note')
     for k in ('B','E'):
@@ -59,7 +62,7 @@ for i, s in enumerate(sents, 1):
         else:
             # note zhuyin must agree with the sentence's zhuyin when the term occurs verbatim
             pass
-    rec = {'id': sid, 'paragraph': s['p'], 'text': s['T'], 'chars': chars,
+    rec = {'id': sid, 'paragraph': s['p'], 'text': s['T'].replace('/', ''), 'chars': chars,
            'baihua': s['B'], 'english': s['E'], 'notes': s['N'],
            'disputed': bool(s.get('D')), 'disputed_note': s.get('D', '')}
     if s.get('D'):

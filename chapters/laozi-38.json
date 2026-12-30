@@ -6,11 +6,12 @@
  "title_full": "上德不德（今本第三十八章）",
  "title_en": "Virtue That Makes Nothing of Itself",
  "source": {
-  "text": "馬王堆帛書《老子》乙本，維基文庫釋文（底稿來源未註明），本書另據圖版照片逐字核對；以甲本及韓非子、嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（无、亓、句、后、乃、泊、罷），不改為通行字，標點為本書所加。〔〕內是乙本殘缺或塗去、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章兩處都據甲本。",
+  "text": "馬王堆帛書《老子》乙本，維基文庫釋文（底稿來源未註明），本書另據圖版照片逐字核對；以甲本及韓非子、嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（无、亓、句、后、乃、泊、罷），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺或塗去、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章兩處都據甲本。",
   "commentary": "《韓非子·解老》、嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。現代學者的說法據蕭振聲〈今本《老子》第三十八章疑義試釋〉（《臺大哲學論評》67，2024）、何澤恆〈老子「上德」「下德」義解及其相關問題〉（《成大中文學報》28，2010）查證，其他學者的意見由這兩篇轉引。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-30"
  },
+ "verse": true,
  "sentences": [
   {
    "id": "laozi38-001",
@@ -39,7 +40,8 @@
     },
     {
      "c": "，",
-     "zhuyin": ""
+     "zhuyin": "",
+     "br": true
     },
     {
      "c": "是",
@@ -63,7 +65,8 @@
     },
     {
      "c": "；",
-     "zhuyin": ""
+     "zhuyin": "",
+     "br": true
     },
     {
      "c": "下",
@@ -92,7 +95,8 @@
     },
     {
      "c": "，",
-     "zhuyin": ""
+     "zhuyin": "",
+     "br": true
     },
     {
      "c": "是",
@@ -164,7 +168,7 @@
   },
   {
    "id": "laozi38-002",
-   "paragraph": 1,
+   "paragraph": 2,
    "text": "上德无為，而无以為也。",
    "chars": [
     {
@@ -189,7 +193,8 @@
     },
     {
      "c": "，",
-     "zhuyin": ""
+     "zhuyin": "",
+     "br": true
     },
     {
      "c": "而",
@@ -247,7 +252,7 @@
   },
   {
    "id": "laozi38-003",
-   "paragraph": 1,
+   "paragraph": 2,
    "text": "上仁為之，而无以為也。",
    "chars": [
     {
@@ -272,7 +277,8 @@
     },
     {
      "c": "，",
-     "zhuyin": ""
+     "zhuyin": "",
+     "br": true
     },
     {
      "c": "而",
@@ -336,7 +342,7 @@
   },
   {
    "id": "laozi38-004",
-   "paragraph": 1,
+   "paragraph": 2,
    "text": "上〔義〕為之，而有以為也。",
    "chars": [
     {
@@ -370,7 +376,8 @@
     },
     {
      "c": "，",
-     "zhuyin": ""
+     "zhuyin": "",
+     "br": true
     },
     {
      "c": "而",
@@ -433,7 +440,7 @@
   },
   {
    "id": "laozi38-005",
-   "paragraph": 1,
+   "paragraph": 2,
    "text": "上禮為之，而莫之應也，則攘臂而乃之。",
    "chars": [
     {
@@ -458,7 +465,8 @@
     },
     {
      "c": "，",
-     "zhuyin": ""
+     "zhuyin": "",
+     "br": true
     },
     {
      "c": "而",
@@ -487,7 +495,8 @@
     },
     {
      "c": "，",
-     "zhuyin": ""
+     "zhuyin": "",
+     "br": true
     },
     {
      "c": "則",
@@ -555,7 +564,7 @@
   },
   {
    "id": "laozi38-006",
-   "paragraph": 1,
+   "paragraph": 3,
    "text": "故失道而后德，失德而句仁，失仁而句義，失義而句禮。",
    "chars": [
     {
@@ -590,7 +599,8 @@
     },
     {
      "c": "，",
-     "zhuyin": ""
+     "zhuyin": "",
+     "br": true
     },
     {
      "c": "失",
@@ -619,7 +629,8 @@
     },
     {
      "c": "，",
-     "zhuyin": ""
+     "zhuyin": "",
+     "br": true
     },
     {
      "c": "失",
@@ -648,7 +659,8 @@
     },
     {
      "c": "，",
-     "zhuyin": ""
+     "zhuyin": "",
+     "br": true
     },
     {
      "c": "失",
@@ -706,7 +718,7 @@
   },
   {
    "id": "laozi38-007",
-   "paragraph": 1,
+   "paragraph": 4,
    "text": "夫禮者，忠信之泊也，而亂之首也。",
    "chars": [
     {
@@ -726,7 +738,8 @@
     },
     {
      "c": "，",
-     "zhuyin": ""
+     "zhuyin": "",
+     "br": true
     },
     {
      "c": "忠",
@@ -755,7 +768,8 @@
     },
     {
      "c": "，",
-     "zhuyin": ""
+     "zhuyin": "",
+     "br": true
     },
     {
      "c": "而",
@@ -826,7 +840,7 @@
   },
   {
    "id": "laozi38-008",
-   "paragraph": 1,
+   "paragraph": 4,
    "text": "前識者，道之華也，而愚之首也。",
    "chars": [
     {
@@ -846,7 +860,8 @@
     },
     {
      "c": "，",
-     "zhuyin": ""
+     "zhuyin": "",
+     "br": true
     },
     {
      "c": "道",
@@ -870,7 +885,8 @@
     },
     {
      "c": "，",
-     "zhuyin": ""
+     "zhuyin": "",
+     "br": true
     },
     {
      "c": "而",
@@ -933,7 +949,7 @@
   },
   {
    "id": "laozi38-009",
-   "paragraph": 1,
+   "paragraph": 5,
    "text": "是以大丈夫居〔亓厚而不〕居亓泊，居亓實而不居亓華。",
    "chars": [
     {
@@ -959,7 +975,8 @@
     {
      "c": "夫",
      "zhuyin": "ㄈㄨ",
-     "pinyin": "fū"
+     "pinyin": "fū",
+     "br": true
     },
     {
      "c": "居",
@@ -980,7 +997,8 @@
      "c": "厚",
      "zhuyin": "ㄏㄡˋ",
      "pinyin": "hòu",
-     "fill": true
+     "fill": true,
+     "br": true
     },
     {
      "c": "而",
@@ -1015,7 +1033,8 @@
     },
     {
      "c": "，",
-     "zhuyin": ""
+     "zhuyin": "",
+     "br": true
     },
     {
      "c": "居",
@@ -1030,7 +1049,8 @@
     {
      "c": "實",
      "zhuyin": "ㄕˊ",
-     "pinyin": "shí"
+     "pinyin": "shí",
+     "br": true
     },
     {
      "c": "而",
@@ -1122,7 +1142,7 @@
   },
   {
    "id": "laozi38-010",
-   "paragraph": 1,
+   "paragraph": 5,
    "text": "故去罷而取此。",
    "chars": [
     {
@@ -1191,5 +1211,5 @@
    "commentary_en": "Wang Bi: \"Keep to the mother and so preserve the child; honor the root and so raise up the branches.\" He does not mean that humaneness, rightness and ritual should all be thrown away, but that they come out right only when one keeps to the Way as their root. It is letting go of the root to grasp at the branch tips that breeds falseness."
   }
  ],
- "paragraph_count": 1
+ "paragraph_count": 5
 }

@@ -1,9 +1,10 @@
 # 道德經 第三十八章（馬王堆帛書乙本） authoring source. Built by build.py.
 # Same block format as 03-yangshengzhu.txt. 〔〕 = characters lost or cancelled in 乙本 and supplied from another copy.
+# / in T = line break (our own, guide §11); @p = stanza.
 ---
 
 @p1
-T: 上德不德，是以有德；下德不失德，是以无德。
+T: 上德不德，/是以有德；/下德不失德，/是以无德。
 Z: ㄕㄤˋ ㄉㄜˊ ㄅㄨˋ ㄉㄜˊ ㄕˋ ㄧˇ ㄧㄡˇ ㄉㄜˊ ㄒㄧㄚˋ ㄉㄜˊ ㄅㄨˋ ㄕ ㄉㄜˊ ㄕˋ ㄧˇ ㄨˊ ㄉㄜˊ
 B: 上等的德不把德當作德，所以有德；下等的德不肯放開德，所以沒有德。
 E: Highest virtue makes nothing of its virtue, and so it has virtue; lower virtue will not let virtue go, and so it has none.
@@ -16,7 +17,8 @@ D: 「不德」有三種講法。韓非子〈解老〉從精神說：「言其�
 DE: 不德 is explained in three ways. Han Feizi ("Explaining Laozi") speaks of the spirit: "it means that his spirit does not spill over to outward things"; the person is then whole, and that is virtue. Heshang Gong speaks of the ruler: "it means that he does not teach the people by means of virtue, but goes along with what is so of itself", and "his virtue is not seen"; with lower virtue, "his virtue can be seen and his merit can be praised". Wang Bi speaks of the attitude: "he does not treat his virtue as virtue, holds on to nothing and uses nothing"; lower virtue "seeks and so gets it, acts and so completes it", and "what is got by seeking is sure to be lost". Yan Zun is close to Heshang Gong: under the ruler of highest virtue, "all under heaven take him as king, and none see or hear of it", while under the ruler of lower virtue "some see and some hear". But he rates lower virtue highly too, only one step below the highest. Han Feizi does not quote the line about lower virtue at all. Our 白話 follows Wang Bi.
 
 ---
-T: 上德无為，而无以為也。
+@p2
+T: 上德无為，/而无以為也。
 Z: ㄕㄤˋ ㄉㄜˊ ㄨˊ ㄨㄟˊ ㄦˊ ㄨˊ ㄧˇ ㄨㄟˊ ㄧㄝˇ
 B: 上等的德無所作為，而且不為了什麼。
 E: Highest virtue does nothing, and does it for the sake of nothing.
@@ -28,7 +30,7 @@ C: 韓非子：「虛者，謂其意無所制也。」一個人若時時想著�
 CE: Han Feizi: "To be empty means that one's intent is not controlled by anything." Someone who is always thinking about being empty and doing nothing is tied up by "emptiness", and so is not empty. True non-action does not even hold on to the thought "I must not act".
 
 ---
-T: 上仁為之，而无以為也。
+T: 上仁為之，/而无以為也。
 Z: ㄕㄤˋ ㄖㄣˊ ㄨㄟˊ ㄓ ㄦˊ ㄨˊ ㄧˇ ㄨㄟˊ ㄧㄝˇ
 B: 上等的仁有所作為，卻不為了什麼。
 E: Highest humaneness does something, yet for the sake of nothing.
@@ -39,7 +41,7 @@ C: 嚴遵形容上仁之君：「德流四海，有而不取。」仁比德低�
 CE: Yan Zun on the ruler of highest humaneness: "His virtue flows to the four seas; he has, but does not take." Humaneness stands below virtue because it already has to act; but it asks for nothing in acting, so it still comes before rightness and ritual.
 
 ---
-T: 上〔義〕為之，而有以為也。
+T: 上〔義〕為之，/而有以為也。
 Z: ㄕㄤˋ ㄧˋ ㄨㄟˊ ㄓ ㄦˊ ㄧㄡˇ ㄧˇ ㄨㄟˊ ㄧㄝˇ
 B: 上等的義有所作為，而且是為了什麼才做的。
 E: Highest rightness does something, and for the sake of something.
@@ -50,7 +52,7 @@ D: 各本文字相同，但「為了什麼」講法不同。韓非子說是為�
 DE: The texts agree in wording, but the commentators differ on what the "something" is. For Han Feizi it is what is fitting: ruler and minister, father and son, friend and friend each have their proper duties, and one "acts because it is fitting", which is a good reason. For Wang Bi it is taking sides: when love cannot reach everyone, people "are angry at the crooked and protect the straight, help that one and attack this one". Heshang Gong is the harshest and makes it self-interest: "he acts for himself, kills people to build up his awe, and harms those below to provide for himself". Yan Zun, by contrast, praises the ruler of highest rightness as "awesome but not violent, gentle but not lax", with none of Heshang Gong's blame. Our 白話 says only "for something" and does not decide between them. In context, rightness stands one step below humaneness because it acts for a reason.
 
 ---
-T: 上禮為之，而莫之應也，則攘臂而乃之。
+T: 上禮為之，/而莫之應也，/則攘臂而乃之。
 Z: ㄕㄤˋ ㄌㄧˇ ㄨㄟˊ ㄓ ㄦˊ ㄇㄛˋ ㄓ ㄧㄥˋ ㄧㄝˇ ㄗㄜˊ ㄖㄤˊ ㄅㄧˋ ㄦˊ ㄖㄥˊ ㄓ
 B: 上等的禮有所作為，而沒有人回應它，就捲起袖子、伸出胳膊去拉人。
 E: Highest ritual does something, and when no one responds, it bares its arms and hauls them in.
@@ -61,7 +63,8 @@ D: 捲起袖子的是什麼樣的人，注家看法相反。韓非子引作「�
 DE: The commentators take opposite views of the one who bares his arms. Han Feizi, whose text has 仍, sees something good: ordinary people are sometimes keen and sometimes slack about ritual and cannot respond, yet "the sage goes back to being reverent, and the ritual he performs with hands and feet does not slacken"; for him 仍 means to carry on as before. Heshang Gong sees something bad: "it means that ritual is so fussy and manifold that no one can respond; those above and those below quarrel angrily, and so they bare their arms and pull at one another". Wang Bi goes the same way: ritual expects a return, and when one side does not answer, "anger arises there". Yan Zun too says "he bares his arms and holds the jade tablet straight, and the gentlemen do not come"; the trouble is "that the words are rich and the looks are fine, but a sincere heart is not given". These three fit the later phrase "where disorder starts". Our 白話 follows Heshang Gong and takes the word as "pull".
 
 ---
-T: 故失道而后德，失德而句仁，失仁而句義，失義而句禮。
+@p3
+T: 故失道而后德，/失德而句仁，/失仁而句義，/失義而句禮。
 Z: ㄍㄨˋ ㄕ ㄉㄠˋ ㄦˊ ㄏㄡˋ ㄉㄜˊ ㄕ ㄉㄜˊ ㄦˊ ㄏㄡˋ ㄖㄣˊ ㄕ ㄖㄣˊ ㄦˊ ㄏㄡˋ ㄧˋ ㄕ ㄧˋ ㄦˊ ㄏㄡˋ ㄌㄧˇ
 B: 所以失去了道，然後才有德；失去了德，然後才有仁；失去了仁，然後才有義；失去了義，然後才有禮。
 E: So lose the Way, and virtue comes after; lose virtue, and humaneness comes after; lose humaneness, and rightness comes after; lose rightness, and ritual comes after.
@@ -73,7 +76,8 @@ C: 王弼：「不能無為而貴博施，不能博施而貴正直，不能正�
 CE: Wang Bi: "Unable to practice non-action, they prize giving widely; unable to give widely, they prize being upright and straight; unable to be upright and straight, they prize adorned respect." Whoever cannot manage one level turns to valuing the next one down, and each step is further from the root.
 
 ---
-T: 夫禮者，忠信之泊也，而亂之首也。
+@p4
+T: 夫禮者，/忠信之泊也，/而亂之首也。
 Z: ㄈㄨˊ ㄌㄧˇ ㄓㄜˇ ㄓㄨㄥ ㄒㄧㄣˋ ㄓ ㄅㄛˊ ㄧㄝˇ ㄦˊ ㄌㄨㄢˋ ㄓ ㄕㄡˇ ㄧㄝˇ
 B: 說到禮，那是忠信變薄了的樣子，也是禍亂的開端。
 E: As for ritual, it is what loyalty and trust look like once they have grown thin, and it is where disorder starts.
@@ -85,7 +89,7 @@ C: 韓非子：「眾人之為禮也，人應則輕歡，不應則責怨。」�
 CE: Han Feizi: "When ordinary people practice ritual, they are lightly pleased if others respond, and blame and resent them if they do not." I was polite and you did not return it: blame follows, and quarrels begin there. Heshang Gong: "Ritual holds substance cheap and prizes adornment."
 
 ---
-T: 前識者，道之華也，而愚之首也。
+T: 前識者，/道之華也，/而愚之首也。
 Z: ㄑㄧㄢˊ ㄕˋ ㄓㄜˇ ㄉㄠˋ ㄓ ㄏㄨㄚ ㄧㄝˇ ㄦˊ ㄩˊ ㄓ ㄕㄡˇ ㄧㄝˇ
 B: 所謂「前識」，也就是事情還沒來就搶先認定，是道的花朵，也是愚昧的開端。
 E: Presuming to know things before they come is the flower of the Way, and it is where folly starts.
@@ -96,7 +100,8 @@ D: 「前識」有三種講法。韓非子說是搶在事物前面臆斷：「�
 DE: 前識 is explained in three ways. For Han Feizi it is jumping ahead of things with a guess: "foreknowledge is to speculate wildly without any basis." His example is Zhan He, who sat indoors, heard an ox low and guessed what it looked like. He wore out his mind, and got no more than a child sent outside to look would have got; hence "where folly starts". Yan Zun also takes it as foreseeing: "to know coming events in advance, so as to make gain and loss clear"; but things keep changing, and "affairs cannot be set up beforehand, nor changes planned in advance". For Heshang Gong it is pretending to know: "not to know and yet to say one knows is 前識." For Wang Bi it is knowing before other people do: "to know ahead of others", that is, "using up one's cleverness to be first in knowing"; the more one manages things by cleverness, the more tangled they get. There is another view of 愚: the modern scholar He Zeheng adopts the opinion of Yi Shunding (Qing) that 愚 "folly" is a loan for 遇, meaning "crooked and false", so that the line would say "where falsehood starts". Our 白話 follows Han Feizi, and takes 愚 as written.
 
 ---
-T: 是以大丈夫居〔亓厚而不〕居亓泊，居亓實而不居亓華。
+@p5
+T: 是以大丈夫/居〔亓厚/而不〕居亓泊，/居亓實/而不居亓華。
 Z: ㄕˋ ㄧˇ ㄉㄚˋ ㄓㄤˋ ㄈㄨ ㄐㄩ ㄑㄧˊ ㄏㄡˋ ㄦˊ ㄅㄨˋ ㄐㄩ ㄑㄧˊ ㄅㄛˊ ㄐㄩ ㄑㄧˊ ㄕˊ ㄦˊ ㄅㄨˋ ㄐㄩ ㄑㄧˊ ㄏㄨㄚ
 B: 因此大丈夫立身在厚的地方，而不在薄的地方；守在果實這邊，而不在花朵那邊。
 E: This is why the great man settles where it is thick and not where it is thin, and stays by the fruit and not by the flower.

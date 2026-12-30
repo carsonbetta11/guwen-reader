@@ -45,6 +45,11 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 .title .cn{font-size:15px;color:var(--soft);padding-bottom:.35em}
 /* 〔…〕 = characters lost in the base manuscript and supplied from another copy */
 .fl{color:var(--soft)}
+/* verse (道德經): one line of the poem per line; a line too long for the screen wraps with an indent */
+.verse{text-align:start}
+.verse .s{display:block;width:fit-content;max-width:100%}
+.ln{display:block;padding-left:1.4em;text-indent:-1.4em}
+.ln .g{text-indent:0}
 .title h1{font-family:var(--kai);font-weight:400;font-size:clamp(40px,7vw,60px);line-height:1.05;letter-spacing:.12em;margin:0}
 
 /* the text */
@@ -294,17 +299,20 @@ const zyHTML=z=>{
 };
 const OPEN='「『（《〈“‘〔';
 const punct=c=>'<span class="p'+('〔〕'.includes(c)?' fl':'')+'">'+esc(c)+'</span>';
-const charsHTML=chars=>{
+const charsHTML=(chars,end='')=>{
  // group each character with the punctuation around it so a line never starts with a comma or ends with an opening quote
- const groups=[];let pre='';
+ const groups=[],cuts=[];let pre='';
  for(const o of chars){
   if(o.zhuyin){groups.push(pre+'<span class="ch'+(o.fill?' fl':'')+'" data-c="'+esc(o.c)+'"><span class="hc">'+(o.pinyin?'<span class="py" aria-hidden="true">'+esc(o.pinyin)+'</span>':'')+'<span class="h">'+esc(o.c)+'</span></span>'+zyHTML(o.zhuyin)+'</span>');pre='';}
   else if(OPEN.includes(o.c)){pre+=punct(o.c);}
   else if(groups.length){groups[groups.length-1]+=punct(o.c);}
   else{pre+=punct(o.c);}
+  if(o.br)cuts.push(groups.length);
  }
  if(pre)groups.push(pre);
- return groups.map(g=>'<span class="g">'+g+'</span>').join('');
+ const out=a=>a.map(g=>'<span class="g">'+g+'</span>').join('');
+ if(!chap||!chap.verse) return out(groups)+end;
+ return [...cuts,groups.length].map((c,i,a)=>'<span class="ln">'+out(groups.slice(i?a[i-1]:0,c))+(i===a.length-1?end:'')+'</span>').join('');
 };
 
 /* chapter menu */
@@ -330,10 +338,10 @@ $('#chapList').addEventListener('click',e=>{const b=e.target.closest('button');i
 const renderChapter=()=>{
  const S=chap.sentences, paras=[], bk=curBook();
  $('#openMenu').innerHTML=esc(bk.title)+' <small>'+esc(bk.parts?chap.section:bk.section)+' ▾</small>';
- S.forEach((s,i)=>{(paras[s.paragraph]=paras[s.paragraph]||[]).push('<span class="s" tabindex="0" role="button" data-i="'+i+'" aria-label="'+esc(s.text)+(s.disputed?'（釋義有爭議）':'')+'">'+charsHTML(s.chars)+(s.disputed?'<span class="dm" title="釋義有爭議" aria-hidden="true"></span>':'')+'</span>');});
+ S.forEach((s,i)=>{(paras[s.paragraph]=paras[s.paragraph]||[]).push('<span class="s" tabindex="0" role="button" data-i="'+i+'" aria-label="'+esc(s.text)+(s.disputed?'（釋義有爭議）':'')+'">'+charsHTML(s.chars,s.disputed?'<span class="dm" title="釋義有爭議" aria-hidden="true"></span>':'')+'</span>');});
  const src=chap.source||{};
  $('#main').innerHTML='<div class="title"><h1>'+esc(chap.title)+'</h1>'+(bk.parts?'<span class="cn">今本第'+cn(chap.order)+'章</span>':'')+'</div>'+
-  '<div class="text">'+paras.filter(Boolean).map(p=>'<p class="para">'+p.join('')+'</p>').join('')+'</div>'+
+  '<div class="text">'+paras.filter(Boolean).map(p=>'<p class="para'+(chap.verse?' verse':'')+'">'+p.join('')+'</p>').join('')+'</div>'+
   '<div class="colophon"><div><b>底本</b>　'+esc(src.text)+'</div><div><b>注疏</b>　'+esc(src.commentary)+'</div><div><b>注音</b>　'+esc(src.zhuyin)+'</div><div><b>拼音</b>　由上列已核對的注音逐音節轉成漢語拼音（不從漢字另行推斷），再與教育部辭典所列拼音逐一比對。</div><div><b>繁簡</b>　側欄的簡體由 OpenCC（opencc-js）自臺灣繁體轉換；正文、字卡與所引教育部釋義一律繁體。</div><div><b>字卡</b>　教育部《重編國語辭典修訂本》，CC BY-ND 3.0 TW；中文釋義原文照錄，英文為本書所加。</div><div><b>字型</b>　全字庫正楷體（TW-Kai），國家發展委員會，政府資料開放授權條款第1版。</div><div>白話與英文為本書自譯。</div><div><a href="credits.html">來源與授權・Sources and licences</a></div></div>';
  document.title=chap.title+'・'+bk.title+' Reader';
  shown=null; renderMenu(); cur=-1; pinned=false; renderPanel();
@@ -347,7 +355,7 @@ const renderPanel=()=>{
   applySC(card); return;
  }
  const s=chap.sentences[cur];
- const pi=chap.sentences.filter((x,j)=>x.paragraph===s.paragraph&&j<=cur).length;
+ const pi=chap.verse?cur+1:chap.sentences.filter((x,j)=>x.paragraph===s.paragraph&&j<=cur).length;
  let h='<div class="ph"><span class="where">'+whereOf(curBook(),chap.order,s.paragraph,pi)+'</span>'+
   '<button id="copy" title="複製這句原文" aria-label="複製這句原文">'+ICO_COPY+'</button><div class="seg" id="scSeg" role="group" aria-label="側欄字體：繁體或簡體"><button data-v="t" aria-pressed="'+(st.sc!=='s')+'" title="側欄用繁體字">繁</button><button data-v="s" aria-pressed="'+(st.sc==='s')+'" title="側欄用簡體字（正文維持繁體）">简</button></div>'+
   '<button id="prev" aria-label="上一句">‹</button><button id="next" aria-label="下一句">›</button></div>';
@@ -545,7 +553,7 @@ const fold=ch=>{if(!occ)return ch;let v=cache.get(ch);if(v===undefined){try{v=oc
 const prep=(str,han)=>{let n='',map=[];[...str].forEach((c,i)=>{if(!/[\p{L}\p{N}]/u.test(c))return;n+=han?fold(c):c.toLowerCase();map.push(i);});return {n,map,chars:[...str]};};
 const loadIdx=()=>idxP||(idxP=Promise.all(manifest.chapters.filter(c=>c.file).map(async c=>{
   const d=chap&&chap.id===c.id?chap:await fetch(c.file).then(r=>r.json());
-  return d.sentences.map((s,i)=>({cid:c.id,ctitle:c.title,bk:bookOf(c),order:c.order,i,para:s.paragraph,pi:d.sentences.filter((x,j)=>x.paragraph===s.paragraph&&j<=i).length,f:{t:s.text,b:s.baihua||'',e:s.english||''}}));
+  return d.sentences.map((s,i)=>({cid:c.id,ctitle:c.title,bk:bookOf(c),order:c.order,i,para:s.paragraph,pi:d.verse?i+1:d.sentences.filter((x,j)=>x.paragraph===s.paragraph&&j<=i).length,f:{t:s.text,b:s.baihua||'',e:s.english||''}}));
  })).then(a=>IDX=a.flat()).catch(()=>{idxP=null;return null;}));
 const hlHTML=(P,pos,len)=>{const ch=P.chars;const a=P.map[pos],b=P.map[pos+len-1]+1;const from=Math.max(0,a-14),to=Math.min(ch.length,b+30);
  return (from>0?'…':'')+esc(ch.slice(from,a).join(''))+'<mark>'+esc(ch.slice(a,b).join(''))+'</mark>'+esc(ch.slice(b,to).join(''))+(to<ch.length?'…':'');};

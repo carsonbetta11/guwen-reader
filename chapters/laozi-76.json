@@ -37,7 +37,8 @@
      "c": "也",
      "zhuyin": "ㄧㄝˇ",
      "pinyin": "yě",
-     "br": "half"
+     "br": "half",
+     "col": 1
     },
     {
      "c": "柔",
@@ -74,7 +75,8 @@
      "c": "也",
      "zhuyin": "ㄧㄝˇ",
      "pinyin": "yě",
-     "br": "half"
+     "br": "half",
+     "col": 1
     },
     {
      "c": "恆",
@@ -324,7 +326,8 @@
     {
      "c": "，",
      "zhuyin": "",
-     "br": "half"
+     "br": "half",
+     "col": 3
     },
     {
      "c": "死",
@@ -364,7 +367,8 @@
     {
      "c": "，",
      "zhuyin": "",
-     "br": "half"
+     "br": "half",
+     "col": 3
     },
     {
      "c": "生",

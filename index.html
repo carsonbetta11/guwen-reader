@@ -52,7 +52,7 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 .ln{display:block}
 .sg{display:block}
 .lead{display:inline-block}
-/* wide: every line fits, so each statement keeps to one line and its halves share a column (layoutVerse) */
+/* wide: every line fits, so each statement keeps to one line; halves follow on, except true parallels, which share a column (layoutVerse) */
 .vwide .ln{white-space:nowrap}
 .vwide .sg{display:inline-block;width:max-content}
 /* 白文: the main text run on without our punctuation, lines, stanzas or dispute marks (they show where sentences end) */
@@ -341,9 +341,11 @@ const layoutVerse=box=>{
  const level=els=>{const w=Math.max(0,...els.map(e=>e.getBoundingClientRect().width));els.forEach(e=>e.style.minWidth=Math.ceil(w)+'px');};
  const stanzas=box.classList.contains('vb')?all('.verse'):[box];
  for(const p of stanzas){
-  const lines=[...p.querySelectorAll('.ln')];
   level([...p.querySelectorAll('.lead')]);
-  level(lines.filter(l=>l.children.length>1).map(l=>l.children[0]));
+  // only the halves marked as parallel (data-col) are padded to a common width; the rest follow with no gap
+  const sets={};
+  p.querySelectorAll('.sg[data-col]').forEach(e=>(sets[e.dataset.col]||=[]).push(e));
+  Object.values(sets).forEach(level);
  }
  const room=box.getBoundingClientRect().width;
  if(all('.ln').some(l=>[...l.children].reduce((n,e)=>n+e.getBoundingClientRect().width,0)>room)){
@@ -421,7 +423,7 @@ const charsHTML=(chars,end='')=>{
   else if(OPEN.includes(o.c)){pre+=punct(o.c);}
   else if(groups.length){groups[groups.length-1]+=punct(o.c);}
   else{pre+=punct(o.c);}
-  if(o.br)marks.push([groups.length,o.br]);
+  if(o.br)marks.push([groups.length,o.br,o.col]);
  }
  if(pre)groups.push(pre);
  // the dispute mark joins the last group, so no line break can separate it from its sentence
@@ -429,13 +431,17 @@ const charsHTML=(chars,end='')=>{
  const out=(a,b)=>groups.slice(a,b).map(g=>'<span class="g">'+g+'</span>').join('');
  if(!chap||!chap.verse) return out(0);
  // verse: lines (.ln) of one or more halves (.sg); .lead is what stands before an aligned start, often empty
- let h='<span class="ln"><span class="sg">',at=0;
- for(const [n,k] of marks){
-  if(k==='lead')h+='<span class="lead">'+out(at,n)+'</span>';
-  else h+=out(at,n)+'</span>'+(k==='line'?'</span><span class="ln">':'')+'<span class="sg">';
+ let h='',ln='',sg='',at=0;
+ const half=col=>{ln+='<span class="sg"'+(col?' data-col="'+col+'"':'')+'>'+sg+'</span>';sg='';};
+ for(const [n,k,col] of marks){
+  sg+=k==='lead'?'<span class="lead">'+out(at,n)+'</span>':out(at,n);
   at=n;
+  if(k==='lead')continue;
+  half(col);
+  if(k==='line'){h+='<span class="ln">'+ln+'</span>';ln='';}
  }
- return h+out(at)+'</span></span>';
+ sg+=out(at);half();
+ return h+'<span class="ln">'+ln+'</span>';
 };
 
 /* chapter menu */

@@ -3,7 +3,7 @@
 ---
 
 @p1
-T: 反也者，~道之動也。
+T: 反也者，=道之動也。
 Z: ㄈㄢˇ ㄧㄝˇ ㄓㄜˇ ㄉㄠˋ ㄓ ㄉㄨㄥˋ ㄧㄝˇ
 B: 走向反面，是道的運動。
 E: Going over to the opposite: that is the motion of the Way.
@@ -16,7 +16,7 @@ C: 帛書把這一章放在第四十一章後面、第四十二章前面。上�
 CE: On the silk this chapter stands after chapter 41 and before chapter 42. The chapter before it lists cases of things that look like their opposites, "the lit way looks murky, the advancing way looks like retreat"; this one goes on, "going over to the opposite: that is the motion of the Way", as if to sum up, and next comes "the Way gives birth to the One". Read in the silk order, the three run closely together. This is our own observation, not something the early commentators say.
 
 ---
-T: 〔弱也〕者，~道之用也。
+T: 〔弱也〕者，=道之用也。
 Z: ㄖㄨㄛˋ ㄧㄝˇ ㄓㄜˇ ㄉㄠˋ ㄓ ㄩㄥˋ ㄧㄝˇ
 B: 柔弱，是道的作用。
 E: Being soft and weak: that is the working of the Way.

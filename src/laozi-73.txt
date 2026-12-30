@@ -3,7 +3,7 @@
 ---
 
 @p1
-T: 男於敢~則殺，/男於不敢~則栝。/〔此〕兩者，~或利或害。
+T: 男於敢=則殺，/男於不敢=則栝。/〔此〕兩者，~或利或害。
 Z: ㄩㄥˇ ㄩˊ ㄍㄢˇ ㄗㄜˊ ㄕㄚ ㄩㄥˇ ㄩˊ ㄅㄨˋ ㄍㄢˇ ㄗㄜˊ ㄏㄨㄛˊ ㄘˇ ㄌㄧㄤˇ ㄓㄜˇ ㄏㄨㄛˋ ㄌㄧˋ ㄏㄨㄛˋ ㄏㄞˋ
 B: 把勇氣用在「敢」上，就會被殺；把勇氣用在「不敢」上，就能活命。這兩種，有的有利，有的有害。
 E: Put your courage into daring, and you are killed; put your courage into not daring, and you stay alive. Of the two, one does good and one does harm.
@@ -35,7 +35,7 @@ D: 一、有沒有下一句？王弼、河上公、傅奕本接著說「是以�
 DE: (1) Is there another sentence after this one? The Wang Bi, Heshang Gong and Fu Yi texts go on: "and so even the sage finds it hard". Copy B does not have it, nor does Yan Zun's text. Chapter 63 has almost the same line, and the editors of 1980 therefore think that it was repeated from there. (2) Does anyone know the reason? Wang Bi: "This says: who can know what it is that all under heaven loathes, and why? Only the sage"; and even the sage finds the matter of courage and daring hard. Heshang Gong: "Who can know the reason of heaven's intent and so not offend against it?" His point is how hard it is not to offend. Yan Zun: "What heaven's heart loathes, no one is able to make out." This book keeps to copy B: it leaves the question standing and does not answer it.
 
 @p2
-T: 天之道，/不單~而善朕，/不言~而善應，/弗召~而自來，/單~而善謀。
+T: 天之道，/不單=2而善朕，/不言=2而善應，/弗召=2而自來，/單=2而善謀。
 Z: ㄊㄧㄢ ㄓ ㄉㄠˋ ㄅㄨˋ ㄓㄢˋ ㄦˊ ㄕㄢˋ ㄕㄥˋ ㄅㄨˋ ㄧㄢˊ ㄦˊ ㄕㄢˋ ㄧㄥˋ ㄈㄨˊ ㄓㄠˋ ㄦˊ ㄗˋ ㄌㄞˊ ㄊㄢˇ ㄦˊ ㄕㄢˋ ㄇㄡˊ
 B: 天的道，不作戰卻善於得勝，不說話卻善於回應，不召喚，萬物卻自己到來，坦蕩寬平卻善於謀劃。
 E: The way of heaven fights no battle, and yet is skilled at winning; it says nothing, and yet is skilled at answering; it sends out no call, and yet things come of themselves; it is level and open, and yet is skilled at planning.

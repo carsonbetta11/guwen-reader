@@ -21,7 +21,7 @@ K: 無。乙本別處多寫「无」；這裡維基文庫、1980年和2014年整
 KE: Reading: 無. Copy B mostly writes 无; here Wikisource and the 1980 and 2014 editions all have 無, and on the silk photograph the strokes are dense: it is 無.
 
 ---
-T: 水之朕剛也，/弱之朕強也，/天下~莫弗知也，/而莫~〔之能行〕也。
+T: 水之朕剛也，/弱之朕強也，/天下=莫弗知也，/而莫=〔之能行〕也。
 Z: ㄕㄨㄟˇ ㄓ ㄕㄥˋ ㄍㄤ ㄧㄝˇ ㄖㄨㄛˋ ㄓ ㄕㄥˋ ㄑㄧㄤˊ ㄧㄝˇ ㄊㄧㄢ ㄒㄧㄚˋ ㄇㄛˋ ㄈㄨˊ ㄓ ㄧㄝˇ ㄦˊ ㄇㄛˋ ㄓ ㄋㄥˊ ㄒㄧㄥˊ ㄧㄝˇ
 B: 水能勝過剛硬的，弱能勝過強的，天下沒有人不知道，卻沒有人能照著去做。
 E: That water gets the better of the unbending, that the weak gets the better of the strong: under heaven there is no one who does not know it, and no one who is able to live by it.
@@ -39,7 +39,7 @@ K: 莫（「而」後面）。維基文庫和1980年整理本留作缺文；2014
 KE: Reading: 莫 (after 而). Wikisource and the 1980 edition treat it as lost; the 2014 edition reads 莫 from the strokes left on the plate. We follow the 2014 edition.
 
 @p2
-T: 是故𦔻人~之言云，曰：/受國之訽，/是胃~社稷之主；/受國之不祥，/是胃~天下之王。
+T: 是故𦔻人~之言云，曰：/受國之訽，/是胃=2社稷之主；/受國之不祥，/是胃=2天下之王。
 Z: ㄕˋ ㄍㄨˋ ㄕㄥˋ ㄖㄣˊ ㄓ ㄧㄢˊ ㄩㄣˊ ㄩㄝ ㄕㄡˋ ㄍㄨㄛˊ ㄓ ㄍㄡˋ ㄕˋ ㄨㄟˋ ㄕㄜˋ ㄐㄧˋ ㄓ ㄓㄨˇ ㄕㄡˋ ㄍㄨㄛˊ ㄓ ㄅㄨˋ ㄒㄧㄤˊ ㄕˋ ㄨㄟˋ ㄊㄧㄢ ㄒㄧㄚˋ ㄓ ㄨㄤˊ
 B: 所以聖人的話這樣說：承受一國的恥辱，這叫做社稷的主人；承受一國的災禍，這叫做天下的王。
 E: And so the sage's words run like this: to take the state's disgrace upon oneself, this is what is meant by lord of the altars of soil and grain; to take the state's ill fortune upon oneself, this is what is meant by king of all under heaven.

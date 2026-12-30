@@ -78,7 +78,8 @@
      "c": "主",
      "zhuyin": "ㄓㄨˇ",
      "pinyin": "zhǔ",
-     "br": "half"
+     "br": "half",
+     "col": 1
     },
     {
      "c": "而",
@@ -119,7 +120,8 @@
      "c": "寸",
      "zhuyin": "ㄘㄨㄣˋ",
      "pinyin": "cùn",
-     "br": "half"
+     "br": "half",
+     "col": 1
     },
     {
      "c": "而",

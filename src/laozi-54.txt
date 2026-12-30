@@ -19,7 +19,7 @@ K: 「不拔，善抱者不脫」：維基文庫和1980年整理本這裡是缺�
 KE: Readings: 不拔，善抱者不脫. A gap in Wikisource and in the 1980 edition; the 2014 editors read these characters on the silk, and we follow them. In the last one only the right-hand part 兌 is clear and the left is uncertain; we print 脫, as in the received texts.
 
 @p2
-T: 脩之身，~亓德乃真；/脩之家，~亓德有餘；/脩之鄉，~亓德乃長；/脩之國，~亓德乃夆；/脩之天下，~亓德乃溥。
+T: 脩之身，=亓德乃真；/脩之家，=亓德有餘；/脩之鄉，=亓德乃長；/脩之國，=亓德乃夆；/脩之天下，=亓德乃溥。
 Z: ㄒㄧㄡ ㄓ ㄕㄣ ㄑㄧˊ ㄉㄜˊ ㄋㄞˇ ㄓㄣ ㄒㄧㄡ ㄓ ㄐㄧㄚ ㄑㄧˊ ㄉㄜˊ ㄧㄡˇ ㄩˊ ㄒㄧㄡ ㄓ ㄒㄧㄤ ㄑㄧˊ ㄉㄜˊ ㄋㄞˇ ㄔㄤˊ ㄒㄧㄡ ㄓ ㄍㄨㄛˊ ㄑㄧˊ ㄉㄜˊ ㄋㄞˇ ㄈㄥ ㄒㄧㄡ ㄓ ㄊㄧㄢ ㄒㄧㄚˋ ㄑㄧˊ ㄉㄜˊ ㄋㄞˇ ㄆㄨˇ
 B: 把它修在自己身上，那德就真實；修在家裡，那德就有餘；修在鄉里，那德就長遠；修在國中，那德就豐厚；修在天下，那德就廣大普遍。
 E: Tend it in yourself, and the virtue is then true; tend it in the household, and the virtue has some to spare; tend it in the village, and the virtue then reaches far; tend it in the state, and the virtue is then abundant; tend it in all under heaven, and the virtue then spreads to every side.

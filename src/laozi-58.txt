@@ -3,7 +3,7 @@
 ---
 
 @p1
-T: 亓正閔閔，~亓民屯屯；/亓正察察，~亓〔國夬夬〕。
+T: 亓正閔閔，=亓民屯屯；/亓正察察，=亓〔國夬夬〕。
 Z: ㄑㄧˊ ㄓㄥˋ ㄇㄧㄣˇ ㄇㄧㄣˇ ㄑㄧˊ ㄇㄧㄣˊ ㄔㄨㄣˊ ㄔㄨㄣˊ ㄑㄧˊ ㄓㄥˋ ㄔㄚˊ ㄔㄚˊ ㄑㄧˊ ㄍㄨㄛˊ ㄑㄩㄝ ㄑㄩㄝ
 B: 政治昏昏悶悶，不去分辨，人民就淳厚樸實；政治明明察察，樣樣細究，國家就殘缺澆薄。
 E: Where government is dim and blurred, its people are simple and whole; where government is keen and prying, its state is chipped and cracked.
@@ -20,7 +20,7 @@ K: 閔。帛書寫的是「門」裡面加「糸」的字，照片上很清楚�
 KE: Reading: 閔. The silk writes 門 with 糸 inside, clear on the photograph and printed so in the 1980 and 2014 editions. Wikisource and both editions read it as 閔. That form cannot be typed, so we print 閔.
 
 @p2
-T: 禍，~福之所〔倚；/福，~禍之所〕伏。/孰知亓極？
+T: 禍，=福之所〔倚；/福，=禍之所〕伏。/孰知亓極？
 Z: ㄏㄨㄛˋ ㄈㄨˊ ㄓ ㄙㄨㄛˇ ㄧˇ ㄈㄨˊ ㄏㄨㄛˋ ㄓ ㄙㄨㄛˇ ㄈㄨˊ ㄕㄨˊ ㄓ ㄑㄧˊ ㄐㄧˊ
 B: 禍，是福所倚靠的；福，是禍所藏伏的地方。誰知道它的盡頭在哪裡？
 E: Where calamity is, good fortune is propped against it; where good fortune is, calamity lies low inside it. Who can tell how far that goes?

@@ -218,7 +218,8 @@
      "c": "車",
      "zhuyin": "ㄔㄜ",
      "pinyin": "chē",
-     "br": "half"
+     "br": "half",
+     "col": 1
     },
     {
      "c": "无",
@@ -265,7 +266,8 @@
      "c": "兵",
      "zhuyin": "ㄅㄧㄥ",
      "pinyin": "bīng",
-     "br": "half"
+     "br": "half",
+     "col": 1
     },
     {
      "c": "无",

@@ -449,7 +449,8 @@
      "c": "難",
      "zhuyin": "ㄋㄢˊ",
      "pinyin": "nán",
-     "br": "half"
+     "br": "half",
+     "col": 1
     },
     {
      "c": "作",
@@ -499,7 +500,8 @@
      "c": "大",
      "zhuyin": "ㄉㄚˋ",
      "pinyin": "dà",
-     "br": "half"
+     "br": "half",
+     "col": 1
     },
     {
      "c": "作",
@@ -740,6 +742,7 @@
      "zhuyin": "ㄋㄨㄛˋ",
      "pinyin": "nuò",
      "br": "half",
+     "col": 1,
      "lo": [
       [
        "通假",
@@ -786,7 +789,8 @@
      "c": "易",
      "zhuyin": "ㄧˋ",
      "pinyin": "yì",
-     "br": "half"
+     "br": "half",
+     "col": 1
     },
     {
      "c": "必",

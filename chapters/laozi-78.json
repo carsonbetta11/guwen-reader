@@ -332,7 +332,8 @@
      "c": "下",
      "zhuyin": "ㄒㄧㄚˋ",
      "pinyin": "xià",
-     "br": "half"
+     "br": "half",
+     "col": 1
     },
     {
      "c": "莫",
@@ -368,7 +369,8 @@
      "c": "莫",
      "zhuyin": "ㄇㄛˋ",
      "pinyin": "mò",
-     "br": "half"
+     "br": "half",
+     "col": 1
     },
     {
      "c": "〔",
@@ -562,6 +564,7 @@
      "zhuyin": "ㄨㄟˋ",
      "pinyin": "wèi",
      "br": "half",
+     "col": 2,
      "lo": [
       [
        "通假",
@@ -634,6 +637,7 @@
      "zhuyin": "ㄨㄟˋ",
      "pinyin": "wèi",
      "br": "half",
+     "col": 2,
      "lo": [
       [
        "通假",

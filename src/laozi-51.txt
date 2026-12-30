@@ -3,7 +3,7 @@
 ---
 
 @p1
-T: 道生之，~德畜之，/物刑之，~而器成之。
+T: 道生之，=德畜之，/物刑之，=而器成之。
 Z: ㄉㄠˋ ㄕㄥ ㄓ ㄉㄜˊ ㄒㄩˋ ㄓ ㄨˋ ㄒㄧㄥˊ ㄓ ㄦˊ ㄑㄧˋ ㄔㄥˊ ㄓ
 B: 道使它們生，德養育它們，物使它們有形狀，而器使它們完成。
 E: The Way lets them live, virtue feeds and tends them, things lend them a shape, and the vessel makes them complete.
@@ -47,7 +47,7 @@ D: 「莫之爵」和「莫之命」說的是兩件事。一、「爵」（帛�
 DE: 莫之爵 "no one gives them a title" and 莫之命 "no one commands them" say two different things. (1) 爵, in both silk copies and in the Yan Zun and Fu Yi texts: the honor of the Way and of virtue was granted by no one. A title comes from a ruler, who can also take it back; their honor does not hang on that. Yan Zun: "Titles cannot make it honored. It makes things by doing nothing and has no way of being lessened by things. It is not that something presses it; its nature is always so of itself." (2) 命, in the Wang Bi and Heshang Gong texts. Heshang Gong explains: "The Way, the One, does not command or summon the ten thousand things, and yet they always respond to it of themselves, like shadow and echo." Now "them" means the ten thousand things: the Way gives them no orders, and they answer it on their own as a shadow follows a body. What is "so of itself" is then the behavior of things, not the honor of the Way and virtue. 命 can also mean "to appoint", which would bring it close to 爵. This book follows the silk, with "them" as the Way and virtue.
 
 @p2
-T: 道生之，~畜之，/〔長之，〕~育之，/亭之，~毒之，/養之，~復之。
+T: 道生之，=畜之，/〔長之，〕=育之，/亭之，=毒之，/養之，=復之。
 Z: ㄉㄠˋ ㄕㄥ ㄓ ㄒㄩˋ ㄓ ㄓㄤˇ ㄓ ㄩˋ ㄓ ㄊㄧㄥˊ ㄓ ㄉㄨˊ ㄓ ㄧㄤˇ ㄓ ㄈㄨˋ ㄓ
 B: 道使它們生，養育它們，使它們長大，撫育它們，使它們安定，使它們成熟，照顧它們，庇護它們。
 E: The Way lets them live and tends them, raises them and rears them, settles them and ripens them, cares for them and covers them.

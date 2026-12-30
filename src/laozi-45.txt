@@ -3,7 +3,7 @@
 ---
 
 @p1
-T: 〔大成若缺，~亓用不幣〕。
+T: 〔大成若缺，=亓用不幣〕。
 Z: ㄉㄚˋ ㄔㄥˊ ㄖㄨㄛˋ ㄑㄩㄝ ㄑㄧˊ ㄩㄥˋ ㄅㄨˋ ㄅㄧˋ
 B: 最完整的好像有缺損，它的作用卻不會敗壞。
 E: What is most whole looks as though a piece were gone, yet in use it does not wear thin.
@@ -16,7 +16,7 @@ C: 王弼：「隨物而成，不為一象，故若缺也。」真正完整的�
 CE: Wang Bi: "It completes by following things and does not make itself into one single image, and so it seems to lack something." What is truly whole completes things as they are and does not set into one fixed shape, so it always looks as if something were missing. Heshang Gong thinks instead of a ruler who "puts out his name and hides his praise", as though he were damaged and incomplete.
 
 ---
-T: 〔大〕盈如沖，~亓用不窮。
+T: 〔大〕盈如沖，=亓用不窮。
 Z: ㄉㄚˋ ㄧㄥˊ ㄖㄨˊ ㄔㄨㄥ ㄑㄧˊ ㄩㄥˋ ㄅㄨˋ ㄑㄩㄥˊ
 B: 最充滿的好像空虛，它的作用卻沒有窮盡。
 E: What is most full looks hollow, yet in use it does not come to an end.

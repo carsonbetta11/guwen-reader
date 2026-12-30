@@ -5,7 +5,7 @@
 ---
 
 @p1
-T: 上德不德，~是以有德；/下德不失德，~是以无德。
+T: 上德不德，=是以有德；/下德不失德，=是以无德。
 Z: ㄕㄤˋ ㄉㄜˊ ㄅㄨˋ ㄉㄜˊ ㄕˋ ㄧˇ ㄧㄡˇ ㄉㄜˊ ㄒㄧㄚˋ ㄉㄜˊ ㄅㄨˋ ㄕ ㄉㄜˊ ㄕˋ ㄧˇ ㄨˊ ㄉㄜˊ
 B: 上等的德不把德當作德，所以有德；下等的德不肯放開德，所以沒有德。
 E: Highest virtue makes nothing of its virtue, and so it has virtue; lower virtue will not let virtue go, and so it has none.
@@ -19,7 +19,7 @@ DE: 不德 is explained in three ways. Han Feizi ("Explaining Laozi") speaks of 
 
 ---
 @p2
-T: 上德无為，~而无以為也。
+T: 上德无為，=而无以為也。
 Z: ㄕㄤˋ ㄉㄜˊ ㄨˊ ㄨㄟˊ ㄦˊ ㄨˊ ㄧˇ ㄨㄟˊ ㄧㄝˇ
 B: 上等的德無所作為，而且不為了什麼。
 E: Highest virtue does nothing, and does it for the sake of nothing.
@@ -31,7 +31,7 @@ C: 韓非子：「虛者，謂其意無所制也。」一個人若時時想著�
 CE: Han Feizi: "To be empty means that one's intent is not controlled by anything." Someone who is always thinking about being empty and doing nothing is tied up by "emptiness", and so is not empty. True non-action does not even hold on to the thought "I must not act".
 
 ---
-T: 上仁為之，~而无以為也。
+T: 上仁為之，=而无以為也。
 Z: ㄕㄤˋ ㄖㄣˊ ㄨㄟˊ ㄓ ㄦˊ ㄨˊ ㄧˇ ㄨㄟˊ ㄧㄝˇ
 B: 上等的仁有所作為，卻不為了什麼。
 E: Highest humaneness does something, yet for the sake of nothing.
@@ -42,7 +42,7 @@ C: 嚴遵形容上仁之君：「德流四海，有而不取。」仁比德低�
 CE: Yan Zun on the ruler of highest humaneness: "His virtue flows to the four seas; he has, but does not take." Humaneness stands below virtue because it already has to act; but it asks for nothing in acting, so it still comes before rightness and ritual.
 
 ---
-T: 上〔義〕為之，~而有以為也。
+T: 上〔義〕為之，=而有以為也。
 Z: ㄕㄤˋ ㄧˋ ㄨㄟˊ ㄓ ㄦˊ ㄧㄡˇ ㄧˇ ㄨㄟˊ ㄧㄝˇ
 B: 上等的義有所作為，而且是為了什麼才做的。
 E: Highest rightness does something, and for the sake of something.
@@ -55,7 +55,7 @@ K: 義。維基文庫作「○」（塗去的字），1980年釋文作「德」�
 KE: Reading: 義. Wikisource has ○ (a cancelled character); the 1980 edition has 德, marked as a slip for 義. The silk photograph shows 德 smeared with red. 義 is supplied from copy A.
 
 ---
-T: 上禮為之，~而莫之應也，/則攘臂而乃之。
+T: 上禮為之，=而莫之應也，/則攘臂而乃之。
 Z: ㄕㄤˋ ㄌㄧˇ ㄨㄟˊ ㄓ ㄦˊ ㄇㄛˋ ㄓ ㄧㄥˋ ㄧㄝˇ ㄗㄜˊ ㄖㄤˊ ㄅㄧˋ ㄦˊ ㄖㄥˊ ㄓ
 B: 上等的禮有所作為，而沒有人回應它，就捲起袖子、伸出胳膊去拉人。
 E: Highest ritual does something, and when no one responds, it bares its arms and hauls them in.
@@ -80,7 +80,7 @@ CE: Wang Bi: "Unable to practice non-action, they prize giving widely; unable to
 
 ---
 @p4
-T: 夫禮者，/忠信之泊也，~而亂之首也。
+T: 夫禮者，/忠信之泊也，=而亂之首也。
 Z: ㄈㄨˊ ㄌㄧˇ ㄓㄜˇ ㄓㄨㄥ ㄒㄧㄣˋ ㄓ ㄅㄛˊ ㄧㄝˇ ㄦˊ ㄌㄨㄢˋ ㄓ ㄕㄡˇ ㄧㄝˇ
 B: 說到禮，那是忠信變薄了的樣子，也是禍亂的開端。
 E: As for ritual, it is what loyalty and trust look like once they have grown thin, and it is where disorder starts.
@@ -92,7 +92,7 @@ C: 韓非子：「眾人之為禮也，人應則輕歡，不應則責怨。」�
 CE: Han Feizi: "When ordinary people practice ritual, they are lightly pleased if others respond, and blame and resent them if they do not." I was polite and you did not return it: blame follows, and quarrels begin there. Heshang Gong: "Ritual holds substance cheap and prizes adornment."
 
 ---
-T: 前識者，/道之華也，~而愚之首也。
+T: 前識者，/道之華也，=而愚之首也。
 Z: ㄑㄧㄢˊ ㄕˋ ㄓㄜˇ ㄉㄠˋ ㄓ ㄏㄨㄚ ㄧㄝˇ ㄦˊ ㄩˊ ㄓ ㄕㄡˇ ㄧㄝˇ
 B: 所謂「前識」，也就是事情還沒來就搶先認定，是道的花朵，也是愚昧的開端。
 E: Presuming to know things before they come is the flower of the Way, and it is where folly starts.

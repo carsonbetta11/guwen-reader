@@ -3,7 +3,7 @@
 ---
 
 @p1
-T: 〔亓安也，~易持也；/亓未兆，~易謀；/亓脆，~易泮；/亓微，~易散〕。
+T: 〔亓安也，=易持也；/亓未兆，=易謀；/亓脆，=易泮；/亓微，=易散〕。
 Z: ㄑㄧˊ ㄢ ㄧㄝˇ ㄧˋ ㄔˊ ㄧㄝˇ ㄑㄧˊ ㄨㄟˋ ㄓㄠˋ ㄧˋ ㄇㄡˊ ㄑㄧˊ ㄘㄨㄟˋ ㄧˋ ㄆㄢˋ ㄑㄧˊ ㄨㄟˊ ㄧˋ ㄙㄢˋ
 B: 局面安定的時候，容易保持；還沒有出現徵兆的時候，容易謀劃；還脆弱的時候，容易分開；還微小的時候，容易散去。
 E: While all is calm, it is easy to keep it so; before any sign has shown, it is easy to plan; while a thing is brittle, it is easy to break apart; while it is faint, it is easy to scatter.
@@ -30,7 +30,7 @@ C: 王弼把這兩句對應到上面四句：「為之於未有」是「謂其�
 CE: Wang Bi matches these two lines to the four above: the first "means while it is calm and no sign has shown", the second "means while it is faint and brittle". In the first there is no trace yet; in the second there is a little, still small and weak. Heshang Gong: "In governing the body and governing the state, while there is no disorder yet one should shut the gate beforehand."
 
 @p2
-T: 〔合抱之〕木，~作於毫末；/九成之臺，~作於𥸕土；/百千之高，~始於足下。
+T: 〔合抱之〕木，=作於毫末；/九成之臺，=作於𥸕土；/百千之高，=始於足下。
 Z: ㄏㄜˊ ㄅㄠˋ ㄓ ㄇㄨˋ ㄗㄨㄛˋ ㄩˊ ㄏㄠˊ ㄇㄛˋ ㄐㄧㄡˇ ㄔㄥˊ ㄓ ㄊㄞˊ ㄗㄨㄛˋ ㄩˊ ㄌㄟˊ ㄊㄨˇ ㄅㄞˇ ㄑㄧㄢ ㄓ ㄍㄠ ㄕˇ ㄩˊ ㄗㄨˊ ㄒㄧㄚˋ
 B: 兩臂才能合抱的大樹，是從毫毛尖那麼小的東西長起的；九層的高臺，是從一筐一筐的土堆起的；{百仞}的高處，是從腳底下開始的。
 E: A tree that fills both arms rises from something like the tip of a hair; a terrace of nine tiers rises from basketfuls of earth; a height of {a hundred ren} starts beneath the foot.

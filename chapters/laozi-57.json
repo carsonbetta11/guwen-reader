@@ -359,7 +359,8 @@
     {
      "c": "，",
      "zhuyin": "",
-     "br": "half"
+     "br": "half",
+     "col": 1
     },
     {
      "c": "〔",
@@ -439,7 +440,8 @@
     {
      "c": "，",
      "zhuyin": "",
-     "br": "half"
+     "br": "half",
+     "col": 1
     },
     {
      "c": "而",
@@ -521,7 +523,8 @@
     {
      "c": "，",
      "zhuyin": "",
-     "br": "half"
+     "br": "half",
+     "col": 1
     },
     {
      "c": "而",
@@ -710,7 +713,8 @@
      "c": "為",
      "zhuyin": "ㄨㄟˊ",
      "pinyin": "wéi",
-     "br": "half"
+     "br": "half",
+     "col": 1
     },
     {
      "c": "而",
@@ -751,7 +755,8 @@
      "c": "靜",
      "zhuyin": "ㄐㄧㄥˋ",
      "pinyin": "jìng",
-     "br": "half"
+     "br": "half",
+     "col": 1
     },
     {
      "c": "而",
@@ -798,7 +803,8 @@
      "c": "事",
      "zhuyin": "ㄕˋ",
      "pinyin": "shì",
-     "br": "half"
+     "br": "half",
+     "col": 1
     },
     {
      "c": "而",
@@ -844,7 +850,8 @@
      "c": "欲",
      "zhuyin": "ㄩˋ",
      "pinyin": "yù",
-     "br": "half"
+     "br": "half",
+     "col": 1
     },
     {
      "c": "而",

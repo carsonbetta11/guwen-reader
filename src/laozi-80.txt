@@ -19,7 +19,7 @@ C: 這是真的小國，還是比喻？王弼認為是舉例：「國既小，�
 CE: Is this a real small state, or a figure? For Wang Bi it is an example: "If the state is small and its people few, and even so it can be brought back to antiquity, how much more a large state with many people!" For Heshang Gong it is an attitude: "Though the sage governs a great state, he treats it as small and is frugal, not extravagant. Though the people are many, he treats them as few and does not dare to wear them out." Yan Zun starts from the actual plight of a small state caught between large ones: "a small state is the pivot of danger and ruin, and the trigger of peace"; it can turn either way.
 
 ---
-T: 又周車~无所乘之，/有甲兵~无所陳之。/使民復結繩~而用之。
+T: 又周車=无所乘之，/有甲兵=无所陳之。/使民復結繩~而用之。
 Z: ㄧㄡˇ ㄓㄡ ㄔㄜ ㄨˊ ㄙㄨㄛˇ ㄔㄥˊ ㄓ ㄧㄡˇ ㄐㄧㄚˇ ㄅㄧㄥ ㄨˊ ㄙㄨㄛˇ ㄔㄣˊ ㄓ ㄕˇ ㄇㄧㄣˊ ㄈㄨˋ ㄐㄧㄝˊ ㄕㄥˊ ㄦˊ ㄩㄥˋ ㄓ
 B: 有船有車，卻沒有要坐著去的地方；有鎧甲兵器，卻沒有要擺開它的地方。讓人民回到在繩子上打結、用它來記事的日子。
 E: There are boats and carts, and nowhere to ride them to; there are armor and weapons, and nowhere to draw them up. Let the people go back to tying knots in rope, and make use of that.

@@ -30,7 +30,7 @@ C: 王弼、河上公、嚴遵、傅奕本這句後面還有「以此」兩個�
 CE: After this question the Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have two more characters, 以此 "by this", so that the question is answered on the spot. Copy B does not have them. The 2014 editors think that 以此 was added later: without it, the question is answered directly by the four lines that follow. Heshang Gong explains it differently: "'This' is today"; one knows it from "what is seen and known today".
 
 @p2
-T: 夫天下多忌諱，~而民彌貧；/民多利器，~〔而〕國〔家〕茲昏；/人多知，~而奇物茲起；/〔法〕物茲章，~而盜賊多又。
+T: 夫天下多忌諱，~而民彌貧；/民多利器，=〔而〕國〔家〕茲昏；/人多知，=而奇物茲起；/〔法〕物茲章，=而盜賊多又。
 Z: ㄈㄨˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄉㄨㄛ ㄐㄧˋ ㄏㄨㄟˋ ㄦˊ ㄇㄧㄣˊ ㄇㄧˊ ㄆㄧㄣˊ ㄇㄧㄣˊ ㄉㄨㄛ ㄌㄧˋ ㄑㄧˋ ㄦˊ ㄍㄨㄛˊ ㄐㄧㄚ ㄗ ㄏㄨㄣ ㄖㄣˊ ㄉㄨㄛ ㄓˋ ㄦˊ ㄑㄧˊ ㄨˋ ㄗ ㄑㄧˇ ㄈㄚˇ ㄨˋ ㄗ ㄓㄤ ㄦˊ ㄉㄠˋ ㄗㄟˊ ㄉㄨㄛ ㄧㄡˇ
 B: 天下的禁忌越多，人民就越貧窮；人民的利器越多，國家就越昏亂；人們的智巧越多，怪異的東西就越是冒出來；法制一類的東西越是彰顯，盜賊就越多。
 E: When all under heaven is full of things one must not do or say, the people grow poorer and poorer; when the people have many sharp tools, state and house sink deeper into confusion; when people have much cleverness, strange things crop up all the more; when the things of the law stand out all the more plainly, there are thieves and robbers in plenty.
@@ -50,7 +50,7 @@ K: 國、茲（「昏」前）、「人多知，而奇物茲起」、「多又�
 KE: Readings: 國, 茲 (before 昏), 人多知，而奇物茲起, 多又. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from a loose fragment and ink offset on a lining sheet. We print them. The 1980 edition had supplied 人多智慧 and 多有, among other words.
 
 @p3
-T: 是以𦔻人之言曰：/我无為~而民自化，/我好靜~而民自正，/我无事~而民自富，/我欲不欲~而民自樸。
+T: 是以𦔻人之言曰：/我无為=而民自化，/我好靜=而民自正，/我无事=而民自富，/我欲不欲=而民自樸。
 Z: ㄕˋ ㄧˇ ㄕㄥˋ ㄖㄣˊ ㄓ ㄧㄢˊ ㄩㄝ ㄨㄛˇ ㄨˊ ㄨㄟˊ ㄦˊ ㄇㄧㄣˊ ㄗˋ ㄏㄨㄚˋ ㄨㄛˇ ㄏㄠˋ ㄐㄧㄥˋ ㄦˊ ㄇㄧㄣˊ ㄗˋ ㄓㄥˋ ㄨㄛˇ ㄨˊ ㄕˋ ㄦˊ ㄇㄧㄣˊ ㄗˋ ㄈㄨˋ ㄨㄛˇ ㄩˋ ㄅㄨˋ ㄩˋ ㄦˊ ㄇㄧㄣˊ ㄗˋ ㄆㄨˊ
 B: 所以聖人的話說：我不刻意作為，人民自然就化育；我喜歡安靜，人民自然就端正；我不生事，人民自然就富足；我想要的就是不想要，人民自然就純樸。
 E: And so the sage's words are these: I do nothing, and the people of themselves are changed; I am fond of stillness, and the people of themselves are upright; I make no work, and the people of themselves are rich; what I want is not to want, and the people of themselves are plain as unworked wood.

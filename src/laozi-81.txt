@@ -3,7 +3,7 @@
 ---
 
 @p1
-T: 信言不美，~美言不信。/知者不博，~博者不知。/善者不多，~多者不善。
+T: 信言不美，=美言不信。/知者不博，=博者不知。/善者不多，=多者不善。
 Z: ㄒㄧㄣˋ ㄧㄢˊ ㄅㄨˋ ㄇㄟˇ ㄇㄟˇ ㄧㄢˊ ㄅㄨˋ ㄒㄧㄣˋ ㄓ ㄓㄜˇ ㄅㄨˋ ㄅㄛˊ ㄅㄛˊ ㄓㄜˇ ㄅㄨˋ ㄓ ㄕㄢˋ ㄓㄜˇ ㄅㄨˋ ㄉㄨㄛ ㄉㄨㄛ ㄓㄜˇ ㄅㄨˋ ㄕㄢˋ
 B: 可信的話不好聽，好聽的話不可信。真正懂的人不廣博，廣博的人不是真正懂。善的人擁有的不多，擁有很多的人不善。
 E: Words fit to be trusted are not fine to hear, and words fine to hear are not fit to be trusted. Those who know do not range widely, and those who range widely do not know. Those who are good do not have much, and those who have much are not good.
@@ -19,7 +19,7 @@ C: 為什麼廣博反而不懂？王弼說「極在一也」，最根本的只�
 CE: Why would breadth stand in the way of knowing? Wang Bi: "The ultimate lies in the one." Heshang Gong says that those who know "hold to the single source", while those who have seen and heard much "lose what is essential and true". Yan Zun agrees: "Having heard little, one is therefore able to know", for whoever has hold of the root can "with one answer ten thousand". As for true words that are not fine, Wang Bi says "the reality lies in the plain stuff".
 
 @p2
-T: 𦔻人无積，/既以為人，~己俞有；/既以予人矣，~己俞多。
+T: 𦔻人无積，/既以為人，=2己俞有；/既以予人矣，=2己俞多。
 Z: ㄕㄥˋ ㄖㄣˊ ㄨˊ ㄐㄧ ㄐㄧˋ ㄧˇ ㄨㄟˋ ㄖㄣˊ ㄐㄧˇ ㄩˋ ㄧㄡˇ ㄐㄧˋ ㄧˇ ㄩˇ ㄖㄣˊ ㄧˇ ㄐㄧˇ ㄩˋ ㄉㄨㄛ
 B: 聖人沒有積存。已經拿來為別人做事了，自己反而更充足；已經拿來送給別人了，自己反而更多。
 E: The sage keeps no store. What has once gone to help others leaves the sage better off; what has once been given to others leaves the sage with more.
@@ -37,7 +37,7 @@ C: 給了別人，自己怎麼會更多？河上公分成兩件事：為別人�
 CE: How can one have more by giving? Heshang Gong sees two things. One spreads the influence of virtue for others, and "oneself has all the more virtue"; one gives goods to others, "and the goods grow the more, like the light of sun and moon, which never comes to an end". Wang Bi looks at how others respond: of the first line, "he is the one they honor"; of the second, "he is the one they turn to". The Stratagems of the Warring States has a case in point. Gongshu Cuo of Wei won a battle and was rewarded with land, but gave the credit to the training Wu Qi had left behind and to two of his own officers. The king rewarded Wu Qi's descendants and the two men, and then added four hundred thousand to Gongshu's own fields. The book quotes these lines and says that "Gongshu fits them".
 
 @p3
-T: 故天之道，~利而不害；/人之道，~為而弗爭。
+T: 故天之道，=3利而不害；/人之道，=3為而弗爭。
 Z: ㄍㄨˋ ㄊㄧㄢ ㄓ ㄉㄠˋ ㄌㄧˋ ㄦˊ ㄅㄨˋ ㄏㄞˋ ㄖㄣˊ ㄓ ㄉㄠˋ ㄨㄟˊ ㄦˊ ㄈㄨˊ ㄓㄥ
 B: 所以天的道，是帶來好處而不傷害；人的道，是去做而不爭奪。
 E: And so the way of heaven does good and does no harm; the way of people gets things done and does not fight over them.

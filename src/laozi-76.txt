@@ -3,7 +3,7 @@
 ---
 
 @p1
-T: 人之生也~柔弱，/亓死也~恆信堅強。/萬〔物草〕木之生也~柔椊，/亓死也~𣒞槁。
+T: 人之生也=柔弱，/亓死也=恆信堅強。/萬〔物草〕木之生也~柔椊，/亓死也~𣒞槁。
 Z: ㄖㄣˊ ㄓ ㄕㄥ ㄧㄝˇ ㄖㄡˊ ㄖㄨㄛˋ ㄑㄧˊ ㄙˇ ㄧㄝˇ ㄏㄥˊ ㄕㄣ ㄐㄧㄢ ㄑㄧㄤˊ ㄨㄢˋ ㄨˋ ㄘㄠˇ ㄇㄨˋ ㄓ ㄕㄥ ㄧㄝˇ ㄖㄡˊ ㄘㄨㄟˋ ㄑㄧˊ ㄙˇ ㄧㄝˇ ㄎㄨ ㄍㄠˇ
 B: 人活著的時候柔軟，死了以後就僵硬挺直，又堅又硬。萬物草木活著的時候柔嫩易折，死了以後就枯萎乾癟。
 E: While people live they are soft and weak; when they are dead they lie stiff and straight, hard and strong. While the ten thousand things, grasses and trees, live they are tender and easily snapped; when they are dead they are withered and dry.
@@ -22,7 +22,7 @@ K: 恆、椊、𣒞。「恆」：1980年和2014年兩種整理本都作左「�
 KE: Readings: 恆, 椊, 𣒞. 恆: the 1980 and 2014 editions both have a character with 骨 on the left and 恆 on the right, which is in no dictionary and cannot be typed; Wikisource has 恆, and we print that for now, as uncertain. 椊: Wikisource has 脆; both editions have 椊, read as 脆. 𣒞: Wikisource has 桔; both editions have 𣒞, read as 枯.
 
 ---
-T: 故曰：/堅強，~死之徒也；/柔弱，~生之徒也。
+T: 故曰：/堅強，=3死之徒也；/柔弱，=3生之徒也。
 Z: ㄍㄨˋ ㄩㄝ ㄐㄧㄢ ㄑㄧㄤˊ ㄙˇ ㄓ ㄊㄨˊ ㄧㄝˇ ㄖㄡˊ ㄖㄨㄛˋ ㄕㄥ ㄓ ㄊㄨˊ ㄧㄝˇ
 B: 所以說：堅硬剛強的，屬於死的一類；柔軟弱小的，屬於生的一類。
 E: And so it is said: the hard and strong belong on the side of death; the soft and weak belong on the side of life.

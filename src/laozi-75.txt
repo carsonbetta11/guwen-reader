@@ -3,7 +3,7 @@
 ---
 
 @p1
-T: 人之飢也，/以亓取食𨁑~之多，/是以飢。
+T: 人之飢也，/以亓取食𨁑=之多，/是以飢。
 Z: ㄖㄣˊ ㄓ ㄐㄧ ㄧㄝˇ ㄧˇ ㄑㄧˊ ㄑㄩˇ ㄕˊ ㄕㄨㄟˋ ㄓ ㄉㄨㄛ ㄕˋ ㄧˇ ㄐㄧ
 B: 人們挨餓，是因為徵取的糧稅太多，所以才挨餓。
 E: When people go hungry, it is because so much is taken in food tax; that is why they go hungry.
@@ -19,7 +19,7 @@ K: 𨁑。維基文庫作「稅」；1980年和2014年兩種整理本都作「�
 KE: Reading: 𨁑. Wikisource has 稅; the 1980 and 2014 editions both have 𨁑. The 1980 edition reads it as 稅, or possibly 術; the 2014 edition prefers 隧. We print 𨁑 and for now read it as 稅.
 
 ---
-T: 百生之不治也，/以亓上~之有以為也，/〔是〕以不治。
+T: 百生之不治也，/以亓上=之有以為也，/〔是〕以不治。
 Z: ㄅㄞˇ ㄒㄧㄥˋ ㄓ ㄅㄨˋ ㄓˋ ㄧㄝˇ ㄧˇ ㄑㄧˊ ㄕㄤˋ ㄓ ㄧㄡˇ ㄧˇ ㄨㄟˊ ㄧㄝˇ ㄕˋ ㄧˇ ㄅㄨˋ ㄓˋ
 B: 百姓不能安定有序，是因為在他們上面的人有所為而為，所以才不能安定有序。
 E: When the common people are not in good order, it is because those above them have something for the sake of which they act; that is why they are not in good order.
@@ -33,7 +33,7 @@ D: 「有以為」還是「有為」？乙本作「有以為」，甲本也有�
 DE: "To have an aim in acting", or simply "to act"? Copy B has 有以為, and copy A also has 以. The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts lack 以 and have 有為. 有為 is "to act, take things in hand": the fault is in doing too much. Heshang Gong: "because their ruler above has many desires and is fond of taking action"; the people are changed by this and become false and hard to govern. 有以為 is "to have something for the sake of which one acts": the fault is in the motive. Those above act for ends of their own, and the people are not at peace. Wang Bi does not explain these words separately, but says of the whole: "That the people go astray and that government falls into disorder comes in every case from those above, not from those below." On this all the texts agree. This book follows the silk.
 
 ---
-T: 民之輕死也，/以亓求生~之厚也，/是以輕死。
+T: 民之輕死也，/以亓求生=之厚也，/是以輕死。
 Z: ㄇㄧㄣˊ ㄓ ㄑㄧㄥ ㄙˇ ㄧㄝˇ ㄧˇ ㄑㄧˊ ㄑㄧㄡˊ ㄕㄥ ㄓ ㄏㄡˋ ㄧㄝˇ ㄕˋ ㄧˇ ㄑㄧㄥ ㄙˇ
 B: 人民看輕死亡，是因為他們追求生活太過分，所以才看輕死亡。
 E: When the people hold death light, it is because they go to such lengths to live well; that is why they hold death light.

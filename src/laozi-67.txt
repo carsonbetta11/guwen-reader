@@ -48,7 +48,7 @@ K: 𤥯（兩處）。維基文庫都作「保」；1980年和2014年兩種整�
 KE: Reading: 𤥯 (twice). Wikisource has 保 both times; the 1980 and 2014 editions both have 𤥯, read as 寶. We follow the two editions.
 
 ---
-T: 夫茲，~故能男；/檢，~敢能廣；/不敢為天下先，/故能為成器長。
+T: 夫茲，=故能男；/檢，=敢能廣；/不敢為天下先，/故能為成器長。
 Z: ㄈㄨˊ ㄘˊ ㄍㄨˋ ㄋㄥˊ ㄩㄥˇ ㄐㄧㄢˇ ㄍㄢˇ ㄋㄥˊ ㄍㄨㄤˇ ㄅㄨˋ ㄍㄢˇ ㄨㄟˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄒㄧㄢ ㄍㄨˋ ㄋㄥˊ ㄨㄟˊ ㄔㄥˊ ㄑㄧˋ ㄓㄤˇ
 B: 因為慈愛，所以能勇敢；因為儉省，{所以}能寬廣；因為不敢走在天下人的前面，所以能成為「成器」（已經做成的器物）的首長。
 E: Now it is tender care that lets one be brave; it is sparing use that {lets one} reach wide; it is not daring to go ahead of all under heaven that lets one be chief over the finished vessels.
@@ -68,7 +68,7 @@ K: 男。維基文庫和1980年整理本作「勇」；2014年整理本印作「
 KE: Reading: 男. Wikisource and the 1980 edition have 勇; the 2014 edition prints 男 and reads it as 勇. On the silk photograph the upper part looks like 田 and the lower part is 力; we are fairly sure. We print 男.
 
 @p3
-T: 今舍亓茲，~且男；/舍亓檢，~且廣；/舍亓後，~且先，/則死矣。
+T: 今舍亓茲，=且男；/舍亓檢，=且廣；/舍亓後，=且先，/則死矣。
 Z: ㄐㄧㄣ ㄕㄜˇ ㄑㄧˊ ㄘˊ ㄑㄧㄝˇ ㄩㄥˇ ㄕㄜˇ ㄑㄧˊ ㄐㄧㄢˇ ㄑㄧㄝˇ ㄍㄨㄤˇ ㄕㄜˇ ㄑㄧˊ ㄏㄡˋ ㄑㄧㄝˇ ㄒㄧㄢ ㄗㄜˊ ㄙˇ ㄧˇ
 B: 現在捨棄慈愛，卻還要勇敢；捨棄儉省，卻還要寬廣；捨棄退後，卻還要領先，那就死定了。
 E: Now to give up tender care and still be brave, to give up sparing use and still reach wide, to give up staying behind and still be ahead: that is death.

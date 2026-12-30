@@ -3,6 +3,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pinyin import zy2py  # pinyin is derived from the verified zhuyin, never from the characters
 SRC = sys.argv[1]; OUT = sys.argv[2]; META = json.load(open(sys.argv[3]))
 BOPO = re.compile(r'^˙?[ㄅ-ㄩㆠ-ㆿ]{1,3}[ˊˇˋ]?$')
+MARKS = r'=[2-9]?|[/~^]'  # layout marks in T:, kept out of the text
 def is_han(ch):
     return unicodedata.category(ch) == 'Lo' and not ('㄀' <= ch <= 'ㄯ')
 sents, para, cur, errs = [], 0, None, []
@@ -66,15 +67,18 @@ for raw in open(SRC, encoding='utf-8'):
 flush()
 out = []
 for i, s in enumerate(sents, 1):
-    if re.search('[/~^]', s['T']) and not META.get('verse'): errs.append(f'line break in a prose chapter: {s["T"][:20]}')
+    if re.search('[/~^=]', s['T']) and not META.get('verse'): errs.append(f'line break in a prose chapter: {s["T"][:20]}')
     sid = f"{META['id']}-{i:03d}"
     zs = s.get('Z','').split()
     for z in zs:
         if not BOPO.match(z): errs.append(f'{sid} bad zhuyin {z}')
     chars, zi, fill, align = [], 0, False, False
-    for ch in s['T']:
-        if ch in '/~':  # verse (老子): end of a line, or the turn inside a line where a narrow screen folds it
-            chars[-1]['br'] = 'line' if ch == '/' else 'half'; continue
+    for m in re.finditer(r'=([2-9]?)|.', s['T']):
+        ch, col = m.group(0)[0], m.group(1)
+        if ch in '/~=':  # verse (老子): end of a line, or the turn inside a line where a narrow screen folds it
+            chars[-1]['br'] = 'line' if ch == '/' else 'half'
+            if ch == '=': chars[-1]['col'] = int(col or 1)  # a true parallel: this turn shares a column (guide §11)
+            continue
         if ch == '^': align = True; continue  # starts in the same column as the other ^ lines of the stanza
         if ch in '〔〕': fill = ch == '〔'
         if is_han(ch):
@@ -86,7 +90,7 @@ for i, s in enumerate(sents, 1):
     if align: errs.append(f'{sid} ^ with nothing after it')
     if zi != len(zs): errs.append(f'{sid} count mismatch: {zi} han vs {len(zs)} zhuyin :: {s["T"]}')
     # every filled gap 〔…〕 (老子) needs a 字詞 note that names its source
-    for g in re.findall(r'〔(.*?)〕', re.sub('[/~^]', '', s['T'])):
+    for g in re.findall(r'〔(.*?)〕', re.sub(MARKS, '', s['T'])):
         if not any(n['term'] == g and re.match(r'補字：據(甲本|傅奕本|王弼本)。', n['gloss']) and n['gloss_en'].startswith('Supplied from: ') for n in s['N']):
             errs.append(f'{sid} filled gap 〔{g}〕 without its 補字 note')
     for k in ('B','E'):
@@ -102,7 +106,7 @@ for i, s in enumerate(sents, 1):
     slips = sum(n['gloss'].startswith('疑為誤字：') for n in s['N'])
     (bz, bm), (ez, em) = slip_marks(s.get('B', '')), slip_marks(s.get('E', ''))
     if not (len(bm) == len(em) == slips): errs.append(f'{sid} slip labels and {{…}} marks in B and E do not match')
-    rec = {'id': sid, 'paragraph': s['p'], 'text': re.sub('[/~^]', '', s['T']), 'chars': chars,
+    rec = {'id': sid, 'paragraph': s['p'], 'text': re.sub(MARKS, '', s['T']), 'chars': chars,
            'baihua': bz, 'english': ez, 'notes': s['N'], **({'slip': {'baihua': bm, 'english': em}} if slips else {}),
            'disputed': bool(s.get('D')), 'disputed_note': s.get('D', '')}
     if s.get('D'):

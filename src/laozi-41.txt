@@ -3,7 +3,7 @@
 ---
 
 @p1
-T: 上〔士聞〕道，~堇能行之。
+T: 上〔士聞〕道，=堇能行之。
 Z: ㄕㄤˋ ㄕˋ ㄨㄣˊ ㄉㄠˋ ㄑㄧㄣˊ ㄋㄥˊ ㄒㄧㄥˊ ㄓ
 B: 上等的士聽到道，勤勉而能照著去做。
 E: When the best of men hear of the Way, they work hard and are able to walk it.
@@ -15,7 +15,7 @@ D: 乙本作「堇能行之」，王弼、河上公、嚴遵本作「勤而行�
 DE: Copy B has 堇能行之. The Wang Bi, Heshang Gong and Yan Zun texts have 勤而行之 "work hard and practice it", and Fu Yi's text has 而勤行之. According to a paper by the modern scholar Shang Xian, the Guodian bamboo text has 堇能行於其中 and the Peking University bamboo text 堇能行, so all three excavated texts write 堇 and all have the word 能 "able". (1) Read as 勤 "hard-working": the best men work hard and so are able to practice the Way. Heshang Gong: "he toils and uses all his strength to practice it." (2) Read as 僅 "only just": even the best men are only just able to practice it, and the point becomes how hard the Way is. The modern scholar Liu Dianjue (D. C. Lau) first proposed this; Lü Pengzhi and Xue Cong agree, and hold that it does not belittle the best men but shows how lofty the Way is. (3) Shang Xian himself reads 隱 "hidden": having heard the Way, the best men practice it silently in their hearts. That 能 follows directly speaks for 僅. But the early commentators and all the received texts agree on 勤, and it makes a neat series with the wavering of the middling and the laughter of the lowest. This book follows the early commentators and reads 勤.
 
 ---
-T: 中士聞道，~若存若亡。
+T: 中士聞道，=若存若亡。
 Z: ㄓㄨㄥ ㄕˋ ㄨㄣˊ ㄉㄠˋ ㄖㄨㄛˋ ㄘㄨㄣˊ ㄖㄨㄛˋ ㄨㄤˊ
 B: 中等的士聽到道，好像存在，又好像失去了。
 E: When middling men hear of the Way, it is as if they had it, and as if they had lost it.
@@ -24,7 +24,7 @@ C: 河上公說中士聽了道「欣然而存之」，可是「退見財色榮�
 CE: Heshang Gong says that the middling man on hearing the Way "gladly keeps it", but "when he goes back and sees wealth, beauty, glory and fame, he is confused by his desires and loses it again". He is delighted at the time; then money and reputation catch his eye and it is gone.
 
 ---
-T: 下士聞道，~大笑之。
+T: 下士聞道，=大笑之。
 Z: ㄒㄧㄚˋ ㄕˋ ㄨㄣˊ ㄉㄠˋ ㄉㄚˋ ㄒㄧㄠˋ ㄓ
 B: 下等的士聽到道，大聲嘲笑它。
 E: When the lowest men hear of the Way, they laugh out loud at it.

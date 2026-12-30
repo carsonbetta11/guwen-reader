@@ -38,7 +38,8 @@
      "c": "敢",
      "zhuyin": "ㄍㄢˇ",
      "pinyin": "gǎn",
-     "br": "half"
+     "br": "half",
+     "col": 1
     },
     {
      "c": "則",
@@ -80,7 +81,8 @@
      "c": "敢",
      "zhuyin": "ㄍㄢˇ",
      "pinyin": "gǎn",
-     "br": "half"
+     "br": "half",
+     "col": 1
     },
     {
      "c": "則",
@@ -363,6 +365,7 @@
      "zhuyin": "ㄓㄢˋ",
      "pinyin": "zhàn",
      "br": "half",
+     "col": 2,
      "lo": [
       [
        "通假",
@@ -405,7 +408,8 @@
      "c": "言",
      "zhuyin": "ㄧㄢˊ",
      "pinyin": "yán",
-     "br": "half"
+     "br": "half",
+     "col": 2
     },
     {
      "c": "而",
@@ -436,7 +440,8 @@
      "c": "召",
      "zhuyin": "ㄓㄠˋ",
      "pinyin": "zhào",
-     "br": "half"
+     "br": "half",
+     "col": 2
     },
     {
      "c": "而",
@@ -463,6 +468,7 @@
      "zhuyin": "ㄊㄢˇ",
      "pinyin": "tǎn",
      "br": "half",
+     "col": 2,
      "lo": [
       [
        "通假",

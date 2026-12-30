@@ -13,7 +13,7 @@ N: 以為|ㄧˇ ㄨㄟˊ|「以之為」的省略：把它當作。不是現代�
 N: 母|ㄇㄨˇ|母親，比喻生出萬物的本源。|Mother: a figure for the source all things come from.
 
 ---
-T: 既得亓母，~以知亓子；/既知亓子，~復守亓母，/沒身不佁。
+T: 既得亓母，=以知亓子；/既知亓子，=復守亓母，/沒身不佁。
 Z: ㄐㄧˋ ㄉㄜˊ ㄑㄧˊ ㄇㄨˇ ㄧˇ ㄓ ㄑㄧˊ ㄗˇ ㄐㄧˋ ㄓ ㄑㄧˊ ㄗˇ ㄈㄨˋ ㄕㄡˇ ㄑㄧˊ ㄇㄨˇ ㄇㄛˋ ㄕㄣ ㄅㄨˋ ㄉㄞˋ
 B: 既然找到了那位母親，就憑著她認識她的孩子；既然認識了她的孩子，又回來守住那位母親，到死都不會有危險。
 E: Once you have found the mother, through her you know the child; once you know the child, come back and stay by the mother, and until you die you are in no danger.
@@ -28,7 +28,7 @@ D: 「母」和「子」指什麼？一、王弼：「母，本也，子，末�
 DE: What are the mother and the child? (1) Wang Bi: "The mother is the root, the child is the branch tip. Get the root and so know the tip; do not let go of the root to chase the tip." With the root in hand one understands the many things, but one must not leave it to run after them. (2) Heshang Gong: "The child is the One. Having come to know the Way, one should go on to know the One." The mother is the Way and the child the One that comes from it; knowing the One, one should again hold to the Way and return to doing nothing. For Wang Bi the child is something to be careful of, since it easily makes one forget the root; for Heshang Gong the child is itself something the student of the Way has to know. This book keeps "mother" and "child" in both translations and understands them much as Wang Bi does: the child is all that is born of the beginning.
 
 @p2
-T: 塞亓㙂，~閉亓門，/冬身不堇。
+T: 塞亓㙂，=閉亓門，/冬身不堇。
 Z: ㄙㄜˋ ㄑㄧˊ ㄉㄨㄟˋ ㄅㄧˋ ㄑㄧˊ ㄇㄣˊ ㄓㄨㄥ ㄕㄣ ㄅㄨˋ ㄑㄧㄣˊ
 B: 塞住孔竅，關上門戶，終身都不會勞苦。
 E: Stop up the openings, bar the gates, and to the last day of your life you will not be worn out.
@@ -44,7 +44,7 @@ K: 㙂。維基文庫作「兌」；1980年和2014年兩種整理本的字形，
 KE: Reading: 㙂. Wikisource has 兌; the 1980 and 2014 editions both have a form with 土 on the left. On the silk photograph 土 and 兌 are both clear. We print 㙂, here and in the next sentence.
 
 ---
-T: 啟亓㙂，~齊亓事，/冬〔身〕不棘。
+T: 啟亓㙂，=齊亓事，/冬〔身〕不棘。
 Z: ㄑㄧˇ ㄑㄧˊ ㄉㄨㄟˋ ㄐㄧˋ ㄑㄧˊ ㄕˋ ㄓㄨㄥ ㄕㄣ ㄅㄨˋ ㄐㄧˊ
 B: 打開孔竅，助長那些事，終身都沒有救。
 E: Unstop the openings, help the business along, and to the last day of your life there is no rescue.

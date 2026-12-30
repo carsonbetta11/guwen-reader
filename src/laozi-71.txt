@@ -3,7 +3,7 @@
 ---
 
 @p1
-T: 知不知，~尚矣；/不知知，~病矣。
+T: 知不知，=尚矣；/不知知，=病矣。
 Z: ㄓ ㄅㄨˋ ㄓ ㄕㄤˋ ㄧˇ ㄅㄨˋ ㄓ ㄓ ㄅㄧㄥˋ ㄧˇ
 B: 知道自己有所不知，這是最高明的；不知道，卻自以為知道，這是毛病。
 E: To know one's own not-knowing stands highest; not to know, and to take that for knowing, is an ailment.

@@ -74,6 +74,7 @@
      "zhuyin": "ㄕㄨㄟˋ",
      "pinyin": "shuì",
      "br": "half",
+     "col": 1,
      "lo": [
       [
        "或通假",
@@ -234,7 +235,8 @@
      "c": "上",
      "zhuyin": "ㄕㄤˋ",
      "pinyin": "shàng",
-     "br": "half"
+     "br": "half",
+     "col": 1
     },
     {
      "c": "之",
@@ -410,7 +412,8 @@
      "c": "生",
      "zhuyin": "ㄕㄥ",
      "pinyin": "shēng",
-     "br": "half"
+     "br": "half",
+     "col": 1
     },
     {
      "c": "之",

@@ -3,7 +3,7 @@
 ---
 
 @p1
-T: 不出於戶，~以知天下。/不𧠹於〔牖〕，~以知天道。
+T: 不出於戶，=以知天下。/不𧠹於〔牖〕，=以知天道。
 Z: ㄅㄨˋ ㄔㄨ ㄩˊ ㄏㄨˋ ㄧˇ ㄓ ㄊㄧㄢ ㄒㄧㄚˋ ㄅㄨˋ ㄎㄨㄟ ㄩˊ ㄧㄡˇ ㄧˇ ㄓ ㄊㄧㄢ ㄉㄠˋ
 B: 不走出大門，就能知道天下的事；不從窗口往外看，就能知道天道。
 E: Not a step past the door, and in this way to know all under heaven; not a glance through the window, and in this way to know the way of heaven.

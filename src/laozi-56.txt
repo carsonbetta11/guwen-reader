@@ -14,7 +14,7 @@ D: 知道的人為什麼不說？早期的回答不同。一、說不出來：�
 DE: Why do those who know not say it? The early answers differ. (1) It cannot be said. The Huainanzi, "Responses of the Way", leads up to these lines with "the Way cannot be spoken; what is spoken is not it"; the Zhuangzi, "The Way of Heaven", says that shape, color, name and sound cannot convey how things really are, and therefore "those who know do not speak, those who speak do not know"; Yan Zun says "the mouth cannot say it", just as one tastes the five flavors and yet cannot explain them. (2) To say it is already to be away from it. In the Zhuangzi, "Knowledge Wandered North", a figure called Knowledge asks about the Way. Do-Nothing-Say-Nothing gives no answer, not because he refuses but because he does not know to answer; the Yellow Emperor explains it all, and then says that he himself is "in the end not near it, because he knows it". In this story even knowing becomes a distance. (3) It should not be said. Heshang Gong: "Those who know prize doing and do not prize speaking"; "a team of four horses cannot catch up with the tongue; many words, many troubles". Wang Bi comments on the first line "going along with what is so of itself" and on the second "starting up trouble": silence goes along with things, and speaking makes work. This book translates literally, so that all of these have room.
 
 ---
-T: 塞亓㙂，~閉亓門，/和亓光，~同亓塵，/銼亓兌，~而解亓紛，/是胃玄同。
+T: 塞亓㙂，=閉亓門，/和亓光，=同亓塵，/銼亓兌，=而解亓紛，/是胃玄同。
 Z: ㄙㄜˋ ㄑㄧˊ ㄉㄨㄟˋ ㄅㄧˋ ㄑㄧˊ ㄇㄣˊ ㄏㄜˊ ㄑㄧˊ ㄍㄨㄤ ㄊㄨㄥˊ ㄑㄧˊ ㄔㄣˊ ㄘㄨㄛˋ ㄑㄧˊ ㄖㄨㄟˋ ㄦˊ ㄐㄧㄝˇ ㄑㄧˊ ㄈㄣ ㄕˋ ㄨㄟˋ ㄒㄩㄢˊ ㄊㄨㄥˊ
 B: 塞住孔竅，關上門戶，調和光芒，混同塵土，磨掉銳氣，解開糾紛，這叫做玄同，幽深而看不出界線的同。
 E: Stop up the openings, bar the gates; temper the light, be one with the dust; wear down the point and work the snarl loose: this is what is meant by sameness in the dark.

@@ -488,7 +488,8 @@
      "c": "上",
      "zhuyin": "ㄕㄤˋ",
      "pinyin": "shàng",
-     "br": "half"
+     "br": "half",
+     "col": 1
     },
     {
      "c": "而",
@@ -529,7 +530,8 @@
      "c": "前",
      "zhuyin": "ㄑㄧㄢˊ",
      "pinyin": "qián",
-     "br": "half"
+     "br": "half",
+     "col": 1
     },
     {
      "c": "而",

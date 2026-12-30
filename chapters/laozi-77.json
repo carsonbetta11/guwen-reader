@@ -327,6 +327,7 @@
      "zhuyin": "ㄩˊ",
      "pinyin": "yú",
      "br": "half",
+     "col": 1,
      "lo": [
       [
        "通假",
@@ -399,7 +400,8 @@
      "c": "足",
      "zhuyin": "ㄗㄨˊ",
      "pinyin": "zú",
-     "br": "half"
+     "br": "half",
+     "col": 1
     },
     {
      "c": "而",

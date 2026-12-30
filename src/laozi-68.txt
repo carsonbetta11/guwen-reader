@@ -3,7 +3,7 @@
 ---
 
 @p1
-T: 故善為士者~不武，/善單者~不怒，/善朕敵者~弗與，/善用人者~為之下。
+T: 故善為士者=不武，/善單者=不怒，/善朕敵者=弗與，/善用人者=為之下。
 Z: ㄍㄨˋ ㄕㄢˋ ㄨㄟˊ ㄕˋ ㄓㄜˇ ㄅㄨˋ ㄨˇ ㄕㄢˋ ㄓㄢˋ ㄓㄜˇ ㄅㄨˋ ㄋㄨˋ ㄕㄢˋ ㄕㄥˋ ㄉㄧˊ ㄓㄜˇ ㄈㄨˊ ㄩˇ ㄕㄢˋ ㄩㄥˋ ㄖㄣˊ ㄓㄜˇ ㄨㄟˊ ㄓ ㄒㄧㄚˋ
 B: 所以，善於當將士的人，不逞武力；善於作戰的人，不發怒；善於戰勝敵人的人，不跟敵人爭鬥；善於用人的人，把自己放在別人下面。
 E: So those skilled in the soldier's calling do not throw their strength about; those skilled at battle do not get angry; those skilled at beating an enemy do not come to blows; those skilled at using people put themselves beneath them.

@@ -33,7 +33,7 @@ D: 關鍵是「交」字。一、通行本作「天下之交，天下之牝」�
 DE: Everything turns on 交. (1) The received texts have "the 交 of all under heaven, the female of all under heaven", and both describe the great state. Wang Bi: "where all under heaven come home and meet"; Heshang Gong: "The great state is where the gentlemen and people of all under heaven come together." Yan Zun's text has 天下之所交, and he explains it as the state that all the lords wish to have as their friend. (2) Both silk copies first have "the female of all under heaven" and only then 天下之交也. Copy B closes the first with 也; copy A does not, and writes 郊 for 交. With this order, the editors of 1980 and 2014 both join 天下之交也 to what follows and take 交 as the mating of female and male: whenever the two mate, the female wins by stillness. This leads straight into the words "female" and "male". The silk has no punctuation, and by the words alone 天下之交也 could also go with what comes before, as a third thing said of the great state. This book divides as the editors do: 交, "female" and "male" then make one thought, which the received order hides.
 
 @p2
-T: 故大國以下〔小〕國，~則取小國；/小國以下大國，~則取於大國。
+T: 故大國以下〔小〕國，=則取小國；/小國以下大國，=則取於大國。
 Z: ㄍㄨˋ ㄉㄚˋ ㄍㄨㄛˊ ㄧˇ ㄒㄧㄚˋ ㄒㄧㄠˇ ㄍㄨㄛˊ ㄗㄜˊ ㄑㄩˇ ㄒㄧㄠˇ ㄍㄨㄛˊ ㄒㄧㄠˇ ㄍㄨㄛˊ ㄧˇ ㄒㄧㄚˋ ㄉㄚˋ ㄍㄨㄛˊ ㄗㄜˊ ㄑㄩˇ ㄩˊ ㄉㄚˋ ㄍㄨㄛˊ
 B: 所以大國對小國謙下，就能得到小國；小國對大國謙下，就能被大國接納。
 E: And so, when a great state puts itself beneath a small one, it wins the small one; when a small state puts itself beneath a great one, it is won by the great one.
@@ -61,7 +61,7 @@ K: 以取。維基文庫和1980年整理本都當作缺字；2014年整理本據
 KE: Reading: 以取. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. We print it.
 
 @p3
-T: 故大國者~不過欲并畜人，/小國~不〔過〕欲入事人。
+T: 故大國者=不過欲并畜人，/小國=不〔過〕欲入事人。
 Z: ㄍㄨˋ ㄉㄚˋ ㄍㄨㄛˊ ㄓㄜˇ ㄅㄨˋ ㄍㄨㄛˋ ㄩˋ ㄅㄧㄥˋ ㄒㄩˋ ㄖㄣˊ ㄒㄧㄠˇ ㄍㄨㄛˊ ㄅㄨˋ ㄍㄨㄛˋ ㄩˋ ㄖㄨˋ ㄕˋ ㄖㄣˊ
 B: 所以大國不過是想把別人都收攏來養護，小國不過是想進去侍奉別人。
 E: What a great state wants, then, is no more than to gather others in and look after them; what a small state wants is no more than to go in and serve.

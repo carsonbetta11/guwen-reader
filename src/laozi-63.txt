@@ -47,7 +47,7 @@ C: 韓非子說：「有形之類，大必起於小；行久之物，族必起�
 CE: Han Feizi: "Among things that have shape, the great must arise from the small; among things that last, the many must arise from the few." So they are to be mastered while still slight. His example is famous: "A dyke of a thousand fathoms gives way through the holes of mole crickets and ants." He also tells how the physician Bian Que warned Lord Huan of Cai, when the illness was still in the skin; the lord would not believe him, and when it had reached the marrow Bian Que fled and the lord died. The chapter "Objections, Three" applies the lines to politics: "The clear-sighted ruler sees small wickedness while it is faint, and so the people have no great plots."
 
 ---
-T: 天下之難~作〔於〕易，/天下之大~作〔於細〕。
+T: 天下之難=作〔於〕易，/天下之大=作〔於細〕。
 Z: ㄊㄧㄢ ㄒㄧㄚˋ ㄓ ㄋㄢˊ ㄗㄨㄛˋ ㄩˊ ㄧˋ ㄊㄧㄢ ㄒㄧㄚˋ ㄓ ㄉㄚˋ ㄗㄨㄛˋ ㄩˊ ㄒㄧˋ
 B: 天下的難事，是從容易的地方興起的；天下的大事，是從細小的地方興起的。
 E: Whatever is hard under heaven starts up out of something easy; whatever is great under heaven starts up out of something slight.
@@ -73,7 +73,7 @@ D: 「不為大」是不做什麼？一、不去做大事。照上文「為大�
 DE: What is it that the sage does not do? (1) Great things. Read with 為大乎亓細也 above, the sage acts while a thing is still small, and so is never at work on anything great, and yet the great thing is done. Yan Zun: "In this way the sage builds a work and a name: it is faint, and so it can become manifest." This agrees with such a reading. (2) The sage does not count as great in his or her own eyes. Heshang Gong: "Stay modest, and all under heaven come over together." The greatness is then the sage's own. This book follows (1), because 為大 should mean the same thing both times in one chapter.
 
 @p2
-T: 夫輕若~〔必寡〕信，/多易~必多難。
+T: 夫輕若=〔必寡〕信，/多易=必多難。
 Z: ㄈㄨˊ ㄑㄧㄥ ㄋㄨㄛˋ ㄅㄧˋ ㄍㄨㄚˇ ㄒㄧㄣˋ ㄉㄨㄛ ㄧˋ ㄅㄧˋ ㄉㄨㄛ ㄋㄢˊ
 B: 輕易答應人，一定很少守信用；把很多事看得容易，一定會碰到很多困難。
 E: A yes that comes lightly is sure to be poorly kept; whoever takes much to be easy is sure to meet much that is hard.

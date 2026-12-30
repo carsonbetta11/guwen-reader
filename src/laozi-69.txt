@@ -3,7 +3,7 @@
 ---
 
 @p1
-T: 用兵又言曰：/吾不敢為主~而為客，/不敢進寸~而退尺。
+T: 用兵又言曰：/吾不敢為主=而為客，/不敢進寸=而退尺。
 Z: ㄩㄥˋ ㄅㄧㄥ ㄧㄡˇ ㄧㄢˊ ㄩㄝ ㄨˊ ㄅㄨˋ ㄍㄢˇ ㄨㄟˊ ㄓㄨˇ ㄦˊ ㄨㄟˊ ㄎㄜˋ ㄅㄨˋ ㄍㄢˇ ㄐㄧㄣˋ ㄘㄨㄣˋ ㄦˊ ㄊㄨㄟˋ ㄔˇ
 B: 用兵的人有句話說：我不敢當主人，而當客人；不敢前進一寸，而後退一尺。
 E: Among those who use troops there is this saying: "I do not presume to be the host, but take the part of the guest; I do not presume to go forward an inch, but go back a foot."

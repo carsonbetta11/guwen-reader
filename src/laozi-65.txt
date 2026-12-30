@@ -31,7 +31,7 @@ C: 為什麼有智巧就難治？嚴遵一步一步推下去：「民知則欲�
 CE: Why should cleverness make people hard to govern? Yan Zun follows it step by step: "When the people are clever, desires are born; when desires are born, undertakings begin." With undertakings come rivalry for merit and fame, and then "when angry strife arises, great wickedness is born; when great wickedness is born, they are hard to govern". Nor does it start with the people alone: the great disorder that follows he puts down to "those above being fond of cleverness and skill and teaching it to the ten thousand people".
 
 ---
-T: 故以知知國，~國之賊也；/以不知知國，~國之德也。
+T: 故以知知國，=國之賊也；/以不知知國，=國之德也。
 Z: ㄍㄨˋ ㄧˇ ㄓˋ ㄓ ㄍㄨㄛˊ ㄍㄨㄛˊ ㄓ ㄗㄟˊ ㄧㄝˇ ㄧˇ ㄅㄨˋ ㄓˋ ㄓ ㄍㄨㄛˊ ㄍㄨㄛˊ ㄓ ㄉㄜˊ ㄧㄝˇ
 B: 所以用智巧來治理國家，是國家的禍害；用不智巧來治理國家，是國家的德。
 E: So to run a state by being clever is the ruin of the state; to run a state by not being clever is the virtue of the state.

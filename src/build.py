@@ -33,24 +33,27 @@ for raw in open(SRC, encoding='utf-8'):
 flush()
 out = []
 for i, s in enumerate(sents, 1):
-    if '/' in s['T'] and not META.get('verse'): errs.append(f'line break in a prose chapter: {s["T"][:20]}')
+    if re.search('[/~^]', s['T']) and not META.get('verse'): errs.append(f'line break in a prose chapter: {s["T"][:20]}')
     sid = f"{META['id']}-{i:03d}"
     zs = s.get('Z','').split()
     for z in zs:
         if not BOPO.match(z): errs.append(f'{sid} bad zhuyin {z}')
-    chars, zi, fill = [], 0, False
+    chars, zi, fill, align = [], 0, False, False
     for ch in s['T']:
-        if ch == '/':  # line of verse ends here (道德經)
-            chars[-1]['br'] = True; continue
+        if ch in '/~':  # verse (道德經): end of a line, or the turn inside a line where a narrow screen folds it
+            chars[-1]['br'] = 'line' if ch == '/' else 'half'; continue
+        if ch == '^': align = True; continue  # starts in the same column as the other ^ lines of the stanza
         if ch in '〔〕': fill = ch == '〔'
         if is_han(ch):
             z = zs[zi] if zi < len(zs) else '?'; zi += 1
             chars.append({'c': ch, 'zhuyin': z, 'pinyin': zy2py(z) if BOPO.match(z) else '', **({'fill': True} if fill else {})})
         else:
             chars.append({'c': ch, 'zhuyin': ''})
+        if align: chars[-1]['al'] = True; align = False
+    if align: errs.append(f'{sid} ^ with nothing after it')
     if zi != len(zs): errs.append(f'{sid} count mismatch: {zi} han vs {len(zs)} zhuyin :: {s["T"]}')
     # every filled gap 〔…〕 (道德經) needs a 字詞 note that names its source
-    for g in re.findall(r'〔(.*?)〕', s['T'].replace('/', '')):
+    for g in re.findall(r'〔(.*?)〕', re.sub('[/~^]', '', s['T'])):
         if not any(n['term'] == g and re.match(r'補字：據(甲本|傅奕本|王弼本)。', n['gloss']) and n['gloss_en'].startswith('Supplied from: ') for n in s['N']):
             errs.append(f'{sid} filled gap 〔{g}〕 without its 補字 note')
     for k in ('B','E'):
@@ -62,7 +65,7 @@ for i, s in enumerate(sents, 1):
         else:
             # note zhuyin must agree with the sentence's zhuyin when the term occurs verbatim
             pass
-    rec = {'id': sid, 'paragraph': s['p'], 'text': s['T'].replace('/', ''), 'chars': chars,
+    rec = {'id': sid, 'paragraph': s['p'], 'text': re.sub('[/~^]', '', s['T']), 'chars': chars,
            'baihua': s['B'], 'english': s['E'], 'notes': s['N'],
            'disputed': bool(s.get('D')), 'disputed_note': s.get('D', '')}
     if s.get('D'):

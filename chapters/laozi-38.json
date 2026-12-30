@@ -41,7 +41,7 @@
     {
      "c": "，",
      "zhuyin": "",
-     "br": true
+     "br": "half"
     },
     {
      "c": "是",
@@ -66,7 +66,7 @@
     {
      "c": "；",
      "zhuyin": "",
-     "br": true
+     "br": "line"
     },
     {
      "c": "下",
@@ -96,7 +96,7 @@
     {
      "c": "，",
      "zhuyin": "",
-     "br": true
+     "br": "half"
     },
     {
      "c": "是",
@@ -194,7 +194,7 @@
     {
      "c": "，",
      "zhuyin": "",
-     "br": true
+     "br": "half"
     },
     {
      "c": "而",
@@ -278,7 +278,7 @@
     {
      "c": "，",
      "zhuyin": "",
-     "br": true
+     "br": "half"
     },
     {
      "c": "而",
@@ -377,7 +377,7 @@
     {
      "c": "，",
      "zhuyin": "",
-     "br": true
+     "br": "half"
     },
     {
      "c": "而",
@@ -466,7 +466,7 @@
     {
      "c": "，",
      "zhuyin": "",
-     "br": true
+     "br": "half"
     },
     {
      "c": "而",
@@ -496,7 +496,7 @@
     {
      "c": "，",
      "zhuyin": "",
-     "br": true
+     "br": "line"
     },
     {
      "c": "則",
@@ -575,7 +575,8 @@
     {
      "c": "失",
      "zhuyin": "ㄕ",
-     "pinyin": "shī"
+     "pinyin": "shī",
+     "al": true
     },
     {
      "c": "道",
@@ -600,12 +601,13 @@
     {
      "c": "，",
      "zhuyin": "",
-     "br": true
+     "br": "line"
     },
     {
      "c": "失",
      "zhuyin": "ㄕ",
-     "pinyin": "shī"
+     "pinyin": "shī",
+     "al": true
     },
     {
      "c": "德",
@@ -630,12 +632,13 @@
     {
      "c": "，",
      "zhuyin": "",
-     "br": true
+     "br": "line"
     },
     {
      "c": "失",
      "zhuyin": "ㄕ",
-     "pinyin": "shī"
+     "pinyin": "shī",
+     "al": true
     },
     {
      "c": "仁",
@@ -660,12 +663,13 @@
     {
      "c": "，",
      "zhuyin": "",
-     "br": true
+     "br": "line"
     },
     {
      "c": "失",
      "zhuyin": "ㄕ",
-     "pinyin": "shī"
+     "pinyin": "shī",
+     "al": true
     },
     {
      "c": "義",
@@ -739,7 +743,7 @@
     {
      "c": "，",
      "zhuyin": "",
-     "br": true
+     "br": "line"
     },
     {
      "c": "忠",
@@ -769,7 +773,7 @@
     {
      "c": "，",
      "zhuyin": "",
-     "br": true
+     "br": "half"
     },
     {
      "c": "而",
@@ -861,7 +865,7 @@
     {
      "c": "，",
      "zhuyin": "",
-     "br": true
+     "br": "line"
     },
     {
      "c": "道",
@@ -886,7 +890,7 @@
     {
      "c": "，",
      "zhuyin": "",
-     "br": true
+     "br": "half"
     },
     {
      "c": "而",
@@ -976,7 +980,7 @@
      "c": "夫",
      "zhuyin": "ㄈㄨ",
      "pinyin": "fū",
-     "br": true
+     "br": "line"
     },
     {
      "c": "居",
@@ -998,7 +1002,7 @@
      "zhuyin": "ㄏㄡˋ",
      "pinyin": "hòu",
      "fill": true,
-     "br": true
+     "br": "line"
     },
     {
      "c": "而",
@@ -1034,7 +1038,7 @@
     {
      "c": "，",
      "zhuyin": "",
-     "br": true
+     "br": "line"
     },
     {
      "c": "居",
@@ -1050,7 +1054,7 @@
      "c": "實",
      "zhuyin": "ㄕˊ",
      "pinyin": "shí",
-     "br": true
+     "br": "line"
     },
     {
      "c": "而",

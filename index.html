@@ -48,8 +48,15 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 /* verse (道德經): one line of the poem per line; a line too long for the screen wraps with an indent */
 .verse{text-align:start}
 .verse .s{display:block;width:fit-content;max-width:100%}
-.ln{display:block;padding-left:1.4em;text-indent:-1.4em}
+.ln{display:block}
+.sg{display:block;padding-left:1.4em;text-indent:-1.4em}
+.sg+.sg{margin-left:1em}
 .ln .g{text-indent:0}
+.lead{display:inline-block;text-indent:0}
+/* wide: every line fits, so each statement keeps to one line and its halves share a column (layoutVerse) */
+.vwide .ln{white-space:nowrap}
+.vwide .sg{display:inline-block;padding-left:0;text-indent:0}
+.vwide .sg+.sg{margin-left:0}
 /* 白文: the main text run on without our punctuation, lines, stanzas or dispute rings (they show where sentences end) */
 .bw{margin-left:auto;height:34px;padding:0 14px;border:1px solid var(--rule);border-radius:999px;background:var(--paper);font-family:var(--kai);font-size:17px;letter-spacing:.06em}
 .bw:hover{background:var(--hl)}
@@ -57,7 +64,7 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 :root[data-bw=on] .text.vb{line-height:2.35;margin-bottom:1.15em;text-align:justify;text-justify:inter-character}
 :root[data-bw=on][data-zy=off] .text.vb{line-height:1.95}
 :root[data-bw=on][data-py=on] .text.vb{line-height:2.9}
-:root[data-bw=on] .vb :is(.verse,.s,.ln){display:inline;padding-left:0;text-indent:0}
+:root[data-bw=on] .vb :is(.verse,.s,.ln,.sg,.lead){display:inline;padding-left:0;margin-left:0;text-indent:0;white-space:normal}
 :root[data-bw=on] .vb :is(.p,.dm){display:none}
 .title h1{font-family:var(--kai);font-weight:400;font-size:clamp(40px,7vw,60px);line-height:1.05;letter-spacing:.12em;margin:0}
 
@@ -252,6 +259,28 @@ let manifest=null, chap=null, cur=-1, pinned=false;
 const fine=matchMedia('(hover:hover) and (pointer:fine)');
 const wide=matchMedia('(min-width:1080px)');
 
+/* verse (道德經): one statement per line where every line of the chapter fits the column; otherwise fold each line at its turn.
+   Measured, not guessed from the device: the panel, zhuyin, pinyin and text size all change what fits */
+const layoutVerse=box=>{
+ if(!box||!chap||!chap.verse)return;
+ const all=q=>[...box.querySelectorAll(q)];
+ all('.sg,.lead').forEach(e=>e.style.minWidth='');
+ box.classList.add('vwide');
+ if(root.dataset.bw==='on'&&box.classList.contains('vb'))return;
+ const level=els=>{const w=Math.max(0,...els.map(e=>e.getBoundingClientRect().width));els.forEach(e=>e.style.minWidth=Math.ceil(w)+'px');};
+ const stanzas=box.classList.contains('vb')?all('.verse'):[box];
+ for(const p of stanzas){
+  const lines=[...p.querySelectorAll('.ln')];
+  level([...p.querySelectorAll('.lead')]);
+  level(lines.filter(l=>l.children.length>1).map(l=>l.children[0]));
+ }
+ const room=box.getBoundingClientRect().width;
+ if(all('.ln').some(l=>[...l.children].reduce((n,e)=>n+e.getBoundingClientRect().width,0)>room)){
+  box.classList.remove('vwide');all('.sg').forEach(e=>e.style.minWidth='');
+ }
+};
+const layoutAll=()=>{layoutVerse($('.text.vb'));layoutVerse($('#card .orig'));};
+
 /* settings */
 const setSeg=(seg,v)=>seg.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));
 const apply=()=>{
@@ -260,6 +289,7 @@ const apply=()=>{
  if(st.fs) root.style.setProperty('--fs',st.fs+'px'); else root.style.removeProperty('--fs');
  $('#zySeg').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v==='zy'?zyOn:b.dataset.v==='py'?pyOn:(!zyOn&&!pyOn)));
  setSeg($('#fontSeg'),st.font||'song');
+ layoutAll();
 };
 /* 注／拼, 宋／楷 and A−/A+ reflow the whole text: return to the highlighted sentence, or with none, to the character at the top of the screen */
 let held=null; // the character held last time, reused until the reader scrolls so flipping back returns exactly
@@ -297,6 +327,9 @@ $('#fsUp').onclick=()=>{st.fs=Math.min(44,curFs()+2);save();keepPlace(apply);};
 $('#fsDown').onclick=()=>{st.fs=Math.max(18,curFs()-2);save();keepPlace(apply);};
 apply();
 
+{let w=0;new ResizeObserver(()=>{const n=$('#main').clientWidth;if(n!==w){w=n;layoutAll();}}).observe($('#main'));}
+if(document.fonts)document.fonts.addEventListener('loadingdone',layoutAll);
+
 /* zhuyin */
 const zyHTML=z=>{
  if(!z) return '';
@@ -310,18 +343,26 @@ const OPEN='「『（《〈“‘〔';
 const punct=c=>'<span class="p'+('〔〕'.includes(c)?' fl':'')+'">'+esc(c)+'</span>';
 const charsHTML=(chars,end='')=>{
  // group each character with the punctuation around it so a line never starts with a comma or ends with an opening quote
- const groups=[],cuts=[];let pre='';
+ const groups=[],marks=[];let pre='';
  for(const o of chars){
+  if(o.al)marks.push([groups.length,'lead']);
   if(o.zhuyin){groups.push(pre+'<span class="ch'+(o.fill?' fl':'')+'" data-c="'+esc(o.c)+'"><span class="hc">'+(o.pinyin?'<span class="py" aria-hidden="true">'+esc(o.pinyin)+'</span>':'')+'<span class="h">'+esc(o.c)+'</span></span>'+zyHTML(o.zhuyin)+'</span>');pre='';}
   else if(OPEN.includes(o.c)){pre+=punct(o.c);}
   else if(groups.length){groups[groups.length-1]+=punct(o.c);}
   else{pre+=punct(o.c);}
-  if(o.br)cuts.push(groups.length);
+  if(o.br)marks.push([groups.length,o.br]);
  }
  if(pre)groups.push(pre);
- const out=a=>a.map(g=>'<span class="g">'+g+'</span>').join('');
- if(!chap||!chap.verse) return out(groups)+end;
- return [...cuts,groups.length].map((c,i,a)=>'<span class="ln">'+out(groups.slice(i?a[i-1]:0,c))+(i===a.length-1?end:'')+'</span>').join('');
+ const out=(a,b)=>groups.slice(a,b).map(g=>'<span class="g">'+g+'</span>').join('');
+ if(!chap||!chap.verse) return out(0)+end;
+ // verse: lines (.ln) of one or more halves (.sg); .lead is what stands before an aligned start, often empty
+ let h='<span class="ln"><span class="sg">',at=0;
+ for(const [n,k] of marks){
+  if(k==='lead')h+='<span class="lead">'+out(at,n)+'</span>';
+  else h+=out(at,n)+'</span>'+(k==='line'?'</span><span class="ln">':'')+'<span class="sg">';
+  at=n;
+ }
+ return h+out(at)+end+'</span></span>';
 };
 
 /* chapter menu */
@@ -354,6 +395,7 @@ const renderChapter=()=>{
   '<div class="colophon"><div><b>底本</b>　'+esc(src.text)+'</div><div><b>注疏</b>　'+esc(src.commentary)+'</div><div><b>注音</b>　'+esc(src.zhuyin)+'</div><div><b>拼音</b>　由上列已核對的注音逐音節轉成漢語拼音（不從漢字另行推斷），再與教育部辭典所列拼音逐一比對。</div><div><b>繁簡</b>　側欄的簡體由 OpenCC（opencc-js）自臺灣繁體轉換；正文、字卡與所引教育部釋義一律繁體。</div><div><b>字卡</b>　教育部《重編國語辭典修訂本》，CC BY-ND 3.0 TW；中文釋義原文照錄，英文為本書所加。</div><div><b>字型</b>　全字庫正楷體（TW-Kai），國家發展委員會，政府資料開放授權條款第1版。</div><div>白話與英文為本書自譯。</div><div><a href="credits.html">來源與授權・Sources and licences</a></div></div>';
  if(chap.verse)$('#bw').onclick=()=>{st.bw=!st.bw;save();$('#bw').setAttribute('aria-pressed',st.bw);keepPlace(apply);};
  document.title=chap.title+'・'+bk.title+' Reader';
+ layoutVerse($('.text.vb'));
  shown=null; renderMenu(); cur=-1; pinned=false; renderPanel();
 };
 const sEl=i=>document.querySelector('.text .s[data-i="'+i+'"]');
@@ -376,6 +418,7 @@ const renderPanel=()=>{
  if(s.disputed) h+='<div class="disp"><h3>爭議</h3><p>'+esc(s.disputed_note)+'</p>'+(s.disputed_note_en?'<p class="en" lang="en">'+esc(s.disputed_note_en)+'</p>':'')+'</div>';
  if(s.commentary) h+='<div class="sec cm"><h3>注疏</h3><p>'+esc(s.commentary)+'</p>'+(s.commentary_en?'<p class="en" lang="en">'+esc(s.commentary_en)+'</p>':'')+'</div>';
  card.innerHTML=h;
+ layoutVerse(card.querySelector('.orig'));
  $('#prev').disabled=cur===0; $('#next').disabled=cur===chap.sentences.length-1;
  $('#prev').onclick=()=>step(-1); $('#next').onclick=()=>step(1); 
  $('#copy').onclick=()=>copyText(origText()||s.text,$('#copy'));

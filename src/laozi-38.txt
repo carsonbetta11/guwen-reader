@@ -1,10 +1,11 @@
 # 道德經 第三十八章（馬王堆帛書乙本） authoring source. Built by build.py.
 # Same block format as 03-yangshengzhu.txt. 〔〕 = characters lost or cancelled in 乙本 and supplied from another copy.
-# / in T = line break (our own, guide §11); @p = stanza.
+# In T (our own arrangement, guide §11): / = end of a line; ~ = the turn inside a line, where it folds on a narrow screen;
+# ^ = line up here with the other ^ lines of the stanza; @p = stanza.
 ---
 
 @p1
-T: 上德不德，/是以有德；/下德不失德，/是以无德。
+T: 上德不德，~是以有德；/下德不失德，~是以无德。
 Z: ㄕㄤˋ ㄉㄜˊ ㄅㄨˋ ㄉㄜˊ ㄕˋ ㄧˇ ㄧㄡˇ ㄉㄜˊ ㄒㄧㄚˋ ㄉㄜˊ ㄅㄨˋ ㄕ ㄉㄜˊ ㄕˋ ㄧˇ ㄨˊ ㄉㄜˊ
 B: 上等的德不把德當作德，所以有德；下等的德不肯放開德，所以沒有德。
 E: Highest virtue makes nothing of its virtue, and so it has virtue; lower virtue will not let virtue go, and so it has none.
@@ -18,7 +19,7 @@ DE: 不德 is explained in three ways. Han Feizi ("Explaining Laozi") speaks of 
 
 ---
 @p2
-T: 上德无為，/而无以為也。
+T: 上德无為，~而无以為也。
 Z: ㄕㄤˋ ㄉㄜˊ ㄨˊ ㄨㄟˊ ㄦˊ ㄨˊ ㄧˇ ㄨㄟˊ ㄧㄝˇ
 B: 上等的德無所作為，而且不為了什麼。
 E: Highest virtue does nothing, and does it for the sake of nothing.
@@ -30,7 +31,7 @@ C: 韓非子：「虛者，謂其意無所制也。」一個人若時時想著�
 CE: Han Feizi: "To be empty means that one's intent is not controlled by anything." Someone who is always thinking about being empty and doing nothing is tied up by "emptiness", and so is not empty. True non-action does not even hold on to the thought "I must not act".
 
 ---
-T: 上仁為之，/而无以為也。
+T: 上仁為之，~而无以為也。
 Z: ㄕㄤˋ ㄖㄣˊ ㄨㄟˊ ㄓ ㄦˊ ㄨˊ ㄧˇ ㄨㄟˊ ㄧㄝˇ
 B: 上等的仁有所作為，卻不為了什麼。
 E: Highest humaneness does something, yet for the sake of nothing.
@@ -41,7 +42,7 @@ C: 嚴遵形容上仁之君：「德流四海，有而不取。」仁比德低�
 CE: Yan Zun on the ruler of highest humaneness: "His virtue flows to the four seas; he has, but does not take." Humaneness stands below virtue because it already has to act; but it asks for nothing in acting, so it still comes before rightness and ritual.
 
 ---
-T: 上〔義〕為之，/而有以為也。
+T: 上〔義〕為之，~而有以為也。
 Z: ㄕㄤˋ ㄧˋ ㄨㄟˊ ㄓ ㄦˊ ㄧㄡˇ ㄧˇ ㄨㄟˊ ㄧㄝˇ
 B: 上等的義有所作為，而且是為了什麼才做的。
 E: Highest rightness does something, and for the sake of something.
@@ -52,7 +53,7 @@ D: 各本文字相同，但「為了什麼」講法不同。韓非子說是為�
 DE: The texts agree in wording, but the commentators differ on what the "something" is. For Han Feizi it is what is fitting: ruler and minister, father and son, friend and friend each have their proper duties, and one "acts because it is fitting", which is a good reason. For Wang Bi it is taking sides: when love cannot reach everyone, people "are angry at the crooked and protect the straight, help that one and attack this one". Heshang Gong is the harshest and makes it self-interest: "he acts for himself, kills people to build up his awe, and harms those below to provide for himself". Yan Zun, by contrast, praises the ruler of highest rightness as "awesome but not violent, gentle but not lax", with none of Heshang Gong's blame. Our 白話 says only "for something" and does not decide between them. In context, rightness stands one step below humaneness because it acts for a reason.
 
 ---
-T: 上禮為之，/而莫之應也，/則攘臂而乃之。
+T: 上禮為之，~而莫之應也，/則攘臂而乃之。
 Z: ㄕㄤˋ ㄌㄧˇ ㄨㄟˊ ㄓ ㄦˊ ㄇㄛˋ ㄓ ㄧㄥˋ ㄧㄝˇ ㄗㄜˊ ㄖㄤˊ ㄅㄧˋ ㄦˊ ㄖㄥˊ ㄓ
 B: 上等的禮有所作為，而沒有人回應它，就捲起袖子、伸出胳膊去拉人。
 E: Highest ritual does something, and when no one responds, it bares its arms and hauls them in.
@@ -64,7 +65,7 @@ DE: The commentators take opposite views of the one who bares his arms. Han Feiz
 
 ---
 @p3
-T: 故失道而后德，/失德而句仁，/失仁而句義，/失義而句禮。
+T: 故^失道而后德，/^失德而句仁，/^失仁而句義，/^失義而句禮。
 Z: ㄍㄨˋ ㄕ ㄉㄠˋ ㄦˊ ㄏㄡˋ ㄉㄜˊ ㄕ ㄉㄜˊ ㄦˊ ㄏㄡˋ ㄖㄣˊ ㄕ ㄖㄣˊ ㄦˊ ㄏㄡˋ ㄧˋ ㄕ ㄧˋ ㄦˊ ㄏㄡˋ ㄌㄧˇ
 B: 所以失去了道，然後才有德；失去了德，然後才有仁；失去了仁，然後才有義；失去了義，然後才有禮。
 E: So lose the Way, and virtue comes after; lose virtue, and humaneness comes after; lose humaneness, and rightness comes after; lose rightness, and ritual comes after.
@@ -77,7 +78,7 @@ CE: Wang Bi: "Unable to practice non-action, they prize giving widely; unable to
 
 ---
 @p4
-T: 夫禮者，/忠信之泊也，/而亂之首也。
+T: 夫禮者，/忠信之泊也，~而亂之首也。
 Z: ㄈㄨˊ ㄌㄧˇ ㄓㄜˇ ㄓㄨㄥ ㄒㄧㄣˋ ㄓ ㄅㄛˊ ㄧㄝˇ ㄦˊ ㄌㄨㄢˋ ㄓ ㄕㄡˇ ㄧㄝˇ
 B: 說到禮，那是忠信變薄了的樣子，也是禍亂的開端。
 E: As for ritual, it is what loyalty and trust look like once they have grown thin, and it is where disorder starts.
@@ -89,7 +90,7 @@ C: 韓非子：「眾人之為禮也，人應則輕歡，不應則責怨。」�
 CE: Han Feizi: "When ordinary people practice ritual, they are lightly pleased if others respond, and blame and resent them if they do not." I was polite and you did not return it: blame follows, and quarrels begin there. Heshang Gong: "Ritual holds substance cheap and prizes adornment."
 
 ---
-T: 前識者，/道之華也，/而愚之首也。
+T: 前識者，/道之華也，~而愚之首也。
 Z: ㄑㄧㄢˊ ㄕˋ ㄓㄜˇ ㄉㄠˋ ㄓ ㄏㄨㄚ ㄧㄝˇ ㄦˊ ㄩˊ ㄓ ㄕㄡˇ ㄧㄝˇ
 B: 所謂「前識」，也就是事情還沒來就搶先認定，是道的花朵，也是愚昧的開端。
 E: Presuming to know things before they come is the flower of the Way, and it is where folly starts.

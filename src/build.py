@@ -1,0 +1,87 @@
+import json, re, sys, os, unicodedata
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pinyin import zy2py  # pinyin is derived from the verified zhuyin, never from the characters
+SRC = sys.argv[1]; OUT = sys.argv[2]; META = json.load(open(sys.argv[3]))
+BOPO = re.compile(r'^˙?[ㄅ-ㄩㆠ-ㆿ]{1,3}[ˊˇˋ]?$')
+def is_han(ch):
+    return unicodedata.category(ch) == 'Lo' and not ('㄀' <= ch <= 'ㄯ')
+sents, para, cur, errs = [], 0, None, []
+def flush():
+    global cur
+    if cur and cur.get('T'):
+        sents.append(cur)
+    cur = None
+for raw in open(SRC, encoding='utf-8'):
+    line = raw.rstrip('\n')
+    if line.startswith('#') or not line.strip():
+        continue
+    if line.startswith('@p'):
+        flush(); para = int(line[2:]); continue
+    if line.strip() == '---':
+        flush(); continue
+    if cur is None: cur = {'p': para, 'N': []}
+    k, _, v = line.partition(': ')
+    v = v.strip()
+    if k == 'N':
+        parts = v.split('|')
+        if len(parts) != 4 or not parts[3].strip(): errs.append(f'bad note (need term|zhuyin|gloss|gloss_en): {v[:40]}')
+        else: cur['N'].append({'term': parts[0], 'zhuyin': parts[1], 'pinyin': zy2py(parts[1]), 'gloss': parts[2], 'gloss_en': parts[3].strip()})
+    elif k in ('T','Z','B','E','D','DE','C','CE'):
+        cur[k] = v
+    else:
+        errs.append(f'bad line: {line[:40]}')
+flush()
+out = []
+for i, s in enumerate(sents, 1):
+    sid = f"{META['id']}-{i:03d}"
+    zs = s.get('Z','').split()
+    for z in zs:
+        if not BOPO.match(z): errs.append(f'{sid} bad zhuyin {z}')
+    chars, zi = [], 0
+    for ch in s['T']:
+        if is_han(ch):
+            z = zs[zi] if zi < len(zs) else '?'; zi += 1
+            chars.append({'c': ch, 'zhuyin': z, 'pinyin': zy2py(z) if BOPO.match(z) else ''})
+        else:
+            chars.append({'c': ch, 'zhuyin': ''})
+    if zi != len(zs): errs.append(f'{sid} count mismatch: {zi} han vs {len(zs)} zhuyin :: {s["T"]}')
+    for k in ('B','E'):
+        if not s.get(k): errs.append(f'{sid} missing {k}')
+    for n in s['N']:
+        nz = n['zhuyin'].replace('、',' ').split()
+        hans = [c for c in n['term'] if is_han(c)]
+        if len(nz) != len(hans): errs.append(f'{sid} note zhuyin count {n["term"]}')
+        else:
+            # note zhuyin must agree with the sentence's zhuyin when the term occurs verbatim
+            pass
+    rec = {'id': sid, 'paragraph': s['p'], 'text': s['T'], 'chars': chars,
+           'baihua': s['B'], 'english': s['E'], 'notes': s['N'],
+           'disputed': bool(s.get('D')), 'disputed_note': s.get('D', '')}
+    if s.get('D'):
+        if not s.get('DE'): errs.append(f'{sid} disputed note without DE (English)')
+        rec['disputed_note_en'] = s.get('DE', '')
+    elif s.get('DE'): errs.append(f'{sid} DE without D')
+    if s.get('C'):
+        rec['commentary'] = s['C']
+        if not s.get('CE'): errs.append(f'{sid} commentary without CE (English)')
+        rec['commentary_en'] = s.get('CE', '')
+    elif s.get('CE'): errs.append(f'{sid} CE without C')
+    out.append(rec)
+# consistency: note zhuyin vs text zhuyin for terms that appear contiguously in the sentence
+for rec in out:
+    hz = [(c['c'], c['zhuyin']) for c in rec['chars'] if c['zhuyin']]
+    hs = ''.join(c for c, _ in hz)
+    for n in rec['notes']:
+        term = ''.join(c for c in n['term'] if is_han(c))
+        nz = n['zhuyin'].replace('、',' ').split()
+        if not term or len(nz) != len(term): continue
+        occ = [p for p in range(len(hs)) if hs.startswith(term, p)]
+        if occ and not any([z for _, z in hz[p:p+len(term)]] == nz for p in occ):
+            errs.append(f"{rec['id']} note/text zhuyin differ for {n['term']}: {nz}")
+doc = dict(META); doc['sentences'] = out
+doc['paragraph_count'] = max(r['paragraph'] for r in out)
+json.dump(doc, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+han = ''.join(c['c'] for r in out for c in r['chars'] if c['zhuyin'])
+print('sentences', len(out), 'han chars', len(han), 'disputed', sum(r['disputed'] for r in out))
+print('\n'.join(errs) if errs else 'NO ERRORS')
+open(SRC.replace('.txt','') + '.han.txt', 'w').write(han)

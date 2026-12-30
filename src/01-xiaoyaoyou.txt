@@ -1,0 +1,877 @@
+# 逍遙遊 authoring source. Built into chapters/01-xiaoyaoyou.json by build.py.
+# Block format: @pN starts paragraph N. Each sentence block:
+#   T: text   Z: zhuyin, one syllable per Han character, space separated
+#   B: 白話   E: English   N: term|zhuyin|gloss|English definition + usage note (repeatable)
+#   D: disputed note (marks the sentence disputed)   C: 注疏 note   CE: English translation of the C note
+#   DE: English translation of the D note (required when D is present)
+# Blocks are separated by a line with ---
+
+@p1
+T: 北冥有魚，其名為鯤。
+Z: ㄅㄟˇ ㄇㄧㄥˊ ㄧㄡˇ ㄩˊ ㄑㄧˊ ㄇㄧㄥˊ ㄨㄟˊ ㄎㄨㄣ
+B: 北方的大海裡有一條魚，牠的名字叫做「鯤」。
+E: In the dark sea of the north there is a fish, and its name is Kun.
+N: 冥|ㄇㄧㄥˊ|古今字：冥 → 溟。這裡指大海，讀ㄇㄧㄥˊ，兩字同音。「冥」本來是幽暗的意思；北方的海又深又暗、望不到邊，所以叫「冥」，後來加上水旁寫成「溟」，專指海。證據：《釋文》說「本亦作溟」，又引嵇康「取其溟漠無涯也」、梁簡文帝「窅冥無極」、東方朔《十洲記》「水黒色謂之冥海」，都從「幽暗」解釋這個名字；成疏則直接寫「溟」：「溟，猶海也，取其溟漠無涯」。教育部辭典「冥」字「海」義正引本句。所以「北冥」是北方幽深無邊的大海（the dark northern sea）。|Older form: 冥 → 溟. The vast dark sea; read ㄇㄧㄥˊ. Usage: 冥 means "dark"; the sea was named for its darkness, and the water radical was added later to give 溟, "sea".
+N: 鯤|ㄎㄨㄣ|傳說中的大魚。《釋文》引崔譔說「鯤當為鯨」（鯤應該是鯨），簡文帝同意。後世更常見的說法正好相反：《爾雅》說「鯤」是魚子，本來是極小的東西。宋末元初羅勉道《南華真經循本》說「莊子乃以至小為至大，此便是滑稽之開端」；清代郭慶藩《莊子集釋》引方以智，也說「鯤本小魚之名，莊子用為大魚之名」。照這個說法，全書第一個登場的動物，名字就在打破大小的分別。|Kun, a giant fish of legend. Usage: some early readers took it to mean the whale (鯨). Many later readers point out that in old dictionaries 鯤 means fish roe: Luo Miandao (late Song to early Yuan) and Fang Yizhi (Ming-Qing) say Zhuangzi playfully gives the tiniest fish's name to the biggest fish, so that the first creature in the book already breaks down the line between small and great.
+N: 其|ㄑㄧˊ|代詞，「牠的」。|Pronoun, "its". Usage: in classical Chinese 其 is the usual possessive for a third person.
+N: 為|ㄨㄟˊ|是、叫做。|To be; to be called. Usage: 名為 = "is named".
+C: 郭象在篇首就點明全篇主旨：「小大雖殊，而放於自得之場，則物任其性……逍遙一也」，大的小的雖然不同，只要各自安於本性，逍遙是一樣的。
+CE: Right at the opening, Guo Xiang states the theme of the whole chapter: "Though small and great differ, if each is let go into the sphere where it is content in itself, each thing follows its own nature … and their ease is one and the same." Big things and small things differ, but as long as each rests in its own nature, the ease they reach is the same.
+---
+T: 鯤之大，不知其幾千里也，化而為鳥，其名為鵬。
+Z: ㄎㄨㄣ ㄓ ㄉㄚˋ ㄅㄨˋ ㄓ ㄑㄧˊ ㄐㄧˇ ㄑㄧㄢ ㄌㄧˇ ㄧㄝˇ ㄏㄨㄚˋ ㄦˊ ㄨㄟˊ ㄋㄧㄠˇ ㄑㄧˊ ㄇㄧㄥˊ ㄨㄟˊ ㄆㄥˊ
+B: 鯤的巨大，不知道有幾千里長；牠變化成一隻鳥，名字叫做「鵬」。
+E: How vast the Kun is, no one knows how many thousand li. It changes and becomes a bird, and its name is Peng.
+N: 之|ㄓ|放在主語和謂語之間，取消句子的獨立性：「鯤之大」＝「鯤的大」（the bigness of the Kun）。|Placed between subject and predicate, it turns a sentence into a phrase. Usage: 鯤之大 = "the bigness of the Kun".
+N: 幾|ㄐㄧˇ|多少。《釋文》：「居豈反」。|How many. Usage: 幾千里 = "how many thousand li".
+N: 鵬|ㄆㄥˊ|大鳥。《釋文》引崔譔說「鵬即古鳳字」，又引《說文》說「朋」和「鵬」都是古文的「鳳」字。|Peng, a giant bird. Usage: early sources say 鵬 is an old form of 鳳 (phoenix).
+N: 化|ㄏㄨㄚˋ|變化、轉化。魚化為鳥，是全篇第一個「變」。|To change, transform. Usage: the fish turning into a bird is the chapter's first transformation.
+C: 成玄英疏：「故化魚為鳥，欲明變化之大理也。」郭象則提醒讀者不必追問鯤鵬是否真有其物：「達觀之士，宜要其會歸而遺其所寄」，要抓住寓意，放下寄託的故事。
+CE: Cheng Xuanying: "So the fish is changed into a bird to make clear the great principle of change." Guo Xiang warns readers not to ask whether Kun and Peng really exist: "One who sees broadly should grasp where the story leads and let go of what it is lodged in." Hold on to the meaning and set aside the story that carries it.
+---
+T: 鵬之背，不知其幾千里也，怒而飛，其翼若垂天之雲。
+Z: ㄆㄥˊ ㄓ ㄅㄟˋ ㄅㄨˋ ㄓ ㄑㄧˊ ㄐㄧˇ ㄑㄧㄢ ㄌㄧˇ ㄧㄝˇ ㄋㄨˋ ㄦˊ ㄈㄟ ㄑㄧˊ ㄧˋ ㄖㄨㄛˋ ㄔㄨㄟˊ ㄊㄧㄢ ㄓ ㄩㄣˊ
+B: 鵬的背，不知道有幾千里寬；牠奮力振翅高飛，翅膀就像垂掛在天邊的雲。
+E: The back of the Peng, no one knows how many thousand li across. Rousing itself, it flies, and its wings are like clouds hanging from the sky.
+N: 怒|ㄋㄨˋ|奮發、鼓足力氣（不是生氣）。教育部辭典此義正引本句。成疏：「鼓怒翅翼，奮迅毛衣。」|To summon one's strength, to rouse oneself (not "to be angry"). Usage: the 教育部 dictionary quotes this very line for this sense.
+N: 若|ㄖㄨㄛˋ|像、如同。|Like, as. Usage: A 若 B = "A is like B".
+N: 垂天之雲|ㄔㄨㄟˊ ㄊㄧㄢ ㄓ ㄩㄣˊ|《釋文》引司馬彪：「若雲垂天旁」；崔譔：「垂猶邊也」，像天邊一整面的雲。|Clouds hanging at the edge of the sky. Usage: 垂 here was read as "edge", so the wings are like a whole sheet of cloud along the horizon.
+N: 垂|ㄔㄨㄟˊ|照字面是「垂掛」：《釋文》引司馬彪「若雲垂天旁」，本書白話「垂掛在天邊的雲」依此。崔譔則解作「邊」：「垂猶邊也，其大如天一面雲也」。這不是假借：教育部辭典「垂」字本來就有「旁邊」一義；只有解作「邊疆」時才注明通「陲」。兩說意思也相連：天的邊緣，正是看起來往下垂的地方。|To hang down; or, for Cui Zhuan, "edge". Usage: not a loan, since "edge, side" is one of 垂's own senses. This book follows Sima Biao: "clouds hanging at the side of the sky".
+---
+T: 是鳥也，海運，則將徙於南冥。南冥者，天池也。
+Z: ㄕˋ ㄋㄧㄠˇ ㄧㄝˇ ㄏㄞˇ ㄩㄣˋ ㄗㄜˊ ㄐㄧㄤ ㄒㄧˇ ㄩˊ ㄋㄢˊ ㄇㄧㄥˊ ㄋㄢˊ ㄇㄧㄥˊ ㄓㄜˇ ㄊㄧㄢ ㄔˊ ㄧㄝˇ
+B: 這隻鳥，在海水翻騰運轉的時候，就要遷徙到南方的大海去。南方的大海，就是天然的大池。
+E: This bird, when the sea heaves and turns, sets out to move to the dark sea of the south. The southern dark sea is the Pool of Heaven.
+N: 是|ㄕˋ|指示代詞「這」。成疏：「是，指斥也。」|Demonstrative "this". Usage: in classical Chinese 是 usually means "this", not the modern copula "is".
+N: 海運|ㄏㄞˇ ㄩㄣˋ|見下方爭議說明。|"The sea moves". Usage: see the dispute note below for the two readings.
+N: 則|ㄗㄜˊ|就、便。|Then, thereupon. Usage: links a condition to what follows.
+N: 徙|ㄒㄧˇ|遷移。|To move, migrate.
+N: 天池|ㄊㄧㄢ ㄔˊ|天然形成的大池，指大海。成疏：「大海洪川，原夫造化，非人所作，故曰天池也。」|The Pool of Heaven: a pool made by nature, meaning the great sea. Usage: 天 here means "natural, not man-made".
+N: 南冥|ㄋㄢˊ ㄇㄧㄥˊ|古今字：冥 → 溟。「南冥」是南方的大海，與首句「北冥」的「冥」相同。成疏寫作「南溟」。|Older form: 冥 → 溟. The southern sea. Usage: the same 冥 as in 北冥 in the first sentence.
+D: 「海運」怎麼解，古注不同。《釋文》引司馬彪：「運，轉也」，指海水翻動（海動時會起大風，鵬乘風而去）；向秀則說「非海不行，故曰海運」，意思是鵬沿著海上飛行；簡文帝又說「運，徙也」。後世大致沿著這兩條路走。一派主張海動起風：宋代林希逸《莊子口義》說「海運者，海動也」，並引當時海邊俗歌有「六月海動」的話，「海動必有大風」；宋末元初羅勉道《南華真經循本》說「颶將起則海氣動，故徙以避之」，是颶風要來了，鵬遷徙是為了避開風災；近人王叔岷《莊子校詮》也主張是大風使海動盪。另一派把「運」解作「行」：清代王先謙《莊子集解》說「行於海上，故曰海運」；清代郭慶藩《莊子集釋》則說是鵬「運行不息於海」。本書白話採「海水運轉」的讀法，與成玄英「若不海中運轉，無以自致高昇」相合。
+DE: The early commentators disagree on what 海運 ("the sea moves") means. The Shiwen quotes Sima Biao: "運 means to turn", i.e. the sea heaves and churns (when the sea moves, great winds rise, and the Peng rides them away). Xiang Xiu says instead: "It cannot travel except over the sea, so it says 'sea-moving'", i.e. the Peng flies along over the sea. Emperor Jianwen of Liang offers a third reading: "運 means to migrate." Later readers mostly follow one of the first two paths. Some take it as the sea stirring and raising wind: Lin Xiyi (Song) says "海運 means the sea stirs", cites a seaside folk song of his day about "the sea stirring in the sixth month", and adds "when the sea stirs there must be a great wind"; Luo Miandao (late Song to early Yuan) says "when a typhoon is about to rise the air over the sea stirs, so it moves away to avoid it"; for him the Peng is fleeing the storm; the modern scholar Wang Shumin also takes it as a great wind stirring the sea. Others read 運 as "to travel": Wang Xianqian (Qing) says "it travels over the sea, so it says 海運", and Guo Qingfan (Qing) says the Peng "travels without rest over the sea". Our 白話 takes the "sea turning over" reading, which fits Cheng Xuanying: "if there were no turning in the sea, it would have no way to rise high on its own."
+C: 郭象注：「非溟海不足以運其身，非九萬里不足以負其翼」，大物必生於大處，這是自然，不是鵬好奇求遠。
+CE: Guo Xiang: "Nothing but the dark sea is big enough to move its body; nothing but ninety thousand li is enough to bear its wings." A great creature is born in a great place; this is just how things are, not the Peng seeking the strange and the far.
+---
+T: 齊諧者，志怪者也。
+Z: ㄑㄧˊ ㄒㄧㄝˊ ㄓㄜˇ ㄓˋ ㄍㄨㄞˋ ㄓㄜˇ ㄧㄝˇ
+B: 《齊諧》這部書，是專門記載怪異事情的。
+E: The Qi Xie is a record of marvels.
+N: 齊諧|ㄑㄧˊ ㄒㄧㄝˊ|《釋文》：司馬彪、崔譔都說是人名，簡文帝說是書名。成疏兩說並存：「姓齊，名諧，人姓名也。亦言書名也。」後世仍分兩派：清代俞樾主張是人名，理由是下文說「諧之言曰」，「若是書名，不得但稱諧」；宋代林希逸主張是書名，並疑心這部書也是莊子編出來的；宋末元初羅勉道也主張是書名，說是「齊人諧謔之書」，即齊國人的笑話書，與成疏所記「齊國有此俳諧之書也」一說相同。|Qi Xie. Usage: early commentators disagree whether it is a person's name or the title of a book. Later readers stay divided: Yu Yue (Qing) says a person, because the next line shortens it to 諧; Lin Xiyi (Song) says a book, perhaps invented by Zhuangzi; Luo Miandao (late Song to early Yuan) also says a book, a book of jokes from the state of Qi, as Cheng Xuanying had already mentioned.
+N: 志|ㄓˋ|古今字：志 → 誌。記載、記錄，讀ㄓˋ，兩字同音。「志」本是心裡的意向，也指記在心裡，再引申為用文字記下來；後來加上言旁寫成「誌」，專門表示「記」（日誌、雜誌）。證據：《釋文》：「志，記也；怪，異也。」教育部辭典「志」字「記載、記錄」義說通「誌」。|Older form: 志 → 誌. To record. Usage: 志 is "what the heart holds", hence "keep in mind, write down"; the speech radical was added later for "record". 志怪 = "to record strange things".
+N: ……者，……也|ㄓㄜˇ ㄧㄝˇ|文言最典型的判斷句：「A者，B也」＝「A是B」。|The classic pattern for "A is B". Usage: A者，B也 = "A is B"; there is no verb "to be".
+---
+T: 諧之言曰：「鵬之徙於南冥也，水擊三千里，摶扶搖而上者九萬里，
+Z: ㄒㄧㄝˊ ㄓ ㄧㄢˊ ㄩㄝ ㄆㄥˊ ㄓ ㄒㄧˇ ㄩˊ ㄋㄢˊ ㄇㄧㄥˊ ㄧㄝˇ ㄕㄨㄟˇ ㄐㄧˊ ㄙㄢ ㄑㄧㄢ ㄌㄧˇ ㄊㄨㄢˊ ㄈㄨˊ ㄧㄠˊ ㄦˊ ㄕㄤˋ ㄓㄜˇ ㄐㄧㄡˇ ㄨㄢˋ ㄌㄧˇ
+B: 書上說：「鵬遷往南海的時候，先在水面上拍打翅膀，一路奔行三千里；然後盤旋著乘上旋風，直上九萬里的高空，
+E: The Xie says: "When the Peng moves to the southern dark sea, it beats along the water for three thousand li, then spirals up on the whirlwind to a height of ninety thousand li,
+N: 曰|ㄩㄝ|說。|To say. Usage: introduces a quotation.
+N: 水擊|ㄕㄨㄟˇ ㄐㄧˊ|拍擊水面。《釋文》引崔譔：「將飛舉翼擊水踉蹌也」，起飛前要先在水上奔跑拍打。|To beat the water. Usage: before taking off the bird runs along the surface, slapping it with its wings.
+N: 摶|ㄊㄨㄢˊ|盤旋而上、憑藉。《釋文》字頭寫作「搏」，但注「徒端反」，仍讀如「摶」；並引司馬彪「搏飛而上」、崔譔「拊翼徘徊而上」。成疏：「摶，鬬也。」教育部辭典取「憑藉」義引本句。後世也有兩說：清代郭慶藩解「摶」為聚合，「言專聚風力而高舉也」；近人王叔岷《莊子校詮》引章太炎的說法，認為風不能「摶」，字應作「搏」（ㄅㄛˊ，拍擊），並贊成這個說法，這樣就是拍擊著旋風往上飛。|To circle upward; to ride on. Usage: some editions write 搏, but the old sound gloss still points to the reading of 摶. Later views: Guo Qingfan (Qing) explains 摶 as "gathering up" the force of the wind; the modern scholar Zhang Taiyan, quoted with approval by Wang Shumin, holds that the right character is 搏 (ㄅㄛˊ), "to beat", so the Peng beats against the whirlwind as it climbs.
+N: 扶搖|ㄈㄨˊ ㄧㄠˊ|由下往上盤旋的暴風。《釋文》引《爾雅》：「扶搖謂之飈。」成疏：「扶搖，旋風也。」|A whirlwind spiralling upward.
+N: 上|ㄕㄤˋ|動詞，往上升。《釋文》注「時掌反」（古讀上聲），今依國語一律讀ㄕㄤˋ。|To rise, go up (verb). Usage: the old reading was the rising tone; Mandarin reads ㄕㄤˋ throughout.
+N: 者|ㄓㄜˇ|放在數量前，指「上升的高度」：「而上者九萬里」＝上升的，有九萬里。|Placed before a measure, "the amount that…". Usage: 上者九萬里 = "what it rises is ninety thousand li".
+N: 南冥|ㄋㄢˊ ㄇㄧㄥˊ|古今字：冥 → 溟。南方的大海，見首句「北冥」。|Older form: 冥 → 溟. The southern sea, as above.
+---
+T: 去以六月息者也。」
+Z: ㄑㄩˋ ㄧˇ ㄌㄧㄡˋ ㄩㄝˋ ㄒㄧˊ ㄓㄜˇ ㄧㄝˇ
+B: 一飛離開就是六個月，到了才停下來休息。」
+E: and it goes, with six months' flight before it rests."
+N: 去|ㄑㄩˋ|離開（古義），不是現代「前往」的意思。|To leave (the old sense), not modern "to go to". Usage: in classical Chinese 去 usually means "go away from".
+N: 以|ㄧˇ|憑、用；這裡帶出時間「六月」。|By, with; here it brings in a span of time. Usage: 以六月 = "by six months".
+N: 息|ㄒㄧˊ|休息、停止；也可解作「氣息、風」，見爭議說明。|To rest, stop; also read as "breath, wind". Usage: see the dispute note.
+D: 這句有兩種主要讀法。郭象、成玄英都把「息」當休息：「大鳥一去半歲，至天池而息」（郭），「塗經九萬，時隔半年……方言憩止」（成），即飛了六個月才歇下；唐以前的注家並無異說，宋末元初羅勉道、清代郭慶藩和王先謙也仍照這個意思講。宋代林希逸同樣當休息，但說「此鳥之往來必歇住半年方可動也」，是先歇半年才能動身。另一種讀法把「息」理解為氣息、風（下文「以息相吹」的「息」正是氣息）：明代憨山德清《莊子內篇註》說「息，即風也」，天地的風就像人身上的氣息，六月（他說是周曆，相當於夏曆四月）風最盛大，才推得動鵬的翅膀；清代郭嵩燾（郭慶藩《莊子集釋》引）說「去以六月息，猶言乘長風也」；近人張默生也主張是乘著六月的風。照後一種讀法，整句是說鵬乘著六月的大風離去，與下文「風之積也不厚」一段接得更緊。本書白話依郭、成。
+DE: There are two main readings of this line. Guo Xiang and Cheng Xuanying both take 息 as "to rest": "once the great bird sets off, it takes half a year, and it rests when it reaches the Pool of Heaven" (Guo); "its road runs ninety thousand li and half a year passes … only then does it stop to rest" (Cheng). So it flies for six months before it rests. The commentators up to the Tang show no disagreement, and Luo Miandao (late Song to early Yuan), Guo Qingfan (Qing) and Wang Xianqian (Qing) still explain it this way. Lin Xiyi (Song) also takes 息 as rest, but says "in its comings and goings this bird must rest for half a year before it can move": the rest comes before the journey. The other reading takes 息 as "breath, wind" (the 息 a little further on, in 以息相吹 "blowing one another with their breath", does mean breath). Hanshan Deqing (Ming) says "息 is wind": the wind of heaven and earth is like the breath in a human body, and in the sixth month (of the Zhou calendar, he says, which is the fourth month of the Xia calendar) it is at its strongest and can lift the Peng's wings. Guo Songtao (Qing, quoted by Guo Qingfan) says "leaving on the sixth-month 息 is like saying it rides the long wind", and the modern scholar Zhang Mosheng also takes it as riding the wind of the sixth month. On this reading the Peng leaves on the great wind of the sixth month, which links more closely with the passage below on wind that is not piled up deep enough. Our 白話 follows Guo and Cheng.
+C: 郭象注：「大鳥一去半歲……小鳥一飛半朝……此比所能則有間矣，其於適性一也。」能力有差別，各自適性則相同。
+CE: Guo Xiang: "The great bird goes once for half a year … the small bird flies for half a morning … compare what each can do and there is a gap, but in fitting their natures they are one." Abilities differ; each fitting its own nature is the same.
+---
+T: 野馬也，塵埃也，生物之以息相吹也。
+Z: ㄧㄝˇ ㄇㄚˇ ㄧㄝˇ ㄔㄣˊ ㄞ ㄧㄝˇ ㄕㄥ ㄨˋ ㄓ ㄧˇ ㄒㄧˊ ㄒㄧㄤ ㄔㄨㄟ ㄧㄝˇ
+B: 像奔馬般浮動的游氣，飛揚的塵埃，都是天地間的生物用氣息互相吹拂所造成的。
+E: Shimmering haze like galloping horses, motes of dust: these are living things blowing their breath upon one another.
+N: 野馬|ㄧㄝˇ ㄇㄚˇ|田野上蒸騰浮動的游氣，遠看像奔馳的馬。郭注：「野馬者，遊氣也。」《釋文》引司馬彪：「春月澤中遊氣也。」宋代林希逸《莊子口義》另解作「遊絲也，水氣也」，即春天飄在空中的蛛絲和水氣。|Shimmering air over the fields that looks, from afar, like galloping horses. Usage: Guo Xiang glosses it as "drifting vapours". Lin Xiyi (Song) takes it instead as gossamer threads and vapour drifting in the air.
+N: 塵埃|ㄔㄣˊ ㄞ|成疏：「揚土曰塵，塵之細者曰埃。」|Dust. Usage: 塵 is raised earth and 埃 is the finest dust.
+N: 以息相吹|ㄧˇ ㄒㄧˊ ㄒㄧㄤ ㄔㄨㄟ|用氣息互相吹動。「相」＝互相。這三句在說什麼，後世另有看法：郭象說這些是鵬憑藉而飛的氣；林希逸說是先鋪陳空中的浮氣，好引出下面「天之蒼蒼」：因為隔著這些東西，人看天、鵬看地都只見一片迷濛；清代郭慶藩則說是用微塵的自然浮動，比喻「鵬之純任自然」。|Blowing one another with their breath. Usage: 相 = "each other". On the point of these lines: for Guo Xiang this is the air the Peng rides on; for Lin Xiyi (Song) it is the haze through which people see the sky and the Peng sees the earth; for Guo Qingfan (Qing) it is a picture of the Peng moving as naturally as floating dust.
+C: 郭象認為這些都是「鵬之所憑以飛者」，鵬憑藉的正是這些微細的氣。成疏接著說：鵬借風氣逍遙，蟬張翅自得，「斯皆率性而動」。
+CE: Guo Xiang takes all these as "what the Peng rides on to fly": the Peng depends on exactly these tiny breaths. Cheng Xuanying adds that the Peng roams at ease on the wind and the cicada spreads its wings content: "all of these move by following their nature".
+---
+T: 天之蒼蒼，其正色邪？其遠而無所至極邪？
+Z: ㄊㄧㄢ ㄓ ㄘㄤ ㄘㄤ ㄑㄧˊ ㄓㄥˋ ㄙㄜˋ ㄧㄝˊ ㄑㄧˊ ㄩㄢˇ ㄦˊ ㄨˊ ㄙㄨㄛˇ ㄓˋ ㄐㄧˊ ㄧㄝˊ
+B: 天空那樣深藍，是它本來的顏色嗎？還是因為它遙遠得沒有盡頭，才看起來這樣呢？
+E: The blue, blue of the sky: is that its true colour? Or is it only that it is so far away, with no end to reach?
+N: 蒼蒼|ㄘㄤ ㄘㄤ|深青色。|Deep blue-green.
+N: 正色|ㄓㄥˋ ㄙㄜˋ|真正、本來的顏色。|The true, original colour.
+N: 邪|ㄧㄝˊ|通假：邪 → 耶。句末疑問語氣詞，「……嗎？」「……呢？」本句兩個「邪」都是。讀ㄧㄝˊ，不讀ㄒㄧㄝˊ。「邪」平常的意思是偏斜不正，跟疑問毫無關係；古人只是借它的音來寫這個語氣詞，後來才通行寫成「耶」，兩字聲旁都是「牙」或由「牙」變來。證據：《釋文》：「也差反，助句不定之辭」；教育部辭典「邪」讀ㄧㄝˊ時，解作句末疑問或感嘆語氣，同「耶」。《莊子》裡句末的「邪」幾乎都是這個用法。|Loan character: 邪 → 耶. Final question particle, read ㄧㄝˊ, not ㄒㄧㄝˊ. Usage: the character's own meaning, "crooked", plays no part; it is borrowed only for its sound. Zhuangzi ends many questions this way.
+N: 至極|ㄓˋ ㄐㄧˊ|到達盡頭。|To reach the end.
+---
+T: 其視下也，亦若是則已矣。
+Z: ㄑㄧˊ ㄕˋ ㄒㄧㄚˋ ㄧㄝˇ ㄧˋ ㄖㄨㄛˋ ㄕˋ ㄗㄜˊ ㄧˇ ㄧˇ
+B: 大鵬從高空往下看，也不過就像這樣罷了。
+E: When the Peng looks down, it must see just the same, and that is all.
+N: 其|ㄑㄧˊ|指大鵬。|Here refers to the great Peng.
+N: 若是|ㄖㄨㄛˋ ㄕˋ|像這樣。|Like this.
+N: 則已矣|ㄗㄜˊ ㄧˇ ㄧˇ|「如此而已」，就是這樣罷了。「已」＝止，「矣」是語氣詞。宋末元初羅勉道讀得實些：鵬往下看，看到的是有形的大地，「止於此矣，不可復去矣」；清代王先謙則說這只是約略如此的意思，「非謂遂止也」（不是說就停在這裡）。|"That is all", "just so". Usage: 已 = stop; 矣 is a final particle. Luo Miandao (late Song to early Yuan) takes it literally, "it stops here": looking down, the view ends at the solid earth; Wang Xianqian (Qing) says it only means "roughly like this", not that anything stops.
+C: 郭象：「鵬之自上以視地，亦若人之自此視天。」成疏：人分辨不出天的正色，鵬也不知道地的遠近，各自取足而已。
+CE: Guo Xiang: "The Peng looking down at the earth from above is like a person looking up at the sky from here." Cheng: people cannot tell the sky's true colour, and the Peng cannot tell how far the earth is; each simply takes what is enough for itself.
+---
+T: 且夫水之積也不厚，則負大舟也無力。
+Z: ㄑㄧㄝˇ ㄈㄨˊ ㄕㄨㄟˇ ㄓ ㄐㄧ ㄧㄝˇ ㄅㄨˋ ㄏㄡˋ ㄗㄜˊ ㄈㄨˋ ㄉㄚˋ ㄓㄡ ㄧㄝˇ ㄨˊ ㄌㄧˋ
+B: 再說，水積聚得不夠深，就沒有力量托起大船。
+E: Besides, if water is not piled up deep enough, it has no strength to bear a great boat.
+N: 且夫|ㄑㄧㄝˇ ㄈㄨˊ|發語詞，「再說」「況且」，用來開啟一段新的議論。成疏：「且者假借，是聊略之辭；夫者開發，在語之端緒。」|Opening words: "moreover, now". Usage: starts a new line of argument.
+N: 積|ㄐㄧ|積聚。|To pile up, accumulate.
+N: 負|ㄈㄨˋ|承載、背負。|To carry, bear up.
+---
+T: 覆杯水於坳堂之上，則芥為之舟，置杯焉則膠，水淺而舟大也。
+Z: ㄈㄨˋ ㄅㄟ ㄕㄨㄟˇ ㄩˊ ㄠ ㄊㄤˊ ㄓ ㄕㄤˋ ㄗㄜˊ ㄐㄧㄝˋ ㄨㄟˊ ㄓ ㄓㄡ ㄓˋ ㄅㄟ ㄧㄢ ㄗㄜˊ ㄐㄧㄠ ㄕㄨㄟˇ ㄑㄧㄢˇ ㄦˊ ㄓㄡ ㄉㄚˋ ㄧㄝˇ
+B: 在廳堂地上的小窪處倒一杯水，一根小草就可以當船漂起來；放一個杯子上去，就黏在地上動不了了，因為水太淺而船太大。
+E: Pour a cup of water into a hollow in the floor, and a blade of grass will float on it as a boat; set the cup itself there and it sticks fast, for the water is shallow and the boat too big.
+N: 覆|ㄈㄨˋ|倒出、傾倒。|To pour out, tip over.
+N: 坳堂|ㄠ ㄊㄤˊ|堂上低窪的地方。成疏：「坳，污陷也，謂堂庭坳陷之地也。」|A hollow in the floor of the hall.
+N: 芥|ㄐㄧㄝˋ|小草。教育部辭典此義正引本句。|A small blade of grass. Usage: the 教育部 dictionary quotes this line for this sense.
+N: 為之舟|ㄨㄟˊ ㄓ ㄓㄡ|成為它（這灘水）上面的船。|To become a boat on it (on the puddle).
+N: 焉|ㄧㄢ|兼詞，「於此」，放在那裡。|"In it, there" (= 於此). Usage: a single word standing for a preposition plus a pronoun.
+N: 膠|ㄐㄧㄠ|黏住、擱淺。《釋文》引崔譔：「膠著地也。」|To stick fast, run aground.
+---
+T: 風之積也不厚，則其負大翼也無力，故九萬里，則風斯在下矣，
+Z: ㄈㄥ ㄓ ㄐㄧ ㄧㄝˇ ㄅㄨˋ ㄏㄡˋ ㄗㄜˊ ㄑㄧˊ ㄈㄨˋ ㄉㄚˋ ㄧˋ ㄧㄝˇ ㄨˊ ㄌㄧˋ ㄍㄨˋ ㄐㄧㄡˇ ㄨㄢˋ ㄌㄧˇ ㄗㄜˊ ㄈㄥ ㄙ ㄗㄞˋ ㄒㄧㄚˋ ㄧˇ
+B: 風積聚得不夠厚，就沒有力量托起巨大的翅膀。所以鵬要飛到九萬里高，那麼風就在牠的下面了，
+E: If the wind is not piled up deep enough, it has no strength to bear great wings. So at ninety thousand li the wind lies all beneath it,
+N: 故|ㄍㄨˋ|所以。|Therefore.
+N: 斯|ㄙ|就、於是（連詞），同「則」。|Then, thereupon (= 則).
+C: 成疏稱這是「合喻」：前面說水與船，這裡合到風與翼。「水不深厚，則大舟不可載浮；風不崇高，大翼無由凌漢。」
+CE: Cheng calls this a "joined comparison": first water and boat, now wind and wings joined to it. "If the water is not deep, a great boat cannot be floated; if the wind is not high, great wings have no way to mount the sky."
+---
+T: 而後乃今培風，背負青天，而莫之夭閼者，而後乃今將圖南。
+Z: ㄦˊ ㄏㄡˋ ㄋㄞˇ ㄐㄧㄣ ㄆㄟˊ ㄈㄥ ㄅㄟˋ ㄈㄨˋ ㄑㄧㄥ ㄊㄧㄢ ㄦˊ ㄇㄛˋ ㄓ ㄧㄠˇ ㄜˋ ㄓㄜˇ ㄦˊ ㄏㄡˋ ㄋㄞˇ ㄐㄧㄣ ㄐㄧㄤ ㄊㄨˊ ㄋㄢˊ
+B: 這樣以後才能憑著厚積的風；背上是青天，再也沒有什麼能阻擋牠，這樣以後才打算往南方飛去。
+E: and only then does it ride upon the wind. With the blue sky on its back and nothing to block or break its way, only then does it set its course for the south.
+N: 而後乃今|ㄦˊ ㄏㄡˋ ㄋㄞˇ ㄐㄧㄣ|「然後才」，強調要到這個時候才可以。|"Only then, only now". Usage: stresses that it is only at this point that something becomes possible.
+N: 培|ㄆㄟˊ|或通假：培 → 馮。兩種讀法。一、照古注，「培」是「重」（層層疊起）：《釋文》「音裴，重也」，成疏「培，重也」，即憑藉層層重積的風；《釋文》又說本或作「陪」。二、清代王念孫認為是假借：「培之言馮也。馮，乘也。」「馮」在這裡讀ㄆㄧㄥˊ，就是「憑」，乘著、憑靠。他的理由是：風在鵬的下面，鵬在風的上面，所以說乘風；若解作「重」，就與上文不相干；而且「馮與培，聲相近，故義亦相通」。「培」平常的意思是給植物根部加土，兩種讀法都不是這個意思。本書注音照「培」本字讀ㄆㄟˊ；白話「憑著厚積的風」兼顧兩說。郭慶藩、王先謙都採用王念孫的說法；宋代林希逸解作「厚」，宋末元初羅勉道解作「積」，仍接近《釋文》。|Possible loan: 培 → 馮. To ride on the wind (馮 = 憑). Usage: the old commentators gloss 培 as 重, "layered" (ㄔㄨㄥˊ, not "heavy"); the Qing scholar Wang Niansun takes it as a sound loan for 馮 "to ride, lean on". It is read ㄆㄟˊ either way here. Guo Qingfan and Wang Xianqian (Qing) adopt the loan; Lin Xiyi (Song) "thick" and Luo Miandao (late Song to early Yuan) "piled up" stay close to the old gloss.
+N: 背|ㄅㄟˋ|名詞「背部」：牠的背承著青天，與下文「背若太山」的「背」相同，所以讀ㄅㄟˋ。教育部辭典「背負」一詞讀ㄅㄟ ㄈㄨˋ，是「以背馱物」的動詞用法，這裡不採。《釋文》主張在「風」字斷句（「風，絕句」），又記「一讀以背字屬上句」。|The back (noun): its back bears the blue sky, so it is read ㄅㄟˋ. Usage: the verb "to carry on the back" (ㄅㄟ) is not the reading taken here.
+N: 莫之夭閼|ㄇㄛˋ ㄓ ㄧㄠˇ ㄜˋ|「莫夭閼之」的倒裝：沒有什麼能折斷、阻擋牠。否定句中代詞「之」提到動詞前。「夭」＝折，「閼」＝塞（成疏）。教育部辭典「夭閼」讀ㄧㄠˇ ㄜˋ，正引本句。|Nothing can break or block it. Usage: in a negative sentence the pronoun 之 moves before the verb: 莫之夭閼 = 莫夭閼之.
+N: 圖南|ㄊㄨˊ ㄋㄢˊ|圖謀、打算往南飛。|To plan to fly south.
+C: 郭象：「非其好高而慕遠也，風不積則夭閼不通故耳。此大鵬之逍遙也。」鵬飛得高不是因為愛高，而是體大不得不然。
+CE: Guo Xiang: "It is not that it loves the high and longs for the far; without piled-up wind it would be broken off and blocked, that is all. This is the great Peng's ease." The Peng flies high not because it likes height, but because its size leaves it no choice.
+---
+@p2
+T: 蜩與鷽鳩笑之曰：「我決起而飛，槍榆枋，時則不至，而控於地而已矣，奚以之九萬里而南為？」
+Z: ㄊㄧㄠˊ ㄩˇ ㄒㄩㄝˊ ㄐㄧㄡ ㄒㄧㄠˋ ㄓ ㄩㄝ ㄨㄛˇ ㄐㄩㄝˊ ㄑㄧˇ ㄦˊ ㄈㄟ ㄑㄧㄤ ㄩˊ ㄈㄤ ㄕˊ ㄗㄜˊ ㄅㄨˋ ㄓˋ ㄦˊ ㄎㄨㄥˋ ㄩˊ ㄉㄧˋ ㄦˊ ㄧˇ ㄧˇ ㄒㄧ ㄧˇ ㄓ ㄐㄧㄡˇ ㄨㄢˋ ㄌㄧˇ ㄦˊ ㄋㄢˊ ㄨㄟˊ
+B: 蟬和斑鳩嘲笑大鵬說：「我們一下子奮力飛起，碰到榆樹、檀樹就停下；有時飛不上去，掉回地面也就算了。何必飛上九萬里再往南去呢？」
+E: The cicada and the little dove laughed at it: "We dart up and fly, and we land when we hit an elm or a sandalwood; sometimes we don't make it and drop back to the ground, and that's that. Why go up ninety thousand li to head south?"
+N: 蜩|ㄊㄧㄠˊ|蟬。成疏：「蜩，蟬也。」|Cicada.
+N: 鷽鳩|ㄒㄩㄝˊ ㄐㄧㄡ|小鳩。版本不一：《釋文》字頭作「學鳩」，又說「本又作鷽」「本或作鸒」；成疏本作「鸒鳩」，說就是斑鳩。宋代林希逸照「學」字解，說是「學飛之小鳩」，但也說寫作「鸒」同樣講得通；清代俞樾認為司馬彪的本子本來就作「鸒」；郭慶藩則懷疑「鷽、鳩當是兩物」。|A small dove. Usage: editions differ on the first character (學, 鷽, 鸒). Lin Xiyi (Song) reads 學 literally, "a little dove learning to fly", though he allows 鸒 as well; Yu Yue (Qing) argues for 鸒; Guo Qingfan (Qing) suspects two different birds.
+N: 決起|ㄐㄩㄝˊ ㄑㄧˇ|很快地一下飛起。《釋文》：「喜缺反」，李頤：「疾貌」。今依教育部讀ㄐㄩㄝˊ。〈齊物論〉「決驟」的「決」，《釋文》的注音和「疾貌」都與這裡相同；郭慶藩在那裡說正字應作「趹」，但沒有談到本句。|To spring up suddenly. Usage: read ㄐㄩㄝˊ following the 教育部 dictionary. The same 決 returns in 決驟 (chapter 2), where Guo Qingfan says the proper character is 趹; he does not discuss this line.
+N: 槍|ㄑㄧㄤ|通假：槍 → 搶。碰撞、觸到，讀ㄑㄧㄤ。「槍」本來是武器，跟碰撞無關；「槍」「搶」聲旁都是「倉」，所以借用（「搶」這裡也不是「搶奪」，成語「呼天搶地」的「搶」就是碰撞）。證據：《釋文》經文就寫作「搶」，「七良反」，並引司馬彪、李頤「猶集也」、支遁「搶，突也」；教育部辭典「槍」字「碰撞」義說通「搶」，正引本句。|Loan character: 槍 → 搶. To bump into, touch. Usage: not "spear"; 槍 is borrowed for 搶 (same phonetic 倉), here "to knock against", not "to snatch". The Shiwen's text writes 搶.
+N: 榆枋|ㄩˊ ㄈㄤ|榆樹和枋樹（李頤：檀木）。|Elm and fang (a hardwood) trees.
+N: 控|ㄎㄨㄥˋ|投、落下。司馬彪：「投也。」|To drop, throw oneself down.
+N: 奚以……為|ㄒㄧ ㄧˇ ㄨㄟˊ|固定句型「何必……呢」。「奚」＝何，句末「為」是疑問語氣詞，讀ㄨㄟˊ。清代俞樾又據古書引文，認為「而南為」本作「而圖南為」，今本掉了「圖」字，意思不變。|Fixed pattern "why bother to …?". Usage: 奚 = 何; the final 為 is a question particle, read ㄨㄟˊ. Yu Yue (Qing) thinks a character 圖 has dropped out before 南, as in 圖南 above; the sense is the same.
+N: 之|ㄓ|動詞，往、到。成疏：「之，適也。」|Verb: to go to.
+N: 則|ㄗㄜˊ|「時則不至」的「則」，清代王引之《經傳釋詞》（俞樾引）說「則，猶或也」，也就是有時或許飛不到。|In 時則不至, Wang Yinzhi (Qing, quoted by Yu Yue) explains 則 as 或 "perhaps": "at times it may not get there".
+C: 郭象在這裡說出他的核心讀法：「苟足於其性，則雖大鵬無以自貴於小鳥，小鳥無羨於天池……故小大雖殊，逍遙一也。」成玄英則同時指出小鳥「以小笑大」的毛病。
+CE: Here Guo Xiang states his core reading: "If each is content in its nature, then even the great Peng has nothing to boast of over the small bird, and the small bird does not envy the Pool of Heaven … so though small and great differ, their ease is one." Cheng Xuanying also points out the small birds' fault of "using the small to laugh at the great".
+---
+T: 適莽蒼者，三湌而反，腹猶果然；適百里者，宿舂糧；適千里者，三月聚糧。
+Z: ㄕˋ ㄇㄤˇ ㄘㄤ ㄓㄜˇ ㄙㄢ ㄘㄢ ㄦˊ ㄈㄢˇ ㄈㄨˋ ㄧㄡˊ ㄍㄨㄛˇ ㄖㄢˊ ㄕˋ ㄅㄞˇ ㄌㄧˇ ㄓㄜˇ ㄙㄨˋ ㄔㄨㄥ ㄌㄧㄤˊ ㄕˋ ㄑㄧㄢ ㄌㄧˇ ㄓㄜˇ ㄙㄢ ㄩㄝˋ ㄐㄩˋ ㄌㄧㄤˊ
+B: 到近郊去的人，帶三餐就能往返，回來肚子還飽飽的；到百里外的人，前一晚就要舂米備糧；到千里外的人，得花三個月去積聚糧食。
+E: Someone going out to the green fields nearby takes three meals and comes back with a belly still full. Someone going a hundred li pounds grain the night before. Someone going a thousand li spends three months gathering provisions.
+N: 適|ㄕˋ|往、到。|To go to.
+N: 莽蒼|ㄇㄤˇ ㄘㄤ|近郊草野的蒼茫景色，代指近郊。司馬彪：「近郊之色也。」|The grey-green of the nearby fields, meaning the near countryside.
+N: 湌|ㄘㄢ|異體字：湌 → 餐。餐飯，讀ㄘㄢ。這不是假借，而是同一個字的另一種寫法。教育部辭典：「餐」的異體字；《釋文》作「三湌」，「七丹反」。「三湌」就是三頓飯。清代王先謙說「三飡，猶言竟日」，就是一整天的路程。|Variant form: 湌 → 餐. A meal. Usage: simply another way of writing the same word, not a loan; 三湌 = "three meals". Wang Xianqian (Qing) adds that it amounts to "a whole day" on the road.
+N: 反|ㄈㄢˇ|古今字：反 → 返。回來，讀ㄈㄢˇ。「反」本有翻轉、掉轉的意思，「掉頭回去」是從這裡引申出來的；後來加上「辶」寫成「返」，專門表示返回。教育部辭典「反」字「回來、返回」義說通「返」。《莊子》裡「返回」通常就寫作「反」。|Older form: 反 → 返. To return. Usage: 反 "turn over, turn round" came to mean "turn back"; the walking radical was added later for this sense.
+N: 果然|ㄍㄨㄛˇ ㄖㄢˊ|吃飽的樣子（不是現代的「果然如此」）。《釋文》：「眾家皆云飽貌。」|Full, well fed (not modern "sure enough").
+N: 宿|ㄙㄨˋ|前一夜、隔夜。|The night before.
+N: 舂|ㄔㄨㄥ|用杵臼搗去穀殼。|To pound grain to remove the husk.
+C: 郭象：「所適彌遠，則聚糧彌多，故其翼彌大，則積氣彌厚也。」越遠的路需要越多的準備，正如越大的翅膀需要越厚的風。
+CE: Guo Xiang: "The farther one goes, the more grain one gathers; so the bigger the wings, the thicker the air they need." A longer journey needs more preparation, just as bigger wings need deeper wind.
+---
+T: 之二蟲，又何知？
+Z: ㄓ ㄦˋ ㄔㄨㄥˊ ㄧㄡˋ ㄏㄜˊ ㄓ
+B: 這兩隻小東西，又懂得什麼呢？
+E: These two creatures, what do they know?
+N: 之|ㄓ|指示代詞「這」，不是助詞「的」。|Demonstrative "these", not the particle "of".
+N: 蟲|ㄔㄨㄥˊ|古代泛指一切動物，鳥也可稱蟲。成疏引《大戴禮》：羽蟲、毛蟲、鱗蟲……「通而為語，故名鵬為蟲也。」|In ancient usage any animal, birds included. Usage: so the Peng too can be called a 蟲.
+D: 「二蟲」指誰、語氣是什麼，讀法不同。郭象、成玄英認為二蟲是「鵬」與「蜩」：一大一小，兩者都只是順著本性而行，並不知道自己為何如此（郭：「皆不知所以然而自然耳」），所以「又何知」是中性的：牠們都談不上「知」。宋代以後的主要注家多不接受：宋代林希逸《莊子口義》說「二蟲者，蜩鳩也。言彼何足以知此」；宋末元初羅勉道、明代憨山德清也這樣講；清代俞樾（郭慶藩《莊子集釋》引）直接批評郭注，說是「蜩、鳩至小，不足以知鵬之大也」；王先謙和近人王叔岷《莊子校詮》同樣指為蜩與鳩。照後說，這是莊子在嘲諷兩隻小動物見識短淺。這個分歧關係到全篇是「小大齊一」還是「小不及大」。本書白話保留了兩種讀法都能接受的字面意思。
+DE: Readers differ on who the "two creatures" are and on the tone of the line. Guo Xiang and Cheng Xuanying say they are the Peng and the cicada: one great, one small, both simply follow their own nature without knowing why they are as they are (Guo: "neither knows why it is so; it is just so of itself"). On this reading "what do they know?" is neutral: neither of them has "knowledge" to speak of. From the Song on, most of the main commentators reject this. Lin Xiyi (Song) says "the two creatures are the cicada and the dove; it means, how could they be fit to know this?"; Luo Miandao (late Song to early Yuan) and Hanshan Deqing (Ming) explain it the same way; Yu Yue (Qing, quoted by Guo Qingfan) criticizes Guo Xiang directly: "the cicada and the dove are tiny and cannot know how great the Peng is"; Wang Xianqian (Qing) and the modern scholar Wang Shumin also take them as the cicada and the dove. On this reading Zhuangzi is mocking two small animals for their narrow view. The split matters for the whole chapter: is its point that small and great are equal, or that the small cannot reach the great? Our 白話 keeps a literal meaning that either reading can accept.
+C: 郭象注：「二蟲，謂鵬蜩也。對大於小，所以均異趣也。……自然耳，不為也。此逍遙之大意。」
+CE: Guo Xiang: "The two creatures are the Peng and the cicada. Setting the great against the small is how their different paths are made equal. … It is so of itself, not done on purpose. This is the great idea of roaming at ease."
+---
+T: 小知不及大知，小年不及大年。
+Z: ㄒㄧㄠˇ ㄓˋ ㄅㄨˋ ㄐㄧˊ ㄉㄚˋ ㄓˋ ㄒㄧㄠˇ ㄋㄧㄢˊ ㄅㄨˋ ㄐㄧˊ ㄉㄚˋ ㄋㄧㄢˊ
+B: 小智慧比不上大智慧，短壽比不上長壽。
+E: Small wisdom cannot reach great wisdom; a short life cannot reach a long one.
+N: 知|ㄓˋ|古今字：知 → 智。智慧，讀ㄓˋ，不讀ㄓ。「知」本是知道；知道得多、能分辨，就是智慧，這個意思後來另外寫成「智」。證據：《釋文》：「小知，音智，本亦作智。下大知……放此」；教育部辭典「知」讀ㄓˋ時解作「智慧」，同「智」。判斷方法：作名詞、指聰明才智，讀ㄓˋ；作動詞、指知道，讀ㄓ。這是本篇最重要的破音字之一。宋末元初羅勉道則主張兩個「知」都讀平聲（ㄓ），是「所知道的」：緊接上句「又何知」，說二蟲所知的小，比不上鵬所知的大。|Older form: 知 → 智. Wisdom, read ㄓˋ, not ㄓ. Usage: "wisdom" grew out of "to know" and later got its own character 智. As a noun for intelligence read ㄓˋ; as the verb "know" read ㄓ. Luo Miandao (late Song to early Yuan) reads both as ㄓ "what is known": what the two creatures know is small.
+N: 及|ㄐㄧˊ|趕上、比得上。|To reach, equal.
+N: 年|ㄋㄧㄢˊ|壽命。|Lifespan.
+C: 郭象：「物各有性，性各有極，皆如年知，豈跂尚之所及哉！」智與壽都有定分，不是踮起腳就追得上的。
+CE: Guo Xiang: "Each thing has its nature and each nature its limit, like lifespan and wisdom; how could standing on tiptoe reach them!" Wisdom and lifespan are fixed portions; you cannot catch up by straining.
+---
+T: 奚以知其然也？
+Z: ㄒㄧ ㄧˇ ㄓ ㄑㄧˊ ㄖㄢˊ ㄧㄝˇ
+B: 憑什麼知道是這樣的呢？
+E: How do we know this is so?
+N: 奚以|ㄒㄧ ㄧˇ|「以奚」的倒裝，憑什麼。疑問代詞作賓語時要放在介詞前面。|"By what?" (= 以奚). Usage: a question word that is the object of a preposition moves in front of it.
+N: 知|ㄓ|這個「知」是動詞「知道」，讀ㄓ，跟上一句的「知（智）」不同。|Verb "to know", read ㄓ. Usage: different from 知 (= 智) in the line before.
+N: 然|ㄖㄢˊ|如此、這樣。成疏：「然，如此也。」|So, thus.
+C: 成疏：「假設其問以生後答。」這是自問自答，引出下文的例子。
+CE: Cheng: "He sets up a question in order to bring out the answer." Zhuangzi asks and answers himself, leading into the examples that follow.
+---
+T: 朝菌不知晦朔，蟪蛄不知春秋。此小年也。
+Z: ㄓㄠ ㄐㄩㄣˋ ㄅㄨˋ ㄓ ㄏㄨㄟˋ ㄕㄨㄛˋ ㄏㄨㄟˋ ㄍㄨ ㄅㄨˋ ㄓ ㄔㄨㄣ ㄑㄧㄡ ㄘˇ ㄒㄧㄠˇ ㄋㄧㄢˊ ㄧㄝˇ
+B: 早上生、晚上死的菌類，不知道一個月有月初月底；夏天生、秋天死的蟪蛄，不知道一年有春有秋。這就是短壽。
+E: The morning mushroom knows nothing of the month's first and last days; the summer cicada knows nothing of spring and autumn. These are short lives.
+N: 朝菌|ㄓㄠ ㄐㄩㄣˋ|或通假：菌 → 秀。通行的讀法照本字：朝菌是朝生暮死的菌類，讀ㄓㄠ ㄐㄩㄣˋ，教育部辭典、本書都採這一說。《釋文》引司馬彪：「天陰生糞上，見日則死」；又引潘尼說是木槿（花朝開暮落）。清代王引之卻認為它是一種蟲：他說《淮南子》引這句原作「朝秀」，高誘注說是「朝生暮死之蟲也」，所以「朝菌朝秀，語之轉耳」，「菌」只是記音，不是菌類；他的理由是下文說「不知」，草木本來就無知，用不著說不知。郭慶藩贊同這一說，近人王叔岷也認為漢代的舊本作「朝秀」，到晉代才變成「朝菌」。|Possible loan: 菌 → 秀. A fungus that lives from morning to evening. Usage: this book reads 菌 as written; the Qing scholar Wang Yinzhi thinks 朝菌 is a sound-variant of 朝秀, a short-lived insect named in the Huainanzi. Guo Qingfan (Qing) agrees, and the modern scholar Wang Shumin also thinks Han copies had 朝秀.
+N: 晦朔|ㄏㄨㄟˋ ㄕㄨㄛˋ|農曆月底叫「晦」，月初叫「朔」。也有人用一天來講：「晦」是夜，「朔」是早晨（《釋文》「朔，旦也」）；清代王先謙也說「晦謂夜」。盧文弨反對，認為應指月底、月初。|The last and first days of the lunar month. Some take them within one day, 晦 "night" and 朔 "dawn" (the Shiwen, and Wang Xianqian of the Qing); Lu Wenchao (Qing) argues for the month.
+N: 蟪蛄|ㄏㄨㄟˋ ㄍㄨ|一種蟬。司馬彪：「春生夏死，夏生秋死。」成疏：「蟪蛄，夏蟬也。」|A kind of cicada that lives one season.
+---
+T: 楚之南有冥靈者，以五百歲為春，五百歲為秋；上古有大椿者，以八千歲為春，八千歲為秋。
+Z: ㄔㄨˇ ㄓ ㄋㄢˊ ㄧㄡˇ ㄇㄧㄥˊ ㄌㄧㄥˊ ㄓㄜˇ ㄧˇ ㄨˇ ㄅㄞˇ ㄙㄨㄟˋ ㄨㄟˊ ㄔㄨㄣ ㄨˇ ㄅㄞˇ ㄙㄨㄟˋ ㄨㄟˊ ㄑㄧㄡ ㄕㄤˋ ㄍㄨˇ ㄧㄡˇ ㄉㄚˋ ㄔㄨㄣ ㄓㄜˇ ㄧˇ ㄅㄚ ㄑㄧㄢ ㄙㄨㄟˋ ㄨㄟˊ ㄔㄨㄣ ㄅㄚ ㄑㄧㄢ ㄙㄨㄟˋ ㄨㄟˊ ㄑㄧㄡ
+B: 楚國南方有一種叫冥靈的樹，把五百年當作一個春天，五百年當作一個秋天；遠古時有一種叫大椿的樹，把八千年當作一個春天，八千年當作一個秋天。
+E: South of Chu there is a tree called the Dark Spirit, for which five hundred years are one spring and five hundred years one autumn. In high antiquity there was a great Chun tree, for which eight thousand years were one spring and eight thousand years one autumn.
+N: 冥靈|ㄇㄧㄥˊ ㄌㄧㄥˊ|傳說中的樹。李頤：「冥靈，木名也……以葉生為春，葉落為秋。」宋末元初羅勉道另說是「冥海之靈龜」：朝菌與大椿是植物，蟪蛄與冥靈是動物，兩兩相對；明代憨山德清也解作神龜。|A legendary tree. Luo Miandao (late Song to early Yuan) takes it instead as a sacred turtle of the dark sea, an animal to pair with the cicada as the fungus pairs with the tree; Hanshan Deqing (Ming) also says a sacred turtle.
+N: 大椿|ㄉㄚˋ ㄔㄨㄣ|傳說中的長壽大樹。後世以「椿」比喻父親、高壽，即出於此。|A legendary long-lived tree. Usage: later 椿 came to stand for "father" and "long life" from this passage.
+N: 以……為……|ㄧˇ ㄨㄟˊ|「把……當作……」。|"To take … as …".
+N: 上古|ㄕㄤˋ ㄍㄨˇ|遠古。成疏：「而言上古者，伏犧時也。」|High antiquity.
+---
+T: 而彭祖乃今以久特聞，眾人匹之，不亦悲乎！
+Z: ㄦˊ ㄆㄥˊ ㄗㄨˇ ㄋㄞˇ ㄐㄧㄣ ㄧˇ ㄐㄧㄡˇ ㄊㄜˋ ㄨㄣˊ ㄓㄨㄥˋ ㄖㄣˊ ㄆㄧˇ ㄓ ㄅㄨˋ ㄧˋ ㄅㄟ ㄏㄨ
+B: 而彭祖到如今還單單以長壽聞名，一般人都想跟他相比，不是很可悲嗎！
+E: Yet Pengzu is famous to this day, and only for living long, and everyone tries to match him. Is that not sad?
+N: 彭祖|ㄆㄥˊ ㄗㄨˇ|傳說中的長壽者。成疏說他歷夏、殷至周，「年八百歲」；《釋文》引李頤說「年七百歲」。|Pengzu, a legendary man of great age. Usage: sources give him 700 or 800 years.
+N: 乃今|ㄋㄞˇ ㄐㄧㄣ|到現在、至今。|Until now, to this day.
+N: 特|ㄊㄜˋ|獨、單單。成疏：「特，獨也。」|Alone, only.
+N: 聞|ㄨㄣˊ|聞名。|To be famous.
+N: 匹|ㄆㄧˇ|比、相比。教育部辭典「匹」讀ㄆㄧˇ的「比較、相比」義正引本句（作量詞「一匹馬」才讀ㄆㄧ）。|To compare with. Usage: in this sense read ㄆㄧˇ; as a counter for horses it is ㄆㄧ.
+N: 不亦……乎|ㄅㄨˋ ㄧˋ ㄏㄨ|「不是很……嗎」，委婉的反問。|"Is it not … ?", a gentle rhetorical question.
+C: 郭象：「物未嘗以大欲小，而必以小羨大」；知道各有定分，「羨欲之累可以絕矣」。可悲的是羨慕，而不是壽短本身。
+CE: Guo Xiang: "Things never use the great to long for the small, but always use the small to envy the great." Once one knows each has a fixed portion, "the burden of envy can be cut off". What is sad is the envy, not the short life itself.
+---
+@p3
+T: 湯之問棘也是已。
+Z: ㄊㄤ ㄓ ㄨㄣˋ ㄐㄧˊ ㄧㄝˇ ㄕˋ ㄧˇ
+B: 商湯向棘請教的，正是這個道理。
+E: This is just what Tang asked Ji about, and he was right to ask.
+N: 湯|ㄊㄤ|商湯，商朝的開國君主。|Tang, founder of the Shang dynasty.
+N: 棘|ㄐㄧˊ|或通假：棘 → 革。人名，讀ㄐㄧˊ。李頤：「湯時賢人」。同一個人，《列子》寫作「夏革」。成疏說「革棘聲類，蓋字之誤也」，知道兩字音近，卻當作寫錯；清代郭慶藩則說「革棘古同聲通用」，並舉《論語》的棘子成在《漢書》作革子成為例，所以是同音互借，不是錯字。人名只是記音，跟「荊棘」「皮革」的意思都無關。本書照本字讀ㄐㄧˊ。|Possible loan: 棘 → 革. A person's name, the sage questioned by Tang. Usage: the Liezi writes the same man as 夏革. Cheng Xuanying calls it a slip; Guo Qingfan shows that 棘 and 革 sounded alike and were used for each other. Read ㄐㄧˊ.
+N: 是已|ㄕˋ ㄧˇ|通假：已 → 矣。「是已」＝「是矣」，「這是對的」：郭象、成玄英都說莊子肯定湯所問的道理。「已」平常是停止、已經，這裡只借它的音作句末語氣詞，與「矣」音近，讀ㄧˇ。教育部辭典「已」字此義說「用於句尾。相當於『矣』」。|Loan character: 已 → 矣. "That is right." Usage: final 已 is a sentence particle equal to 矣, not "already" or "stop".
+D: 這句有兩個問題。一、「棘」是誰。李頤說是湯時賢人（成玄英同，並說《列子》作「夏革」）；崔譔說是「齊諧之徒識冥靈大椿者名也」；簡文帝另立一說：「湯，廣大也；棘，狹小也」，把湯與棘讀成「大」與「小」的象徵。清代俞樾（郭慶藩《莊子集釋》引）說李頤是對的，簡文帝大概沒讀過《列子》。二、這句連上文還是下文。郭象說「莊子以所問為是也」，成玄英說「莊子許其所問，故云是已」，是肯定湯所問的道理，為上文作結。宋代呂惠卿（褚伯秀《義海纂微》引）把它接到下文，林希逸《莊子口義》說這一句「合結在下，以結語為起語」，本該放在後面收尾，莊子卻拿來開頭，湯問的就是下面這件事；褚伯秀也贊成從這句起屬下文。近人聞一多則認為這句與下文接不上，今本應該脫落了一大段湯問棘的話；唐代神清《北山錄》引過湯與革的一段問答：湯問上下四方有沒有極限，革答無極之外還是無極；舊注說語出《莊子》，今天有學者據此認為就是這裡的佚文。本書依李頤、郭象、成玄英。
+DE: There are two questions here. First, who is Ji? Li Yi says he was a worthy man of King Tang's time (Cheng Xuanying agrees, adding that the Liezi writes the name 夏革). Cui Zhuan says it is "the name of one of Qi Xie's kind who knew of the Mingling and the great Chun". Emperor Jianwen offers a different idea: "湯 means vast; 棘 means narrow", reading Tang and Ji as symbols of the great and the small. Yu Yue (Qing, quoted by Guo Qingfan) remarks that Emperor Jianwen had probably not read the Liezi, and that Li Yi is right. Second, does the line go with what precedes or with what follows? Guo Xiang ("Zhuangzi takes what was asked as right") and Cheng Xuanying ("Zhuangzi approves of the question, so he says 是已") take it as approving the point just made, so it closes the passage above. Lu Huiqing (Song, quoted by Chu Boxiu) joins it to what follows; Lin Xiyi (Song) says that the line "ought to close what comes below; he uses a closing phrase as an opening one", so what Tang asked about is the story that comes next; Chu Boxiu (Song) also starts the new passage here. The modern scholar Wen Yiduo holds that the line does not connect with what follows, and that a long passage of Tang's questions to Ji has dropped out. The Tang monk Shenqing's Beishan lu quotes Tang asking "do up, down and the four directions have a limit?" and Ge (= Ji) answering "beyond the limitless there is again the limitless", and an old note there says the words are from the Zhuangzi, so some scholars today take it to be part of the lost text here. We follow Li Yi, Guo Xiang and Cheng Xuanying.
+C: 郭象注：「湯之問棘，亦云物各有極，任之則條暢。」
+CE: Guo Xiang: "Tang's question to Ji also says that each thing has its limit, and if let be, it runs freely."
+---
+T: 窮髮之北，有冥海者，天池也。有魚焉，其廣數千里，未有知其脩者，其名為鯤。
+Z: ㄑㄩㄥˊ ㄈㄚˇ ㄓ ㄅㄟˇ ㄧㄡˇ ㄇㄧㄥˊ ㄏㄞˇ ㄓㄜˇ ㄊㄧㄢ ㄔˊ ㄧㄝˇ ㄧㄡˇ ㄩˊ ㄧㄢ ㄑㄧˊ ㄍㄨㄤˇ ㄕㄨˋ ㄑㄧㄢ ㄌㄧˇ ㄨㄟˋ ㄧㄡˇ ㄓ ㄑㄧˊ ㄒㄧㄡ ㄓㄜˇ ㄑㄧˊ ㄇㄧㄥˊ ㄨㄟˊ ㄎㄨㄣ
+B: 在不長草木的極北荒地再往北，有一片幽深的大海，就是天池。那裡有一條魚，身寬好幾千里，沒有人知道牠有多長，牠的名字叫鯤。
+E: North of the Bare Lands there is a dark sea, the Pool of Heaven. In it is a fish several thousand li broad, and no one knows its length. Its name is Kun.
+N: 窮髮|ㄑㄩㄥˊ ㄈㄚˇ|不長草木的極北之地。古人把草木比作大地的毛髮。成疏：「地以草為毛髮，北方寒沍之地，草木不生，故名窮髮。」|The barren far north where nothing grows. Usage: plants were thought of as the earth's hair.
+N: 焉|ㄧㄢ|於此，在那裡。|"In it, there".
+N: 廣|ㄍㄨㄤˇ|寬度。|Breadth.
+N: 數|ㄕㄨˋ|幾、好幾。|Several.
+N: 脩|ㄒㄧㄡ|通假：脩 → 修。長度，讀ㄒㄧㄡ。「脩」本來是乾肉條（從「月」，即肉旁；「束脩」就是一束乾肉），跟長短無關；兩字聲旁都是「攸」，讀音相同，所以借用。「修」有長的意思，如「修長」。證據：成疏：「脩，長也」；教育部辭典「脩」字「長、久、遠」義說通「修」。|Loan character: 脩 → 修. Length. Usage: 脩 is properly "strips of dried meat"; it is borrowed for 修 "long" (as in 修長), which has the same sound and phonetic.
+N: 冥海|ㄇㄧㄥˊ ㄏㄞˇ|古今字：冥 → 溟。幽深昏暗的大海，見首句「北冥」。|Older form: 冥 → 溟. The dark, boundless sea. Usage: the same 冥 as in 北冥.
+C: 成疏：前面引《齊諧》，這裡又引《列子》（湯問棘），「再證非虛」，用兩個出處反覆證明。
+CE: Cheng: first the Qi Xie was cited, and now the Liezi (Tang asking Ji): "a second proof that it is not empty talk", confirming the story from two sources.
+---
+T: 有鳥焉，其名為鵬，背若太山，翼若垂天之雲，
+Z: ㄧㄡˇ ㄋㄧㄠˇ ㄧㄢ ㄑㄧˊ ㄇㄧㄥˊ ㄨㄟˊ ㄆㄥˊ ㄅㄟˋ ㄖㄨㄛˋ ㄊㄞˋ ㄕㄢ ㄧˋ ㄖㄨㄛˋ ㄔㄨㄟˊ ㄊㄧㄢ ㄓ ㄩㄣˊ
+B: 那裡有一隻鳥，名字叫鵬，背像泰山那樣高大，翅膀像垂掛天邊的雲，
+E: There is a bird there whose name is Peng. Its back is like Mount Tai, its wings like clouds hanging from the sky.
+N: 太山|ㄊㄞˋ ㄕㄢ|異體字：太 → 泰。「太山」就是泰山，讀ㄊㄞˋ ㄕㄢ。「太」「泰」同音，古書常通用，這裡是同一個山名的兩種寫法，不必另作解釋。成疏本經文也作「太山」；明代憨山的本子則作「泰山」。|Variant form: 太 → 泰. Mount Tai. Usage: 太山 and 泰山 are two spellings of the same name; 太 and 泰 were used interchangeably.
+N: 垂|ㄔㄨㄟˊ|垂掛。崔譔則解作「邊」，見前面「其翼若垂天之雲」的說明。|To hang down (this book), or "edge" (Cui Zhuan). Usage: see 其翼若垂天之雲 above.
+---
+T: 摶扶搖羊角而上者九萬里，絕雲氣，負青天，然後圖南，且適南冥也。
+Z: ㄊㄨㄢˊ ㄈㄨˊ ㄧㄠˊ ㄧㄤˊ ㄐㄧㄠˇ ㄦˊ ㄕㄤˋ ㄓㄜˇ ㄐㄧㄡˇ ㄨㄢˋ ㄌㄧˇ ㄐㄩㄝˊ ㄩㄣˊ ㄑㄧˋ ㄈㄨˋ ㄑㄧㄥ ㄊㄧㄢ ㄖㄢˊ ㄏㄡˋ ㄊㄨˊ ㄋㄢˊ ㄑㄧㄝˇ ㄕˋ ㄋㄢˊ ㄇㄧㄥˊ ㄧㄝˇ
+B: 牠盤旋著乘上像羊角一樣彎曲上升的旋風，直上九萬里，穿越雲氣，背負青天，然後才打算南飛，將要前往南方的大海。
+E: It spirals up on the whirlwind that twists like a ram's horn to a height of ninety thousand li, cuts through the clouds, carries the blue sky on its back, and only then sets its course south, bound for the southern dark sea.
+N: 羊角|ㄧㄤˊ ㄐㄧㄠˇ|形容旋風彎曲上升，像羊角。司馬彪：「風曲上行若羊角。」|A whirlwind curling up like a ram's horn.
+N: 絕|ㄐㄩㄝˊ|穿越、橫渡。|To pass through, cross.
+N: 且|ㄑㄧㄝˇ|將要。成疏：「且，將也。」|About to.
+N: 南冥|ㄋㄢˊ ㄇㄧㄥˊ|古今字：冥 → 溟。南方的大海。|Older form: 冥 → 溟. The southern sea.
+---
+T: 斥鴳笑之曰：「彼且奚適也？我騰躍而上，不過數仞而下，翱翔蓬蒿之間，此亦飛之至也。而彼且奚適也？」
+Z: ㄔˋ ㄧㄢˋ ㄒㄧㄠˋ ㄓ ㄩㄝ ㄅㄧˇ ㄑㄧㄝˇ ㄒㄧ ㄕˋ ㄧㄝˇ ㄨㄛˇ ㄊㄥˊ ㄩㄝˋ ㄦˊ ㄕㄤˋ ㄅㄨˋ ㄍㄨㄛˋ ㄕㄨˋ ㄖㄣˋ ㄦˊ ㄒㄧㄚˋ ㄠˊ ㄒㄧㄤˊ ㄆㄥˊ ㄏㄠ ㄓ ㄐㄧㄢ ㄘˇ ㄧˋ ㄈㄟ ㄓ ㄓˋ ㄧㄝˇ ㄦˊ ㄅㄧˇ ㄑㄧㄝˇ ㄒㄧ ㄕˋ ㄧㄝˇ
+B: 沼澤邊的小雀嘲笑牠說：「牠到底要飛到哪裡去呢？我一跳一躍往上飛，不過幾丈高就落下來，在蓬草蒿草之間飛來飛去，這也算是飛的極致了。牠到底要飛到哪裡去呢？」
+E: The quail in the marsh laughed at it: "And where does that one think it's going? I leap and flutter up, and before I've gone a few fathoms I come back down, darting about among the weeds and brambles. That is as far as flying goes! So where does that one think it's going?"
+N: 斥鴳|ㄔˋ ㄧㄢˋ|或通假：斥 → 尺。小雀，讀ㄔˋ ㄧㄢˋ。兩種讀法。一、照本字：司馬彪「斥，小澤也」，成疏同，「斥鴳」是小澤裡的小雀，本書依此；「鴳，鴳雀也」。二、讀作「尺」：《釋文》說「本亦作尺，崔本同」，但又引簡文帝說「作尺非」。清代郭慶藩卻認為「斥尺古字通」，「尺鴳」是形容這種雀飛不過一尺、弱小；王先謙反駁：「雀飛何止一尺」，下文明明說「數仞」。照後一種讀法，應讀ㄔˇ。郭慶藩並引《文選》注「鷃雀飛不過一尺，言其劣弱也」。|Possible loan: 斥 → 尺. A small marsh quail. Usage: read as written, 斥 is "small marsh" (Sima Biao, Cheng Xuanying; so this book). Some texts write 尺 "a foot", and Guo Qingfan holds that the two characters were interchangeable: a bird that flies only a foot high. Wang Xianqian (Qing) objects that the text itself says several fathoms.
+N: 彼|ㄅㄧˇ|那個，指大鵬。|That one: the great Peng.
+N: 奚適|ㄒㄧ ㄕˋ|「適奚」的倒裝：往哪裡去。|Where to? (= 適奚). Usage: a question-word object moves before the verb.
+N: 仞|ㄖㄣˋ|古代長度單位，成疏：「八尺曰仞。」|An old measure of length, about eight feet.
+N: 翱翔|ㄠˊ ㄒㄧㄤˊ|盤旋飛翔，成疏：「猶嬉戲也。」|To circle and glide; Cheng glosses it "to play".
+N: 蓬蒿|ㄆㄥˊ ㄏㄠ|蓬草和蒿草，指低矮的野草叢。|Fleabane and mugwort: low tangled weeds.
+N: 至|ㄓˋ|極點、最高境界。|The utmost, the highest point.
+---
+T: 此小大之辯也。
+Z: ㄘˇ ㄒㄧㄠˇ ㄉㄚˋ ㄓ ㄅㄧㄢˋ ㄧㄝˇ
+B: 這就是小和大的分別。
+E: This is the difference between small and great.
+N: 辯|ㄅㄧㄢˋ|通假：辯 → 辨。分別、區別，讀ㄅㄧㄢˋ。「辯」從「言」，本指用言語爭論；這裡沒有人在爭論，說的是小與大的差別，所以要讀成「辨」。兩字聲旁相同、讀音相同，古書常常互借。教育部辭典「辯」字「判別、分別」義說通「辨」。注意本篇「辯」字有兩種借法：這裡是「辨」，下文「六氣之辯」是「變」。|Loan character: 辯 → 辨. Distinction. Usage: 辯 (with 言) is "argue"; here it stands for its homophone 辨 "tell apart". Later in this chapter the same character stands for 變 "change" instead.
+C: 郭象：「各以得性為至，自盡為極也。」小大之別是天生的素質，各自安於本性，就不必悲傷彼此不同，也沒有高下。莊子真的不分高下嗎？歷來爭論很多。東晉支遁《逍遙論》（郭慶藩《莊子集釋》引）已反對郭象，說鵬「失適於體外」、鷃「有矜伐於心內」，兩者都不算逍遙，逍遙是「明至人之心也」。宋代王雱《南華真經新傳》也說「鯤鵬斥鷃各有其體，所以不逍遙耳」。明代憨山德清《莊子內篇註》則說這段是用來證明小不及大，斥鴳比喻見識小的世人。清代郭嵩燾（《莊子集釋》引）說郭象「小大雖殊，逍遙一也」的講法「似失莊子之恉」；王先謙《莊子集解》認為莊子是借斥鴳的笑影射惠施。
+CE: Guo Xiang: "Each takes fulfilling its nature as the utmost and using itself to the full as the limit." The difference between small and great is a matter of endowment; if each rests in its nature, there is no need to grieve over being different, and neither is higher. Does Zhuangzi really rank neither above the other? This has long been argued. Zhi Dun (Eastern Jin), in his essay on 逍遙 (quoted by Guo Qingfan), already opposed Guo Xiang: the Peng "loses its ease outside its body" and the quail "has boasting in its heart", so neither is at ease, and 逍遙 "shows the mind of the Perfect Person". Wang Pang (Song) also says "the Kun and Peng and the quail each have their bodies, and that is why they are not at ease". Hanshan Deqing (Ming), however, says that the passage proves that the small does not reach the great, the quail standing for people of small understanding. Guo Songtao (Qing, quoted by Guo Qingfan) says that Guo Xiang's "small and great differ, but their ease is one" "seems to miss Zhuangzi's meaning". Wang Xianqian (Qing) thinks that Zhuangzi uses the quail's laughter to portray Huizi.
+---
+T: 故夫知效一官，行比一鄉，德合一君，而徵一國者，其自視也，亦若此矣，
+Z: ㄍㄨˋ ㄈㄨˊ ㄓˋ ㄒㄧㄠˋ ㄧ ㄍㄨㄢ ㄒㄧㄥˋ ㄅㄧˋ ㄧ ㄒㄧㄤ ㄉㄜˊ ㄏㄜˊ ㄧ ㄐㄩㄣ ㄦˊ ㄓㄥ ㄧ ㄍㄨㄛˊ ㄓㄜˇ ㄑㄧˊ ㄗˋ ㄕˋ ㄧㄝˇ ㄧˋ ㄖㄨㄛˋ ㄘˇ ㄧˇ
+B: 所以，那些才智可以勝任一個官職、品行能讓一鄉的人親附、德性能投合一位國君、而且取信於一國的人，他們看待自己，也就像這隻小雀一樣，
+E: And so those whose wisdom is good for one office, whose conduct wins over one district, whose virtue suits one ruler and who earn the trust of one state: when they look at themselves, they are just like that little bird.
+N: 故夫|ㄍㄨˋ ㄈㄨˊ|「所以」加發語詞，總結上文、引出新話題。|"So then", summing up and opening a new topic.
+N: 知|ㄓˋ|古今字：知 → 智。才智，讀ㄓˋ。《釋文》：「知效，音智。」|Older form: 知 → 智. Intelligence, read ㄓˋ.
+N: 效|ㄒㄧㄠˋ|勝任、效力。|To be fit for, serve in.
+N: 行|ㄒㄧㄥˋ|品行。《釋文》：「下孟反」，讀去聲。|Conduct, read ㄒㄧㄥˋ.
+N: 比|ㄅㄧˋ|合、團結。《釋文》：「毘至反」，李頤：「合也。」|To unite, bring together.
+N: 徵|ㄓㄥ|取信、證驗。《釋文》引司馬彪：「信也」；崔譔、支遁：「成也。」成疏取「成」：「徵成邦國。」|To win the trust of; to establish. Usage: early commentators read it either as "trust" or as "to bring to completion".
+N: 若此|ㄖㄨㄛˋ ㄘˇ|像這樣，指像斥鴳那樣自得。|Like this: as content with itself as the little quail.
+N: 而|ㄦˊ|或通假：而 → 能。兩種讀法。一、照本字，「而」是連詞「而且」：成疏就這樣讀，本書白話「而且取信於一國」依此，讀ㄦˊ。二、清代郭慶藩認為「而字當讀為能，能而古聲近通用也」，「能」是才能：官、鄉、君、國四個字相對，知、行、德、能也相對，全句就成為「才智、品行、德性、才能」四項整齊並列，「而徵一國」是才能取信於一國。他引《淮南子》高誘注「而，能也」等為證；王先謙《莊子集解》、近人王叔岷也採用此說。若依後說，應讀ㄋㄥˊ。|Possible loan: 而 → 能. "And, moreover" (Cheng Xuanying and this book). Usage: Guo Qingfan argues that 而 here is a sound loan for 能 "ability", giving four parallel items: 知 wisdom, 行 conduct, 德 virtue, 能 ability. Wang Xianqian (Qing) and the modern scholar Wang Shumin accept this; read that way it would be ㄋㄥˊ.
+C: 郭象：「亦猶鳥之自得於一方也。」成疏：三種人稟分不同，優劣有別，「其於各足，未始不齊」。
+CE: Guo Xiang: "Just like the bird content in its own corner." Cheng: these three kinds of men differ in endowment and in worth, but "in each being sufficient, they were never unequal".
+---
+T: 而宋榮子猶然笑之。
+Z: ㄦˊ ㄙㄨㄥˋ ㄖㄨㄥˊ ㄗˇ ㄧㄡˊ ㄖㄢˊ ㄒㄧㄠˋ ㄓ
+B: 而宋榮子卻對這種人微微一笑。
+E: But Song Rongzi just smiled at them.
+N: 宋榮子|ㄙㄨㄥˋ ㄖㄨㄥˊ ㄗˇ|宋國的賢人。司馬彪、李頤：「宋國人也」；崔譔：「賢者也。」清代俞樾《莊子人名考》根據古音指出，他就是〈天下〉篇的宋鈃（ㄐㄧㄢ，又寫作宋牼、宋榮），主張「見侮不辱」的思想家；近人劉師培、王叔岷也這樣認定。|Song Rongzi, a worthy of the state of Song. Yu Yue (Qing) showed from old sounds that he is Song Xing (宋鈃, also 宋牼 and 宋榮), the thinker who taught that "to be insulted is no disgrace"; the modern scholars Liu Shipei and Wang Shumin agree.
+N: 猶然|ㄧㄡˊ ㄖㄢˊ|笑的樣子。崔譔、李頤：「猶，笑貌」；成疏解作「如是」。|Laughing. Usage: Cheng reads it as "like this".
+C: 郭象只說了五個字：「未能齊，故有笑。」宋榮子還在比較高下，所以會笑。
+CE: Guo Xiang says only: "He has not yet made things equal, so he laughs." Song Rongzi is still comparing high and low, and so he laughs.
+---
+T: 且舉世而譽之，而不加勸，舉世而非之，而不加沮，
+Z: ㄑㄧㄝˇ ㄐㄩˇ ㄕˋ ㄦˊ ㄩˋ ㄓ ㄦˊ ㄅㄨˋ ㄐㄧㄚ ㄑㄩㄢˋ ㄐㄩˇ ㄕˋ ㄦˊ ㄈㄟ ㄓ ㄦˊ ㄅㄨˋ ㄐㄧㄚ ㄐㄩˇ
+B: 而且，全世界都稱讚他，他也不會因此更加努力；全世界都責難他，他也不會因此更加沮喪。
+E: Indeed, if the whole world praised him, he would not be spurred on; if the whole world condemned him, he would not be cast down.
+N: 舉世|ㄐㄩˇ ㄕˋ|全世界的人。成疏：「舉，皆也。」|The whole world.
+N: 譽|ㄩˋ|稱讚。|To praise.
+N: 勸|ㄑㄩㄢˋ|勉勵、奮勉（古義），不是現代的「勸說」。|To be spurred on (old sense), not modern "to persuade".
+N: 非|ㄈㄟ|動詞，責難、否定。|To blame, condemn (verb).
+N: 沮|ㄐㄩˇ|沮喪。《釋文》：「慈呂反，敗也。」|To be discouraged.
+C: 郭象：「審自得也。」他清楚自己所得，不靠外界的評價。
+CE: Guo Xiang: "He is clear about what he has." He knows what is his own and does not rely on outside judgement.
+---
+T: 定乎內外之分，辯乎榮辱之境，斯已矣。
+Z: ㄉㄧㄥˋ ㄏㄨ ㄋㄟˋ ㄨㄞˋ ㄓ ㄈㄣˋ ㄅㄧㄢˋ ㄏㄨ ㄖㄨㄥˊ ㄖㄨˋ ㄓ ㄐㄧㄥˋ ㄙ ㄧˇ ㄧˇ
+B: 他認定了自我與外物的分際，分清了光榮與恥辱的界限，也就到此為止了。
+E: He was settled on the line between inner and outer, and clear about the bounds of honour and disgrace, and there it ended.
+N: 乎|ㄏㄨ|介詞，同「於」。|Preposition, = 於.
+N: 分|ㄈㄣˋ|分際、本分。《釋文》在郭注「各當其分」下注「符問反」，讀去聲ㄈㄣˋ。|Boundary, one's portion; read ㄈㄣˋ.
+N: 辯|ㄅㄧㄢˋ|通假：辯 → 辨。分辨，與上文「小大之辯」的「辯」相同。|Loan character: 辯 → 辨. To distinguish, as in 小大之辯 above.
+N: 境|ㄐㄧㄥˋ|界限。《釋文》本作「竟」，「居領反」，說「竟」就是「境」。|Boundary.
+N: 斯已矣|ㄙ ㄧˇ ㄧˇ|就到此為止了。成疏：「斯，此也；已，止也。」|That is as far as it goes.
+C: 郭象分別注「內我而外物」「榮己而辱人」，意思是宋榮子仍然在分內外、分榮辱；又注「亦不能復過此」，他的境界只到這裡。
+CE: Guo Xiang glosses it as "taking the self as inner and things as outer" and "taking honour for oneself and disgrace for others": Song Rongzi is still dividing inner from outer and honour from disgrace. He adds, "he can go no further than this": this is the limit of his attainment.
+---
+T: 彼其於世，未數數然也。
+Z: ㄅㄧˇ ㄑㄧˊ ㄩˊ ㄕˋ ㄨㄟˋ ㄕㄨㄛˋ ㄕㄨㄛˋ ㄖㄢˊ ㄧㄝˇ
+B: 他對於世俗的事，並沒有汲汲營營地追求。
+E: Toward the world he was never anxious and grasping.
+N: 數數|ㄕㄨㄛˋ ㄕㄨㄛˋ|急迫、汲汲追求的樣子。《釋文》：「音朔」，司馬彪：「猶汲汲也」，崔譔：「迫促意也」。教育部辭典此義正引本句。不讀ㄕㄨˇ ㄕㄨˋ。|Eagerly, anxiously striving; read ㄕㄨㄛˋ ㄕㄨㄛˋ. Usage: the 教育部 dictionary quotes this line for this sense.
+N: 然|ㄖㄢˊ|……的樣子。|"-ly, in the manner of".
+D: 「未數數然」說的是宋榮子的態度，還是這種人有多少？《釋文》引司馬彪「猶汲汲也」、崔譔「迫促意也」，成玄英同，都是說宋榮子不急著追求世俗的東西；宋代林希逸、宋末元初羅勉道也照這樣講。清代另有一說，把「數數」讀成「屢次、常常」，意思變成這樣的人在世上並不多見：王先謙《莊子集解》說「言不數數見如此者也」；郭嵩燾（郭慶藩《莊子集釋》引）在下文講列子的「未數數然也」處，也說就像古書說的「天下一人而已」，並批評郭象講成不汲汲追求是錯的。兩說都讀ㄕㄨㄛˋ ㄕㄨㄛˋ。本書白話依司馬彪、成玄英。
+DE: Does 未數數然 describe Song Rongzi's attitude, or how rare such a man is? Sima Biao in the Shiwen says "like eagerly striving", Cui Zhuan says "the sense of being pressed", and Cheng Xuanying agrees: Song Rongzi does not chase after worldly things. Lin Xiyi (Song) and Luo Miandao (late Song to early Yuan) explain it the same way. Another view, from the Qing, takes 數數 as "often", so that the line says such people are rare in the world. Wang Xianqian (Qing) says "it means one does not often see a man like this"; Guo Songtao (Qing, quoted by Guo Qingfan), on the same words about Liezi further on, says it is like the old phrase "the only one in the world", and that Guo Xiang was wrong to explain it as not striving. Both readings keep the sound ㄕㄨㄛˋ ㄕㄨㄛˋ. Our 白話 follows Sima Biao and Cheng Xuanying.
+---
+T: 雖然，猶有未樹也。
+Z: ㄙㄨㄟ ㄖㄢˊ ㄧㄡˊ ㄧㄡˇ ㄨㄟˋ ㄕㄨˋ ㄧㄝˇ
+B: 雖然如此，他還是有沒能建立起來的地方。
+E: Even so, there was something he had not yet established.
+N: 雖然|ㄙㄨㄟ ㄖㄢˊ|「雖然如此」，是兩個詞：「雖」＋「然（如此）」，跟現代連詞「雖然」不同。|"Even so": two words, 雖 + 然 (so). Usage: not the modern single word "although".
+N: 樹|ㄕㄨˋ|樹立、建立。司馬彪：「未立至德也。」|To establish, set up.
+C: 郭象：「唯能自是耳，未能無所不可也。」他只能肯定自己，還不能對一切都說「可以」。
+CE: Guo Xiang: "He can only affirm himself; he cannot yet find everything acceptable." He can say yes to himself, but not yet to all things.
+---
+T: 夫列子御風而行，泠然善也，旬有五日而後反。
+Z: ㄈㄨˊ ㄌㄧㄝˋ ㄗˇ ㄩˋ ㄈㄥ ㄦˊ ㄒㄧㄥˊ ㄌㄧㄥˊ ㄖㄢˊ ㄕㄢˋ ㄧㄝˇ ㄒㄩㄣˊ ㄧㄡˋ ㄨˇ ㄖˋ ㄦˊ ㄏㄡˋ ㄈㄢˇ
+B: 列子乘著風行走，輕盈美妙極了，過了十五天才回來。
+E: Liezi rode the wind and travelled, light and graceful, and came back after fifteen days.
+N: 列子|ㄌㄧㄝˋ ㄗˇ|列禦寇，鄭國人，傳說得了乘風的仙術。|Liezi (Lie Yukou) of Zheng, said to have mastered riding the wind.
+N: 御|ㄩˋ|駕馭、乘。|To drive, ride.
+N: 泠然|ㄌㄧㄥˊ ㄖㄢˊ|輕妙的樣子。郭注：「泠然，輕妙之貌。」|Light and graceful.
+N: 旬有五日|ㄒㄩㄣˊ ㄧㄡˋ ㄨˇ ㄖˋ|通假：有 → 又。十五天。讀ㄧㄡˋ，不讀ㄧㄡˇ。「旬」是十天；「有」用在整數與零數之間，等於「又」：十天又五天。「有」平常是擁有、存在，這裡只因為和「又」音近而借用；「有」字上半部本來就是「又」。教育部辭典「有」讀ㄧㄡˋ時說通「又」。古書記年齡、日數常這樣寫，如「十有五」就是十五。|Loan character: 有 → 又. Fifteen days ("ten days and five more"). Usage: 有 is read ㄧㄡˋ and joins a round number to the remainder; 旬 = ten days.
+N: 反|ㄈㄢˇ|古今字：反 → 返。回來。|Older form: 反 → 返. To return.
+C: 郭象：「苟有待焉，則雖御風而行，不能以一時而周也。」只要還依賴外物，再輕妙也有限度。
+CE: Guo Xiang: "As long as there is something one depends on, even riding the wind one cannot go everywhere in a single moment." So long as one relies on outside things, there is a limit, however light one is.
+---
+T: 彼於致福者，未數數然也。此雖免乎行，猶有所待者也。
+Z: ㄅㄧˇ ㄩˊ ㄓˋ ㄈㄨˊ ㄓㄜˇ ㄨㄟˋ ㄕㄨㄛˋ ㄕㄨㄛˋ ㄖㄢˊ ㄧㄝˇ ㄘˇ ㄙㄨㄟ ㄇㄧㄢˇ ㄏㄨ ㄒㄧㄥˊ ㄧㄡˊ ㄧㄡˇ ㄙㄨㄛˇ ㄉㄞˋ ㄓㄜˇ ㄧㄝˇ
+B: 他對於求福這種事，並不汲汲追求。不過這樣雖然免去了用腳走路，還是有所依賴的。
+E: He was never anxious and grasping after good fortune. But though he was spared the trouble of walking, there was still something he depended on.
+N: 致福|ㄓˋ ㄈㄨˊ|求得幸福。成疏：「致，得也。」「福」指什麼，後世另有說法：宋末元初羅勉道說是得風，列子「不汲汲於得風以為福也」；清代郭嵩燾（郭慶藩《集釋》引）說「致福，謂備致自然之休」，是完全得到自然的美好。「未數數然」郭嵩燾、王先謙解作這樣的人不常見，見前面「未數數然也」的爭議說明。|To obtain blessings. Later views on 福: Luo Miandao (late Song to early Yuan) says it is getting the wind he rides on; Guo Songtao (Qing) says 致福 is to receive in full the good that comes naturally. On the reading, by Guo Songtao and Wang Xianqian (Qing), of 未數數然 as "not often seen", see the dispute note on the earlier sentence.
+N: 免乎行|ㄇㄧㄢˇ ㄏㄨ ㄒㄧㄥˊ|免於步行。「乎」＝於。|To be spared walking.
+N: 待|ㄉㄞˋ|依賴、憑藉。「有待／無待」是本篇的關鍵概念：列子仍「有待」，要靠風。|To depend on. Usage: "depending / not depending" (有待／無待) is a key idea of this chapter.
+C: 郭象：「非風則不得行，斯必有待也，唯無所不乘者無待耳。」
+CE: Guo Xiang: "Without the wind he cannot travel, so he must depend on something; only one who rides on everything depends on nothing."
+---
+T: 若夫乘天地之正，而御六氣之辯，以遊無窮者，彼且惡乎待哉？
+Z: ㄖㄨㄛˋ ㄈㄨˊ ㄔㄥˊ ㄊㄧㄢ ㄉㄧˋ ㄓ ㄓㄥˋ ㄦˊ ㄩˋ ㄌㄧㄡˋ ㄑㄧˋ ㄓ ㄅㄧㄢˋ ㄧˇ ㄧㄡˊ ㄨˊ ㄑㄩㄥˊ ㄓㄜˇ ㄅㄧˇ ㄑㄧㄝˇ ㄨ ㄏㄨ ㄉㄞˋ ㄗㄞ
+B: 至於那順應天地萬物的本性、駕馭六氣的變化，而遨遊於無窮之境的人，他還需要依賴什麼呢？
+E: But one who rides on what is right for heaven and earth, who drives the changes of the six breaths and roams in the boundless: what would such a one depend on?
+N: 若夫|ㄖㄨㄛˋ ㄈㄨˊ|「至於」，轉入另一個話題。|"As for", turning to a new topic.
+N: 正|ㄓㄥˋ|本然、自然之性。郭注：「萬物必以自然為正……乘天地之正者，即是順萬物之性也。」|What is natural; the true course. Usage: Guo Xiang reads it as "following the nature of all things".
+N: 六氣|ㄌㄧㄡˋ ㄑㄧˋ|見爭議說明。|The six vital energies. Usage: see the dispute note.
+N: 辯|ㄅㄧㄢˋ|通假：辯 → 變。變化，讀ㄅㄧㄢˋ。「辯」本是用言語爭論，跟天氣無關；「辯」「變」讀音相同，所以借用。證據很清楚：《釋文》：「辯，如字，變也」（照字讀，意思是變）；成疏引支道林一段也說「辯者，變也」；教育部辭典此義正引本句。前文「小大之辯」的「辯」則是「辨」。上句「正」指常態，這裡「變」指變化，正好相對。|Loan character: 辯 → 變. Change. Usage: here 辯 "argue" is borrowed for its homophone 變; the Shiwen says so outright. Contrast 小大之辯 above, where it stands for 辨.
+N: 惡乎|ㄨ ㄏㄨ|通假：惡 → 烏。「惡乎」＝「於何」，憑什麼、依靠什麼。「惡」讀ㄨ，不讀ㄜˋ。「惡」平常是壞、罪惡，「烏」平常是烏鴉，都和疑問無關；古人只用它們的音來寫疑問詞「怎麼、哪裡」（「烏有」就是「哪有」）。證據：《釋文》：「音烏」。「惡乎」是「乎惡」的倒裝：疑問代詞放在介詞「乎」的前面。|Loan character: 惡 → 烏. "On what?", "how?"; read ㄨ, not ㄜˋ. Usage: borrowed only for its sound as a question word; it has nothing to do with "evil". 惡乎 is an inversion of 乎惡 (= 於何).
+N: 彼且|ㄅㄧˇ ㄑㄧㄝˇ|他還要。|He still (needs).
+D: 「六氣」指哪六種，古注各說不一。《釋文》引司馬彪說是「陰陽風雨晦明」；李頤說是朝霞、正陽、飛泉、沆瀣，加上天地之氣；支遁說是「天地四時之氣」。成玄英疏把這幾說並列（另引杜預「陰陽風雨晦明」），沒有定於一說。後世多取「陰陽風雨晦明」：宋代林希逸《莊子口義》這樣講，清代郭慶藩《莊子集釋》說這是《左傳》的說法，「其說最古」，王先謙也採用。宋末元初羅勉道《南華真經循本》則把醫家的六氣（風木、君火、相火、濕土、燥金、寒水）也算進來，說六氣「散在天地間而具於人身」，於是「御六氣」成了駕馭自己身中的氣，不必向外求。文字上也有異文：《釋文》說「之辯」崔譔本作「之和」，那就成了「駕馭六氣的和諧」，郭慶藩說崔譔這樣解是錯的。本書依「辯＝變」，白話譯作「六氣的變化」。
+DE: The early commentators give different lists for the "six breaths" (六氣). The Shiwen quotes Sima Biao: "yin, yang, wind, rain, dark and light". Li Yi lists morning mist, noon sun, flying spring water and night vapour, plus the breaths of heaven and earth. Zhi Dun says "the breaths of heaven, earth and the four seasons". Cheng Xuanying sets these views side by side (also quoting Du Yu's "yin, yang, wind, rain, dark and light") without choosing one. Later readers mostly choose "yin, yang, wind, rain, dark and light": Lin Xiyi (Song) does so, Guo Qingfan (Qing) points out that it comes from the Zuozhuan and is "the oldest explanation", and Wang Xianqian (Qing) adopts it too. Luo Miandao (late Song to early Yuan) also counts in the physicians' six qi (wind-wood, sovereign fire, ministerial fire, damp earth, dry metal, cold water) and says the six breaths are "scattered between heaven and earth and present in the human body", so that driving them means mastering the qi within oneself, with nothing to seek outside. There is also a textual variant: the Shiwen notes that Cui Zhuan's edition has 之和 instead of 之辯, which would make it "driving the harmony of the six breaths"; Guo Qingfan says Cui was mistaken. We take 辯 = 變 "change", and the 白話 says "the changes of the six breaths".
+C: 郭象在此有一段長注，是他「有待／無待」學說的核心：「夫唯與物冥而循大變者，為能無待而常通……又順有待者，使不失其所待，所待不失，則同於大通矣。」
+CE: Guo Xiang's long note here is the heart of his teaching on dependence: "Only one who merges with things and follows the great transformation can depend on nothing and always get through … and he also goes along with those who depend, letting them not lose what they depend on; if they do not lose it, they too are one with the great openness."
+---
+T: 故曰：「至人無己，神人無功，聖人無名。」
+Z: ㄍㄨˋ ㄩㄝ ㄓˋ ㄖㄣˊ ㄨˊ ㄐㄧˇ ㄕㄣˊ ㄖㄣˊ ㄨˊ ㄍㄨㄥ ㄕㄥˋ ㄖㄣˊ ㄨˊ ㄇㄧㄥˊ
+B: 所以說：至人沒有自我，神人沒有功業，聖人沒有名聲。
+E: So it is said: the Perfect Person has no self; the Spirit Person has no merit; the Sage has no name.
+N: 至人|ㄓˋ ㄖㄣˊ|修養達到極致的人。|The utmost person, one whose cultivation is complete.
+N: 無己|ㄨˊ ㄐㄧˇ|沒有自我的執著。「己」讀ㄐㄧˇ，不是「已」。郭注：「無己，故順物。」|Without clinging to a self. Usage: the character is 己 (self), not 已.
+N: 無功|ㄨˊ ㄍㄨㄥ|不居功。郭注：「順而不助，與至理為一，故無功。」|Not claiming merit.
+N: 無名|ㄨˊ ㄇㄧㄥˊ|不求名。|Not seeking a name.
+D: 這三句是指三種不同的人，還是同一種人的三個面向？成玄英明白主張是同一人：「至言其體，神言其用，聖言其名……其實一也。」也就是說，至人、神人、聖人都是前面「乘天地之正」的無待之人。明代憨山德清《莊子內篇註》說三者「只是一箇聖人，不必作三樣看」，清代王先謙也引成玄英的話，近人張默生也說是三位一體。宋末元初羅勉道《南華真經循本》則認為三者「亦自有淺深」：聖人無名、神人無功、至人無己，一層高過一層；而且這三句不是總結上文，而是「下文起句」，下面的故事逐一印證：許由是聖人（無名），藐姑射神人是神人（無功），堯所見的四子是至人（無己）。這樣讀，三句就成了下半篇的綱領。本書白話照字面翻譯，兩種讀法都能成立。
+DE: Are these three lines about three different kinds of people, or three sides of the same person? Cheng Xuanying says plainly that it is one person: "'utmost' speaks of his substance, 'spirit' of his working, 'sage' of his name … in reality they are one." That is, all three are the one who "rides on what is right for heaven and earth" and depends on nothing. Hanshan Deqing (Ming) says they are "just one sage; there is no need to see them as three"; Wang Xianqian (Qing) quotes Cheng, and the modern scholar Zhang Mosheng also calls them three in one. Luo Miandao (late Song to early Yuan), however, holds that the three "have their own shallower and deeper levels": the sage without a name, the spirit person without merit and the utmost person without self, each higher than the last. He adds that the lines do not sum up what came before but are "the opening of what follows", and that the stories bear them out one by one: Xu You is the sage (no name), the spirit person of Mount Guye is the spirit person (no merit), and the four masters whom Yao visits are the utmost persons (no self). Read this way, the three lines are the plan for the rest of the chapter. Our 白話 translates the line literally, which fits either reading.
+C: 成疏：「詣於靈極，故謂之至；陰陽不測，故謂之神；正名百物，故謂之聖也。」
+CE: Cheng: "Reaching the spiritual limit, he is called utmost; unfathomable by yin and yang, he is called spirit-like; setting right the names of all things, he is called sage."
+---
+@p4
+T: 堯讓天下於許由，曰：「日月出矣，而爝火不息，其於光也，不亦難乎？
+Z: ㄧㄠˊ ㄖㄤˋ ㄊㄧㄢ ㄒㄧㄚˋ ㄩˊ ㄒㄩˇ ㄧㄡˊ ㄩㄝ ㄖˋ ㄩㄝˋ ㄔㄨ ㄧˇ ㄦˊ ㄐㄩㄝˊ ㄏㄨㄛˇ ㄅㄨˋ ㄒㄧˊ ㄑㄧˊ ㄩˊ ㄍㄨㄤ ㄧㄝˇ ㄅㄨˋ ㄧˋ ㄋㄢˊ ㄏㄨ
+B: 堯要把天下讓給許由，說：「太陽月亮都出來了，小火把卻還不熄滅，它想跟日月比光亮，不是太難了嗎？
+E: Yao wanted to hand the empire over to Xu You. He said: "When the sun and moon have come out and the torches are still burning, isn't it hard for them to give light?
+N: 堯|ㄧㄠˊ|傳說中的古代聖王。|Yao, a sage-king of legend.
+N: 讓|ㄖㄤˋ|禪讓，把帝位讓給別人。|To cede (the throne).
+N: 許由|ㄒㄩˇ ㄧㄡˊ|傳說中的隱士。李頤：「字仲武。」|Xu You, a legendary recluse.
+N: 爝火|ㄐㄩㄝˊ ㄏㄨㄛˇ|小火、火把。教育部辭典此義正引本句。|A torch, a small fire.
+N: 息|ㄒㄧˊ|熄滅、停止。|To go out, stop burning.
+N: 其於光也|ㄑㄧˊ ㄩˊ ㄍㄨㄤ ㄧㄝˇ|它在照明這件事上。|As for giving light.
+---
+T: 時雨降矣，而猶浸灌，其於澤也，不亦勞乎？
+Z: ㄕˊ ㄩˇ ㄐㄧㄤˋ ㄧˇ ㄦˊ ㄧㄡˊ ㄐㄧㄣˋ ㄍㄨㄢˋ ㄑㄧˊ ㄩˊ ㄗㄜˊ ㄧㄝˇ ㄅㄨˋ ㄧˋ ㄌㄠˊ ㄏㄨ
+B: 及時雨已經降下了，還要挑水灌溉，對於滋潤田地來說，不是白費力氣嗎？
+E: When the timely rain has fallen and people are still hauling water to the fields, isn't their watering wasted labour?
+N: 時雨|ㄕˊ ㄩˇ|應時而降的雨。|Timely rain.
+N: 浸灌|ㄐㄧㄣˋ ㄍㄨㄢˋ|用人力引水灌溉。|To water by hand, irrigate.
+N: 澤|ㄗㄜˊ|滋潤（恩澤）。|To moisten (as a favour).
+N: 勞|ㄌㄠˊ|徒勞、費力。|Wasted effort.
+---
+T: 夫子立而天下治，而我猶尸之，吾自視缺然，請致天下。」
+Z: ㄈㄨ ㄗˇ ㄌㄧˋ ㄦˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄓˋ ㄦˊ ㄨㄛˇ ㄧㄡˊ ㄕ ㄓ ㄨˊ ㄗˋ ㄕˋ ㄑㄩㄝ ㄖㄢˊ ㄑㄧㄥˇ ㄓˋ ㄊㄧㄢ ㄒㄧㄚˋ
+B: 先生您一即位，天下就會太平，而我還佔著這個位置，我自己看看，覺得很不夠格，請讓我把天下交給您。」
+E: If you, sir, were to take the throne, the world would be in order, and still I sit in the seat. I look at myself and find myself wanting. Let me hand the world over to you."
+N: 夫子|ㄈㄨ ㄗˇ|對人的敬稱，「先生您」。|Respectful address: "you, sir".
+N: 立|ㄌㄧˋ|即位、立為天子。|To take the throne.
+N: 治|ㄓˋ|太平、安定。|Well ordered, at peace.
+N: 尸|ㄕ|主持、空佔其位。本義是祭祀時代表死者受祭的人；成疏：「尸，主也。」教育部辭典「空占職位」義正引本句。|To preside over; to hold a post without doing its work. Usage: originally the person who stood in for the dead at a sacrifice; the 教育部 dictionary quotes this line for "to occupy a post emptily".
+N: 缺然|ㄑㄩㄝ ㄖㄢˊ|不足的樣子。|Lacking, inadequate.
+N: 致|ㄓˋ|送給、交出。成疏：「致，與也。」|To hand over, give.
+---
+T: 許由曰：「子治天下，天下既已治也，而我猶代子，吾將為名乎？
+Z: ㄒㄩˇ ㄧㄡˊ ㄩㄝ ㄗˇ ㄓˋ ㄊㄧㄢ ㄒㄧㄚˋ ㄊㄧㄢ ㄒㄧㄚˋ ㄐㄧˋ ㄧˇ ㄓˋ ㄧㄝˇ ㄦˊ ㄨㄛˇ ㄧㄡˊ ㄉㄞˋ ㄗˇ ㄨˊ ㄐㄧㄤ ㄨㄟˋ ㄇㄧㄥˊ ㄏㄨ
+B: 許由說：「您治理天下，天下已經安定了，我還來取代您，我是為了名聲嗎？
+E: Xu You said: "You govern the world, and the world is already in order. If I were to take your place, would I be doing it for the name?
+N: 子|ㄗˇ|您（第二人稱敬稱）。|You (respectful second person).
+N: 既已|ㄐㄧˋ ㄧˇ|已經。成疏：「既，盡也。」|Already.
+N: 為名|ㄨㄟˋ ㄇㄧㄥˊ|為了名聲。「為」表目的，讀ㄨㄟˋ；下句「為賓」是「成為」，讀ㄨㄟˊ。|For the sake of a name. Usage: 為 of purpose is read ㄨㄟˋ; in 為賓 in the next line ("to become") it is ㄨㄟˊ.
+D: 莊子原文看起來是推崇許由、貶低堯，但郭象的注卻反過來「劣許而優堯」：他認為堯「以不治治之」，真正無為的是堯，許由隱居山林反而只是「俗中之一物」「堯之外臣」。成玄英疏自己點出這個矛盾：「睹莊文則貶堯而推許，尋郭注乃劣許而優堯者，何耶？」並替郭象辯護。所以這段對話到底在褒誰，是莊學史上著名的分歧。後世也各有主張：宋代趙以夫（褚伯秀《義海纂微》引）說「堯與許由非二人也」，要讀者在言外體會；明代憨山德清《莊子內篇註》認為堯能忘功而忘不了讓位的名，許由能忘名而忘不了自己，兩人都還不及下文的神人；清代王先謙《莊子集解》則照原文推崇許由，說莊子是用不受天下的許由「為己寫照」。白話依原文字面翻譯，讀者可以兩種讀法並看。
+DE: Zhuangzi's text seems to praise Xu You and belittle Yao, but Guo Xiang's commentary does the opposite: it "ranks Xu below and Yao above". Guo argues that Yao "governs by not governing", so Yao is the one who truly acts without acting, while Xu You, hiding in the mountains, is merely "just one more thing in the common world" and "a subject of Yao's outside the court". Cheng Xuanying points out this contradiction himself: "Reading Zhuangzi's text, Yao is belittled and Xu exalted; following Guo's notes, Xu is ranked low and Yao high. Why?" and then defends Guo. So whom this dialogue really praises is a famous disagreement in the history of Zhuangzi studies. Later readers take sides in their own ways. Zhao Yifu (Song, quoted by Chu Boxiu) says "Yao and Xu You are not two people", and asks the reader to look beyond the words. Hanshan Deqing (Ming) thinks Yao can forget his merit but not the fame of giving up the throne, while Xu You can forget fame but not himself, so both fall short of the spirit person who comes next. Wang Xianqian (Qing) goes with the plain text and honours Xu You: in this man who would not accept the world Zhuangzi "draws a portrait of himself". The 白話 translates the text literally, so the reader can hold both readings in view.
+C: 郭象：「夫治之由乎不治，為之出乎無為也，取於堯而足，豈借之許由哉。」他特別批評「拱默乎山林之中而後得稱無為」的看法。
+CE: Guo Xiang: "Order comes from not ordering, action comes out of non-action; taking it from Yao is enough; why borrow it from Xu You?" He especially criticizes the view that one must "sit with folded hands, silent in the mountain forests" before one can be called non-acting.
+---
+T: 名者，實之賓也，吾將為賓乎？
+Z: ㄇㄧㄥˊ ㄓㄜˇ ㄕˊ ㄓ ㄅㄧㄣ ㄧㄝˇ ㄨˊ ㄐㄧㄤ ㄨㄟˊ ㄅㄧㄣ ㄏㄨ
+B: 名聲，是實質的附屬品；我難道要去做那個附屬品嗎？
+E: A name is the guest of the reality. Am I to be the guest?
+N: 名|ㄇㄧㄥˊ|名稱、名聲。|Name; reputation.
+N: 實|ㄕˊ|實質、實際。|Substance, reality.
+N: 賓|ㄅㄧㄣ|客人，比喻次要、附屬的東西。成疏：「實則是內是主，名便是外是賓。」|Guest; figuratively, something secondary that depends on another. Usage: name is the guest, reality the host.
+N: 為|ㄨㄟˊ|成為、做。|To become, to act as.
+---
+T: 鷦鷯巢於深林，不過一枝；偃鼠飲河，不過滿腹。
+Z: ㄐㄧㄠ ㄌㄧㄠˊ ㄔㄠˊ ㄩˊ ㄕㄣ ㄌㄧㄣˊ ㄅㄨˋ ㄍㄨㄛˋ ㄧ ㄓ ㄧㄢˇ ㄕㄨˇ ㄧㄣˇ ㄏㄜˊ ㄅㄨˋ ㄍㄨㄛˋ ㄇㄢˇ ㄈㄨˋ
+B: 鷦鷯在深林裡築巢，所需不過一根樹枝；鼴鼠到河邊喝水，所需不過喝飽肚子。
+E: The wren nests in the deep forest, but uses no more than one branch. The mole drinks from the river, but takes no more than a bellyful.
+N: 鷦鷯|ㄐㄧㄠ ㄌㄧㄠˊ|一種小鳥，善於築巢。成疏：「巧婦鳥也。」|The wren, a small bird good at nest building.
+N: 巢|ㄔㄠˊ|動詞，築巢。|To nest (verb).
+N: 偃鼠|ㄧㄢˇ ㄕㄨˇ|通假：偃 → 鼴。鼴鼠，會在地下鑽洞的小獸，讀ㄧㄢˇ ㄕㄨˇ。「偃」平常是仰臥、倒伏，跟老鼠無關，這裡只記音；後來才造出從「鼠」的「鼴」，兩字聲旁相同。證據：教育部辭典：「鼴鼠的別名」；《釋文》引《說文》：「鼢鼠，一曰偃鼠」；清代李楨也說「偃，或作鼴」。古注對這是什麼動物意見不同，見爭議說明。|Loan character: 偃 → 鼴. The mole. Usage: 偃 "lie down" only gives the sound; 鼴, with the 鼠 radical, was made later for the animal. For other identifications see the dispute note.
+D: 「偃鼠」是什麼動物，古注差得很遠。李頤說是「鼷鼠」，一種很小的老鼠；《釋文》引《說文》：「鼢鼠，一曰偃鼠」，就是在地下鑽洞的鼴鼠；成玄英卻說偃鼠「形大小如牛」，是一種到河邊喝水的大獸。照李頤、《說文》，這是「連小老鼠都只喝飽為止」；照成疏，則是「再大的獸也不過喝飽肚子」。兩說的寓意相同，但畫面完全不一樣。後世多定為鼴鼠：宋末元初羅勉道說「偃鼠即鼹鼠，大鼠也」；清代李楨（郭慶藩《莊子集釋》引）考證偃鼠與鼷鼠「判然為二」，明言李頤弄錯了，王先謙採用。本書依《說文》與教育部辭典作鼴鼠。
+DE: The early commentators are far apart on what animal 偃鼠 is. Li Yi says it is the 鼷鼠, a very small mouse. The Shiwen quotes the Shuowen: "the 鼢鼠, also called 偃鼠", i.e. the mole that burrows underground. Cheng Xuanying, however, says the 偃鼠 is "as big as an ox", a large beast that comes to the river to drink. On Li Yi's and the Shuowen's reading the point is "even a little mouse drinks only until full"; on Cheng's, "even the biggest beast drinks no more than a bellyful". The lesson is the same, but the picture is completely different. Later readers mostly settle on the mole: Luo Miandao (late Song to early Yuan) says "偃鼠 is the 鼹鼠, a large rodent", and Li Zhen (Qing, quoted by Guo Qingfan) shows that 偃鼠 and 鼷鼠 are "clearly two different animals" and that Li Yi was wrong; Wang Xianqian (Qing) accepts this. We follow the Shuowen and the 教育部 dictionary: the mole.
+C: 郭象：「性各有極，苟足其極，則餘天下之財也。」
+CE: Guo Xiang: "Each nature has its limit; if its limit is satisfied, the riches of the world are surplus."
+---
+T: 歸休乎君，予無所用天下為！
+Z: ㄍㄨㄟ ㄒㄧㄡ ㄏㄨ ㄐㄩㄣ ㄩˊ ㄨˊ ㄙㄨㄛˇ ㄩㄥˋ ㄊㄧㄢ ㄒㄧㄚˋ ㄨㄟˊ
+B: 您回去吧，算了吧，君王！天下對我一點用處也沒有啊！
+E: Go home and rest, my lord. I have no use for the world!
+N: 歸休|ㄍㄨㄟ ㄒㄧㄡ|回去歇著吧。|Go home and rest.
+N: 乎|ㄏㄨ|語氣詞。《釋文》說「歸休乎君」四字為一句，又記一種讀法在「乎」字斷句，「君」字屬下。明代憨山德清更斷成三截：「歸」是叫堯快回去，「休乎」是叫他別再來，「君」單獨一字，是冷冷一句，意思是你眼裡只看得到君位的尊貴。|Particle of mood. Usage: an old alternative reading breaks the sentence after 乎 and puts 君 with what follows. Hanshan Deqing (Ming) cuts it into three: 歸 "go home", 休乎 "stop coming", and 君 alone, a cold "you see only the greatness of being a ruler".
+N: 予|ㄩˊ|我。讀ㄩˊ，不讀「給予」的ㄩˇ。|I, read ㄩˊ. Usage: not ㄩˇ "to give".
+N: 為|ㄨㄟˊ|句末語氣詞，表感嘆。教育部辭典此義正引本句。「無所用……為」＝要……做什麼。|Final particle of exclamation. Usage: 無所用……為 = "what use would I have for …!"; the 教育部 dictionary quotes this line.
+C: 郭象：「均之無用，而堯獨有之。明夫懷豁者無方，故天下樂推而不厭。」
+CE: Guo Xiang: "Both find it of no use, yet Yao alone holds it. This shows that one whose heart is open has no fixed place, so the world gladly raises him up and never tires of him."
+---
+T: 庖人雖不治庖，尸祝不越樽俎而代之矣。」
+Z: ㄆㄠˊ ㄖㄣˊ ㄙㄨㄟ ㄅㄨˋ ㄓˋ ㄆㄠˊ ㄕ ㄓㄨˋ ㄅㄨˋ ㄩㄝˋ ㄗㄨㄣ ㄗㄨˇ ㄦˊ ㄉㄞˋ ㄓ ㄧˇ
+B: 廚師即使不好好下廚，主持祭祀的人也不會越過酒樽肉案，去替他做菜的。」
+E: Even if the cook does not tend his kitchen, the priest at the altar does not step over the wine-jars and meat-stands to take his place."
+N: 庖人|ㄆㄠˊ ㄖㄣˊ|廚師。|Cook.
+N: 尸祝|ㄕ ㄓㄨˋ|主持祭祀、讀祝文的人。成疏：「尸者，太廟中神主也；祝者……執祭版對尸而祝之，故謂之尸祝也。」|The officiant who presides at a sacrifice and reads the prayer.
+N: 樽俎|ㄗㄨㄣ ㄗㄨˇ|盛酒的樽與放肉的俎，泛指祭器。|Wine vessel and meat stand: sacrificial vessels in general.
+N: 越|ㄩㄝˋ|越過。成語「越俎代庖」即出於此句。|To cross over. Usage: the idiom 越俎代庖 "to overstep one's role" comes from this line.
+C: 郭象：「庖人尸祝，各安其所司……帝堯許由，各靜其所遇……故堯許之行雖異，其於逍遙一也。」
+CE: Guo Xiang: "Cook and officiant each rest in what they are in charge of … Emperor Yao and Xu You each rest in what befalls them … so though Yao and Xu acted differently, in their ease they are one."
+---
+@p5
+T: 肩吾問於連叔曰：「吾聞言於接輿，大而無當，往而不反。
+Z: ㄐㄧㄢ ㄨˊ ㄨㄣˋ ㄩˊ ㄌㄧㄢˊ ㄕㄨˊ ㄩㄝ ㄨˊ ㄨㄣˊ ㄧㄢˊ ㄩˊ ㄐㄧㄝ ㄩˊ ㄉㄚˋ ㄦˊ ㄨˊ ㄉㄤˋ ㄨㄤˇ ㄦˊ ㄅㄨˋ ㄈㄢˇ
+B: 肩吾問連叔說：「我聽接輿說話，誇大而不著邊際，一說下去就收不回來。
+E: Jian Wu said to Lian Shu: "I heard Jie Yu talk. It was big and had nothing to hold onto; it went off and never came back.
+N: 肩吾|ㄐㄧㄢ ㄨˊ|古代懷道之人（成疏）。李頤說是賢人，司馬彪說是神名。|Jian Wu, a man who held the Way (Cheng). Usage: others call him a worthy or a spirit.
+N: 連叔|ㄌㄧㄢˊ ㄕㄨˊ|也是懷道之人。李頤：「懷道人也。」|Lian Shu, also a man who held the Way.
+N: 接輿|ㄐㄧㄝ ㄩˊ|楚國的隱士，佯狂不仕。成疏：「姓陸，名通，字接輿。」|Jieyu, the madman of Chu, a recluse who feigned madness to avoid office.
+N: 聞言於|ㄨㄣˊ ㄧㄢˊ ㄩˊ|從某人那裡聽到話。|To hear words from someone.
+N: 當|ㄉㄤˋ|恰當、合宜。《釋文》：「丁浪反。」司馬彪：「言語宏大無隱當也。」後世另有兩解：宋代林希逸說「無當者，無實也」，大而不實；清代王先謙說「當，底也」，大得沒有底。|Fitting, appropriate; read ㄉㄤˋ. Later readings: Lin Xiyi (Song) takes 無當 as "without substance"; Wang Xianqian (Qing) glosses 當 as "bottom", so "big and bottomless".
+N: 反|ㄈㄢˇ|古今字：反 → 返。回頭、回來。「往而不反」是話說出去就收不回來。成疏：「一往而陳梗概，曾無反覆可尋。」|Older form: 反 → 返. To turn back.
+---
+T: 吾驚怖其言，猶河漢而無極也，大有逕庭，不近人情焉。」
+Z: ㄨˊ ㄐㄧㄥ ㄅㄨˋ ㄑㄧˊ ㄧㄢˊ ㄧㄡˊ ㄏㄜˊ ㄏㄢˋ ㄦˊ ㄨˊ ㄐㄧˊ ㄧㄝˇ ㄉㄚˋ ㄧㄡˇ ㄐㄧㄥˋ ㄊㄧㄥˊ ㄅㄨˋ ㄐㄧㄣˋ ㄖㄣˊ ㄑㄧㄥˊ ㄧㄢ
+B: 我被他的話嚇到了，就像天上的銀河一樣沒有盡頭；跟一般的說法差得太遠，不合人之常情。」
+E: His words frightened me. They were like the River of Heaven, with no end. They were wildly off the mark and nowhere near ordinary human sense."
+N: 驚怖|ㄐㄧㄥ ㄅㄨˋ|驚訝害怕。「其言」是賓語：被他的話嚇到。|To be startled and frightened. Usage: 其言 is the object: "frightened by his words".
+N: 河漢|ㄏㄜˊ ㄏㄢˋ|銀河。|The Milky Way.
+N: 逕庭|ㄐㄧㄥˋ ㄊㄧㄥˊ|相差極遠。李頤：「激過也。」成語「大相逕庭」由此而來。字面上，清代宣穎（王先謙《莊子集解》引）說「逕，門外路；庭，堂外地」，兩處相隔，所以比喻差得遠；宋末元初羅勉道則說小路和庭院本來相距不遠，加上「大有」才是大不相同。|Far apart, wildly different; source of the idiom 大相逕庭. Usage: literally, says Xuan Ying (Qing, quoted by Wang Xianqian), 逕 is the path outside the gate and 庭 the ground outside the hall; Luo Miandao (late Song to early Yuan) says they are normally close, and 大有 makes the gap huge.
+N: 近|ㄐㄧㄣˋ|接近、合乎。|To come close to, accord with.
+N: 大|ㄉㄚˋ|或通假：大 → 太。「大有逕庭」的「大」有兩種讀法。一、照本字讀ㄉㄚˋ，意思是「很」：教育部辭典「大有逕庭」「大相逕庭」兩條都這樣注音，本書依此。二、《釋文》「音泰」，就是讀成「太」（ㄊㄞˋ）：太過、過分。「太」本是從「大」分出來的字，古書常只寫「大」；〈齊物論〉「大早計」的「大」就要讀成「太」。|Possible loan: 大 → 太. Greatly. Usage: this book keeps ㄉㄚˋ, as the dictionary does in 大有逕庭 and 大相逕庭; the Shiwen reads it as 太 (ㄊㄞˋ), "excessively", a word that early texts often write 大.
+---
+T: 連叔曰：「其言謂何哉？」
+Z: ㄌㄧㄢˊ ㄕㄨˊ ㄩㄝ ㄑㄧˊ ㄧㄢˊ ㄨㄟˋ ㄏㄜˊ ㄗㄞ
+B: 連叔說：「他說了些什麼呢？」
+E: Lian Shu said: "What did he say?"
+N: 謂何|ㄨㄟˋ ㄏㄜˊ|說什麼。疑問代詞「何」作賓語。|Says what? Usage: the question word 何 is the object.
+---
+T: 「曰：『藐姑射之山，有神人居焉，肌膚若冰雪，淖約若處子，
+Z: ㄩㄝ ㄇㄧㄠˇ ㄍㄨ ㄧㄝˋ ㄓ ㄕㄢ ㄧㄡˇ ㄕㄣˊ ㄖㄣˊ ㄐㄩ ㄧㄢ ㄐㄧ ㄈㄨ ㄖㄨㄛˋ ㄅㄧㄥ ㄒㄩㄝˇ ㄔㄨㄛˋ ㄩㄝ ㄖㄨㄛˋ ㄔㄨˇ ㄗˇ
+B: 肩吾說：「他說：『在遙遠的姑射山上，住著一位神人，肌膚像冰雪一樣潔白，體態柔美得像未出嫁的少女，
+E: "He said: 'Far away on the mountain of Guye there lives a Spirit Person, with skin like ice and snow, gentle and graceful as a maiden.
+N: 藐|ㄇㄧㄠˇ|通假：藐 → 邈。遙遠，讀ㄇㄧㄠˇ。「藐」平常是輕視（藐視）或幼小，遙遠的意思通常寫作「邈」；兩字聲旁都是「貌」，所以借用。證據：《釋文》：「音邈」，引簡文帝：「遠也」；成疏：「藐，遠也。」教育部辭典沒有特別說「通」，而是把「遙遠」直接列為「藐」的一個意思，並把「藐姑射」作為山名一起收錄。|Loan character: 藐 → 邈. Far off. Usage: 藐 is usually "to belittle"; for "distant" the regular character is 邈 (same phonetic 貌). The dictionary lists 藐姑射 as a mountain name.
+N: 姑射|ㄍㄨ ㄧㄝˋ|山名。「射」讀ㄧㄝˋ（《釋文》引徐邈「音夜」），不讀ㄕㄜˋ。|Guye (Gu-ye), a mountain. Usage: 射 is read ㄧㄝˋ here, not ㄕㄜˋ.
+N: 淖約|ㄔㄨㄛˋ ㄩㄝ|通假：淖 → 綽。「淖約」就是「綽約」，柔美的樣子。「淖」讀ㄔㄨㄛˋ，不讀ㄋㄠˋ。「淖」本是爛泥，跟美貌無關；兩字聲旁都是「卓」，所以借用。證據：《釋文》引郭象音「昌略反」，正是「綽」的音；又引李頤「柔弱貌」、司馬彪「好貌」；成疏本經文就寫「綽約」。教育部辭典「綽約」條引本句，也寫作「綽約若處子」。|Loan character: 淖 → 綽. Soft and graceful, read ㄔㄨㄛˋ ㄩㄝ. Usage: 淖 is properly "mud" (ㄋㄠˋ); it is borrowed for 綽, which shares the phonetic 卓. Other editions write 綽約.
+N: 處子|ㄔㄨˇ ㄗˇ|未出嫁的女子。「處」讀ㄔㄨˇ。郭注：「處子者，不以外傷內。」|An unmarried girl. Usage: 處 is read ㄔㄨˇ.
+C: 郭象：「此皆寄言耳。夫神人即今所謂聖人也。夫聖人雖在廟堂之上，然其心無異於山林之中。」神人不必真在遠山，而是聖人之心的寄託。
+CE: Guo Xiang: "These are all lodged words. The spirit-man is what we now call the sage. Though the sage is in the halls of court, his heart is no different from one in the mountain forests." The spirit-man need not really live on a far mountain; he stands for the sage's state of mind.
+---
+T: 不食五穀，吸風飲露，乘雲氣，御飛龍，而遊乎四海之外。
+Z: ㄅㄨˋ ㄕˊ ㄨˇ ㄍㄨˇ ㄒㄧ ㄈㄥ ㄧㄣˇ ㄌㄨˋ ㄔㄥˊ ㄩㄣˊ ㄑㄧˋ ㄩˋ ㄈㄟ ㄌㄨㄥˊ ㄦˊ ㄧㄡˊ ㄏㄨ ㄙˋ ㄏㄞˇ ㄓ ㄨㄞˋ
+B: 不吃五穀，吸清風、飲露水，乘著雲氣，駕著飛龍，遨遊在四海之外。
+E: This person does not eat the five grains, but breathes the wind and drinks the dew, rides the clouds, drives flying dragons, and roams beyond the four seas.
+N: 五穀|ㄨˇ ㄍㄨˇ|成疏：「黍稷麻菽麥也。」|The five grains.
+N: 御|ㄩˋ|駕馭。|To drive, ride.
+N: 四海之外|ㄙˋ ㄏㄞˇ ㄓ ㄨㄞˋ|古人以為中國四面環海，「四海之外」就是人世之外。|Beyond the four seas. Usage: China was thought to be ringed by sea, so this means beyond the human world.
+C: 郭象：「明神人者非五穀所為，而特稟自然之妙氣。」
+CE: Guo Xiang: "This shows that the spirit-man is not made of the five grains, but has received the wondrous natural vital energy."
+---
+T: 其神凝，使物不疵癘，而年穀熟。』吾以是狂，而不信也。」
+Z: ㄑㄧˊ ㄕㄣˊ ㄋㄧㄥˊ ㄕˇ ㄨˋ ㄅㄨˋ ㄘ ㄌㄧˋ ㄦˊ ㄋㄧㄢˊ ㄍㄨˇ ㄕㄨˊ ㄨˊ ㄧˇ ㄕˋ ㄎㄨㄤˊ ㄦˊ ㄅㄨˋ ㄒㄧㄣˋ ㄧㄝˇ
+B: 他精神凝聚專注，就能使萬物不生病災，年年五穀豐收。』我認為這是瘋話，所以不相信。」
+E: Its spirit is concentrated, and so it keeps things free from blight and plague and makes the harvest ripen.' I thought this was crazy talk and did not believe it."
+N: 凝|ㄋㄧㄥˊ|凝聚、靜定。成疏：「凝，靜也。」|Gathered, still and settled.
+N: 疵癘|ㄘ ㄌㄧˋ|疾病、災害。成疏：「疵癘，疾病也。」|Sickness, plague.
+N: 年穀|ㄋㄧㄢˊ ㄍㄨˇ|一年的收成。|The year's harvest.
+N: 以是狂|ㄧˇ ㄕˋ ㄎㄨㄤˊ|或通假：狂 → 誑。兩種讀法。一、照本字，讀ㄎㄨㄤˊ：「以是為狂」，認為這是狂言；成疏「謂為狂而不信」，本書依此。二、讀作「誑」（ㄎㄨㄤˊ，欺騙）：《釋文》記「李又九況反」，李頤的另一讀就是「誑」的音；宋代林希逸說「狂與誑同」，肩吾以為接輿在騙人；清代王先謙也說「音讀如誑」。兩字聲旁相同，現在國語讀音也相同。明代憨山德清也讀作「誑」。|Possible loan: 狂 → 誑. "I take this to be crazy talk." Usage: read as written, 狂 = mad (Cheng Xuanying and this book); Li Yi's second reading, Lin Xiyi and Wang Xianqian take it as 誑 "to deceive": "I think he is fooling me". So does Hanshan Deqing (Ming).
+C: 郭象：「其神凝，則不凝者自得矣。」神人本身凝靜，萬物自然各得其所。
+CE: Guo Xiang: "When his spirit is still, those not still find their own place." The spirit-man is calm in himself, and all things naturally fall into place.
+---
+T: 連叔曰：「然。瞽者無以與乎文章之觀，聾者無以與乎鍾鼓之聲。
+Z: ㄌㄧㄢˊ ㄕㄨˊ ㄩㄝ ㄖㄢˊ ㄍㄨˇ ㄓㄜˇ ㄨˊ ㄧˇ ㄩˋ ㄏㄨ ㄨㄣˊ ㄓㄤ ㄓ ㄍㄨㄢ ㄌㄨㄥˊ ㄓㄜˇ ㄨˊ ㄧˇ ㄩˋ ㄏㄨ ㄓㄨㄥ ㄍㄨˇ ㄓ ㄕㄥ
+B: 連叔說：「是啊。眼睛看不見的人，無法參與欣賞花紋色彩之美；耳朵聽不見的人，無法參與欣賞鐘鼓的樂聲。
+E: Lian Shu said: "Yes. The blind have no share in the beauty of patterns and colours; the deaf have no share in the sound of bells and drums.
+N: 然|ㄖㄢˊ|是的、對。|Yes, right.
+N: 瞽者|ㄍㄨˇ ㄓㄜˇ|盲人。|The blind.
+N: 無以|ㄨˊ ㄧˇ|沒有辦法。|To have no way to.
+N: 與|ㄩˋ|參與。《釋文》引徐邈「音豫」。讀ㄩˋ，不讀ㄩˇ。|To take part in, read ㄩˋ. Usage: not ㄩˇ "to give".
+N: 文章|ㄨㄣˊ ㄓㄤ|古今字：文 → 紋。花紋色彩（古義），不是現代的「文章」。「文」本來就是花紋，後來寫成「紋」，與下文「文身」的「文」相同。|Older form: 文 → 紋. Coloured patterns (old sense), not a modern "essay". Usage: 文 here is "pattern", later written 紋, as in 文身 below.
+N: 觀|ㄍㄨㄢ|景象、可觀賞的美。《釋文》注「古亂反」（古讀去聲），教育部辭典「景象」義讀ㄍㄨㄢ，從之。|Sight, beauty to look at.
+N: 鍾鼓|ㄓㄨㄥ ㄍㄨˇ|通假：鍾 → 鐘。鐘和鼓，泛指音樂。「鍾」本是盛酒的器具（《說文解字》：「鍾，酒器也」），「鐘」才是樂器；兩字都是金屬器物、讀音相同，古書常常混用。《釋文》和成疏本經文都作「鐘鼓」；教育部辭典「鍾」字「古樂器名」義說通「鐘」。|Loan character: 鍾 → 鐘. Bells and drums. Usage: 鍾 is properly a wine vessel; it is often written for its homophone 鐘 "bell".
+C: 《釋文》記崔譔、向秀、司馬彪的本子在這句後面還多一句「眇者無以與乎眉目之好……」，今本沒有。
+CE: The Shiwen notes that the editions of Cui Zhuan, Xiang Xiu and Sima Biao have one more line after this, "the one-eyed have no way to share in the beauty of eyebrows and eyes …", which today's text lacks.
+---
+T: 豈唯形骸有聾盲哉？夫知亦有之。
+Z: ㄑㄧˇ ㄨㄟˊ ㄒㄧㄥˊ ㄏㄞˊ ㄧㄡˇ ㄌㄨㄥˊ ㄇㄤˊ ㄗㄞ ㄈㄨˊ ㄓˋ ㄧˋ ㄧㄡˇ ㄓ
+B: 難道只有身體才有聾和瞎嗎？心智也一樣有聾有瞎。
+E: Is it only the body that can be deaf and blind? The mind can be so too.
+N: 豈唯|ㄑㄧˇ ㄨㄟˊ|難道只有。|How could it be only…?
+N: 形骸|ㄒㄧㄥˊ ㄏㄞˊ|身體。|The body.
+N: 夫|ㄈㄨˊ|發語詞。|Opening particle.
+N: 知|ㄓˋ|古今字：知 → 智。心智，讀ㄓˋ。《釋文》：「夫知，音智。」|Older form: 知 → 智. The mind, intelligence, read ㄓˋ.
+C: 郭象：「不知至言之極妙，而以為狂而不信，此知之聾盲哉。」
+CE: Guo Xiang: "Not knowing the utmost subtlety of perfect words, and so taking them as mad and not believing them: this is the deafness and blindness of the mind."
+---
+T: 是其言也，猶時女也。
+Z: ㄕˋ ㄑㄧˊ ㄧㄢˊ ㄧㄝˇ ㄧㄡˊ ㄕˊ ㄋㄩˇ ㄧㄝˇ
+B: 接輿的這些話，就像待字閨中的少女一樣（自然而然地為人所嚮往）。
+E: Those words of his are like a maiden in her season.
+N: 是|ㄕˋ|這。成疏：「是者，指斥之言也。」|This.
+N: 時女|ㄕˊ ㄋㄩˇ|或通假：時 → 是。或通假：女 → 汝。兩種讀法。一、照本字：「時女」是處女。司馬彪：「猶處女也」；成疏：「少年處室之女也」；本書依此，「女」讀ㄋㄩˇ。二、兩個字都是借字：「時」是「是」（這、就是），「女」是「汝」（你），全句成為「這話說的就像是你」。宋代林希逸說「時，是也，女與汝同」，褚伯秀所引趙虛齋也「以時訓是女音汝」；這樣讀，「女」要讀ㄖㄨˇ。「女」借作「汝」在古書裡很普通，教育部辭典「女」讀ㄖㄨˇ時說同「汝」；「時」解作「是」也見於《詩經》鄭玄箋。清代郭慶藩、王先謙折衷：「時」讀「是」，「女」仍是處女，即「就像這位處女」。宋末元初羅勉道同；詳見爭議說明。|Possible loan: 時 → 是. Possible loan: 女 → 汝. A young unmarried woman (Sima Biao, Cheng Xuanying, this book). Usage: Lin Xiyi and others read both as loans, 是汝: "these words are about you", with 女 read ㄖㄨˇ; Guo Qingfan takes only 時 as 是: "like this maiden". See the dispute note.
+D: 這句話很難，古注就有不同理解。郭象、成玄英認為「其言」指接輿的話，「時女」是處女：接輿的話像窈窕的少女，自然為人所求，只是心智聾盲的人看不出來。向秀則強調「時女」虛靜柔順、「未嘗求人而為人所求」。後世另有一派讀「時」為「是」、「女」為「汝」（你）。宋代趙以夫（褚伯秀《義海纂微》引）已這樣訓讀；林希逸《莊子口義》說「時，是也，女與汝同」，批評前人都解作處子，「牽彊不通其意」，全句是說接輿這樣的話，豈是你這等人說得出來的；明代憨山德清則說「其言」指上面聾盲的話，「聾盲之言即是女也」，就是在說你肩吾；焦竑《莊子翼》也注「女」為「汝」，近人王叔岷《莊子校詮》贊同。還有人取中間：宋末元初羅勉道、清代郭慶藩和王先謙把「時」解作「是、此」，「女」仍是處女，也就是像上文神人那樣的女子。本書依郭、成，「女」讀ㄋㄩˇ；若依「汝」的讀法，應讀ㄖㄨˇ。
+DE: This line is difficult, and the early commentators already understood it differently. Guo Xiang and Cheng Xuanying take 其言 as Jieyu's words and 時女 as a maiden: Jieyu's words are like a lovely young girl, naturally sought after, though people whose minds are deaf and blind cannot see it. Xiang Xiu stresses that the "maiden" is empty and still, soft and yielding: she "never seeks others, yet is sought by them". Another line of readers takes 時 as 是 ("this") and 女 as 汝 ("you"). Zhao Yifu (Song, quoted by Chu Boxiu) already glosses the words this way. Lin Xiyi (Song) says "時 is 是, and 女 is the same as 汝" and complains that earlier readers, all taking it as a maiden, "force the sense and miss the meaning"; for him the line says that words like Jieyu's are hardly what someone like you could utter. Hanshan Deqing (Ming) instead takes 其言 as the remark just made about deaf and blind minds: "the words about deafness and blindness are precisely you", that is, Jian Wu. Jiao Hong (Ming) also glosses 女 as 汝, and the modern scholar Wang Shumin agrees. Others take a middle way: for Luo Miandao (late Song to early Yuan) and for Guo Qingfan and Wang Xianqian (Qing), 時 is "this", but 女 is still a maiden, that is, a maiden like the spirit person described above. We follow Guo and Cheng and read 女 as ㄋㄩˇ; on the 汝 reading it would be read ㄖㄨˇ.
+C: 郭象：「謂此接輿之所言者，自然為物所求，但知之聾盲者謂無此理。」
+CE: Guo Xiang: "What Jieyu said is naturally sought after by things; only those whose minds are deaf and blind say there is no such principle."
+---
+T: 之人也，之德也，將旁礴萬物以為一，世蘄乎亂，孰弊弊焉以天下為事？
+Z: ㄓ ㄖㄣˊ ㄧㄝˇ ㄓ ㄉㄜˊ ㄧㄝˇ ㄐㄧㄤ ㄆㄤˊ ㄅㄛˊ ㄨㄢˋ ㄨˋ ㄧˇ ㄨㄟˊ ㄧ ㄕˋ ㄑㄧˊ ㄏㄨ ㄌㄨㄢˋ ㄕㄨˊ ㄅㄧˋ ㄅㄧˋ ㄧㄢ ㄧˇ ㄊㄧㄢ ㄒㄧㄚˋ ㄨㄟˊ ㄕˋ
+B: 這樣的人，這樣的德，將要混同萬物成為一體；世人在亂世中盼著他來，可是他哪裡肯辛辛苦苦把治理天下當作一回事呢？
+E: That person, that virtue, will mingle the ten thousand things into one. The world, in its turmoil, longs for them, but who would wear themselves out making the world their business?
+N: 之|ㄓ|成疏：「之是語助，亦歎美也」，是帶讚歎的語氣詞；也可以理解為指示代詞「這」。成玄英認為「之人」「之德」讚歎的是堯：「之人者，歎堯是聖人；之德者，歎堯之盛德也。」|A particle of admiration; can also be read as "this". Usage: Cheng takes 之人 and 之德 as praising Yao.
+N: 旁礴|ㄆㄤˊ ㄅㄛˊ|混同、廣大充塞。司馬彪：「旁礴猶混同也。」|To merge and fill everything.
+N: 蘄|ㄑㄧˊ|通假：蘄 → 祈。求、祈求，讀ㄑㄧˊ。「蘄」有草字頭，本是一種植物的名稱，跟祈求無關；兩字讀音相同，所以借用。證據：《釋文》：「徐音祈，李云求也」；成疏：「蘄，求也」；宋代林希逸：「蘄與祈同」；教育部辭典引段玉裁說，古代鐘鼎文字「多借為祈字」。《莊子》常用這個字，〈養生主〉「不蘄畜乎樊中」也是。|Loan character: 蘄 → 祈. To seek, pray for. Usage: 蘄 is properly a plant name, borrowed for its homophone 祈; a favourite spelling in Zhuangzi.
+N: 孰|ㄕㄨˊ|誰，這裡是反問：誰肯……呢？|Who? Here rhetorical: who would…?
+N: 弊弊焉|ㄅㄧˋ ㄅㄧˋ ㄧㄢ|勞苦經營的樣子。簡文帝：「弊弊，經營貌。」|Toiling and fussing.
+N: 以……為事|ㄧˇ ㄨㄟˊ ㄕˋ|把……當作要務。|To make … one's business.
+D: 這句的斷句和所指都有分歧。維基文庫底本標點作「將旁礴萬物，以為一世蘄乎亂」，「一世」連讀；本書改依郭象、成玄英在「以為一」後斷開，讀成「世蘄乎亂」：世人因為亂而求他（郭：「世以亂故求我」）。宋代以後的注家多把「亂」解作「治」（古書「亂」有時反訓為「治」），而且多在「萬物」後斷開，「以為一世蘄乎亂」連讀：宋代林希逸《莊子口義》說「亂者，治也」，世人自己祈求太平，神人只是無為。宋末元初羅勉道說「求乎治也」，歸為神人的功；明代憨山德清說神人「為一世之福而求乎以治」；清代李楨（王先謙《莊子集解》引）說是「德行廣被萬物，以為一世求治」，都是神人替一世求太平，而不必費力去做。所指的人也不同：一般理解為上文的神人，成玄英卻認為是讚歎堯（「之人者，歎堯是聖人」）。另外，維基文庫底本把「之德也」三字放在括號裡，註疏本則有這三字。
+DE: Both the punctuation and the reference of this sentence are disputed. The Wikisource base text punctuates it 將旁礴萬物，以為一世蘄乎亂, reading 一世 ("the whole world") together. We instead follow Guo Xiang and Cheng Xuanying in breaking after 以為一, so the next words read 世蘄乎亂: the world, because of its disorder, seeks him (Guo: "the world seeks me because of its disorder"). From the Song on, most commentators take 亂 as meaning 治 "order" (in old texts 亂 is sometimes used in the opposite sense, "to put in order"), and most of them break after 萬物 and read 以為一世蘄乎亂 together. Lin Xiyi (Song) says "亂 means order": the people of the age pray for peace, and the spirit person simply does not act. Luo Miandao (late Song to early Yuan) says "to seek order" and counts it as the spirit person's merit; Hanshan Deqing (Ming) says that the spirit person "becomes the blessing of the whole age and seeks its order"; and Li Zhen (Qing, quoted by Wang Xianqian) says that "his virtue spreads over the ten thousand things and seeks order for the whole age", so for these three it is the spirit person who seeks peace for the age, without labouring at it. Who "that person" is also differs: it is usually taken as the spirit person described above, but Cheng Xuanying thinks it is praise of Yao ("之人 praises Yao as a sage"). Finally, the Wikisource base text puts the three characters 之德也 in brackets, while the commentary edition has them.
+C: 郭象：「世以亂故求我，我無心也。我苟無心，亦何為不應世哉。」聖人無心，所以能應世，而不以事為事。
+CE: Guo Xiang: "The world seeks me because of its disorder; I have no mind of my own. If I truly have no mind, why should I not answer the world?" The sage has no fixed intent, so he can respond to the world without making affairs his affair.
+---
+T: 之人也，物莫之傷，大浸稽天而不溺，大旱金石流、土山焦而不熱。
+Z: ㄓ ㄖㄣˊ ㄧㄝˇ ㄨˋ ㄇㄛˋ ㄓ ㄕㄤ ㄉㄚˋ ㄐㄧㄣˋ ㄐㄧ ㄊㄧㄢ ㄦˊ ㄅㄨˋ ㄋㄧˋ ㄉㄚˋ ㄏㄢˋ ㄐㄧㄣ ㄕˊ ㄌㄧㄡˊ ㄊㄨˇ ㄕㄢ ㄐㄧㄠ ㄦˊ ㄅㄨˋ ㄖㄜˋ
+B: 這樣的人，外物傷害不了他：滔天的大水淹不死他，大旱到金石熔化、土山燒焦，他也不覺得熱。
+E: Nothing can harm that person. A flood that reaches the sky cannot drown them; a drought that melts metal and stone and scorches the earth and hills cannot make them hot.
+N: 莫之傷|ㄇㄛˋ ㄓ ㄕㄤ|「莫傷之」的倒裝：沒有什麼能傷害他。|Nothing can harm him (= 莫傷之).
+N: 大浸|ㄉㄚˋ ㄐㄧㄣˋ|大水。|A great flood.
+N: 稽|ㄐㄧ|到達。司馬彪、成疏：「稽，至也。」|To reach.
+C: 郭象：「死生無變於己，況溺熱之間哉。故至人之不嬰乎禍難，非避之也，推理直前而自然與吉會。」
+CE: Guo Xiang: "Death and life do not change him; how much less drowning or burning! So the utmost man is not caught by disaster, not because he avoids it, but because he follows principle straight ahead and naturally meets with good fortune."
+---
+T: 是其塵垢秕穅，將猶陶鑄堯、舜者也，孰肯以物為事？」
+Z: ㄕˋ ㄑㄧˊ ㄔㄣˊ ㄍㄡˋ ㄅㄧˇ ㄎㄤ ㄐㄧㄤ ㄧㄡˊ ㄊㄠˊ ㄓㄨˋ ㄧㄠˊ ㄕㄨㄣˋ ㄓㄜˇ ㄧㄝˇ ㄕㄨˊ ㄎㄣˇ ㄧˇ ㄨˋ ㄨㄟˊ ㄕˋ
+B: 他身上的灰塵污垢、穀殼糠皮，都還能拿來塑造出堯、舜那樣的聖王，他哪裡肯把外物當成一回事呢？」
+E: From that person's dust and dirt, chaff and husks, you could still mould and cast a Yao or a Shun. Why would they make things their business?"
+N: 塵垢|ㄔㄣˊ ㄍㄡˋ|灰塵和污垢，比喻微不足道的東西。|Dust and dirt: worthless leftovers.
+N: 秕穅|ㄅㄧˇ ㄎㄤ|異體字：穅 → 糠。「秕」是不飽滿的穀子，「穅」是穀殼，讀ㄅㄧˇ ㄎㄤ。「穅」與「糠」是同一個字，一個從「禾」，一個從「米」。《釋文》：「字亦作糠」；教育部辭典也列「穅」為「糠」的異體字。比喻瑣碎無用的東西，《釋文》：「猶煩碎」。|Variant form: 穅 → 糠. Empty grain and chaff. Usage: 穅 and 糠 are one word written with a different radical (禾 or 米).
+N: 陶鑄|ㄊㄠˊ ㄓㄨˋ|燒製陶器、鑄造金屬，比喻造就、培養。成疏：「鎔金曰鑄，範土曰陶。」|To fire pottery and cast metal; to shape and form.
+C: 郭象：「今所稱堯舜者，徒名其塵垢枇糠耳。」世人所知的堯舜之名，不過是神人的殘餘。
+CE: Guo Xiang: "What is now praised as Yao and Shun is just the name of their dust and chaff." The Yao and Shun the world knows are only the spirit-man's leavings.
+---
+T: 宋人資章甫而適諸越，越人斷髮文身，無所用之。
+Z: ㄙㄨㄥˋ ㄖㄣˊ ㄗ ㄓㄤ ㄈㄨˇ ㄦˊ ㄕˋ ㄓㄨ ㄩㄝˋ ㄩㄝˋ ㄖㄣˊ ㄉㄨㄢˋ ㄈㄚˇ ㄨㄣˊ ㄕㄣ ㄨˊ ㄙㄨㄛˇ ㄩㄥˋ ㄓ
+B: 有個宋國人販運禮帽到越國去賣，可是越國人剪短頭髮、身上刺青，根本用不著帽子。
+E: A man of Song took ceremonial caps to sell in Yue. But the people of Yue cut their hair short and tattoo their bodies; they had no use for them.
+N: 資|ㄗ|販賣、做買賣。李頤：「資，貨也。」|To trade, deal in.
+N: 章甫|ㄓㄤ ㄈㄨˇ|殷代傳下來的禮帽。宋國是殷的後裔，所以出產章甫。|A ceremonial cap handed down from the Yin. Usage: Song descended from Yin, so it made these caps.
+N: 諸|ㄓㄨ|或通假：諸 → 於。兩種讀法。一、照平常的用法，「諸」是「之於」的合音：到……去，本書依此。二、清代李楨（郭慶藩《集釋》引）說「諸越，猶云於越」，「於越」是越國人對自己的稱呼，「於」只是發聲；「諸」等於「於」，「是疊韻假借」。兩說都讀ㄓㄨ，全句的意思差不多。|Possible loan: 諸 → 於. Fusion of 之於: to take it to (this book). Usage: Li Zhen (Qing, quoted by Guo Qingfan) takes 諸 as a rhyming loan for 於, so that 諸越 is just 於越, the name the Yue people used for themselves.
+N: 斷髮文身|ㄉㄨㄢˋ ㄈㄚˇ ㄨㄣˊ ㄕㄣ|古今字：文 → 紋。剪短頭髮、身上刺花紋。「文」本來就是交錯的花紋，後來多用來指文字、文章，花紋的意思便另外加糸旁寫成「紋」。「文身」今天寫作「紋身」。讀ㄨㄣˊ。成疏說越人這樣做是為了「避蛟龍之難」。|Older form: 文 → 紋. Cropped hair and tattooed bodies. Usage: 文 originally meant "pattern"; once it came to mean chiefly "writing", 紋 was made for the older sense (modern 紋身).
+C: 郭象在下一句注中把兩件事連起來：「夫堯之無用天下為，亦猶越人之無所用章甫耳。」
+CE: In his note on the next line Guo Xiang links the two stories: "Yao having no use for the world is just like the men of Yue having no use for caps."
+---
+T: 堯治天下之民，平海內之政，往見四子藐姑射之山，汾水之陽，窅然喪其天下焉。
+Z: ㄧㄠˊ ㄓˋ ㄊㄧㄢ ㄒㄧㄚˋ ㄓ ㄇㄧㄣˊ ㄆㄧㄥˊ ㄏㄞˇ ㄋㄟˋ ㄓ ㄓㄥˋ ㄨㄤˇ ㄐㄧㄢˋ ㄙˋ ㄗˇ ㄇㄧㄠˇ ㄍㄨ ㄧㄝˋ ㄓ ㄕㄢ ㄈㄣˊ ㄕㄨㄟˇ ㄓ ㄧㄤˊ ㄧㄠˇ ㄖㄢˊ ㄙㄤˋ ㄑㄧˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄧㄢ
+B: 堯治理天下的百姓，安定了四海之內的政事，到遙遠的姑射山、汾水北岸去拜見四位得道的人，回來後茫然若失，忘掉了自己擁有天下。
+E: Yao governed the people of the world and brought peace to the realm within the seas. Then he went to see the Four Masters on the far mountain of Guye, north of the Fen River, and in a daze he lost his world.
+N: 平|ㄆㄧㄥˊ|使安定。|To bring peace to.
+N: 四子|ㄙˋ ㄗˇ|四位高人，見爭議說明。|The Four Masters. Usage: see the dispute note.
+N: 汾水之陽|ㄈㄣˊ ㄕㄨㄟˇ ㄓ ㄧㄤˊ|汾水的北岸。古人稱「水北為陽」，山則是南面為陽。成疏說這裡就是堯的都城平陽。|The north bank of the Fen. Usage: for rivers 陽 is the north bank; for mountains it is the south side.
+N: 窅然|ㄧㄠˇ ㄖㄢˊ|悵然若失、深遠茫然的樣子。李頤：「窅然猶悵然。」|Dazed, lost in the distance.
+N: 喪|ㄙㄤˋ|失去、忘掉。《釋文》：「息浪反。」讀ㄙㄤˋ，不讀喪事的ㄙㄤ。成疏：「喪之言忘，是遣蕩之義。」|To lose, forget; read ㄙㄤˋ. Usage: not ㄙㄤ "funeral".
+N: 藐姑射|ㄇㄧㄠˇ ㄍㄨ ㄧㄝˋ|通假：藐 → 邈。遙遠的姑射山，與上文「藐姑射之山」相同。「射」讀ㄧㄝˋ。|Loan character: 藐 → 邈. Far-off Mount Guye, as above. Usage: 射 is read ㄧㄝˋ.
+D: 「四子」是誰，古注分歧很大。司馬彪、李頤具體指為王倪、齧缺、被衣、許由四位（都是《莊子》裡的高士）。成玄英則不取人名說，認為四子是「四德」：本、迹、非本非迹、非非本迹，是堯照見心源的四重境界；他也批評司馬彪把四子當作齧缺等人「未達於遠理」。郭象只說「四子者蓋寄言」，是寓言的寄託。後世多依郭象：宋代林希逸《莊子口義》說照名字或「一本二迹」這樣推求，「轉見迂誕，不知此正莊子滑稽處」，宋末元初羅勉道說「四子不必究其姓名」，清代李楨（王先謙《莊子集解》引）說「四子本無其人，徵名以實之，則鑿矣」；明代憨山德清則仍指為齧缺、被衣、王倪等人。還有一處斷法不同：羅勉道認為汾水之陽是堯的都城，堯是到姑射山見了四子，「歸汾水之陽，而窅然若喪其天下」，不是在汾水邊見到他們。本書白話保持字面「四位得道的人」。
+DE: The early commentators disagree sharply on who the "Four Masters" (四子) were. Sima Biao and Li Yi name four people: Wang Ni, Nie Que, Pi Yi and Xu You (all lofty recluses who appear in the Zhuangzi). Cheng Xuanying rejects naming people and takes the "four" as four kinds of virtue: the root, the trace, neither root nor trace, and not even "neither root nor trace", i.e. four levels of insight by which Yao saw into the source of his own mind; he also criticizes Sima Biao for taking the four as Nie Que and the others, saying he "had not grasped the deeper principle". Guo Xiang says only that "the four masters are presumably 'lodged words'", that is, a figure in a parable, not real people. Later readers mostly side with Guo Xiang: Lin Xiyi (Song) says that such searching, whether for names or for "root" and "trace", "only turns out more far-fetched, not knowing that this is just Zhuangzi's joking"; Luo Miandao (late Song to early Yuan) says "there is no need to look into the names of the four masters"; Li Zhen (Qing, quoted by Wang Xianqian) says "there never were four such men, and to supply names for them is forced". Hanshan Deqing (Ming) still names Nie Que, Pi Yi, Wang Ni and the like. There is also a different division: Luo Miandao says the north bank of the Fen was Yao's capital, so Yao saw the four on Mount Guye and then "returned to the north bank of the Fen, dazed, as if he had lost his world"; he did not meet them by the Fen. Our 白話 keeps the literal "four people who had found the Way".
+C: 郭象：「天下雖宗堯，而堯未嘗有天下也，故窅然喪之，而嘗遊心於絕冥之境，雖寄坐萬物之上而未始不逍遙也。」
+CE: Guo Xiang: "Though the world honoured Yao, Yao never had the world; so, dazed, he lost it, and let his mind roam in the realm of utter darkness. Though he sat above all things, he was never not at ease."
+---
+@p6
+T: 惠子謂莊子曰：「魏王貽我大瓠之種，我樹之成，而實五石。
+Z: ㄏㄨㄟˋ ㄗˇ ㄨㄟˋ ㄓㄨㄤ ㄗˇ ㄩㄝ ㄨㄟˋ ㄨㄤˊ ㄧˊ ㄨㄛˇ ㄉㄚˋ ㄏㄨˋ ㄓ ㄓㄨㄥˇ ㄨㄛˇ ㄕㄨˋ ㄓ ㄔㄥˊ ㄦˊ ㄕˊ ㄨˇ ㄉㄢˋ
+B: 惠子對莊子說：「魏王送給我大葫蘆的種子，我把它種下，長成了，結出的葫蘆可以裝五石東西。
+E: Huizi said to Zhuangzi: "The King of Wei gave me seeds of a great gourd. I planted them and they grew, and the fruit held five bushels.
+N: 惠子|ㄏㄨㄟˋ ㄗˇ|惠施，宋國人，曾任梁（魏）相，名家代表人物，也是莊子的好友與辯論對手。|Huizi (Hui Shi) of Song, minister of Wei, a leading logician, and Zhuangzi's friend and sparring partner.
+N: 魏王|ㄨㄟˋ ㄨㄤˊ|即梁惠王。魏國遷都大梁後也稱梁。|The King of Wei, i.e. King Hui of Liang.
+N: 貽|ㄧˊ|贈送。|To give as a gift.
+N: 瓠|ㄏㄨˋ|葫蘆一類的植物。|Gourd.
+N: 種|ㄓㄨㄥˇ|名詞，種子。讀ㄓㄨㄥˇ。|Seed (noun); read ㄓㄨㄥˇ.
+N: 樹|ㄕㄨˋ|動詞，種植。|To plant (verb).
+N: 實|ㄕˊ|果實；這裡指結的葫蘆容量。司馬彪：「實中容五石。」|Fruit; here, how much the gourd holds.
+N: 石|ㄉㄢˋ|容量單位，一石等於十斗。作量詞時讀ㄉㄢˋ。|A measure of capacity, ten dou; read ㄉㄢˋ as a measure.
+---
+T: 以盛水漿，其堅不能自舉也。
+Z: ㄧˇ ㄔㄥˊ ㄕㄨㄟˇ ㄐㄧㄤ ㄑㄧˊ ㄐㄧㄢ ㄅㄨˋ ㄋㄥˊ ㄗˋ ㄐㄩˇ ㄧㄝˇ
+B: 拿它來裝水，它的堅固程度撐不住自己的重量。
+E: I used it to hold water, but it wasn't strong enough to bear its own weight.
+N: 盛|ㄔㄥˊ|裝、盛放。《釋文》：「音成。」讀ㄔㄥˊ，不讀ㄕㄥˋ。|To hold, fill; read ㄔㄥˊ. Usage: not ㄕㄥˋ "flourishing".
+N: 水漿|ㄕㄨㄟˇ ㄐㄧㄤ|水和飲料，泛指液體。|Water and drinks; liquids.
+N: 自舉|ㄗˋ ㄐㄩˇ|撐起自己。成疏：「虛脆不堅，故不能自勝舉也。」|To hold itself up.
+D: 「其堅不能自舉」的「堅」有兩種讀法。成玄英說「虛脆不堅，故不能自勝舉也」：葫蘆殼不夠結實，裝了水就撐不住，清代王先謙《莊子集解》也引他的話。宋代林希逸《莊子口義》卻說「堅，重也」，明代憨山德清《莊子內篇註》同樣解作「重」，並說是「一人舉不動」：裝滿五石的水，重得拿不起來。前者嫌它太脆，後者嫌它太重，都歸結到「大而無用」。本書白話依成玄英。
+DE: The 堅 of 其堅不能自舉 is read in two ways. Cheng Xuanying says "it is hollow and brittle, not firm, so it cannot hold itself up": the shell is not strong enough and gives way when filled with water; Wang Xianqian (Qing) quotes his words. But Lin Xiyi (Song) says "堅 means heavy", and Hanshan Deqing (Ming) likewise glosses it as "heavy", explaining that "one person cannot lift it": filled with five 石 of water, it is too heavy to pick up. In the first reading the gourd is too fragile, in the second too heavy; both lead to "big but useless". Our 白話 follows Cheng Xuanying.
+---
+T: 剖之以為瓢，則瓠落無所容。非不呺然大也，吾為其無用而掊之。」
+Z: ㄆㄡˇ ㄓ ㄧˇ ㄨㄟˊ ㄆㄧㄠˊ ㄗㄜˊ ㄏㄨˋ ㄌㄨㄛˋ ㄨˊ ㄙㄨㄛˇ ㄖㄨㄥˊ ㄈㄟ ㄅㄨˋ ㄒㄧㄠ ㄖㄢˊ ㄉㄚˋ ㄧㄝˇ ㄨˊ ㄨㄟˋ ㄑㄧˊ ㄨˊ ㄩㄥˋ ㄦˊ ㄆㄡˇ ㄓ
+B: 把它剖開做成瓢，又平又淺，什麼都裝不了。它不是不夠大，可是我因為它沒有用，就把它打碎了。」
+E: I split it to make ladles, but they were so wide and shallow they held nothing. It was huge and hollow, to be sure, but I smashed it because it was useless."
+N: 剖|ㄆㄡˇ|剖開。|To split open.
+N: 以為|ㄧˇ ㄨㄟˊ|「以之為」：拿它做成。|To make it into (= 以之為).
+N: 瓢|ㄆㄧㄠˊ|舀水的器具。|Ladle, dipper.
+N: 瓠落|ㄏㄨˋ ㄌㄨㄛˋ|或通假：瓠 → 廓。又大又平淺、無處可用的樣子。一、簡文帝：「瓠落猶廓落也」，把「瓠」當作記音的字，「廓落」就是空闊的樣子。二、司馬彪仍從「瓠」字解釋：「言其形平而淺」，所以盛不住水；成疏也說「瓠落，平淺也」；羅勉道更說「瓠讀仍本字」。讀音：《釋文》「戶郭反」，又記司馬彪「音護」，前一音折合今音是ㄏㄨㄛˋ，與「廓」音近；今依教育部讀ㄏㄨˋ ㄌㄨㄛˋ，該條解作「廓落無用，大而無當」，也作「濩落」。|Possible loan: 瓠 → 廓. Big, shallow and useless. Usage: Emperor Jianwen explains 瓠落 as 廓落 "vast and empty", taking 瓠 "gourd" for its sound; Sima Biao and Luo Miandao read 瓠 as written. Read ㄏㄨˋ following the 教育部 dictionary.
+N: 呺然|ㄒㄧㄠ ㄖㄢˊ|或通假：呺 → 枵。虛大的樣子，讀ㄒㄧㄠ ㄖㄢˊ。李頤：「虛大貌。」成疏：「呺然，虛大也。」清代俞樾認為「呺」本指號叫的聲音，用在這裡講不通，應作「枵」（ㄒㄧㄠ，空虛；「枵腹」是空肚子），並指出《文選》李善注引本句正作「枵」；王先謙也採用此說。教育部辭典則直接替「呺」立ㄒㄧㄠ音，解作「外大而中空、虛大」，正引本句。兩說的意思和讀音都一樣，差別只在本字是哪一個。|Possible loan: 呺 → 枵. Hollow and huge, read ㄒㄧㄠ. Usage: 呺 is otherwise "to howl" (ㄏㄠˊ); Yu Yue holds that it stands here for 枵 "hollow, empty". The meaning is the same either way.
+N: 為|ㄨㄟˋ|因為。《釋文》：「于偽反。」|Because of.
+N: 掊|ㄆㄡˇ|打破。司馬彪：「擊破也。」|To smash.
+C: 成疏：惠子用大瓠來比喻，「以譏莊子之書，雖復詞旨恢弘，而不切機務」，意思是嘲諷莊子的話大而無用。
+CE: Cheng: Huizi uses the big gourd as a comparison "to mock Zhuangzi's book: though its words are grand, they do not fit practical affairs". He is teasing Zhuangzi that his words are big and useless.
+---
+T: 莊子曰：「夫子固拙於用大矣。
+Z: ㄓㄨㄤ ㄗˇ ㄩㄝ ㄈㄨ ㄗˇ ㄍㄨˋ ㄓㄨㄛˊ ㄩˊ ㄩㄥˋ ㄉㄚˋ ㄧˇ
+B: 莊子說：「先生您實在是不會使用大東西啊。
+E: Zhuangzi said: "You, sir, are truly clumsy at using big things.
+N: 固|ㄍㄨˋ|本來、實在。|Truly, really.
+N: 拙於|ㄓㄨㄛˊ ㄩˊ|不擅長於。|Clumsy at.
+---
+T: 宋人有善為不龜手之藥者，世世以洴澼絖為事。
+Z: ㄙㄨㄥˋ ㄖㄣˊ ㄧㄡˇ ㄕㄢˋ ㄨㄟˊ ㄅㄨˋ ㄐㄩㄣ ㄕㄡˇ ㄓ ㄧㄠˋ ㄓㄜˇ ㄕˋ ㄕˋ ㄧˇ ㄆㄧㄥˊ ㄆㄧˋ ㄎㄨㄤˋ ㄨㄟˊ ㄕˋ
+B: 宋國有一戶人家，擅長調製讓手不凍裂的藥，世世代代以在水中漂洗絲綿為業。
+E: In Song there was a family skilled at making a salve to keep hands from cracking in the cold, and their trade, passed down from father to son, was rinsing silk wadding in the river.
+N: 善為|ㄕㄢˋ ㄨㄟˊ|擅長製作。|Good at making.
+N: 龜|ㄐㄩㄣ|通假：龜 → 皸。或通假：龜 → 拘。皮膚因寒冷乾燥而裂開。讀ㄐㄩㄣ，不讀ㄍㄨㄟ。「龜」是烏龜，「皸」是皮膚凍裂，意思無關，只因聲音相近而借用。證據：《釋文》記「徐舉倫反」，就是「皸」的音；清代李楨說這是「以龜為皸之假借」，並引《通俗文》「手足坼裂曰皸」；教育部辭典「龜」讀ㄐㄩㄣ時說通「皸」，正引本句，本書依此。另有兩說：司馬彪「文坼如龜文也」、成疏「拘坼有同龜背」，都從「龜」的本義解釋，說手上的裂紋像龜背；清代俞樾則主張讀作「拘」（ㄐㄩ），「不龜」是「不拘攣也」，指手不會凍得僵硬蜷曲。|Loan character: 龜 → 皸. Possible loan: 龜 → 拘. To chap, crack (of skin); read ㄐㄩㄣ, not ㄍㄨㄟ. Usage: borrowed for sound, as Li Zhen (Qing) argued. Sima Biao and Cheng Xuanying instead explain it by the tortoise itself: cracks like the pattern on a shell. Yu Yue (Qing) reads 拘 (ㄐㄩ), "to cramp": the salve keeps hands from stiffening.
+N: 洴澼絖|ㄆㄧㄥˊ ㄆㄧˋ ㄎㄨㄤˋ|異體字：絖 → 纊。在水中漂洗棉絮，讀ㄆㄧㄥˊ ㄆㄧˋ ㄎㄨㄤˋ。「洴澼」是漂洗，「絖」與「纊」是同一個字的兩種寫法（聲旁「光」「廣」不同），指絲棉、細絮。教育部辭典「絖」字：「棉絮」，同「纊」，正引本句。《釋文》：「絮細者謂之絖」；成疏：「洴，浮；澼，漂也。絖，絮也。」清代盧文弨懷疑「洴澼是擊絮之聲」，兩字模擬在水上捶打絲綿的聲音。|Variant form: 絖 → 纊. Rinsing silk floss in water. Usage: 絖 and 纊 are one word with different phonetics (光, 廣): fine floss. Lu Wenchao (Qing) suspects 洴澼 imitates the sound of beating the floss on the water.
+C: 郭象：「其藥能令手不拘坼，故常漂絮於水中也。」
+CE: Guo Xiang: "Their salve kept hands from cracking, so they could always rinse floss in the water."
+---
+T: 客聞之，請買其方百金。
+Z: ㄎㄜˋ ㄨㄣˊ ㄓ ㄑㄧㄥˇ ㄇㄞˇ ㄑㄧˊ ㄈㄤ ㄅㄞˇ ㄐㄧㄣ
+B: 有個外地人聽說了，願意出一百金買他們的藥方。
+E: A traveller heard of it and offered a hundred pieces of gold for the recipe.
+N: 客|ㄎㄜˋ|外來的人、旅客。|A stranger, traveller.
+N: 方|ㄈㄤ|藥方。|Recipe, prescription.
+N: 百金|ㄅㄞˇ ㄐㄧㄣ|一百金。李頤：「金方寸重一斤為一金。」|A hundred jin of gold.
+---
+T: 聚族而謀曰：『我世世為洴澼絖，不過數金。今一朝而鬻技百金，請與之。』
+Z: ㄐㄩˋ ㄗㄨˊ ㄦˊ ㄇㄡˊ ㄩㄝ ㄨㄛˇ ㄕˋ ㄕˋ ㄨㄟˊ ㄆㄧㄥˊ ㄆㄧˋ ㄎㄨㄤˋ ㄅㄨˋ ㄍㄨㄛˋ ㄕㄨˋ ㄐㄧㄣ ㄐㄧㄣ ㄧ ㄓㄠ ㄦˊ ㄩˋ ㄐㄧˋ ㄅㄞˇ ㄐㄧㄣ ㄑㄧㄥˇ ㄩˇ ㄓ
+B: 這家人召集全族商量說：『我們世世代代漂洗棉絮，收入不過幾金；現在一個早上就能把這門手藝賣到一百金，就賣給他吧。』
+E: The family gathered to talk it over: 'For generations we have bleached floss and never made more than a few pieces of gold. Now in one morning we can sell the skill for a hundred. Let's give it to him.'
+N: 聚族|ㄐㄩˋ ㄗㄨˊ|召集全族。|To call the whole clan together.
+N: 數金|ㄕㄨˋ ㄐㄧㄣ|幾金。|A few jin of gold.
+N: 一朝|ㄧ ㄓㄠ|一個早上，指很短的時間。|One morning: a very short time.
+N: 鬻|ㄩˋ|賣。教育部辭典此義正引本句。|To sell. Usage: the 教育部 dictionary quotes this line.
+N: 與|ㄩˇ|給。|To give.
+N: 絖|ㄎㄨㄤˋ|異體字：絖 → 纊。絲棉、細絮，見上文「洴澼絖」。|Variant form: 絖 → 纊. Silk floss, as above.
+---
+T: 客得之，以說吳王。
+Z: ㄎㄜˋ ㄉㄜˊ ㄓ ㄧˇ ㄕㄨㄟˋ ㄨˊ ㄨㄤˊ
+B: 那個外地人得到藥方，就拿它去遊說吳王。
+E: The traveller took the recipe and went to win over the King of Wu with it.
+N: 說|ㄕㄨㄟˋ|遊說、勸說人採納意見。《釋文》：「始銳反。」讀ㄕㄨㄟˋ，不讀ㄕㄨㄛ。|To persuade; read ㄕㄨㄟˋ. Usage: not ㄕㄨㄛ "to say".
+---
+T: 越有難，吳王使之將。冬，與越人水戰，大敗越人，裂地而封之。
+Z: ㄩㄝˋ ㄧㄡˇ ㄋㄢˋ ㄨˊ ㄨㄤˊ ㄕˇ ㄓ ㄐㄧㄤˋ ㄉㄨㄥ ㄩˇ ㄩㄝˋ ㄖㄣˊ ㄕㄨㄟˇ ㄓㄢˋ ㄉㄚˋ ㄅㄞˋ ㄩㄝˋ ㄖㄣˊ ㄌㄧㄝˋ ㄉㄧˋ ㄦˊ ㄈㄥ ㄓ
+B: 越國來犯，吳王派他領兵。冬天和越國人打水戰，大敗越軍，吳王就劃出一塊土地封賞他。
+E: When Yue made war, the King of Wu put him in command. That winter he fought the men of Yue on the water and routed them, and the king carved off land and made him a lord of it.
+N: 難|ㄋㄢˋ|戰禍、兵難。《釋文》：「乃旦反。」讀ㄋㄢˋ。|Trouble, war; read ㄋㄢˋ.
+N: 將|ㄐㄧㄤˋ|動詞，率領軍隊。《釋文》：「子匠反。」讀ㄐㄧㄤˋ。|To lead troops (verb); read ㄐㄧㄤˋ.
+N: 裂地|ㄌㄧㄝˋ ㄉㄧˋ|分割土地。|To carve out land.
+N: 封|ㄈㄥ|封賞、封爵。|To enfeoff, grant a fief.
+C: 成疏解釋關鍵：冬天水戰，士兵手易凍裂，有了這藥方，吳軍手不龜裂，所以大勝。
+CE: Cheng explains the key point: in a winter battle on water, soldiers' hands crack easily; with this salve the Wu troops' hands did not, so they won a great victory.
+---
+T: 能不龜手，一也；或以封，或不免於洴澼絖，則所用之異也。
+Z: ㄋㄥˊ ㄅㄨˋ ㄐㄩㄣ ㄕㄡˇ ㄧ ㄧㄝˇ ㄏㄨㄛˋ ㄧˇ ㄈㄥ ㄏㄨㄛˋ ㄅㄨˋ ㄇㄧㄢˇ ㄩˊ ㄆㄧㄥˊ ㄆㄧˋ ㄎㄨㄤˋ ㄗㄜˊ ㄙㄨㄛˇ ㄩㄥˋ ㄓ ㄧˋ ㄧㄝˇ
+B: 能讓手不凍裂，這一點是一樣的；有人靠它得到封地，有人卻仍然免不了漂洗棉絮，這是因為使用的方法不同啊。
+E: Keeping hands from chapping was the same in both cases. One man got a fief from it, the others never got beyond bleaching floss: the difference lay in how it was used.
+N: 一|ㄧ|相同、一樣。|The same.
+N: 或|ㄏㄨㄛˋ|有的人。成疏：「或，不定也。」|Some (people).
+N: 所用之異|ㄙㄨㄛˇ ㄩㄥˋ ㄓ ㄧˋ|用法的不同。|The difference in how it is used.
+N: 龜|ㄐㄩㄣ|通假：龜 → 皸。皮膚凍裂，讀ㄐㄩㄣ，與上文「不龜手之藥」相同。|Loan character: 龜 → 皸. To chap, crack; read ㄐㄩㄣ, as above.
+N: 絖|ㄎㄨㄤˋ|異體字：絖 → 纊。絲棉、細絮。|Variant form: 絖 → 纊. Silk floss.
+---
+T: 今子有五石之瓠，何不慮以為大樽，而浮乎江湖？
+Z: ㄐㄧㄣ ㄗˇ ㄧㄡˇ ㄨˇ ㄉㄢˋ ㄓ ㄏㄨˋ ㄏㄜˊ ㄅㄨˋ ㄌㄩˋ ㄧˇ ㄨㄟˊ ㄉㄚˋ ㄗㄨㄣ ㄦˊ ㄈㄨˊ ㄏㄨ ㄐㄧㄤ ㄏㄨˊ
+B: 現在你有能裝五石的大葫蘆，為什麼不把它綁成一隻腰舟，讓自己漂浮在江湖上呢？
+E: Now you have a gourd that holds five bushels. Why not lash it on as a great float and drift on the rivers and lakes?
+N: 何不|ㄏㄜˊ ㄅㄨˋ|為什麼不。|Why not.
+N: 慮|ㄌㄩˋ|見爭議說明。|See the dispute note.
+N: 樽|ㄗㄨㄣ|本是酒器；這裡指綁在身上用來渡水的浮具，即「腰舟」。司馬彪：「樽如酒器，縛之於身，浮於江湖，可以自渡。」|Originally a wine vessel; here a float tied to the body for crossing water.
+D: 「慮」字有不同理解。司馬彪說「慮猶結綴也」，成疏也說「慮者，繩絡之也」，就是用繩子把葫蘆綁起來；依此，句意是「何不把它綁成腰舟」。宋代林希逸《莊子口義》則照常用義解：「慮，思也」，責怪惠子「何不思之以為浮江之壺」，就是何不想到拿它做腰舟；宋末元初羅勉道也注「思也」。清代王先謙《莊子集解》仍採司馬彪，並說這就是「所謂腰舟」。兩說對「大樽」是腰舟並無異議。文字上，維基文庫所錄的《南華真經註疏》經文這裡作「據」，與底本作「慮」不同。本書白話依司馬彪、成疏的「綁縛」義。
+DE: The character 慮 is understood in different ways. Sima Biao says "慮 means to tie together", and Cheng Xuanying also says "慮 means to bind it with cords", i.e. tie the gourd up with rope; then the line means "why not lash it into a waist float?" Lin Xiyi (Song) keeps the ordinary meaning, "慮 means to think": Huizi is scolded with "why not think of making it into a gourd for floating on the river?" Luo Miandao (late Song to early Yuan) also glosses it "to think". Wang Xianqian (Qing) stays with Sima Biao and adds that this is "what is called a waist float". Both sides agree that the 大樽 is a float. There is also a textual difference: the scripture text of the 南華真經註疏 (Guo Xiang's commentary with Cheng Xuanying's subcommentary) on Wikisource has 據 here, while the base text has 慮. Our 白話 follows Sima Biao and Cheng's "tie, bind".
+C: 郭象：「此章言物各有宜，苟得其宜，安往而不逍遙也。」
+CE: Guo Xiang: "This section says each thing has what suits it; if it finds what suits it, where would it go and not be at ease?"
+---
+T: 而憂其瓠落無所容，則夫子猶有蓬之心也夫！」
+Z: ㄦˊ ㄧㄡ ㄑㄧˊ ㄏㄨˋ ㄌㄨㄛˋ ㄨˊ ㄙㄨㄛˇ ㄖㄨㄥˊ ㄗㄜˊ ㄈㄨ ㄗˇ ㄧㄡˊ ㄧㄡˇ ㄆㄥˊ ㄓ ㄒㄧㄣ ㄧㄝˇ ㄈㄨˊ
+B: 反而發愁它大而平淺、裝不了東西，看來先生您的心還是像蓬草一樣彎曲閉塞啊！」
+E: Instead you fret that it is too wide and shallow to hold anything. It seems your mind is still tangled like a clump of weeds!"
+N: 憂|ㄧㄡ|擔憂、發愁。|To worry.
+N: 蓬之心|ㄆㄥˊ ㄓ ㄒㄧㄣ|像蓬草一樣彎曲不通的心。郭注：「蓬，非直達者也。」向秀：「蓬者短不暢，曲士之謂。」宋代林希逸說「猶茅塞其心也」，像被茅草堵住；宋末元初羅勉道則說「蓬」與上句「江湖」相對，是說你的心還侷限在草叢裡，不能浮游江湖。|A mind as tangled as fleabane, not straight through. Lin Xiyi (Song): a mind choked as if with weeds; Luo Miandao (late Song to early Yuan): 蓬 is set against "rivers and lakes", a mind still stuck in the undergrowth.
+N: 也夫|ㄧㄝˇ ㄈㄨˊ|句末感嘆語氣。「夫」讀ㄈㄨˊ。|Final particle of exclamation. Usage: 夫 is read ㄈㄨˊ.
+N: 瓠落|ㄏㄨˋ ㄌㄨㄛˋ|或通假：瓠 → 廓。又大又平淺、無處可用的樣子，見上文「瓠落無所容」。|Possible loan: 瓠 → 廓. Big, shallow and useless, as above.
+---
+@p7
+T: 惠子謂莊子曰：「吾有大樹，人謂之樗，
+Z: ㄏㄨㄟˋ ㄗˇ ㄨㄟˋ ㄓㄨㄤ ㄗˇ ㄩㄝ ㄨˊ ㄧㄡˇ ㄉㄚˋ ㄕㄨˋ ㄖㄣˊ ㄨㄟˋ ㄓ ㄕㄨ
+B: 惠子對莊子說：「我有一棵大樹，人們叫它樗樹，
+E: Huizi said to Zhuangzi: "I have a big tree that people call the stinktree.
+N: 樗|ㄕㄨ|臭椿一類的樹，木質不好，是不成材的「惡木」。讀ㄕㄨ（教育部）。成疏：「嗅之甚臭，惡木者也。」|A tree of heaven: a poor, useless "bad tree"; read ㄕㄨ.
+N: 謂之|ㄨㄟˋ ㄓ|稱它為。|To call it.
+---
+T: 其大本擁腫而不中繩墨，其小枝卷曲而不中規矩，立之塗，匠者不顧。
+Z: ㄑㄧˊ ㄉㄚˋ ㄅㄣˇ ㄩㄥˇ ㄓㄨㄥˇ ㄦˊ ㄅㄨˋ ㄓㄨㄥˋ ㄕㄥˊ ㄇㄛˋ ㄑㄧˊ ㄒㄧㄠˇ ㄓ ㄑㄩㄢˊ ㄑㄩ ㄦˊ ㄅㄨˋ ㄓㄨㄥˋ ㄍㄨㄟ ㄐㄩˇ ㄌㄧˋ ㄓ ㄊㄨˊ ㄐㄧㄤˋ ㄓㄜˇ ㄅㄨˋ ㄍㄨˋ
+B: 它的主幹疙疙瘩瘩，彈不上墨線；小枝彎彎曲曲，合不上圓規和曲尺。長在路邊，木匠連看都不看一眼。
+E: Its trunk is so knotted and swollen that no chalk line can be snapped on it; its branches are so twisted that no compass or square can be set to them. It stands by the road and carpenters don't give it a glance.
+N: 本|ㄅㄣˇ|樹幹。|Trunk.
+N: 擁腫|ㄩㄥˇ ㄓㄨㄥˇ|通假：擁 → 臃。隆起不平直，木頭上的疙瘩、樹瘤，今天寫作「臃腫」。「擁」本是抱，跟腫起無關；兩字聲旁都是「雍」，所以借用。證據：李頤：「擁腫猶盤癭」；成疏：「擁腫，槃癭也」（「癭」就是瘤）；教育部辭典「擁腫」條正引本句。古注沒有明說「擁」通「臃」，這是從意思和教育部「臃腫」條（引何遜詩「已如臃腫木」）看出來的。讀音依教育部「擁腫」條，仍讀ㄩㄥˇ ㄓㄨㄥˇ。|Loan character: 擁 → 臃. Swollen and knotty, with burls. Usage: 擁 "embrace" is borrowed for 臃 (same phonetic 雍); the word is now written 臃腫. Read ㄩㄥˇ here, following the dictionary entry 擁腫.
+N: 中|ㄓㄨㄥˋ|符合。《釋文》：「丁仲反。」讀ㄓㄨㄥˋ。|To match, fit; read ㄓㄨㄥˋ.
+N: 繩墨|ㄕㄥˊ ㄇㄛˋ|木匠用來彈直線的墨線。|A carpenter's inked line.
+N: 卷曲|ㄑㄩㄢˊ ㄑㄩ|彎曲。「卷」讀ㄑㄩㄢˊ，不讀ㄐㄩㄢˋ；今天多寫作「蜷曲」。這不是假借：教育部辭典「卷」讀ㄑㄩㄢˊ時，本來就是「彎曲的」；「卷曲」條解作「蜷縮彎曲」，正引本句。《釋文》說「本又作拳」，「音權」，有的本子寫作「拳」，而「拳」也有彎曲的意思（像握拳那樣蜷起來）；成疏解這一段時就寫「拳曲無取」，〈人間世〉也寫「拳曲而不可以為棟梁」。|Bent, curled; read ㄑㄩㄢˊ, not ㄐㄩㄢˋ. Usage: not a loan, since "bent" is 卷's own sense in this reading. Some copies write 拳, "curled like a fist", as chapter 4 does; today it is usually written 蜷曲.
+N: 規矩|ㄍㄨㄟ ㄐㄩˇ|畫圓的圓規和畫方的曲尺。成疏：「規圓而矩方。」|Compass and square.
+N: 塗|ㄊㄨˊ|通假：塗 → 途。道路，讀ㄊㄨˊ。「塗」本是泥、塗抹，跟道路無關；兩字讀音相同，聲旁也都從「余」，所以借用。證據：成疏：「塗，道也」；教育部辭典「塗」字「道路」義說通「途」。先秦古書裡「道路」常寫作「塗」。|Loan character: 塗 → 途. Road. Usage: 塗 is properly "mud, to smear"; early texts regularly write it for its homophone 途.
+N: 顧|ㄍㄨˋ|回頭看。|To look back at.
+---
+T: 今子之言，大而無用，眾所同去也。」
+Z: ㄐㄧㄣ ㄗˇ ㄓ ㄧㄢˊ ㄉㄚˋ ㄦˊ ㄨˊ ㄩㄥˋ ㄓㄨㄥˋ ㄙㄨㄛˇ ㄊㄨㄥˊ ㄑㄩˋ ㄧㄝˇ
+B: 現在你的言論，大而無用，大家都會一起拋棄它的。」
+E: Your words are just like that: big and useless, and everyone turns away from them."
+N: 去|ㄑㄩˋ|離開、捨棄。《釋文》：「如字，李羌呂反」，李頤讀上聲，意思是拋棄。|To leave, cast aside.
+C: 成疏：「此合喻者也。」惠子把樹的比喻直接套到莊子的言論上。
+CE: Cheng: "This joins the comparison." Huizi applies the tree image directly to Zhuangzi's words.
+---
+T: 莊子曰：「子獨不見狸狌乎？卑身而伏，以候敖者，東西跳梁，不避高下，中於機辟，死於罔罟。
+Z: ㄓㄨㄤ ㄗˇ ㄩㄝ ㄗˇ ㄉㄨˊ ㄅㄨˋ ㄐㄧㄢˋ ㄌㄧˊ ㄕㄥ ㄏㄨ ㄅㄟ ㄕㄣ ㄦˊ ㄈㄨˊ ㄧˇ ㄏㄡˋ ㄠˋ ㄓㄜˇ ㄉㄨㄥ ㄒㄧ ㄊㄧㄠˋ ㄌㄧㄤˊ ㄅㄨˋ ㄅㄧˋ ㄍㄠ ㄒㄧㄚˋ ㄓㄨㄥˋ ㄩˊ ㄐㄧ ㄅㄧˋ ㄙˇ ㄩˊ ㄨㄤˇ ㄍㄨˇ
+B: 莊子說：「你難道沒見過野貓和黃鼠狼嗎？牠們壓低身子趴著，等那些大意輕慢的老鼠出來；東跳西竄，不避高處低處，結果踩中了機關，死在獵網之中。
+E: Zhuangzi said: "Haven't you ever seen a wildcat or a weasel? It crouches low and lies in wait for some careless creature. It leaps east and west, shying from nothing high or low, until it springs a trap and dies in the net.
+N: 獨|ㄉㄨˊ|難道。|Can it be that…?
+N: 狸狌|ㄌㄧˊ ㄕㄥ|善於捕鼠的小獸。教育部辭典解作野貓（狸）和黃鼠狼（狌）；成疏則說「狌，野貓也」；司馬彪說狌是「㹨」。宋末元初羅勉道把「狸狌」合起來當作一種動物，即「鼬鼠」（黃鼠狼）。|Small animals good at catching rats. Usage: sources disagree on which animals exactly. Luo Miandao (late Song to early Yuan) takes the two characters together as one animal, the weasel.
+N: 卑身|ㄅㄟ ㄕㄣ|壓低身體。|To crouch low.
+N: 候|ㄏㄡˋ|等候、伺機。|To wait, lie in wait.
+N: 敖者|ㄠˋ ㄓㄜˇ|或通假：敖 → 傲。或通假：敖 → 遨。兩種讀法。一、讀作「傲」，ㄠˋ：成疏「伺候傲慢之鼠」；《釋文》首音「五到反」，又說「本又作慠」；支遁「伺彼怠敖」也近於此。本書依這一讀，解作大意輕慢的獵物。二、讀作「遨」，ㄠˊ：司馬彪「音遨，謂伺遨翔之物而食之」，指到處遊走的雞鼠；林希逸「敖者，物之遊遨者也」同。「敖」的本義正是出遊（教育部辭典引《說文》：「敖，出游也」），所以後一說其實是古今字，前一說才是借音。詳見爭議說明。|Possible loan: 敖 → 傲. Possible loan: 敖 → 遨. Careless creatures. Usage: Cheng Xuanying reads 敖 as 傲 "haughty, off guard" (ㄠˋ; so this book); Sima Biao and Lin Xiyi read 遨 "to roam" (ㄠˊ), the original sense of 敖. See the dispute note.
+N: 跳梁|ㄊㄧㄠˋ ㄌㄧㄤˊ|跳躍，讀ㄊㄧㄠˋ ㄌㄧㄤˊ。成疏：「跳梁，猶走躑也」（走跳）。「梁」是橋、屋梁，照字面講不通，要把「跳梁」當作一個詞來理解。教育部辭典另收「跳踉」，讀音完全相同，解作「跳動、跳起」；兩者可能是同一個詞的兩種寫法，但古注和辭典都沒有這樣說。成語「跳梁小丑」的「跳梁」即此。|To leap about. Usage: take it as one word; 梁 "beam, bridge" does not help here. The dictionary also has 跳踉, with the same reading and meaning, perhaps another spelling, though no source says so. Source of the idiom 跳梁小丑.
+N: 辟|ㄅㄧˋ|或通假：辟 → 繴。捕獸的機關，讀ㄅㄧˋ。古注都照「辟」字解釋：《釋文》「毘赤反」，司馬彪「罔也」；成疏「辟，法也，謂機關之類也」。清代郭慶藩認為「辟疑為繴之借字」；「繴」（ㄅㄧˋ）是一種會自動翻蓋的捕鳥網，兩字聲旁相同；他並指出，若照司馬彪解作網，就和下文「死於罔罟」重複了。教育部辭典「機辟」讀ㄐㄧ ㄅㄧˋ，解作「弓弩或捕捉鳥獸的器具」，也作「機臂」。|Possible loan: 辟 → 繴. A trap. Usage: Guo Qingfan suspects that 辟 is borrowed for 繴, a kind of self-closing bird net; the older commentators simply gloss 辟 as a net or mechanism. 機辟 is read ㄐㄧ ㄅㄧˋ.
+N: 罔罟|ㄨㄤˇ ㄍㄨˇ|古今字：罔 → 網。網羅，捕獸的網，讀ㄨㄤˇ ㄍㄨˇ。「罔」本來就是網；後來多借去表示「沒有、不要」和「迷惑」，才加糸旁另造「網」字。教育部辭典「罔」字：「用繩線編成捕捉動物的器具。網的初文。」成疏：「罔罟，罝罘也。」「罟」也是網。|Older form: 罔 → 網. Nets. Usage: 罔 is the original character for "net"; after it was borrowed for "not have" and "confused", 網 was made with the silk radical.
+D: 「敖者」指什麼，古注不同。支遁解作「伺彼怠敖」，等獵物鬆懈怠慢的時候；成疏說是「傲慢之鼠」；司馬彪則讀「敖」為「遨」，指「遨翔之物」，即雞、鼠之類到處遊走的小動物。讀音也跟著不同：前兩說讀ㄠˋ（傲），司馬彪讀ㄠˊ（遨）。後世多從司馬彪：宋代林希逸《莊子口義》說「敖者，物之遊遨者也」，宋末元初羅勉道說「敖平聲」，指雞鼠一類；清代王先謙《莊子集解》只引司馬彪；近人王叔岷《莊子校詮》據《說文》「敖，出遊也」，也讀作「遨」。本書注音與白話都依成疏與《釋文》首音（「五到反」），讀ㄠˋ，理解為「大意輕慢的獵物」。
+DE: The early commentators differ on what 敖者 refers to. Zhi Dun reads it as "waiting for the other to grow careless", i.e. waiting until the prey lets its guard down. Cheng Xuanying says it is "an arrogant, heedless rat". Sima Biao reads 敖 as 遨 "to roam", meaning "roaming creatures", the chickens, rats and other small animals that wander about. The pronunciation changes with the meaning: the first two readings take ㄠˋ (as in 傲 "proud, careless"), Sima Biao's takes ㄠˊ (as in 遨 "to roam"). Later readers mostly follow Sima Biao: Lin Xiyi (Song) says "敖者 are creatures that roam about", Luo Miandao (late Song to early Yuan) says "敖 is in the level tone", meaning chickens and rats, Wang Xianqian (Qing) quotes only Sima Biao, and the modern scholar Wang Shumin, citing the Shuowen ("敖 means to go out roaming"), also reads 遨. Our zhuyin and 白話 follow Cheng's commentary and the first reading given in the Shiwen (五到反, an old spelling: the initial of 五 with the final and tone of 到, giving ào), ㄠˋ, understood as "prey that is careless".
+C: 成疏把狸狌比作「執持聖跡，偽情矯性，以要時利」的人：一時得意，終必危亡。
+CE: Cheng compares the wildcat to people who "hold to the traces of the sages, falsify their feelings and twist their nature to seize the advantage of the moment": they do well for a time but end in ruin.
+---
+T: 今夫犛牛，其大若垂天之雲，此能為大矣，而不能執鼠。
+Z: ㄐㄧㄣ ㄈㄨˊ ㄌㄧˊ ㄋㄧㄡˊ ㄑㄧˊ ㄉㄚˋ ㄖㄨㄛˋ ㄔㄨㄟˊ ㄊㄧㄢ ㄓ ㄩㄣˊ ㄘˇ ㄋㄥˊ ㄨㄟˊ ㄉㄚˋ ㄧˇ ㄦˊ ㄅㄨˋ ㄋㄥˊ ㄓˊ ㄕㄨˇ
+B: 再看那犛牛，龐大得像垂掛天邊的雲，牠算是夠大了，卻不會捉老鼠。
+E: Now the yak is as big as a cloud hanging from the sky. It certainly knows how to be big, but it cannot catch a mouse.
+N: 今夫|ㄐㄧㄣ ㄈㄨˊ|發語詞，「再說那……」。|Opening words: "now take …".
+N: 犛牛|ㄌㄧˊ ㄋㄧㄡˊ|長毛的大牛（氂牛）。版本或作「斄牛」，司馬彪：「旄牛。」教育部讀ㄌㄧˊ。|The yak; read ㄌㄧˊ.
+N: 執|ㄓˊ|捉拿。|To catch.
+N: 垂|ㄔㄨㄟˊ|垂掛。崔譔則解作「邊」，見前面「其翼若垂天之雲」。|To hang down, or "edge" (Cui Zhuan), as above.
+---
+T: 今子有大樹，患其無用，何不樹之於無何有之鄉，廣莫之野，
+Z: ㄐㄧㄣ ㄗˇ ㄧㄡˇ ㄉㄚˋ ㄕㄨˋ ㄏㄨㄢˋ ㄑㄧˊ ㄨˊ ㄩㄥˋ ㄏㄜˊ ㄅㄨˋ ㄕㄨˋ ㄓ ㄩˊ ㄨˊ ㄏㄜˊ ㄧㄡˇ ㄓ ㄒㄧㄤ ㄍㄨㄤˇ ㄇㄛˋ ㄓ ㄧㄝˇ
+B: 現在你有一棵大樹，擔心它沒有用處，為什麼不把它種在什麼都沒有的地方、空曠無邊的原野上，
+E: Now you have a big tree and you worry that it's useless. Why not plant it in the village of Nothing-at-All, in the wide and empty wilds,
+N: 患|ㄏㄨㄢˋ|擔憂。|To worry about.
+N: 樹之|ㄕㄨˋ ㄓ|把它種下。前一個「樹」是名詞，這個是動詞。|To plant it. Usage: here 樹 is a verb; before, it was a noun.
+N: 無何有之鄉|ㄨˊ ㄏㄜˊ ㄧㄡˇ ㄓ ㄒㄧㄤ|什麼都沒有的地方。成疏：「無何有，猶無有也……不問何物，悉皆無有。」|The land of nothing at all.
+N: 廣莫|ㄍㄨㄤˇ ㄇㄛˋ|或通假：莫 → 漠。廣大空曠，讀ㄍㄨㄤˇ ㄇㄛˋ。古注照「莫」字解釋，而且說法不同：簡文帝「莫，大也」；成疏「莫，無也」，寬曠無人。教育部辭典把「廣莫」列為「廣漠」（廣大空曠）的另一種寫法，明代憨山引這句也寫「廣漠之野」；照這樣讀，「莫」是借作「漠」，兩字聲旁相同、讀音相同。三種說法，整個詞的意思差不多。|Possible loan: 莫 → 漠. Wide and empty. Usage: the 教育部 dictionary treats 廣莫 as another spelling of 廣漠; the early commentators gloss 莫 as written, "great" (Emperor Jianwen) or "nothing" (Cheng Xuanying).
+---
+T: 彷徨乎無為其側，逍遙乎寢臥其下？
+Z: ㄆㄤˊ ㄏㄨㄤˊ ㄏㄨ ㄨˊ ㄨㄟˊ ㄑㄧˊ ㄘㄜˋ ㄒㄧㄠ ㄧㄠˊ ㄏㄨ ㄑㄧㄣˇ ㄨㄛˋ ㄑㄧˊ ㄒㄧㄚˋ
+B: 自在無事地在樹旁徘徊，逍遙自得地躺在樹下睡覺呢？
+E: and wander idly by its side, doing nothing, and lie down to sleep beneath it, free and easy?
+N: 彷徨|ㄆㄤˊ ㄏㄨㄤˊ|自在徘徊、翱翔（古義），不是現代「彷徨不安」的意思。教育部辭典「翱翔」義正引本句。成疏：「彷徨，縱任之名；逍遙，自得之稱。」|To wander freely, to soar (old sense), not modern "anxious". Usage: the 教育部 dictionary quotes this line for "to soar".
+N: 無為|ㄨˊ ㄨㄟˊ|無所事事、順其自然。|Doing nothing; going along with things.
+N: 寢臥|ㄑㄧㄣˇ ㄨㄛˋ|躺臥。|To lie down.
+N: 逍遙|ㄒㄧㄠ ㄧㄠˊ|自在自得，也是本篇的篇名。成疏：「逍遙，自得之稱。」清代郭慶藩指出《說文》沒有這兩個字，本來應該寫作「消搖」，並引王瞀夜的解釋：「消搖者，調暢逸豫之意」，即舒暢安樂。王先謙《莊子集解》也採用。|Free and at ease; also the title of this chapter. Usage: Cheng Xuanying glosses it "a name for being content in oneself". Guo Qingfan (Qing) points out that the two characters are not in the Shuowen dictionary and should properly be written 消搖, and quotes Wang Maoye: "消搖 means easy, flowing and glad"; Wang Xianqian (Qing) follows him.
+C: 成疏說這兩句「異言一致，互其文耳」：彷徨與逍遙意思相通，前後互相補足。
+CE: Cheng says the two lines "use different words for one meaning, each filling out the other": 彷徨 and 逍遙 are close in meaning and complete each other.
+---
+T: 不夭斤斧，物無害者，無所可用，安所困苦哉？」
+Z: ㄅㄨˋ ㄧㄠˇ ㄐㄧㄣ ㄈㄨˇ ㄨˋ ㄨˊ ㄏㄞˋ ㄓㄜˇ ㄨˊ ㄙㄨㄛˇ ㄎㄜˇ ㄩㄥˋ ㄢ ㄙㄨㄛˇ ㄎㄨㄣˋ ㄎㄨˇ ㄗㄞ
+B: 它不會被斧頭砍伐而早夭，也沒有東西會傷害它；沒有可用之處，又哪裡會有什麼困苦呢？」
+E: No axe will cut it down before its time, nothing will harm it. If it has no use, what trouble could ever come to it?"
+N: 夭|ㄧㄠˇ|摧折、早死。讀ㄧㄠˇ。|To cut down early; read ㄧㄠˇ.
+N: 斤斧|ㄐㄧㄣ ㄈㄨˇ|斧頭。「斤」本來就是一種斧。|Axes. Usage: 斤 is itself a kind of axe.
+N: 安所|ㄢ ㄙㄨㄛˇ|哪裡、有什麼。|Where? what?
+C: 郭象為全篇作結：「夫小大之物，苟失其極，則利害之理均；用得其所，則物皆逍遙也。」成疏：「無用之用，何所困苦哉。」
+CE: Guo Xiang closes the chapter: "Of things small and great, if they lose their limit, profit and harm are equal; if they are used in their place, all things are at ease." Cheng: "The use of the useless: what hardship could there be?"
+---

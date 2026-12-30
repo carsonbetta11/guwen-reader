@@ -1,0 +1,27 @@
+"""Rebuild fonts/tw-kai-subset.woff2 (TW-Kai 全字庫正楷體, subset to the characters the page uses).
+Run after EVERY chapter/dictionary change, simplified characters included (the 简 sidebar uses them in 宋 and 楷):
+  node src/sc_chars.js <site-dir>      # writes src/sc-chars.txt (OpenCC tw->cn of everything shown)
+  python3 -I src/subset_font.py <TW-Kai-98_1.ttf> <site-dir>
+<site-dir> holds index.html, chapters/*.json, fonts/. Needs: pip install fonttools brotli.
+Source font: Ubuntu 20.04 (focal) multiverse package fonts-cns11643-kai (v103.1), file
+usr/share/fonts/truetype/cns11643/TW-Kai-98_1.ttf; fetch the .deb from
+http://ports.ubuntu.com/ubuntu-ports/pool/multiverse/f/fonts-cns11643/fonts-cns11643-kai_103.1+20181001-1ubuntu1_all.deb
+(archive.ubuntu.com returns 403 from the cloud container; ports.ubuntu.com works) and unpack with dpkg-deb -x.
+Licence: 政府資料開放授權條款 (OGDL-TW 1.0, compatible with CC-BY-4.0), (c) 國家發展委員會."""
+import sys, glob, os
+from fontTools import subset
+from fontTools.ttLib import TTFont
+ttf, site = sys.argv[1], sys.argv[2]
+chars = set()
+for f in [os.path.join(site, 'index.html')] + glob.glob(os.path.join(site, 'chapters', '*.json')):
+    chars |= set(open(f, encoding='utf-8').read())
+if os.path.exists(os.path.join(site, 'src', 'sc-chars.txt')): chars |= set(open(os.path.join(site, 'src', 'sc-chars.txt'), encoding='utf-8').read())
+chars = {c for c in chars if ord(c) > 0x2E7F}
+cmap = TTFont(ttf, lazy=True).getBestCmap()
+missing = sorted(c for c in chars if ord(c) not in cmap)
+opts = subset.Options(); opts.flavor = 'woff2'; opts.layout_features = ['*']; opts.hinting = False; opts.desubroutinize = True
+font = subset.load_font(ttf, opts)
+s = subset.Subsetter(opts); s.populate(text=''.join(sorted(chars))); s.subset(font)
+out = os.path.join(site, 'fonts', 'tw-kai-subset.woff2'); os.makedirs(os.path.dirname(out), exist_ok=True)
+subset.save_font(font, out, opts)
+print('chars', len(chars), 'not in TW-Kai (fall back to system Kai):', ''.join(missing) or 'none', 'size', os.path.getsize(out))

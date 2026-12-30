@@ -1,0 +1,4999 @@
+{
+ "id": "yangshengzhu",
+ "order": 3,
+ "section": "內篇",
+ "title": "養生主",
+ "title_full": "養生主第三",
+ "title_en": "The Heart of Nurturing Life",
+ "source": {
+  "text": "維基文庫《莊子·養生主》（https://zh.wikisource.org/wiki/莊子/養生主），取「另」字模板之主文；以維基文庫《南華真經註疏》卷四經文互校，僅「郤／卻」一字不同。字形依臺灣標準字體正規化（爲→為、无→無、遟→遲）。",
+  "commentary": "郭象注、成玄英疏：維基文庫《南華真經註疏》卷四；陸德明《經典釋文》卷二十六〈莊子音義上〉：維基文庫四庫全書本。後世注家（2026-12-28 補入）：王雱《南華真經新傳》、林希逸《莊子口義》、褚伯秀《南華真經義海纂微》（引呂惠卿、陳景元、趙以夫等）、羅勉道《南華真經循本》、焦竑《莊子翼》、憨山德清《莊子內篇註》、王念孫《讀書雜志》、郭慶藩《莊子集釋》（引郭嵩燾、俞樾等）、王先謙《莊子集解》（引宣穎等）；現代學者的說法據公開論文與書籍頁面查證，多為轉引。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）。",
+  "fetched": "2026-12-24"
+ },
+ "sentences": [
+  {
+   "id": "yangshengzhu-001",
+   "paragraph": 1,
+   "text": "吾生也有涯，而知也無涯。",
+   "chars": [
+    {
+     "c": "吾",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "生",
+     "zhuyin": "ㄕㄥ",
+     "pinyin": "shēng"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "涯",
+     "zhuyin": "ㄧㄚˊ",
+     "pinyin": "yá"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "無",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "涯",
+     "zhuyin": "ㄧㄚˊ",
+     "pinyin": "yá"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "我們的生命是有邊際的，而智識卻沒有邊際。",
+   "english": "Our life has its bounds, but knowing has none.",
+   "notes": [
+    {
+     "term": "涯",
+     "zhuyin": "ㄧㄚˊ",
+     "pinyin": "yá",
+     "gloss": "邊際、極限，本義是水邊。成疏：「涯，分也。」教育部釋為「極限」，正引本句。今天說的「生涯」就出自這一句。《釋文》：「本又作崖」。",
+     "gloss_en": "Edge, limit; originally the water's edge. Usage: the modern word 生涯 (one's life or career) comes from this line."
+    },
+    {
+     "term": "知",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì",
+     "gloss": "古今字：知 → 智。智識、分別的聰明，讀ㄓˋ，不讀ㄓ。「知」本是知道；由知道而來的聰明、見識，後來另外寫成「智」。證據：《釋文》：「音智」；成疏直接寫「智」，稱為「分別之智」；教育部辭典「知」讀ㄓˋ時解作「智慧」，同「智」。在這一段裡它帶有貶意：向外追逐、沒完沒了的聰明。",
+     "gloss_en": "Older form: 知 → 智. Knowledge, cleverness that draws distinctions; read ㄓˋ, not ㄓ. Usage: \"knowing\" gave rise to \"cleverness\", later written 智. In this passage it is a fault, not a virtue."
+    },
+    {
+     "term": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě",
+     "gloss": "放在主語後面，表示停頓，把主語提出來說。「吾生也」＝說到我們的生命。",
+     "gloss_en": "Pause particle after the subject. Usage: 吾生也… = \"as for our life, …\"."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "郭象：「所稟之分各有極也。」又說：「知之為名，生於失當而滅於冥極。」每個人稟受的分量都有極限；求勝逞強的「知」是因為失去了恰當的分寸才產生的，能安於自己的極限，它就消失了。",
+   "commentary_en": "Guo Xiang: \"The portion each receives has its limit.\" And: \"What we call knowing is born from missing the right measure and dies out in silent union with the limit.\" Everyone's endowment is finite; the restless kind of knowing arises when we lose our proper measure, and it vanishes when we rest within our limits."
+  },
+  {
+   "id": "yangshengzhu-002",
+   "paragraph": 1,
+   "text": "以有涯隨無涯，殆已。",
+   "chars": [
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "涯",
+     "zhuyin": "ㄧㄚˊ",
+     "pinyin": "yá"
+    },
+    {
+     "c": "隨",
+     "zhuyin": "ㄙㄨㄟˊ",
+     "pinyin": "suí"
+    },
+    {
+     "c": "無",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "涯",
+     "zhuyin": "ㄧㄚˊ",
+     "pinyin": "yá"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "殆",
+     "zhuyin": "ㄉㄞˋ",
+     "pinyin": "dài"
+    },
+    {
+     "c": "已",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "用有邊際的生命，去追逐沒有邊際的智識，那是會疲困不堪的。",
+   "english": "To chase what has no bounds with what has bounds is exhausting.",
+   "notes": [
+    {
+     "term": "隨",
+     "zhuyin": "ㄙㄨㄟˊ",
+     "pinyin": "suí",
+     "gloss": "追隨、追逐。成疏：「用有限之生逐無涯之智」。",
+     "gloss_en": "To follow, chase after."
+    },
+    {
+     "term": "殆",
+     "zhuyin": "ㄉㄞˋ",
+     "pinyin": "dài",
+     "gloss": "疲困。《釋文》引向秀：「疲困之謂」；郭象：「安得而不困哉」；教育部釋為「疲乏、疲困」，正引本句。成疏說「形勞神弊而危殆」，在疲困之外又加上「危險」的意思。宋代林希逸只取「危險」一義：「殆已者，言其可畏也」。",
+     "gloss_en": "Worn out, exhausted. Usage: the word can also mean \"in danger\"; Cheng Xuanying hears both senses here. Lin Xiyi (Song) takes it only as danger: \"it means that this is to be feared\"."
+    },
+    {
+     "term": "已",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "gloss": "通假：已 → 矣。句末語氣詞，等於「矣」，「殆已」＝「殆矣」。「已」平常是停止、已經，這裡只借它的音，讀ㄧˇ。教育部辭典「已」字此義說「用於句尾。相當於『矣』」。古注沒有特別解釋這個字，是依句子的位置判斷的。下一句開頭「已而」的「已」則是「已經」，不要混淆。",
+     "gloss_en": "Loan character: 已 → 矣. Sentence-final particle of assertion. Usage: 殆已 = 殆矣; it does not mean \"already\", which is the sense of 已 at the start of the next sentence."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": ""
+  },
+  {
+   "id": "yangshengzhu-003",
+   "paragraph": 1,
+   "text": "已而為知者，殆而已矣。",
+   "chars": [
+    {
+     "c": "已",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "殆",
+     "zhuyin": "ㄉㄞˋ",
+     "pinyin": "dài"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "已",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "矣",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "已經疲困了，卻還要運用智識去補救，那就只有更加疲困罷了。",
+   "english": "To be exhausted already and still turn to knowing for the cure is nothing but deeper exhaustion.",
+   "notes": [
+    {
+     "term": "已而",
+     "zhuyin": "ㄧˇ ㄦˊ",
+     "pinyin": "yǐ ér",
+     "gloss": "已經這樣了，卻還……。這個「已」是「已經」，和上一句句末的語氣詞「已」不同。郭象：「已困於知而不知止，又為知以救之」。清代王先謙另解：「已，止也。事過思留，其殆更甚」，事情已經過去了，念頭還留著，那就更危險。",
+     "gloss_en": "\"Already so, and yet…\". Usage: 已 here means \"already\", unlike the final particle 已 just before. Wang Xianqian (Qing) instead takes 已 as \"to stop\": the matter is over but the thought lingers, which is more dangerous still."
+    },
+    {
+     "term": "為知",
+     "zhuyin": "ㄨㄟˊ ㄓˋ",
+     "pinyin": "wéi zhì",
+     "gloss": "古今字：知 → 智。運用智識。「為」讀ㄨㄟˊ，「知」讀ㄓˋ，與上文「知也無涯」的「知」相同。",
+     "gloss_en": "Older form: 知 → 智. To exercise knowledge or cleverness. Usage: read ㄨㄟˊ ㄓˋ."
+    },
+    {
+     "term": "而已矣",
+     "zhuyin": "ㄦˊ ㄧˇ ㄧˇ",
+     "pinyin": "ér yǐ yǐ",
+     "gloss": "罷了，語氣很強。",
+     "gloss_en": "\"And that is all\", an emphatic ending."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "成玄英：「無涯之智，已用於前，有為之學，救之於後；欲不危殆，其可得乎。」用智識造成的疲困，再用智識去救，只會越陷越深。",
+   "commentary_en": "Cheng Xuanying: \"Boundless cleverness has already been used up front, and then deliberate learning is brought in afterwards to rescue it; if one wished not to be worn out and endangered, how could that be?\" Trying to cure with cleverness the exhaustion that cleverness caused only sinks one deeper."
+  },
+  {
+   "id": "yangshengzhu-004",
+   "paragraph": 1,
+   "text": "為善無近名，為惡無近刑，",
+   "chars": [
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "無",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "近",
+     "zhuyin": "ㄐㄧㄣˋ",
+     "pinyin": "jìn"
+    },
+    {
+     "c": "名",
+     "zhuyin": "ㄇㄧㄥˊ",
+     "pinyin": "míng"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "惡",
+     "zhuyin": "ㄜˋ",
+     "pinyin": "è"
+    },
+    {
+     "c": "無",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "近",
+     "zhuyin": "ㄐㄧㄣˋ",
+     "pinyin": "jìn"
+    },
+    {
+     "c": "刑",
+     "zhuyin": "ㄒㄧㄥˊ",
+     "pinyin": "xíng"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "做善事，不要靠近名聲；做惡事，不要靠近刑罰；",
+   "english": "In doing good, keep clear of fame; in doing bad, keep clear of punishment.",
+   "notes": [
+    {
+     "term": "無",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "gloss": "通假：無 → 毋。不要，讀ㄨˊ，兩句的「無」都是。「無」平常是沒有，「毋」是禁止的「不要」；兩字讀音相同，古書常互相借用，所以看到「無＋動詞」要想一想是不是「不要」。證據：教育部辭典「無」字「不要」義說通「毋」；郭慶藩引司馬彪解「無近名」為「勿修名也」，「勿」就是不要。成玄英則照本字讀成「無不」（沒有不），見爭議說明。",
+     "gloss_en": "Loan character: 無 → 毋. Do not. Usage: 無 \"there is not\" often stands for its homophone 毋, the word for a prohibition; Sima Biao's gloss here uses 勿 \"do not\". Cheng Xuanying takes 無 differently; see the dispute note."
+    },
+    {
+     "term": "近",
+     "zhuyin": "ㄐㄧㄣˋ",
+     "pinyin": "jìn",
+     "gloss": "靠近、招來。《釋文》：「附近之近」。教育部「近名」釋為「有好名邀譽之心」，正引本句。",
+     "gloss_en": "To come near, to draw upon oneself."
+    },
+    {
+     "term": "惡",
+     "zhuyin": "ㄜˋ",
+     "pinyin": "è",
+     "gloss": "不好的事，與「善」相對，讀ㄜˋ。",
+     "gloss_en": "Bad, the opposite of 善; read ㄜˋ."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "郭象和成玄英對「無近」的理解正好相反。郭象認為這是在說養生的人：「忘善惡而居中，任萬物之自為」，所以「刑名遠己而全理在身」，善惡都不放在心上，名聲與刑罰自然離得遠。成玄英則認為這是在批評世俗的學問：「為善也無不近乎名譽，為惡也無不鄰乎刑戮」，也就是凡是有意為善為惡，沒有不招來名聲或刑罰的。依郭象，這是該做到的境界；依成玄英，這是世人逃不掉的毛病。後世對「善惡」還有別的講法。宋代林希逸《莊子口義》說，說它是善，「又無近名之事可稱」，說它是惡，又沒有近刑的事可指，人在世間不落入善惡任何一邊；明代憨山德清也說「善惡兼忘」。明末清初王夫之（王先謙《莊子集解》引）把「惡」縮小到「聲色之類，不可名為善者」。近人王叔岷《莊子校詮》則主張善惡是就養生來說的：「為善」是善於養生，「為惡」是不善於養生，與道德上的善惡無關。這幾種講法都可以避開一種誤會：以為莊子教人作惡，只要躲過刑罰就好。本書白話依郭象；他的重點是把善惡一起忘掉，並不是准許人作惡。",
+   "disputed_note_en": "Guo Xiang and Cheng Xuanying understand 無近 in opposite ways. Guo Xiang takes the line as describing one who nurtures life: he \"forgets good and bad and dwells in the middle, leaving the ten thousand things to act of themselves,\" and so \"punishment and fame stay far from him and the whole pattern is present in his person.\" With neither good nor bad on his mind, fame and punishment naturally keep their distance. Cheng Xuanying takes it as a criticism of worldly learning: \"those who do good never fail to come near to fame and praise, and those who do bad never fail to be neighbors to punishment and execution\"; that is, whoever deliberately does good or bad always brings on fame or punishment. For Guo this is a state to attain; for Cheng it is a fault worldly people cannot escape. Later readers explain \"good\" and \"bad\" in other ways. Lin Xiyi (Song) says that if you call his conduct good, \"there is nothing near fame in it to name\", and if you call it bad, there is nothing near punishment to point to: such a person falls on neither side. Hanshan Deqing (Ming) likewise says \"good and bad are both forgotten\". Wang Fuzhi (late Ming to early Qing, quoted by Wang Xianqian) narrows \"bad\" to \"sounds, sights and the like, which cannot be called good\", that is, sensual pleasures. The modern scholar Wang Shumin holds that the two words are about nurturing life: \"good\" is nurturing it well and \"bad\" is nurturing it badly, so moral good and bad do not come into it. All of these can avoid the misreading \"do evil, but escape punishment\". Our 白話 follows Guo Xiang. His point is to forget good and bad together, not to permit wrongdoing."
+  },
+  {
+   "id": "yangshengzhu-005",
+   "paragraph": 1,
+   "text": "緣督以為經，可以保身，可以全生，可以養親，可以盡年。",
+   "chars": [
+    {
+     "c": "緣",
+     "zhuyin": "ㄩㄢˊ",
+     "pinyin": "yuán"
+    },
+    {
+     "c": "督",
+     "zhuyin": "ㄉㄨ",
+     "pinyin": "dū"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "經",
+     "zhuyin": "ㄐㄧㄥ",
+     "pinyin": "jīng"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "保",
+     "zhuyin": "ㄅㄠˇ",
+     "pinyin": "bǎo"
+    },
+    {
+     "c": "身",
+     "zhuyin": "ㄕㄣ",
+     "pinyin": "shēn"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "全",
+     "zhuyin": "ㄑㄩㄢˊ",
+     "pinyin": "quán"
+    },
+    {
+     "c": "生",
+     "zhuyin": "ㄕㄥ",
+     "pinyin": "shēng"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "養",
+     "zhuyin": "ㄧㄤˋ",
+     "pinyin": "yàng"
+    },
+    {
+     "c": "親",
+     "zhuyin": "ㄑㄧㄣ",
+     "pinyin": "qīn"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "盡",
+     "zhuyin": "ㄐㄧㄣˋ",
+     "pinyin": "jìn"
+    },
+    {
+     "c": "年",
+     "zhuyin": "ㄋㄧㄢˊ",
+     "pinyin": "nián"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "順著中間的路，把它當作恆常的法則，就可以保護身體，可以保全生命，可以奉養父母，可以活完自然的壽數。",
+   "english": "Follow the middle and make it your constant course, and you can guard your body, keep your life whole, care for your parents, and live out your years.",
+   "notes": [
+    {
+     "term": "緣",
+     "zhuyin": "ㄩㄢˊ",
+     "pinyin": "yuán",
+     "gloss": "順著、沿著。《釋文》引李頤：「緣順也」。",
+     "gloss_en": "To follow along."
+    },
+    {
+     "term": "督",
+     "zhuyin": "ㄉㄨ",
+     "pinyin": "dū",
+     "gloss": "中、正中。《釋文》引李頤：「督中也」，並說「郭崔同」；成疏：「督，中也。」教育部收有「督」為人體「奇經八脈之一」的意思，宋代趙以夫、褚伯秀和明末清初的王夫之便以背部正中的督脈來解釋，見爭議說明；但郭象、成玄英和《釋文》所引各家都只解作「中」。",
+     "gloss_en": "The middle. Usage: all the early commentators gloss it this way; Zhao Yifu and Chu Boxiu (Song) and Wang Fuzhi (late Ming to early Qing) connect it with the 督 meridian, which runs up the center of the back; see the dispute note."
+    },
+    {
+     "term": "經",
+     "zhuyin": "ㄐㄧㄥ",
+     "pinyin": "jīng",
+     "gloss": "常、恆常的法則。成疏：「經，常也。」教育部釋為「常道」，正引本句。",
+     "gloss_en": "The constant way, a standing rule."
+    },
+    {
+     "term": "全生",
+     "zhuyin": "ㄑㄩㄢˊ ㄕㄥ",
+     "pinyin": "quán shēng",
+     "gloss": "保全生命。成疏：「全其生道」。「全」在這裡作動詞。",
+     "gloss_en": "To keep one's life whole. Usage: 全 is a verb here, \"to keep complete\"."
+    },
+    {
+     "term": "養親",
+     "zhuyin": "ㄧㄤˋ ㄑㄧㄣ",
+     "pinyin": "yàng qīn",
+     "gloss": "或通假：親 → 新。奉養父母。「養」用於晚輩供養長輩，讀ㄧㄤˋ，不讀ㄧㄤˇ（《釋文》：「羊尚反」）。成疏：「孝養父母」。這裡談的都是養護自身，忽然說到父母，後世覺得突兀：清代王先謙解作「以受於親者歸之於親」，把父母給的身體完整地歸還父母；近人王叔岷則認為「親」借為「新」，是養護日日更新的生機。本書照本字「父母」講。",
+     "gloss_en": "Possible loan: 親 → 新. To support one's parents. Usage: 養 is read ㄧㄤˋ when the young provide for their elders. Since the rest is about one's own life, some later readers explain it differently: Wang Xianqian (Qing) says it is giving back whole the body one received from one's parents; the modern scholar Wang Shumin takes 親 as a loan for 新 \"new\", nurturing what is fresh in oneself."
+    },
+    {
+     "term": "盡年",
+     "zhuyin": "ㄐㄧㄣˋ ㄋㄧㄢˊ",
+     "pinyin": "jìn nián",
+     "gloss": "活完自然的壽命，不中途夭折。教育部釋為「全其天年」，正引本句。",
+     "gloss_en": "To live out one's natural span."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「督」字，李頤、郭象、崔譔、成玄英都只解作「中」，「緣督以為經」就是順著中道，把它當作常法。後世另有一個有名的說法，認為是人體背部正中的督脈。宋代趙以夫（褚伯秀《義海纂微》引）仍說督是「中」，但已引奇經八脈的督脈作證；褚伯秀贊成，說督脈「循脊之中，貫徹上下」；明末清初王夫之（王先謙《莊子集解》引）說「身後之中脈曰督」，清代李楨也說「督」所以訓「中」，正因督脈沿著脊柱正中上行，莊子是借它作比喻。照王夫之的講法，是讓清微的氣順著虛空的地方運行。也有人不用督脈：宋代林希逸說「督者，迫也」，是被事情逼到才回應；宋末元初羅勉道仍解作「中」；明代憨山德清說「督，理也」，是順著天理；近人王叔岷《莊子校詮》認為督脈絕不是莊子的本意。本書白話依郭、成，解作「中」。",
+   "disputed_note_en": "Li Yi, Guo Xiang, Cui Zhuan and Cheng Xuanying all gloss 督 simply as \"the middle\": the line means to follow the middle way and take it as one's constant rule. A famous later reading is the 督 meridian (督脈), the channel that runs up the middle of the back. Zhao Yifu (Song, quoted by Chu Boxiu) still says that 督 means \"middle\", but already cites this channel in support; Chu Boxiu (Song) agrees, saying that the channel \"follows the middle of the spine and runs through from top to bottom\". Wang Fuzhi (late Ming to early Qing, quoted by Wang Xianqian) says \"the middle channel at the back of the body is called 督\", and Li Zhen (Qing) adds that 督 can mean \"middle\" precisely because the channel climbs the center of the spine; Zhuangzi uses it as an image. As Wang Fuzhi explains it, one lets the clear, subtle breath move along where it is empty. Others do without the channel: Lin Xiyi (Song) says \"督 means to be pressed\", responding only when things force one to; Luo Miandao (late Song to early Yuan) keeps \"middle\", and Hanshan Deqing (Ming) says \"督 means pattern (理)\", following the pattern of Heaven. The modern scholar Wang Shumin holds that the channel is certainly not what Zhuangzi meant. Our 白話 follows Guo and Cheng: \"the middle\".",
+   "commentary": "郭象：「養生非求過分，蓋全理盡年而已矣。」養生不是要求得超過本分的長壽，只是保全天理、把自己的年壽活完。",
+   "commentary_en": "Guo Xiang: \"Nurturing life is not seeking more than one's portion; it is only keeping the pattern whole and living out one's years.\" It does not mean striving for extra longevity, only living one's own span to the full."
+  },
+  {
+   "id": "yangshengzhu-006",
+   "paragraph": 2,
+   "text": "庖丁為文惠君解牛，手之所觸，肩之所倚，足之所履，膝之所踦，砉然嚮然，奏刀騞然，",
+   "chars": [
+    {
+     "c": "庖",
+     "zhuyin": "ㄆㄠˊ",
+     "pinyin": "páo"
+    },
+    {
+     "c": "丁",
+     "zhuyin": "ㄉㄧㄥ",
+     "pinyin": "dīng"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi"
+    },
+    {
+     "c": "文",
+     "zhuyin": "ㄨㄣˊ",
+     "pinyin": "wén"
+    },
+    {
+     "c": "惠",
+     "zhuyin": "ㄏㄨㄟˋ",
+     "pinyin": "huì"
+    },
+    {
+     "c": "君",
+     "zhuyin": "ㄐㄩㄣ",
+     "pinyin": "jūn"
+    },
+    {
+     "c": "解",
+     "zhuyin": "ㄐㄧㄝˇ",
+     "pinyin": "jiě"
+    },
+    {
+     "c": "牛",
+     "zhuyin": "ㄋㄧㄡˊ",
+     "pinyin": "niú"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "手",
+     "zhuyin": "ㄕㄡˇ",
+     "pinyin": "shǒu"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "所",
+     "zhuyin": "ㄙㄨㄛˇ",
+     "pinyin": "suǒ"
+    },
+    {
+     "c": "觸",
+     "zhuyin": "ㄔㄨˋ",
+     "pinyin": "chù"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "肩",
+     "zhuyin": "ㄐㄧㄢ",
+     "pinyin": "jiān"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "所",
+     "zhuyin": "ㄙㄨㄛˇ",
+     "pinyin": "suǒ"
+    },
+    {
+     "c": "倚",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "足",
+     "zhuyin": "ㄗㄨˊ",
+     "pinyin": "zú"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "所",
+     "zhuyin": "ㄙㄨㄛˇ",
+     "pinyin": "suǒ"
+    },
+    {
+     "c": "履",
+     "zhuyin": "ㄌㄩˇ",
+     "pinyin": "lǚ"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "膝",
+     "zhuyin": "ㄒㄧ",
+     "pinyin": "xī"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "所",
+     "zhuyin": "ㄙㄨㄛˇ",
+     "pinyin": "suǒ"
+    },
+    {
+     "c": "踦",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "砉",
+     "zhuyin": "ㄏㄨㄛˋ",
+     "pinyin": "huò"
+    },
+    {
+     "c": "然",
+     "zhuyin": "ㄖㄢˊ",
+     "pinyin": "rán"
+    },
+    {
+     "c": "嚮",
+     "zhuyin": "ㄒㄧㄤˇ",
+     "pinyin": "xiǎng"
+    },
+    {
+     "c": "然",
+     "zhuyin": "ㄖㄢˊ",
+     "pinyin": "rán"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "奏",
+     "zhuyin": "ㄗㄡˋ",
+     "pinyin": "zòu"
+    },
+    {
+     "c": "刀",
+     "zhuyin": "ㄉㄠ",
+     "pinyin": "dāo"
+    },
+    {
+     "c": "騞",
+     "zhuyin": "ㄏㄨㄛˋ",
+     "pinyin": "huò"
+    },
+    {
+     "c": "然",
+     "zhuyin": "ㄖㄢˊ",
+     "pinyin": "rán"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "庖丁替文惠君分解牛隻，手碰到的地方，肩膀靠著的地方，腳踩著的地方，膝蓋頂住的地方，都嘩嘩作響，進刀時更是豁的一聲，",
+   "english": "Ding the cook was taking an ox apart for Lord Wenhui. Wherever his hand touched, wherever his shoulder leaned, wherever his foot trod, wherever his knee pressed, there came a rip and an echo, and the blade went in with a swoosh,",
+   "notes": [
+    {
+     "term": "庖丁",
+     "zhuyin": "ㄆㄠˊ ㄉㄧㄥ",
+     "pinyin": "páo dīng",
+     "gloss": "名叫丁的廚師。見爭議說明。教育部「庖丁」釋為「廚師」，正引本句。成語「庖丁解牛」比喻對事物瞭解透澈，做事得心應手。",
+     "gloss_en": "Ding the cook. Usage: see the dispute note; the idiom 庖丁解牛 describes someone who understands a thing so well that the work goes effortlessly."
+    },
+    {
+     "term": "文惠君",
+     "zhuyin": "ㄨㄣˊ ㄏㄨㄟˋ ㄐㄩㄣ",
+     "pinyin": "wén huì jūn",
+     "gloss": "《釋文》引崔譔、司馬彪：「梁惠王也」；成疏同。梁惠王就是戰國時的魏惠王。",
+     "gloss_en": "Lord Wenhui. Usage: the early commentators identify him as King Hui of Liang (Wei)."
+    },
+    {
+     "term": "為",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "gloss": "替、給，讀ㄨㄟˋ。《釋文》：「于偽反」。",
+     "gloss_en": "For, on behalf of; read ㄨㄟˋ."
+    },
+    {
+     "term": "解",
+     "zhuyin": "ㄐㄧㄝˇ",
+     "pinyin": "jiě",
+     "gloss": "分割、剖分。成疏：「解，宰割之也。」",
+     "gloss_en": "To cut up, take apart."
+    },
+    {
+     "term": "踦",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "gloss": "用膝蓋抵住、頂住。教育部釋為「刺、觸、頂住」，讀ㄧˇ，正引本句。《釋文》引李頤：「刺也」；成疏：「用膝刺築」。清代蘇輿（王先謙《莊子集解》引）另從本義「一足」解釋：「膝舉則足單，故曰踦」，抬起一膝頂牛，就只剩一腳著地。",
+     "gloss_en": "To press or thrust against with the knee. Usage: read ㄧˇ here, as the dictionary quotes this line. Su Yu (Qing, quoted by Wang Xianqian) starts from its basic sense \"one-footed\": raising one knee leaves you standing on one foot."
+    },
+    {
+     "term": "砉然",
+     "zhuyin": "ㄏㄨㄛˋ ㄖㄢˊ",
+     "pinyin": "huò rán",
+     "gloss": "皮骨分離的聲音。教育部釋為「皮骨相離的聲音」，正引本句。《釋文》引司馬彪：「皮骨相離聲」。",
+     "gloss_en": "The sound of skin parting from bone."
+    },
+    {
+     "term": "嚮然",
+     "zhuyin": "ㄒㄧㄤˇ ㄖㄢˊ",
+     "pinyin": "xiǎng rán",
+     "gloss": "通假：嚮 → 響。應聲作響，讀ㄒㄧㄤˇ ㄖㄢˊ，不讀ㄒㄧㄤˋ。「嚮」平常是面向、朝向，跟聲音無關；「響」才是聲響、回聲。兩字聲旁都是「鄉」，所以借用。證據：《釋文》「許丈反」（折合今音是ㄒㄧㄤˇ，就是「響」的音），「郭許亮反」（折合ㄒㄧㄤˋ）；成疏「砉然嚮應」，即響應，下文又說「聲嚮」，即聲響。教育部辭典「嚮」只收ㄒㄧㄤˋ，也沒有聲響的意思，所以這裡依《釋文》首音，照本字「響」來讀。《釋文》又說：「本或無然字」。",
+     "gloss_en": "Loan character: 嚮 → 響. Echoing, resounding; read ㄒㄧㄤˇ, not ㄒㄧㄤˋ. Usage: 嚮 \"to face\" is borrowed for 響 \"sound\" (same phonetic 鄉). The dictionary does not list this use, so the reading follows the first one given in the Shiwen."
+    },
+    {
+     "term": "奏刀騞然",
+     "zhuyin": "ㄗㄡˋ ㄉㄠ ㄏㄨㄛˋ ㄖㄢˊ",
+     "pinyin": "zòu dāo huò rán",
+     "gloss": "進刀時「騞」的一聲。「奏」，成疏解作「進奏」，即推進；《釋文》引崔譔則說「聞也」，大概是說刀聲傳了出來。「騞然」，教育部釋為「刀解物的聲音」；《釋文》引崔譔說這聲音「大於砉也」。",
+     "gloss_en": "The blade goes in with a loud tearing sound. Usage: 奏 = \"to move forward, apply\"; 騞 is louder than 砉."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「丁」是名字還是身分，古注不同。《釋文》說「庖人丁其名也」，丁是這位廚師的名字。成玄英先說「謂掌廚丁役之人，今之供膳是也」，把「丁」當作服勞役的人，「庖丁」就是廚房裡的差役；接著又補一句「亦言：丁，名也」，保留了前一種說法。本書依《釋文》，把「丁」當作人名。",
+   "disputed_note_en": "Early commentators disagree on whether 丁 is a name or a status. The Shiwen says \"a kitchen man; Ding is his name.\" Cheng Xuanying first says \"it means a man on labor service in charge of the kitchen, like those who serve meals today,\" taking 丁 as a conscripted laborer, so that 庖丁 is simply a kitchen hand; he then adds \"it is also said that Ding is a name,\" which keeps the other view open. We follow the Shiwen and take Ding as a name."
+  },
+  {
+   "id": "yangshengzhu-007",
+   "paragraph": 2,
+   "text": "莫不中音，合於桑林之舞，乃中經首之會。",
+   "chars": [
+    {
+     "c": "莫",
+     "zhuyin": "ㄇㄛˋ",
+     "pinyin": "mò"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "中",
+     "zhuyin": "ㄓㄨㄥˋ",
+     "pinyin": "zhòng"
+    },
+    {
+     "c": "音",
+     "zhuyin": "ㄧㄣ",
+     "pinyin": "yīn"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "合",
+     "zhuyin": "ㄏㄜˊ",
+     "pinyin": "hé"
+    },
+    {
+     "c": "於",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú"
+    },
+    {
+     "c": "桑",
+     "zhuyin": "ㄙㄤ",
+     "pinyin": "sāng"
+    },
+    {
+     "c": "林",
+     "zhuyin": "ㄌㄧㄣˊ",
+     "pinyin": "lín"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "舞",
+     "zhuyin": "ㄨˇ",
+     "pinyin": "wǔ"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "乃",
+     "zhuyin": "ㄋㄞˇ",
+     "pinyin": "nǎi"
+    },
+    {
+     "c": "中",
+     "zhuyin": "ㄓㄨㄥˋ",
+     "pinyin": "zhòng"
+    },
+    {
+     "c": "經",
+     "zhuyin": "ㄐㄧㄥ",
+     "pinyin": "jīng"
+    },
+    {
+     "c": "首",
+     "zhuyin": "ㄕㄡˇ",
+     "pinyin": "shǒu"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "會",
+     "zhuyin": "ㄏㄨㄟˋ",
+     "pinyin": "huì"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "沒有一聲不合音律，既合乎〈桑林〉的舞步，又合乎〈經首〉的節拍。",
+   "english": "and never once was it out of tune: it matched the dance of the Mulberry Grove, and it kept the measures of the Jingshou.",
+   "notes": [
+    {
+     "term": "莫不",
+     "zhuyin": "ㄇㄛˋ ㄅㄨˋ",
+     "pinyin": "mò bù",
+     "gloss": "沒有一個不。",
+     "gloss_en": "None that does not; without exception."
+    },
+    {
+     "term": "中",
+     "zhuyin": "ㄓㄨㄥˋ",
+     "pinyin": "zhòng",
+     "gloss": "符合，讀ㄓㄨㄥˋ。《釋文》：「丁仲反下皆同」，所以「中音」「中經首」兩個「中」都讀ㄓㄨㄥˋ。",
+     "gloss_en": "To hit, accord with; read ㄓㄨㄥˋ both times."
+    },
+    {
+     "term": "桑林",
+     "zhuyin": "ㄙㄤ ㄌㄧㄣˊ",
+     "pinyin": "sāng lín",
+     "gloss": "樂舞名。《釋文》引司馬彪：「湯樂名」；成疏：「殷湯樂名也」。崔譔說是「宋舞樂名」，宋國是殷商的後代，兩說可以相通。",
+     "gloss_en": "\"Mulberry Grove\", ceremonial music and dance of King Tang of Shang. Usage: Cui Zhuan calls it a dance of Song, the state of Shang's descendants."
+    },
+    {
+     "term": "經首",
+     "zhuyin": "ㄐㄧㄥ ㄕㄡˇ",
+     "pinyin": "jīng shǒu",
+     "gloss": "樂章名。《釋文》引向秀、司馬彪：「咸池樂章也」；成疏說「咸池樂章名，則堯樂也」。宋末元初羅勉道認為「經」是「貍」的錯字，「貍首」是諸侯射禮時用的樂章。",
+     "gloss_en": "Jingshou, a movement of the Xianchi music attributed to the sage-king Yao. Luo Miandao (late Song to early Yuan) thinks 經 is a mistake for 貍: 貍首 was music for the lords' archery rite."
+    },
+    {
+     "term": "會",
+     "zhuyin": "ㄏㄨㄟˋ",
+     "pinyin": "huì",
+     "gloss": "（樂音的）會合，指節拍。成疏：「韻符經首」。清代宣穎（王先謙《集解》引）說「會，節也」；宋代林希逸則說是「舞者之聚也」，指舞者聚合的隊形。",
+     "gloss_en": "The meeting of the notes, the rhythm. Xuan Ying (Qing, quoted by Wang Xianqian) also says \"rhythm\"; Lin Xiyi (Song) says it is the gathering of the dancers."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "郭象：「言其因便施巧，無不閑解，盡理之甚，既適牛理，又合音節。」順著方便處施展技巧，既貼合牛身的紋理，也就自然合乎音樂的節奏。",
+   "commentary_en": "Guo Xiang: \"This says that he used his skill as each opening allowed, and there was nothing he did not handle with practiced ease; so completely did he follow the pattern that he both suited the grain of the ox and fell in with the beat of the music.\" To work along the ox's own structure is already to keep time."
+  },
+  {
+   "id": "yangshengzhu-008",
+   "paragraph": 2,
+   "text": "文惠君曰：「譆！善哉！技蓋至此乎！」",
+   "chars": [
+    {
+     "c": "文",
+     "zhuyin": "ㄨㄣˊ",
+     "pinyin": "wén"
+    },
+    {
+     "c": "惠",
+     "zhuyin": "ㄏㄨㄟˋ",
+     "pinyin": "huì"
+    },
+    {
+     "c": "君",
+     "zhuyin": "ㄐㄩㄣ",
+     "pinyin": "jūn"
+    },
+    {
+     "c": "曰",
+     "zhuyin": "ㄩㄝ",
+     "pinyin": "yuē"
+    },
+    {
+     "c": "：",
+     "zhuyin": ""
+    },
+    {
+     "c": "「",
+     "zhuyin": ""
+    },
+    {
+     "c": "譆",
+     "zhuyin": "ㄒㄧ",
+     "pinyin": "xī"
+    },
+    {
+     "c": "！",
+     "zhuyin": ""
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "哉",
+     "zhuyin": "ㄗㄞ",
+     "pinyin": "zāi"
+    },
+    {
+     "c": "！",
+     "zhuyin": ""
+    },
+    {
+     "c": "技",
+     "zhuyin": "ㄐㄧˋ",
+     "pinyin": "jì"
+    },
+    {
+     "c": "蓋",
+     "zhuyin": "ㄏㄜˊ",
+     "pinyin": "hé"
+    },
+    {
+     "c": "至",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì"
+    },
+    {
+     "c": "此",
+     "zhuyin": "ㄘˇ",
+     "pinyin": "cǐ"
+    },
+    {
+     "c": "乎",
+     "zhuyin": "ㄏㄨ",
+     "pinyin": "hū"
+    },
+    {
+     "c": "！",
+     "zhuyin": ""
+    },
+    {
+     "c": "」",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "文惠君說：「啊！真好啊！技術怎麼能到達這種地步呢！」",
+   "english": "Lord Wenhui said, \"Ah, how fine! How can skill ever reach such a point!\"",
+   "notes": [
+    {
+     "term": "譆",
+     "zhuyin": "ㄒㄧ",
+     "pinyin": "xī",
+     "gloss": "異體字：譆 → 嘻。讚嘆聲，「啊！」，讀ㄒㄧ。同一個感嘆詞，一個從「言」，一個從「口」，聲旁都是「喜」。《釋文》引李頤：「歎聲也」；成疏同。教育部辭典「譆」字說通「嘻」，正引本句。",
+     "gloss_en": "Variant form: 譆 → 嘻. Exclamation of admiration. Usage: the same interjection, written with 言 instead of 口."
+    },
+    {
+     "term": "蓋",
+     "zhuyin": "ㄏㄜˊ",
+     "pinyin": "hé",
+     "gloss": "通假：蓋 → 盍。為何、怎麼。讀ㄏㄜˊ，不讀ㄍㄞˋ。「蓋」平常是覆蓋，作句首虛詞時是「大概」，跟疑問無關；「盍」是疑問詞，「何、何不」。「蓋」字裡就含有「盍」這個聲旁，所以能借用。證據：教育部辭典「蓋」讀ㄏㄜˊ時說同「盍」，此義解作「為何，表示疑問」，正引本句。《釋文》、郭注、成疏都沒有特別說明。照這樣讀，全句是讚嘆：「技術怎麼能到這種地步呢！」",
+     "gloss_en": "Loan character: 蓋 → 盍. How, why; read ㄏㄜˊ, not ㄍㄞˋ. Usage: 蓋 \"cover; probably\" contains 盍 as its phonetic and is borrowed for it. The dictionary quotes this line."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": ""
+  },
+  {
+   "id": "yangshengzhu-009",
+   "paragraph": 2,
+   "text": "庖丁釋刀，對曰：「臣之所好者，道也，進乎技矣。",
+   "chars": [
+    {
+     "c": "庖",
+     "zhuyin": "ㄆㄠˊ",
+     "pinyin": "páo"
+    },
+    {
+     "c": "丁",
+     "zhuyin": "ㄉㄧㄥ",
+     "pinyin": "dīng"
+    },
+    {
+     "c": "釋",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "刀",
+     "zhuyin": "ㄉㄠ",
+     "pinyin": "dāo"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "對",
+     "zhuyin": "ㄉㄨㄟˋ",
+     "pinyin": "duì"
+    },
+    {
+     "c": "曰",
+     "zhuyin": "ㄩㄝ",
+     "pinyin": "yuē"
+    },
+    {
+     "c": "：",
+     "zhuyin": ""
+    },
+    {
+     "c": "「",
+     "zhuyin": ""
+    },
+    {
+     "c": "臣",
+     "zhuyin": "ㄔㄣˊ",
+     "pinyin": "chén"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "所",
+     "zhuyin": "ㄙㄨㄛˇ",
+     "pinyin": "suǒ"
+    },
+    {
+     "c": "好",
+     "zhuyin": "ㄏㄠˋ",
+     "pinyin": "hào"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "進",
+     "zhuyin": "ㄐㄧㄣˋ",
+     "pinyin": "jìn"
+    },
+    {
+     "c": "乎",
+     "zhuyin": "ㄏㄨ",
+     "pinyin": "hū"
+    },
+    {
+     "c": "技",
+     "zhuyin": "ㄐㄧˋ",
+     "pinyin": "jì"
+    },
+    {
+     "c": "矣",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "庖丁放下刀，回答說：「我所愛好的，是道，已經超過技術了。",
+   "english": "Ding laid down his knife and answered, \"What your servant loves is the Way; it has gone past mere skill.",
+   "notes": [
+    {
+     "term": "釋",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì",
+     "gloss": "放下。",
+     "gloss_en": "To put down, let go of."
+    },
+    {
+     "term": "臣",
+     "zhuyin": "ㄔㄣˊ",
+     "pinyin": "chén",
+     "gloss": "面對君主時的自稱。",
+     "gloss_en": "\"Your servant\", how a subject refers to himself before a lord."
+    },
+    {
+     "term": "好",
+     "zhuyin": "ㄏㄠˋ",
+     "pinyin": "hào",
+     "gloss": "愛好，讀ㄏㄠˋ。《釋文》：「呼報反」。",
+     "gloss_en": "To love, be fond of; read ㄏㄠˋ."
+    },
+    {
+     "term": "進乎",
+     "zhuyin": "ㄐㄧㄣˋ ㄏㄨ",
+     "pinyin": "jìn hū",
+     "gloss": "超過。「乎」＝於。見爭議說明。",
+     "gloss_en": "To go beyond. Usage: 乎 = 於, \"than\"; see the dispute note."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「進」有兩種解釋，都見於成玄英疏。一說是「進獻」：「故倚技術，進獻於君」，庖丁藉著技術，把養生之道獻給文惠君。另一說是「超過」：「又解：進，過也。所好者養生之道，過於解牛之技耳。」郭象沒有直接解釋「進」字，只說「直寄道理於技耳，所好者非技也」，意思是道理不過寄託在技術上，他真正喜愛的不是技術，與「超過」一說比較接近。清代王先謙《莊子集解》只取「過也」一說。宋代林希逸《莊子口義》著重先後：「其技自學道得之，而後至於技」，先學了道，才進到技術；明代憨山德清也說先學乎道，再施用在技術上，所以把「進」解作「用」。本書白話依「超過」。",
+   "disputed_note_en": "進 is explained in two ways, both found in Cheng Xuanying's subcommentary. One is \"to present\": \"so, relying on his skill, he presents it to the lord\"; that is, Ding uses his skill as a means to offer Lord Wenhui the way of nurturing life. The other is \"to go beyond\": \"another explanation: 進 means to surpass. What he loves is the way of nurturing life, which surpasses the skill of cutting up oxen.\" Guo Xiang does not gloss 進 directly; he says only \"he merely lodges the pattern of the Way in the skill; what he loves is not the skill,\" which is closer to \"going beyond.\" Wang Xianqian (Qing) keeps only \"to surpass\". Lin Xiyi (Song) stresses the order instead: \"his skill was gained from studying the Way, and only then did he arrive at the skill\". Hanshan Deqing (Ming) likewise says that Ding first studied the Way and then applied it to the skill, and so glosses 進 as \"to use\". Our 白話 follows \"to go beyond.\""
+  },
+  {
+   "id": "yangshengzhu-010",
+   "paragraph": 2,
+   "text": "始臣之解牛之時，所見無非牛者。三年之後，未嘗見全牛也。",
+   "chars": [
+    {
+     "c": "始",
+     "zhuyin": "ㄕˇ",
+     "pinyin": "shǐ"
+    },
+    {
+     "c": "臣",
+     "zhuyin": "ㄔㄣˊ",
+     "pinyin": "chén"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "解",
+     "zhuyin": "ㄐㄧㄝˇ",
+     "pinyin": "jiě"
+    },
+    {
+     "c": "牛",
+     "zhuyin": "ㄋㄧㄡˊ",
+     "pinyin": "niú"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "時",
+     "zhuyin": "ㄕˊ",
+     "pinyin": "shí"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "所",
+     "zhuyin": "ㄙㄨㄛˇ",
+     "pinyin": "suǒ"
+    },
+    {
+     "c": "見",
+     "zhuyin": "ㄐㄧㄢˋ",
+     "pinyin": "jiàn"
+    },
+    {
+     "c": "無",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "非",
+     "zhuyin": "ㄈㄟ",
+     "pinyin": "fēi"
+    },
+    {
+     "c": "牛",
+     "zhuyin": "ㄋㄧㄡˊ",
+     "pinyin": "niú"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    },
+    {
+     "c": "三",
+     "zhuyin": "ㄙㄢ",
+     "pinyin": "sān"
+    },
+    {
+     "c": "年",
+     "zhuyin": "ㄋㄧㄢˊ",
+     "pinyin": "nián"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "後",
+     "zhuyin": "ㄏㄡˋ",
+     "pinyin": "hòu"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "未",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi"
+    },
+    {
+     "c": "嘗",
+     "zhuyin": "ㄔㄤˊ",
+     "pinyin": "cháng"
+    },
+    {
+     "c": "見",
+     "zhuyin": "ㄐㄧㄢˋ",
+     "pinyin": "jiàn"
+    },
+    {
+     "c": "全",
+     "zhuyin": "ㄑㄩㄢˊ",
+     "pinyin": "quán"
+    },
+    {
+     "c": "牛",
+     "zhuyin": "ㄋㄧㄡˊ",
+     "pinyin": "niú"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "起初我分解牛的時候，眼裡所見的無一不是牛。三年以後，就再也不曾看見完整的牛了。",
+   "english": "In the beginning, when I took oxen apart, there was nothing before my eyes but ox. Three years on, I had stopped seeing any ox entire.",
+   "notes": [
+    {
+     "term": "始",
+     "zhuyin": "ㄕˇ",
+     "pinyin": "shǐ",
+     "gloss": "當初、最初。",
+     "gloss_en": "At first, in the beginning."
+    },
+    {
+     "term": "無非",
+     "zhuyin": "ㄨˊ ㄈㄟ",
+     "pinyin": "wú fēi",
+     "gloss": "沒有不是。",
+     "gloss_en": "Nothing but. Usage: a double negative that makes a strong affirmative."
+    },
+    {
+     "term": "未嘗",
+     "zhuyin": "ㄨㄟˋ ㄔㄤˊ",
+     "pinyin": "wèi cháng",
+     "gloss": "不曾。",
+     "gloss_en": "Never, not once."
+    },
+    {
+     "term": "全牛",
+     "zhuyin": "ㄑㄩㄢˊ ㄋㄧㄡˊ",
+     "pinyin": "quán niú",
+     "gloss": "完整的牛。成疏：「纔睹有牛，已知空卻」，一看見牛，就已看出哪裡有空隙。成語「目無全牛」出自這裡，比喻技藝純熟。",
+     "gloss_en": "A whole ox. Usage: source of the idiom 目無全牛, \"to see no whole ox\", said of consummate skill."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "成玄英：「亦猶初學養生，未照真境，是以觸途皆礙。」初學的人看到的都是整塊的障礙；功夫深了，才看得出其中的空隙。",
+   "commentary_en": "Cheng Xuanying: \"It is like one who first studies nurturing life: he has not yet seen into the true realm, so on every road he meets obstruction.\" A beginner sees only solid obstacles; with long practice one sees the openings in them."
+  },
+  {
+   "id": "yangshengzhu-011",
+   "paragraph": 2,
+   "text": "方今之時，臣以神遇而不以目視，官知止而神欲行，",
+   "chars": [
+    {
+     "c": "方",
+     "zhuyin": "ㄈㄤ",
+     "pinyin": "fāng"
+    },
+    {
+     "c": "今",
+     "zhuyin": "ㄐㄧㄣ",
+     "pinyin": "jīn"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "時",
+     "zhuyin": "ㄕˊ",
+     "pinyin": "shí"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "臣",
+     "zhuyin": "ㄔㄣˊ",
+     "pinyin": "chén"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "神",
+     "zhuyin": "ㄕㄣˊ",
+     "pinyin": "shén"
+    },
+    {
+     "c": "遇",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "目",
+     "zhuyin": "ㄇㄨˋ",
+     "pinyin": "mù"
+    },
+    {
+     "c": "視",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "官",
+     "zhuyin": "ㄍㄨㄢ",
+     "pinyin": "guān"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "止",
+     "zhuyin": "ㄓˇ",
+     "pinyin": "zhǐ"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "神",
+     "zhuyin": "ㄕㄣˊ",
+     "pinyin": "shén"
+    },
+    {
+     "c": "欲",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù"
+    },
+    {
+     "c": "行",
+     "zhuyin": "ㄒㄧㄥˊ",
+     "pinyin": "xíng"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "到了現在，我用精神去接觸牛，而不用眼睛去看；感官的知覺停了下來，精神順著它自己的意向運行，",
+   "english": "These days I meet the ox with my spirit and do not look with my eyes. The senses' knowing stops, and the spirit follows its own inclination.",
+   "notes": [
+    {
+     "term": "方今",
+     "zhuyin": "ㄈㄤ ㄐㄧㄣ",
+     "pinyin": "fāng jīn",
+     "gloss": "現在。",
+     "gloss_en": "Now, at present."
+    },
+    {
+     "term": "神遇",
+     "zhuyin": "ㄕㄣˊ ㄩˋ",
+     "pinyin": "shén yù",
+     "gloss": "用精神去會合。《釋文》引向秀：「暗與理會謂之神遇」；成疏：「遇，會也。」教育部釋為「心領神會，達到契合的境界」，正引本句。",
+     "gloss_en": "To meet with the spirit rather than the senses."
+    },
+    {
+     "term": "官知",
+     "zhuyin": "ㄍㄨㄢ ㄓ",
+     "pinyin": "guān zhī",
+     "gloss": "或通假：知 → 智。感官的知覺。成疏：「官者，主司之謂也」，如眼睛主管顏色、耳朵主管聲音。「知」有兩種讀法：一、《釋文》「如字」，照本字讀ㄓ，指知覺，本書依此；二、向秀「音智」，讀ㄓˋ，解作「專所司察而後動」的智巧，就是「智」（「知」與「智」是古今字）。兩說都指感官的作用停止。",
+     "gloss_en": "Possible loan: 知 → 智. The awareness of the senses. Usage: the Shiwen and this book read 知 as written (ㄓ, \"perceive\"); Xiang Xiu reads it as 智 (ㄓˋ), the deliberate cleverness of the sense organs."
+    },
+    {
+     "term": "神欲",
+     "zhuyin": "ㄕㄣˊ ㄩˋ",
+     "pinyin": "shén yù",
+     "gloss": "精神的意向。《釋文》引向秀：「從手放意無心而得謂之神欲」，放手隨意、不必用心而自然做到。成語「官止神行」出自這裡。",
+     "gloss_en": "The spirit's own inclination. Usage: source of the idiom 官止神行, \"the senses stop and the spirit moves\"."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "郭象：「司察之官廢，縱心而順理。」負責察看的感官不再起作用，放開心而順著事物的紋理走。",
+   "commentary_en": "Guo Xiang: \"The organs that watch and inspect fall idle; he lets his mind go and follows the pattern.\" When the senses stop checking, the mind is free to move along the grain of things."
+  },
+  {
+   "id": "yangshengzhu-012",
+   "paragraph": 2,
+   "text": "依乎天理，批大郤，導大窾，因其固然，",
+   "chars": [
+    {
+     "c": "依",
+     "zhuyin": "ㄧ",
+     "pinyin": "yī"
+    },
+    {
+     "c": "乎",
+     "zhuyin": "ㄏㄨ",
+     "pinyin": "hū"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "理",
+     "zhuyin": "ㄌㄧˇ",
+     "pinyin": "lǐ"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "批",
+     "zhuyin": "ㄆㄧ",
+     "pinyin": "pī"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "郤",
+     "zhuyin": "ㄒㄧˋ",
+     "pinyin": "xì"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "導",
+     "zhuyin": "ㄉㄠˇ",
+     "pinyin": "dǎo"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "窾",
+     "zhuyin": "ㄎㄨㄢˇ",
+     "pinyin": "kuǎn"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "因",
+     "zhuyin": "ㄧㄣ",
+     "pinyin": "yīn"
+    },
+    {
+     "c": "其",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "固",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "然",
+     "zhuyin": "ㄖㄢˊ",
+     "pinyin": "rán"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "依照牛身天然的紋理，劈開筋骨間的大縫隙，順勢把刀引入骨節間的大空洞，一切都順著它本來的結構。",
+   "english": "I keep to the natural grain, split it at the wide gaps, lead the blade into the wide hollows, and go by what is already so.",
+   "notes": [
+    {
+     "term": "天理",
+     "zhuyin": "ㄊㄧㄢ ㄌㄧˇ",
+     "pinyin": "tiān lǐ",
+     "gloss": "天然的紋理、條理。成疏：「依天然之勝理」。不是後世理學所說的「天理」。教育部釋為「自然的道理」，正引本句。連身在理學時代的宋代林希逸，在這裡也只說是「牛身天然之腠理」。",
+     "gloss_en": "The natural grain or pattern. Usage: not yet the Neo-Confucian \"heavenly principle\". Even Lin Xiyi (Song), writing in the Neo-Confucian age, says it is just the natural grain of the ox's body."
+    },
+    {
+     "term": "批",
+     "zhuyin": "ㄆㄧ",
+     "pinyin": "pī",
+     "gloss": "擊、劈開。《釋文》引《字林》：「擊也」。郭象：「因而批之令離」。",
+     "gloss_en": "To strike, split open."
+    },
+    {
+     "term": "郤",
+     "zhuyin": "ㄒㄧˋ",
+     "pinyin": "xì",
+     "gloss": "通假：郤 → 隙。空隙，讀ㄒㄧˋ。「郤」有「阝」旁（邑），本是地名、姓氏用字，跟縫隙無關；兩字讀音相同，所以借用。證據：《釋文》引崔譔、李頤：「閒也」（「閒」即「間」，間隙）；羅勉道注「隙同」；教育部辭典「郤」字「孔隙」義說通「隙」，並引〈知北遊〉「白駒之過郤」，這就是成語「白駒過隙」。《註疏》經文作「卻」，是形近的另一種寫法。",
+     "gloss_en": "Loan character: 郤 → 隙. A gap, crevice. Usage: 郤 is properly a place name and surname, borrowed for its homophone 隙; compare the idiom 白駒過隙, which Zhuangzi writes with 郤."
+    },
+    {
+     "term": "導",
+     "zhuyin": "ㄉㄠˇ",
+     "pinyin": "dǎo",
+     "gloss": "引導、順著進入。郭象：「節解窾空，就導令殊」。成語「批郤導窾」出自這裡，比喻處理事情能掌握關鍵。",
+     "gloss_en": "To guide, lead along. Usage: source of the idiom 批郤導窾, to get to the key point so that everything comes apart easily."
+    },
+    {
+     "term": "窾",
+     "zhuyin": "ㄎㄨㄢˇ",
+     "pinyin": "kuǎn",
+     "gloss": "或通假：窾 → 款。空處、孔穴。成疏：「窾，空也。骨節空處」。清代郭慶藩指出《說文》沒有「窾」字，認為應作「款」，也是「空」的意思；王先謙也引用此說。教育部辭典則直接收「窾」為「縫隙、孔穴」，正引本句，本書照本字讀。兩字都讀ㄎㄨㄢˇ。",
+     "gloss_en": "Possible loan: 窾 → 款. A hollow, an empty space between the bones. Guo Qingfan (Qing) says the proper character is 款, also \"hollow\". Usage: this book reads 窾 as written; the dictionary quotes this line. The meaning is the same either way."
+    },
+    {
+     "term": "因",
+     "zhuyin": "ㄧㄣ",
+     "pinyin": "yīn",
+     "gloss": "順著、依循。",
+     "gloss_en": "To follow, go along with."
+    },
+    {
+     "term": "固然",
+     "zhuyin": "ㄍㄨˋ ㄖㄢˊ",
+     "pinyin": "gù rán",
+     "gloss": "本來的樣子。教育部釋為「本有的形態」，正引本句。不是現代連接詞「固然……但是」。",
+     "gloss_en": "What is so by nature; the original structure. Usage: not the modern conjunction \"admittedly\"."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "郭象注「依乎天理」說：「不橫絕也」；注「因其固然」說：「刀不妄加」。不橫切硬斷，不隨便下刀，這就是順應自然的功夫。",
+   "commentary_en": "On \"keep to the natural grain\" Guo Xiang says: \"he does not cut across\"; on \"go by what is already so\": \"the knife is never applied at random.\" Not hacking across the grain and not cutting where there is no need: this is what following nature means in practice."
+  },
+  {
+   "id": "yangshengzhu-013",
+   "paragraph": 2,
+   "text": "技經肯綮之未嘗，而況大軱乎？",
+   "chars": [
+    {
+     "c": "技",
+     "zhuyin": "ㄐㄧˋ",
+     "pinyin": "jì"
+    },
+    {
+     "c": "經",
+     "zhuyin": "ㄐㄧㄥ",
+     "pinyin": "jīng"
+    },
+    {
+     "c": "肯",
+     "zhuyin": "ㄎㄣˇ",
+     "pinyin": "kěn"
+    },
+    {
+     "c": "綮",
+     "zhuyin": "ㄑㄧㄥˋ",
+     "pinyin": "qìng"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "未",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi"
+    },
+    {
+     "c": "嘗",
+     "zhuyin": "ㄔㄤˊ",
+     "pinyin": "cháng"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "況",
+     "zhuyin": "ㄎㄨㄤˋ",
+     "pinyin": "kuàng"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "軱",
+     "zhuyin": "ㄍㄨ",
+     "pinyin": "gū"
+    },
+    {
+     "c": "乎",
+     "zhuyin": "ㄏㄨ",
+     "pinyin": "hū"
+    },
+    {
+     "c": "？",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "我的技術從來不曾碰過骨肉相連、筋骨糾結的地方，何況是大骨頭呢？",
+   "english": "My skill has never so much as run against the places where flesh clings to bone and sinews knot, let alone a big bone!",
+   "notes": [
+    {
+     "term": "技經……之未嘗",
+     "zhuyin": "ㄐㄧˋ ㄐㄧㄥ ㄓ ㄨㄟˋ ㄔㄤˊ",
+     "pinyin": "jì jīng zhī wèi cháng",
+     "gloss": "「技未嘗經肯綮」的倒裝：技術不曾經過肯綮。「經」＝經過、碰到。見爭議說明。清代俞樾改讀為「枝經」（經絡），李楨解「嘗」為「試」。",
+     "gloss_en": "Inverted order for 技未嘗經肯綮, \"my skill has never passed through…\". Usage: 之 marks the fronted object; 經 = \"to pass through, touch\". Yu Yue (Qing) reads 枝經 \"vessels\" instead, and Li Zhen (Qing) takes 嘗 as \"to try\"."
+    },
+    {
+     "term": "肯綮",
+     "zhuyin": "ㄎㄣˇ ㄑㄧㄥˋ",
+     "pinyin": "kěn qìng",
+     "gloss": "骨頭與筋肉相連結的地方。成疏：「肯綮，肉著骨處也。」《釋文》引司馬彪釋「綮」：「猶結處也」。「綮」教育部此義讀ㄑㄧㄥˋ，正引本句，不讀ㄑㄧˇ。「肯綮」後來比喻事理的扼要處，「中肯」就是說話切中要害。",
+     "gloss_en": "Where flesh and sinew are attached to bone. Usage: 綮 is read ㄑㄧㄥˋ in this sense; the modern 中肯 \"to the point\" comes from hitting the 肯."
+    },
+    {
+     "term": "軱",
+     "zhuyin": "ㄍㄨ",
+     "pinyin": "gū",
+     "gloss": "大骨。成疏：「軱，大骨也。」《釋文》引崔譔：「槃結骨」，即盤結的骨頭。",
+     "gloss_en": "A large bone. Usage: Cui Zhuan takes it as a knotted bone."
+    },
+    {
+     "term": "況",
+     "zhuyin": "ㄎㄨㄤˋ",
+     "pinyin": "kuàng",
+     "gloss": "何況。",
+     "gloss_en": "Let alone, how much less."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「技經」二字的文字和解釋都有異說。郭象說：「技之妙也，常遊刃於空」，成玄英說：「夫技術之妙，遊刃於空，微礙尚未曾經」，都把「技」當技術，「經」當經過。但《釋文》說「技經」的「技」「本或作猗」，可見古本用字並不一致。清代俞樾（郭慶藩《莊子集釋》引）認為「技疑枝字之誤」，「枝經，猶言經絡也」，指支脈和經脈；李楨贊同，並補充「未嘗」的「嘗」應解作「試」。全句就是說：經絡相連和筋骨糾結的地方，連試都不曾用刀去試。王先謙《莊子集解》採用此說，近人王叔岷《莊子校詮》也贊成，並舉出真有作「枝」的舊本（元代纂圖互注本）。本書白話依郭、成。",
+   "disputed_note_en": "Both the wording and the meaning of 技經 are disputed. Guo Xiang says: \"such is the wonder of the skill: the blade always roams in empty space\"; Cheng Xuanying says: \"the wonder of the skill is that the blade roams in emptiness and has never passed through even a slight obstruction.\" Both take 技 as \"skill\" and 經 as \"to pass through.\" But the Shiwen notes on the 技 of 技經 that \"some texts have 猗,\" so old copies did not agree on the character. Yu Yue (Qing, quoted by Guo Qingfan) holds that \"技 is probably a mistake for 枝\" and that \"枝經 is like saying 經絡\", the branch vessels and main channels of the body. Li Zhen (Qing) agrees and adds that 嘗 here means \"to try\". The line then says that the knife has never even been tried on the places where the vessels join or where sinew and bone knot together. Wang Xianqian (Qing) adopts this, and the modern scholar Wang Shumin accepts it too, pointing to an old (Yuan) edition that really has 枝. Our 白話 follows Guo and Cheng."
+  },
+  {
+   "id": "yangshengzhu-014",
+   "paragraph": 2,
+   "text": "良庖歲更刀，割也。族庖月更刀，折也。",
+   "chars": [
+    {
+     "c": "良",
+     "zhuyin": "ㄌㄧㄤˊ",
+     "pinyin": "liáng"
+    },
+    {
+     "c": "庖",
+     "zhuyin": "ㄆㄠˊ",
+     "pinyin": "páo"
+    },
+    {
+     "c": "歲",
+     "zhuyin": "ㄙㄨㄟˋ",
+     "pinyin": "suì"
+    },
+    {
+     "c": "更",
+     "zhuyin": "ㄍㄥ",
+     "pinyin": "gēng"
+    },
+    {
+     "c": "刀",
+     "zhuyin": "ㄉㄠ",
+     "pinyin": "dāo"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "割",
+     "zhuyin": "ㄍㄜ",
+     "pinyin": "gē"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    },
+    {
+     "c": "族",
+     "zhuyin": "ㄗㄨˊ",
+     "pinyin": "zú"
+    },
+    {
+     "c": "庖",
+     "zhuyin": "ㄆㄠˊ",
+     "pinyin": "páo"
+    },
+    {
+     "c": "月",
+     "zhuyin": "ㄩㄝˋ",
+     "pinyin": "yuè"
+    },
+    {
+     "c": "更",
+     "zhuyin": "ㄍㄥ",
+     "pinyin": "gēng"
+    },
+    {
+     "c": "刀",
+     "zhuyin": "ㄉㄠ",
+     "pinyin": "dāo"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "折",
+     "zhuyin": "ㄓㄜˊ",
+     "pinyin": "zhé"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "好廚師一年換一把刀，因為他用刀去割肉；一般的廚師一個月換一把刀，因為他用刀去砍骨頭，把刀弄斷了。",
+   "english": "The good cook takes a new knife every year: he cuts with his. The common cook takes a new one every month: he strikes bone and snaps his.",
+   "notes": [
+    {
+     "term": "良庖",
+     "zhuyin": "ㄌㄧㄤˊ ㄆㄠˊ",
+     "pinyin": "liáng páo",
+     "gloss": "好廚師。《釋文》引司馬彪：「良善也」。",
+     "gloss_en": "A good cook."
+    },
+    {
+     "term": "歲",
+     "zhuyin": "ㄙㄨㄟˋ",
+     "pinyin": "suì",
+     "gloss": "每年，作副詞。下句「月」＝每月。",
+     "gloss_en": "Yearly. Usage: a time noun placed before the verb works as an adverb; likewise 月 \"monthly\"."
+    },
+    {
+     "term": "更",
+     "zhuyin": "ㄍㄥ",
+     "pinyin": "gēng",
+     "gloss": "更換，讀ㄍㄥ。",
+     "gloss_en": "To change, replace; read ㄍㄥ."
+    },
+    {
+     "term": "族庖",
+     "zhuyin": "ㄗㄨˊ ㄆㄠˊ",
+     "pinyin": "zú páo",
+     "gloss": "普通的廚師。「族」，《釋文》引司馬彪：「雜也」；崔譔：「眾也」，都指一般的多數人。",
+     "gloss_en": "An ordinary cook. Usage: 族 = the common run, the many."
+    },
+    {
+     "term": "折",
+     "zhuyin": "ㄓㄜˊ",
+     "pinyin": "zhé",
+     "gloss": "弄斷。郭象：「中骨而折刀也」，砍中骨頭而弄斷了刀。宋末元初羅勉道、清代俞樾則以為「折」是砍斷骨頭，與上句「割」（割肉）相對。",
+     "gloss_en": "To break. Usage: Guo Xiang takes the knife as what breaks; Luo Miandao (late Song to early Yuan) and Yu Yue (Qing) take it as hacking through bone, parallel to \"cutting\" flesh."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「割也」說的是什麼，古注不同。郭象說：「不中其理間也」，好廚師還沒有切中肌理的空隙，所以刀會磨損；《釋文》引司馬彪：「以刀割肉故歲歲更作」，也是把「割」當作每年要換刀的原因。崔譔卻說：「歲一易刀猶堪割也」，一年才換一次刀，換的時候刀還能割，「割」成了稱讚刀子還好用。「折也」同樣有兩說。郭象說「中骨而折刀也」，斷的是刀；宋末元初羅勉道說「折斷其骨，故損刀」，清代俞樾（郭慶藩《莊子集釋》引）更明白主張「折，謂折骨，非謂刀折也」，因為上句「割」說的是用刀的方法，「折」也應該是，王先謙採用。依後說，一般廚師是用刀硬砍骨頭，所以一個月就得換刀。本書白話依郭象、司馬彪。",
+   "disputed_note_en": "Early commentators disagree on what 割也 \"cuts\" is saying. Guo Xiang says: \"he does not hit the spaces in the grain\"; the good cook still misses the natural openings, so his knife wears down. The Shiwen quotes Sima Biao: \"he cuts flesh with the knife, so year after year it is made anew,\" likewise taking the cutting as the reason for the yearly change. Cui Zhuan, however, says: \"he changes knives once a year, and it can still cut\": the old knife is still serviceable when he replaces it, so 割 becomes praise for the state of the knife. 折也 also has two readings. Guo Xiang says \"he hits bone and breaks the knife\": it is the knife that breaks. Luo Miandao (late Song to early Yuan) says \"he breaks through the bone, and so damages the knife\", and Yu Yue (Qing, quoted by Guo Qingfan) states plainly that \"折 means breaking bone, not the knife breaking\", because 割 in the line before describes a way of using the knife and 折 should do the same; Wang Xianqian (Qing) adopts this. On this reading the ordinary cook hacks through bone, and so needs a new knife every month. Our 白話 follows Guo Xiang and Sima Biao."
+  },
+  {
+   "id": "yangshengzhu-015",
+   "paragraph": 2,
+   "text": "今臣之刀，十九年矣，所解數千牛矣，而刀刃若新發於硎。",
+   "chars": [
+    {
+     "c": "今",
+     "zhuyin": "ㄐㄧㄣ",
+     "pinyin": "jīn"
+    },
+    {
+     "c": "臣",
+     "zhuyin": "ㄔㄣˊ",
+     "pinyin": "chén"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "刀",
+     "zhuyin": "ㄉㄠ",
+     "pinyin": "dāo"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "十",
+     "zhuyin": "ㄕˊ",
+     "pinyin": "shí"
+    },
+    {
+     "c": "九",
+     "zhuyin": "ㄐㄧㄡˇ",
+     "pinyin": "jiǔ"
+    },
+    {
+     "c": "年",
+     "zhuyin": "ㄋㄧㄢˊ",
+     "pinyin": "nián"
+    },
+    {
+     "c": "矣",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "所",
+     "zhuyin": "ㄙㄨㄛˇ",
+     "pinyin": "suǒ"
+    },
+    {
+     "c": "解",
+     "zhuyin": "ㄐㄧㄝˇ",
+     "pinyin": "jiě"
+    },
+    {
+     "c": "數",
+     "zhuyin": "ㄕㄨˋ",
+     "pinyin": "shù"
+    },
+    {
+     "c": "千",
+     "zhuyin": "ㄑㄧㄢ",
+     "pinyin": "qiān"
+    },
+    {
+     "c": "牛",
+     "zhuyin": "ㄋㄧㄡˊ",
+     "pinyin": "niú"
+    },
+    {
+     "c": "矣",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "刀",
+     "zhuyin": "ㄉㄠ",
+     "pinyin": "dāo"
+    },
+    {
+     "c": "刃",
+     "zhuyin": "ㄖㄣˋ",
+     "pinyin": "rèn"
+    },
+    {
+     "c": "若",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "新",
+     "zhuyin": "ㄒㄧㄣ",
+     "pinyin": "xīn"
+    },
+    {
+     "c": "發",
+     "zhuyin": "ㄈㄚ",
+     "pinyin": "fā"
+    },
+    {
+     "c": "於",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú"
+    },
+    {
+     "c": "硎",
+     "zhuyin": "ㄒㄧㄥˊ",
+     "pinyin": "xíng"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "如今我這把刀，已經用了十九年，分解過的牛有幾千頭了，而刀刃還像剛從磨刀石上磨出來一樣。",
+   "english": "Now this knife of mine is nineteen years old and has taken apart several thousand oxen, yet its edge is as if fresh from the whetstone.",
+   "notes": [
+    {
+     "term": "數千",
+     "zhuyin": "ㄕㄨˋ ㄑㄧㄢ",
+     "pinyin": "shù qiān",
+     "gloss": "幾千。「數」讀ㄕㄨˋ，表示不定的幾個。",
+     "gloss_en": "Several thousand. Usage: 數 is read ㄕㄨˋ, \"several\"."
+    },
+    {
+     "term": "新發",
+     "zhuyin": "ㄒㄧㄣ ㄈㄚ",
+     "pinyin": "xīn fā",
+     "gloss": "剛剛磨出。「新」＝剛剛，作副詞；「發」＝出。成疏：「猶若新磨者也」。",
+     "gloss_en": "Freshly come out. Usage: 新 is an adverb, \"just now\"."
+    },
+    {
+     "term": "硎",
+     "zhuyin": "ㄒㄧㄥˊ",
+     "pinyin": "xíng",
+     "gloss": "磨刀石。《釋文》：「磨石也」；教育部釋為「磨刀石」，正引本句。見爭議說明。",
+     "gloss_en": "Whetstone. Usage: see the dispute note for another early reading."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「硎」字有異文。郭象說：「硎，砥石也」，成玄英說：「硎，砥礪石也」，都是磨刀石，刀刃像剛磨過一樣鋒利。但《釋文》說「崔本作形」，崔譔解為「新所受形也」，意思是刀像剛剛鑄成形、從未用過一樣。前者是「剛磨好」，後者是「剛造好」。本書白話依郭、成。",
+   "disputed_note_en": "The character 硎 has a textual variant. Guo Xiang says \"硎 is a whetstone,\" and Cheng Xuanying says \"硎 is a sharpening stone\": the edge is as keen as if just ground. But the Shiwen reports that \"Cui's text has 形\" (shape), which Cui Zhuan explains as \"having newly received its shape\": the knife is as if just cast and never used. In the first reading it is freshly sharpened; in the second, freshly made. Our 白話 follows Guo and Cheng.",
+   "commentary": "成玄英：「十，陰數也；九，陽數也；故十九年極陰陽之妙也。」他把「十九」看作陰數與陽數合起來的極致，不只是一個普通的年數。",
+   "commentary_en": "Cheng Xuanying: \"Ten is a yin number and nine a yang number; so nineteen years is the utmost subtlety of yin and yang.\" He takes nineteen as the full union of yin and yang, not just a count of years."
+  },
+  {
+   "id": "yangshengzhu-016",
+   "paragraph": 2,
+   "text": "彼節者有間，而刀刃者無厚，以無厚入有間，恢恢乎其於遊刃必有餘地矣，",
+   "chars": [
+    {
+     "c": "彼",
+     "zhuyin": "ㄅㄧˇ",
+     "pinyin": "bǐ"
+    },
+    {
+     "c": "節",
+     "zhuyin": "ㄐㄧㄝˊ",
+     "pinyin": "jié"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "間",
+     "zhuyin": "ㄐㄧㄢˋ",
+     "pinyin": "jiàn"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "刀",
+     "zhuyin": "ㄉㄠ",
+     "pinyin": "dāo"
+    },
+    {
+     "c": "刃",
+     "zhuyin": "ㄖㄣˋ",
+     "pinyin": "rèn"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "無",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "厚",
+     "zhuyin": "ㄏㄡˋ",
+     "pinyin": "hòu"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "無",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "厚",
+     "zhuyin": "ㄏㄡˋ",
+     "pinyin": "hòu"
+    },
+    {
+     "c": "入",
+     "zhuyin": "ㄖㄨˋ",
+     "pinyin": "rù"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "間",
+     "zhuyin": "ㄐㄧㄢˋ",
+     "pinyin": "jiàn"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "恢",
+     "zhuyin": "ㄏㄨㄟ",
+     "pinyin": "huī"
+    },
+    {
+     "c": "恢",
+     "zhuyin": "ㄏㄨㄟ",
+     "pinyin": "huī"
+    },
+    {
+     "c": "乎",
+     "zhuyin": "ㄏㄨ",
+     "pinyin": "hū"
+    },
+    {
+     "c": "其",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "於",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú"
+    },
+    {
+     "c": "遊",
+     "zhuyin": "ㄧㄡˊ",
+     "pinyin": "yóu"
+    },
+    {
+     "c": "刃",
+     "zhuyin": "ㄖㄣˋ",
+     "pinyin": "rèn"
+    },
+    {
+     "c": "必",
+     "zhuyin": "ㄅㄧˋ",
+     "pinyin": "bì"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "餘",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú"
+    },
+    {
+     "c": "地",
+     "zhuyin": "ㄉㄧˋ",
+     "pinyin": "dì"
+    },
+    {
+     "c": "矣",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "那骨節之間有空隙，而刀刃薄得沒有厚度；用沒有厚度的刀刃，進入有空隙的骨節，寬寬綽綽的，刀刃在裡面遊走，一定還有多餘的空間，",
+   "english": "Those joints have gaps, and the blade's edge has no thickness. When what has no thickness enters where there are gaps, it is broad and open, and the blade as it roams is sure to have room to spare.",
+   "notes": [
+    {
+     "term": "節",
+     "zhuyin": "ㄐㄧㄝˊ",
+     "pinyin": "jié",
+     "gloss": "骨節。成疏：「彼牛骨節」。",
+     "gloss_en": "A joint of the bones."
+    },
+    {
+     "term": "間",
+     "zhuyin": "ㄐㄧㄢˋ",
+     "pinyin": "jiàn",
+     "gloss": "空隙，讀ㄐㄧㄢˋ，不讀ㄐㄧㄢ。",
+     "gloss_en": "Gap, interval; read ㄐㄧㄢˋ."
+    },
+    {
+     "term": "無厚",
+     "zhuyin": "ㄨˊ ㄏㄡˋ",
+     "pinyin": "wú hòu",
+     "gloss": "沒有厚度，形容極薄。成疏：「薄而不厚」。",
+     "gloss_en": "Without thickness, extremely thin."
+    },
+    {
+     "term": "恢恢乎",
+     "zhuyin": "ㄏㄨㄟ ㄏㄨㄟ ㄏㄨ",
+     "pinyin": "huī huī hū",
+     "gloss": "寬闊的樣子。「乎」是形容詞詞尾，像「然」。成語「恢恢有餘」出自這裡。",
+     "gloss_en": "Broad and roomy. Usage: 乎 is a descriptive suffix, like 然."
+    },
+    {
+     "term": "遊刃",
+     "zhuyin": "ㄧㄡˊ ㄖㄣˋ",
+     "pinyin": "yóu rèn",
+     "gloss": "讓刀刃自在運行。「遊」與〈逍遙遊〉的「遊」相同。底本註明另有版本作「遊刀」。成語「遊刃有餘」出自這裡，比喻做事輕鬆熟練。",
+     "gloss_en": "To let the blade roam. Usage: the same 遊 as in 逍遙遊; source of the idiom 遊刃有餘, to do something with ease and room to spare."
+    },
+    {
+     "term": "餘地",
+     "zhuyin": "ㄩˊ ㄉㄧˋ",
+     "pinyin": "yú dì",
+     "gloss": "多餘的空間。今天「留餘地」的「餘地」就出自這裡。",
+     "gloss_en": "Room to spare. Usage: still used today, as in 留餘地 \"to leave some leeway\"."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "成玄英：「況養生之士，體道之人，運至忘之妙智，遊虛空之物境，是以安排造適，閑暇有餘」。世事像牛身的關節，處處有空隙；心裡沒有執著，就像刀刃沒有厚度，走到哪裡都寬綽。",
+   "commentary_en": "Cheng Xuanying: \"How much more so the one who nurtures life and embodies the Way: moving the wondrous wisdom of utmost forgetting, he roams in a world of things that is empty, and so he rests in whatever comes, meets what suits him, and is at leisure with room to spare.\" The world, like the ox, has openings everywhere; a mind that clings to nothing is like a blade without thickness and finds room wherever it goes."
+  },
+  {
+   "id": "yangshengzhu-017",
+   "paragraph": 2,
+   "text": "是以十九年而刀刃若新發於硎。",
+   "chars": [
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "十",
+     "zhuyin": "ㄕˊ",
+     "pinyin": "shí"
+    },
+    {
+     "c": "九",
+     "zhuyin": "ㄐㄧㄡˇ",
+     "pinyin": "jiǔ"
+    },
+    {
+     "c": "年",
+     "zhuyin": "ㄋㄧㄢˊ",
+     "pinyin": "nián"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "刀",
+     "zhuyin": "ㄉㄠ",
+     "pinyin": "dāo"
+    },
+    {
+     "c": "刃",
+     "zhuyin": "ㄖㄣˋ",
+     "pinyin": "rèn"
+    },
+    {
+     "c": "若",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "新",
+     "zhuyin": "ㄒㄧㄣ",
+     "pinyin": "xīn"
+    },
+    {
+     "c": "發",
+     "zhuyin": "ㄈㄚ",
+     "pinyin": "fā"
+    },
+    {
+     "c": "於",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú"
+    },
+    {
+     "c": "硎",
+     "zhuyin": "ㄒㄧㄥˊ",
+     "pinyin": "xíng"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "所以用了十九年，刀刃還像剛從磨刀石上磨出來一樣。",
+   "english": "That is why after nineteen years its edge is as if fresh from the whetstone.",
+   "notes": [
+    {
+     "term": "是以",
+     "zhuyin": "ㄕˋ ㄧˇ",
+     "pinyin": "shì yǐ",
+     "gloss": "因此，「以是」的倒裝。成疏說這一句是「重疊前文，結成其義」。「硎」字的異文見前面「新發於硎」一句的爭議說明。",
+     "gloss_en": "Therefore. Usage: inverted from 以是, \"because of this\". For the variant of 硎, see the earlier dispute note."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": ""
+  },
+  {
+   "id": "yangshengzhu-018",
+   "paragraph": 2,
+   "text": "雖然，每至於族，吾見其難為，怵然為戒，視為止，行為遲，",
+   "chars": [
+    {
+     "c": "雖",
+     "zhuyin": "ㄙㄨㄟ",
+     "pinyin": "suī"
+    },
+    {
+     "c": "然",
+     "zhuyin": "ㄖㄢˊ",
+     "pinyin": "rán"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "每",
+     "zhuyin": "ㄇㄟˇ",
+     "pinyin": "měi"
+    },
+    {
+     "c": "至",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì"
+    },
+    {
+     "c": "於",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú"
+    },
+    {
+     "c": "族",
+     "zhuyin": "ㄗㄨˊ",
+     "pinyin": "zú"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "吾",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "見",
+     "zhuyin": "ㄐㄧㄢˋ",
+     "pinyin": "jiàn"
+    },
+    {
+     "c": "其",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "難",
+     "zhuyin": "ㄋㄢˊ",
+     "pinyin": "nán"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "怵",
+     "zhuyin": "ㄔㄨˋ",
+     "pinyin": "chù"
+    },
+    {
+     "c": "然",
+     "zhuyin": "ㄖㄢˊ",
+     "pinyin": "rán"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi"
+    },
+    {
+     "c": "戒",
+     "zhuyin": "ㄐㄧㄝˋ",
+     "pinyin": "jiè"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "視",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi"
+    },
+    {
+     "c": "止",
+     "zhuyin": "ㄓˇ",
+     "pinyin": "zhǐ"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "行",
+     "zhuyin": "ㄒㄧㄥˊ",
+     "pinyin": "xíng"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi"
+    },
+    {
+     "c": "遲",
+     "zhuyin": "ㄔˊ",
+     "pinyin": "chí"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "雖然這樣，每次碰到筋骨交錯糾結的地方，我看出它不好處理，就警惕起來，為此小心戒備，目光為它凝住，動作為它放慢，",
+   "english": "Even so, whenever I come to a knot, I see how hard it will be, and I grow wary and on guard. My gaze fixes on it, my movements slow for it.",
+   "notes": [
+    {
+     "term": "雖然",
+     "zhuyin": "ㄙㄨㄟ ㄖㄢˊ",
+     "pinyin": "suī rán",
+     "gloss": "雖然如此。是兩個詞：「雖」＝雖然，「然」＝這樣。",
+     "gloss_en": "Even so. Usage: two words in classical Chinese, 雖 \"although\" + 然 \"it is so\"."
+    },
+    {
+     "term": "族",
+     "zhuyin": "ㄗㄨˊ",
+     "pinyin": "zú",
+     "gloss": "筋骨交錯聚結的地方。郭象：「交錯聚結為族」。與上文「族庖」的「族」意思不同。宋末元初羅勉道、宋代褚伯秀則認為就是指「族庖」，見爭議說明。",
+     "gloss_en": "A cluster, a knot where bone and sinew meet. Usage: a different sense from 族 in 族庖 above. Luo Miandao (late Song to early Yuan) and Chu Boxiu (Song) think it does mean the 族庖; see the dispute note."
+    },
+    {
+     "term": "難為",
+     "zhuyin": "ㄋㄢˊ ㄨㄟˊ",
+     "pinyin": "nán wéi",
+     "gloss": "難以處理。「為」＝做，讀ㄨㄟˊ。",
+     "gloss_en": "Hard to deal with. Usage: 為 = \"to do\", read ㄨㄟˊ."
+    },
+    {
+     "term": "怵然",
+     "zhuyin": "ㄔㄨˋ ㄖㄢˊ",
+     "pinyin": "chù rán",
+     "gloss": "警惕、戒懼的樣子。教育部釋為「驚懼的樣子」，正引本句。",
+     "gloss_en": "Wary, alarmed."
+    },
+    {
+     "term": "為戒、為止、為遲",
+     "zhuyin": "ㄨㄟˋ ㄐㄧㄝˋ、ㄨㄟˋ ㄓˇ、ㄨㄟˋ ㄔˊ",
+     "pinyin": "wèi jiè wèi zhǐ wèi chí",
+     "gloss": "因此而戒備、停住、放慢。三個「為」都讀ㄨㄟˋ，＝為此，不讀ㄨㄟˊ。《釋文》「為戒」：「于偽反下皆同」。",
+     "gloss_en": "To be on guard, to stop, to slow down because of it. Usage: all three 為 are read ㄨㄟˋ, \"for this reason\", with the object left out."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「每至於族」的「族」，郭象說「交錯聚結為族」，是筋骨交錯的地方：庖丁自己遇到難處，也得小心。宋代林希逸、清代王先謙都這樣講。宋末元初羅勉道《南華真經循本》卻把「族」解作上文的「族庖」，說「每至族庖用刀之時，吾見其為之甚難」，庖丁是看到普通廚師動刀那麼吃力，才不敢自恃，跟著警惕起來；褚伯秀《義海纂微》起先也說是「骨肉盤結」，再考之後又說「似指族庖」。照後說，「吾見其難為」的「其」指別的廚師，而不是筋骨。本書白話依郭象。",
+   "disputed_note_en": "Of 族 in \"each time I come to a 族\", Guo Xiang says \"where things cross and knot together is called 族\": the place where sinew and bone tangle, where even Ding himself must take care. Lin Xiyi (Song) and Wang Xianqian (Qing) explain it this way. Luo Miandao (late Song to early Yuan), however, takes 族 as the 族庖, the \"ordinary cook\" of the earlier line: \"each time it comes to an ordinary cook using his knife, I see how very hard he finds it\", and so Ding does not trust in his own skill but grows wary too. Chu Boxiu (Song) first explains it as the knot of bone and flesh too, but on second thoughts says that it \"seems to refer to the ordinary cook\". On this reading 其 in 吾見其難為 \"I see its difficulty\" means the other cook, not the knot of sinew and bone. Our 白話 follows Guo Xiang.",
+   "commentary": "郭象注「視為止」：「不復屬目於他物也」；注「行為遲」：「徐其手也」。技藝到了最高處，遇到難處反而更加專注小心。",
+   "commentary_en": "On \"my gaze fixes on it\" Guo Xiang says: \"he no longer turns his eyes to anything else\"; on \"my movements slow for it\": \"he makes his hand go gently.\" Even at the height of his skill, he meets a difficult place with more care, not less."
+  },
+  {
+   "id": "yangshengzhu-019",
+   "paragraph": 2,
+   "text": "動刀甚微，謋然已解，如土委地，",
+   "chars": [
+    {
+     "c": "動",
+     "zhuyin": "ㄉㄨㄥˋ",
+     "pinyin": "dòng"
+    },
+    {
+     "c": "刀",
+     "zhuyin": "ㄉㄠ",
+     "pinyin": "dāo"
+    },
+    {
+     "c": "甚",
+     "zhuyin": "ㄕㄣˋ",
+     "pinyin": "shèn"
+    },
+    {
+     "c": "微",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "謋",
+     "zhuyin": "ㄏㄨㄛˋ",
+     "pinyin": "huò"
+    },
+    {
+     "c": "然",
+     "zhuyin": "ㄖㄢˊ",
+     "pinyin": "rán"
+    },
+    {
+     "c": "已",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "解",
+     "zhuyin": "ㄐㄧㄝˇ",
+     "pinyin": "jiě"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "如",
+     "zhuyin": "ㄖㄨˊ",
+     "pinyin": "rú"
+    },
+    {
+     "c": "土",
+     "zhuyin": "ㄊㄨˇ",
+     "pinyin": "tǔ"
+    },
+    {
+     "c": "委",
+     "zhuyin": "ㄨㄟˇ",
+     "pinyin": "wěi"
+    },
+    {
+     "c": "地",
+     "zhuyin": "ㄉㄧˋ",
+     "pinyin": "dì"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "刀動得極輕，牛就嘩的一聲分解開來，像泥土堆落在地上一樣。",
+   "english": "I move the knife ever so slightly, and with a rip it has already come apart, like earth settling on the ground.",
+   "notes": [
+    {
+     "term": "甚",
+     "zhuyin": "ㄕㄣˋ",
+     "pinyin": "shèn",
+     "gloss": "很、非常。",
+     "gloss_en": "Very."
+    },
+    {
+     "term": "微",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi",
+     "gloss": "輕微。成疏：「甚自微妙」。",
+     "gloss_en": "Slight, subtle."
+    },
+    {
+     "term": "謋然",
+     "zhuyin": "ㄏㄨㄛˋ ㄖㄢˊ",
+     "pinyin": "huò rán",
+     "gloss": "或通假：謋 → 磔。骨肉分離的聲音，讀ㄏㄨㄛˋ ㄖㄢˊ。通行的讀法照本字，當作聲音：成疏「骨肉離之聲也」；教育部釋為「骨與肉急速分離的聲音」，正引本句；本書依此。清代王先謙則說「謋與磔同，解脫貌」，當作樣子：「磔」（ㄓㄜˊ）是分裂肢體，「謋然」就是一下子分解開來。另外，郭慶藩《集釋》的校語說，宋代陳景元《闕誤》記文如海、劉得一兩本，這句下面多出「牛不知其死也」六字。",
+     "gloss_en": "Possible loan: 謋 → 磔. The sound of flesh parting from bone (Cheng Xuanying, the dictionary, this book). Usage: Wang Xianqian equates it with 磔 \"to split apart\" and takes it as a description of the ox falling open. Two old copies recorded by Chen Jingyuan (Song) add here \"the ox does not know that it is dead\" (牛不知其死也)."
+    },
+    {
+     "term": "委",
+     "zhuyin": "ㄨㄟˇ",
+     "pinyin": "wěi",
+     "gloss": "堆積、散落。郭象：「若聚土也」。",
+     "gloss_en": "To pile up, lie heaped."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "郭象：「得其宜則用力少。」只要找對了地方，就不必花多少力氣。",
+   "commentary_en": "Guo Xiang: \"When one finds what fits, little strength is used.\" At the right place, almost no force is needed."
+  },
+  {
+   "id": "yangshengzhu-020",
+   "paragraph": 2,
+   "text": "提刀而立，為之四顧，為之躊躇滿志，善刀而藏之。」",
+   "chars": [
+    {
+     "c": "提",
+     "zhuyin": "ㄊㄧˊ",
+     "pinyin": "tí"
+    },
+    {
+     "c": "刀",
+     "zhuyin": "ㄉㄠ",
+     "pinyin": "dāo"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "立",
+     "zhuyin": "ㄌㄧˋ",
+     "pinyin": "lì"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "四",
+     "zhuyin": "ㄙˋ",
+     "pinyin": "sì"
+    },
+    {
+     "c": "顧",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "躊",
+     "zhuyin": "ㄔㄡˊ",
+     "pinyin": "chóu"
+    },
+    {
+     "c": "躇",
+     "zhuyin": "ㄔㄨˊ",
+     "pinyin": "chú"
+    },
+    {
+     "c": "滿",
+     "zhuyin": "ㄇㄢˇ",
+     "pinyin": "mǎn"
+    },
+    {
+     "c": "志",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "刀",
+     "zhuyin": "ㄉㄠ",
+     "pinyin": "dāo"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "藏",
+     "zhuyin": "ㄘㄤˊ",
+     "pinyin": "cáng"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    },
+    {
+     "c": "」",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "我提著刀站在那裡，為此環顧四周，為此從容自得、心滿意足，然後把刀擦乾淨，收藏起來。」",
+   "english": "Knife in hand I stand, and for this I gaze about in every direction, for this I am at ease and my heart is full; then I wipe the blade and store it away.\"",
+   "notes": [
+    {
+     "term": "為之",
+     "zhuyin": "ㄨㄟˋ ㄓ",
+     "pinyin": "wèi zhī",
+     "gloss": "因為這件事。「為」讀ㄨㄟˋ。",
+     "gloss_en": "On account of this; read ㄨㄟˋ."
+    },
+    {
+     "term": "顧",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù",
+     "gloss": "回頭看、環視。",
+     "gloss_en": "To look around."
+    },
+    {
+     "term": "躊躇滿志",
+     "zhuyin": "ㄔㄡˊ ㄔㄨˊ ㄇㄢˇ ㄓˋ",
+     "pinyin": "chóu chú mǎn zhì",
+     "gloss": "從容自得、心滿意足。郭象：「逸足容豫自得之謂」。教育部釋為「自得的樣子」，正引本句。這裡的「躊躇」不是「猶豫」。成語「躊躇滿志」出自這裡。",
+     "gloss_en": "At ease and fully satisfied. Usage: 躊躇 usually means \"to hesitate\", but not here; the phrase is still used as an idiom."
+    },
+    {
+     "term": "善刀",
+     "zhuyin": "ㄕㄢˋ ㄉㄠ",
+     "pinyin": "shàn dāo",
+     "gloss": "或通假：善 → 繕。把刀擦拭乾淨。《釋文》：「善猶拭也」。成疏說「善能保愛，故拭」，因為愛惜刀，所以擦拭它。成語「善刀而藏」比喻收斂才能，不向人炫耀。近人王叔岷引清末王闓運的說法，認為「善」與「繕」（ㄕㄢˋ，修整）相通，是把刀整理好。本書依《釋文》。",
+     "gloss_en": "Possible loan: 善 → 繕. To wipe the knife clean. Usage: 善 is a verb here, \"to treat well, wipe\"; the idiom 善刀而藏 means to keep one's talent out of sight. The modern scholar Wang Shumin, citing Wang Kaiyun (late Qing), links 善 with 繕 \"to put in good order\"."
+    },
+    {
+     "term": "藏",
+     "zhuyin": "ㄘㄤˊ",
+     "pinyin": "cáng",
+     "gloss": "收藏，讀ㄘㄤˊ。",
+     "gloss_en": "To put away, store; read ㄘㄤˊ."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "成玄英：「況美攝生人，光而不耀。」用完刀就擦淨收好，善於養生的人也這樣：有光亮，卻不刺人眼目。",
+   "commentary_en": "Cheng Xuanying: \"So much the more the one who is good at tending life: he shines but does not dazzle.\" The knife is cleaned and put away after use; one who nurtures life likewise has light but does not show it off."
+  },
+  {
+   "id": "yangshengzhu-021",
+   "paragraph": 2,
+   "text": "文惠君曰：「善哉！吾聞庖丁之言，得養生焉。」",
+   "chars": [
+    {
+     "c": "文",
+     "zhuyin": "ㄨㄣˊ",
+     "pinyin": "wén"
+    },
+    {
+     "c": "惠",
+     "zhuyin": "ㄏㄨㄟˋ",
+     "pinyin": "huì"
+    },
+    {
+     "c": "君",
+     "zhuyin": "ㄐㄩㄣ",
+     "pinyin": "jūn"
+    },
+    {
+     "c": "曰",
+     "zhuyin": "ㄩㄝ",
+     "pinyin": "yuē"
+    },
+    {
+     "c": "：",
+     "zhuyin": ""
+    },
+    {
+     "c": "「",
+     "zhuyin": ""
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "哉",
+     "zhuyin": "ㄗㄞ",
+     "pinyin": "zāi"
+    },
+    {
+     "c": "！",
+     "zhuyin": ""
+    },
+    {
+     "c": "吾",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "聞",
+     "zhuyin": "ㄨㄣˊ",
+     "pinyin": "wén"
+    },
+    {
+     "c": "庖",
+     "zhuyin": "ㄆㄠˊ",
+     "pinyin": "páo"
+    },
+    {
+     "c": "丁",
+     "zhuyin": "ㄉㄧㄥ",
+     "pinyin": "dīng"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "言",
+     "zhuyin": "ㄧㄢˊ",
+     "pinyin": "yán"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "得",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "養",
+     "zhuyin": "ㄧㄤˇ",
+     "pinyin": "yǎng"
+    },
+    {
+     "c": "生",
+     "zhuyin": "ㄕㄥ",
+     "pinyin": "shēng"
+    },
+    {
+     "c": "焉",
+     "zhuyin": "ㄧㄢ",
+     "pinyin": "yān"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    },
+    {
+     "c": "」",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "文惠君說：「真好啊！我聽了庖丁的話，從中懂得了養生的道理。」",
+   "english": "Lord Wenhui said, \"Excellent! Listening to what Ding the cook says, I have found out how life is nurtured.\"",
+   "notes": [
+    {
+     "term": "養生",
+     "zhuyin": "ㄧㄤˇ ㄕㄥ",
+     "pinyin": "yǎng shēng",
+     "gloss": "保養生命。篇名「養生主」就是養生的根本；《釋文》解篇題：「養生以此為主也」。後世另有一種斷法，把「生主」連讀，是養「生之主」：宋代林希逸說「主，猶禪家所謂主人公也」，明代憨山德清說「性乃生之主也」，要養的不是身體，而是作主的心性。「養」在這裡讀ㄧㄤˇ，和前面「養親」的ㄧㄤˋ不同。",
+     "gloss_en": "To nurture life. Usage: the chapter title 養生主 means what is primary in nurturing life; 養 is read ㄧㄤˇ here, not ㄧㄤˋ as in 養親. Some later readers divide the title differently, as nurturing 生主 \"the master of life\": Lin Xiyi (Song) says \"主 is like what the Chan school calls the master within\", and Hanshan Deqing (Ming) says \"our nature is the master of life\", so that what is nurtured is not the body but the inner nature that rules it."
+    },
+    {
+     "term": "焉",
+     "zhuyin": "ㄧㄢ",
+     "pinyin": "yān",
+     "gloss": "兼有介詞和代詞的作用，相當於「於此」：從這裡面。",
+     "gloss_en": "From this, in it. Usage: 焉 = 於 + 此, \"from it\"."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "郭象：「以刀可養，故知生亦可養。」刀順著空隙走，十九年不受損傷；人順著事理生活，生命也可以這樣保養。",
+   "commentary_en": "Guo Xiang: \"Since a knife can be nurtured, he understood that life can be nurtured too.\" The knife kept to the gaps and went unharmed for nineteen years; a life lived along the grain of things can be kept in the same way."
+  },
+  {
+   "id": "yangshengzhu-022",
+   "paragraph": 3,
+   "text": "公文軒見右師而驚，曰：「是何人也？惡乎介也？天與？其人與？」",
+   "chars": [
+    {
+     "c": "公",
+     "zhuyin": "ㄍㄨㄥ",
+     "pinyin": "gōng"
+    },
+    {
+     "c": "文",
+     "zhuyin": "ㄨㄣˊ",
+     "pinyin": "wén"
+    },
+    {
+     "c": "軒",
+     "zhuyin": "ㄒㄩㄢ",
+     "pinyin": "xuān"
+    },
+    {
+     "c": "見",
+     "zhuyin": "ㄐㄧㄢˋ",
+     "pinyin": "jiàn"
+    },
+    {
+     "c": "右",
+     "zhuyin": "ㄧㄡˋ",
+     "pinyin": "yòu"
+    },
+    {
+     "c": "師",
+     "zhuyin": "ㄕ",
+     "pinyin": "shī"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "驚",
+     "zhuyin": "ㄐㄧㄥ",
+     "pinyin": "jīng"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "曰",
+     "zhuyin": "ㄩㄝ",
+     "pinyin": "yuē"
+    },
+    {
+     "c": "：",
+     "zhuyin": ""
+    },
+    {
+     "c": "「",
+     "zhuyin": ""
+    },
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "何",
+     "zhuyin": "ㄏㄜˊ",
+     "pinyin": "hé"
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "？",
+     "zhuyin": ""
+    },
+    {
+     "c": "惡",
+     "zhuyin": "ㄨ",
+     "pinyin": "wū"
+    },
+    {
+     "c": "乎",
+     "zhuyin": "ㄏㄨ",
+     "pinyin": "hū"
+    },
+    {
+     "c": "介",
+     "zhuyin": "ㄐㄧㄝˋ",
+     "pinyin": "jiè"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "？",
+     "zhuyin": ""
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "與",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú"
+    },
+    {
+     "c": "？",
+     "zhuyin": ""
+    },
+    {
+     "c": "其",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "與",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú"
+    },
+    {
+     "c": "？",
+     "zhuyin": ""
+    },
+    {
+     "c": "」",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "公文軒看見右師，吃了一驚，說：「這是什麼人啊？怎麼會只剩一隻腳呢？是天造成的呢？還是人造成的呢？」",
+   "english": "Gongwen Xuan was startled when he saw the Commander of the Right. \"What man is this?\" he said. \"How does he come to have only one foot left? Was it Heaven, or was it man?\"",
+   "notes": [
+    {
+     "term": "公文軒",
+     "zhuyin": "ㄍㄨㄥ ㄨㄣˊ ㄒㄩㄢ",
+     "pinyin": "gōng wén xuān",
+     "gloss": "人名，複姓公文，名軒。成疏：「姓公文，名軒，宋人也。」",
+     "gloss_en": "Gongwen Xuan, a man of Song. Usage: 公文 is a two-character surname."
+    },
+    {
+     "term": "右師",
+     "zhuyin": "ㄧㄡˋ ㄕ",
+     "pinyin": "yòu shī",
+     "gloss": "官名。成疏：「右師，官名也。」教育部：「春秋戰國時宋、趙等國所設的執政官」。",
+     "gloss_en": "\"Commander of the Right\", a high office in the state of Song."
+    },
+    {
+     "term": "惡乎",
+     "zhuyin": "ㄨ ㄏㄨ",
+     "pinyin": "wū hū",
+     "gloss": "通假：惡 → 烏。「惡乎」是怎麼、為什麼。「惡」讀ㄨ，不讀ㄜˋ。「惡」是壞，「烏」是烏鴉，都只是借來記疑問詞的音，與〈逍遙遊〉「彼且惡乎待哉」的「惡」相同（《釋文》在那裡注「音烏」）。",
+     "gloss_en": "Loan character: 惡 → 烏. How, why; read ㄨ, not ㄜˋ. Usage: borrowed for its sound as a question word, as in 彼且惡乎待哉 in chapter 1."
+    },
+    {
+     "term": "介",
+     "zhuyin": "ㄐㄧㄝˋ",
+     "pinyin": "jiè",
+     "gloss": "或通假：介 → 兀。被砍去一隻腳。一、照本字，讀ㄐㄧㄝˋ：郭象「介，偏刖之名」，《釋文》引司馬彪「刖也」，本書依此。二、讀作「兀」（ㄨˋ，斷足的人；〈德充符〉就稱受刑斷足的人為「兀者」）：《釋文》「音戒，一音兀」，又說「崔本作兀」，崔譔解為「斷足也」。兩說字不同，意思相同。清代王先謙卻把兩字分開：「介者天生，兀者人患」。宋代林希逸說「介，獨也，刖而存一足也」，仍是受刑。見下一句的爭議說明。",
+     "gloss_en": "Possible loan: 介 → 兀. With one foot cut off. Usage: Guo Xiang reads 介 as written; the Shiwen records a second reading 兀 \"footless\", and Cui Zhuan's text has that character. Wang Xianqian keeps them apart: 介 born so, 兀 maimed by men. Lin Xiyi (Song) glosses 介 \"single\" but still from punishment. See the dispute note on the next sentence."
+    },
+    {
+     "term": "天與，其人與",
+     "zhuyin": "ㄊㄧㄢ ㄩˊ ㄑㄧˊ ㄖㄣˊ ㄩˊ",
+     "pinyin": "tiān yú qí rén yú",
+     "gloss": "通假：與 → 歟。句末疑問語氣詞，讀ㄩˊ，不讀ㄩˇ；兩個「與」都是。全句：是天，還是人？「其」表示選擇，＝還是。「與」平常是給予、和，跟疑問無關，這裡借它的音作語氣詞，後來才加「欠」旁造了專用的「歟」。證據：《釋文》「並音餘，又皆如字」，引司馬彪：「為天命為人事也」；教育部辭典「與」讀ㄩˊ時說同「歟」。《釋文》「又皆如字」是說也有人照本字讀。",
+     "gloss_en": "Loan character: 與 → 歟. \"Heaven? Or man?\" Usage: final 與 is a question particle read ㄩˊ, not ㄩˇ \"give, with\"; 歟 was made for it later. 其 introduces the second choice, \"or\"."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "郭象：「知之所無奈何，天也。犯其所知，人也。」智識無能為力的，歸於天；自己明知卻去觸犯的，歸於人。公文軒問的就是這隻腳屬於哪一種。",
+   "commentary_en": "Guo Xiang: \"What knowing can do nothing about is Heaven. Transgressing what one knows is man.\" What lies beyond our power belongs to Heaven; what we bring on ourselves knowingly belongs to man. Gongwen Xuan is asking which of the two this foot is."
+  },
+  {
+   "id": "yangshengzhu-023",
+   "paragraph": 3,
+   "text": "曰：「天也，非人也。天之生是使獨也，",
+   "chars": [
+    {
+     "c": "曰",
+     "zhuyin": "ㄩㄝ",
+     "pinyin": "yuē"
+    },
+    {
+     "c": "：",
+     "zhuyin": ""
+    },
+    {
+     "c": "「",
+     "zhuyin": ""
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "非",
+     "zhuyin": "ㄈㄟ",
+     "pinyin": "fēi"
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "生",
+     "zhuyin": "ㄕㄥ",
+     "pinyin": "shēng"
+    },
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "使",
+     "zhuyin": "ㄕˇ",
+     "pinyin": "shǐ"
+    },
+    {
+     "c": "獨",
+     "zhuyin": "ㄉㄨˊ",
+     "pinyin": "dú"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "右師說：「是天，不是人。上天給了這個人生命，就注定他只有一隻腳；",
+   "english": "\"Heaven,\" said the Commander, \"not man. When Heaven gave life to this one, it destined him to be one-footed.",
+   "notes": [
+    {
+     "term": "曰",
+     "zhuyin": "ㄩㄝ",
+     "pinyin": "yuē",
+     "gloss": "說。依成疏「故知我之一腳遭此形殘」，回答的人是右師自己。宋末元初羅勉道則說是公文軒「自言自答」，明代憨山德清也說是「復自應之」。",
+     "gloss_en": "Said. Usage: Cheng Xuanying takes the speaker to be the Commander himself. Luo Miandao (late Song to early Yuan) and Hanshan Deqing (Ming) think Gongwen Xuan is answering his own question."
+    },
+    {
+     "term": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì",
+     "gloss": "代詞「這」，指這個人。",
+     "gloss_en": "This, this person."
+    },
+    {
+     "term": "獨",
+     "zhuyin": "ㄉㄨˊ",
+     "pinyin": "dú",
+     "gloss": "單獨一隻腳。《釋文》引司馬彪：「一足曰獨」。",
+     "gloss_en": "Single; here one-footed."
+    },
+    {
+     "term": "使",
+     "zhuyin": "ㄕˇ",
+     "pinyin": "shǐ",
+     "gloss": "使、讓。「天之生是使獨也」＝上天生這個人，使他只有一隻腳；「天之生是」的「之」放在主語和動詞之間。",
+     "gloss_en": "To cause, make. Usage: in 天之生是 the 之 stands between the subject 天 and the verb 生."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "右師的腳是被砍掉的，還是天生就只有一隻，讀法不同，「天也」的意思也跟著不同。郭象說「介，偏刖之名」，成玄英說「介，刖也」，《釋文》引司馬彪也說「刖也」，都認為腳是受刑砍去的。那麼為什麼說是「天」？郭象認為右師的智識保不住兩隻腳，「則是知之無所奈何」；成玄英說，一般人只知道「由人以虧其形」，卻不知道「由天以闇其智」，所以殘缺也是命。宋代林希逸、宋末元初羅勉道仍照受刑講；林希逸說「刖足分明是人，卻曰天也非人」，用意是教人在患難中順受。清代王先謙《莊子集解》則說「介者天生，兀者人患」，認為右師和〈德充符〉裡受刑斷腳的人不同，生來就只有一隻腳，「天也，非人也」就是照字面說；近人范耕研、王叔岷也主張天生。此外宋代趙以夫（褚伯秀《義海纂微》引）說右師是盲人，「介」是扶他走路的人；明代焦竑《莊子翼》說「介，獨也」，是精神上獨立無伴。《釋文》所收各家和郭、成都沒有天生獨腳的說法，本書白話依郭、成。",
+   "disputed_note_en": "Was the Commander's foot cut off, or was he born with only one? Readings differ, and the meaning of \"Heaven\" changes with them. Guo Xiang says \"介 is the name for having one foot cut off,\" Cheng Xuanying says \"介 means the foot was cut off,\" and Sima Biao, quoted in the Shiwen, says the same: all take the foot as lost to punishment. Why then \"Heaven\"? Guo Xiang holds that the Commander's knowing could not keep both feet, and \"this then is something knowing can do nothing about.\" Cheng Xuanying says that people know only that \"through man his body was maimed\" and not that \"through Heaven his wisdom was dim,\" so the maiming too is fate. Lin Xiyi (Song) and Luo Miandao (late Song to early Yuan) still read it as a punishment; Lin remarks that \"the cutting of a foot is clearly man's doing, yet he says Heaven, not man\", the point being to teach people to accept what comes in hardship. Wang Xianqian (Qing) says instead that \"the 介 man is so from birth; the 兀 man suffered it from men\": the Commander differs from the men with amputated feet in the chapter 德充符, was born with one foot, and \"Heaven, not man\" is meant literally. The modern scholars Wang Shumin and Fan Gengyan also hold that he was born so. Two other readings: Zhao Yifu (Song, quoted by Chu Boxiu) says that the Commander was blind and 介 is the man who led him; Jiao Hong (Ming) says \"介 means alone\", a spirit that stands by itself. Neither Guo, Cheng, nor anyone quoted in the Shiwen says he was born with one foot, and our 白話 follows Guo and Cheng.",
+   "commentary": "成玄英：「假使犯於王憲，致此形殘，亦是天生頑愚，謀身不足」。就算右師是因為犯法被砍了腳，他不懂得保護自己，也還是稟受於天，所以說「非人也」。郭象同樣認為，右師的智識保不住兩隻腳，這就是「知之無所奈何」，屬於命。",
+   "commentary_en": "Cheng Xuanying: \"Even supposing he broke the king's law and so came to be maimed, that too is because Heaven gave him a dull nature, not equal to looking after himself.\" Even if the Commander lost his foot as a punishment, his inability to protect himself was itself given by Heaven, hence \"not man.\" Guo Xiang likewise says that the Commander's knowing could not keep both feet, which is \"what knowing can do nothing about,\" and so belongs to fate."
+  },
+  {
+   "id": "yangshengzhu-024",
+   "paragraph": 3,
+   "text": "人之貌有與也，以是知其天也，非人也。」",
+   "chars": [
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "貌",
+     "zhuyin": "ㄇㄠˋ",
+     "pinyin": "mào"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "與",
+     "zhuyin": "ㄩˇ",
+     "pinyin": "yǔ"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "其",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "非",
+     "zhuyin": "ㄈㄟ",
+     "pinyin": "fēi"
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    },
+    {
+     "c": "」",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "人的形貌，都有兩隻腳並行；由此知道，這是天，不是人。」",
+   "english": "The human form has its feet in pairs. By this I know it was Heaven, not man.\"",
+   "notes": [
+    {
+     "term": "貌",
+     "zhuyin": "ㄇㄠˋ",
+     "pinyin": "mào",
+     "gloss": "形貌。",
+     "gloss_en": "Outward form, appearance."
+    },
+    {
+     "term": "有與",
+     "zhuyin": "ㄧㄡˇ ㄩˇ",
+     "pinyin": "yǒu yǔ",
+     "gloss": "有伴，指兩隻腳並行。「與」讀ㄩˇ。成疏：「與，共也。凡人之貌，皆有兩足共行，稟之造物。」明代憨山德清則把「與」解作「給」：「言人生皆天與之形也」，人的形貌都是天所給的；近人范耕研、劉武也這樣講。",
+     "gloss_en": "To have a companion: the two feet that walk together. Usage: 與 is read ㄩˇ; Hanshan Deqing (Ming) and the modern scholars Fan Gengyan and Liu Wu take it as \"given\": a person's form is bestowed by Heaven."
+    },
+    {
+     "term": "以是",
+     "zhuyin": "ㄧˇ ㄕˋ",
+     "pinyin": "yǐ shì",
+     "gloss": "因此、由此。",
+     "gloss_en": "From this, therefore."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "郭象：「以有與者命也，故知獨者亦非我也。」有兩隻腳是命，只有一隻腳也同樣是命，都不是自己能作主的，所以不必為此煩惱。",
+   "commentary_en": "Guo Xiang: \"Since having the pair is fate, one knows that having only one is not of my doing either.\" Two feet are given by fate, and so is one; neither is ours to decide, so there is no need to be troubled by it."
+  },
+  {
+   "id": "yangshengzhu-025",
+   "paragraph": 3,
+   "text": "澤雉十步一啄，百步一飲，不蘄畜乎樊中，",
+   "chars": [
+    {
+     "c": "澤",
+     "zhuyin": "ㄗㄜˊ",
+     "pinyin": "zé"
+    },
+    {
+     "c": "雉",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì"
+    },
+    {
+     "c": "十",
+     "zhuyin": "ㄕˊ",
+     "pinyin": "shí"
+    },
+    {
+     "c": "步",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "一",
+     "zhuyin": "ㄧ",
+     "pinyin": "yī"
+    },
+    {
+     "c": "啄",
+     "zhuyin": "ㄓㄨㄛˊ",
+     "pinyin": "zhuó"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "百",
+     "zhuyin": "ㄅㄞˇ",
+     "pinyin": "bǎi"
+    },
+    {
+     "c": "步",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "一",
+     "zhuyin": "ㄧ",
+     "pinyin": "yī"
+    },
+    {
+     "c": "飲",
+     "zhuyin": "ㄧㄣˇ",
+     "pinyin": "yǐn"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "蘄",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "畜",
+     "zhuyin": "ㄒㄩˋ",
+     "pinyin": "xù"
+    },
+    {
+     "c": "乎",
+     "zhuyin": "ㄏㄨ",
+     "pinyin": "hū"
+    },
+    {
+     "c": "樊",
+     "zhuyin": "ㄈㄢˊ",
+     "pinyin": "fán"
+    },
+    {
+     "c": "中",
+     "zhuyin": "ㄓㄨㄥ",
+     "pinyin": "zhōng"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "水澤邊的野雞，走十步啄一口食，走百步喝一口水，並不求被養在籠子裡。",
+   "english": "Ten steps to a peck, a hundred steps to a drink: so the marsh pheasant lives, and it does not ask to be raised in a cage.",
+   "notes": [
+    {
+     "term": "澤雉",
+     "zhuyin": "ㄗㄜˊ ㄓˋ",
+     "pinyin": "zé zhì",
+     "gloss": "水澤邊的野雞。成疏：「夫澤中之雉，任於野性」；又記一說，認為「澤似雉而非」，是一種尾巴較長、像雉的鳥。",
+     "gloss_en": "The pheasant of the marshes. Usage: Cheng Xuanying also records a view that it is a separate, longer-tailed bird."
+    },
+    {
+     "term": "啄",
+     "zhuyin": "ㄓㄨㄛˊ",
+     "pinyin": "zhuó",
+     "gloss": "鳥用嘴取食。成語「一飲一啄」出自這裡。",
+     "gloss_en": "To peck. Usage: source of the idiom 一飲一啄, \"a sip and a peck\"."
+    },
+    {
+     "term": "蘄",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "通假：蘄 → 祈。求，讀ㄑㄧˊ。「蘄」有草字頭，本是植物名，跟祈求無關；兩字讀音相同，所以借用。證據：郭象：「蘄，求也」；《釋文》：「音祈，求也」；教育部辭典解作「祈求」，正引本句，並引段玉裁說古代鐘鼎文字「多借為祈字」。清代王先謙另有一說：「蘄同期。猶言不期而遇」，把「蘄」讀成「期」，「不蘄」就是不曾預期，與古注不同。",
+     "gloss_en": "Loan character: 蘄 → 祈. To seek, ask for. Usage: 蘄 is properly a plant name, borrowed for its homophone 祈; the dictionary quotes this line. Wang Xianqian (Qing) equates it instead with 期 \"to expect\"."
+    },
+    {
+     "term": "畜",
+     "zhuyin": "ㄒㄩˋ",
+     "pinyin": "xù",
+     "gloss": "飼養，作動詞，讀ㄒㄩˋ，不讀ㄔㄨˋ（牲畜）。這裡是被動：被飼養。",
+     "gloss_en": "To keep, raise. Usage: the verb is read ㄒㄩˋ; here passive, \"to be kept\"."
+    },
+    {
+     "term": "樊",
+     "zhuyin": "ㄈㄢˊ",
+     "pinyin": "fán",
+     "gloss": "鳥籠。教育部釋為「關鳥獸的籠子」，正引本句。見爭議說明。",
+     "gloss_en": "A cage. Usage: see the dispute note for another early reading."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「樊」指什麼，《釋文》收了兩說。李頤說：「藩也所以籠雉也」，向秀、郭象相同；郭象注：「樊，所以籠雉也」，成玄英也說「樊中，雉籠也」，都是關野雞的籠子。崔譔卻「以為園中也」，解作有圍籬的園子。籠子把鳥整個關住，園子則是圍起來飼養，比喻的輕重不同。本書白話依郭、成。",
+   "disputed_note_en": "The Shiwen records two views of what 樊 is. Li Yi says it is \"a fence, that with which one cages pheasants,\" and Xiang Xiu and Guo Xiang agree. Guo Xiang's note reads \"樊 is what one cages pheasants with,\" and Cheng Xuanying too says \"樊中 is a pheasant cage.\" Cui Zhuan, however, \"takes it to mean inside a garden,\" a fenced park. A cage shuts the bird in completely, while a park keeps it within an enclosure, so the force of the image differs. Our 白話 follows Guo and Cheng.",
+   "commentary": "郭象：「夫俯仰乎天地之間，逍遙乎自得之場，固養生之妙處也。又何求於入籠而服養哉。」在天地之間自在來去，就是最好的養生，又何必求人把自己關進籠子裡餵養呢。",
+   "commentary_en": "Guo Xiang: \"To look up and down between heaven and earth, roaming at ease in the place where one is oneself: this surely is the finest spot for nurturing life. Why would one seek to go into a cage and be fed?\" Moving freely in the open world is already the best way of nurturing life."
+  },
+  {
+   "id": "yangshengzhu-026",
+   "paragraph": 3,
+   "text": "神雖王，不善也。",
+   "chars": [
+    {
+     "c": "神",
+     "zhuyin": "ㄕㄣˊ",
+     "pinyin": "shén"
+    },
+    {
+     "c": "雖",
+     "zhuyin": "ㄙㄨㄟ",
+     "pinyin": "suī"
+    },
+    {
+     "c": "王",
+     "zhuyin": "ㄨㄤˋ",
+     "pinyin": "wàng"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "牠的精神雖然旺盛，卻渾然不覺得這就是好。",
+   "english": "Though its spirit is in full vigor, it is unaware that this is good.",
+   "notes": [
+    {
+     "term": "王",
+     "zhuyin": "ㄨㄤˋ",
+     "pinyin": "wàng",
+     "gloss": "通假：王 → 旺。旺盛，讀ㄨㄤˋ，不讀ㄨㄤˊ。「王」平常是君王；兩字讀音只差聲調，「旺」的聲旁就是「王」。證據：《釋文》：「于況反」，讀去聲；郭注、成疏都說「心神長王」，也是旺盛；教育部辭典「王」讀ㄨㄤˋ，釋為「興盛、旺盛」，說通「旺」，正引本句。（「王」讀ㄨㄤˋ還有「稱王」的意思，那是破音字，不是通假。）",
+     "gloss_en": "Loan character: 王 → 旺. Flourishing, vigorous; read ㄨㄤˋ, not ㄨㄤˊ \"king\". Usage: the dictionary equates it with 旺 and quotes this line."
+    },
+    {
+     "term": "不善",
+     "zhuyin": "ㄅㄨˋ ㄕㄢˋ",
+     "pinyin": "bù shàn",
+     "gloss": "沒有意識到這樣是好的。依郭、成，是舒適到忘了「好」，不是嫌它不好。見爭議說明。",
+     "gloss_en": "Unaware that it is good. Usage: following Guo and Cheng, it is so content that it forgets the thought \"good\"; it does not mean \"finds it bad\". See the dispute note."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這句說的是野外的雉，還是籠中的雉，歷來讀法不同。郭象認為是在野外：「雉心神長王，志氣盈豫，而自放於清曠之地，忽然不覺善為之善也」，野雞舒適到了極點，連「這樣很好」都忘了。成玄英相同：「當此時也，忽然不覺善之為善」；他接著說，等到「既遭樊籠，性情不適」，才會回想起從前的舒暢。宋代以後的主要注家多把這句接在「樊中」後面讀，說的是籠中的雉：呂惠卿（褚伯秀《義海纂微》引）說「樊中之養，雖至於神王，非其所善」；林希逸《莊子口義》說籠裡吃得飽，「雉之精神雖若暢旺而終不樂」；明代憨山德清、清代王先謙（「不善，謂不自得」）和近人王叔岷也都這樣講。褚伯秀則覺得關在籠裡不可能「神王」，主張「神」應作「形」：形體雖然肥壯，卻不快樂。前者的「不善」是忘了好，後者的「不善」是真的不好。郭、成意見一致，《釋文》也沒有記下異說，本書白話依郭、成。",
+   "disputed_note_en": "Readers have differed on whether this line speaks of the pheasant in the wild or in the cage. Guo Xiang takes it as in the wild: \"the pheasant's spirit grows full and vigorous and its mood brims with ease, and it lets itself go in a clear and open place; all at once it is unaware that the good is good.\" It is so completely at ease that it forgets even the thought \"this is good.\" Cheng Xuanying agrees: \"at this moment, all at once it is unaware that the good is good\"; he goes on to say that only when \"it has met with the cage and its nature is ill at ease\" does it think back to how pleasant its former days were. From the Song on, most of the main commentators instead read the line straight on from \"in a cage\", as about the caged bird. Lu Huiqing (Song, quoted by Chu Boxiu) says \"being fed in a cage, even if its spirit becomes vigorous, is not what it holds good\"; Lin Xiyi (Song) says that it eats its fill in the cage, and \"though the pheasant's spirit seems full of life, in the end it is not happy\"; Hanshan Deqing (Ming), Wang Xianqian (Qing: \"不善 means not at ease with itself\") and the modern scholar Wang Shumin agree. Chu Boxiu (Song) feels that a caged bird could not have a vigorous spirit at all, and would change 神 \"spirit\" to 形 \"body\": its body may be sleek, but it is not happy. In the first reading 不善 means forgetting that it is good; in the second it means that it really is not good. Guo and Cheng agree with each other, the Shiwen records no other view, and our 白話 follows Guo and Cheng.",
+   "commentary": "郭象：「夫始乎適而未嘗不適者，忘適也。」一直都舒適、從來沒有不舒適，就會連舒適也忘掉。成玄英說這是「至適忘適，至善忘善」。",
+   "commentary_en": "Guo Xiang: \"One who begins in comfort and is never not comfortable forgets comfort.\" When ease has never been interrupted, one stops noticing it. Cheng Xuanying puts it: \"in utmost comfort one forgets comfort; in utmost good one forgets the good.\""
+  },
+  {
+   "id": "yangshengzhu-027",
+   "paragraph": 4,
+   "text": "老聃死，秦失弔之，三號而出。",
+   "chars": [
+    {
+     "c": "老",
+     "zhuyin": "ㄌㄠˇ",
+     "pinyin": "lǎo"
+    },
+    {
+     "c": "聃",
+     "zhuyin": "ㄉㄢ",
+     "pinyin": "dān"
+    },
+    {
+     "c": "死",
+     "zhuyin": "ㄙˇ",
+     "pinyin": "sǐ"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "秦",
+     "zhuyin": "ㄑㄧㄣˊ",
+     "pinyin": "qín"
+    },
+    {
+     "c": "失",
+     "zhuyin": "ㄕ",
+     "pinyin": "shī"
+    },
+    {
+     "c": "弔",
+     "zhuyin": "ㄉㄧㄠˋ",
+     "pinyin": "diào"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "三",
+     "zhuyin": "ㄙㄢ",
+     "pinyin": "sān"
+    },
+    {
+     "c": "號",
+     "zhuyin": "ㄏㄠˊ",
+     "pinyin": "háo"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "出",
+     "zhuyin": "ㄔㄨ",
+     "pinyin": "chū"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "老聃死了，秦失去弔唁他，哭號了三聲就出來了。",
+   "english": "Lao Dan died. Qin Shi paid his respects, wailed three times, and came out.",
+   "notes": [
+    {
+     "term": "老聃",
+     "zhuyin": "ㄌㄠˇ ㄉㄢ",
+     "pinyin": "lǎo dān",
+     "gloss": "老子。成疏：「老聃即老子也。姓李，名耳」。",
+     "gloss_en": "Lao Dan, that is, Laozi."
+    },
+    {
+     "term": "秦失",
+     "zhuyin": "ㄑㄧㄣˊ ㄕ",
+     "pinyin": "qín shī",
+     "gloss": "或通假：失 → 佚。人名。成疏：「姓秦，名失，懷道之士，不知何許人也。」《釋文》：「本又作佚，各依字讀，亦皆音逸」，就是說，寫「失」讀「失」，寫「佚」讀「佚」，也有人不論寫哪個字都讀「逸」（ㄧˋ）。羅勉道注「讀為佚」，清代王先謙也取「失音逸」。「佚」的聲旁就是「失」，人名只是記音，意思不受影響。本書照本字讀ㄕ。",
+     "gloss_en": "Possible loan: 失 → 佚. A person's name, Qin Shi. Usage: some texts write 佚, and several commentators read the name as Yi (ㄧˋ); this book reads the character as written, ㄕ."
+    },
+    {
+     "term": "弔",
+     "zhuyin": "ㄉㄧㄠˋ",
+     "pinyin": "diào",
+     "gloss": "祭奠死者、慰問喪家。",
+     "gloss_en": "To mourn, pay a condolence visit."
+    },
+    {
+     "term": "號",
+     "zhuyin": "ㄏㄠˊ",
+     "pinyin": "háo",
+     "gloss": "放聲大哭，讀ㄏㄠˊ，不讀ㄏㄠˋ。教育部此義正引本句。《釋文》：「戶羔反」。",
+     "gloss_en": "To wail aloud; read ㄏㄠˊ."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "郭象：「人弔亦弔，人號亦號。」秦失只是照著一般人的禮節做，心裡並不執著於悲傷。成玄英說老聃其實沒有生死可言，這裡說「死」，「蓋莊生寓言耳」。",
+   "commentary_en": "Guo Xiang: \"Others mourn, so he mourns too; others wail, so he wails too.\" Qin Shi simply goes along with ordinary custom without clinging to grief. Cheng Xuanying holds that Laozi was in truth beyond birth and death, and that speaking of his death here \"is only a parable of Master Zhuang's.\""
+  },
+  {
+   "id": "yangshengzhu-028",
+   "paragraph": 4,
+   "text": "弟子曰：「非夫子之友邪？」曰：「然。」",
+   "chars": [
+    {
+     "c": "弟",
+     "zhuyin": "ㄉㄧˋ",
+     "pinyin": "dì"
+    },
+    {
+     "c": "子",
+     "zhuyin": "ㄗˇ",
+     "pinyin": "zǐ"
+    },
+    {
+     "c": "曰",
+     "zhuyin": "ㄩㄝ",
+     "pinyin": "yuē"
+    },
+    {
+     "c": "：",
+     "zhuyin": ""
+    },
+    {
+     "c": "「",
+     "zhuyin": ""
+    },
+    {
+     "c": "非",
+     "zhuyin": "ㄈㄟ",
+     "pinyin": "fēi"
+    },
+    {
+     "c": "夫",
+     "zhuyin": "ㄈㄨ",
+     "pinyin": "fū"
+    },
+    {
+     "c": "子",
+     "zhuyin": "ㄗˇ",
+     "pinyin": "zǐ"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "友",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "邪",
+     "zhuyin": "ㄧㄝˊ",
+     "pinyin": "yé"
+    },
+    {
+     "c": "？",
+     "zhuyin": ""
+    },
+    {
+     "c": "」",
+     "zhuyin": ""
+    },
+    {
+     "c": "曰",
+     "zhuyin": "ㄩㄝ",
+     "pinyin": "yuē"
+    },
+    {
+     "c": "：",
+     "zhuyin": ""
+    },
+    {
+     "c": "「",
+     "zhuyin": ""
+    },
+    {
+     "c": "然",
+     "zhuyin": "ㄖㄢˊ",
+     "pinyin": "rán"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    },
+    {
+     "c": "」",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "弟子問：「他不是老師您的朋友嗎？」秦失說：「是的。」",
+   "english": "A disciple said, \"Was he not your friend, Master?\" \"He was,\" said Qin Shi.",
+   "notes": [
+    {
+     "term": "弟子",
+     "zhuyin": "ㄉㄧˋ ㄗˇ",
+     "pinyin": "dì zǐ",
+     "gloss": "成疏解作「門人」，即秦失的學生。宋末元初羅勉道則說是「老聃弟子問秦佚」，發問的是老聃的學生。",
+     "gloss_en": "A disciple; Cheng Xuanying takes him as Qin Shi's own student. Luo Miandao (late Song to early Yuan) says he is Laozi's disciple."
+    },
+    {
+     "term": "夫子",
+     "zhuyin": "ㄈㄨ ㄗˇ",
+     "pinyin": "fū zǐ",
+     "gloss": "老師，這裡是對秦失的敬稱。下文「夫子時也」的「夫子」則指老聃。",
+     "gloss_en": "Master. Usage: here it addresses Qin Shi; later in the passage 夫子 means Laozi."
+    },
+    {
+     "term": "邪",
+     "zhuyin": "ㄧㄝˊ",
+     "pinyin": "yé",
+     "gloss": "通假：邪 → 耶。句末疑問語氣詞，「……嗎？」讀ㄧㄝˊ，不讀ㄒㄧㄝˊ。「邪」平常是偏斜不正，這裡只借它的音。教育部辭典說同「耶」，正引本句。",
+     "gloss_en": "Loan character: 邪 → 耶. Final question particle, read ㄧㄝˊ. Usage: borrowed for sound only; nothing to do with \"crooked\". The dictionary quotes this line."
+    },
+    {
+     "term": "然",
+     "zhuyin": "ㄖㄢˊ",
+     "pinyin": "rán",
+     "gloss": "是的。",
+     "gloss_en": "Yes, it is so."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "郭象說弟子是「怪其不倚戶觀化，乃至三號也」。得道的朋友應該倚著門，靜觀生死的變化，秦失卻也哭了三聲，所以弟子起疑。",
+   "commentary_en": "Guo Xiang says the disciple \"finds it strange that he did not lean on the door and watch the transformation, but went so far as to wail three times.\" A friend in the Way ought to stand by calmly as life turns into death; instead Qin Shi wailed, and the disciple grows doubtful."
+  },
+  {
+   "id": "yangshengzhu-029",
+   "paragraph": 4,
+   "text": "「然則弔焉若此，可乎？」曰：「然。",
+   "chars": [
+    {
+     "c": "「",
+     "zhuyin": ""
+    },
+    {
+     "c": "然",
+     "zhuyin": "ㄖㄢˊ",
+     "pinyin": "rán"
+    },
+    {
+     "c": "則",
+     "zhuyin": "ㄗㄜˊ",
+     "pinyin": "zé"
+    },
+    {
+     "c": "弔",
+     "zhuyin": "ㄉㄧㄠˋ",
+     "pinyin": "diào"
+    },
+    {
+     "c": "焉",
+     "zhuyin": "ㄧㄢ",
+     "pinyin": "yān"
+    },
+    {
+     "c": "若",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "此",
+     "zhuyin": "ㄘˇ",
+     "pinyin": "cǐ"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě"
+    },
+    {
+     "c": "乎",
+     "zhuyin": "ㄏㄨ",
+     "pinyin": "hū"
+    },
+    {
+     "c": "？",
+     "zhuyin": ""
+    },
+    {
+     "c": "」",
+     "zhuyin": ""
+    },
+    {
+     "c": "曰",
+     "zhuyin": "ㄩㄝ",
+     "pinyin": "yuē"
+    },
+    {
+     "c": "：",
+     "zhuyin": ""
+    },
+    {
+     "c": "「",
+     "zhuyin": ""
+    },
+    {
+     "c": "然",
+     "zhuyin": "ㄖㄢˊ",
+     "pinyin": "rán"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "弟子問：「既然這樣，像這樣弔唁他，可以嗎？」秦失說：「可以。",
+   "english": "\"Then is it right to mourn him like this?\" \"It is.",
+   "notes": [
+    {
+     "term": "然則",
+     "zhuyin": "ㄖㄢˊ ㄗㄜˊ",
+     "pinyin": "rán zé",
+     "gloss": "既然這樣，那麼。",
+     "gloss_en": "\"If so, then…\". Usage: 然 \"it being so\" + 則 \"then\"."
+    },
+    {
+     "term": "焉",
+     "zhuyin": "ㄧㄢ",
+     "pinyin": "yān",
+     "gloss": "代詞，相當於「之」，指老聃。",
+     "gloss_en": "Him; here equivalent to 之."
+    },
+    {
+     "term": "若此",
+     "zhuyin": "ㄖㄨㄛˋ ㄘˇ",
+     "pinyin": "ruò cǐ",
+     "gloss": "像這樣。",
+     "gloss_en": "Like this."
+    },
+    {
+     "term": "然",
+     "zhuyin": "ㄖㄢˊ",
+     "pinyin": "rán",
+     "gloss": "可以。成疏：「然，猶可也。」",
+     "gloss_en": "Yes, it is permissible."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "郭象說秦失是「至人無情，與眾號耳」。他沒有一般人的哀情，只是跟著大家哭一哭，所以這樣弔唁也無妨。",
+   "commentary_en": "Guo Xiang says that Qin Shi is one of \"the utmost people, who have no such feelings; he only wails along with the crowd.\" He does not carry ordinary grief and merely joins in with others, so mourning in this way does no harm."
+  },
+  {
+   "id": "yangshengzhu-030",
+   "paragraph": 4,
+   "text": "始也，吾以為其人也，而今，非也。",
+   "chars": [
+    {
+     "c": "始",
+     "zhuyin": "ㄕˇ",
+     "pinyin": "shǐ"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "吾",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "其",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "今",
+     "zhuyin": "ㄐㄧㄣ",
+     "pinyin": "jīn"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "非",
+     "zhuyin": "ㄈㄟ",
+     "pinyin": "fēi"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "起初，我以為那些哭的人是他那一路的人，現在看來，並不是。",
+   "english": "At first I took them for his kind of people, but now I see they are not.",
+   "notes": [
+    {
+     "term": "始",
+     "zhuyin": "ㄕˇ",
+     "pinyin": "shǐ",
+     "gloss": "起初，指剛進去弔唁的時候。成疏：「秦失初始入弔」。",
+     "gloss_en": "At first, when he had just gone in."
+    },
+    {
+     "term": "以為",
+     "zhuyin": "ㄧˇ ㄨㄟˊ",
+     "pinyin": "yǐ wéi",
+     "gloss": "認為。",
+     "gloss_en": "To take to be, to think."
+    },
+    {
+     "term": "其人",
+     "zhuyin": "ㄑㄧˊ ㄖㄣˊ",
+     "pinyin": "qí rén",
+     "gloss": "他那一路的人。依成疏，指老聃的門人。見爭議說明。也有古本作「至人」，近人王叔岷、陳鼓應等採用。",
+     "gloss_en": "\"His people\". Usage: following Cheng Xuanying, true followers of Laozi; see the dispute note. An old copy has 至人 \"the utmost person\", which Wang Shumin, Chen Guying and other modern scholars adopt."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「其人」指誰，影響整段話在說什麼。成玄英認為指在場哭弔的人：秦失剛進去時，「謂哭者是方外門人，及見哀慟過，知非老君弟子也」，看到他們哀痛過度，才知道他們並不是老聃真正的弟子。郭象對這一句沒有注，但他在下文把過度的哀情歸因於老聃自己。宋末元初羅勉道與成玄英相近，說「吾以弟子為是老聃之徒，而今見其非也」。另一派認為「其人」就是老聃：宋代林希逸《莊子口義》說「吾始以老子為非常之人也，今因弔之，乃知其不為非常人也」；明代憨山德清也說原以為他是有道的人。清代王先謙則說「謂真人不死」，本以為老聃是不死的真人，如今看來並不是。文字上，宋代陳景元《闕誤》記文如海本「其人」作「至人」，近人奚侗、王叔岷、張默生、陳鼓應都採用，句意便明指老聃不是至人。本書白話依成玄英。",
+   "disputed_note_en": "Who 其人 \"his people / that person\" refers to decides what the whole speech is about. Cheng Xuanying takes it as the mourners present: when he first went in, Qin Shi \"supposed that those weeping were followers from beyond the bounds of convention; but when he saw that their grief went too far, he knew they were not disciples of Lord Lao.\" Guo Xiang leaves no note on this line, but further on he traces the excessive grief to Laozi himself. Luo Miandao (late Song to early Yuan) is close to Cheng: \"I took the disciples to be true followers of Laozi, and now I see they are not.\" Others take 其人 to be Laozi himself. Lin Xiyi (Song) says \"at first I took Laozi for an extraordinary man; now, having come to mourn him, I know he was not one\", and Hanshan Deqing (Ming) likewise says that Qin Shi had thought him a man of the Way. Wang Xianqian (Qing) says \"it means that the true man does not die\": he had thought Laozi was such a deathless true man, and now sees that he was not. There is also a textual variant: Chen Jingyuan (Song) records that Wen Ruhai's copy has 至人 \"the utmost person\" for 其人, and the modern scholars Xi Tong, Wang Shumin, Zhang Mosheng and Chen Guying adopt it, which makes the line say outright that Laozi was not an utmost person. Our 白話 follows Cheng Xuanying."
+  },
+  {
+   "id": "yangshengzhu-031",
+   "paragraph": 4,
+   "text": "向吾入而弔焉，有老者哭之，如哭其子，少者哭之，如哭其母。",
+   "chars": [
+    {
+     "c": "向",
+     "zhuyin": "ㄒㄧㄤˋ",
+     "pinyin": "xiàng"
+    },
+    {
+     "c": "吾",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "入",
+     "zhuyin": "ㄖㄨˋ",
+     "pinyin": "rù"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "弔",
+     "zhuyin": "ㄉㄧㄠˋ",
+     "pinyin": "diào"
+    },
+    {
+     "c": "焉",
+     "zhuyin": "ㄧㄢ",
+     "pinyin": "yān"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "老",
+     "zhuyin": "ㄌㄠˇ",
+     "pinyin": "lǎo"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "哭",
+     "zhuyin": "ㄎㄨ",
+     "pinyin": "kū"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "如",
+     "zhuyin": "ㄖㄨˊ",
+     "pinyin": "rú"
+    },
+    {
+     "c": "哭",
+     "zhuyin": "ㄎㄨ",
+     "pinyin": "kū"
+    },
+    {
+     "c": "其",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "子",
+     "zhuyin": "ㄗˇ",
+     "pinyin": "zǐ"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "少",
+     "zhuyin": "ㄕㄠˋ",
+     "pinyin": "shào"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "哭",
+     "zhuyin": "ㄎㄨ",
+     "pinyin": "kū"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "如",
+     "zhuyin": "ㄖㄨˊ",
+     "pinyin": "rú"
+    },
+    {
+     "c": "哭",
+     "zhuyin": "ㄎㄨ",
+     "pinyin": "kū"
+    },
+    {
+     "c": "其",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "母",
+     "zhuyin": "ㄇㄨˇ",
+     "pinyin": "mǔ"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "剛才我進去弔唁，看見有老年人哭他，像哭自己的孩子；有年輕人哭他，像哭自己的母親。",
+   "english": "Just now when I went in to mourn, there were old people weeping for him as if weeping for their own child, and young people weeping for him as if weeping for their own mother.",
+   "notes": [
+    {
+     "term": "向",
+     "zhuyin": "ㄒㄧㄤˋ",
+     "pinyin": "xiàng",
+     "gloss": "剛才。教育部釋為「方才、剛才」。",
+     "gloss_en": "Just now, a moment ago."
+    },
+    {
+     "term": "少者",
+     "zhuyin": "ㄕㄠˋ ㄓㄜˇ",
+     "pinyin": "shào zhě",
+     "gloss": "年輕人。「少」讀ㄕㄠˋ。《釋文》：「詩照反」。",
+     "gloss_en": "The young. Usage: 少 is read ㄕㄠˋ."
+    },
+    {
+     "term": "哭之",
+     "zhuyin": "ㄎㄨ ㄓ",
+     "pinyin": "kū zhī",
+     "gloss": "為他哭。「之」指老聃。",
+     "gloss_en": "To weep for him (Laozi)."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": ""
+  },
+  {
+   "id": "yangshengzhu-032",
+   "paragraph": 4,
+   "text": "彼其所以會之，必有不蘄言而言，不蘄哭而哭者，",
+   "chars": [
+    {
+     "c": "彼",
+     "zhuyin": "ㄅㄧˇ",
+     "pinyin": "bǐ"
+    },
+    {
+     "c": "其",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "所",
+     "zhuyin": "ㄙㄨㄛˇ",
+     "pinyin": "suǒ"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "會",
+     "zhuyin": "ㄏㄨㄟˋ",
+     "pinyin": "huì"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "必",
+     "zhuyin": "ㄅㄧˋ",
+     "pinyin": "bì"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "蘄",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "言",
+     "zhuyin": "ㄧㄢˊ",
+     "pinyin": "yán"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "言",
+     "zhuyin": "ㄧㄢˊ",
+     "pinyin": "yán"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "蘄",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "哭",
+     "zhuyin": "ㄎㄨ",
+     "pinyin": "kū"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "哭",
+     "zhuyin": "ㄎㄨ",
+     "pinyin": "kū"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "那些人之所以聚集到這裡來，一定是有沒人請求就說出來的話，有沒人要求就哭出來的淚。",
+   "english": "For them to gather here as they do, there must have been words spoken that no one had asked for, and tears wept that no one had asked for.",
+   "notes": [
+    {
+     "term": "彼其",
+     "zhuyin": "ㄅㄧˇ ㄑㄧˊ",
+     "pinyin": "bǐ qí",
+     "gloss": "他們。「彼」，成疏：「彼，眾人也。」見爭議說明。",
+     "gloss_en": "They. Usage: Cheng Xuanying takes 彼 as the crowd of mourners; see the dispute note."
+    },
+    {
+     "term": "會",
+     "zhuyin": "ㄏㄨㄟˋ",
+     "pinyin": "huì",
+     "gloss": "聚集。成疏：「眾來聚會，號哭悲慟」。",
+     "gloss_en": "To gather, come together."
+    },
+    {
+     "term": "蘄",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "通假：蘄 → 祈。求、要求，與上文「不蘄畜乎樊中」的「蘄」相同。「不蘄言而言」＝沒有人請求，卻說了。",
+     "gloss_en": "Loan character: 蘄 → 祈. To seek, ask for, as above. Usage: 不蘄言而言 = \"to speak though no one asked for it\"."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "眾人為什麼哭得這樣傷心，責任在誰，郭象和成玄英看法不同。郭象怪的是老聃：「嫌其先物施惠，不在理上住，故致此甚愛也」，他生前先向人施恩，沒有守住自然之理，才招來這樣深的愛。成玄英則說：「彼，眾人也」；聖人只是「物感斯應」，「不待勤求，為其演說」，這就是「不蘄言而言」；他死後眾人自動聚來痛哭，這就是「不蘄哭而哭」。依他看，聖人並沒有過失，是眾人「凡情執滯，妄見死生」，自己放不下。宋代以後多把說話和哭泣都看作弔喪的人：林希逸《莊子口義》說老聃「有以感會門弟子之心」，所以他們的話和哭都「不期然而然」，宋末元初羅勉道也說「會猶感也」，明代憨山德清說是「中心有不能自已者」。清代王先謙《莊子集解》又換一種講法：「會，交際。言，稱譽」，是老聃與人交往時不求稱讚而人自然稱讚，不求人哭而人自然哭。本書白話依成玄英。",
+   "disputed_note_en": "Guo Xiang and Cheng Xuanying disagree about why the people weep so bitterly and who is to blame. Guo Xiang faults Laozi: Qin Shi \"dislikes that he bestowed kindness ahead of things and did not rest in the pattern, and so brought on this excessive love.\" By reaching out with favors during his life instead of keeping to the natural pattern, Laozi drew such deep attachment on himself. Cheng Xuanying says instead: \"彼 means the crowd.\" The sage merely \"responds as things stir him\" and \"expounds for them without waiting to be earnestly begged\": these are the words no one asked for. At his death the crowd came of itself to weep: these are the tears no one asked for. For Cheng the sage is not at fault; it is the crowd's \"ordinary feeling, clinging and stuck, falsely seeing death and life,\" that cannot let go. From the Song on, most take both the speaking and the weeping as the mourners'. Lin Xiyi (Song) says that Laozi \"had something that moved the hearts of his disciples\", so that their words and tears came \"without their intending it\"; Luo Miandao (late Song to early Yuan) also says \"會 is like 感 (to move)\"; and Hanshan Deqing (Ming) says \"there was something in their hearts they could not hold back\". Wang Xianqian (Qing) explains it differently again: \"會 means dealings with people; 言 means praise\": in his dealings Laozi did not seek praise, yet people praised him, and did not seek tears, yet people wept. Our 白話 follows Cheng Xuanying."
+  },
+  {
+   "id": "yangshengzhu-033",
+   "paragraph": 4,
+   "text": "是遁天倍情，忘其所受，古者謂之遁天之刑。",
+   "chars": [
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "遁",
+     "zhuyin": "ㄉㄨㄣˋ",
+     "pinyin": "dùn"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "倍",
+     "zhuyin": "ㄅㄟˋ",
+     "pinyin": "bèi"
+    },
+    {
+     "c": "情",
+     "zhuyin": "ㄑㄧㄥˊ",
+     "pinyin": "qíng"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "忘",
+     "zhuyin": "ㄨㄤˋ",
+     "pinyin": "wàng"
+    },
+    {
+     "c": "其",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "所",
+     "zhuyin": "ㄙㄨㄛˇ",
+     "pinyin": "suǒ"
+    },
+    {
+     "c": "受",
+     "zhuyin": "ㄕㄡˋ",
+     "pinyin": "shòu"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "古",
+     "zhuyin": "ㄍㄨˇ",
+     "pinyin": "gǔ"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "謂",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "遁",
+     "zhuyin": "ㄉㄨㄣˋ",
+     "pinyin": "dùn"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "刑",
+     "zhuyin": "ㄒㄧㄥˊ",
+     "pinyin": "xíng"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "這是逃離天性，加添俗情，忘記了自己所稟受的本分，古人把這叫做逃離天性的刑罰。",
+   "english": "This is to flee Heaven and pile on feeling, and to forget what one was given. The ancients called it the punishment of fleeing Heaven.",
+   "notes": [
+    {
+     "term": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì",
+     "gloss": "代詞「這」。成疏：「是，指斥哭人也」，指責的是那些哭的人。",
+     "gloss_en": "This. Usage: Cheng Xuanying says it points in reproach at the mourners."
+    },
+    {
+     "term": "遁天",
+     "zhuyin": "ㄉㄨㄣˋ ㄊㄧㄢ",
+     "pinyin": "dùn tiān",
+     "gloss": "逃離天性。成疏：「言逃遁天然之性」。《釋文》作「遯天」，「又作遁」。",
+     "gloss_en": "To flee from Heaven, from one's natural state."
+    },
+    {
+     "term": "倍情",
+     "zhuyin": "ㄅㄟˋ ㄑㄧㄥˊ",
+     "pinyin": "bèi qíng",
+     "gloss": "或通假：倍 → 背。兩種讀法，都讀ㄅㄟˋ。一、照「加倍」解：成疏「倍，加也」，加添俗情；《釋文》「音裴，加也」；本書依此。二、讀作「背」，違背：《釋文》「又布對反，本又作背」；宋代林希逸「倍與背同」，羅勉道解作「違背真情」。「倍」字本身就有違反的意思（教育部辭典引《說文》：「倍，反也」），古書常用「倍」寫「背」，所以第二說也很有力。「情」的意思跟著變：前者是世俗的哀情，後者是真情實理。見爭議說明。明代憨山德清也解作「違背」。",
+     "gloss_en": "Possible loan: 倍 → 背. To add to the feelings (Cheng Xuanying and this book), or to turn one's back on what is true (背情: Lin Xiyi, Luo Miandao). Usage: read ㄅㄟˋ either way; early texts often write 倍 for 背. See the dispute note. Hanshan Deqing (Ming) agrees with the second."
+    },
+    {
+     "term": "所受",
+     "zhuyin": "ㄙㄨㄛˇ ㄕㄡˋ",
+     "pinyin": "suǒ shòu",
+     "gloss": "從天所稟受的本分。郭象：「天性所受，各有本分，不可逃，亦不可加。」",
+     "gloss_en": "What one has received from Heaven, one's allotted portion."
+    },
+    {
+     "term": "刑",
+     "zhuyin": "ㄒㄧㄥˊ",
+     "pinyin": "xíng",
+     "gloss": "刑罰。這裡不是官府的刑罰，而是哀痛本身的折磨。",
+     "gloss_en": "Punishment. Usage: not a legal penalty; the grief itself is the torment."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這裡有兩處不同。一、責備的是誰。郭象說：「感物大深，不止於當，遁天者也」，指老聃感動人太深，超過了恰當的分寸。成玄英在後文公開反駁：「子玄此注，失之遠矣」（子玄是郭象的字），並說「遁天之刑，屬在哀慟之徒，非關老君也」，受責備的是哀痛過度的人，與老聃無關。後世仍然兩分：宋代林希逸、明代憨山德清怪老聃不能忘情，宋末元初羅勉道則怪哭喪的弟子。清代王先謙《莊子集解》更提出相反的看法，說「『遁天刑』是讚語，舊解並誤」：這話是稱讚，不是責備。二、「倍」字。成玄英說：「倍，加也」，是加添俗情；《釋文》除「加也」之外，又記「本又作背」，那就是違背，「倍情」成了違背真情實理；林希逸說「倍與背同」，羅勉道說「違背真情」，憨山德清說「與悖同」，後世主要注家多取這一義。本書白話兩處都依成玄英。",
+   "disputed_note_en": "There are two differences here. First, who is being blamed. Guo Xiang says: \"to move things too deeply and not stop at what is fitting is to flee Heaven,\" meaning that Laozi stirred people too deeply, beyond the proper measure. Cheng Xuanying openly rebuts this further on: \"this note of Zixuan's misses by far\" (Zixuan is Guo Xiang's courtesy name), and says that \"the punishment of fleeing Heaven belongs to those who grieve and wail; it has nothing to do with Lord Lao.\" The ones blamed are those whose grief is excessive, not Laozi. Later readers stay divided: Lin Xiyi (Song) and Hanshan Deqing (Ming) blame Laozi for not being able to forget feeling, while Luo Miandao (late Song to early Yuan) blames the weeping disciples. Wang Xianqian (Qing) even proposes the opposite: \"'fleeing Heaven's punishment' is a phrase of praise; the old explanations are all wrong\". Second, the character 倍. Cheng Xuanying says \"倍 means to add,\" to pile on worldly feeling. The Shiwen gives \"to add\" as well, but also records that \"another text has 背,\" to turn one's back on, so that 倍情 would mean going against what is truly so. Lin Xiyi says \"倍 is the same as 背\", Luo Miandao says \"to go against true feeling\", and Hanshan Deqing says \"the same as 悖\" (to go against); this is what most of the main later commentators choose. Our 白話 follows Cheng Xuanying on both points.",
+   "commentary": "成玄英：「哀樂經懷，心靈困苦，有同捶楚，寧非刑戮。」哀樂壓在心上，痛苦得像受鞭打一樣，這就是刑罰，不必等官府來執行。",
+   "commentary_en": "Cheng Xuanying: \"When grief and joy pass through the breast, the spirit suffers as if beaten with rods; is this not a punishment?\" Weighed down by grief and joy, the heart hurts as if whipped; that is already the penalty, with no court needed to carry it out."
+  },
+  {
+   "id": "yangshengzhu-034",
+   "paragraph": 4,
+   "text": "適來，夫子時也；適去，夫子順也；",
+   "chars": [
+    {
+     "c": "適",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "來",
+     "zhuyin": "ㄌㄞˊ",
+     "pinyin": "lái"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "夫",
+     "zhuyin": "ㄈㄨ",
+     "pinyin": "fū"
+    },
+    {
+     "c": "子",
+     "zhuyin": "ㄗˇ",
+     "pinyin": "zǐ"
+    },
+    {
+     "c": "時",
+     "zhuyin": "ㄕˊ",
+     "pinyin": "shí"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "；",
+     "zhuyin": ""
+    },
+    {
+     "c": "適",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "去",
+     "zhuyin": "ㄑㄩˋ",
+     "pinyin": "qù"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "夫",
+     "zhuyin": "ㄈㄨ",
+     "pinyin": "fū"
+    },
+    {
+     "c": "子",
+     "zhuyin": "ㄗˇ",
+     "pinyin": "zǐ"
+    },
+    {
+     "c": "順",
+     "zhuyin": "ㄕㄨㄣˋ",
+     "pinyin": "shùn"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "；",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "正好來了，是老師應時而生；正好去了，是老師順理而死。",
+   "english": "Just so he came: the Master was meeting his time. Just so he went: the Master was following the course of things.",
+   "notes": [
+    {
+     "term": "適",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì",
+     "gloss": "恰好、偶然。成疏：「適爾生來」。",
+     "gloss_en": "Just then, as it happened."
+    },
+    {
+     "term": "來、去",
+     "zhuyin": "ㄌㄞˊ、ㄑㄩˋ",
+     "pinyin": "lái qù",
+     "gloss": "來到世上、離開世間，指生與死。",
+     "gloss_en": "To come and to go: birth and death."
+    },
+    {
+     "term": "夫子",
+     "zhuyin": "ㄈㄨ ㄗˇ",
+     "pinyin": "fū zǐ",
+     "gloss": "指老聃。成疏：「夫子者，是老君也。」",
+     "gloss_en": "The Master, here Laozi."
+    },
+    {
+     "term": "時",
+     "zhuyin": "ㄕˊ",
+     "pinyin": "shí",
+     "gloss": "時機到了，作動詞用。郭象：「時自生也」。",
+     "gloss_en": "It was the time for it. Usage: a noun used as a predicate."
+    },
+    {
+     "term": "順",
+     "zhuyin": "ㄕㄨㄣˋ",
+     "pinyin": "shùn",
+     "gloss": "順應自然之理。郭象：「理當死也」。",
+     "gloss_en": "To go along with the natural course."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "成玄英：「適爾生來，皆應時而降誕；蕭然死去，亦順理而反真耳。」生是應時而來，死是順理而歸，來去都沒有什麼可以執著的。",
+   "commentary_en": "Cheng Xuanying: \"As it happens he is born, always coming down into the world when it is time; freely he dies, likewise following the pattern and returning to the true.\" Birth comes in its time and death follows the pattern; in neither is there anything to cling to."
+  },
+  {
+   "id": "yangshengzhu-035",
+   "paragraph": 4,
+   "text": "安時而處順，哀樂不能入也，古者謂是帝之縣解。」",
+   "chars": [
+    {
+     "c": "安",
+     "zhuyin": "ㄢ",
+     "pinyin": "ān"
+    },
+    {
+     "c": "時",
+     "zhuyin": "ㄕˊ",
+     "pinyin": "shí"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "處",
+     "zhuyin": "ㄔㄨˇ",
+     "pinyin": "chǔ"
+    },
+    {
+     "c": "順",
+     "zhuyin": "ㄕㄨㄣˋ",
+     "pinyin": "shùn"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "哀",
+     "zhuyin": "ㄞ",
+     "pinyin": "āi"
+    },
+    {
+     "c": "樂",
+     "zhuyin": "ㄌㄜˋ",
+     "pinyin": "lè"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "能",
+     "zhuyin": "ㄋㄥˊ",
+     "pinyin": "néng"
+    },
+    {
+     "c": "入",
+     "zhuyin": "ㄖㄨˋ",
+     "pinyin": "rù"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "古",
+     "zhuyin": "ㄍㄨˇ",
+     "pinyin": "gǔ"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "謂",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi"
+    },
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "帝",
+     "zhuyin": "ㄉㄧˋ",
+     "pinyin": "dì"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "縣",
+     "zhuyin": "ㄒㄩㄢˊ",
+     "pinyin": "xuán"
+    },
+    {
+     "c": "解",
+     "zhuyin": "ㄐㄧㄝˇ",
+     "pinyin": "jiě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    },
+    {
+     "c": "」",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "安於時機，順應變化，哀傷與歡樂就都進不到心裡，古人把這叫做天然的解脫，像解開了懸吊的繩索。」",
+   "english": "Rest in the time and abide in following the course, and neither sorrow nor joy can enter. The ancients called this Heaven's release from hanging.\"",
+   "notes": [
+    {
+     "term": "處",
+     "zhuyin": "ㄔㄨˇ",
+     "pinyin": "chǔ",
+     "gloss": "居處、置身於，讀ㄔㄨˇ。成語「安時處順」出自這裡。",
+     "gloss_en": "To dwell in, abide by; read ㄔㄨˇ. Usage: source of the idiom 安時處順, to be content with one's time and follow the course of things."
+    },
+    {
+     "term": "哀樂",
+     "zhuyin": "ㄞ ㄌㄜˋ",
+     "pinyin": "āi lè",
+     "gloss": "悲哀與歡樂。「樂」讀ㄌㄜˋ。《釋文》：「音洛」。",
+     "gloss_en": "Sorrow and joy; 樂 is read ㄌㄜˋ."
+    },
+    {
+     "term": "帝",
+     "zhuyin": "ㄉㄧˋ",
+     "pinyin": "dì",
+     "gloss": "天。成疏：「帝者，天也。」",
+     "gloss_en": "Heaven. Usage: not a human emperor."
+    },
+    {
+     "term": "縣解",
+     "zhuyin": "ㄒㄩㄢˊ ㄐㄧㄝˇ",
+     "pinyin": "xuán jiě",
+     "gloss": "古今字：縣 → 懸。解開懸吊。「縣」讀ㄒㄩㄢˊ，不讀ㄒㄧㄢˋ。「縣」本來就是懸掛的意思；後來多借去指行政區的「縣」，才加「心」另造「懸」字。證據：《釋文》：「音玄」；教育部辭典「縣」讀ㄒㄩㄢˊ時解作「繫、掛」，同「懸」；宋代林希逸的本子就寫「帝之懸解」。「解」《釋文》「音蟹」，今依教育部「打開、鬆開、鬆脫」一義讀ㄐㄧㄝˇ。人被生死哀樂牽繫，像被吊起來一樣；不再牽繫，就是解開了。",
+     "gloss_en": "Older form: 縣 → 懸. Release from being hung up; 縣 is read ㄒㄩㄢˊ, not ㄒㄧㄢˋ. Usage: 縣 first meant \"to hang\"; once it was used for \"county\", 懸 was made for the old sense. Being tied to life and death is pictured as hanging by a cord."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「縣解」指什麼，古注不同。郭象說：「以有係者為縣，則無係者縣解也」，心裡有牽繫就是懸吊，沒有牽繫就是解脫；成玄英說：「無死無生者縣解也」，不被生死牽住，活著時就能做到。《釋文》引崔譔卻說：「以生為縣以死為解」，活著就是被吊著，死了才是解開。依前說，解脫在於心境；依崔譔，解脫就是死亡。後世多從前說：宋代林希逸《莊子口義》說連天帝也不能「以死生係著我」，明代憨山德清說性被形體牽繫，「如人之倒懸」，超然順化就解開了，清代王先謙說「冥情任運，是天之縣解也」；近人王叔岷也認為這話兼指生與死。本書白話依郭、成。",
+   "disputed_note_en": "Early commentators disagree on what 縣解 \"release from hanging\" is. Guo Xiang says: \"if having ties is to be hung up, then having no ties is release from hanging\": a heart that is tied to things is suspended, and one without ties is free. Cheng Xuanying says: \"to be without death and without life is release from hanging\": not being held by life and death, which can be attained while alive. But the Shiwen quotes Cui Zhuan: \"he takes life as the hanging and death as the release\": to live is to be strung up, and only dying lets one down. In the first reading release is a state of mind; in Cui Zhuan's it is death itself. Later readers mostly follow the first: Lin Xiyi (Song) says that not even the Lord of Heaven can \"tie me down with death and life\"; Hanshan Deqing (Ming) says that our nature, bound to the body, is \"like a person hanging upside down\", and going along with change sets it loose; Wang Xianqian (Qing) says \"to still one's feelings and let things run their course is Heaven's release\"; and the modern scholar Wang Shumin holds that it covers both living and dying. Our 白話 follows Guo and Cheng.",
+   "commentary": "郭象：「縣解而性命之情得矣。此養生之要也。」解開了牽繫，性命的真實就都得到了，這正是養生的要點。",
+   "commentary_en": "Guo Xiang: \"With the release from hanging, the true condition of one's nature and life is attained. This is the essence of nurturing life.\" Once the ties are undone one has life as it really is, and that is what nurturing life comes down to."
+  },
+  {
+   "id": "yangshengzhu-036",
+   "paragraph": 4,
+   "text": "指窮於為薪，火傳也，不知其盡也。",
+   "chars": [
+    {
+     "c": "指",
+     "zhuyin": "ㄓˇ",
+     "pinyin": "zhǐ"
+    },
+    {
+     "c": "窮",
+     "zhuyin": "ㄑㄩㄥˊ",
+     "pinyin": "qióng"
+    },
+    {
+     "c": "於",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "薪",
+     "zhuyin": "ㄒㄧㄣ",
+     "pinyin": "xīn"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "火",
+     "zhuyin": "ㄏㄨㄛˇ",
+     "pinyin": "huǒ"
+    },
+    {
+     "c": "傳",
+     "zhuyin": "ㄔㄨㄢˊ",
+     "pinyin": "chuán"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "其",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "盡",
+     "zhuyin": "ㄐㄧㄣˋ",
+     "pinyin": "jìn"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "手指盡了把柴薪往前添的本分，火就傳了下去，人們卻不知道前一刻的火其實已經盡了。",
+   "english": "The fingers do all they can in feeding the firewood forward, and the fire is passed on; yet people do not know that the fire of a moment ago has ended.",
+   "notes": [
+    {
+     "term": "指",
+     "zhuyin": "ㄓˇ",
+     "pinyin": "zhǐ",
+     "gloss": "或通假：指 → 脂。一、照本字，讀ㄓˇ，手指：郭象「前薪以指」，指添柴的手指，本書依此；清代俞樾也讀作手指，解為用手指取柴；王先謙則說「以指析木為薪」。二、近人朱桂曜認為通「脂」（ㄓ），指柴上照明的油脂：兩字聲旁都是「旨」，油脂燒完，火仍傳下去，文意較順，聞一多也採用；但郭注、成疏、《釋文》和清代各家都沒有這種說法。見爭議說明。",
+     "gloss_en": "Possible loan: 指 → 脂. Fingers, those that feed the fire (Guo Xiang and this book). Usage: the modern scholars Zhu Guiyao and Wen Yiduo read 脂 \"fat, resin\" (same phonetic 旨), the fuel that burns away; no traditional commentator consulted here says so. See the dispute note."
+    },
+    {
+     "term": "窮",
+     "zhuyin": "ㄑㄩㄥˊ",
+     "pinyin": "qióng",
+     "gloss": "盡，這裡是盡到、做到底。郭象：「窮，盡也」。",
+     "gloss_en": "To exhaust; here, to do to the full."
+    },
+    {
+     "term": "為薪",
+     "zhuyin": "ㄨㄟˊ ㄒㄧㄣ",
+     "pinyin": "wéi xīn",
+     "gloss": "把柴薪往前推。郭象：「為薪，猶前薪也。」「為」讀ㄨㄟˊ，《釋文》：「如字絕句為猶前也」，並在「薪」字斷句。",
+     "gloss_en": "To push the firewood forward. Usage: Guo Xiang glosses 為 as 前 \"to move forward\"; read ㄨㄟˊ."
+    },
+    {
+     "term": "傳",
+     "zhuyin": "ㄔㄨㄢˊ",
+     "pinyin": "chuán",
+     "gloss": "延續、傳遞，讀ㄔㄨㄢˊ。《釋文》：「傳者相傳繼續也」。成語「薪盡火傳」「薪火相傳」出自這一句，今天多用來比喻學問、文化代代相承。",
+     "gloss_en": "To pass on, continue; read ㄔㄨㄢˊ. Usage: source of the idioms 薪盡火傳 and 薪火相傳, now used of learning and culture handed down."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這句有兩處歧解。一、「指」。郭象說：「前薪以指，指盡前薪之理，故火傳而不滅」，是用手指不斷把柴往前添，火就延續不斷；成玄英也說是用手往前添柴，「前薪雖盡，後薪以續」。宋代林希逸《莊子口義》把「指」當動詞：「指其薪而觀之，則薪有窮盡之時」；宋末元初羅勉道說是用手指去數柴，「薪多而指有窮盡」，明代焦竑同。清代俞樾（郭慶藩《莊子集釋》引）說「指窮於取薪也」，用手去取柴，總有供不上的時候，近人王叔岷贊同。近人朱桂曜則認為「指」借為「脂」（ㄓ），指點燈燭用的油脂，油脂燒盡了，火仍然傳下去，聞一多也採用。二、「不知其盡」。林希逸、明代憨山德清、王先謙都讀作火永遠不會窮盡：王先謙說「薪有窮，火無盡」，比喻形體會死而精神長存，王叔岷也這樣講。郭象卻說「前火非後火」，「世豈知其盡而更生哉」，成玄英也說「昨日之我，於今已盡」，是說前一刻的火（與我）已經盡了又重新生出，世人卻沒有察覺。羅勉道、焦竑也讀作火會燒盡，人卻不知道它隨時會盡，比喻人沒有不死的。本書白話「指」依郭象，「不知其盡」依郭、成。",
+   "disputed_note_en": "This line is read differently at two points. First, 指. Guo Xiang says: \"one moves the firewood forward with the fingers; the fingers fulfill the pattern of moving it forward, and so the fire passes on and does not go out.\" That is, the fingers keep feeding the wood, and so the fire continues unbroken. Cheng Xuanying too speaks of moving the wood forward by hand, and says \"though the earlier firewood is used up, the later firewood continues it\". Lin Xiyi (Song) takes 指 as a verb, \"to point\": \"point at the firewood and look, and there is a time when the wood is used up\". Luo Miandao (late Song to early Yuan) takes it as counting the sticks on one's fingers, \"the sticks are many and the fingers run out\", and Jiao Hong (Ming) says the same. Yu Yue (Qing, quoted by Guo Qingfan) says \"the fingers reach their limit in fetching firewood\": wood fetched by hand can never keep up; the modern scholar Wang Shumin agrees. The modern scholar Zhu Guiyao holds that 指 stands for 脂 (ㄓ) \"fat\", the fat burned in lamps and torches: the fat burns away while the fire is still passed on; Wen Yiduo adopts this too. Second, 不知其盡. Lin Xiyi, Hanshan Deqing (Ming) and Wang Xianqian (Qing) read it as \"the fire never comes to an end\": in Wang's words, \"the wood has an end, the fire has none\", a figure for the body that dies and the spirit that lasts. Wang Shumin reads it this way too. But Guo Xiang says \"the earlier fire is not the later fire\" and \"how would the world know that it has ended and been born anew?\", and Cheng Xuanying says \"the I of yesterday has already ended today\": the fire (and the self) of a moment ago has ended and arisen afresh, and people do not notice. Luo Miandao and Jiao Hong also read it as a fire that does burn out, while people do not know that it may end at any moment: a figure for the fact that everyone dies. Our 白話 follows Guo Xiang on 指, and Guo and Cheng on 不知其盡.",
+   "commentary": "郭象：「心得納養之中，故命續而不絕；明夫養生乃生之所以生也。」添柴使火延續，正如養生使生命延續。成玄英主張把這一句和上面老聃的一段合起來看，說「指窮合於老君」。",
+   "commentary_en": "Guo Xiang: \"The heart hits the right measure in taking in nourishment, and so life continues and is not cut off; this makes clear that nurturing life is that by which life lives.\" Feeding the wood keeps the fire going, just as nurturing life keeps life going. Cheng Xuanying holds that this line should be read together with the story of Laozi above: \"the 'fingers' passage joins with Lord Lao.\""
+  }
+ ],
+ "paragraph_count": 4
+}

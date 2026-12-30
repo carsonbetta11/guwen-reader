@@ -1,0 +1,302 @@
+# 莊子 Reader — Annotation Guide
+
+This file is the single source of truth for every chapter in the reader. Read it, and the existing chapter JSON, before adding anything. When Chris gives feedback that should apply from now on, update this guide in the same change.
+
+Reader: Chris reads modern Traditional Chinese at about C1 (NTU, Taiwan conventions), is a Taoist, and is a novice in classical Chinese who cannot check glosses themself. Accuracy has to come from the process below, not from them.
+
+**Everything Chris has asked for so far** (details in the sections named):
+- Classical text with Taiwan zhuyin (教育部 readings) to the right of each character; pinyin above, derived from the verified zhuyin; 標音 switches 注 / 拼 / 關 (§4, §4a, §9).
+- Sidebar per sentence: 原文, 白話, English, 字詞 (Chinese gloss + English definition and usage, example quotes not translated), 爭議 (Chinese + full English), 注疏 (Chinese + full English) (§5, §6).
+- Every loan character (通假字) is labelled the same way, read as the word meant, and explained in detail in 字詞; the classical text itself is never changed (Chris, 2026-12-28) (§5a).
+- Later well-known readings, premodern and modern, are included and credited by name; no unnamed 「後世有學者」 (Chris, 2026-12-28) (§3a, §6).
+- One English translation, written fresh; never copy modern translations (§3, §5).
+- General dictionary card (字卡) for every character on double-click (mouse) or a single tap (phone and tablet), in the main text and the sidebar 原文 (§9 has the exact rules; the card never covers the character): all readings and senses from the 教育部 dictionary with English, not tied to the passage (§9, §10).
+- Sidebar 複製 (copies the classical sentence with punctuation, no zhuyin) and 繁/简 (sidebar only; the main text always stays Traditional) (§9).
+- Pinned sentence shows only a quiet outline, no 已固定 label. No filler or hint text anywhere in the UI (§9).
+- Mobile: the panel is a bottom sheet whose border never gets cut off; content scrolls inside it; a centred down arrow at the top closes it (§9).
+- Keep explanations to Chris short; never ask them to run code. One chapter per thread, sources processed by scripts, annotation and review by subagents (§8).
+
+## 1. Files
+
+```
+index.html                 the reader (do not edit to add a chapter)
+fonts/tw-kai-subset.woff2  TW-Kai (全字庫正楷體) subset to the characters in use; REGENERATE with every chapter (§8 step 7)
+chapters/index.json        manifest: all seven Inner Chapters; "file": null = not added yet (shown greyed)
+chapters/0N-<id>.json      one data file per chapter
+lib/opencc-t2cn.js         OpenCC converter (opencc-js 1.4.2, MIT) for the sidebar 繁/简 switch; loaded only when 简 is chosen
+chapters/dict.json         字卡: one general dictionary card per character used in any chapter (shared by all chapters)
+ANNOTATION_GUIDE.md        this guide
+src/                       authoring source and scripts (NOT loaded by the page; see "Self-contained rule" below)
+  01-xiaoyaoyou.txt        authoring source of chapter 1, the format model (0N-<id>.txt for later chapters; 02-qiwulun.txt added 2026-12-02, 03-yangshengzhu.txt and 04-renjianshi.txt added 2026-12-24)
+  01-xiaoyaoyou.han.txt    bare Han characters of chapter 1, for the source check
+  meta-01.json             chapter metadata (title, sources line); meta-0N.json for later chapters
+  build.py  pinyin.py  check_pinyin.py   .txt -> chapter JSON, zhuyin->pinyin, independent pinyin check
+  check_zhuyin.py          lists every (character, zhuyin) pair that is not a 教育部 reading (§4)
+  check_loans.py           checks the 通假 labels, lists possible misses; --table prints every pair (§5a)
+  sc_chars.js              lists the simplified characters the 简 sidebar can show (feeds subset_font.py; run first)
+  subset_font.py           rebuilds fonts/tw-kai-subset.woff2 (usage in its header)
+  later/find.py  later/check_patch.py  later/apply.py  later/evidence.json   later readings: search the commentaries, verify and apply patches, and the source of every attribution (§3a)
+  dict/build_dict.py  dict/dict-en.json  builds chapters/dict.json; the English for every card sense
+```
+
+**Self-contained rule (standing).** This artifact must stay usable without the original project folder, by any AI tool. With every chapter, publish into the artifact: the chapter's authoring `src/0N-<id>.txt`, its `.han.txt` and `meta-0N.json`, the updated `src/dict/dict-en.json`, and any script that is new or changed. Never leave the only copy of a script or source in a project folder. Do NOT publish `__pycache__`, raw fetched sources or the 教育部 dictionary dump (`dict-revised.json`, large; re-download it from the URL in §10). The page never loads `src/`.
+
+**Working from the artifact alone.** Read the artifact's files list, then download the files you need (the Artifact tool's read action with `path` or `paths` saves them locally; other tools can fetch the same published paths). Rebuild the same folder layout (`site/` for the page files, `src/` for the scripts) in a scratch folder, add the chapter source, run `python3 -I src/build.py` etc. as in §8, then republish the same artifact with the new chapter files and the updated `src/` files together. Publishing only adds or replaces the files you pass; the rest are kept.
+
+To add a chapter: write `chapters/0N-<id>.json`, set its `"file"` in `chapters/index.json`, rebuild `chapters/dict.json` (§10) so every new character has a card, and republish the same artifact with all three files. Chapter ids: xiaoyaoyou, qiwulun, yangshengzhu, renjianshi, dechongfu, dazongshi, yingdiwang.
+
+The authoring source and build scripts are published inside this artifact under `src/` (`01-xiaoyaoyou.txt`, `build.py`, `meta-01.json`; the card builder is in `src/dict/`). The block format is described at the top of the .txt file (`N: term|zhuyin|gloss|gloss_en`, `CE:` for the commentary English). `build.py` turns it into the JSON, checks that every note has English and every `C:` has a `CE:`, checks that every Han character has exactly one zhuyin syllable, that each syllable is well formed, that 字詞 zhuyin agrees with the text, and writes `<name>.han.txt` (the bare Han characters) for the source check. 
+
+## 2. Schema
+
+Chapter file:
+
+```json
+{
+ "id": "xiaoyaoyou", "order": 1, "section": "內篇",
+ "title": "逍遙遊", "title_full": "逍遙遊第一", "title_en": "Roaming at Ease",
+ "source": {"text": "…", "commentary": "…", "zhuyin": "…", "fetched": "YYYY-MM-DD"},
+ "paragraph_count": 7,
+ "sentences": [ … ]
+}
+```
+
+Sentence:
+
+| field | type | notes |
+|---|---|---|
+| `id` | string | `<chapter id>-NNN`, numbered from 001 in reading order |
+| `paragraph` | int | 1-based paragraph of the received text |
+| `text` | string | the sentence with modern punctuation |
+| `chars` | array of `{c, zhuyin, pinyin}` | every character of `text` in order, punctuation included; punctuation has `"zhuyin": ""` and `"pinyin": ""`. `pinyin` is generated by build.py (§4a); never write it by hand |
+| `baihua` | string | modern Traditional Chinese rendering |
+| `english` | string | English translation |
+| `notes` | array of `{term, zhuyin, pinyin, gloss, gloss_en}` | 字詞; `zhuyin` is space-separated syllables, one per Han character of `term`; `pinyin` is generated from it, one syllable per character, space-separated; `gloss_en` (required) is an English definition plus a short usage note (§5) |
+| `disputed` | boolean | true only under the rule in §6 |
+| `disputed_note` | string | "" when not disputed |
+| `disputed_note_en` | string, required when disputed | English translation of the whole 爭議 note (§5) |
+| `commentary` | string, optional | 注疏 note |
+| `commentary_en` | string, required when `commentary` is present | English translation of the whole 注疏 note, quotations included (§5) |
+
+Zhuyin syllable format: initials/medials/finals, then the tone mark; first tone has no mark; light tone puts `˙` first (`˙ㄗ`). Example: `ㄒㄩㄝˊ`, `ㄓ`, `ㄕㄨㄛˋ`.
+
+## 3. Text and sources
+
+- Fetch, never type from memory. ctext.org blocks automated access (it shows an anti-scraping notice; respect it and do not work around it). Use 維基文庫 raw wikitext through the browser: `https://zh.wikisource.org/w/index.php?title=<page>&action=raw`. The cloud container cannot reach 維基文庫 (proxy 403), and neither can the linked computer's shell; browser-pane downloads do not land in ~/Downloads. What works (齊物論, 2026-12-02): open any zh.wikisource.org page in the built-in browser, `fetch()` the raw pages in page JavaScript into one object, print their SHA-256 in a first call, then return `JSON.stringify(obj)` in a second call: the result is too large for the chat, so the tool saves it to a file, which a script decodes into the source files and checks against the hashes. Nothing passes through the conversation.
+  - Update 2026-12-24 (養生主): zh.wikisource.org is now on the container's allowed hosts, so plain `curl` works and no browser is needed. Wikimedia rate-limits it (HTTP 429): use a descriptive generic User-Agent, one request at a time, and honour `retry-after`. The raw wikitext of the 釋文 page is only a page-transclusion stub, so fetch the rendered page once (`/wiki/經典釋文_(四庫全書本)/卷26`) and cut out the chapter by its title, instead of asking for the scan pages one by one.
+  - Base text: `莊子/<篇名>` (e.g. `莊子/齊物論`). Where it has `{{另|A|B}}`, take A (the main reading) and mention B in 字詞 when it matters. Exception: when A is plainly a slip and both 註疏 and 釋文 have B, take B and say so in the chapter `source` note (人間世: 釆色→采色, 秋柏桑→楸柏桑).
+  - Collation text and commentary: `南華真經註疏/卷N` (郭象注 + 成玄英疏, with the 經文 between them). 卷一 = 逍遙遊, 卷二–卷三 = 齊物論, 卷四 = 養生主, 卷五 = 人間世 (the whole chapter), 卷六 = 德充符 (begins there); check which 卷 holds each later chapter.
+  - 釋文: `經典釋文 (四庫全書本)/卷26` (莊子音義上, covers the Inner Chapters). `{{SK notes|…}}` holds the glosses.
+  - 《莊子集釋》 on 維基文庫 is incomplete (only the first page of 卷一上), so it cannot serve as the base.
+- Character check: strip everything but Han characters from the fetched base text, apply the normalization below, and compare with the chapter's `.han.txt`. They must be identical. Then diff against the 註疏 經文 and list the differences (variants, typos) in the chapter `source` note or in 字詞.
+- Normalization to Taiwan standard forms (orthographic only, never a different word): 爲→為, 无→無, 衆→眾, 旣→既, 翺→翱, 眞→真, 僞→偽, 啓→啟, 鼔→鼓 (the last four added with 齊物論), 遟→遲 (added with 養生主), 衞→衛, 愼→慎, 顚→顛, 胷→胸, 讁→謫 (added with 人間世). Add to this list only for pure variant forms, and record each addition here. Keep variant characters that the dictionary treats as separate entries (湌, 穅, 鍾; in 齊物論 also 鬭, 牀, 猨, 鰌, 园) and explain them in 字詞; variants whose entry only says 「X」的異體字 get the standard form's card through `VAR` in build_dict.py (人間世 added 迹→跡, 蜋→螂, 柤→楂, 暤→皞, 咶→舐).
+- Punctuation follows the base text, except where we follow 郭象/成玄英's sentence division in a disputed passage; say so in the disputed note.
+- Copyright: classical text and pre-modern commentary are public domain. Never copy or closely paraphrase modern translations or commentaries (Watson, Ziporyn, Mair, Graham, 陳鼓應, etc.). Write 白話 and English fresh, and do not reuse a well-known translator's chapter title (逍遙遊 is "Roaming at Ease" here, not Watson's title).
+
+## 3a. Later readings (Chris, 2026-12-28)
+
+Chris wants no avoidable blind spot: well-known readings after 成玄英/陸德明, from Song to modern, are included and **credited by name**. This replaces the old rule that hid them behind 「後世有學者」.
+
+- **Premodern sources to fetch for each chapter** (public domain, quote verbatim): 郭慶藩《莊子集釋》 (郭注, 成疏, 釋文, and after ◎ 盧文弨, 王念孫, 俞樾, 李楨, 郭嵩燾 = 「家世父」) and 王先謙《莊子集解》 (also 宣穎 = 「宣云」, 王夫之, 蘇輿, 姚鼐), complete as HTML in the GitHub repositories `Ancient-China-Books/zhuangzijishi` and `zhuangzijijie`; 羅勉道《南華真經循本》, 憨山德清《莊子內篇註》 and 吳澄 in `kanripo/KR5c0135`, `KR6s0075`, `KR5c0134`; on 維基文庫 林希逸 `南華真經口義/N`, 焦竑 `莊子翼/卷N`, 王念孫 `讀書雜志餘編/上`, 褚伯秀 `南華真經義海纂微 (四庫全書本)/卷NNN` (quotes 呂惠卿, 林疑獨, 陳祥道, 陳景元 = 碧虛, 趙以夫 = 虛齋, 劉槩, 吳儔 …) and 王雱 `南華真經新傳 (四庫全書本)/卷NN`. 德充符 begins at 義海 卷011, 口義 7, 莊子翼 卷二, 循本 006. The cleaned text for chapters 1 to 4 is in the project folder `commentaries/`. ctext.org's API needs a login; do not work around it.
+- **Modern scholars** (王叔岷, 聞一多, 朱桂曜, 章太炎, 錢穆, 勞思光, 陳鼓應, Graham …; do not build the range around any one of them): name one only when a page actually opened says this scholar holds this reading (theses and journal PDFs from Taiwan work well through web search). Never from memory or a search snippet. Describe the reading in our own words, never quote or closely paraphrase their translation. Anonymous online editions are not named.
+- **If the holder cannot be found**, keep the reading and write 「後世另有一說（本書未能查得出處）」. Do not guess. So far: 齊物論 075 (庸也者用也 as a stray gloss), 人間世 044 (毒 = 竇).
+- **"Earliest" and "mainstream today"** need evidence of their own; otherwise 「在本書查過的書裡最早」 or nothing.
+- In the compilations check who is speaking before crediting anyone. 羅勉道 is always 「宋末元初羅勉道」 (Luo Miandao, late Song to early Yuan).
+- **Where it goes:** a later reading that changes what the sentence says goes into 爭議 (early commentators first, then later ones in time order, one short exact quotation for the main holder); one that changes only a word's nuance goes into that word's 字詞. 白話 and English still follow 郭象/成玄英, and the 爭議 note says so.
+- **Process:** write patches (see `src/later/check_patch.py` for the format), run it (every quotation must be found in its file), have an independent Opus reviewer re-open the sources, then `src/later/apply.py` and `build.py`. `src/later/evidence.json` records the source of every attribution; add to it with each chapter.
+
+## 4. Zhuyin conventions
+
+- Standard: 教育部《重編國語辭典修訂本》. Check readings through the 萌典 API in the browser: `https://www.moedict.tw/uni/<字或詞>` returns JSON with `heteronyms[].bopomofo` and definitions; the dictionary often quotes the very line of 莊子, which settles the contextual reading.
+- After annotating, run every (character, zhuyin) pair against the dictionary (`python3 -I src/check_zhuyin.py <dict-revised.json> chapters/0N-<id>.json`): each zhuyin must be one of that character's listed readings. Exceptions must be deliberate and explained in 字詞 (逍遙遊 has three: 淖ㄔㄨㄛˋ, 湌ㄘㄢ, 穅ㄎㄤ).
+- Dictionary tones (本調). No tone sandhi: 不 is always ㄅㄨˋ, 一 is always ㄧ.
+- 破音字: use the reading the context needs, and name it in 字詞 with "讀X，不讀Y" when a modern reader would get it wrong. Recurring cases:
+
+| 字 | reading | when |
+|---|---|---|
+| 知 | ㄓˋ | = 智 (小知、大知、知效一官、夫知) |
+| 為 | ㄨㄟˊ / ㄨㄟˋ | ㄨㄟˊ do, be, become, sentence-final 為; ㄨㄟˋ for, because, for the sake of |
+| 夫 | ㄈㄨˊ / ㄈㄨ | ㄈㄨˊ initial or final particle; ㄈㄨ in 夫子, 丈夫 |
+| 說 | ㄕㄨㄟˋ / ㄩㄝˋ | persuade / = 悅 |
+| 數數 | ㄕㄨㄛˋ ㄕㄨㄛˋ | eager, urgent |
+| 惡乎 | ㄨ ㄏㄨ | how, on what |
+| 邪 | ㄧㄝˊ | final question particle (= 耶) |
+| 與 | ㄩˋ / ㄩˇ / ㄩˊ | take part / give, and / final particle |
+| 石 | ㄉㄢˋ | unit of capacity |
+| 將 | ㄐㄧㄤˋ | to command troops |
+| 難 | ㄋㄢˋ | calamity, war |
+| 有 | ㄧㄡˋ | = 又 between tens and units (旬有五日) |
+| 女 | ㄋㄩˇ / ㄖㄨˇ | woman / = 汝 |
+| 喪 | ㄙㄤˋ | lose |
+| 中 | ㄓㄨㄥˋ | hit, fit (不中繩墨) |
+| 龜 | ㄐㄩㄣ | chapped (= 皸) |
+| 盛 | ㄔㄥˊ | to hold, contain |
+| 予 | ㄩˊ | I, me |
+| 射 | ㄧㄝˋ | in 姑射 |
+
+- When 釋文 gives a classical reading that modern Taiwan usage does not keep (上 時掌反, 觀 古亂反, 瓠 戶郭反), follow 教育部 and mention the 釋文 reading in 字詞. When a character is used for another (通假) and the dictionary only lists the borrowed character's reading, read it as the intended character if 釋文 supports that, and explain (淖約 = 綽約 ㄔㄨㄛˋ ㄩㄝ).
+- If a disputed reading changes the pronunciation, the zhuyin follows the reading the 白話 follows, and the disputed note gives the other pronunciation.
+
+## 4a. Pinyin
+
+- Pinyin (Hanyu Pinyin with tone marks, e.g. zhào; light tone unmarked) is derived mechanically from the verified zhuyin by `src/pinyin.py` (`zy2py`), called from `build.py` and `build_dict.py`. Never derive it from the characters: the zhuyin already fixes the 破音字 reading, so the pinyin follows it automatically.
+- After building, run the independent check `python3 -I src/check_pinyin.py <dict-revised.json> site/chapters`: it compares every syllable (text, 字詞, cards) with the pinyin the 教育部 dictionary lists for the same character and zhuyin. It must report 0 mismatches. Readings the dictionary does not list (variant characters, 釋文 readings) are printed as UNLISTED: check each by hand against a character with the same zhuyin. 逍遙遊: 2632 matched, 0 mismatches, 8 unlisted (湌 cān, 淖 chuò, 穅 kāng; all confirmed). After 齊物論 (both chapters and all cards): 7021 matched, 0 mismatches, 43 unlisted, all the known exceptions.
+
+## 5. Writing style
+
+Sentences: follow the 註疏's lemma divisions (the stretch of text 郭象 or 成玄英 comment on) where sensible. Split anything over about 45 characters at a natural pause; merge very short pieces. Paragraphs follow the base text.
+
+**白話** — modern Taiwan Traditional Chinese (Taiwan vocabulary and punctuation 「」『』). Faithful first, then natural: keep every image and the order of ideas; add only the words a modern sentence needs, and put clarifying additions in （）only when unavoidable. Do not modernize the imagery away, and do not add images that are not in the text. Pitch it for a strong modern reader new to 文言.
+
+**English** — one clear modern translation that keeps the imagery and the rhythm where possible. Do not flatten into paraphrase or add interpretation. Names in pinyin without tones (Kun, Peng, Liezi, Song Rongzi, Huizi). Use "li" untranslated. British or American spelling is fine but stay consistent within a chapter (逍遙遊 uses "colour", "honour", "traveller").
+
+**字詞** — for a beginner in classical Chinese. Cover: classical meanings that differ from modern ones (怒 = 奮發, 去 = 離開, 果然 = 飽貌, 文章 = 花紋), 通假字 (label and full explanation: §5a), special readings (§4), function words when they carry grammar (之 between subject and predicate, 者…也, 莫之夭閼 inversion, 奚以), names, places, allusions. Each gloss: plain modern meaning first, a short English gloss in （）only when it helps, then the evidence (釋文 / 郭 / 成 / 李頤 / 司馬彪 / 教育部). Quote the commentaries briefly and exactly as fetched. At most eight notes per sentence, 通假 notes not counted (one or two is fine for a simple line); none for words a C1 modern reader already knows.
+
+**注疏** (`commentary`) — optional; only when 郭象 or 成玄英 says something that changes or deepens the reading. One or two sentences: a short exact quotation in 「」 plus a plain explanation. Never invent or paraphrase commentary as if quoted.
+
+**注疏 English** (`commentary_en`, added at Chris's request: the commentary can be too academic even in 白話) — translate the whole note: render the quoted 郭象/成玄英 words in "double quotes" as a faithful plain-English translation (keep "…" where the Chinese has ……), then the explanation. Name them Guo Xiang and Cheng Xuanying (Cheng on second mention), the 釋文 "the Shiwen". Keep the key terms consistent with the English translation of the text (逍遙 = "at ease / roaming at ease", 無待 = "depending on nothing").
+
+**爭議 English** (`disputed_note_en`, required for every disputed sentence; Chris asked for it because the disputes are what they most want to understand and where their Mandarin is weakest) — translate the whole note, clearly and completely: every reading, who holds it, the quoted words of each commentator in "double quotes" (faithful plain English), any textual variant, and which reading this book follows. Name commentators in pinyin (Guo Xiang, Cheng Xuanying, Sima Biao, Li Yi, Cui Zhuan, Xiang Xiu, Zhi Dun, Emperor Jianwen of Liang / Emperor Jianwen) and the 釋文 "the Shiwen"; give later scholars their pinyin name and era (Lin Xiyi (Song), Hanshan Deqing (Ming), Wang Xianqian (Qing), the modern scholar Wang Shumin). When a character or term is the point of the dispute, keep it in Chinese with a gloss. In the authoring .txt this is the `DE:` line after `D:`.
+
+**字詞 English** (`gloss_en`, required for every note) — an English definition first, then, when it helps, "Usage:" and one short note on grammar, reading or idiom (e.g. "Usage: in a negative sentence the pronoun 之 moves before the verb"). Do NOT translate the quoted example sentences or the commentary quotations inside the Chinese gloss; Chris asked for definitions and usage only. Do not repeat the Chinese gloss word for word; one or two short sentences.
+
+## 5a. Loan characters: 通假字 (Chris, 2026-12-28)
+
+Chris learned how often 莊子 writes one character for another and wants each case caught, clearly labelled and explained in depth in 字詞. The text (`T:`) keeps the character as transmitted; zhuyin and pinyin give the reading of the word meant.
+
+**Four labels, exact shape** (kind, full-width colon, character, space, →, space, character, 。) at the very start of the gloss:
+
+| label | English | when |
+|---|---|---|
+| `通假：蚤 → 早。` | `Loan character: 蚤 → 早.` | borrowed for its sound; its own meaning has nothing to do with the word meant (矢→屎, 齊→臍, 惡→烏) |
+| `古今字：景 → 影。` | `Older form: 景 → 影.` | the later character split off from the earlier one to carry one of its own related senses (知→智, 反→返, 見→現, 冥→溟) |
+| `異體字：迹 → 跡。` | `Variant form: 迹 → 跡.` | the same word, spelled differently |
+| `或通假：培 → 馮。` | `Possible loan: 培 → 馮.` | a loan only some commentators see, or one that competes with reading the character as written: say who holds it and which reading this book follows |
+
+Decide 通假 or 古今字 by whether the SENSE is related, not by whether the shapes are. Two loans in one term: two labels in a row.
+
+**Do not label** (the 2026-12-28 review removed a dozen of these): an ordinary or extended sense (垂 "edge", 卷 "bent"); a plain gloss (司馬彪 「猶察察也」); a textual variant (本又作X) nobody treats as the same word; tone-change readings of the same word (王 ㄨㄤˋ to rule, 惡 ㄨˋ to hate); 若 "you", 予 "I", 奚 "what". Never write 「通」 or 「＝」 loosely in a gloss: use a label, or say why it is not a loan.
+
+**Every occurrence is labelled**, function words included (邪→耶, 與→歟, 女→汝, 惡→烏, 而→爾 "you", 無→毋 "do not", 已→矣) but only where the context truly has that word. First occurrence in a chapter: full note. Later ones: label and meaning.
+
+**Full note, in this order:** label; meaning in plain modern Chinese; the reading if unusual (「讀ㄧㄥˇ，不讀ㄐㄧㄥˇ」); why the one can stand for the other (same phonetic component, same or near sound; for 古今字, what the first character meant and how the later one split off), stated only as far as it is certain, with no invented Old Chinese; the evidence, quoted exactly (釋文 音X, 郭, 成, 王念孫 「讀為」, 俞樾, 郭慶藩, 教育部 通「X」), and if no source names the target character, say so. `gloss_en`: label, definition, "Usage:" with the point of the borrowing.
+
+**Where to look:** 釋文 「音X」 and 「本亦作X」; the ◎ notes of 王念孫, 俞樾, 李楨, 郭嵩燾 and 郭慶藩 in 《莊子集釋》 (讀為, 借字, 假借, 古字通); 教育部 `link` fields 通「X」/同「X」. Compare the 白話 and English with the note: they must follow the reading the note says the book follows (the review found three that did not).
+
+**Reading:** the word meant (嚮→響 ㄒㄧㄤˇ, 清→凊 ㄐㄧㄥˋ), under the rule in §4. For 或通假 keep the reading the 白話 follows and give the other in the note.
+
+**Check:** `python3 -I src/check_loans.py site/chapters` must report 0 problems; look by hand at the unlabelled occurrences it lists. Counts after this pass (labels): 逍遙遊 58, 齊物論 130, 養生主 24, 人間世 97; 309 in all (通假 134, 或通假 97, 古今字 40, 異體字 38).
+
+## 6. When a sentence is "disputed"
+
+Mark `disputed: true` only when the traditional commentaries (郭象, 成玄英, the readings 陸德明 collects in 釋文: 司馬彪, 崔譔, 向秀, 李頤, 簡文帝, 支遁 …) or the textual tradition genuinely disagree about meaning, sentence division, identity of a referent, or the wording of the text, in a way that changes what the sentence says. Do not mark sentences that are merely hard, or where commentators only add detail that does not conflict.
+
+Since 2026-12-28 a sentence is also disputed when an influential later reading (§3a) changes what it says, even if the early commentators agree among themselves; the note then says plainly that the split is early against later.
+
+The disputed note (in Chinese, usually 3–7 sentences, at most about 400 characters): what is in dispute; the main readings with who holds them, early first; which one the 白話 follows. Later readings are credited by name under §3a; never name anyone from memory.
+
+逍遙遊 has 13 disputed sentences (of 80): 海運; 六月息; 之二蟲又何知; 湯之問棘也是已; 六氣之辯 (also 崔本作和); 至人無己…聖人無名; 子治天下 (郭象 vs. the surface text on 堯 and 許由); 偃鼠 (李頤 鼷鼠 vs. 成疏 「形大小如牛」); 猶時女也; 世蘄乎亂; 往見四子; 何不慮以為大樽; 以候敖者. Hard but not disputed, so only explained in 字詞: 摶/搏, 培風 (and 背 division), 歸休乎君 division, 徵 (信/成), 猶然, 狂 (李頤 讀誑), the extra clause after 鍾鼓之聲 in 崔/向/司馬 editions.
+
+齊物論 has 23 disputed sentences (of 176): 大塊; 畏隹; 大言炎炎 (李頤 淡); 已信/己信; 真君 (遞相為君臣); 其我獨芒; 成心 (郭 neutral vs 成疏 偏執); 今日適越而昔至; 莫若以明 (book follows 郭 反覆相明, "using clarity"); 指/馬; 謂之道 division; 天均 (成疏 自然均平 followed; 崔譔 potter's wheel in the note); 昭文鼓琴, 枝策, 據梧; 以異於彼 division (郭象); 滑疑之耀; 有倫有義 (崔本 論/議); 大廉不嗛; 夫子 (= 長梧子, 向秀/成疏); 丘 and 黃帝/皇帝; 君乎牧乎 (崔本 跂乎); 化聲之相待 (possibly misplaced lines); 振於無竟; 蛇蚹蜩翼. Zhuyin exceptions (no 教育部 reading, explained in 字詞): 翏 枅 譹 慹 薾(=苶) 憰 䐇 涽, and the variants 园 牀 猨 鰌 鬭 read as 圓 床 猿 鰍 鬥. 誰 is ㄕㄟˊ throughout.
+
+養生主 has 14 disputed sentences (of 36): 為善無近名 (郭 keep clear vs. 成 never fail to come near); 庖丁 (name vs. kitchen labourer); 進乎技 (go beyond vs. present to the lord); 技經肯綮; 割也 (崔 still cuts); 硎 (崔本 形); 天之生是使獨 (foot cut off by fate vs. later scholars' born one-footed); 樊 (崔 garden); 神雖王，不善也 (郭/成 unaware that it is good vs. later scholars' caged bird); 其人 (成 the mourners vs. later scholars' 老聃); 彼其所以會之 (郭 faults 老聃 vs. 成 faults the crowd); 遁天倍情 (成 rebuts 郭 by name; 倍 = 加 or 背); 帝之縣解 (崔 death as the release); 指窮於為薪 (指 fingers vs. later scholars' 脂; 不知其盡 follows 郭). Explained only in 字詞: 督 (後世 督脈), 殆, 官知 (知/智), 奏刀, 介, 有與. Zhuyin exception: 嚮 ㄒㄧㄤˇ (= 響, 釋文 許丈反; the dictionary lists only ㄒㄧㄤˋ). The 註疏 transcription has OCR typos (問 for 間, 拾 for 捨): quote around them.
+
+人間世 has 28 disputed sentences (of 141): 衛君 (司馬彪/成 莊公 vs. 陸德明 出公); 若蕉; 盡行 (郭 vs. 成) and 相軋/札; 惡有其美 (崔本 育); 若唯無詔 (division; 崔本 詻); 其言雖教 division; 太多政，法而不諜; 暤天; 未始得使 division; 無門無毒; 絕迹易無 division; 執粗而不臧; 易施; 美成/惡成; 此其難者 (郭 hard vs. 成 not hard); 嬰兒/町畦; 僕緣; 蔽牛/蔽數千牛; 幾死之散人 division; 隱將庇 division (follows 郭/成, not the base punctuation); 狙猴之杙; 高名之麗; 會撮; 鼓筴播精; 何如德之衰; 寘/避 (book keeps 寘); 迷陽; 郤曲. Explained only in 字詞 or 注疏: 其用兵不止, 碎胸毀首 (成: the man is hurt), 彼亦直寄焉 (郭/成 agree against a later reading). 惡成 is ㄨˋ (郭/成), not ㄜˋ. Zhuyin exceptions: 咶 ㄕˋ, 柤 ㄓㄚ, 繲 ㄐㄧㄝˋ, 茀 ㄈㄨˊ, 暤 ㄏㄠˋ, 蜄 ㄕㄣˋ (= 蜃), 蜋 ㄌㄤˊ, 清 ㄐㄧㄥˋ (= 凊), and the variants 迹 鬭; 茀 and 繲 have no card (no 教育部 entry).
+
+After the later readings were added (2026-12-28) the counts are: 逍遙遊 15, 齊物論 50, 養生主 16, 人間世 49. The lists above are the ones disputed among the early commentators; newly marked because of later readings are 逍遙遊 033, 062; 齊物論 004, 015, 016, 029, 030, 031, 057, 058, 068, 071, 074, 075, 077, 080, 096, 098, 102, 108, 112, 116, 122, 141, 142, 144, 163, 170, 176; 養生主 005, 018; 人間世 004, 019, 021, 022, 024, 026, 040, 043, 047, 048, 054, 071, 072, 081, 083, 089, 111, 112, 113, 133, 136. Where the lists above say "later scholars'", the names are now in the notes.
+
+When the alternative reading is not in 郭象, 成玄英 or 釋文 (as with 六月息 = wind, 二蟲 = 蜩與鳩), credit it under §3a and say that the pre-Tang commentators agree among themselves.
+
+## 7. Examples (finished sentences from 逍遙遊)
+
+Abridged where marked "…"; the full records are in `chapters/01-xiaoyaoyou.json`.
+
+A plain sentence with a special reading:
+
+```json
+{"id":"xiaoyaoyou-018","paragraph":2,"text":"小知不及大知，小年不及大年。",
+ "chars":[{"c":"小","zhuyin":"ㄒㄧㄠˇ"},{"c":"知","zhuyin":"ㄓˋ"},{"c":"不","zhuyin":"ㄅㄨˋ"},{"c":"及","zhuyin":"ㄐㄧˊ"},{"c":"大","zhuyin":"ㄉㄚˋ"},{"c":"知","zhuyin":"ㄓˋ"},{"c":"，","zhuyin":""},"…"],
+ "baihua":"小智慧比不上大智慧，短壽比不上長壽。",
+ "english":"Small wisdom cannot reach great wisdom; a short life cannot reach a long one.",
+ "notes":[{"term":"知","zhuyin":"ㄓˋ","gloss":"通「智」，智慧，讀ㄓˋ。《釋文》：「小知，音智，本亦作智。下大知……放此。」這是本篇最重要的破音字之一。","gloss_en":"Wisdom (= 智), read ㄓˋ. Usage: one of the chapter's most important characters with two readings."},
+          {"term":"及","zhuyin":"ㄐㄧˊ","gloss":"趕上、比得上。","gloss_en":"To reach, equal."},
+          {"term":"年","zhuyin":"ㄋㄧㄢˊ","gloss":"壽命。","gloss_en":"Lifespan."}],
+ "disputed":false,"disputed_note":"",
+ "commentary":"郭象：「物各有性，性各有極，皆如年知，豈跂尚之所及哉！」智與壽都有定分，不是踮起腳就追得上的。",
+ "commentary_en":"Guo Xiang: \"Each thing has its nature and each nature its limit, like lifespan and wisdom; how could standing on tiptoe reach them!\" Wisdom and lifespan are fixed portions; you cannot catch up by straining."}
+```
+
+A grammar-heavy sentence:
+
+```json
+{"id":"xiaoyaoyou-014","text":"而後乃今培風，背負青天，而莫之夭閼者，而後乃今將圖南。",
+ "baihua":"這樣以後才能憑著厚積的風；背上是青天，再也沒有什麼能阻擋牠，這樣以後才打算往南方飛去。",
+ "english":"and only then does it ride upon the wind. With the blue sky on its back and nothing to block or break its way, only then does it set its course for the south.",
+ "notes":[{"term":"莫之夭閼","zhuyin":"ㄇㄛˋ ㄓ ㄧㄠˇ ㄜˋ","gloss":"「莫夭閼之」的倒裝：沒有什麼能折斷、阻擋牠。否定句中代詞「之」提到動詞前。「夭」＝折，「閼」＝塞（成疏）。教育部辭典「夭閼」讀ㄧㄠˇ ㄜˋ，正引本句。"}, "…"],
+ "disputed":false}
+```
+
+A disputed sentence:
+
+```json
+{"id":"xiaoyaoyou-007","text":"去以六月息者也。」",
+ "baihua":"一飛離開就是六個月，到了才停下來休息。」",
+ "english":"and it goes, with six months' flight before it rests.\"",
+ "disputed":true,
+ "disputed_note":"這句有兩種主要讀法。郭象、成玄英都把「息」當休息：「大鳥一去半歲，至天池而息」（郭），「塗經九萬，時隔半年……方言憩止」（成），即飛了六個月才歇下；唐以前的注家並無異說，宋末元初羅勉道、清代郭慶藩和王先謙也仍照這個意思講。宋代林希逸同樣當休息，但說「此鳥之往來必歇住半年方可動也」，是先歇半年才能動身。另一種讀法把「息」理解為氣息、風（下文「以息相吹」的「息」正是氣息）：明代憨山德清《莊子內篇註》說「息，即風也」，天地的風就像人身上的氣息，六月（他說是周曆，相當於夏曆四月）風最盛大，才推得動鵬的翅膀；清代郭嵩燾（郭慶藩《莊子集釋》引）說「去以六月息，猶言乘長風也」；近人張默生也主張是乘著六月的風。照後一種讀法，整句是說鵬乘著六月的大風離去，與下文「風之積也不厚」一段接得更緊。本書白話依郭、成。"}
+```
+
+A dialogue line with a 破音字 and an idiom source:
+
+```json
+{"id":"xiaoyaoyou-046","text":"庖人雖不治庖，尸祝不越樽俎而代之矣。」",
+ "baihua":"廚師即使不好好下廚，主持祭祀的人也不會越過酒樽肉案，去替他做菜的。」",
+ "english":"Even if the cook does not tend his kitchen, the priest at the altar does not step over the wine-jars and meat-stands to take his place.\"",
+ "notes":[{"term":"越","zhuyin":"ㄩㄝˋ","gloss":"越過。成語「越俎代庖」即出於此句。"}, "…"]}
+```
+
+## 8. Workflow for a new chapter
+
+This replaces the earlier rule that the main session annotates without subagents (changed 2026-12-01 to cut token use).
+
+1. **One thread per chapter.** Start each chapter in its own thread. Small UI changes also get their own thread, and that thread reads only this guide and `index.html`, not the chapter data.
+2. **Fetch to files, never into the conversation.** Save the base text, 註疏 and 釋文 (§3) as raw files under `src/sources/<chapter-id>/` (working copies only; they are re-fetchable and need not be published) (e.g. `base.wiki`, `zhushu.wiki`, `shiwen.wiki`). Extract, normalize and compare them with scripts, and print only counts, diffs and the lines you need. Never paste or read a whole page into the chat. If 維基文庫 cannot be reached, stop and tell Chris.
+3. **Annotation: an Opus subagent.** Give it this guide, the source files (the later commentaries of §3a included), `src/01-xiaoyaoyou.txt` as the format model, and the 教育部 dictionary file. It writes `src/0N-<id>.txt` (text, zhuyin, 白話, English, 字詞 + gloss_en, every 通假字 labelled as in §5a, 爭議 + English, 注疏 + English) and returns a short summary: sentence count, disputed count, special readings, open questions. Long chapters can be split into paragraph ranges across subagents (齊物論 used two: @p1–5 and @p6–13, merged before the build). Do not hand annotators fixed English renderings that pre-empt a commentary reading: when 郭象/成玄英 read a term one way, the 白話 and English follow them (齊物論's review had to undo a suggested "potter's wheel" for 天均). Card English for many new senses can go to two Opus subagents splitting the worklist; they attach English by line index so the 中文 is never retyped.
+4. **Build and automatic checks (scripts, main thread):** `build.py` (0 errors); `check_loans.py` (0 problems, §5a); Han characters identical to the normalized source; every zhuyin among the dictionary readings; rebuild `dict.json` (§10) and write the English for **every** new card sense now, until the worklist is empty: the cards must be finished before the review starts, never after it; `check_pinyin.py` with 0 mismatches (§4a).
+5. **Review: a separate Opus subagent** that did not annotate. **Loan characters are a required step (§5a):** the reviewer goes through every sentence looking for 通假字 that were missed, checks the kind, evidence and reading of every label, removes labels that overclaim, and reports "checked N of N sentences, M labels". Do not publish without it. It also checks the text, every special reading, 白話/English against 郭象 and 成玄英, every named later reading against its source (§3a) and important later readings that are missing, disputed markers (and missing ones), all English (爭議, 注疏, 字詞), and JSON validity. It applies or lists fixes and returns a short summary of what it caught.
+   **Card definitions: a full check, not a sample.** The reviewer (or a second one, if there are many) reads the English of every new card sense against its 教育部 definition as described in §10, and reports "checked N of N". Do not publish the chapter until N of N is reached. If card English is written or changed after the review, those senses are checked before publishing too. (人間世's cards were written after its review and only sampled; all 1,487 were checked on 2026-12-28 and 8 corrected. The 5,710 from 逍遙遊, 齊物論 and 養生主 were checked the same day and 44 corrected, so every card published up to 人間世 has now been read.)
+6. **The thread keeps only the subagents' short summaries**, not their full output.
+7. Add the chapter to `chapters/index.json`, **regenerate the font subset, simplified characters included** (first `node src/sc_chars.js <site-dir>` writes `src/sc-chars.txt`, the OpenCC simplified forms of everything shown; then `python3 -I src/subset_font.py <TW-Kai-98_1.ttf> <site-dir>`; the source TTF is not published, its header says where to get it; the script must report no missing characters other than known strays), publish `fonts/tw-kai-subset.woff2` with the other files, copy the site to the scratchpad, read any published data files the publish tool asks about, republish the same artifact, and check at desktop and phone size (zhuyin/pinyin alignment, click focus, arrow keys, double-click cards, panel, toggles, cards, long sentences).
+8. Tell Chris in a few lines what the reviewer caught and how many sentences are disputed.
+
+## 9. Reader decisions (so later chapters keep them)
+
+- Zhuyin placement: Taiwan-style, vertical to the right of each character, drawn with plain HTML/CSS (flexbox), not with `<ruby>` and `ruby-position: inter-character`, because native inter-character ruby is implemented differently across engines, while the flexbox layout renders the same in Safari (WebKit) and Chromium. Pinyin always sits above the character (a one-cell grid so a long syllable widens its character's slot instead of overlapping). Settings 標音: 注 and 拼 are independent on/off switches (both can show), 關 turns both off; default 注 on, 拼 off. There is no "zhuyin above" mode any more. The switches apply to the main text and the panel's 原文; with 拼 on, 字詞 and 字卡 also show pinyin after the zhuyin.
+- Fonts: Songti TC (宋) or TW-Kai 全字庫正楷體 (楷), PingFang TC for zhuyin and interface. TW-Kai is the Taiwan MOE/CNS 11643 standard kaishu (open government licence OGDL-TW 1.0, CC-BY-4.0 compatible), bundled as `fonts/tw-kai-subset.woff2`, subset to only the characters in `index.html` and `chapters/*.json` (about 1.5 MB), so Kai needs no font CDN. 宋 still depends on the Google Fonts link for Noto Serif TC (the web fallback in the Songti stack): never remove that `<link>`, because on devices without Songti TC (Windows, Android, Linux) it is what draws 宋 with brush-like serif strokes; without it 宋 falls back to a sans font (regression found 2026-12-01). Kai fallback chain: BiauKai, Kaiti TC, STKaiti, DFKai-SB. Chris disliked the thin, uniform KaiTi (changed 2026-12-01). A character missing from the subset silently falls back to the system Kai, so the subset must be rebuilt whenever a chapter or the dictionary changes. TW-Kai does contain the simplified forms, so the subset also includes every character the 简 sidebar can show (`src/sc-chars.txt`), and 楷 stays Kai in 简 mode. 宋 adds Songti SC and Noto Serif SC (second Google Fonts family, keep both `<link>` families) after the TC fonts so simplified characters stay serif. Without these, simplified characters fell back to a plain sans font (fixed 2026-12-01).
+- Disputed marker: a small vermilion ring after the sentence.
+- Settings, the current chapter and the last sentence read are kept in localStorage (convenience only).
+- Keeping the reader's place (Chris, 2026-12-28): changing 注／拼／關, 宋／楷 or A−/A+ reflows the text by many lines on a phone, so the page returns to the highlighted sentence (same spot if it was on screen, otherwise just below the top bar, never under the phone sheet). With no sentence highlighted, the character at the top of the screen stays put. Keep this through any change to the settings or layout code (`keepPlace`).
+- Sentence focus (Chris, 2026-12-28): only a click (or keyboard) moves the focus; hovering never does, so an accidental mouse swipe cannot lose the reader's place. The focused (pinned) sentence gets a quiet thin outline (and the tint). There is no 「已固定」 label (Chris found it confusing). With a mouse or on a wide screen, clicking the focused sentence again keeps it focused; on touch phones it closes the sheet. Esc releases the outline.
+- Arrow keys (Chris, 2026-12-28): ↓ and → go to the next sentence in the main text, ↑ and ← to the previous one. With a mouse or wide screen they work without a prior click (starting at the first sentence on screen). They do not take over while typing in search (↑ ↓ move through results there), with the chapter menu open, or with a modifier key held.
+- Sidebar copy button is the standard copy icon (two overlapping rounded rectangles, inline SVG, 16px, no text), styled like the other sidebar buttons, with `aria-label`/`title` 「複製這句原文」. After a copy it shows a check mark for 1.5 s (label 「已複製」). It copies the sentence's classical text with its punctuation and no zhuyin, in whatever script the sidebar shows.
+- Desktop panel (1080px and wider): the bordered grey box (`.panel .card`) stays fixed in the viewport (sticky, `max-height:calc(100dvh - 100px)`, `overflow:hidden`), so its top and bottom borders never scroll away. Only `.cbody#card` inside it scrolls, with the box's padding on `.cbody`. Same structure as the mobile sheet, minus the `#grab` bar (hidden on desktop). Do not put `overflow:auto` on `.panel` or `.card` on desktop.
+- Sidebar 繁/简 switch (remembered with the other settings): 简 converts all Chinese in the sidebar (原文, 白話, 字詞, 爭議, 注疏, and 字卡 opened from the sidebar) with OpenCC Taiwan→Simplified (`from:'tw', to:'cn'`, character forms only, no vocabulary changes). The main text and cards opened from it always stay Traditional. Data files stay Traditional; conversion happens in the browser. Each `.ch` carries `data-c` with the original character so a card opened from simplified text still finds its entry.
+- 字卡 (character card): double-clicking any character, in the main text or in the panel's 原文, opens a general dictionary card for that character. On phone and tablet (Chris, 2026-12-28; no press and hold): in the main text the first tap only selects the sentence, and a tap on a character in the already selected sentence opens its card; in the panel's 原文 one tap opens it; dragging to scroll opens nothing; on a narrow screen, tapping punctuation in the selected sentence still closes the panel, and a tap that dismisses a card does not. On every device the card must never cover the character it was opened from (zhuyin and pinyin included): it goes below, else above, shrinking and scrolling inside if needed, else beside it on short screens. Hovering does nothing (Chris, 2026-12-28). The card stays open until ✕, Esc or a click elsewhere. It is NOT tied to the passage: it is the same card wherever the character appears, so Chris can learn the range of meanings and judge the one in context themself. Passage-specific help stays in the panel's 字詞. Card order: readings used anywhere in the book first, then the others.
+- No explanatory filler in the reader (Chris calls it "AI fluff"): no stats line under the chapter title, no how-to hint paragraph, no "一次讀一篇" in the menu. Keep interface text to what is needed.
+- Mobile panel (under 1080px): a bottom sheet whose bordered box never scrolls or gets cut off. A centred down-arrow bar at the top of the box closes it and returns to the text; it stays put while the content scrolls inside the box (`.card` > `#grab` + scrolling `.cbody#card`). There is no ✕ button. The sheet opens at 48% of the viewport height; dragging the arrow bar up or down resizes it (remembered in `st.sh`, it can reach the top bar but never cover it), and tapping the bar closes it. The text above stays visible, scrollable and tappable; there is no overlay or scroll lock. On a first visit under 1080px the sheet opens once at 30% height on the first sentence's notes (`st.seen`), with no instruction text, so readers know it exists; tapping a sentence pins that one instead.
+- Search (搜尋): a pill-shaped field at the right end of the top bar (on phones a 🔍 button opens a full-width field under the bar). A small, subtle magnifying-glass icon sits inside the field on its left at every screen size (desktop included), in the soft text colour, non-interactive; no placeholder or hint text. It searches the classical text, 白話 and English of every chapter that has a data file, so new chapters are included automatically; Traditional and Simplified queries both match (both sides folded with OpenCC), punctuation is ignored, Latin queries search the English; zhuyin and pinyin are not searched. Results (max 60, one per sentence) drop down under the bar with chapter・段・句, the field matched and the match highlighted; ↑ ↓ Enter and Esc work. Choosing a hit loads its chapter if needed, pins that sentence (opening the panel) and scrolls to it.
+
+## 10. Character cards (`chapters/dict.json`)
+
+Source: 教育部《重編國語辭典修訂本》 via g0v `moedict-data` (`https://raw.githubusercontent.com/g0v/moedict-data/master/dict-revised.json.xz`, reachable from the cloud container; moedict.tw itself is blocked there). Licence CC BY-ND 3.0 TW: quote the 中文 definitions verbatim, never edit them, and keep the attribution (card footer and colophon).
+
+Shape: `{"meta":{source, license, pos_en}, "chars":{"為":{"r":[{"zy":"ㄨㄟˊ","s":[[pos, 中文釋義, English], …]}, {"zy":"ㄅㄛˋ","note":"(一)之讀音。","note_en":"literary reading of ㄅㄟˇ","ref":"ㄅㄟˇ"}], "variant_of":"餐"}}}`.
+
+Built by `src/dict/build_dict.py <dict-revised.json>`, which reads every chapter file and:
+- takes every 破音字 reading (heteronym) separately, with all its senses and part of speech; drops 姓, 部首, 人名/地名用字 senses; if a reading has more than 12 senses, keeps the first 6 plus every sense the dictionary supports with a classical quotation;
+- a reading with no senses (又音/讀音/語音, name-only) is shown as a one-line note;
+- variant forms whose entry is only 「X」的異體字 (湌→餐, 穅→糠) borrow the standard form's senses; add new ones to `VAR`;
+- an empty definition that only links (狸: 同「貍」) uses the link text.
+English for each sense lives in `src/dict/dict-en.json` (`{char:{zhuyin:[[中文釋義, English], …]}}`), matched on the exact 中文 text. Run with `--worklist missing.txt` to list senses without English; write them (Opus, in the main session), rerun until no sense is missing its English (characters listed as NO ENTRY are not in the dictionary and get no card). English style: a short dictionary gloss ("to go to; to marry (of a woman)"), not a sentence; mark tags like (= 智) for 通假; vulgar or modern senses get a plain neutral gloss.
+
+Checking the English (required for every new sense, §8 step 5): number the new senses in a file and read all of them, English beside 中文. The short 中文 definition can mislead by itself, so for any sense that is not plain, also read the dictionary's own examples and quotations for it in `dict-revised.json` (逆 「倒出的」 is the 逆 of 逆鱗, "reversed", not "regurgitated"; 根 「事物的存底」 is the 根 of 票根, a "stub"). For 「參見「X」條」 entries, look X up and translate what its entry says, not what X usually means. Use the entry for the card's own reading (大夫 read ㄉㄞˋ is a doctor, not an official), and never leave a bare "see X": always add the meaning in English. One-line reading notes need English too: the build prints any that have none.

@@ -312,7 +312,9 @@ Checking the English (required for every new sense, §8 step 5): number the new 
 
 ## 11. Second book: 老子・德道經 (Chris, 2026-12-30)
 
-**Name (Chris, 2026-12-30).** The full name is 老子・德道經（馬王堆帛書乙本）: unlike 莊子, the 老子 survives in several rival early texts, so the name says which manuscript is printed. Where space is tight (book picker, top bar, page title) it is just 老子. In `chapters/index.json` the book has `title` (short), `heading` (full, shown over each chapter and in the chapter menu) and `note` / `note_en` (menu only: it is the book usually known as the 道德經, and 德經 comes first because the silk has that order). Keep 道德經 only for the usual name in that note and in titles of other works (傅奕《道德經古本篇》).
+**Name (Chris, 2026-12-30).** The full name is 老子・德道經（馬王堆帛書乙本）: unlike 莊子, the 老子 survives in several rival early texts, so the name says which manuscript is printed. The book's `title` is 老子, and its `section` in `chapters/index.json` is 德道經（馬王堆帛書乙本）, shown in the book picker beside 老子 in the same small style as 內篇 beside 莊子. Where the two do not fit on one line, it breaks before （. The top bar shows 老子 with the half being read (德經 / 道經), and the page title just 老子.
+
+**No explanatory text in the menu (Chris, 2026-12-30).** No full-name heading and no note about the book, in Chinese or English, in the chapter menu or over the chapters. Chris plans to explain the arrangement, the order and the title in an intro chapter later; do not write it until they ask. Keep 道德經 only in titles of other works (傅奕《道德經古本篇》).
 
 Everything above applies, with the same look and features. Only these things are added or different.
 
@@ -345,7 +347,7 @@ Everything above applies, with the same look and features. Only these things are
 
 **Dating, checked 2026-12-30.** Tomb closed 168 BC. 甲本 writes 邦; 乙本 writes 國 instead but keeps 恆, so it is usually placed after 劉邦 became emperor and before 文帝. 北大漢簡: mid Western Han.
 
-**Reader.** The heading of the chapter menu is the book picker (Chris, 2026-12-30): the book's title and section with a chevron, which drops down a list of every book in `chapters/index.json`, so a new book needs no page change. The current book is named only there. Picking a book lists its chapters and the menu stays open. It works by tap, click and keyboard (↑ ↓ Home End; Esc closes the list first, then the menu). 老子 chapters are a grid of familiar numbers in silk order. The chapter title is the opening words, with 今本第N章 beside it. Files: `src/laozi-NN.txt`, `src/meta-laozi-NN.json`, `chapters/laozi-NN.json`, id `laoziNN`; add the chapter to the book's `chapters` in `chapters/index.json`. Sources go in `sources/laozi/`.
+**Reader.** The heading of the chapter menu is the book picker (Chris, 2026-12-30): the book's title and section (老子's subtitle, in the same place as 莊子's 內篇) with a chevron, which drops down a list of every book in `chapters/index.json`, so a new book needs no page change. The current book is named only there. Picking a book lists its chapters and the menu stays open. It works by tap, click and keyboard (↑ ↓ Home End; Esc closes the list first, then the menu). 老子 chapters are a grid of familiar numbers in silk order. The chapter title is the opening words, with 今本第N章 beside it. Files: `src/laozi-NN.txt`, `src/meta-laozi-NN.json`, `chapters/laozi-NN.json`, id `laoziNN`; add the chapter to the book's `chapters` in `chapters/index.json`. Sources go in `sources/laozi/`.
 
 **Chapter 38** (approved and published 2026-12-30): 10 sentences, 6 disputed (不德; 無以為/無不為 and the missing 下德 sentence; 有以為; 攘臂而乃之; 失道而后德; 前識). Zhuyin exceptions: 句 ㄏㄡˋ, 乃 ㄖㄥˊ, 罷 ㄅㄧˇ.
 

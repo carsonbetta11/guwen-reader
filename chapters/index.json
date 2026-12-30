@@ -59,9 +59,7 @@
   {
    "id": "laozi",
    "title": "老子",
-   "heading": "老子・德道經（馬王堆帛書乙本）",
-   "note": "本書即一般所稱的《道德經》。馬王堆帛書把〈德經〉放在〈道經〉之前，所以這裡稱《德道經》，並照帛書的順序排列。",
-   "note_en": "This is the book usually known as the Daodejing (Tao Te Ching). De comes first here because the silk manuscript from Mawangdui has that order.",
+   "section": "德道經（馬王堆帛書乙本）",
    "parts": [
     {
      "title": "德經",

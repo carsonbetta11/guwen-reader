@@ -144,6 +144,9 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"Iowan Old Style","Pala
  .grab:hover,.grab:active{color:var(--ink);background:var(--hl)}
  .cbody{flex:1 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:14px 18px calc(22px + env(safe-area-inset-bottom,0px))}
  .panel .empty{display:none}
+ /* iOS draws its own scroll indicator here and it flickers (Chris, 2026-12-29); the sheet scrolls without one */
+ .cbody{scrollbar-width:none}
+ .cbody::-webkit-scrollbar{display:none}
 }
 @media(max-width:600px){:root{--fs:24px}.tools .lab{display:none}.title{margin-bottom:20px}}
 @media(prefers-reduced-motion:reduce){.panel,.s{transition:none}}

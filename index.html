@@ -55,7 +55,7 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 /* wide: every line fits, so each statement keeps to one line and its halves share a column (layoutVerse) */
 .vwide .ln{white-space:nowrap}
 .vwide .sg{display:inline-block;width:max-content}
-/* 白文: the main text run on without our punctuation, lines, stanzas or dispute rings (they show where sentences end) */
+/* 白文: the main text run on without our punctuation, lines, stanzas or dispute marks (they show where sentences end) */
 .bw{margin-left:auto;height:34px;padding:0 14px;border:1px solid var(--rule);border-radius:999px;background:var(--paper);font-family:var(--kai);font-size:17px;letter-spacing:.06em}
 .bw:hover{background:var(--hl)}
 .bw[aria-pressed=true]{background:var(--ink);color:var(--paper)}
@@ -75,7 +75,10 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 .s{border-radius:.18em;transition:background-color .15s;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:.06em 0}
 .s.on{background:var(--hl)}
 .s.pinned{background:var(--hl);box-shadow:0 0 0 1px var(--soft)}
-.dm{display:inline-block;width:.26em;height:.26em;border:.055em solid var(--red);border-radius:50%;vertical-align:middle;position:relative;top:-.62em;margin:0 .04em 0 .02em}
+/* 爭議: a red * at the top right of the sentence's last punctuation; it lives inside that character's group, so it never wraps away (Chris, 2026-12-30) */
+.dm{display:inline-block;align-self:flex-start;font:400 .66em/1 Georgia,"Times New Roman",serif;color:var(--red);margin:0 .12em 0 .04em}
+.dm::before{content:"*"}
+.p+.dm{margin-left:-.42em}
 .ch{display:inline-flex;align-items:center;margin:0 .03em}
 .ch .h{line-height:1}
 .g{display:inline-flex;align-items:center;vertical-align:middle;white-space:nowrap}
@@ -122,7 +125,7 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 dl.notes{margin:0;display:grid;gap:10px}
 dl.notes dt{font-family:var(--text);font-size:18px;font-weight:600}
 dl.notes dt span.pyc{font-size:14px;margin-left:8px;color:var(--zh)}
-dl.notes dt span{font-family:var(--zyf);font-size:12px;font-weight:400;color:var(--zh);margin-left:8px;letter-spacing:.05em}
+dl.notes dt span:not(.sl){font-family:var(--zyf);font-size:12px;font-weight:400;color:var(--zh);margin-left:8px;letter-spacing:.05em}
 dl.notes dd{margin:2px 0 0;font-size:15px;line-height:1.7}
 dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Old Style","Palatino","Georgia",serif;font-size:15px;line-height:1.55;color:var(--soft)}
 .cm .en,.disp .en{font-size:15.5px;line-height:1.6;margin-top:8px;color:var(--soft)}
@@ -134,8 +137,7 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
 .disp p,.cm p{margin:0;font-size:15px;line-height:1.75}
 .empty{color:var(--soft);font-size:15px;line-height:1.8}
 .empty p{margin:0 0 10px}
-.empty .dm{font-size:22px;top:-.1em}
-:root[data-zy=off] .text .dm{top:-.45em}
+.empty .dm{font-size:22px;vertical-align:-.3em;margin:0}
 .grab{display:none}
 @media(max-width:1079px){
  .panel{position:fixed;left:0;right:0;bottom:0;z-index:30;transform:translateY(105%);transition:transform .25s ease;padding:0 max(3vw,10px,env(safe-area-inset-right,0px)) 0 max(3vw,10px,env(safe-area-inset-left,0px))}
@@ -222,20 +224,20 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
  .text .ch,.panel .orig .ch{cursor:pointer;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}}
 #cc{position:fixed;z-index:50;width:min(340px,calc(100vw - 16px));max-height:min(62vh,520px);overflow:auto;overscroll-behavior:contain;background:var(--paper);border:1px solid var(--rule);border-radius:10px;box-shadow:0 8px 28px rgb(0 0 0 / .16);padding:14px 16px 12px;font-size:14px;line-height:1.55}
 #cc[hidden]{display:none}
-#cc .hd{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+#cc .hd{display:flex;align-items:center;flex-wrap:wrap;position:relative;gap:6px 12px;margin-bottom:6px;padding-right:36px;min-height:40px}
 #cc .big{font-family:var(--text);font-size:40px;line-height:1}
 #cc .vn{font-size:13px;color:var(--soft)}
 #cc .vn.sp{color:var(--red)}
-#cc .hd.wide{flex-wrap:wrap}
+#cc .vn span{display:block;line-height:1.45;white-space:nowrap}
 #cc .hd.wide .vn{order:1;flex-basis:100%}
 #cc .wm{font-family:var(--text);font-size:26px;line-height:1;margin:0 2px 0 -8px;white-space:nowrap}
-.sl{text-decoration:underline dotted 1px var(--red);text-underline-offset:.25em}
-.sm{color:var(--red);font-size:.75em;line-height:0;margin-left:.08em}
+/* probable scribal slips (疑為誤字): one solid red underline, in the text, the panel's 原文, the 字詞 term and the translations (Chris, 2026-12-30) */
+.sl,.ch[data-lo*="疑為誤字"] .h{text-decoration:underline solid var(--red);text-decoration-thickness:max(1.5px,.06em);text-underline-offset:.18em;text-decoration-skip-ink:none}
 #cc .to{font-size:22px;color:var(--soft);margin:0 -4px}
 #cc h4.of{font-family:var(--text);font-size:24px;font-weight:400;margin:14px 0 2px;padding-top:8px;border-top:2px solid var(--rule)}
 #cc .hd+h4.of{margin-top:4px}
 #cc h4.of+.rd{border-top:0;margin-top:0}
-#cc .x{margin-left:auto;width:30px;height:30px;border-radius:6px;font-size:14px;color:var(--soft)}
+#cc .x{position:absolute;right:-4px;top:5px;width:30px;height:30px;border-radius:6px;font-size:14px;color:var(--soft)}
 #cc .x:hover{background:var(--hl)}
 #cc .rd{border-top:1px solid var(--rule);padding-top:8px;margin-top:8px}
 #cc .hd+.rd{border-top:0;margin-top:0}
@@ -384,8 +386,10 @@ const charsHTML=(chars,end='')=>{
   if(o.br)marks.push([groups.length,o.br]);
  }
  if(pre)groups.push(pre);
+ // the dispute mark joins the last group, so no line break can separate it from its sentence
+ if(end&&groups.length)groups[groups.length-1]+=end;
  const out=(a,b)=>groups.slice(a,b).map(g=>'<span class="g">'+g+'</span>').join('');
- if(!chap||!chap.verse) return out(0)+end;
+ if(!chap||!chap.verse) return out(0);
  // verse: lines (.ln) of one or more halves (.sg); .lead is what stands before an aligned start, often empty
  let h='<span class="ln"><span class="sg">',at=0;
  for(const [n,k] of marks){
@@ -393,7 +397,7 @@ const charsHTML=(chars,end='')=>{
   else h+=out(at,n)+'</span>'+(k==='line'?'</span><span class="ln">':'')+'<span class="sg">';
   at=n;
  }
- return h+out(at)+end+'</span></span>';
+ return h+out(at)+'</span></span>';
 };
 
 /* chapter menu */
@@ -460,7 +464,7 @@ const renderPanel=()=>{
  h+='<div class="orig" lang="zh-Hant">'+charsHTML(s.chars)+'</div>';
  h+='<div class="sec"><h3>白話</h3><p class="bh">'+withSlips(s.baihua,s.slip&&s.slip.baihua)+'</p></div>';
  h+='<div class="sec"><h3>English</h3><p class="en" lang="en">'+withSlips(s.english,s.slip&&s.slip.english)+'</p></div>';
- if(s.notes&&s.notes.length) h+='<div class="sec"><h3>字詞</h3><dl class="notes">'+s.notes.map(n=>'<div><dt>'+esc(n.term)+(n.gloss.startsWith('疑為誤字：')?STAR:'')+'<span>'+esc(n.zhuyin)+'</span>'+(n.pinyin?'<span class="pyc" lang="zh-Latn-pinyin">'+esc(n.pinyin)+'</span>':'')+'</dt><dd>'+esc(n.gloss)+(n.gloss_en?'<span class="ge" lang="en">'+esc(n.gloss_en)+'</span>':'')+'</dd></div>').join('')+'</dl></div>';
+ if(s.notes&&s.notes.length) h+='<div class="sec"><h3>字詞</h3><dl class="notes">'+s.notes.map(n=>'<div><dt>'+(n.gloss.startsWith('疑為誤字：')?'<span class="sl">'+esc(n.term)+'</span>':esc(n.term))+'<span>'+esc(n.zhuyin)+'</span>'+(n.pinyin?'<span class="pyc" lang="zh-Latn-pinyin">'+esc(n.pinyin)+'</span>':'')+'</dt><dd>'+esc(n.gloss)+(n.gloss_en?'<span class="ge" lang="en">'+esc(n.gloss_en)+'</span>':'')+'</dd></div>').join('')+'</dl></div>';
  if(s.disputed) h+='<div class="disp"><h3>爭議</h3><p>'+esc(s.disputed_note)+'</p>'+(s.disputed_note_en?'<p class="en" lang="en">'+esc(s.disputed_note_en)+'</p>':'')+'</div>';
  if(s.commentary) h+='<div class="sec cm"><h3>注疏</h3><p>'+esc(s.commentary)+'</p>'+(s.commentary_en?'<p class="en" lang="en">'+esc(s.commentary_en)+'</p>':'')+'</div>';
  if(s.textual_note) h+='<div class="tn"><p>校字：'+esc(s.textual_note)+'</p>'+(s.textual_note_en?'<p lang="en">'+esc(s.textual_note_en)+'</p>':'')+'</div>';
@@ -551,26 +555,27 @@ const ccEntry=(c,zy)=>{
   return h+'</div>';
  }).join('');
 };
-/* words of the translation that follow a corrected slip (疑為誤字, guide §11): a dotted line and a red *, which also stands by the 字詞 entry */
-const STAR='<sup class="sm" aria-hidden="true">*</sup>';
+/* words of the translation that follow a corrected slip (疑為誤字, guide §11) get the red underline */
 const withSlips=(t,spans)=>{
  let h='',at=0;
- for(const [i,n] of spans||[]){h+=esc(t.slice(at,i))+'<span class="sl">'+esc(t.slice(i,i+n))+'</span>'+STAR;at=i+n;}
+ for(const [i,n] of spans||[]){h+=esc(t.slice(at,i))+'<span class="sl">'+esc(t.slice(i,i+n))+'</span>';at=i+n;}
  return h+esc(t.slice(at));
 };
 /* lo = the 通假 labels on this occurrence (guide §9): the card gives the word meant, 胃 → 謂.
    A loan that is only possible (或通假) keeps the written character's entry as well, and so does a
    scribal slip (疑為誤字): [kind, character, word meant, its zhuyin], 千 → 仁（仞）; a fifth item is the
    pair as written when one character was miswritten as two, 之心 → 志（恃）. */
-const LOAN={'通假':'loan character','古今字':'older form','異體字':'variant form','或通假':'possible loan','疑為誤字':'probable slip'};
+const LOAN={'通假':'Loan character','古今字':'Older form','異體字':'Variant form','或通假':'Possible loan','疑為誤字':'Probable slip'};
+/* a card label: Chinese over English, so no separator is left hanging when the line is narrow */
+const two=(zh,en)=>'<span>'+zh+'</span><span lang="en">'+en+'</span>';
 const ccHTML=(c,zy,lo)=>{
  const L=lo?lo.split(' ').map(x=>x.split(':')):[];
  const d=DICT&&DICT.chars[c], big=x=>'<span class="big" lang="zh-Hant">'+esc(x)+'</span>';
  const pair=(L.find(l=>l[4])||[])[4];
  let h='<div class="hd'+(pair?' wide':'')+'">'+big(pair||c);
  if(L.length) h+='<span class="to" aria-hidden="true">→</span>'+L.map(([k,t,w])=>big(t)+(w&&w!==t?'<span class="wm" lang="zh-Hant">（'+esc(w)+'）</span>':'')+(k==='或通假'?'<span class="to">？</span>':'')).join('<span class="to">/</span>')+
-  '<span class="vn'+(L.some(l=>l[0]==='疑為誤字')?' sp':'')+'">'+L.map(([k,t])=>(L.length>1?t+' ':'')+k+'・'+LOAN[k]).join('<br>')+'</span>';
- else if(d&&d.variant_of) h+='<span class="vn">「'+esc(d.variant_of)+'」的異體字・variant of '+esc(d.variant_of)+'</span>';
+  '<span class="vn'+(L.some(l=>l[0]==='疑為誤字')?' sp':'')+'">'+L.map(([k,t])=>two((L.length>1?t+' ':'')+k,LOAN[k])).join('')+'</span>';
+ else if(d&&d.variant_of) h+='<span class="vn">'+two('「'+esc(d.variant_of)+'」的異體字','Variant of '+esc(d.variant_of))+'</span>';
  h+='<button class="x" aria-label="關閉字卡">✕</button></div>';
  if(!DICT) return h+'<p class="nt">字卡載入中…</p>';
  // the words meant first; the written character too when no loan is certain, or a word meant has no entry

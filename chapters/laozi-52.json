@@ -1,0 +1,842 @@
+{
+ "id": "laozi52",
+ "order": 52,
+ "section": "德經",
+ "title": "天下有始",
+ "title_full": "天下有始（今本第五十二章）",
+ "title_en": "There Was a Beginning",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。維基文庫和1980年整理本留作缺文、而2014年整理本從反印墨跡或殘片讀出的字，從2014年整理本，並在校字中說明。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（佁、㙂、冬、堇、齊、央等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章只補了「身」和「柔」兩個字，都據甲本。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《韓非子．喻老》、《淮南子．道應》：維基文庫。郭店竹簡〈老子乙〉有本章中段，據中研院史語所「簡帛金石資料庫」釋文，和雷燮仁〈郭店楚簡識小錄〉（復旦大學出土文獻與古文字研究中心網站）；白於藍的意見由這篇文章轉引。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-30"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi52-001",
+   "paragraph": 1,
+   "text": "天下有始，以為天下母。",
+   "chars": [
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "始",
+     "zhuyin": "ㄕˇ",
+     "pinyin": "shǐ"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "母",
+     "zhuyin": "ㄇㄨˇ",
+     "pinyin": "mǔ"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "天下有一個開始，把它當作天下的母親。",
+   "english": "Under heaven there was a beginning; take it as the mother of all under heaven.",
+   "notes": [
+    {
+     "term": "天下",
+     "zhuyin": "ㄊㄧㄢ ㄒㄧㄚˋ",
+     "pinyin": "tiān xià",
+     "gloss": "天底下的一切，這裡等於萬物。河上公就說「天下萬物之母」。",
+     "gloss_en": "All under heaven. Usage: here it means the things in it, not the realm to be ruled."
+    },
+    {
+     "term": "始",
+     "zhuyin": "ㄕˇ",
+     "pinyin": "shǐ",
+     "gloss": "開始、起頭。河上公說這個開始就是道。",
+     "gloss_en": "A beginning. Usage: Heshang Gong takes this beginning to be the Way."
+    },
+    {
+     "term": "以為",
+     "zhuyin": "ㄧˇ ㄨㄟˊ",
+     "pinyin": "yǐ wéi",
+     "gloss": "「以之為」的省略：把它當作。不是現代的「以為」（誤認）。傅奕本作「可以為」。",
+     "gloss_en": "To take (it) as. Usage: short for 以之為, with 之 \"it\" left out; not the modern 以為 \"to suppose wrongly\". Fu Yi's text has 可以為 \"can be taken as\"."
+    },
+    {
+     "term": "母",
+     "zhuyin": "ㄇㄨˇ",
+     "pinyin": "mǔ",
+     "gloss": "母親，比喻生出萬物的本源。",
+     "gloss_en": "Mother: a figure for the source all things come from."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": ""
+  },
+  {
+   "id": "laozi52-002",
+   "paragraph": 1,
+   "text": "既得亓母，以知亓子；既知亓子，復守亓母，沒身不佁。",
+   "chars": [
+    {
+     "c": "既",
+     "zhuyin": "ㄐㄧˋ",
+     "pinyin": "jì"
+    },
+    {
+     "c": "得",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "母",
+     "zhuyin": "ㄇㄨˇ",
+     "pinyin": "mǔ"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "子",
+     "zhuyin": "ㄗˇ",
+     "pinyin": "zǐ"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "既",
+     "zhuyin": "ㄐㄧˋ",
+     "pinyin": "jì"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "子",
+     "zhuyin": "ㄗˇ",
+     "pinyin": "zǐ"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "復",
+     "zhuyin": "ㄈㄨˋ",
+     "pinyin": "fù"
+    },
+    {
+     "c": "守",
+     "zhuyin": "ㄕㄡˇ",
+     "pinyin": "shǒu"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "母",
+     "zhuyin": "ㄇㄨˇ",
+     "pinyin": "mǔ"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "沒",
+     "zhuyin": "ㄇㄛˋ",
+     "pinyin": "mò"
+    },
+    {
+     "c": "身",
+     "zhuyin": "ㄕㄣ",
+     "pinyin": "shēn"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "佁",
+     "zhuyin": "ㄉㄞˋ",
+     "pinyin": "dài"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "既然找到了那位母親，就憑著她認識她的孩子；既然認識了她的孩子，又回來守住那位母親，到死都不會有危險。",
+   "english": "Once you have found the mother, through her you know the child; once you know the child, come back and stay by the mother, and until you die you are in no danger.",
+   "notes": [
+    {
+     "term": "既",
+     "zhuyin": "ㄐㄧˋ",
+     "pinyin": "jì",
+     "gloss": "已經、既然。兩個「既」把話一步接一步推下去。帛書第二個「既」後面有一個寫錯又塗去的字，不影響文句。",
+     "gloss_en": "Once, having already. Usage: the two 既 move the argument on step by step. After the second one the scribe wrote a wrong character and cancelled it; nothing is missing."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。「亓母」是它的、那位母親，「它」指天下；「亓子」是她的孩子，「她」指這位母親。教育部辭典說「亓」是「其的古字」。",
+     "gloss_en": "Variant form: 亓 → 其. Its, her. Usage: in 亓母 it means \"of all under heaven\", in 亓子 \"of the mother\". An old way of writing 其."
+    },
+    {
+     "term": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "gloss": "憑著它、因此，就是「以之」，省去「之」。河上公本這裡作「復知其子」。",
+     "gloss_en": "By means of it. Usage: 以 with 之 left out. Heshang Gong's text has 復 \"in turn\" here."
+    },
+    {
+     "term": "子",
+     "zhuyin": "ㄗˇ",
+     "pinyin": "zǐ",
+     "gloss": "孩子，從母親生出來的。比喻什麼，注家說法不同，見爭議說明。",
+     "gloss_en": "Child, what comes from the mother. Usage: what it stands for is disputed; see the note."
+    },
+    {
+     "term": "復",
+     "zhuyin": "ㄈㄨˋ",
+     "pinyin": "fù",
+     "gloss": "返回、又。照本字講；上一章的「復之」才是借作「覆」。",
+     "gloss_en": "To go back, again. Usage: here the word itself, unlike 復 in chapter 51, which stands for 覆."
+    },
+    {
+     "term": "沒身",
+     "zhuyin": "ㄇㄛˋ ㄕㄣ",
+     "pinyin": "mò shēn",
+     "gloss": "到死、終身。「沒」是終了，讀ㄇㄛˋ，不讀ㄇㄟˊ。教育部：「終身。」",
+     "gloss_en": "To the end of one's life. Usage: 沒 is \"to end\", read ㄇㄛˋ, not ㄇㄟˊ."
+    },
+    {
+     "term": "佁",
+     "zhuyin": "ㄉㄞˋ",
+     "pinyin": "dài",
+     "gloss": "通假：佁 → 殆。危險。讀ㄉㄞˋ。「佁」本來是痴呆的樣子，讀ㄞˇ，和危險無關；《說文》「佁」是「从人台聲」，「殆」是「从歺台聲」，兩字聲旁都是「台」。證據：甲本和王弼、河上公、嚴遵、傅奕本都作「殆」。河上公：「不危殆也。」",
+     "gloss_en": "Loan character: 佁 → 殆. Danger; read ㄉㄞˋ. Usage: 佁, properly ㄞˇ \"dull-looking\", has the same phonetic 台 as 殆. Copy A and all the received texts have 殆."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「母」和「子」指什麼？一、王弼：「母，本也，子，末也。得本以知末，不舍本以逐末也。」母是根本，子是枝葉末節：抓住根本就能了解各種事物，但不要丟下根本去追枝葉。二、河上公：「子，一也。既知道己，當復知一也。」（「己」是「已」的訛字）母是道，子是從道來的「一」；知道了一，再「守道反無為」。照王弼，子是要小心的東西，容易讓人忘了根本；照河上公，子本身就是修道要認識的。本書白話和英文保留「母親」、「孩子」，理解上接近王弼：孩子就是從這個開始生出來的萬事萬物。",
+   "disputed_note_en": "What are the mother and the child? (1) Wang Bi: \"The mother is the root, the child is the branch tip. Get the root and so know the tip; do not let go of the root to chase the tip.\" With the root in hand one understands the many things, but one must not leave it to run after them. (2) Heshang Gong: \"The child is the One. Having come to know the Way, one should go on to know the One.\" The mother is the Way and the child the One that comes from it; knowing the One, one should again hold to the Way and return to doing nothing. For Wang Bi the child is something to be careful of, since it easily makes one forget the root; for Heshang Gong the child is itself something the student of the Way has to know. This book keeps \"mother\" and \"child\" in both translations and understands them much as Wang Bi does: the child is all that is born of the beginning."
+  },
+  {
+   "id": "laozi52-003",
+   "paragraph": 2,
+   "text": "塞亓㙂，閉亓門，冬身不堇。",
+   "chars": [
+    {
+     "c": "塞",
+     "zhuyin": "ㄙㄜˋ",
+     "pinyin": "sè"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "㙂",
+     "zhuyin": "ㄉㄨㄟˋ",
+     "pinyin": "duì"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "閉",
+     "zhuyin": "ㄅㄧˋ",
+     "pinyin": "bì"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "門",
+     "zhuyin": "ㄇㄣˊ",
+     "pinyin": "mén"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "冬",
+     "zhuyin": "ㄓㄨㄥ",
+     "pinyin": "zhōng"
+    },
+    {
+     "c": "身",
+     "zhuyin": "ㄕㄣ",
+     "pinyin": "shēn"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "堇",
+     "zhuyin": "ㄑㄧㄣˊ",
+     "pinyin": "qín"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "塞住孔竅，關上門戶，終身都不會勞苦。",
+   "english": "Stop up the openings, bar the gates, and to the last day of your life you will not be worn out.",
+   "notes": [
+    {
+     "term": "塞",
+     "zhuyin": "ㄙㄜˋ",
+     "pinyin": "sè",
+     "gloss": "堵住。讀ㄙㄜˋ。",
+     "gloss_en": "To stop up, plug. Usage: read ㄙㄜˋ."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。自己的、那些；兩個都是。沒有明說是誰的，照注家的講法，是人自己身上的。",
+     "gloss_en": "Variant form: 亓 → 其. One's, those. Usage: whose they are is not said; the commentators take them as a person's own."
+    },
+    {
+     "term": "㙂",
+     "zhuyin": "ㄉㄨㄟˋ",
+     "pinyin": "duì",
+     "gloss": "異體字：㙂 → 兌。孔竅，人和外界相通的開口。乙本這個字左邊是「土」，右邊是「兌」；王弼、河上公、嚴遵、傅奕本都作「兌」，這裡照「兌」讀。教育部辭典沒有收「㙂」，「兌」下面也沒有列孔竅的意思；這個意思是從「塞」（堵住）和下句的「門」推出來的。它代表哪個詞，見爭議說明。",
+     "gloss_en": "Variant form: 㙂 → 兌. An opening through which things pass. Usage: copy B writes 兌 with 土 \"earth\" on the left; the received texts have 兌, and we read it so. The dictionary does not list 㙂, nor this sense of 兌: the sense is gathered from 塞 \"stop up\" and from 門 \"gate\" in the next phrase. Which word it stands for is disputed; see the note."
+    },
+    {
+     "term": "門",
+     "zhuyin": "ㄇㄣˊ",
+     "pinyin": "mén",
+     "gloss": "門戶，比喻人和外面往來的通道。",
+     "gloss_en": "Gate: a figure for the ways by which a person deals with what is outside."
+    },
+    {
+     "term": "冬",
+     "zhuyin": "ㄓㄨㄥ",
+     "pinyin": "zhōng",
+     "gloss": "通假：冬 → 終。終了；「冬身」就是終身、一輩子。讀ㄓㄨㄥ，不讀ㄉㄨㄥ。「冬」平常是冬天；「終」以「冬」為聲旁，所以可以只寫「冬」。證據：甲本和王弼、河上公、嚴遵、傅奕本都作「終」。",
+     "gloss_en": "Loan character: 冬 → 終. To the end; 冬身 is \"all one's life\". Read ㄓㄨㄥ, not ㄉㄨㄥ. Usage: 冬 \"winter\" is the phonetic part of 終. Copy A and all the received texts have 終."
+    },
+    {
+     "term": "堇",
+     "zhuyin": "ㄑㄧㄣˊ",
+     "pinyin": "qín",
+     "gloss": "通假：堇 → 勤。勞苦、疲累。讀ㄑㄧㄣˊ，不讀ㄐㄧㄣˇ。「堇」本來是黏土；「勤」以「堇」為聲旁。證據：甲本也寫「堇」，王弼、河上公、嚴遵、傅奕本都作「勤」，《淮南子．道應》也引作「終身不勤」；《說文》：「勤，勞也。」這裡不是「努力」的好意思。",
+     "gloss_en": "Loan character: 堇 → 勤. To toil, be worn out; read ㄑㄧㄣˊ. Usage: 堇 \"clay\" is the phonetic part of 勤. Copy A also writes 堇; all the received texts and the Huainanzi have 勤. Here not \"diligent\" in the good sense."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "要塞住的「㙂」（各本作「兌」）和「門」是什麼？一、王弼：「兌，事欲之所由生；門，事欲之所由從也。」是欲望和事端產生、出入的地方。二、河上公照身體講：「兌，目也。目不妄視也。」「門，口也。使口不妄言。」不亂看，不亂說。三、陸德明記梁簡文帝的說法：「言也」，兌就是說話；又說「河上本作銳」，今天的河上公本卻作「兌」。嚴遵說「塞其聰明，閉其天門，關之以舌，鍵之以心」，要塞的是聽覺和視覺，舌頭和心像門閂和鎖。四、《淮南子．道應》用這句話講君主：薛公獻上十副耳飾，看最美的一副落在誰手裡，就知道齊王想立誰為后，「故人主之意欲見於外，則為人臣之所制」，要塞住的是露在外面的心意。五、後來的學者改從字音找。清代段玉裁和1980年的整理者讀作「閱」，是孔穴；清代孫詒讓《札迻》讀作「隧」，是通路。2014年的整理者傾向孫詒讓，因為郭店竹簡這個字有「辶」旁，和走路有關。各家的共同點是：不讓東西隨便進出。本書譯成「孔竅」和「門戶」，不指定是哪一個器官。",
+   "disputed_note_en": "What are the 㙂 (兌 in the received texts) and the gate that are to be shut? (1) Wang Bi: \"兌 is where affairs and desires are born; the gate is where affairs and desires come through.\" (2) Heshang Gong explains them by the body: \"兌 is the eyes. The eyes do not look wantonly.\" \"The gate is the mouth. Let the mouth not speak wantonly.\" (3) Lu Deming records the view of Emperor Jianwen of Liang: \"speech\"; he adds that \"the Heshang text has 銳\", though it has 兌 today. Yan Zun says \"stop up hearing and sight, close the gate of heaven, bar it with the tongue, lock it with the heart\": hearing and sight are what is stopped up, and tongue and heart serve as bar and lock. (4) The Huainanzi, \"Responses of the Way\", applies the line to rulers. The Duke of Xue presented ten pairs of earrings, saw who had been given the finest, and so knew whom the king of Qi wanted as queen: \"So when what a ruler wants shows on the outside, he is controlled by his ministers.\" What has to be stopped up is the wish that shows. (5) Later scholars start from the sound. The Qing scholar Duan Yucai and the editors of 1980 read the character as 閱, \"a hole\"; the Qing scholar Sun Yirang, in his Zhayi, reads it as 隧, \"a passage\". The 2014 editors lean toward Sun Yirang, because the Guodian bamboo slips write the word with 辶, the part for walking. All agree that things should not pass in and out unchecked. This book translates \"openings\" and \"gates\", and does not fix on one organ.",
+   "textual_note": "㙂。維基文庫作「兌」；1980年和2014年兩種整理本的字形，左邊都有「土」。帛書照片上「土」和「兌」都清楚。今作「㙂」，下一句同。",
+   "textual_note_en": "Reading: 㙂. Wikisource has 兌; the 1980 and 2014 editions both have a form with 土 on the left. On the silk photograph 土 and 兌 are both clear. We print 㙂, here and in the next sentence."
+  },
+  {
+   "id": "laozi52-004",
+   "paragraph": 2,
+   "text": "啟亓㙂，齊亓事，冬〔身〕不棘。",
+   "chars": [
+    {
+     "c": "啟",
+     "zhuyin": "ㄑㄧˇ",
+     "pinyin": "qǐ"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "㙂",
+     "zhuyin": "ㄉㄨㄟˋ",
+     "pinyin": "duì"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "齊",
+     "zhuyin": "ㄐㄧˋ",
+     "pinyin": "jì"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "事",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "冬",
+     "zhuyin": "ㄓㄨㄥ",
+     "pinyin": "zhōng"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "身",
+     "zhuyin": "ㄕㄣ",
+     "pinyin": "shēn",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "棘",
+     "zhuyin": "ㄐㄧˊ",
+     "pinyin": "jí"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "打開孔竅，助長那些事，終身都沒有救。",
+   "english": "Unstop the openings, help the business along, and to the last day of your life there is no rescue.",
+   "notes": [
+    {
+     "term": "身",
+     "zhuyin": "ㄕㄣ",
+     "pinyin": "shēn",
+     "gloss": "補字：據甲本。「冬身」就是終身、一輩子。王弼、河上公、嚴遵、傅奕本也有這個字。",
+     "gloss_en": "Supplied from: silk copy A. With 冬 it means \"all one's life\". Usage: all the received texts have it too."
+    },
+    {
+     "term": "冬",
+     "zhuyin": "ㄓㄨㄥ",
+     "pinyin": "zhōng",
+     "gloss": "通假：冬 → 終。終了，和上一句的「冬身」一樣。讀ㄓㄨㄥ。甲本和王弼、河上公、嚴遵、傅奕本都作「終」。",
+     "gloss_en": "Loan character: 冬 → 終. To the end, as in the sentence above; read ㄓㄨㄥ. Usage: copy A and all the received texts have 終."
+    },
+    {
+     "term": "啟",
+     "zhuyin": "ㄑㄧˇ",
+     "pinyin": "qǐ",
+     "gloss": "打開。甲本也作「啟」；王弼、河上公、嚴遵、傅奕本都作「開」，意思一樣。一般認為漢代人避景帝劉啟的名字，才把「啟」改成「開」。",
+     "gloss_en": "To open. Usage: copy A also has 啟; the received texts have 開, with the same meaning. The usual explanation is that 啟, the personal name of Emperor Jing of Han (Liu Qi), was avoided."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。那些、自己的；兩個都是。",
+     "gloss_en": "Variant form: 亓 → 其. One's, those; both."
+    },
+    {
+     "term": "㙂",
+     "zhuyin": "ㄉㄨㄟˋ",
+     "pinyin": "duì",
+     "gloss": "異體字：㙂 → 兌。孔竅，同上一句。維基文庫的甲本釋文上一句作「兌」，這一句卻作「悶」；這個字的意思不通，有人認為是「閱」的誤字。",
+     "gloss_en": "Variant form: 㙂 → 兌. An opening, as in the sentence above. Usage: Wikisource's transcription of copy A has 兌 in the sentence above but 悶 here, which makes no sense; it is thought to be a slip for 閱."
+    },
+    {
+     "term": "齊",
+     "zhuyin": "ㄐㄧˋ",
+     "pinyin": "jì",
+     "gloss": "或通假：齊 → 濟。增加、助成。讀ㄐㄧˋ，不讀ㄑㄧˊ。「齊」平常是整齊，和助成無關；《說文》「濟」是「从水齊聲」，「齊」就是「濟」的聲旁。證據：甲本和王弼、河上公、嚴遵、傅奕本都作「濟」。河上公：「濟，益也。益情欲之事。」2014年的整理者則認為，也可能就照「齊」字講，是使事情齊同。本書照「濟」講。",
+     "gloss_en": "Possible loan: 齊 → 濟. To add to, help along; read ㄐㄧˋ, not ㄑㄧˊ. Usage: 齊 \"even\" is the phonetic part of 濟. Copy A and all the received texts have 濟. Heshang Gong: \"to increase\", that is, to increase the business of the desires. The 2014 editors think 齊 may also be meant as written, \"to make level, make equal\". This book follows 濟."
+    },
+    {
+     "term": "棘",
+     "zhuyin": "ㄐㄧˊ",
+     "pinyin": "jí",
+     "gloss": "「棘」本來是有刺的酸棗樹，《說文》：「小棗叢生者。」古書裡也有「急」的意思：《詩經．采薇》「玁狁孔棘」，鄭玄注「棘，急也」，是情勢緊急。2014年的整理者就這樣解釋這裡的「棘」，並指出它和上句的「事」押韻，「救」卻不押，所以「棘」可能是比較早的字。王弼、河上公、嚴遵、傅奕本都作「救」；「棘」和「救」是兩個詞，不是通假。整句照「急」怎麼講還不確定，白話和英文暫時照「救」的意思，見爭議說明。",
+     "gloss_en": "Urgent, hard pressed. Usage: 棘 is properly the thorny jujube, but in the Book of Songs it is used for \"urgent\". The 2014 editors take it so here, and point out that 棘 rhymes with 事 in the line before while 救 does not, so that 棘 may be the older word. The received texts have 救 \"to save\", a different word, not a loan. How the whole line runs with \"urgent\" is not settled, so for now our translation follows 救; see the dispute note."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "最後一個字各本不同，甲本又剛好殘缺。一、王弼、河上公、嚴遵、傅奕本作「救」：一輩子沒有救。河上公：「禍亂成也。」王弼：「不閉其原而濟其事，故雖終身不救。」二、乙本作「棘」，這幾家都沒有解釋。2014年的整理者解作「急」，並根據押韻推測「棘」可能比「救」早。照這個意思，「不棘」字面上是「不急迫」，那就不是壞結果，和「沒有救」方向相反；上面的「齊」也就未必是助長。三、郭店竹簡〈老子乙〉也有這幾句，現代學者雷燮仁的文章把這個字釋作「逨」，並指出「來」、「棘」古音接近；他認為今本的「救」是「逨」的誤字，又推測「逨（棘）」該讀作「勑」，勤勞的意思，但自己說「只是一種推測」。同一篇文章也提到白於藍的看法：「救」、「棘」音義相通，有窮盡、終止的意思；雷燮仁不同意。「棘」是帛書原字，「急」的講法也有根據；不過全句怎麼講還沒有定論。所以白話和英文的「沒有救」，譯的是傳世本的「救」，不是帛書的「棘」；暫時這樣譯，因為早期注家只講解過「救」。",
+   "disputed_note_en": "The last character differs from text to text, and in copy A it happens to be lost. (1) The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have 救: all your life you are not saved. Heshang Gong: \"Disaster and disorder have come about.\" Wang Bi: \"One does not close the source but helps the business along, and so to the end of one's life one is not saved.\" (2) Copy B has 棘, which none of these commentators explains. The 2014 editors take it as \"urgent\", and from the rhyme they infer that 棘 may be older than 救. In that sense 不棘 is literally \"not hard pressed\", which is no bad outcome but the opposite of \"no rescue\"; and then 齊 above need not mean \"to help along\" either. (3) These lines are also in the Guodian bamboo slips, Laozi B. The modern scholar Lei Xieren reads the character there as 逨 and points out that 來 and 棘 were close in ancient sound. He thinks the received 救 is a miswriting of 逨, and guesses that 逨 or 棘 should be read as 勑, \"to toil\"; but he himself calls this \"only a conjecture\". The same article reports Bai Yulan's view that 救 and 棘 are linked in sound and sense and mean \"to come to an end\"; Lei does not accept it. 棘 is what the silk has, and \"urgent\" is well supported; but how the whole line should then be understood is not settled. So \"no rescue\" in our translation renders the received 救, not the 棘 of the silk; we keep it for now because 救 is the only word the early commentators explain.",
+   "textual_note": "事、冬。維基文庫和1980年整理本這裡是缺文；2014年的整理者讀出這兩個字，「冬」是從反印墨跡或殘片讀出的。本書從之。",
+   "textual_note_en": "Readings: 事, 冬. Wikisource and the 1980 edition have a gap here; the 2014 editors read both characters, 冬 from ink offset or a fragment. We follow them."
+  },
+  {
+   "id": "laozi52-005",
+   "paragraph": 3,
+   "text": "見小曰明，守〔柔〕曰強。",
+   "chars": [
+    {
+     "c": "見",
+     "zhuyin": "ㄐㄧㄢˋ",
+     "pinyin": "jiàn"
+    },
+    {
+     "c": "小",
+     "zhuyin": "ㄒㄧㄠˇ",
+     "pinyin": "xiǎo"
+    },
+    {
+     "c": "曰",
+     "zhuyin": "ㄩㄝ",
+     "pinyin": "yuē"
+    },
+    {
+     "c": "明",
+     "zhuyin": "ㄇㄧㄥˊ",
+     "pinyin": "míng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "守",
+     "zhuyin": "ㄕㄡˇ",
+     "pinyin": "shǒu"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "柔",
+     "zhuyin": "ㄖㄡˊ",
+     "pinyin": "róu",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "曰",
+     "zhuyin": "ㄩㄝ",
+     "pinyin": "yuē"
+    },
+    {
+     "c": "強",
+     "zhuyin": "ㄑㄧㄤˊ",
+     "pinyin": "qiáng"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "看得見微小的，叫做明；守得住柔弱的，叫做強。",
+   "english": "Seeing what is small: that is being clear-sighted. Staying with what is soft: that is being strong.",
+   "notes": [
+    {
+     "term": "柔",
+     "zhuyin": "ㄖㄡˊ",
+     "pinyin": "róu",
+     "gloss": "補字：據甲本。柔軟、柔弱。甲本「守柔曰強」四字完整，王弼、河上公、嚴遵、傅奕本也都有「柔」。",
+     "gloss_en": "Supplied from: silk copy A, which has the whole phrase. \"Soft, yielding\". Usage: all the received texts have it too."
+    },
+    {
+     "term": "小",
+     "zhuyin": "ㄒㄧㄠˇ",
+     "pinyin": "xiǎo",
+     "gloss": "微小的東西，尤其指剛冒頭的跡象。河上公：「萌芽未動，禍亂未見為小。」",
+     "gloss_en": "What is small, above all the first faint signs of something."
+    },
+    {
+     "term": "曰",
+     "zhuyin": "ㄩㄝ",
+     "pinyin": "yuē",
+     "gloss": "叫做。兩句都是「甲曰乙」，用來下定義。河上公本第二句作「日」（ㄖˋ），一天一天，見爭議說明。",
+     "gloss_en": "Is called. Usage: both lines have the pattern \"A is called B\". In the second line Heshang Gong's text has 日 \"daily\"; see the dispute note."
+    },
+    {
+     "term": "明",
+     "zhuyin": "ㄇㄧㄥˊ",
+     "pinyin": "míng",
+     "gloss": "看得清楚、明察，是人的能力，不只是「明亮」。",
+     "gloss_en": "Clear sight, discernment. Usage: a power of the person, not just \"bright\"."
+    },
+    {
+     "term": "守",
+     "zhuyin": "ㄕㄡˇ",
+     "pinyin": "shǒu",
+     "gloss": "守住不放，和上文「復守亓母」的「守」一樣。",
+     "gloss_en": "To keep to, stay by. Usage: the same word as in \"stay by the mother\" above."
+    },
+    {
+     "term": "強",
+     "zhuyin": "ㄑㄧㄤˊ",
+     "pinyin": "qiáng",
+     "gloss": "剛強、有力。「柔」和「強」相反，這裡卻說守柔才是強。",
+     "gloss_en": "Strong. Usage: the opposite of 柔 \"soft\", so the line is a paradox."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "有三處不同。一、「見」：一般讀ㄐㄧㄢˋ，看見小的。陸德明音「賢遍反」，折合現代音是ㄒㄧㄢˋ，那樣就可以理解成「現」：顯出微小；他只注了音，沒有解釋。二、第二句的「曰」：河上公本作「日」，注說「守柔弱，日以強大也」，是一天比一天強大，說的是結果；帛書兩本都作「曰」，陸德明在上句也注「音越」，都是「叫做」。三、「小」是什麼：韓非子舉箕子的故事，紂王用象牙筷子，箕子就怕了，料到以後會有玉杯、珍味、華服、高臺，「故箕子見象箸以知天下之禍」，小是禍害的苗頭。《淮南子．道應》說子貢贖人不領賞金，孔子看出魯國人從此不再贖人，小是一個舉動長遠的影響。王弼不只說預見：「見大不明，見小乃明。」本書讀ㄐㄧㄢˋ，兩句都作「曰」。",
+   "disputed_note_en": "Three points differ. (1) 見 is usually read ㄐㄧㄢˋ, to see what is small. Lu Deming's sound gloss comes out as modern ㄒㄧㄢˋ, which could be taken as 現, \"to show\": to show oneself as small. He gives only the sound and no explanation. (2) In the second line Heshang Gong's text has 日 \"daily\" for 曰 \"is called\", and his note says \"keep to the soft and weak, and day by day one grows strong and great\", which describes a result. Both silk copies have 曰, and in the line before Lu Deming also gives the sound of 曰: \"is called\". (3) What is the small thing? Han Feizi tells of Jizi. When King Zhou had ivory chopsticks made, Jizi took fright, for he foresaw jade cups, rare meats, rich robes and high terraces to come: \"so Jizi saw ivory chopsticks and knew the disaster of all under heaven\". Here the small is the first sign of ruin. In the Huainanzi, Zigong ransoms a man of Lu and refuses the reward money, and Confucius sees that from now on the people of Lu will ransom no one: the small is one act with long effects. Wang Bi does not speak only of foreseeing: \"Seeing the great is not clear sight; only seeing the small is.\" This book reads \"to see\", with 曰 \"is called\" in both lines.",
+   "textual_note": "曰（第二個）。維基文庫和1980年整理本這裡是缺文；2014年的整理者從反印墨跡或殘片讀出，本書從之。",
+   "textual_note_en": "Reading: 曰 (the second one). Wikisource and the 1980 edition have a gap here; the 2014 editors read the character from ink offset or a fragment, and we follow them."
+  },
+  {
+   "id": "laozi52-006",
+   "paragraph": 3,
+   "text": "用亓光，復歸亓明，毋遺身央，是胃襲常。",
+   "chars": [
+    {
+     "c": "用",
+     "zhuyin": "ㄩㄥˋ",
+     "pinyin": "yòng"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "光",
+     "zhuyin": "ㄍㄨㄤ",
+     "pinyin": "guāng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "復",
+     "zhuyin": "ㄈㄨˋ",
+     "pinyin": "fù"
+    },
+    {
+     "c": "歸",
+     "zhuyin": "ㄍㄨㄟ",
+     "pinyin": "guī"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "明",
+     "zhuyin": "ㄇㄧㄥˊ",
+     "pinyin": "míng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "毋",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "遺",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi"
+    },
+    {
+     "c": "身",
+     "zhuyin": "ㄕㄣ",
+     "pinyin": "shēn"
+    },
+    {
+     "c": "央",
+     "zhuyin": "ㄧㄤ",
+     "pinyin": "yāng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi"
+    },
+    {
+     "c": "襲",
+     "zhuyin": "ㄒㄧˊ",
+     "pinyin": "xí"
+    },
+    {
+     "c": "常",
+     "zhuyin": "ㄔㄤˊ",
+     "pinyin": "cháng"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "運用它的光，再回到它的明，不要給自己招來災禍：這叫做因循常道。",
+   "english": "Use its light, then go home again to its clearness, and bring no harm upon yourself: this is called keeping in step with the constant.",
+   "notes": [
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。它的；兩個都是。指什麼沒有明說，可以是道，也可以是人自己，見爭議說明。",
+     "gloss_en": "Variant form: 亓 → 其. Its; both. Usage: the text does not say whose light it is, the Way's or one's own; see the dispute note."
+    },
+    {
+     "term": "光、明",
+     "zhuyin": "ㄍㄨㄤ ㄇㄧㄥˊ",
+     "pinyin": "guāng míng",
+     "gloss": "「光」是照到外面去的光線，「明」是能發光、能看清的那個本來的明亮。上一句「見小曰明」也是這個「明」。",
+     "gloss_en": "Light; clearness. Usage: 光 is the light that shines outward, 明 the brightness it comes from. It is the same 明 as \"clear-sighted\" in the sentence above."
+    },
+    {
+     "term": "毋",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "gloss": "不要。甲本也作「毋」；王弼、河上公、嚴遵、傅奕本作「無」。帛書「毋」後面有一個寫壞了又塗去的字，不影響文句。",
+     "gloss_en": "Do not. Usage: copy A also has 毋; the received texts have 無. After 毋 the scribe wrote a malformed character and cancelled it; nothing is missing."
+    },
+    {
+     "term": "遺",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "gloss": "給、帶來。陸德明音「唯季反」，教育部讀ㄨㄟˋ，解作「贈送、給予」。「遺身央」是給自己帶來災禍。也可以讀ㄧˊ，留下，意思相差不多。甲本這裡寫「道」，1980年和2014年的整理者都認為是「遺」的誤字。",
+     "gloss_en": "To give, bring upon. Usage: read ㄨㄟˋ, after Lu Deming's sound gloss. It can also be read ㄧˊ \"to leave behind\", with much the same sense. Copy A has 道 here, which the editors of 1980 and 2014 both take as a slip for 遺."
+    },
+    {
+     "term": "襲",
+     "zhuyin": "ㄒㄧˊ",
+     "pinyin": "xí",
+     "gloss": "因循、跟著走。甲本、嚴遵、傅奕本也作「襲」；王弼、河上公本作「習」，見爭議說明。不是「偷襲」。",
+     "gloss_en": "To follow, carry on. Usage: copy A and the Yan Zun and Fu Yi texts also have 襲; the Wang Bi and Heshang Gong texts have 習 \"to practice\". See the dispute note. Not \"to raid\" here."
+    },
+    {
+     "term": "央",
+     "zhuyin": "ㄧㄤ",
+     "pinyin": "yāng",
+     "gloss": "通假：央 → 殃。災禍。「央」平常是中央，和災禍無關；《說文》「殃」是「从歺央聲」，「央」就是「殃」的聲旁，兩字同音。證據：王弼、河上公、嚴遵、傅奕本都作「殃」。維基文庫的甲本釋文也作「央」。",
+     "gloss_en": "Loan character: 央 → 殃. Misfortune, harm. Usage: 央 \"center\" is the phonetic part of 殃, with the same sound. All the received texts have 殃; Wikisource's transcription of copy A also has 央."
+    },
+    {
+     "term": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "gloss": "通假：胃 → 謂。叫做、稱為；「是胃」就是「這叫做」。「胃」平常是腸胃，和說話無關；「謂」以「胃」為聲旁，兩字同音。證據：王弼本作「是為」，河上公、嚴遵、傅奕本都作「是謂」。",
+     "gloss_en": "Loan character: 胃 → 謂. To be called; 是胃 is \"this is called\". Usage: 胃 \"stomach\" is the phonetic part of 謂. Heshang Gong, Yan Zun and Fu Yi have 謂; the Wang Bi text has 為 \"is\"."
+    },
+    {
+     "term": "常",
+     "zhuyin": "ㄔㄤˊ",
+     "pinyin": "cháng",
+     "gloss": "恆常不變的，這裡是名詞。王弼：「道之常也。」河上公說是「常道」。",
+     "gloss_en": "The constant, what does not change. Usage: a noun here; Wang Bi and Heshang Gong both explain it by the Way."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "一、「光」和「明」。河上公照修養講：「用其目光於外，視時世之利害。」然後「復當返其光明於內，無使精神洩也」，光是自己的眼光，看完要收回來養神。王弼照治理講：「顯道以去民迷」，用道的光照亮百姓；「復歸其明」他只注「不明察也」，不要過分精明苛察。一個把「明」收回來保住，一個說不要太「明」，方向相反。《淮南子．道應》引這兩句，前面講的是「重生」，看重生命，接近河上公。二、「襲常」和「習常」。帛書兩本、嚴遵、傅奕本作「襲」，因循、承接：跟著常道走。王弼、河上公本作「習」，河上公說「修習常道」，要靠練習。兩字同音，不能斷定是同一個詞的兩種寫法。本書作「襲」；「光」和「明」照字面譯，理解上接近河上公。",
+   "disputed_note_en": "(1) Light and clearness. Heshang Gong explains them by self-care: \"Use the light of the eyes outside, to see what is good and harmful in the times\", and then \"one should turn that light back inside and not let the spirit leak away\". The light is one's own sight, which is to be drawn in again to feed the spirit. Wang Bi explains them by government. On the light: \"Make the Way plain so as to clear away the people's confusion.\" On \"go back to its clearness\" he says only \"it is not sharp scrutiny\": do not be over-sharp and prying. The one draws 明 in and keeps it, the other warns against too much of it, so they pull in opposite directions. The Huainanzi quotes these lines after a story about \"giving weight to life\", which is closer to Heshang Gong. (2) 襲常 and 習常. Both silk copies, Yan Zun and Fu Yi have 襲, \"to follow, carry on\": to go along with the constant. Wang Bi and Heshang Gong have 習; Heshang Gong says \"to cultivate and practice the constant Way\", which takes training. The two characters sound the same today, but it cannot be shown that they are two spellings of one word. This book has 襲; it translates \"light\" and \"clearness\" literally and understands them much as Heshang Gong does.",
+   "textual_note": "「亓光，復歸亓明，毋」、襲。維基文庫和1980年整理本這裡是缺文；2014年的整理者從反印墨跡或殘片讀出，本書從之。",
+   "textual_note_en": "Readings: 亓光，復歸亓明，毋 and 襲. Wikisource and the 1980 edition leave gaps here; the 2014 editors read these characters from ink offset or fragments, and we follow them."
+  }
+ ],
+ "paragraph_count": 3
+}

@@ -1,0 +1,727 @@
+{
+ "id": "laozi56",
+ "order": 56,
+ "section": "德經",
+ "title": "知者弗言",
+ "title_full": "知者弗言（今本第五十六章）",
+ "title_en": "No Words from the One Who Knows",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。維基文庫和1980年整理本留作缺文、而2014年整理本從反印墨跡或殘片讀出的字，從2014年整理本，並在校字中說明。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法，不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章只有一處（「亦不可得而害」的「亦不可」），據甲本。帛上的重複號「﹦」，本書把字重寫出來。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《莊子》〈天道〉、〈知北遊〉，《淮南子．道應訓》：維基文庫。郭店竹簡甲組有本章，異文據池田知久〈《老子》思想的基本構造〉（徐送迎譯，東吳大學哲學系網站）所引釋文。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-30"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi56-001",
+   "paragraph": 1,
+   "text": "知者弗言，言者弗知。",
+   "chars": [
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "弗",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "言",
+     "zhuyin": "ㄧㄢˊ",
+     "pinyin": "yán"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "言",
+     "zhuyin": "ㄧㄢˊ",
+     "pinyin": "yán"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "弗",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "知道的人不說，說的人不知道。",
+   "english": "Whoever knows it does not put it in words; whoever puts it in words does not know it.",
+   "notes": [
+    {
+     "term": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "gloss": "知道、懂得，是動詞，讀ㄓ。知道的是什麼，原文沒有說，一般理解為道。據池田知久引的釋文，郭店竹簡作「知之者」，多一個「之」字，就是「知道它的人」。",
+     "gloss_en": "To know; a verb, read ㄓ. Usage: the object is not stated and is generally taken to be the Way. According to the transcription given by Ikeda Tomohisa, the Guodian bamboo text has 知之者 \"one who knows it\"."
+    },
+    {
+     "term": "弗",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú",
+     "gloss": "不。「弗」後面的動詞常省去賓語，「弗言」就是「不說它」。王弼、河上公、嚴遵、傅奕本作「不」。",
+     "gloss_en": "Not. Usage: 弗 often implies an object that is left out, \"does not say it\". The received texts have 不."
+    },
+    {
+     "term": "言，言者",
+     "zhuyin": "ㄧㄢˊ ㄧㄢˊ ㄓㄜˇ",
+     "pinyin": "yán yán zhě",
+     "gloss": "說話、用言語表達。帛書只寫一個「言」，後面加重複號「﹦」，表示前一個字再讀一次：「弗言﹦者」就是「弗言，言者」。甲本也用重複號。",
+     "gloss_en": "To speak, put into words. Usage: the silk writes 言 once with the repeat mark ﹦, which means that the character before it is read again: 弗言，言者. Copy A does the same."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "知道的人為什麼不說？早期的回答不同。一、說不出來：《淮南子．道應訓》引這兩句以前說「道不可言，言而非也」；《莊子．天道》說形色名聲不能傳達事物的實情，所以「知者不言，言者不知」；嚴遵說「口不能言也」，就像嘴嚐得出五味，卻講不清楚。二、說出來就已經離開了：《莊子．知北遊》裡，「知」去問道，无爲謂不回答，不是不肯，而是根本不知道要回答；黃帝講得頭頭是道，卻說自己「終不近也，以其知之也」。在這個故事裡，連「知道」也成了距離。三、不該說：河上公：「知者貴行不貴言也」，看重做，不看重說；「駟不及舌，多言多患」，話出口就追不回來，說得多，禍患也多。王弼注前一句「因自然也」，注後一句「造事端也」：不說是順著自然，一說就製造事端。白話照字面翻譯，各種講法都放得進去。",
+   "disputed_note_en": "Why do those who know not say it? The early answers differ. (1) It cannot be said. The Huainanzi, \"Responses of the Way\", leads up to these lines with \"the Way cannot be spoken; what is spoken is not it\"; the Zhuangzi, \"The Way of Heaven\", says that shape, color, name and sound cannot convey how things really are, and therefore \"those who know do not speak, those who speak do not know\"; Yan Zun says \"the mouth cannot say it\", just as one tastes the five flavors and yet cannot explain them. (2) To say it is already to be away from it. In the Zhuangzi, \"Knowledge Wandered North\", a figure called Knowledge asks about the Way. Do-Nothing-Say-Nothing gives no answer, not because he refuses but because he does not know to answer; the Yellow Emperor explains it all, and then says that he himself is \"in the end not near it, because he knows it\". In this story even knowing becomes a distance. (3) It should not be said. Heshang Gong: \"Those who know prize doing and do not prize speaking\"; \"a team of four horses cannot catch up with the tongue; many words, many troubles\". Wang Bi comments on the first line \"going along with what is so of itself\" and on the second \"starting up trouble\": silence goes along with things, and speaking makes work. This book translates literally, so that all of these have room."
+  },
+  {
+   "id": "laozi56-002",
+   "paragraph": 1,
+   "text": "塞亓㙂，閉亓門，和亓光，同亓塵，銼亓兌，而解亓紛，是胃玄同。",
+   "chars": [
+    {
+     "c": "塞",
+     "zhuyin": "ㄙㄜˋ",
+     "pinyin": "sè"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "㙂",
+     "zhuyin": "ㄉㄨㄟˋ",
+     "pinyin": "duì"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "閉",
+     "zhuyin": "ㄅㄧˋ",
+     "pinyin": "bì"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "門",
+     "zhuyin": "ㄇㄣˊ",
+     "pinyin": "mén"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "和",
+     "zhuyin": "ㄏㄜˊ",
+     "pinyin": "hé"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "光",
+     "zhuyin": "ㄍㄨㄤ",
+     "pinyin": "guāng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "同",
+     "zhuyin": "ㄊㄨㄥˊ",
+     "pinyin": "tóng"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "塵",
+     "zhuyin": "ㄔㄣˊ",
+     "pinyin": "chén"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "銼",
+     "zhuyin": "ㄘㄨㄛˋ",
+     "pinyin": "cuò"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "兌",
+     "zhuyin": "ㄖㄨㄟˋ",
+     "pinyin": "ruì"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "解",
+     "zhuyin": "ㄐㄧㄝˇ",
+     "pinyin": "jiě"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí"
+    },
+    {
+     "c": "紛",
+     "zhuyin": "ㄈㄣ",
+     "pinyin": "fēn"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi"
+    },
+    {
+     "c": "玄",
+     "zhuyin": "ㄒㄩㄢˊ",
+     "pinyin": "xuán"
+    },
+    {
+     "c": "同",
+     "zhuyin": "ㄊㄨㄥˊ",
+     "pinyin": "tóng"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "塞住孔竅，關上門戶，調和光芒，混同塵土，磨掉銳氣，解開糾紛，這叫做玄同，幽深而看不出界線的同。",
+   "english": "Stop up the openings, bar the gates; temper the light, be one with the dust; wear down the point and work the snarl loose: this is what is meant by sameness in the dark.",
+   "notes": [
+    {
+     "term": "塞",
+     "zhuyin": "ㄙㄜˋ",
+     "pinyin": "sè",
+     "gloss": "堵住、使不通。讀ㄙㄜˋ，不讀ㄙㄞˋ（邊塞）。",
+     "gloss_en": "To stop up, block; read ㄙㄜˋ."
+    },
+    {
+     "term": "㙂",
+     "zhuyin": "ㄉㄨㄟˋ",
+     "pinyin": "duì",
+     "gloss": "異體字：㙂 → 兌。孔竅、出入口，和「門」相對，又可以「塞」，指人和外界相通的地方。「㙂」左邊是「土」，右邊「兌」表示讀音；王弼、河上公、嚴遵、傅奕本作「兌」。教育部辭典沒有收「㙂」。第五十二章也有「塞亓㙂，閉亓門」；王弼在那裡說：「兌，事欲之所由生；門，事欲之所由從也」，是欲望發生和出入的地方；河上公說「兌」是眼睛，「門」是嘴巴。",
+     "gloss_en": "Variant form: 㙂 → 兌. An opening. Usage: 土 \"earth\" on the left, 兌 for the sound on the right; the received texts have 兌. It is paired with \"gates\": the places where a person is open to the outside. The line also stands in chapter 52, where Wang Bi says that desires arise there and Heshang Gong takes them as the eyes, with the gates as the mouth. The dictionary does not list 㙂."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。他的、它的；本句六個「亓」都是。指誰的，各家說法不同，見爭議說明。",
+     "gloss_en": "Variant form: 亓 → 其. His, its; all six in this sentence. Usage: whose they are is disputed; see the dispute note."
+    },
+    {
+     "term": "和亓光，同亓塵",
+     "zhuyin": "ㄏㄜˊ ㄑㄧˊ ㄍㄨㄤ ㄊㄨㄥˊ ㄑㄧˊ ㄔㄣˊ",
+     "pinyin": "hé qí guāng tóng qí chén",
+     "gloss": "讓光芒柔和，跟塵土混同。「和」、「同」都是動詞。成語「和光同塵」從這裡來，教育部說是「鋒芒內斂與世無爭」，也比喻隨波逐流，那是後來的貶義。",
+     "gloss_en": "To soften the light and be one with the dust. Usage: 和 and 同 are verbs here. The idiom 和光同塵 comes from these lines; its later sense of drifting with the crowd is not meant."
+    },
+    {
+     "term": "銼亓兌",
+     "zhuyin": "ㄘㄨㄛˋ ㄑㄧˊ ㄖㄨㄟˋ",
+     "pinyin": "cuò qí ruì",
+     "gloss": "通假：銼 → 挫。通假：兌 → 銳。磨掉、壓下銳氣和鋒芒。「銼」本來是一種鍋，《說文》：「銼，鍑也」，跟「挫」同以「坐」為聲旁；教育部引《史記》「兵銼藍田」，也是「挫」的意思。這個「兌」讀ㄖㄨㄟˋ，跟前面「塞亓㙂」的「㙂」是兩個詞，乙本用兩種寫法分開：有「土」旁的可以「塞」，是孔竅；這裡的可以「銼」，是尖銳。《說文》：「銳，芒也。从金兌聲」，「兌」是「銳」的聲旁。王弼、河上公、嚴遵、傅奕本作「挫其銳」；甲本作「坐亓閱」。",
+     "gloss_en": "Loan character: 銼 → 挫. Loan character: 兌 → 銳. To wear down the sharp point. Usage: 銼 and 挫 share the phonetic part 坐. This 兌, read ㄖㄨㄟˋ, is a different word from the 㙂 of 塞亓㙂, and copy B writes them differently: the one with 土 can be stopped up, so it is an opening; this one can be worn down, so it is a point. 兌 is the phonetic part of 銳. The received texts have 挫其銳; copy A has 坐亓閱."
+    },
+    {
+     "term": "解亓紛",
+     "zhuyin": "ㄐㄧㄝˇ ㄑㄧˊ ㄈㄣ",
+     "pinyin": "jiě qí fēn",
+     "gloss": "解開糾結、紛爭。「紛」是亂、爭執。「而」把「銼」和「解」連成兩個相接的動作，甲本和王弼等本沒有「而」。王弼本「紛」作「分」，他說是「除爭原也」，除去爭奪的根源；嚴遵本作「忿」，憤怒。",
+     "gloss_en": "To undo tangles, settle quarrels. Usage: 紛 is confusion or strife. The 而 \"and\" before it is only in copy B. Wang Bi's text has 分 for 紛; he explains it as removing the source of strife; Yan Zun's has 忿 \"anger\"."
+    },
+    {
+     "term": "是胃",
+     "zhuyin": "ㄕˋ ㄨㄟˋ",
+     "pinyin": "shì wèi",
+     "gloss": "通假：胃 → 謂。這叫做。「是」是「這」，指前面六件事，不是現代的「是」。「謂」以「胃」為聲旁，同音借用。",
+     "gloss_en": "Loan character: 胃 → 謂. This is called. Usage: 是 is \"this\" and sums up the six actions before it; it is not the modern verb \"to be\"."
+    },
+    {
+     "term": "玄同",
+     "zhuyin": "ㄒㄩㄢˊ ㄊㄨㄥˊ",
+     "pinyin": "xuán tóng",
+     "gloss": "幽深、看不出界線的同。「玄」本來是帶赤的黑色，引申為幽深；「同」就是上面「同亓塵」的同。河上公說「玄，天也」，玄同是與天同道，見爭議說明。",
+     "gloss_en": "A deep, dark sameness, in which no lines can be made out. Usage: 玄 is \"dark, deep\"; 同 takes up the 同 of \"be one with the dust\". Heshang Gong takes 玄 as heaven; see the dispute note."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這六件事是做什麼的，「玄同」是跟誰同？一、修養自己：河上公說「亓」都是自己的。塞兌閉門是「欲絕其源」；「情欲有所銳為」，就用道去壓下來；「紛，結恨不休也」，要化解；自己看得比人清楚，「當和之使闇昧」，不要炫耀。做到這些，「是謂與天同道也」，同的是天。二、對待萬物：王弼說「無所特顯，則物無所偏爭也」，「無所特賤，則物無所偏恥也」，不特別抬高也不特別貶低什麼，萬物就不爭、不羞恥；塞兌、閉門、挫銳是「含守質也」，保住本質。三、跟世俗相處：嚴遵說得道的人「與世渾沌，與俗玄同」，外表跟大家一樣，內心「獨與眾異」。《淮南子．道應訓》用在政治上：吳起想大改楚國的制度，屈宜若勸他不要，最後引「挫其鋭，解其紛，和其光，同其塵」。次序也不同：帛書兩本先「和光同塵」，後「銼兌解紛」，據池田知久引的釋文，郭店竹簡也是這樣；王弼、河上公、嚴遵、傅奕本相反。照帛書，前四句兩兩相對，「而」再把最後兩件事連起來，直接歸到「玄同」。白話不寫明是誰的，本書大意依河上公，從自己做起。",
+   "disputed_note_en": "What are these six actions for, and with whom is one \"the same\"? (1) Work on oneself. For Heshang Gong the openings, the light and the rest are all one's own. Stopping and barring are \"meant to cut off the source\"; when \"the passions have something they press toward sharply\", one holds them down by thinking of the Way; \"紛 is resentment knotted up without end\", to be dissolved; if one sees more clearly than others, one \"should temper it and make it dim\" and not dazzle. To do this \"is called being on the same way as heaven\": the sameness is with heaven. (2) The way things are treated. Wang Bi: \"If nothing is specially displayed, things have nothing to contend over; if nothing is specially held cheap, things have nothing to be ashamed of.\" Stopping the openings, barring the gates and wearing down the point are \"to contain and keep the substance\". (3) Living with the world. Yan Zun says that the one who has the Way is \"blended with the world, darkly the same as common people\", and yet inwardly \"alone and different from the crowd\". The Huainanzi, \"Responses of the Way\", applies it to politics: Wu Qi plans to overturn the institutions of Chu, Qu Yiruo warns him against it, and the story ends with \"wear down the point, undo the tangle, temper the light, be one with the dust\". The order differs too. Both silk copies put light and dust before point and tangle, and so, according to the transcription given by Ikeda Tomohisa, does the Guodian bamboo text; the Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts do the reverse. In the silk the first four fall into two pairs, and 而 \"and\" then ties the last two together and leads straight to the \"sameness\". This book leaves open whose they are in the translation, and in the main follows Heshang Gong: one begins with oneself.",
+   "textual_note": "㙂、塵、兌。「㙂」：維基文庫作「兌」；1980年和2014年兩種整理本的字形左邊都有「土」，帛書照片上「土」和「兌」都清楚。「塵」：維基文庫和1980年整理本作「塵」；2014年整理本印的字形是三個「鹿」下面一個「土」，是「塵」的古老寫法，今印「塵」。「銼亓兌」的「兌」：帛書照片上只剩末筆，今從各本。",
+   "textual_note_en": "Readings: 㙂, 塵, 兌. 㙂: Wikisource has 兌; the 1980 and 2014 editions both have a form with 土 on the left, and on the silk photograph 土 and 兌 are both clear. 塵: Wikisource and the 1980 edition have 塵; the 2014 edition prints three 鹿 over 土, an old form of 塵. We print 塵. 兌 in 銼亓兌: the silk photograph shows only the tail of the last stroke; we follow the editions, which all have 兌."
+  },
+  {
+   "id": "laozi56-003",
+   "paragraph": 2,
+   "text": "故不可得而親也，亦不可得而疏；",
+   "chars": [
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě"
+    },
+    {
+     "c": "得",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "親",
+     "zhuyin": "ㄑㄧㄣ",
+     "pinyin": "qīn"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "亦",
+     "zhuyin": "ㄧˋ",
+     "pinyin": "yì"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě"
+    },
+    {
+     "c": "得",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "疏",
+     "zhuyin": "ㄕㄨ",
+     "pinyin": "shū"
+    },
+    {
+     "c": "；",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "所以對這樣的人，沒有辦法親近，也沒有辦法疏遠；",
+   "english": "And so there is no drawing such a one close, and no keeping such a one at a distance;",
+   "notes": [
+    {
+     "term": "疏",
+     "zhuyin": "ㄕㄨ",
+     "pinyin": "shū",
+     "gloss": "疏遠，和「親」相反。讀ㄕㄨ，在這裡是動詞。",
+     "gloss_en": "To keep at a distance, the opposite of 親. Usage: read ㄕㄨ; a verb here."
+    },
+    {
+     "term": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù",
+     "gloss": "所以。承接上面的「玄同」，管到「不可得而賤」為止：親疏、利害、貴賤三組都是玄同的結果。三組都用「不可得而……，亦不可得而……」，句式一直重複；最後一句再用一個「故」另起，總結全章。",
+     "gloss_en": "And so. Usage: it draws the result from \"sameness in the dark\" and reaches over three pairs, to the end of 不可得而賤, as the repeated pattern shows. A new 故 then opens the closing sentence."
+    },
+    {
+     "term": "不可得而",
+     "zhuyin": "ㄅㄨˋ ㄎㄜˇ ㄉㄜˊ ㄦˊ",
+     "pinyin": "bù kě dé ér",
+     "gloss": "不能夠。「得」是能夠做到，「而」連接後面的動詞；整個就是「沒有辦法……」。省去的對象是達到玄同的人。",
+     "gloss_en": "There is no way to. Usage: 得 is \"to manage to\" and 而 links it to the verb. The object left out is the person who has reached that sameness."
+    },
+    {
+     "term": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě",
+     "gloss": "放在前半句末尾，表示停頓。甲本和王弼等本都沒有這個字。",
+     "gloss_en": "Marks a pause after the first half. Usage: neither copy A nor the received texts have it."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "親近和疏遠是一起來的。王弼：「可得而親，則可得而疏也。」能讓人拉近的，也就能讓人推開。嚴遵說這樣的人「好之不能近，惡之不能遠」：喜歡他，不能更近；討厭他，也不能更遠。",
+   "commentary_en": "Closeness and distance come together. Wang Bi: \"What can be drawn close can also be kept at a distance.\" Yan Zun says of such a person: \"Those who like him cannot get nearer, those who hate him cannot get farther away.\"",
+   "textual_note": "「亦不可得而疏」的「不可」和「疏」：維基文庫和1980年整理本這裡是缺文；2014年的整理者從反印墨跡或殘片讀出，本書從之。",
+   "textual_note_en": "Readings: 不可 and 疏 in 亦不可得而疏. A gap in Wikisource and in the 1980 edition; the 2014 editors read them from ink offset or a fragment, and we follow them."
+  },
+  {
+   "id": "laozi56-004",
+   "paragraph": 2,
+   "text": "不可得而利，〔亦不可〕得而害；",
+   "chars": [
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě"
+    },
+    {
+     "c": "得",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "利",
+     "zhuyin": "ㄌㄧˋ",
+     "pinyin": "lì"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "亦",
+     "zhuyin": "ㄧˋ",
+     "pinyin": "yì",
+     "fill": true
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù",
+     "fill": true
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "得",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "害",
+     "zhuyin": "ㄏㄞˋ",
+     "pinyin": "hài"
+    },
+    {
+     "c": "；",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "沒有辦法讓他得利，也沒有辦法使他受害；",
+   "english": "no doing such a one a favor, and no doing such a one harm;",
+   "notes": [
+    {
+     "term": "不可得而",
+     "zhuyin": "ㄅㄨˋ ㄎㄜˇ ㄉㄜˊ ㄦˊ",
+     "pinyin": "bù kě dé ér",
+     "gloss": "不能夠、沒有辦法。這句仍然歸上一句開頭的「故」（所以）管，是「玄同」的第二個結果；句式和親疏那一句相同。",
+     "gloss_en": "There is no way to. Usage: the 故 \"and so\" of the sentence above still governs this line; it is the second result of \"sameness in the dark\", in the same pattern."
+    },
+    {
+     "term": "亦不可",
+     "zhuyin": "ㄧˋ ㄅㄨˋ ㄎㄜˇ",
+     "pinyin": "yì bù kě",
+     "gloss": "補字：據甲本。也不能。王弼、嚴遵本沒有「亦」。",
+     "gloss_en": "Supplied from: silk copy A. Nor can one. Usage: the Wang Bi and Yan Zun texts lack 亦 \"also\"."
+    },
+    {
+     "term": "利",
+     "zhuyin": "ㄌㄧˋ",
+     "pinyin": "lì",
+     "gloss": "使他得利、給他好處，是動詞。",
+     "gloss_en": "To benefit, do someone good. Usage: a verb here, not the noun \"profit\"."
+    },
+    {
+     "term": "害",
+     "zhuyin": "ㄏㄞˋ",
+     "pinyin": "hài",
+     "gloss": "使他受害、傷害，是動詞。",
+     "gloss_en": "To harm. Usage: a verb here."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "河上公從這個人自己的態度講：「身不欲富貴，口不欲五味」，他不想要，所以別人沒有東西可以利誘他；「不與貪爭利，不與勇爭氣」，他不爭，所以別人也害不到他。",
+   "commentary_en": "Heshang Gong explains it by the person's own attitude: \"His body does not desire wealth and rank, his mouth does not desire the five flavors\", so others have nothing to win him with; \"he does not contend for profit with the greedy, nor in spirit with the brave\", so others cannot harm him either.",
+   "textual_note": "前一個「不可」：維基文庫和1980年整理本這裡是缺文；2014年的整理者從反印墨跡或殘片讀出，本書從之。",
+   "textual_note_en": "Reading: the first 不可. A gap in Wikisource and in the 1980 edition; the 2014 editors read it from ink offset or a fragment, and we follow them."
+  },
+  {
+   "id": "laozi56-005",
+   "paragraph": 2,
+   "text": "不可得而貴，亦不可得而賤。",
+   "chars": [
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě"
+    },
+    {
+     "c": "得",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "貴",
+     "zhuyin": "ㄍㄨㄟˋ",
+     "pinyin": "guì"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "亦",
+     "zhuyin": "ㄧˋ",
+     "pinyin": "yì"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě"
+    },
+    {
+     "c": "得",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "賤",
+     "zhuyin": "ㄐㄧㄢˋ",
+     "pinyin": "jiàn"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "沒有辦法使他高貴，也沒有辦法使他低賤。",
+   "english": "no raising such a one up, and no bringing such a one low.",
+   "notes": [
+    {
+     "term": "不可得而",
+     "zhuyin": "ㄅㄨˋ ㄎㄜˇ ㄉㄜˊ ㄦˊ",
+     "pinyin": "bù kě dé ér",
+     "gloss": "不能夠、沒有辦法。這是第三組，仍然歸前面「故不可得而親也」的「故」（所以）管；句式到這裡結束。",
+     "gloss_en": "There is no way to. Usage: the third pair, still governed by the 故 \"and so\" that opens the first one. The pattern ends here."
+    },
+    {
+     "term": "貴",
+     "zhuyin": "ㄍㄨㄟˋ",
+     "pinyin": "guì",
+     "gloss": "使他尊貴、抬高他，是動詞。跟下一句「天下貴」的「貴」用法不同，那裡說的是他本身受尊重。",
+     "gloss_en": "To make noble, raise in rank. Usage: a verb here; in the next sentence 貴 is what the person is in the eyes of the world."
+    },
+    {
+     "term": "賤",
+     "zhuyin": "ㄐㄧㄢˋ",
+     "pinyin": "jiàn",
+     "gloss": "使他低賤、貶低他，是動詞。甲本寫「淺」，是借字。",
+     "gloss_en": "To make lowly, degrade. Usage: a verb here. Copy A writes 淺, borrowed for its sound."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "王弼：「可得而貴，則可得而賤也。」別人給的地位，別人也拿得走。嚴遵：「爵祿不能高，貧賤不能下。」官位抬不高他，貧窮也壓不低他。",
+   "commentary_en": "Wang Bi: \"What can be made noble can also be made lowly.\" The rank that others give, others can take away. Yan Zun: \"Titles and pay cannot make him higher, poverty and low standing cannot make him lower.\""
+  },
+  {
+   "id": "laozi56-006",
+   "paragraph": 2,
+   "text": "故為天下貴。",
+   "chars": [
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "貴",
+     "zhuyin": "ㄍㄨㄟˋ",
+     "pinyin": "guì"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "所以他是天下最尊貴的。",
+   "english": "And so such a one is what all under heaven honors most.",
+   "notes": [
+    {
+     "term": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù",
+     "gloss": "所以。這個「故」另起一句，總結上面三組。",
+     "gloss_en": "And so. Usage: a second 故, which opens a new sentence and draws the conclusion from the three pairs."
+    },
+    {
+     "term": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi",
+     "gloss": "是、成為。讀ㄨㄟˊ，不讀ㄨㄟˋ（為了）。",
+     "gloss_en": "To be, become; read ㄨㄟˊ, not ㄨㄟˋ \"for\"."
+    },
+    {
+     "term": "天下貴",
+     "zhuyin": "ㄊㄧㄢ ㄒㄧㄚˋ ㄍㄨㄟˋ",
+     "pinyin": "tiān xià guì",
+     "gloss": "天下所尊貴的。尊貴的是誰？照上文是達到玄同的人；河上公：「其德如此，天子不得臣，諸侯不得屈」。上一句說沒有人能「使他貴」，這一句卻說他最貴：別人給的貴賤碰不到他，所以他的貴不靠別人。",
+     "gloss_en": "What all under heaven honors. Usage: from the context, the person who has reached \"sameness in the dark\"; Heshang Gong too speaks of a person whom rulers cannot command. No one can make this person noble, says the sentence before; so this honor does not depend on anyone's giving it."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "王弼：「無物可以加之也。」沒有東西能加在他上面。河上公的解釋比較實際：「與世沉浮容身避害，故天下貴也。」跟著世間起伏，保全自己、避開禍害，所以天下看重他。",
+   "commentary_en": "Wang Bi: \"There is nothing that can be put above it.\" Heshang Gong is more practical: \"He rises and sinks with the world, finds room for himself and avoids harm, and so all under heaven honors him.\""
+  }
+ ],
+ "paragraph_count": 2
+}

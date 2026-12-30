@@ -1,0 +1,106 @@
+# 老子・德道經 第五十五章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 含德之厚者，/比於赤子。
+Z: ㄏㄢˊ ㄉㄜˊ ㄓ ㄏㄡˋ ㄓㄜˇ ㄅㄧˇ ㄩˊ ㄔˋ ㄗˇ
+B: 懷藏的德深厚的人，可以比作初生的嬰兒。
+E: Those in whom virtue is held thick are to be likened to a newborn child.
+N: 含德之厚者|ㄏㄢˊ ㄉㄜˊ ㄓ ㄏㄡˋ ㄓㄜˇ|懷藏德而且懷藏得深厚的人。「之厚」說明「含德」的程度，「者」是「……的人」。「含」是含在裡面、不露出來；河上公：「謂含懷道德之厚也。」王弼、河上公、嚴遵本沒有「者」。|One whose holding of virtue is thick, deep. Usage: 之厚 tells how far the holding goes; 者 makes it "one who". 含 is to keep inside without showing it. Most received texts lack 者.
+N: 比於|ㄅㄧˇ ㄩˊ|跟……相比、比作。「比」讀ㄅㄧˇ，陸德明音「必履反」。|To be compared to. Usage: read ㄅㄧˇ.
+N: 赤子|ㄔˋ ㄗˇ|初生的嬰兒，教育部引《書經》「若保赤子」。「赤子」只在這裡寫一次，下面四句（𧒒癘、骨筋、未知牝牡、冬日號）省去了主語，說的都是赤子；到「和曰常」改成下定義的句式，才不再描寫嬰兒。|A newborn child. Usage: named only here, but it is the unstated subject of the next four sentences (the stinging creatures, bone and sinew, female and male, the crying). They end where the definitions "… is called …" begin.
+C: 河上公：「神明保佑含德之人，若父母之於赤子也。」他看到的是受保護的一面。嚴遵說赤子「知而未發，通而未達，能而未動，巧而居拙」：不是無能，而是能力都還收在裡面，沒有用出來，這正是「含」。
+CE: Heshang Gong: "The bright spirits protect the person who holds virtue within, as father and mother do a newborn child." He sees the side of being protected. Yan Zun says that the newborn "knows but has not let it out, is open but has not reached through, is able but has not moved, is skilled but stays with clumsiness": it is not without powers, but they are all still kept inside and unused. That is what "held" means.
+
+---
+T: 𧒒癘虫蛇弗赫，/據鳥孟獸弗捕。
+Z: ㄈㄥ ㄔㄞˋ ㄏㄨㄟˇ ㄕㄜˊ ㄈㄨˊ ㄕˋ ㄐㄩˋ ㄋㄧㄠˇ ㄇㄥˇ ㄕㄡˋ ㄈㄨˊ ㄅㄨˇ
+B: 蜂、蠍、毒蛇不螫咬他，用爪抓物的鳥和凶猛的野獸不捕捉他。
+E: Bee and scorpion, viper and snake do not put their poison in it; clutching bird and savage beast do not take it for prey.
+N: 𧒒……弗赫|ㄈㄥ ㄈㄨˊ ㄕˋ|這兩句說的仍然是上一句的「赤子」：不螫他、不捕他。「弗」後面省去了「他」。|(Do) not sting (it). Usage: the newborn child of the sentence above is still the topic; the object "it" is left out after 弗.
+N: 𧒒|ㄈㄥ|異體字：𧒒 → 蜂。會螫人的蜂。上面是「夆」，表示讀音；下面是「䖵」，兩個「虫」，表示是蟲類。「蜂」用同樣的聲旁，只寫一個「虫」。《說文》寫作「蠭」：「飛蟲螫人者」，下面也是「䖵」。王弼、傅奕本作「蜂」。教育部辭典沒有收這個字形。|Variant form: 𧒒 → 蜂. Bee, wasp. Usage: the sound part 夆 above, two 虫 below; 蜂 has the same sound part with a single 虫. The dictionary does not list this form.
+N: 癘|ㄔㄞˋ|通假：癘 → 蠆。蠍子一類的毒蟲，教育部說「形狀似蠍而尾部較長」。讀ㄔㄞˋ，不讀ㄌㄧˋ。「癘」平常是惡疾、瘟疫，跟蟲無關；《說文》說「癘」是「蠆省聲」，用「蠆」的一部分作聲旁，所以可以借用。王弼、傅奕本作「蠆」，2014年的整理者也讀作「蠆」。教育部辭典「癘」沒有這個讀音。帛書的字形見校字。|Loan character: 癘 → 蠆. A stinging creature like a scorpion; read ㄔㄞˋ, not ㄌㄧˋ. Usage: 癘 "plague" is borrowed for its sound; the Shuowen says that its phonetic part is a shortened 蠆. The Wang Bi and Fu Yi texts have 蠆, and the 2014 editors read it so. For the form on the silk see the note on the reading.
+N: 虫|ㄏㄨㄟˇ|古今字：虫 → 虺。一種毒蛇，讀ㄏㄨㄟˇ。古代「虫」和「蟲」本來是兩個字，《說文》：「虫，一名蝮，博三寸，首大如擘指」，就是蝮蛇；教育部說「虫」是「虺的古字」。甲本和王弼本作「虺」，1980年的整理者也這樣讀。但是帛書也常把「蟲」寫成「虫」，2014年的整理者認為這裡讀「蟲」（ㄔㄨㄥˊ），至少一樣有可能；嚴遵《指歸》就說「蜂蠆虫蛇」。本書依甲本讀「虺」。|Older form: 虫 → 虺. A venomous snake, viper; read ㄏㄨㄟˇ. Usage: 虫 and 蟲 "insect, creeping thing" were at first two characters, and the Shuowen explains 虫 as a kind of viper. Copy A and the Wang Bi text have 虺, and the 1980 editors read it so. But silk manuscripts also regularly write 虫 for 蟲, and the 2014 editors think 蟲 (ㄔㄨㄥˊ) at least as likely here. This book follows copy A.
+N: 赫|ㄕˋ|通假：赫 → 螫。毒蟲用刺、毒蛇用牙傷人。讀ㄕˋ，不讀ㄏㄜˋ。「赫」本來是火紅的樣子，跟螫咬無關，是借音：「螫」的聲旁「赦」从「赤」得聲，「赫」由兩個「赤」合成；陸德明給王弼本這個字注「失亦反，又呼各反」，第二個音就跟「赫」相近。甲本和王弼、河上公本作「螫」。教育部辭典「赫」沒有這個用法。|Loan character: 赫 → 螫. To sting, to bite with poison; read ㄕˋ, not ㄏㄜˋ. Usage: 赫 "fiery red" is borrowed for its sound. Lu Deming gives 螫 two readings, and the second is close to 赫. Copy A and the Wang Bi and Heshang Gong texts have 螫.
+N: 據|ㄐㄩˋ|或通假：據 → 攫。用爪抓住，在這裡形容「鳥」：會抓的鳥，像鷹。甲本和王弼、嚴遵、傅奕本作「攫鳥」（ㄐㄩㄝˊ），所以有理由讀作「攫」；王弼本卻用「據」來說野獸：「猛獸不據」，可見「據」本身也能說猛獸按住獵物。本書照「據」字講，讀音不改，兩種讀法意思相近。|Possible loan: 據 → 攫. To clutch with claws; here it describes the bird. Usage: copy A and the Wang Bi, Yan Zun and Fu Yi texts have 攫 (ㄐㄩㄝˊ) "to snatch", which speaks for the loan. But Wang Bi's text uses 據 itself of fierce beasts seizing prey, so this book reads it as written; the sense is nearly the same.
+N: 孟|ㄇㄥˇ|通假：孟 → 猛。凶猛。讀ㄇㄥˇ，不讀ㄇㄥˋ。「孟」本來是兄弟姊妹中最大的，跟凶猛無關；《說文》：「猛，健犬也。从犬孟聲」，「孟」是「猛」的聲旁。甲本和王弼、河上公、嚴遵、傅奕本都作「猛」。|Loan character: 孟 → 猛. Fierce, savage; read ㄇㄥˇ, not ㄇㄥˋ. Usage: 孟 "eldest" is the phonetic part of 猛. Copy A and all the received texts have 猛.
+N: 捕|ㄅㄨˇ|或通假：捕 → 搏。捉、獵取。甲本作「搏」（ㄅㄛˊ），王弼、河上公、嚴遵、傅奕本也用「搏」說鳥，是撲擊、抓取；兩字聲旁相近，可以借用。照「捕」本字講也完全通順，《說文》：「捕，取也」，本書照本字。|Possible loan: 捕 → 搏. To catch, take as prey. Usage: copy A and the received texts have 搏 (ㄅㄛˊ) "to pounce on". Copy B's 捕 "to catch" makes good sense, and this book reads it as written.
+C: 為什麼不受傷害？王弼：「赤子無求無欲，不犯眾物，故毒蟲之物無犯之人也。」他不去侵犯別的東西，別的東西也不侵犯他。河上公也說：「赤子不害於物，物亦不害之。」
+CE: Why is the child not harmed? Wang Bi: "The newborn child seeks nothing and desires nothing and does not offend against any of the many things, and so no poisonous creature offends against it." Heshang Gong too: "The newborn child does no harm to things, and things do no harm to it."
+K: 𧒒、癘。「𧒒」：維基文庫作「蜂」；2014年整理本作「𧒒」，1980年印的也是一個罕見字形，帛書照片和「𧒒」相合。「癘」：維基文庫和1980年整理本作「癘」；2014年整理本印的字形，「疒」裡面是「萬」和「虫」，讀作「蠆」。帛書照片上「疒」清楚，裡面看不清楚。後一個字形電腦打不出來，今印「癘」。
+KE: Readings: 𧒒, 癘. 𧒒: Wikisource has 蜂; the 2014 edition has 𧒒, the 1980 edition also prints a rare form, and the silk photograph fits 𧒒. 癘: Wikisource and the 1980 edition have 癘; the 2014 edition prints a form with 萬 and 虫 inside 疒 and reads it as 蠆. On the silk photograph 疒 is clear and the inside is not. The 2014 form cannot be typed, so we print 癘.
+
+---
+T: 骨筋弱柔~而握固。
+Z: ㄍㄨˇ ㄐㄧㄣ ㄖㄨㄛˋ ㄖㄡˊ ㄦˊ ㄨㄛˋ ㄍㄨˋ
+B: 他筋骨柔弱，小拳頭卻握得很緊。
+E: Its bones and sinews are weak and soft, and yet its fist is tight.
+N: 骨筋弱柔|ㄍㄨˇ ㄐㄧㄣ ㄖㄨㄛˋ ㄖㄡˊ|骨和筋都柔弱。說的仍然是上面的「赤子」。「筋」是連著骨頭的韌帶、肌腱。甲本和王弼等本作「骨弱筋柔」，分開說骨弱、筋柔；乙本合起來說，意思一樣。|Bone and sinew weak and soft. Usage: still about the newborn child above. Copy A and the received texts split it up, 骨弱筋柔 "bones weak, sinews soft", with the same sense.
+N: 而|ㄦˊ|卻，表示轉折：柔弱，卻握得緊。|And yet. Usage: marks a turn.
+N: 握固|ㄨㄛˋ ㄍㄨˋ|握得牢固。「固」是牢固、緊。指嬰兒拳頭握得很緊。|To grip firmly. Usage: 固 tells how the gripping is done; it is said of a baby's closed fist.
+C: 握得緊不是因為力氣大。河上公：「赤子筋骨柔弱而持物堅固，以其意心不移也。」是因為心意不分散。王弼：「以柔弱之故，故握能周固。」正因為柔弱，才握得周全牢固。
+CE: The grip is not a matter of strength. Heshang Gong: "The newborn child's sinews and bones are soft and weak, yet it holds things firmly, because its mind does not shift." Wang Bi: "It is because it is soft and weak that its grip can be complete and firm."
+
+---
+T: 未知牝牡之會~而朘怒，/精之至也。
+Z: ㄨㄟˋ ㄓ ㄆㄧㄣˋ ㄇㄨˇ ㄓ ㄏㄨㄟˋ ㄦˊ ㄗㄨㄟ ㄋㄨˋ ㄐㄧㄥ ㄓ ㄓˋ ㄧㄝˇ
+B: 他還不知道雌雄交合的事，小小的陽物卻會自己勃起，這是精氣充足到了極點。
+E: It knows nothing yet of the coupling of female and male, and still its penis stirs and stands: that is vital essence at its fullest.
+N: 牝牡之會|ㄆㄧㄣˋ ㄇㄨˇ ㄓ ㄏㄨㄟˋ|雌雄交合。「牝」是雌，「牡」是雄。「會」是會合，王弼、河上公、嚴遵、傅奕本作「合」，意思一樣。河上公：「赤子未知男女會合」。前面的主語仍然是「赤子」。|The coming together of female and male, mating. Usage: 牝 is the female and 牡 the male of animals. The received texts have 合 "to join" for 會, with the same meaning. The unstated subject is still the newborn child.
+N: 朘|ㄗㄨㄟ|異體字：朘 → 脧。男嬰的陰莖。讀ㄗㄨㄟ，不讀ㄐㄩㄢ（那是縮減、剝削的意思）。陸德明說王弼本此字「一作朘」，引《說文》「赤子陰也」，注音有「子垂反」，折合現代音是ㄗㄨㄟ。今本《說文》這個字寫作「脧」，教育部辭典也收在「脧」下，注音正是ㄗㄨㄟ；「朘」只收ㄐㄩㄢ。|Variant form: 朘 → 脧. A baby boy's penis; read ㄗㄨㄟ. Usage: Lu Deming cites the Shuowen, "the private part of a newborn child", and his spelling gives this reading. The dictionary lists the word under 脧, with this reading; under 朘 it has only ㄐㄩㄢ, a different word, "to shrink, to squeeze out".
+N: 怒|ㄋㄨˋ|挺起、奮起，不是生氣。《說文》「怒，恚也」是生氣，這裡是奮發、振起，教育部引《莊子》「怒而飛」，用的正是這個意思。河上公本作「作」，興起，他的注正說「陰陽作怒」。|To rise, swell up. Usage: not "to be angry" here. Heshang Gong's text has 作 "to rise", and his comment uses 怒.
+N: 精|ㄐㄧㄥ|精氣，身體裡最精粹的生命力。河上公：「由精氣多之所致也。」|Vital essence, the finest part of the body's life-force.
+N: 至|ㄓˋ|極點。「A，B也」是判斷句，「精之至也」說明前面現象的原因：這是精氣到了極點。|The utmost. Usage: "…, 精之至也" explains what comes before it: "this is essence at its utmost".
+D: 「朘怒」兩個字，各家本子不同。一、嬰兒的陰莖勃起：乙本作「朘怒」；甲本「朘」字還在，後一字殘缺；據池田知久引的釋文，郭店竹簡這兩字讀作「脧怒」，「脧」和「朘」是同一個字。河上公本作「朘作」，注：「赤子未知男女會合而陰陽作怒者，由精氣多之所致也。」二、王弼本作「全作」，他解釋：「作，長也。無物以損其身，故能全長也。」沒有東西損傷他，所以能完整地長大，跟身體的那個部位無關。陸德明注「全如字」，照字面讀；又說「本一作朘」，可見他見過兩種本子。照第一種，「未知……而……」轉折很清楚：不懂男女的事，身體卻有反應，可見靠的是精氣，不是欲望；照第二種，「未知牝牡之合」跟長大之間的關係就比較鬆。本書依帛書。
+DE: The texts differ on the two characters 朘怒. (1) The baby's penis becomes erect. Copy B has 朘怒; in copy A 朘 survives and the next character is lost; according to the transcription given by Ikeda Tomohisa, the Guodian bamboo text is read 脧怒, and 脧 is the same character as 朘. Heshang Gong's text has 朘作, and he says: "That the newborn child does not yet know of the union of man and woman, and yet its yin and yang stir and rise, comes from its abundance of vital essence." (2) Wang Bi's text has 全作, and he explains: "作 is to grow. Nothing injures its body, and so it can grow whole." This has nothing to do with that part of the body. Lu Deming notes that 全 is read as written, but also that "one text has 朘", so he had seen both. In the first reading the turn "does not yet know …, and yet …" is clear: the child knows nothing of sex and its body still responds, so what is at work is essence and not desire. In the second, not knowing about mating is only loosely connected with growing. This book follows the silk.
+
+---
+T: 冬日號~而不嚘，/和〔之〕至也。
+Z: ㄓㄨㄥ ㄖˋ ㄏㄠˊ ㄦˊ ㄅㄨˋ ㄧㄡ ㄏㄜˊ ㄓ ㄓˋ ㄧㄝˇ
+B: 他整天放聲大哭，氣卻不會逆住，這是和到了極點。
+E: It bawls the whole day through, and its breath does not catch: that is harmony at its fullest.
+N: 之|ㄓ|補字：據甲本。「之」在這裡相當於「的」：「和之至」就是「和的極點」。|Supplied from: silk copy A. Usage: 之 links the two words: "the utmost of harmony".
+N: 至也|ㄓˋ ㄧㄝˇ|到了極點。和上一句「精之至也」句式相同，說明前面現象的原因。|(Is) at its utmost. Usage: the same pattern as "essence at its utmost" in the sentence above; it gives the reason for what comes before.
+N: 冬日|ㄓㄨㄥ ㄖˋ|通假：冬 → 終。整天，不是「冬天的日子」。讀音相同。「冬」是「終」的聲旁，《說文》：「終，絿絲也。从糸冬聲。」甲本和王弼、河上公、嚴遵、傅奕本都作「終日」。|Loan character: 冬 → 終. All day long; not "a winter's day". Usage: 冬 is the phonetic part of 終. Copy A and all the received texts have 終.
+N: 號|ㄏㄠˊ|放聲大哭、大叫。讀ㄏㄠˊ，不讀ㄏㄠˋ。說的仍然是上面的「赤子」。|To cry out loud, bawl; read ㄏㄠˊ, not ㄏㄠˋ. Usage: the newborn child is still the unstated subject.
+N: 嚘|ㄧㄡ|氣逆：哭得氣堵住、接不上來。教育部引《玉篇》：「嚘，氣逆也。」《莊子．庚桑楚》也作「嚘」；甲本寫的是「憂」的簡省寫法，整理者讀作「嚘」。王弼、嚴遵本作「嗄」（ㄕㄚˋ），教育部解作聲音嘶啞；但陸德明注王弼本的「嗄」，也說是「氣逆也」。河上公本作「啞」，他說的是哭聲從早到晚不變。所以有兩種可能：氣不會逆住，或嗓子不會啞；本書照帛書的「嚘」。|To choke, have the breath catch. Usage: the Zhuangzi has the same character; copy A has a short form of 憂, which its editors read as 嚘. The Wang Bi and Yan Zun texts have 嗄, now explained as "hoarse", though Lu Deming glosses it as the breath going the wrong way; Heshang Gong has 啞 "hoarse, voiceless". So it is either the breath that does not catch or the voice that does not fail; this book follows the silk.
+N: 和|ㄏㄜˊ|和諧、調和，這裡指身體裡的氣很調和。河上公：「和氣多之所至也。」|Harmony; here the breath within the body in balance.
+C: 《莊子．庚桑楚》裡，老子向南榮趎講養生，也拿嬰兒作榜樣，先問「能兒子乎」，接著說嬰兒整天號哭而「不嚘，和之至也；終日握而手不掜，共其德也」。「兒子」是嬰兒。整天哭，整天握拳，都不出毛病，因為不是刻意用力。王弼說得更直接：「無爭欲之心，故終日出聲而不嗄也。」
+CE: In the Zhuangzi ("Gengsang Chu") Laozi teaches Nanrong Chu how to guard his life, and he too holds up the baby as a model: "Can you be a baby?" he asks. A baby cries all day and "its breath does not catch: this is harmony at its utmost; it makes a fist all day and its hand does not cramp, for this is what goes with its virtue." It cries all day and grips all day and comes to no harm, because it does not strain. Wang Bi is more direct: "It has no mind to contend or desire, and so it can give voice all day without going hoarse."
+K: 嚘、至也。「嚘」：維基文庫和1980年整理本作「嚘」；2014年的整理者認為只有「口」旁可以確定，帛書照片上右邊也破損了。今作「嚘」，存疑。「至也」：維基文庫和1980年整理本這裡是缺文；從2014年整理本。
+KE: Readings: 嚘, 至也. 嚘: Wikisource and the 1980 edition have 嚘; for the 2014 editors only the part 口 is certain, and on the silk photograph the right side is torn. We print 嚘; uncertain. 至也: a gap in Wikisource and in the 1980 edition; we follow the 2014 edition.
+
+@p2
+T: 〔和〕曰常，/知常曰明，/益生曰祥，/心使氣曰強。
+Z: ㄏㄜˊ ㄩㄝ ㄔㄤˊ ㄓ ㄔㄤˊ ㄩㄝ ㄇㄧㄥˊ ㄧˋ ㄕㄥ ㄩㄝ ㄒㄧㄤˊ ㄒㄧㄣ ㄕˇ ㄑㄧˋ ㄩㄝ ㄑㄧㄤˊ
+B: 和，叫做常；懂得常，叫做明；硬要給生命添加什麼，叫做凶兆；用心去驅使氣，叫做逞強。
+E: Harmony is called the constant; knowing the constant is called seeing clearly; adding on to life is called a bad omen; the mind driving the breath is called forcing.
+N: 和|ㄏㄜˊ|補字：據甲本。和諧，就是上一句「和之至也」的「和」。王弼本作「知和曰」，多一個「知」；乙本這裡只有一個字的位置，見爭議說明。|Supplied from: silk copy A. Harmony. Usage: it takes up the harmony of the sentence before. Wang Bi's text has 知 "to know" in front; copy B has room for only one character here. See the dispute note.
+N: 曰|ㄩㄝ|叫做、就是。四句都是「A曰B」。河上公本這幾句印作「日」，一天天，他也照「日」解釋，例如「日以長大」；甲本和王弼、嚴遵本作「曰」；傅奕本也是，只有最後一句作「心使氣則強」。|Is called. Usage: all four lines have the pattern "A is called B". Heshang Gong's text prints 日 "daily" and explains it so.
+N: 常|ㄔㄤˊ|常態、不變的常理。王弼：「物以和為常」，萬物以和為常態。帛書乙本別處有「恆」字，這裡寫的就是「常」，是名詞。|The constant, what holds at all times; a noun. Usage: elsewhere copy B also uses 恆 "always", but here the silk itself writes 常.
+N: 明|ㄇㄧㄥˊ|看得清楚、明白，不是「光明」。|Clear sight, insight. Usage: not "light" here.
+N: 益生|ㄧˋ ㄕㄥ|給生命添加東西，想讓它超過本來的樣子。「益」是增加。《莊子．德充符》：「常因自然，而不益生也」，順著自然，不去增添生命。|To add on to life, to try for more than one was given. Usage: 益 is "to increase". The Zhuangzi speaks of "always going along with what is so of itself and not adding on to life".
+N: 祥|ㄒㄧㄤˊ|徵兆，這裡指不好的徵兆，跟現代的「吉祥」相反。教育部說「祥」是「吉凶的徵兆。亦偏指吉兆或凶兆」，並引孔穎達：「祥是惡事先見之徵。」也有人往好處講，見爭議說明。|An omen, here a bad one. Usage: 祥 can mean a good or a bad sign, unlike modern 吉祥 "lucky". Some take it as good; see the dispute note.
+N: 心使氣|ㄒㄧㄣ ㄕˇ ㄑㄧˋ|用心去指使、驅使氣。「使」是命令、使喚。嬰兒的氣自己調和，不用心去指揮。|The mind ordering the breath about. Usage: 使 is "to order, send". In the baby the breath is in harmony without being directed.
+N: 強|ㄑㄧㄤˊ|逞強、硬撐，這裡是不好的。第五十二章「守柔曰強」的「強」是好的，兩處不同，要看前後文。陸德明音「其良反」，讀ㄑㄧㄤˊ。|Forcing, making a show of strength; bad here. Usage: in chapter 52, "keeping to the soft is called 強", the word is good. The context decides.
+D: 有三處分歧。一、第一句：王弼、嚴遵、傅奕本作「知和曰常」，懂得和才叫常，《淮南子．道應訓》引文也有「知」，河上公本作「知和日常」；甲本作「和曰常」，據池田知久引的釋文，郭店竹簡也這樣寫：和本身就是常。乙本也是這樣：2014年的整理者指出，「曰」字前面只剩一個字的殘筆，只能是「和」，容不下「知」；他們也贊成「和曰常」是原來的寫法，「知」是後來加上去的。本書作「和曰常」。二、第二句：乙本和各家傳本作「知常曰明」，甲本和郭店竹簡作「知和曰明」。照乙本，要明白的是「常」；照甲本，要明白的是「和」。因為和就是常，兩種說法相差不遠。三、後兩句是褒還是貶：王弼往壞處講：「生不可益，益之則夭也」，「夭」是短命；「心宜無有，使氣則強」。河上公說「祥，長也」，益生是一天天長大；但「強」是「和氣去於中，故形體日以剛強也」，不好。嚴遵兩個都往好處講：「旬月生息，動合百祥。心意玄作，氣順堅強。」《淮南子．道應訓》引這四句，前面說的是勉強壓抑自己叫「重傷」，偏向貶義。郭店竹簡這個字，池田知久讀作「妖」，也是凶。下一句接著說「物壯則老，胃之不道」，本書依王弼，兩個都是貶。
+DE: There are three points of difference. First, the first line. The Wang Bi, Yan Zun and Fu Yi texts have 知和曰常, "knowing harmony is called the constant"; the Huainanzi, "Responses of the Way", also quotes the line with 知 "to know", and Heshang Gong's text has 知和日常, with 日 "daily"; copy A has 和曰常, and so, according to the transcription given by Ikeda Tomohisa, has the Guodian bamboo text: harmony itself is the constant. Copy B goes with them. The 2014 editors point out that before 曰 there are traces of one character only, which can only be 和, and no room for 知; they also accept the view that 和曰常 is the original wording and that 知 was added later. This book prints 和曰常. Second, the second line. Copy B and the received texts have "knowing the constant is called seeing clearly"; copy A and the Guodian text have "knowing harmony is called seeing clearly". Since harmony is the constant, the two are not far apart. Third, are the last two lines praise or blame? Wang Bi takes them as blame: "Life cannot be added to; add to it and one dies young"; "The mind should be without anything; if it drives the breath, that is forcing." Heshang Gong says "祥 is to grow", so that adding to life is to get bigger by the day; but he takes 強 as bad: "the harmonious breath leaves the center, and so the body grows harder and stiffer by the day". Yan Zun takes both as good: "In days and months it breathes and grows, and its movements accord with a hundred blessings; its mind works darkly, its breath flows smoothly, firm and strong." The Huainanzi, "Responses of the Way", quotes the four lines after saying that to hold oneself down by force is "a double wound", which leans toward blame. In the Guodian text Ikeda reads the character in the place of 祥 as 妖, an evil sign. Since the next sentence says that what is full grown ages and "is not going by the Way", this book follows Wang Bi and takes both as blame.
+K: 「和曰常」、「益生曰祥」的「曰」：維基文庫和1980年整理本這裡是缺文；前一個「曰」，2014年的整理者根據印在對面襯頁上的反印墨跡讀出，後一個也從2014年整理本。1980年的整理者把第一句補作「知和曰」。
+KE: Readings: 曰 in 和曰常 and in 益生曰祥. Both are gaps in Wikisource and in the 1980 edition. The 2014 editors read the first from ink offset onto the facing sheet; for the second we also follow the 2014 edition. The 1980 editors filled the first line as 知和曰.
+
+---
+T: 物壯則老，/胃之不道，/不道蚤已。
+Z: ㄨˋ ㄓㄨㄤˋ ㄗㄜˊ ㄌㄠˇ ㄨㄟˋ ㄓ ㄅㄨˋ ㄉㄠˋ ㄅㄨˋ ㄉㄠˋ ㄗㄠˇ ㄧˇ
+B: 事物強壯到了頂點就會衰老，這叫做不合於道；不合於道，很快就會完結。
+E: Let a thing come to its full strength and it ages: this is called being off the Way, and what is off the Way is soon over.
+N: 壯|ㄓㄨㄤˋ|強壯、長到頂點。河上公：「萬物壯極則枯老也。」|In full strength, at the peak of growth.
+N: 則|ㄗㄜˊ|就。甲本作「即」，意思一樣。|Then. Usage: copy A has 即, with the same meaning.
+N: 胃|ㄨㄟˋ|通假：胃 → 謂。叫做。「胃」平常是腸胃，跟稱呼無關；「謂」以「胃」為聲旁，兩字同音借用。王弼等本作「謂」。「之」指上面的「物壯則老」，指追求強壯這件事。|Loan character: 胃 → 謂. To call. Usage: 胃 "stomach" is the phonetic part of 謂. 之 "it" points back to growing strong and then old.
+N: 不道，不道|ㄅㄨˋ ㄉㄠˋ ㄅㄨˋ ㄉㄠˋ|不合於道。帛書只寫一次「不道」，兩個字後面各加重複號「﹦」（不﹦道﹦），表示整個詞再讀一次：「胃之不道，不道蚤已」，不是「不不道道」。甲本也用重複號。現代的「不道德」是另一個意思。|Not in keeping with the Way. Usage: the silk writes 不道 once, with the repeat mark ﹦ after each of the two characters, which means that the whole phrase is read again: 不道，不道. Copy A uses repeat marks here too.
+N: 蚤|ㄗㄠˇ|通假：蚤 → 早。很快、提前。「蚤」平常是跳蚤，跟時間無關，因為同音而借用；教育部說「蚤」通「早」，引《孟子》「蚤起」。王弼、河上公、嚴遵、傅奕本作「早」。第五十章的「蚤」卻是借作「爪」。|Loan character: 蚤 → 早. Early, soon. Usage: 蚤 "flea" is borrowed for its sound. The received texts have 早. In chapter 50 the same character stands for 爪 "claw".
+N: 已|ㄧˇ|停止、完結，是動詞，不是「已經」。河上公說得更重：「不得道者早死。」|To end, stop; a verb, not "already". Usage: Heshang Gong puts it more strongly: "dies early".
+C: 開頭說嬰兒，結尾說壯年和衰老，是一組對比：柔弱的有整個生命在前面，壯到頂點的只剩下衰老。河上公：「枯老則不得道矣。」這三句也見於通行本第三十章的末尾，那裡說的是用兵逞強。
+CE: The chapter opens with a baby and closes with full strength and old age. The soft one has its whole life ahead; for the one at the peak only decline is left. Heshang Gong: "Withered and old, it no longer has the Way." The same three lines also close chapter 30 in the received text, where they are about showing strength in war.
+K: 壯。維基文庫和1980年整理本這裡是缺文；2014年的整理者從反印墨跡或殘片讀出，本書從之。
+KE: Reading: 壯. A gap in Wikisource and in the 1980 edition; the 2014 editors read it from ink offset or a fragment, and we follow them.

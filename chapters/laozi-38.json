@@ -6,7 +6,7 @@
  "title_full": "上德不德（今本第三十八章）",
  "title_en": "Virtue That Makes Nothing of Itself",
  "source": {
-  "text": "馬王堆帛書《老子》乙本，維基文庫釋文（底稿來源未註明），本書另據圖版照片逐字核對；以甲本及韓非子、嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（无、亓、句、后、乃、泊、罷），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺或塗去、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章兩處都據甲本。",
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查圖版照片。以甲本及韓非子、嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（无、亓、句、后、乃、泊、罷），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本殘缺或塗去、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章兩處都據甲本。",
   "commentary": "《韓非子·解老》、嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。現代學者的說法據蕭振聲〈今本《老子》第三十八章疑義試釋〉（《臺大哲學論評》67，2024）、何澤恆〈老子「上德」「下德」義解及其相關問題〉（《成大中文學報》28，2010）查證，其他學者的意見由這兩篇轉引。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-30"
@@ -436,7 +436,9 @@
    ],
    "disputed": true,
    "disputed_note": "各本文字相同，但「為了什麼」講法不同。韓非子說是為了合宜：君臣、父子、朋友各有該盡的本分，「宜而為之」，這是好的理由。王弼說是有了偏向：愛不能普遍，於是「忿枉祐直，助彼攻此」，幫一邊、打一邊。河上公說得最重，是為了自己：「動作以為己，殺人以成威，賊下以自奉也」。嚴遵則稱讚上義之君「威而不暴，和而不淫」，並沒有河上公那種貶意。白話只說「為了什麼」，不替讀者決定是哪一種；從上下文看，義因為有所為，所以比仁低一層。",
-   "disputed_note_en": "The texts agree in wording, but the commentators differ on what the \"something\" is. For Han Feizi it is what is fitting: ruler and minister, father and son, friend and friend each have their proper duties, and one \"acts because it is fitting\", which is a good reason. For Wang Bi it is taking sides: when love cannot reach everyone, people \"are angry at the crooked and protect the straight, help that one and attack this one\". Heshang Gong is the harshest and makes it self-interest: \"he acts for himself, kills people to build up his awe, and harms those below to provide for himself\". Yan Zun, by contrast, praises the ruler of highest rightness as \"awesome but not violent, gentle but not lax\", with none of Heshang Gong's blame. Our 白話 says only \"for something\" and does not decide between them. In context, rightness stands one step below humaneness because it acts for a reason."
+   "disputed_note_en": "The texts agree in wording, but the commentators differ on what the \"something\" is. For Han Feizi it is what is fitting: ruler and minister, father and son, friend and friend each have their proper duties, and one \"acts because it is fitting\", which is a good reason. For Wang Bi it is taking sides: when love cannot reach everyone, people \"are angry at the crooked and protect the straight, help that one and attack this one\". Heshang Gong is the harshest and makes it self-interest: \"he acts for himself, kills people to build up his awe, and harms those below to provide for himself\". Yan Zun, by contrast, praises the ruler of highest rightness as \"awesome but not violent, gentle but not lax\", with none of Heshang Gong's blame. Our 白話 says only \"for something\" and does not decide between them. In context, rightness stands one step below humaneness because it acts for a reason.",
+   "textual_note": "義。維基文庫作「○」（塗去的字），1980年釋文作「德」，注明是「義」的錯字。帛書照片上是「德」字，上面塗了紅色；今據甲本補「義」。",
+   "textual_note_en": "Reading: 義. Wikisource has ○ (a cancelled character); the 1980 edition has 德, marked as a slip for 義. The silk photograph shows 德 smeared with red. 義 is supplied from copy A."
   },
   {
    "id": "laozi38-005",
@@ -1093,8 +1095,8 @@
      "term": "亓厚而不",
      "zhuyin": "ㄑㄧˊ ㄏㄡˋ ㄦˊ ㄅㄨˋ",
      "pinyin": "qí hòu ér bù",
-     "gloss": "補字：據甲本。帛的上半幅和下半幅相接的地方破損，這幾個字不見了；甲本作「居亓厚而不居亓泊」。從照片估計，空隙大約只容得下三個字，乙本原來可能少一個字，例如沒有「而」（甲本下一句「居亓實不居亓華」就沒有「而」）。本書依「先據甲本」的原則補四個字，意思沒有差別。",
-     "gloss_en": "Supplied from: silk copy A. \"…its thick, and not…\". Usage: the silk is torn where its upper and lower halves meet. By our estimate from the photograph there is room for only about three characters, so copy B may have had one fewer (perhaps no 而). We print copy A's four; the meaning is the same."
+     "gloss": "補字：據甲本。帛的上半幅和下半幅相接的地方破損，這幾個字不見了；甲本作「居亓厚而不居亓泊」。從照片估計，空隙大約只容得下三個字，1980年釋文也只補三個字，沒有「而」；乙本原來可能少一個字，例如沒有「而」（甲本下一句「居亓實不居亓華」就沒有「而」）。本書依「先據甲本」的原則補四個字，意思沒有差別。",
+     "gloss_en": "Supplied from: silk copy A. \"…its thick, and not…\". Usage: the silk is torn where its upper and lower halves meet. By our estimate from the photograph there is room for only about three characters, and the 1980 edition too supplies three, without 而; so copy B may have had one fewer (perhaps no 而). We print copy A's four; the meaning is the same."
     },
     {
      "term": "大丈夫",

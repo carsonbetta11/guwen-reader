@@ -6,7 +6,7 @@
  "title_full": "上士聞道（今本第四十一章）",
  "title_en": "Those Who Hear of the Way",
  "source": {
-  "text": "馬王堆帛書《老子》乙本，維基文庫釋文（底稿來源未註明），本書另據圖版照片核對；以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法，不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本沒有、由本書補上的字：先據甲本，甲本也殘缺時才據王弼本或傅奕本；本章甲本除「道善」兩字外全部殘缺，四處都據王弼本。這一章在帛書裡排在今本第四十章前面。",
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法，不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本沒有、由本書補上的字：先據甲本，甲本也殘缺時才據王弼本或傅奕本；本章甲本除「道善」兩字外全部殘缺，四處都據王弼本。這一章在帛書裡排在今本第四十章前面。",
   "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《韓非子．喻老》：維基文庫；《莊子．寓言》據王先謙《莊子集解》。出土本子的異文和現代學者的說法據尚賢討論「堇」字的論文（復旦大學出土文獻與古文字研究中心網站）、呂鵬志、薛聰討論「堇」字兩種訓釋的論文（《哲學與文化》48卷2期，2021）、汪韶軍〈《老子》「大器△成」考辨〉、王博〈思想史視野中的《老子》文本變遷〉（《中國哲學史》2015年第4期）、寧鎮疆〈說《老子》的「建德若偷」〉（《老子學集刊》第八輯）查證；劉殿爵、裘錫圭、韓巍、陳柱、樓宇烈、高亨的意見由這幾篇轉引，俞樾、易順鼎、于省吾的意見由朱謙之《老子校釋》轉引。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-30"
@@ -261,7 +261,7 @@
   {
    "id": "laozi41-004",
    "paragraph": 1,
-   "text": "弗笑，〔不足以〕為道。",
+   "text": "弗笑，〔不足〕以為道。",
    "chars": [
     {
      "c": "弗",
@@ -295,14 +295,13 @@
      "fill": true
     },
     {
-     "c": "以",
-     "zhuyin": "ㄧˇ",
-     "pinyin": "yǐ",
-     "fill": true
-    },
-    {
      "c": "〕",
      "zhuyin": ""
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
     },
     {
      "c": "為",
@@ -330,11 +329,11 @@
      "gloss_en": "Not. Usage: 弗 often stands before a verb whose object is left out: \"not laugh (at it)\". The received texts have 不."
     },
     {
-     "term": "不足以",
-     "zhuyin": "ㄅㄨˋ ㄗㄨˊ ㄧˇ",
-     "pinyin": "bù zú yǐ",
-     "gloss": "補字：據王弼本。不夠格、不能夠。乙本這裡撕裂，空隙正好容得下三個字；河上公、嚴遵、傅奕本也都是「不足以」，甲本全部殘缺。",
-     "gloss_en": "Supplied from: the Wang Bi text. Not enough to, not worthy to. Usage: the silk is torn here and the gap fits three characters."
+     "term": "不足",
+     "zhuyin": "ㄅㄨˋ ㄗㄨˊ",
+     "pinyin": "bù zú",
+     "gloss": "補字：據王弼本。跟下面的「以」連讀，「不足以」就是不夠格、不能夠。河上公、嚴遵、傅奕本也都是「不足以」，甲本全部殘缺。",
+     "gloss_en": "Supplied from: the Wang Bi text. Goes with the next word: 不足以, \"not enough to, not worthy to\"."
     },
     {
      "term": "為道",
@@ -345,7 +344,9 @@
     }
    ],
    "disputed": false,
-   "disputed_note": ""
+   "disputed_note": "",
+   "textual_note": "以。維基文庫和1980年釋文都有「以」。帛書照片上這裡是一個缺口，看不到這個字；今從兩種釋文，存疑。",
+   "textual_note_en": "Reading: 以. Both Wikisource and the 1980 edition have 以. The silk photograph shows only a hole here. We follow the two transcriptions; uncertain."
   },
   {
    "id": "laozi41-005",
@@ -737,7 +738,7 @@
      "term": "質",
      "zhuyin": "ㄓˊ",
      "pinyin": "zhí",
-     "gloss": "質樸、樸實。「質」字照片上只剩殘筆，據維基文庫釋文，和各本相合。",
+     "gloss": "質樸、樸實。「質」字照片上只剩殘筆，據維基文庫和1980年兩種釋文，和各本相合。",
      "gloss_en": "Plain, unadorned. Usage: only traces of the character remain on the silk; the reading agrees with the other texts."
     },
     {
@@ -814,7 +815,7 @@
      "term": "方",
      "zhuyin": "ㄈㄤ",
      "pinyin": "fāng",
-     "gloss": "方形，也指人方正、正直。河上公：「大方正之人，無委屈廉隅。」「大方」兩個字照片上只剩殘筆，據維基文庫釋文，和各本相合。",
+     "gloss": "方形，也指人方正、正直。河上公：「大方正之人，無委屈廉隅。」「大方」兩個字照片上只剩殘筆，據維基文庫和1980年兩種釋文，和各本相合。",
      "gloss_en": "Square; also upright, of a person. Usage: only traces of 大方 remain on the silk; the reading agrees with the other texts."
     },
     {
@@ -967,13 +968,13 @@
      "term": "褒",
      "zhuyin": "ㄅㄠ",
      "pinyin": "bāo",
-     "gloss": "廣大，不是「褒獎」。教育部「褒」有「大」一義，引《淮南子》「一人被之而不褒，萬人蒙之而不褊」。王弼等本作「隱」，是另一個意思，見爭議說明。「褒」和「名」兩個字照片上只剩殘筆，據維基文庫釋文。",
+     "gloss": "廣大，不是「褒獎」。教育部「褒」有「大」一義，引《淮南子》「一人被之而不褒，萬人蒙之而不褊」。王弼等本作「隱」，是另一個意思，見爭議說明。「褒」和「名」兩個字照片上只剩殘筆，據維基文庫和1980年兩種釋文。",
      "gloss_en": "Vast, ample; not \"to praise\". Usage: the received texts have 隱 \"hidden\", a different word. Only traces of 褒 and 名 remain on the silk."
     }
    ],
    "disputed": true,
-   "disputed_note": "有兩個字跟傳世本不同，意思也不同。一、「褒」：王弼、河上公、嚴遵、傅奕本作「道隱無名」，河上公：「道潛隱，使人無能指名也」，道藏著，所以叫不出名字。乙本作「褒」，是盛大：道太大了，沒有名字裝得下。據現代學者王博的論文，北大漢簡作「殷」；整理者韓巍說「褒」和「殷」都有盛大的意思，「隱」是「殷」的同音借字；王博推測「殷」變成「隱」最可能在東漢。二、「天象」：王弼等本作「大象」，跟「大方」、「大器」、「大音」一律。王博指出郭店竹簡和北大漢簡也作「天象」，可見乙本不是把「大」誤寫成「天」。嚴遵的說解講「道盛無號，德豐無謚」，也是盛大而沒有名號，跟「褒」的意思接近。本書兩處都照帛書。",
-   "disputed_note_en": "Two words differ from the received texts, and in meaning too. First, 褒. The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have \"the Way is hidden and has no name\"; Heshang Gong: \"the Way lies hidden, so that people cannot point to it and name it.\" Copy B has 褒 \"ample\": the Way is so vast that no name can hold it. According to a paper by the modern scholar Wang Bo, the Peking University bamboo text has 殷. Its editor Han Wei says that 褒 and 殷 both have the sense \"abundant, great\" and that 隱 is a loan for 殷, which sounded the same; Wang Bo thinks the change from 殷 to 隱 most likely happened in the Eastern Han. Second, 天象 \"the image of heaven\": the Wang Bi and other received texts have 大象 \"the great image\", in line with \"the great square\", \"the great vessel\" and \"the great music\". Wang Bo points out that the Guodian and Peking University bamboo texts also have 天象, so copy B's 天 is not a slip for 大. Yan Zun's explanation says \"the Way is abundant and has no title, virtue is plentiful and has no posthumous name\", again great and nameless, close in sense to 褒. This book follows the silk text in both places.",
+   "disputed_note": "有兩個字跟傳世本不同，意思也不同。一、「褒」：王弼、河上公、嚴遵、傅奕本作「道隱無名」，河上公：「道潛隱，使人無能指名也」，道藏著，所以叫不出名字。乙本作「褒」，是盛大：道太大了，沒有名字裝得下。據現代學者王博的論文，北大漢簡作「殷」；整理者韓巍說「褒」和「殷」都有盛大的意思，「隱」是「殷」的同音借字；王博推測「殷」變成「隱」最可能在東漢。二、「天象」：王弼等本作「大象」，跟「大方」、「大器」、「大音」一律，1980年釋文也把「天」當作「大」的錯字；王博則指出郭店竹簡和北大漢簡也作「天象」，可見乙本不是把「大」誤寫成「天」。嚴遵的說解講「道盛無號，德豐無謚」，也是盛大而沒有名號，跟「褒」的意思接近。本書兩處都照帛書。",
+   "disputed_note_en": "Two words differ from the received texts, and in meaning too. First, 褒. The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have \"the Way is hidden and has no name\"; Heshang Gong: \"the Way lies hidden, so that people cannot point to it and name it.\" Copy B has 褒 \"ample\": the Way is so vast that no name can hold it. According to a paper by the modern scholar Wang Bo, the Peking University bamboo text has 殷. Its editor Han Wei says that 褒 and 殷 both have the sense \"abundant, great\" and that 隱 is a loan for 殷, which sounded the same; Wang Bo thinks the change from 殷 to 隱 most likely happened in the Eastern Han. Second, 天象 \"the image of heaven\": the Wang Bi and other received texts have 大象 \"the great image\", in line with \"the great square\", \"the great vessel\" and \"the great music\", and the 1980 edition too takes 天 as a slip for 大. Wang Bo, however, points out that the Guodian and Peking University bamboo texts also have 天象, so copy B's 天 is not a slip for 大. Yan Zun's explanation says \"the Way is abundant and has no title, virtue is plentiful and has no posthumous name\", again great and nameless, close in sense to 褒. This book follows the silk text in both places.",
    "commentary": "王弼：「有聲則有分，有分則不宮而商矣，分則不能統眾」。發出一個音，就只是這個音，不能同時是別的音；能包含一切聲音的，反而聽不見。",
    "commentary_en": "Wang Bi: \"Where there is sound there is division; where there is division, if it is not the note gong it is the note shang; and what is divided cannot hold the many together.\" Once a note sounds it is that note and no other; what can hold all sounds is not itself heard."
   },

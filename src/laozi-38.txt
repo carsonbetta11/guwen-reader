@@ -51,6 +51,8 @@ N: 上義|ㄕㄤˋ ㄧˋ|上等的義。「義」是合宜，做該做的事。�
 N: 有以為|ㄧㄡˇ ㄧˇ ㄨㄟˊ|有拿來作為「為」的理由，也就是為了什麼而做，跟「无以為」相反。讀成「有以／為」。|To have something for the sake of which one acts, the opposite of 无以為. Usage: divide it 有以 + 為.
 D: 各本文字相同，但「為了什麼」講法不同。韓非子說是為了合宜：君臣、父子、朋友各有該盡的本分，「宜而為之」，這是好的理由。王弼說是有了偏向：愛不能普遍，於是「忿枉祐直，助彼攻此」，幫一邊、打一邊。河上公說得最重，是為了自己：「動作以為己，殺人以成威，賊下以自奉也」。嚴遵則稱讚上義之君「威而不暴，和而不淫」，並沒有河上公那種貶意。白話只說「為了什麼」，不替讀者決定是哪一種；從上下文看，義因為有所為，所以比仁低一層。
 DE: The texts agree in wording, but the commentators differ on what the "something" is. For Han Feizi it is what is fitting: ruler and minister, father and son, friend and friend each have their proper duties, and one "acts because it is fitting", which is a good reason. For Wang Bi it is taking sides: when love cannot reach everyone, people "are angry at the crooked and protect the straight, help that one and attack this one". Heshang Gong is the harshest and makes it self-interest: "he acts for himself, kills people to build up his awe, and harms those below to provide for himself". Yan Zun, by contrast, praises the ruler of highest rightness as "awesome but not violent, gentle but not lax", with none of Heshang Gong's blame. Our 白話 says only "for something" and does not decide between them. In context, rightness stands one step below humaneness because it acts for a reason.
+K: 義。維基文庫作「○」（塗去的字），1980年釋文作「德」，注明是「義」的錯字。帛書照片上是「德」字，上面塗了紅色；今據甲本補「義」。
+KE: Reading: 義. Wikisource has ○ (a cancelled character); the 1980 edition has 德, marked as a slip for 義. The silk photograph shows 德 smeared with red. 義 is supplied from copy A.
 
 ---
 T: 上禮為之，~而莫之應也，/則攘臂而乃之。
@@ -106,7 +108,7 @@ T: 是以大丈夫/居〔亓厚/而不〕居亓泊，/居亓實/而不居亓華�
 Z: ㄕˋ ㄧˇ ㄉㄚˋ ㄓㄤˋ ㄈㄨ ㄐㄩ ㄑㄧˊ ㄏㄡˋ ㄦˊ ㄅㄨˋ ㄐㄩ ㄑㄧˊ ㄅㄛˊ ㄐㄩ ㄑㄧˊ ㄕˊ ㄦˊ ㄅㄨˋ ㄐㄩ ㄑㄧˊ ㄏㄨㄚ
 B: 因此大丈夫立身在厚的地方，而不在薄的地方；守在果實這邊，而不在花朵那邊。
 E: This is why the great man settles where it is thick and not where it is thin, and stays by the fruit and not by the flower.
-N: 亓厚而不|ㄑㄧˊ ㄏㄡˋ ㄦˊ ㄅㄨˋ|補字：據甲本。帛的上半幅和下半幅相接的地方破損，這幾個字不見了；甲本作「居亓厚而不居亓泊」。從照片估計，空隙大約只容得下三個字，乙本原來可能少一個字，例如沒有「而」（甲本下一句「居亓實不居亓華」就沒有「而」）。本書依「先據甲本」的原則補四個字，意思沒有差別。|Supplied from: silk copy A. "…its thick, and not…". Usage: the silk is torn where its upper and lower halves meet. By our estimate from the photograph there is room for only about three characters, so copy B may have had one fewer (perhaps no 而). We print copy A's four; the meaning is the same.
+N: 亓厚而不|ㄑㄧˊ ㄏㄡˋ ㄦˊ ㄅㄨˋ|補字：據甲本。帛的上半幅和下半幅相接的地方破損，這幾個字不見了；甲本作「居亓厚而不居亓泊」。從照片估計，空隙大約只容得下三個字，1980年釋文也只補三個字，沒有「而」；乙本原來可能少一個字，例如沒有「而」（甲本下一句「居亓實不居亓華」就沒有「而」）。本書依「先據甲本」的原則補四個字，意思沒有差別。|Supplied from: silk copy A. "…its thick, and not…". Usage: the silk is torn where its upper and lower halves meet. By our estimate from the photograph there is room for only about three characters, and the 1980 edition too supplies three, without 而; so copy B may have had one fewer (perhaps no 而). We print copy A's four; the meaning is the same.
 N: 大丈夫|ㄉㄚˋ ㄓㄤˋ ㄈㄨ|不是現代「有男子氣概」的意思。韓非子：「謂其智之大也」；河上公：「大丈夫謂得道之君也」。「夫」讀ㄈㄨ。|The great man. Usage: not the modern "manly man". Han Feizi: one whose wisdom is great. Heshang Gong: the ruler who has attained the Way.
 N: 居|ㄐㄩ|處在、立身於。王弼、河上公本前面用「處」、後面用「居」，韓非子、傅奕本都用「處」；帛書四處都是「居」，意思相同。|To dwell in, take one's stand in. Usage: the received texts have 處 in some or all of these places, with the same meaning.
 N: 亓|ㄑㄧˊ|異體字：亓 → 其。它的；本句四個「亓」都是，包括補上的那一個。「亓」和「其」是同一個詞的兩種寫法，教育部辭典說「亓」是「其的古字」。|Variant form: 亓 → 其. Its. Usage: an old way of writing 其; all four in this sentence are the same word, the supplied one included.

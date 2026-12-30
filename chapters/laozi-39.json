@@ -6,7 +6,7 @@
  "title_full": "昔得一者（今本第三十九章）",
  "title_en": "These Came by the One",
  "source": {
-  "text": "馬王堆帛書《老子》乙本，維基文庫釋文（底稿來源未註明），本書另據圖版照片核對；以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法，不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本沒有、由本書補上的字：先據甲本，甲本也殘缺時才據王弼本或傅奕本；本章兩處都據甲本。帛書兩本都沒有「萬物得一以生」和「萬物無以生將恐滅」兩句，不補。",
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法，不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。〔〕內是乙本沒有、由本書補上的字：先據甲本，甲本也殘缺時才據王弼本或傅奕本；本章兩處都據甲本。帛書兩本都沒有「萬物得一以生」和「萬物無以生將恐滅」兩句，不補。",
   "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《莊子．至樂》據王先謙《莊子集解》。現代學者的說法據劉天華、劉梓寧討論本章「玉」「石」的論文（《中國道教》2023年第6期）查證，高亨、張松如的意見由該文轉引；劉師培、高延第的意見由朱謙之《老子校釋》轉引；王念孫的意見見《讀書雜志餘編》（維基文庫）。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-30"
@@ -636,7 +636,7 @@
      "term": "歇",
      "zhuyin": "ㄒㄧㄝ",
      "pinyin": "xiē",
-     "gloss": "衰竭、消散，不是現代的「休息」。教育部收有「竭盡、凋零、衰敗」一義。河上公：「將恐虛歇不為神」。乙本「恐」字照片上只剩殘筆，據維基文庫釋文，和甲本相合。",
+     "gloss": "衰竭、消散，不是現代的「休息」。教育部收有「竭盡、凋零、衰敗」一義。河上公：「將恐虛歇不為神」。乙本「恐」字照片上只剩殘筆，據維基文庫和1980年兩種釋文，和甲本相合。",
      "gloss_en": "To give out, fade away. Usage: not the modern \"to take a rest\". Only traces of 恐 remain on the silk; the reading agrees with copy A."
     },
     {
@@ -664,7 +664,9 @@
    "disputed": false,
    "disputed_note": "",
    "commentary": "河上公：「言侯王當屈己以下人，汲汲求賢，不可但欲貴高於人無已時」。前面四句都是比喻，要說的是最後這一句：地位高的人一味求高，就會摔下來。",
-   "commentary_en": "Heshang Gong: \"It means that lords and kings should humble themselves below others and be eager in seeking the worthy; they must not simply wish to be nobler and higher than others without any time of stopping.\" The four earlier lines lead up to this last one: those in high position who want nothing but height will fall."
+   "commentary_en": "Heshang Gong: \"It means that lords and kings should humble themselves below others and be eager in seeking the worthy; they must not simply wish to be nobler and higher than others without any time of stopping.\" The four earlier lines lead up to this last one: those in high position who want nothing but height will fall.",
+   "textual_note": "蹶。維基文庫作「蹶」；1980年釋文印的是另一個字形，讀作「蹶」。帛書照片上看不到「足」旁，整個字形無法確認；今依兩種釋文的讀法作「蹶」，字形存疑。",
+   "textual_note_en": "Reading: 蹶. Wikisource has 蹶; the 1980 edition prints a different form and reads it as 蹶. The silk photograph shows no 足 part, but the exact form cannot be made out. We print the word both transcriptions agree on; the written form is uncertain."
   },
   {
    "id": "laozi39-004",
@@ -909,12 +911,14 @@
      "term": "不穀",
      "zhuyin": "ㄅㄨˋ ㄍㄨˇ",
      "pinyin": "bù gǔ",
-     "gloss": "教育部：「古代君侯自稱不善的謙詞。」「穀」在這裡是「善」。河上公本寫「不轂」（轂是車輪中心、輻條會聚的地方），解作「喻不能如車轂為眾輻所湊」，是另一種講法；帛書兩本和王弼本都作「穀」。",
+     "gloss": "教育部：「古代君侯自稱不善的謙詞。」「穀」在這裡是「善」。河上公本寫「不轂」（轂是車輪中心、輻條會聚的地方），解作「喻不能如車轂為眾輻所湊」，是另一種講法；王弼本作「穀」；帛書的字形見最後的校字。",
      "gloss_en": "\"The not-good one\", a ruler's humble word for himself. Usage: 穀 here means \"good\". Heshang Gong's text has 轂 \"wheel hub\" and explains: one who cannot be, like a hub, the place where all the spokes gather."
     }
    ],
    "disputed": false,
-   "disputed_note": ""
+   "disputed_note": "",
+   "textual_note": "穀。維基文庫作「穀」；1980年釋文印的是另一個字形，讀作「穀」。帛書照片上，乙本的字不清楚；甲本第四十二章同一個詞很清楚，沒有右邊的「殳」。今依兩種釋文的讀法作「穀」，乙本字形存疑。",
+   "textual_note_en": "Reading: 穀. Wikisource has 穀; the 1980 edition prints a different form and reads it as 穀. In the silk photographs copy B is unclear here, but copy A writes the same word clearly in chapter 42, without the right-hand part 殳. We print the word both transcriptions agree on; the form in copy B is uncertain."
   },
   {
    "id": "laozi39-006",
@@ -1175,7 +1179,7 @@
      "term": "祿祿",
      "zhuyin": "ㄌㄨˋ ㄌㄨˋ",
      "pinyin": "lù lù",
-     "gloss": "通假：祿 → 琭。形容玉的樣子。河上公：「琭琭喻少」。「祿」平常是俸祿、福氣，和玉無關；兩字同音，聲旁都是「彔」，所以借用。王弼、河上公、嚴遵本作「琭琭」，傅奕本作「碌」。這類疊字是描寫樣子的詞，寫法不固定。現代學者高亨認為是玉美的樣子。乙本用重複號「﹦」寫第二個「祿」字；「玉」字照片上只剩殘筆，據維基文庫釋文，和各本相合。",
+     "gloss": "通假：祿 → 琭。形容玉的樣子。河上公：「琭琭喻少」。「祿」平常是俸祿、福氣，和玉無關；兩字同音，聲旁都是「彔」，所以借用。王弼、河上公、嚴遵本作「琭琭」，傅奕本作「碌」。這類疊字是描寫樣子的詞，寫法不固定。現代學者高亨認為是玉美的樣子。乙本用重複號「﹦」寫第二個「祿」字；「玉」字照片上只剩殘筆，據維基文庫和1980年兩種釋文，和各本相合。",
      "gloss_en": "Loan character: 祿 → 琭. Said of jade: rare and prized (Heshang Gong takes it as \"few\"). Usage: 祿 \"official salary\" is borrowed for its sound. Doubled describing words like this had no fixed spelling; the modern scholar Gao Heng takes it as the beautiful look of jade. The silk writes the second 祿 as the repeat mark ﹦."
     },
     {

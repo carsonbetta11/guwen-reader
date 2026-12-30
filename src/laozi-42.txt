@@ -30,19 +30,21 @@ CE: Heshang Gong and Yan Zun both carry this line over into how to live. Yan Zun
 
 ---
 @p2
-T: 人之所亞，/〔唯〕孤、寡、不穀，/而王公以自〔名也〕。
+T: 人之所亞，/唯孤、寡、不穀，/而王公以自〔名也〕。
 Z: ㄖㄣˊ ㄓ ㄙㄨㄛˇ ㄨˋ ㄨㄟˊ ㄍㄨ ㄍㄨㄚˇ ㄅㄨˋ ㄍㄨˇ ㄦˊ ㄨㄤˊ ㄍㄨㄥ ㄧˇ ㄗˋ ㄇㄧㄥˊ ㄧㄝˇ
 B: 人們所厭惡的，就是「孤」、「寡」、「不穀」，王公卻用這些來稱呼自己。
 E: What people loathe is just this: to be orphaned, to be alone, to be no good. Yet kings and dukes use these as names for themselves.
-N: 唯|ㄨㄟˊ|補字：據甲本。就是、只是。乙本這個字已經殘缺。|Supplied from: silk copy A. Just, only.
+N: 唯|ㄨㄟˊ|就是、只是。|Just, only.
 N: 名也|ㄇㄧㄥˊ ㄧㄝˇ|補字：據甲本。「名」在這裡當動詞，稱呼；「自名」就是稱呼自己。王弼、河上公本作「而王公以為稱」，傅奕本作「而王侯以自稱也」，意思相同。嚴遵的解說裡也有「侯王之所以自名也」。|Supplied from: silk copy A. To name, call; 自名 is "to call oneself". Usage: 名 is a verb here. The received texts have 稱, with the same meaning.
-N: 亞|ㄨˋ|通假：亞 → 惡。厭惡、討厭。讀ㄨˋ，不讀ㄧㄚˋ。「亞」平常是次一等，跟厭惡無關；「惡」以「亞」為聲旁，所以可以只寫「亞」。乙本這個字只剩下殘跡，依維基文庫的釋文讀作「亞」。證據：甲本這一句寫「天下之所惡」，王弼、河上公、傅奕本也作「惡」。教育部辭典「亞」沒有這個音義。|Loan character: 亞 → 惡. To loathe, dislike; read ㄨˋ, not ㄧㄚˋ. Usage: 亞 "second in rank" is the phonetic part of 惡. Copy A and the received texts write 惡 here. Only traces of the character are left on the silk. The dictionary does not list this use.
+N: 亞|ㄨˋ|通假：亞 → 惡。厭惡、討厭。讀ㄨˋ，不讀ㄧㄚˋ。「亞」平常是次一等，跟厭惡無關；「惡」以「亞」為聲旁，所以可以只寫「亞」。乙本這個字只剩下殘跡，依維基文庫和1980年兩種釋文讀作「亞」。證據：甲本這一句寫「天下之所惡」，王弼、河上公、傅奕本也作「惡」。教育部辭典「亞」沒有這個音義。|Loan character: 亞 → 惡. To loathe, dislike; read ㄨˋ, not ㄧㄚˋ. Usage: 亞 "second in rank" is the phonetic part of 惡. Copy A and the received texts write 惡 here. Only traces of the character are left on the silk. The dictionary does not list this use.
 N: 孤|ㄍㄨ|本義是幼年失去父親或父母的人，也指孤單；古代王侯用來稱呼自己。乙本這個字只剩殘跡。|An orphan, one who stands alone. Usage: rulers used it as a humble word for "I".
 N: 寡|ㄍㄨㄚˇ|少、孤單，又指死了丈夫的婦人；古代王侯謙稱自己為「寡人」。|Few, alone, also a widow. Usage: rulers called themselves 寡人.
 N: 不穀|ㄅㄨˋ ㄍㄨˇ|不善。「穀」本來是糧食，也有「美善」的意思。教育部釋「不穀」為「古代君侯自稱不善的謙詞」。河上公本寫作「不轂」，在第三十九章說是「不轂喻不能如車轂為眾輻所湊」，也就是不能像車輪中心那樣聚攏眾人；那是依另一個字講的。|Not good. Usage: 穀 "grain" also means "good"; rulers humbly called themselves "the no-good one". Heshang Gong's text has 轂 "wheel hub" instead and explains it as not being able to gather people as a hub gathers spokes.
 N: 以|ㄧˇ|用、拿。後面省去了「之」：「以之自名」，用這些詞來稱呼自己。|To use. Usage: the object 之 "these words" is left out.
 C: 河上公：「孤寡不轂者，不祥之名，而王公以為稱者，處謙卑，法空虛和柔。」這是不吉利的稱呼，地位最高的人卻拿來稱自己，是要守住謙卑，效法空虛柔和。
 CE: Heshang Gong: "'Orphaned, alone, no hub' are ill-omened names; that kings and dukes take them as their titles is in order to stay humble and to model themselves on what is empty, harmonious and soft."
+K: 唯、穀。「唯」：維基文庫和1980年釋文都有；帛書照片上只剩邊緣的殘筆，認不出來，今從兩種釋文，存疑。「穀」：維基文庫作「穀」，1980年釋文印的是另一個字形，讀作「穀」；照片上乙本不清楚，甲本這一句很清楚，沒有右邊的「殳」。今依兩種釋文的讀法作「穀」，乙本字形存疑。
+KE: Readings: 唯, 穀. 唯: in both Wikisource and the 1980 edition; the silk photograph shows only slivers at the edge, too little to read. We follow the two transcriptions; uncertain. 穀: Wikisource has 穀; the 1980 edition prints a different form and reads it as 穀. Copy B is unclear in the photograph; copy A is clear in this line and lacks the right-hand part 殳. We print the word both transcriptions agree on; the form in copy B is uncertain.
 
 ---
 T: 〔勿或〕〔益之而〕云，/云之而益。

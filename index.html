@@ -125,6 +125,9 @@ dl.notes dt span{font-family:var(--zyf);font-size:12px;font-weight:400;color:var
 dl.notes dd{margin:2px 0 0;font-size:15px;line-height:1.7}
 dl.notes dd .ge{display:block;margin-top:3px;font-family:"Iowan Old Style","Palatino","Georgia",serif;font-size:15px;line-height:1.55;color:var(--soft)}
 .cm .en,.disp .en{font-size:15.5px;line-height:1.6;margin-top:8px;color:var(--soft)}
+.tn{margin-top:18px;font-size:12px;line-height:1.6;color:var(--soft)}
+.tn p{margin:0}
+.tn p+p{margin-top:3px;font-style:italic;font-family:"Iowan Old Style","Palatino","Georgia",serif;font-size:12.5px}
 .disp{border-left:3px solid var(--red);padding:8px 0 8px 12px;margin-top:14px}
 .disp h3{margin:0 0 6px;font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--red)}
 .disp p,.cm p{margin:0;font-size:15px;line-height:1.75}
@@ -449,6 +452,7 @@ const renderPanel=()=>{
  if(s.notes&&s.notes.length) h+='<div class="sec"><h3>字詞</h3><dl class="notes">'+s.notes.map(n=>'<div><dt>'+esc(n.term)+'<span>'+esc(n.zhuyin)+'</span>'+(n.pinyin?'<span class="pyc" lang="zh-Latn-pinyin">'+esc(n.pinyin)+'</span>':'')+'</dt><dd>'+esc(n.gloss)+(n.gloss_en?'<span class="ge" lang="en">'+esc(n.gloss_en)+'</span>':'')+'</dd></div>').join('')+'</dl></div>';
  if(s.disputed) h+='<div class="disp"><h3>爭議</h3><p>'+esc(s.disputed_note)+'</p>'+(s.disputed_note_en?'<p class="en" lang="en">'+esc(s.disputed_note_en)+'</p>':'')+'</div>';
  if(s.commentary) h+='<div class="sec cm"><h3>注疏</h3><p>'+esc(s.commentary)+'</p>'+(s.commentary_en?'<p class="en" lang="en">'+esc(s.commentary_en)+'</p>':'')+'</div>';
+ if(s.textual_note) h+='<div class="tn"><p>校字：'+esc(s.textual_note)+'</p>'+(s.textual_note_en?'<p lang="en">'+esc(s.textual_note_en)+'</p>':'')+'</div>';
  card.innerHTML=h;
  layoutVerse(card.querySelector('.orig'));
  $('#prev').disabled=cur===0; $('#next').disabled=cur===chap.sentences.length-1;

@@ -82,6 +82,7 @@ Sentence:
 | `disputed_note_en` | string, required when disputed | English translation of the whole 爭議 note (§5) |
 | `commentary` | string, optional | 注疏 note |
 | `commentary_en` | string, required when `commentary` is present | English translation of the whole 注疏 note, quotations included (§5) |
+| `textual_note`, `textual_note_en` | strings, optional, both or neither | 校字, 老子 only (§11): a reading settled on the silk photograph; shown small at the very end of the panel |
 
 Zhuyin syllable format: initials/medials/finals, then the tone mark; first tone has no mark; light tone puts `˙` first (`˙ㄗ`). Example: `ㄒㄩㄝˊ`, `ㄓ`, `ㄕㄨㄛˋ`.
 
@@ -319,8 +320,18 @@ Checking the English (required for every new sense, §8 step 5): number the new 
 Everything above applies, with the same look and features. Only these things are added or different.
 
 **Base text.** 馬王堆帛書乙本, printed as it stands, in the silk order (德經 first; 41 before 40, 80–81 after 66, 24 before 22; the full order is in `chapters/index.json`), with the familiar chapter number shown. Keep the manuscript's own spellings (无, 亓, 句, 后, 乃, 泊, 罷 …): they are not normalized, but labelled as in §5a and read as the word meant. Punctuation is ours.
-- 維基文庫 `老子 (帛書乙本)` and `(帛書甲本)` only transclude `Page:長沙馬王堆漢墓簡帛集成 第一冊 老子乙本及卷前古佚書襯頁 圖版.pdf/N` and `…老子甲本 圖版.pdf/N`; fetch those pages. The transcription is by volunteers, unproofread, and names no source. So **check every character against the plate photograph on the same page** (built-in browser; the image loads there at 3840px, the container cannot reach it). Chapter 38: it prints 無 where the silk has 无, and ○ where the silk has 德 smeared with red.
+- 維基文庫 `老子 (帛書乙本)` and `(帛書甲本)` only transclude `Page:長沙馬王堆漢墓簡帛集成 第一冊 老子乙本及卷前古佚書襯頁 圖版.pdf/N` and `…老子甲本 圖版.pdf/N`; fetch those pages. The transcription is by volunteers, unproofread, and names no source, so it is never used alone: see "Settling the text" below.
 - Do not copy a modern edition's reconstruction or notes, 維基文庫's 校勘版 included. Do not reproduce the photographs.
+
+**Settling the text (Chris, 2026-12-30): the standard procedure for every 老子 batch, done before annotation.** Two transcriptions are compared character by character, for 乙本 and for every 甲本 character used in a fill: 維基文庫, and the 1980 edition (國家文物局古文獻研究室《馬王堆漢墓帛書〔壹〕》, 文物出版社), which 中研院史語所 puts online in full, both copies, without an account: https://w9.ihp.sinica.edu.tw/wenwu/posts/309 (open it in the built-in browser). No single source is followed blindly.
+1. **Both agree:** use it, and mark it uncertain if the plate shows a hole there (rule 4).
+2. **They differ only because one modernised the spelling:** use the silk's form (无 not 無, 亓 not 其, 毋 not 毌, 閒 not 間). No photograph and no 校字 needed.
+3. **They really disagree, the character is rare, or 1980 shows a different written form:** look at the plate photograph on the 維基文庫 page (built-in browser; the image loads there at 3840px, the container cannot reach it) and decide. Otherwise the photograph is needed only for repeat marks, gap sizes, and characters that look damaged.
+4. **The photograph is too faint, torn or small to be sure:** do not guess. Follow the 1980 reading and say that it is uncertain (存疑). If 1980's written form cannot be read online either, print the word it reads and say that the form is uncertain. Where both transcriptions have a character but the plate shows a hole, keep the character outside 〔 〕 and mark it uncertain (41 以, 42 唯).
+- **校字 line.** `K:` and `KE:` (JSON `textual_note`, `textual_note_en`), after `C`/`CE`: one small muted line at the very end of the sentence's panel, in 中文 and English, only for sentences under 3 or 4. It gives the character, what each transcription has, what the photograph shows and what we print. The page adds 校字：, so the text does not. Format example only: `K: 拙。維基文庫作「掘」，1980年釋文作「拙」；據帛書照片作「拙」。` / `KE: Reading: 拙. Wikisource has 掘, the 1980 edition 拙; the silk photograph supports 拙.`
+- **After publishing, tell Chris** every character looked at on the photograph: chapter, what each source has, what was chosen, how sure.
+- **Copyright.** The 1980 text is all rights reserved. A single reading or correction may be described and credited; never copy its running text, fills or notes into the repository, a script there or the project files. Our fills still follow the fixed rule below, not theirs.
+- **Reading the 中研院 page.** 𠊠 stands for 无; 其 for 亓; 啇 for 強; 稺, 琔, 兠 and other odd characters followed by （ ） are stand-ins for forms the database cannot show, so do not copy them. 【 】 editors' fills; （ ） the word meant; 〈 〉 a slip corrected; small numbers are silk lines (〔上〕〔下〕 halves). It has typing slips of its own (甲本 39 將將恐渴: the silk has one 將). The printed book decides if it matters.
 
 **Filled gaps.** Characters lost or cancelled in 乙本 are supplied by a fixed rule: 甲本 first; only if 甲本 is broken too, 傅奕本 or 王弼本. In `T:` they stand in 〔 〕 (shown in a softer ink; `build.py` sets `"fill": true`). Each 〔…〕 needs an `N:` note whose term is the supplied text and whose gloss starts `補字：據甲本。` (傅奕本 / 王弼本) and gloss_en `Supplied from: `; the build fails without it. If the space on the silk does not fit the supplied text, follow the rule anyway and say so in the note.
 
@@ -351,10 +362,10 @@ Everything above applies, with the same look and features. Only these things are
 
 **Chapter 38** (approved and published 2026-12-30): 10 sentences, 6 disputed (不德; 無以為/無不為 and the missing 下德 sentence; 有以為; 攘臂而乃之; 失道而后德; 前識). Zhuyin exceptions: 句 ㄏㄡˋ, 乃 ㄖㄥˊ, 罷 ㄅㄧˇ.
 
-**Chapters 39, 41, 40, 42, 43, 44** (published 2026-12-30): 34 sentences, 20 disputed. Every character of both copies was compared with the plate photographs.
+**Chapters 39, 41, 40, 42, 43, 44** (published 2026-12-30): 34 sentences, 20 disputed. Text settled again on 2026-12-30 by the procedure above, with chapter 38: 校字 in 38 (義), 39 (蹶; 穀), 41 (以), 42 (唯, 穀).
 - Disputed: 39, 5 of 8 (the missing 萬物 lines and 正/貞; 毋已/無以; 非也; 數輿; 不欲). 41, 6 of 10 (堇; 類; 建德如偷; 免成; 道褒 and 天象; 善始且善成). 40, 2 of 3 (反; 有生於无). 42, 4 of 6 (一二三; 中氣; 夕議而教人; 學父). 43, 1 of 4 (无有入於). 44, 2 of 3 (得與亡; 甚愛, 大費).
 - Zhuyin exceptions (the character is read as the word meant): 浴 ㄍㄨˇ, 蓮 ㄌㄧㄝˋ, 堇 ㄑㄧㄣˊ, 費 ㄇㄟˋ, 免 ㄨㄢˇ, 亞 ㄨˋ, 云 ㄙㄨㄣˇ, 夕 ㄧˋ.
-- Seen on the photographs: 維基文庫 prints 毌 where the silk has 毋, and 無 where it has 无; in 39 the silk itself writes 浴 in one place and 谷 in another; in 42 唯 is torn away though 維基文庫 prints it. In 40 the silk reads 有﹦於无 with no 生 and no gap: a slip by the scribe. Such a slip is supplied in 〔 〕 too, and the note says that nothing is torn there.
+- Seen on the photographs: 維基文庫 prints 毌 where the silk has 毋, and 無 where it has 无; in 39 the silk itself writes 浴 in one place and 谷 in another. In 40 the silk reads 有﹦於无 with no 生 and no gap: a slip by the scribe. Such a slip is supplied in 〔 〕 too, and the note says that nothing is torn there.
 - Only 甲本, 傅奕本 and 王弼本 fill gaps. 郭店 and 北大漢簡 readings are cited only from named scholars' papers that were opened. Anonymous web editions are not used, not even as pointers in a note.
 - Quotation check, run for every chapter: `python3 -I src/check_quotes.py src/laozi-NN.txt sources/laozi/*.txt` lists each 「…」 of four or more characters that is in none of the source files. Look at each by hand (our own phrasing and quotations of the text itself also show up).
 - Test the layout at phone width in every chapter, with zhuyin on: a chapter whose lines have no `~` (42, 43) once ran off the right edge.

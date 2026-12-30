@@ -26,7 +26,7 @@ for raw in open(SRC, encoding='utf-8'):
         parts = v.split('|')
         if len(parts) != 4 or not parts[3].strip(): errs.append(f'bad note (need term|zhuyin|gloss|gloss_en): {v[:40]}')
         else: cur['N'].append({'term': parts[0], 'zhuyin': parts[1], 'pinyin': zy2py(parts[1]), 'gloss': parts[2], 'gloss_en': parts[3].strip()})
-    elif k in ('T','Z','B','E','D','DE','C','CE'):
+    elif k in ('T','Z','B','E','D','DE','C','CE','K','KE'):
         cur[k] = v
     else:
         errs.append(f'bad line: {line[:40]}')
@@ -77,6 +77,9 @@ for i, s in enumerate(sents, 1):
         if not s.get('CE'): errs.append(f'{sid} commentary without CE (English)')
         rec['commentary_en'] = s.get('CE', '')
     elif s.get('CE'): errs.append(f'{sid} CE without C')
+    if bool(s.get('K')) != bool(s.get('KE')): errs.append(f'{sid} 校字 needs both K and KE')
+    if s.get('K'):  # 校字 (老子, guide §11): a reading settled on the silk photograph
+        rec['textual_note'] = s['K']; rec['textual_note_en'] = s.get('KE', '')
     out.append(rec)
 # consistency: note zhuyin vs text zhuyin for terms that appear contiguously in the sentence
 for rec in out:

@@ -40,7 +40,7 @@ for i, s in enumerate(sents, 1):
         if not BOPO.match(z): errs.append(f'{sid} bad zhuyin {z}')
     chars, zi, fill, align = [], 0, False, False
     for ch in s['T']:
-        if ch in '/~':  # verse (道德經): end of a line, or the turn inside a line where a narrow screen folds it
+        if ch in '/~':  # verse (老子): end of a line, or the turn inside a line where a narrow screen folds it
             chars[-1]['br'] = 'line' if ch == '/' else 'half'; continue
         if ch == '^': align = True; continue  # starts in the same column as the other ^ lines of the stanza
         if ch in '〔〕': fill = ch == '〔'
@@ -52,7 +52,7 @@ for i, s in enumerate(sents, 1):
         if align: chars[-1]['al'] = True; align = False
     if align: errs.append(f'{sid} ^ with nothing after it')
     if zi != len(zs): errs.append(f'{sid} count mismatch: {zi} han vs {len(zs)} zhuyin :: {s["T"]}')
-    # every filled gap 〔…〕 (道德經) needs a 字詞 note that names its source
+    # every filled gap 〔…〕 (老子) needs a 字詞 note that names its source
     for g in re.findall(r'〔(.*?)〕', re.sub('[/~^]', '', s['T'])):
         if not any(n['term'] == g and re.match(r'補字：據(甲本|傅奕本|王弼本)。', n['gloss']) and n['gloss_en'].startswith('Supplied from: ') for n in s['N']):
             errs.append(f'{sid} filled gap 〔{g}〕 without its 補字 note')

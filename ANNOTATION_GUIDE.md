@@ -21,8 +21,8 @@ Reader: Chris reads modern Traditional Chinese at about C1 (NTU, Taiwan conventi
 ```
 index.html                 the reader (do not edit to add a chapter)
 fonts/tw-kai-subset.woff2  TW-Kai (全字庫正楷體) subset to the characters in use; REGENERATE with every chapter (§8 step 7)
-chapters/index.json        manifest: {"books": [...]}; 莊子 lists all seven Inner Chapters ("file": null = not added yet, shown greyed); 道德經: §11
-chapters/laozi-NN.json     道德經, one file per chapter, NN = the familiar chapter number (§11)
+chapters/index.json        manifest: {"books": [...]}; 莊子 lists all seven Inner Chapters ("file": null = not added yet, shown greyed); 老子: §11
+chapters/laozi-NN.json     老子・德道經, one file per chapter, NN = the familiar chapter number (§11)
 chapters/0N-<id>.json      one data file per chapter
 lib/opencc-t2cn.js         OpenCC converter (opencc-js 1.4.2, MIT; dictionaries Apache-2.0) for the sidebar 繁/简 switch; loaded only when 简 is chosen
 chapters/dict.json         字卡: one general dictionary card per character used in any chapter (shared by all chapters)
@@ -310,7 +310,9 @@ English for each sense lives in `src/dict/dict-en.json` (`{char:{zhuyin:[[中文
 
 Checking the English (required for every new sense, §8 step 5): number the new senses in a file and read all of them, English beside 中文. The short 中文 definition can mislead by itself, so for any sense that is not plain, also read the dictionary's own examples and quotations for it in `dict-revised.json` (逆 「倒出的」 is the 逆 of 逆鱗, "reversed", not "regurgitated"; 根 「事物的存底」 is the 根 of 票根, a "stub"). For 「參見「X」條」 entries, look X up and translate what its entry says, not what X usually means. Use the entry for the card's own reading (大夫 read ㄉㄞˋ is a doctor, not an official), and never leave a bare "see X": always add the meaning in English. One-line reading notes need English too: the build prints any that have none.
 
-## 11. Second book: 道德經 (Chris, 2026-12-30)
+## 11. Second book: 老子・德道經 (Chris, 2026-12-30)
+
+**Name (Chris, 2026-12-30).** The full name is 老子・德道經（馬王堆帛書乙本）: unlike 莊子, the 老子 survives in several rival early texts, so the name says which manuscript is printed. Where space is tight (book picker, top bar, page title) it is just 老子. In `chapters/index.json` the book has `title` (short), `heading` (full, shown over each chapter and in the chapter menu) and `note` / `note_en` (menu only: it is the book usually known as the 道德經, and 德經 comes first because the silk has that order). Keep 道德經 only for the usual name in that note and in titles of other works (傅奕《道德經古本篇》).
 
 Everything above applies, with the same look and features. Only these things are added or different.
 
@@ -320,7 +322,7 @@ Everything above applies, with the same look and features. Only these things are
 
 **Filled gaps.** Characters lost or cancelled in 乙本 are supplied by a fixed rule: 甲本 first; only if 甲本 is broken too, 傅奕本 or 王弼本. In `T:` they stand in 〔 〕 (shown in a softer ink; `build.py` sets `"fill": true`). Each 〔…〕 needs an `N:` note whose term is the supplied text and whose gloss starts `補字：據甲本。` (傅奕本 / 王弼本) and gloss_en `Supplied from: `; the build fails without it. If the space on the silk does not fit the supplied text, follow the rule anyway and say so in the note.
 
-**Lines and stanzas (Chris, 2026-12-30).** 道德經 is set in lines like a poem, not in blocks. The silk runs on without breaks, so this is our own arrangement and the chapter `source` note says so. Rule:
+**Lines and stanzas (Chris, 2026-12-30).** 老子 is set in lines like a poem, not in blocks. The silk runs on without breaks, so this is our own arrangement and the chapter `source` note says so. Rule:
 - **Where the lines fit (computers, most tablets): one complete statement per line**, a claim with its result (上德不德，是以有德；), so that parallel statements stack and the reader sees what changes between them. Break inside a statement only when it is too long (keep a line to about 12 characters) or when the parallel lies within it (居亓實/而不居亓華). A topic or lead-in to parallel lines stands alone (夫禮者，/…, 是以大丈夫/…).
 - **Where they do not fit (phones, large type, the side panel): the mechanical version**, the same lines folded at every punctuation mark, with no indent: every line starts at the left edge so the characters stand in columns (Chris, 2026-12-30).
 - The page measures the column and picks one version for the whole chapter (`layoutVerse`); it never goes by device. In the wide version the second halves within a stanza share a column.
@@ -329,12 +331,12 @@ Everything above applies, with the same look and features. Only these things are
 - In `T:`, `/` ends a line; `~` marks the turn inside a line, where a narrow screen folds it (put one at each punctuation mark inside a line); `^` lines a phrase up with the other `^` lines of its stanza (故^失道而后德，/^失德而句仁，). `"verse": true` in the meta file turns the layout on. `build.py` keeps the marks out of `text` and writes them to `chars` as `"br": "line"`, `"br": "half"` and `"al": true`. 莊子 stays prose.
 - Sentences are numbered through the whole chapter, not per stanza. 白話 and English stay as running sentences.
 
-**白文 switch (Chris, 2026-12-30).** A 白文 button beside the 道德經 chapter title hides our punctuation, line breaks, stanzas, 〔 〕 and dispute rings in the main text, so the reader can divide it alone. Supplied characters keep their softer ink. Selecting a sentence and the cards work as usual, and the panel's 原文 keeps its punctuation, which is how the reader checks. 注音 has its own switch. The choice is remembered (`st.bw`). 莊子 has no 白文 button.
+**白文 switch (Chris, 2026-12-30).** A 白文 button beside the 老子 chapter title hides our punctuation, line breaks, stanzas, 〔 〕 and dispute rings in the main text, so the reader can divide it alone. Supplied characters keep their softer ink. Selecting a sentence and the cards work as usual, and the panel's 原文 keeps its punctuation, which is how the reader checks. 注音 has its own switch. The choice is remembered (`st.bw`). 莊子 has no 白文 button.
 
 **Commentators.** Main voices: 韓非子〈解老〉〈喻老〉, 嚴遵《老子指歸》 (德經 only), 河上公, 想爾注 (only from the middle of chapter 3 to chapter 37), 王弼. Later ones only when a reading is very widely quoted, by name. Modern scholars only in notes on wording, substitutions and manuscripts. 河上公 and 王弼 comment on the received wording: say so where it differs from the silk. 維基文庫's 指歸 has modern corrections in （）【】: do not quote those spots. 郭店 (about 300 BC) holds only part of the text (no chapter 38).
 
 **Dating, checked 2026-12-30.** Tomb closed 168 BC. 甲本 writes 邦; 乙本 writes 國 instead but keeps 恆, so it is usually placed after 劉邦 became emperor and before 文帝. 北大漢簡: mid Western Han.
 
-**Reader.** The heading of the chapter menu is the book picker (Chris, 2026-12-30): the book's title and section with a chevron, which drops down a list of every book in `chapters/index.json`, so a new book needs no page change. The current book is named only there. Picking a book lists its chapters and the menu stays open. It works by tap, click and keyboard (↑ ↓ Home End; Esc closes the list first, then the menu). 道德經 chapters are a grid of familiar numbers in silk order. The chapter title is the opening words, with 今本第N章 beside it. Files: `src/laozi-NN.txt`, `src/meta-laozi-NN.json`, `chapters/laozi-NN.json`, id `laoziNN`; add the chapter to the book's `chapters` in `chapters/index.json`. Sources go in `sources/laozi/`.
+**Reader.** The heading of the chapter menu is the book picker (Chris, 2026-12-30): the book's title and section with a chevron, which drops down a list of every book in `chapters/index.json`, so a new book needs no page change. The current book is named only there. Picking a book lists its chapters and the menu stays open. It works by tap, click and keyboard (↑ ↓ Home End; Esc closes the list first, then the menu). 老子 chapters are a grid of familiar numbers in silk order. The chapter title is the opening words, with 今本第N章 beside it. Files: `src/laozi-NN.txt`, `src/meta-laozi-NN.json`, `chapters/laozi-NN.json`, id `laoziNN`; add the chapter to the book's `chapters` in `chapters/index.json`. Sources go in `sources/laozi/`.
 
 **Chapter 38** (approved and published 2026-12-30): 10 sentences, 6 disputed (不德; 無以為/無不為 and the missing 下德 sentence; 有以為; 攘臂而乃之; 失道而后德; 前識). Zhuyin exceptions: 句 ㄏㄡˋ, 乃 ㄖㄥˊ, 罷 ㄅㄧˇ.

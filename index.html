@@ -45,7 +45,7 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 .title .cn{font-size:15px;color:var(--soft);padding-bottom:.35em}
 /* 〔…〕 = characters lost in the base manuscript and supplied from another copy */
 .fl{color:var(--soft)}
-/* verse (道德經): one line of the poem per line; a line too long for the screen wraps with an indent */
+/* verse (老子): one line of the poem per line; a line too long for the screen wraps with an indent */
 .verse{text-align:start}
 .verse .s{display:block;width:fit-content;max-width:100%}
 .ln{display:block}
@@ -64,6 +64,15 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 :root[data-bw=on] .vb :is(.verse,.s,.ln,.sg,.lead){display:inline;white-space:normal}
 :root[data-bw=on] .vb :is(.p,.dm){display:none}
 .title h1{font-family:var(--kai);font-weight:400;font-size:clamp(40px,7vw,60px);line-height:1.05;letter-spacing:.12em;margin:0}
+
+/* a book's full name (老子・德道經（…）), over its chapters and in the chapter menu */
+.bookhead{font-family:var(--kai);font-size:17px;letter-spacing:.08em;color:var(--soft);margin:0;line-height:1.7}
+.bookhead span{display:inline-block}
+#bkAbout .bookhead{color:var(--ink);margin:6px 0 2px}
+/* the menu is narrow: always two lines, the second pulled back by the blank half of （ so both start at one edge */
+#bkAbout .bookhead span{display:block}
+#bkAbout .bookhead span+span{text-indent:-.45em}
+#bkAbout .note [lang=en]{display:block;margin-top:4px}
 
 /* the text */
 .text{font-family:var(--text);font-size:var(--fs);color:var(--ink)}
@@ -252,7 +261,7 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"Iowan Old Style","Pala
 
 <div class="menu" id="menu" hidden role="dialog" aria-modal="true" aria-label="篇目">
  <div class="veil" id="veil"></div>
- <nav><div class="bkpick" id="bkpick"><h2><button id="bookBtn" aria-expanded="false" aria-controls="bookList"></button></h2><ul id="bookList" aria-label="選書" hidden></ul></div><p class="note">灰色的篇目尚未加入。</p><div id="chapList"></div></nav>
+ <nav><div class="bkpick" id="bkpick"><h2><button id="bookBtn" aria-expanded="false" aria-controls="bookList"></button></h2><ul id="bookList" aria-label="選書" hidden></ul></div><div id="bkAbout"></div><p class="note">灰色的篇目尚未加入。</p><div id="chapList"></div></nav>
 </div>
 
 <script>
@@ -269,7 +278,7 @@ let manifest=null, chap=null, cur=-1, pinned=false;
 const fine=matchMedia('(hover:hover) and (pointer:fine)');
 const wide=matchMedia('(min-width:1080px)');
 
-/* verse (道德經): one statement per line where every line of the chapter fits the column; otherwise fold each line at its turn.
+/* verse (老子): one statement per line where every line of the chapter fits the column; otherwise fold each line at its turn.
    Measured, not guessed from the device: the panel, zhuyin, pinyin and text size all change what fits */
 const layoutVerse=box=>{
  if(!box||!chap||!chap.verse)return;
@@ -380,16 +389,19 @@ let shown=null; // the book whose chapters the menu lists
 const bookOf=c=>manifest.books.find(b=>b.id===c.book);
 const curBook=()=>chap?bookOf(manifest.chapters.find(c=>c.id===chap.id)):manifest.books[0];
 const showBooks=o=>{$('#bookList').hidden=!o;$('#bookBtn').setAttribute('aria-expanded',o);};
+// a book's full name; the part in （） moves to the next line as one piece on a narrow screen
+const headHTML=h=>h.split(/(?=（)/).map(x=>'<span>'+esc(x)+'</span>').join('');
 const openMenu=()=>{showBooks(false);if(manifest){shown=curBook();renderMenu();}$('#menu').hidden=false;const b=$('#chapList button[aria-current=true]')||$('#chapList button:not(:disabled)');b&&b.focus();};
 const closeMenu=()=>{$('#menu').hidden=true;$('#openMenu').focus();};
 $('#openMenu').onclick=openMenu; $('#veil').onclick=closeMenu;
 const renderMenu=()=>{
  const b=shown||curBook(), attr=c=>(c&&c.file?' data-id="'+esc(c.id)+'"':' disabled')+(c&&chap&&chap.id===c.id?' aria-current="true"':'');
- const name=x=>'<span>'+esc(x.title)+'</span> <small>'+esc(x.section)+'</small>';
+ const name=x=>'<span>'+esc(x.title)+'</span>'+(x.section?' <small>'+esc(x.section)+'</small>':'');
  $('#bookBtn').innerHTML=name(b)+'<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
  $('#bookList').innerHTML=manifest.books.map(x=>'<li><button data-b="'+esc(x.id)+'"'+(x===b?' aria-current="true"':'')+'>'+name(x)+'</button></li>').join('');
+ $('#bkAbout').innerHTML=b.heading?'<p class="bookhead">'+headHTML(b.heading)+'</p><p class="note">'+esc(b.note)+'<span lang="en">'+esc(b.note_en)+'</span></p>':'';
  $('#chapList').innerHTML=b.parts
-  // 道德經: chapters in the order of the manuscript, under their familiar numbers
+  // 老子: chapters in the order of the manuscript, under their familiar numbers
   ?b.parts.map(p=>'<h3>'+esc(p.title)+'</h3><div class="grid">'+p.order.map(n=>{const c=b.chapters.find(x=>x.order===n);return '<button'+attr(c)+' aria-label="第'+cn(n)+'章'+(c?'　'+esc(c.title):'')+'">'+n+'</button>';}).join('')+'</div>').join('')
   :'<ol>'+b.chapters.map(c=>'<li><button'+attr(c)+'><span class="n">'+cn(c.order)+'</span><span class="t">'+esc(c.title)+'</span><span class="e">'+esc(c.title_en||'')+(c.file?'':'・尚未加入')+'</span></button></li>').join('')+'</ol>';
 };
@@ -415,7 +427,7 @@ const renderChapter=()=>{
  $('#openMenu').innerHTML=esc(bk.title)+' <small>'+esc(bk.parts?chap.section:bk.section)+' ▾</small>';
  S.forEach((s,i)=>{(paras[s.paragraph]=paras[s.paragraph]||[]).push('<span class="s" tabindex="0" role="button" data-i="'+i+'" aria-label="'+esc(s.text)+(s.disputed?'（釋義有爭議）':'')+'">'+charsHTML(s.chars,s.disputed?'<span class="dm" title="釋義有爭議" aria-hidden="true"></span>':'')+'</span>');});
  const src=chap.source||{};
- $('#main').innerHTML='<div class="title"><h1>'+esc(chap.title)+'</h1>'+(bk.parts?'<span class="cn">今本第'+cn(chap.order)+'章</span>':'')+(chap.verse?'<button class="bw" id="bw" aria-pressed="'+!!st.bw+'" title="白文：不加標點，不分行">白文</button>':'')+'</div>'+
+ $('#main').innerHTML=(bk.heading?'<p class="bookhead">'+headHTML(bk.heading)+'</p>':'')+'<div class="title"><h1>'+esc(chap.title)+'</h1>'+(bk.parts?'<span class="cn">今本第'+cn(chap.order)+'章</span>':'')+(chap.verse?'<button class="bw" id="bw" aria-pressed="'+!!st.bw+'" title="白文：不加標點，不分行">白文</button>':'')+'</div>'+
   '<div class="text'+(chap.verse?' vb':'')+'">'+paras.filter(Boolean).map(p=>'<p class="para'+(chap.verse?' verse':'')+'">'+p.join('')+'</p>').join('')+'</div>'+
   '<div class="colophon"><div><b>底本</b>　'+esc(src.text)+'</div><div><b>注疏</b>　'+esc(src.commentary)+'</div><div><b>注音</b>　'+esc(src.zhuyin)+'</div><div><b>拼音</b>　由上列已核對的注音逐音節轉成漢語拼音（不從漢字另行推斷），再與教育部辭典所列拼音逐一比對。</div><div><b>繁簡</b>　側欄的簡體由 OpenCC（opencc-js）自臺灣繁體轉換；正文、字卡與所引教育部釋義一律繁體。</div><div><b>字卡</b>　教育部《重編國語辭典修訂本》，CC BY-ND 3.0 TW；中文釋義原文照錄，英文為本書所加。</div><div><b>字型</b>　全字庫正楷體（TW-Kai），國家發展委員會，政府資料開放授權條款第1版。</div><div>白話與英文為本書自譯。</div><div><a href="credits.html">來源與授權・Sources and licences</a></div></div>';
  if(chap.verse)$('#bw').onclick=()=>{st.bw=!st.bw;save();$('#bw').setAttribute('aria-pressed',st.bw);keepPlace(apply);};

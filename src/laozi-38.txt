@@ -1,4 +1,4 @@
-# 道德經 第三十八章（馬王堆帛書乙本） authoring source. Built by build.py.
+# 老子・德道經 第三十八章（馬王堆帛書乙本） authoring source. Built by build.py.
 # Same block format as 03-yangshengzhu.txt. 〔〕 = characters lost or cancelled in 乙本 and supplied from another copy.
 # In T (our own arrangement, guide §11): / = end of a line; ~ = the turn inside a line, where it folds on a narrow screen;
 # ^ = line up here with the other ^ lines of the stanza; @p = stanza.

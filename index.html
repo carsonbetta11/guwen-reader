@@ -706,8 +706,8 @@ const applySC=rootEl=>{
 const ICO_COPY='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4.5A2.5 2.5 0 0 1 2 12.5v-8A2.5 2.5 0 0 1 4.5 2h8A2.5 2.5 0 0 1 15 4.5V5"/></svg>';
 const ICO_OK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11"/></svg>';
 /* copying the classical text gives the characters run on, without the layout's breaks. With 注音 or pinyin on, their
-   readings follow on lines of their own (Chris, 2026-12-30). COPY_BRACKETS: false to leave 〔 〕 out of copied text */
-const COPY_BRACKETS=true;
+   readings follow on lines of their own (Chris, 2026-12-30). COPY_BRACKETS: false leaves 〔 〕 out of copied text (Chris, 2026-12-30) */
+const COPY_BRACKETS=false;
 const copyable=e=>COPY_BRACKETS||!e.matches('.p.fl');
 const LATIN={'，':',','、':',','。':'.','？':'?','！':'!','；':';','：':':','「':'“','」':'”','『':'‘','』':'’','（':'(','）':')','《':'“','》':'”','〈':'‘','〉':'’'};
 /* one block (a paragraph or stanza): parts are [element (.h or .p), the text taken from it] */

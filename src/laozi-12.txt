@@ -1,0 +1,49 @@
+# 老子・德道經 第十二章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 五色使人目盲，/馳騁田臘~使人心發狂，/難得之貨~使人之行仿，/五味~使人之口爽，/五音~使人之耳〔聾〕。
+Z: ㄨˇ ㄙㄜˋ ㄕˇ ㄖㄣˊ ㄇㄨˋ ㄇㄤˊ ㄔˊ ㄔㄥˇ ㄊㄧㄢˊ ㄌㄧㄝˋ ㄕˇ ㄖㄣˊ ㄒㄧㄣ ㄈㄚ ㄎㄨㄤˊ ㄋㄢˊ ㄉㄜˊ ㄓ ㄏㄨㄛˋ ㄕˇ ㄖㄣˊ ㄓ ㄒㄧㄥˋ ㄈㄤˊ ㄨˇ ㄨㄟˋ ㄕˇ ㄖㄣˊ ㄓ ㄎㄡˇ ㄕㄨㄤˇ ㄨˇ ㄧㄣ ㄕˇ ㄖㄣˊ ㄓ ㄦˇ ㄌㄨㄥˊ
+B: 五種顏色使人的眼睛瞎掉；騎馬奔馳、打獵，使人的心發狂；難得的財物，使人的行為受到損害；五種味道使人的口失去味覺；五種樂音使人的耳朵聾掉。
+E: The five colors turn people's eyes blind; galloping and hunting turn people's hearts wild; goods that are hard to get bring harm to people's conduct; the five flavors spoil people's mouths for taste; the five notes turn people's ears deaf.
+N: 五色、五味、五音|ㄨˇ ㄙㄜˋ ㄨˇ ㄨㄟˋ ㄨˇ ㄧㄣ|指各種顏色、味道、聲音。陸德明列出：五色是「青赤白黑黃」，五味是「酸鹹甜辛苦」，五音是「宮商角徵羽」。|All colors, tastes and sounds. Usage: Lu Deming lists them: green-blue, red, white, black, yellow; sour, salty, sweet, pungent, bitter; and the notes gong, shang, jue, zhi, yu.
+N: 使|ㄕˇ|使、讓。王弼、河上公、傅奕本作「令」。五樣東西的次序也不同：通行本把色、音、味排在一起，然後是打獵和財物。帛書兩本都照這裡的次序；2014年的整理者認為，通行本的次序是後人整理過的，1980年的整理者則認為是帛書弄亂了。|To make, cause. Usage: the received texts have 令. The order of the five things differs too: the received texts put colors, notes and flavors together, then hunting and goods. Both silk copies have the order printed here. The 2014 edition thinks that the received order was tidied later, the 1980 edition that the silk's order is mixed up.
+N: 盲|ㄇㄤˊ|瞎、看不見。甲本寫作「明」，意思正相反，1980年和2014年整理本都看作「盲」的誤字；乙本寫「盲」，很清楚。是真的看不見還是比喻，見爭議說明。|Blind. Usage: copy A has 明 "seeing clearly", the opposite; the 1980 and 2014 editions both take that as a slip for 盲. Copy B clearly has 盲. Whether it is meant literally is disputed; see the dispute note.
+N: 田臘|ㄊㄧㄢˊ ㄌㄧㄝˋ|通假：臘 → 獵。打獵。「田」在這裡也是打獵，教育部說「通『畋』」，王弼、河上公本就作「畋獵」。「臘」本來是年終的祭祀，讀ㄌㄚˋ；和「獵」聲旁相同，所以借用，讀ㄌㄧㄝˋ。甲本也寫「臘」；王弼、河上公、傅奕本作「獵」。|Loan character: 臘 → 獵. Hunting. Usage: 田 also means "to hunt" here, a sense in the dictionary; the Wang Bi and Heshang Gong texts have 畋. 臘 ㄌㄚˋ, the year-end sacrifice, has the same phonetic part as 獵 and is read ㄌㄧㄝˋ here. Copy A also writes 臘; the received texts have 獵.
+N: 行仿|ㄒㄧㄥˋ ㄈㄤˊ|通假：仿 → 妨。行為受到損害。「行」讀ㄒㄧㄥˋ，行為；陸德明音「下孟反」，也有別的講法，見爭議說明。「仿」平常是相似、模仿，讀ㄈㄤˇ，和「妨」同以「方」為聲旁。《說文》：「妨：害也。」甲本作「方」；王弼、河上公、傅奕本作「妨」。|Loan character: 仿 → 妨. Conduct is harmed. Usage: 行 is read ㄒㄧㄥˋ "conduct", as Lu Deming has it; for other views see the dispute note. 仿 ㄈㄤˇ "to resemble" has the same phonetic part as 妨 ㄈㄤˊ "to harm". Copy A has 方; the received texts have 妨.
+N: 爽|ㄕㄨㄤˇ|失去、出差錯，不是現代的「爽快」。王弼：「爽，差失也，失口之用，故謂之爽。」河上公說「亡也」。想爾注講成口腔「糜爛生瘡」。|To fail, go wrong; not the modern "pleasant". Usage: for Wang Bi the mouth loses its use, for Heshang Gong it is lost; the Xiang'er commentary has sores in the mouth.
+N: 聾|ㄌㄨㄥˊ|補字：據甲本。聽不見。乙本這裡有一個字的缺口；王弼、河上公、傅奕本也作「耳聾」。|Supplied from: silk copy A. Deaf. Usage: copy B has a hole of one character here; the received texts also have 耳聾.
+C: 早期有兩段很接近的話，都沒有說是引老子。《莊子．天地》說「失性有五」，「一曰五色亂目，使目不明；二曰五聲亂耳，使耳不聰」；《淮南子．精神》說「五味亂口，使口爽傷；趣舍滑心，使行飛揚」。前一段說的是失去本性，後一段說的是精神向外散失。
+CE: Two early passages come very close, and neither says that it is quoting Laozi. The Zhuangzi, "Heaven and Earth", says that "there are five ways to lose one's nature": "first, the five colors confuse the eye, so that the eye does not see clearly; second, the five sounds confuse the ear, so that the ear does not hear well". The Huainanzi, "The Quintessential Spirit", says: "the five flavors confuse the mouth, so that the mouth fails and is hurt; likes and dislikes unsettle the heart, so that conduct flies off". The first is about losing one's nature, the second about letting the spirit scatter outward.
+D: 這裡有兩個問題：瞎和聾是真的，還是比喻？「行仿（妨）」受損害的是什麼？
+D: 先說瞎和聾。河上公從身體講：「貪淫好色，則傷精失明也」；說到五音，卻是「不能聽無聲之聲」，聽不到沒有聲音的聲音。想爾注也說「目光散故盲」、「聽過神去，故聾」。王弼說不順著本性，「反以傷自然，故曰盲、聾、爽、狂也」。
+D: 講成比喻的，李榮說「有目而不見眞人大聖，盲也」，聽不到微妙的聲音是聾；蘇轍說「雖見而實盲，雖聞而實聾」；林希逸說「目盲謂能惑視也」，是看得迷亂。
+D: 再說「行妨」。河上公說「行傷身辱」，陸德明也讀作「行為」的「行」；林希逸說「妨害德行也」，李榮說「亂心傷行」，都是品行受損。王弼說「難得之貨，塞人正路」，用的是走路的比喻：路被堵住了。想爾注說「致貨妨道矣」，妨害的是道。
+D: 本書照字面譯「瞎」和「聾」，不說是不是比喻；「行」依河上公和陸德明，講成行為。
+DE: There are two questions. Are the blindness and the deafness real, or figures? And what is harmed in 行仿 (妨)?
+DE: First, blind and deaf. Heshang Gong speaks of the body: "to lust and love beauty hurts the essence, and one loses one's sight"; but of the five notes he says that one "cannot hear the sound without sound". The Xiang'er commentary also has "the light of the eye scatters, and so there is blindness" and "one listens too much and the spirit leaves, and so there is deafness". Wang Bi says that when these do not follow their nature, they "instead do harm to what is so of itself; so it speaks of blind, deaf, failing, mad".
+DE: As figures: for Li Rong (Tang) "to have eyes and not see the true person and great sage is blindness", and not to hear the subtle sounds is deafness. Su Che (Song): "though one sees, one is really blind; though one hears, one is really deaf". Lin Xiyi (Song): "blind means that it can bewilder the sight".
+DE: Next, 行妨. Heshang Gong has "conduct is hurt and the person disgraced", and Lu Deming also reads 行 as "conduct". Lin Xiyi has "it harms virtuous conduct", Li Rong "it confuses the heart and hurts conduct". Wang Bi says that "goods that are hard to get block people's right road", an image from walking: the way is barred. The Xiang'er commentary: "getting goods hinders the Way"; what is harmed is the Way.
+DE: This book translates "blind" and "deaf" as they stand and does not say whether they are figures. It takes 行 as "conduct", with Heshang Gong and Lu Deming.
+K: 「貨」字下面，帛書有一個塗掉的字，維基文庫、1980年和2014年整理本都用「○」表示；本書不印。
+KE: After 貨 the silk has one character that was blotted out; Wikisource and the 1980 and 2014 editions all mark it with ○. We do not print it.
+
+@p2
+T: 是以𦔻人之治也，/為腹而不為目，/故去彼而取此。
+Z: ㄕˋ ㄧˇ ㄕㄥˋ ㄖㄣˊ ㄓ ㄓˋ ㄧㄝˇ ㄨㄟˋ ㄈㄨˋ ㄦˊ ㄅㄨˋ ㄨㄟˋ ㄇㄨˋ ㄍㄨˋ ㄑㄩˋ ㄅㄧˇ ㄦˊ ㄑㄩˇ ㄘˇ
+B: 因此聖人的治理，為的是肚子，而不是眼睛，所以捨棄那個，選取這個。
+E: And so this is how the sage governs: for the belly's sake and not the eye's; and so lets go of that and takes hold of this.
+N: 𦔻人|ㄕㄥˋ ㄖㄣˊ|異體字：𦔻 → 聖。懂得道的最高統治者。說明見第二章。甲本作「聲人」；王弼、河上公、傅奕本作「聖人」。|Variant form: 𦔻 → 聖. The sage, one who rules by the Way. Usage: see chapter 2. Copy A has 聲人; the received texts have 聖人.
+N: 之治也|ㄓ ㄓˋ ㄧㄝˇ|「治理的時候」、「說到治理」：提出話題，後面說明怎樣治理。第三章也用這幾個字開頭。甲本也有；王弼、河上公、傅奕本只作「是以聖人」。|"As for the governing of": sets out the topic. Usage: chapter 3 opens a sentence in the same way. Copy A has it too; the received texts have only 是以聖人.
+N: 為|ㄨㄟˋ|為了。讀ㄨㄟˋ，不讀ㄨㄟˊ；兩個都是。原文沒有說是誰的肚子和眼睛，見爭議說明。|For the sake of; read ㄨㄟˋ, not ㄨㄟˊ. Both. Usage: whose belly and eye are meant is not said; see the dispute note.
+N: 去|ㄑㄩˋ|捨棄、除掉，不是現代的「前往」。|To let go of, discard. Usage: not the modern "to go to".
+N: 彼、此|ㄅㄧˇ ㄘˇ|那個、這個：「彼」是眼睛追求的東西，「此」是肚子。河上公：「去彼目之妄視，取此腹之養性。」林希逸說「彼」是上面五樣東西，「此」是道。甲本「彼」作「罷」。第三十八、七十二章也用這句話結尾，指的東西各不相同。|That and this: what the eye goes after, and the belly. Usage: Lin Xiyi (Song) takes 彼 as the five things above and 此 as the Way. Copy A has 罷 for 彼. Chapters 38 and 72 end with the same words, each time about other things.
+D: 「為腹」為的是誰的肚子？
+D: 注家說是聖人自己的。王弼說「為腹者以物養己，為目者以物役己，故聖人不為目也」：用東西養活自己，而不是讓東西使喚自己。河上公說「為腹」是「守五性，去六情，節志氣，養神明」。司馬光說「腹內守，目外慕」；林希逸說「聖人務内不務外」；李榮說「虚心而内實，爲腹也」。他們的正文都沒有「之治也」。
+D: 帛書兩本都說「聖人之治也」，所以這句也可以是說怎樣治理人民：讓人民吃飽，而不去引動他們的眼睛。第三章也用這幾個字開頭，接著說「實亓腹」，前面又說「不貴難得之貨」。這是本書從帛書的字句看出來的可能，不是注家的意見；而且第三章的「亓」是誰，也有爭議。
+D: 原文沒有說是誰的，本書的白話和英文也不說。
+DE: Whose belly is it that the sage is "for"?
+DE: The commentators mean the sage's own. Wang Bi: "To be for the belly is to nourish oneself with things; to be for the eye is to let things make a servant of oneself; so the sage is not for the eye." For Heshang Gong it is "to keep the five natures, remove the six feelings, restrain will and breath, and nourish the spirit". Sima Guang (Song): "The belly keeps within, the eye longs for what is outside." Lin Xiyi (Song): "The sage attends to the inner and not to the outer." Li Rong (Tang): "To empty the heart and be full within is to be for the belly." None of their texts has 之治也 "the governing of".
+DE: Both silk copies speak of how the sage governs, and so the line can also be about ruling the people: letting them eat their fill and not stirring up their eyes. Chapter 3 opens a sentence with the same words and goes on with "filling the belly", and before that it has "do not prize goods that are hard to get". This is a possibility that this book sees in the silk's wording, not a commentator's view; and in chapter 3 it is disputed as well whose belly is meant.
+DE: The text does not say whose it is, and neither translation in this book says so.

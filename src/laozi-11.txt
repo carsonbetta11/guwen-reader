@@ -1,0 +1,76 @@
+# 老子・德道經 第十一章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 卅楅同一轂，/當亓无，~有車之用也。
+Z: ㄙㄚˋ ㄈㄨˊ ㄊㄨㄥˊ ㄧ ㄍㄨˇ ㄉㄤ ㄑㄧˊ ㄨˊ ㄧㄡˇ ㄔㄜ ㄓ ㄩㄥˋ ㄧㄝˇ
+B: 三十根輻條同在一個車轂上，正在它空無的地方，才有車的用處。
+E: Thirty spokes are together at one hub: right where there is nothing, there is the use of the cart.
+N: 卅|ㄙㄚˋ|三十。《說文》：「三十并也」，把三個「十」寫在一起。甲本和想爾注本也作「卅」；王弼、河上公、傅奕本作「三十」。|Thirty. Usage: three 十 written together. Copy A and the Xiang'er text also have 卅; the received texts have 三十.
+N: 楅|ㄈㄨˊ|通假：楅 → 輻。輻條，連接車輪外圈和中心的直木。「楅」《說文》解作「以木有所逼束也」，用木頭綁住、限制，跟車輪無關；兩字同以「畐」為聲旁，所以借用。兩種整理本都讀作「輻」，王弼、河上公、傅奕本作「輻」。甲本這裡殘缺。|Loan character: 楅 → 輻. Spoke. Usage: 楅, wood used to bind or restrain something, has the same phonetic part, 畐, as 輻, which both modern editions read and the received texts have. Copy A is lost here.
+N: 同|ㄊㄨㄥˊ|一同在、共有。王弼、河上公、傅奕本作「共」。|To be together at, share. Usage: the received texts have 共.
+N: 轂|ㄍㄨˇ|車輪中心的圓木，中間有孔，讓車軸穿過；輻條都插在它上面。《說文》：「輻所凑也。」|Hub: the round block at the center of the wheel, with a hole for the axle. The spokes are set into it.
+N: 當|ㄉㄤ|正在、對著那個地方。教育部讀ㄉㄤ；陸德明音「丁浪反」，就是ㄉㄤˋ。|Right at. Usage: read ㄉㄤ; Lu Deming has ㄉㄤˋ.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。它的。河上公說不只是轂中間的孔，車廂也是空的，人才能坐在上面。|Variant form: 亓 → 其. Its. Usage: Heshang Gong thinks not only of the hole in the hub but also of the empty space in the carriage, where people ride.
+N: 无|ㄨˊ|異體字：无 → 無。空無的地方，這裡當名詞用。河上公：「無，謂空虛。」|Variant form: 无 → 無. Where there is nothing; a noun here. Usage: Heshang Gong explains it as "empty space".
+C: 《周禮．考工記》說「轂也者，以為利轉也」，車轂的作用是使輪子轉得順；「輻也者，以為直指也」，輻條是要直直地撐住。為什麼是三十根？河上公說「法月數也」，照一個月的天數。
+CE: The Rites of Zhou, "The Record of Crafts", says that "the hub is there to make the turning easy", and that "the spokes are there to point straight". Why thirty? Heshang Gong says that they are "modeled on the number of the month", the days in it.
+D: 在哪裡停頓：「當亓无，有車之用」，還是「當亓无有，車之用」？下面兩句也有同樣的問題。
+D: 第一種，在「无」後面停：空無的地方，才有車的用處。2014年的整理者這樣斷。王弼說「轂所以能統三十輻者，無也」，河上公說「無，謂空虛」，李榮說「車形雖有，賴無爲用」，都單獨講「無」，不過沒有明說在哪裡停頓。本章最後一句也把「有之」和「无之」分開講。
+D: 第二種，在「有」後面停：正在它「无有」的地方，就是車的用處。1980年的整理者這樣斷。「无有」可以是一個詞，指空無，《莊子．庚桑楚》說「萬物出乎无有」。蘇轍說「器之用常在無有中」，但是接著又把「有」和「無」分開說，所以他是哪一種讀法，不能確定。
+D: 帛書只在句末有「也」，中間沒有停頓的記號，兩種都通；兩種都說，用處在空的地方。
+D: 本書依第一種，因為它和本章最後一句的「有之」、「无之」相應。
+DE: Where is the pause: 當亓无，有車之用 or 當亓无有，車之用? The next two sentences raise the same question.
+DE: The first pauses after 无: where there is nothing, there is the use of the cart. The 2014 edition divides in this way. Wang Bi says that "what lets the hub unite thirty spokes is 無", Heshang Gong that "無 means empty space", and Li Rong (Tang) that "though the cart has a shape, it relies on 無 for its use". All three speak of 無 alone, though none says where to pause. The last sentence of the chapter also speaks of 有之 and 无之 separately.
+DE: The second pauses after 有: right at its 无有 is the use of the cart. The 1980 edition divides in this way. 无有 can be one term, "what is not there": the Zhuangzi, "Gengsang Chu", says that "the ten thousand things come out of 无有". Su Che (Song) says that "the use of a vessel is always in 無有", but then speaks of 有 and 無 separately, so that one cannot be sure which division he has in mind.
+DE: The silk has 也 only at the end of the sentence and no mark of a pause within it, and both divisions make sense. On both, the use lies in the empty place.
+DE: This book takes the first, because it answers to 有之 and 无之 in the last sentence.
+
+---
+T: 𡑋埴而為器，/當亓无，~有埴器之用也。
+Z: ㄕㄢ ㄓˊ ㄦˊ ㄨㄟˊ ㄑㄧˋ ㄉㄤ ㄑㄧˊ ㄨˊ ㄧㄡˇ ㄓˊ ㄑㄧˋ ㄓ ㄩㄥˋ ㄧㄝˇ
+B: 揉和黏土做成器皿，正在它空無的地方，才有陶器的用處。
+E: Clay is kneaded and made into vessels: right where there is nothing, there is the use of the clay vessel.
+N: 𡑋|ㄕㄢ|通假：𡑋 → 埏。用水和泥、揉土。讀ㄕㄢ。這個字由「土」和「然」組成，教育部辭典沒有；兩種整理本都讀作「埏」，王弼、河上公、傅奕本也作「埏」。河上公：「埏，和也。」陸德明的本子寫「挻」，音「始然反」，跟教育部的ㄕㄢ相合。甲本只寫「然」。|Loan character: 𡑋 → 埏. To knead clay with water; read ㄕㄢ. Usage: the character is made of 土 "earth" and 然 and is not in the dictionary. Both modern editions read 埏, which the received texts have. Lu Deming's text has 挻, with a reading that agrees with ㄕㄢ. Copy A writes only 然.
+N: 埴|ㄓˊ|黏土，做陶器的土。《說文》：「埴：黏土也。」|Potter's clay.
+N: 當亓无|ㄉㄤ ㄑㄧˊ ㄨˊ|異體字：亓 → 其。異體字：无 → 無。正在它空無的地方，也就是器皿中間。河上公：「器中空虛，故得有所盛受。」|Variant form: 亓 → 其. Variant form: 无 → 無. Right where there is nothing in it, the hollow of the vessel.
+N: 埴器|ㄓˊ ㄑㄧˋ|陶土做的器皿。甲本也作「埴器」；王弼、河上公、傅奕本只作「器」。|Vessels of clay. Usage: copy A also has 埴器; the received texts have only 器.
+D: 停頓的問題跟第一句一樣，各家的理由見那裡。在「无」後面停，是空無的地方才有陶器的用處（2014年整理本）；在「有」後面停，是「无有」的地方就是陶器的用處（1980年整理本）。本書跟第一句一致，依第一種。
+DE: The question of where to pause is the same as in the first sentence; see there for the reasons on each side. With a pause after 无, where there is nothing, there is the use of the clay vessel (the 2014 edition). With a pause after 有, right at its 无有, "what is not there", is the use of the clay vessel (the 1980 edition). This book takes the first, as in the first sentence.
+K: 𡑋。維基文庫作「然」；1980年和2014年整理本都作「𡑋」（土旁加「然」），讀作「埏」。帛書這裡有破損，左邊在照片上不能確定。今從兩種整理本，存疑。
+KE: Reading: 𡑋. Wikisource has 然; the 1980 and 2014 editions both have 𡑋, 土 "earth" with 然, and read it as 埏. The silk is damaged here and the left side is uncertain on the photograph. We follow the two editions and mark the form uncertain.
+
+---
+T: 鑿戶牖，/當亓无，~有室之用也。
+Z: ㄗㄨㄛˋ ㄏㄨˋ ㄧㄡˇ ㄉㄤ ㄑㄧˊ ㄨˊ ㄧㄡˇ ㄕˋ ㄓ ㄩㄥˋ ㄧㄝˇ
+B: 開鑿門和窗，正在它空無的地方，才有房間的用處。
+E: Doors and windows are cut through: right where there is nothing, there is the use of the room.
+N: 鑿|ㄗㄨㄛˋ|挖穿、打洞。《說文》：「穿木也。」這裡是在牆上開出門窗。照教育部讀ㄗㄨㄛˋ，ㄗㄠˊ是口語的讀音。|To cut through, make an opening. Usage: read ㄗㄨㄛˋ, as in the dictionary; ㄗㄠˊ is the colloquial reading.
+N: 戶牖|ㄏㄨˋ ㄧㄡˇ|門和窗。「戶」是單扇的門，《說文》：「半門曰戶」；「牖」是開在牆上的窗。|Door and window. Usage: 戶 is a door with one leaf, 牖 a window in a wall.
+N: 當亓无|ㄉㄤ ㄑㄧˊ ㄨˊ|異體字：亓 → 其。異體字：无 → 無。正在它空無的地方。河上公說有兩處：「戶牖空虛，人得以出入觀視；室中空虛，人得以居處」。|Variant form: 亓 → 其. Variant form: 无 → 無. Right where there is nothing in it. Usage: Heshang Gong names two places: the openings, through which people go in and out and look, and the space inside, where they live.
+N: 室|ㄕˋ|房間。王弼、河上公、傅奕本在「鑿戶牖」後面有「以為室」，乙本沒有；甲本殘缺，2014年的整理者認為空隙放不下這三個字。|Room. Usage: after 鑿戶牖 the received texts have 以為室 "to make a room". Copy B does not have it; copy A is broken here, and the 2014 edition finds the gap too small for it.
+D: 停頓的問題跟第一句一樣，各家的理由見那裡。在「无」後面停，是空無的地方才有房間的用處（2014年整理本）；在「有」後面停，是「无有」的地方就是房間的用處（1980年整理本）。本書跟第一句一致，依第一種。
+DE: The question of where to pause is the same as in the first sentence; see there for the reasons on each side. With a pause after 无, where there is nothing, there is the use of the room (the 2014 edition). With a pause after 有, right at its 无有, "what is not there", is the use of the room (the 1980 edition). This book takes the first, as in the first sentence.
+K: 鑿。維基文庫漏了這個字；1980年和2014年整理本都有，帛書照片上也清楚。
+KE: Reading: 鑿. Wikisource leaves this character out; the 1980 and 2014 editions both have it, and it is clear on the silk photograph.
+
+@p2
+T: 故有之以為利，/无之以為用。
+Z: ㄍㄨˋ ㄧㄡˇ ㄓ ㄧˇ ㄨㄟˊ ㄌㄧˋ ㄨˊ ㄓ ㄧˇ ㄨㄟˊ ㄩㄥˋ
+B: 所以「有」用來帶來好處，「無」用來產生用處。
+E: So what is there makes for gain; what is not there makes for use.
+N: 有之、无之|ㄧㄡˇ ㄓ ㄨˊ ㄓ|異體字：无 → 無。「有」和「無」，指上面三樣東西看得見的部分和空的部分。「之」可以當作「它」（有它、沒有它），也可以看成只是湊足音節；大意不變。|Variant form: 无 → 無. What is there, and what is not there: the solid part of the three things and the empty part. Usage: 之 can be taken as "it" (having it, not having it) or as only filling out the phrase; the sense stays much the same.
+N: 以為|ㄧˇ ㄨㄟˊ|拿來作為，「以之為」的省略。「為」讀ㄨㄟˊ。跟現代的「以為」（認為）無關。|To serve as, be taken for. Usage: short for 以之為; not the modern 以為 "to think". 為 is read ㄨㄟˊ.
+N: 利|ㄌㄧˋ|好處、便利。河上公另有講法：「利，物也」，指有形的東西。|Gain, advantage. Usage: Heshang Gong takes it as the thing itself, what has shape.
+N: 用|ㄩㄥˋ|用處、作用。|Use.
+D: 「有」和「无」是什麼關係？
+D: 王弼把重點放在「無」：車、器、室能做成，都靠「無」發揮用處，「有之所以為利，皆賴無以為用也」。林希逸說三樣東西是「實有之利」，但它們能成為車、室、器，「皆虚中之用」。河上公說「虛空者乃可用盛受萬物，故曰虛無能制有形。道者空也」。
+D: 想爾注從人來講：普通人「但貪其利，不知其元」；賢者看見了，「還守其用。用道為本」。
+D: 李榮和蘇轍說兩者互相需要。李榮說「單有而無無，有不得爲利；單無而無有，無不得爲用」。蘇轍說「非有則無無以致其用」，沒有「有」，「無」就發揮不了用處；要知道兩者「爲一而不可分」。
+D: 原文把兩句並排，沒有說誰更重要；本書照樣並列譯出。
+DE: How do 有, what is there, and 无, what is not there, stand to each other?
+DE: Wang Bi puts the weight on 無: that cart, vessel and room can be what they are depends on nothing doing its work, and "what makes 有 a gain is that it always relies on 無 for its use". Lin Xiyi (Song) says that the three have "the gain of what is really there", but that what makes them cart, room and vessel is in each case "the use of the empty middle". Heshang Gong: "It is what is empty that can be used to hold and receive the ten thousand things; so it is said that emptiness can govern what has shape. The Way is empty."
+DE: The Xiang'er commentary speaks of people: the common "only covet the gain and do not know its origin"; the worthy see it and "come back to keep to the use, and take the Way as the root."
+DE: Li Rong (Tang) and Su Che (Song) say that the two need each other. Li Rong: "Where there is only 有 and no 無, 有 cannot make for gain; where there is only 無 and no 有, 無 cannot make for use." Su Che: "Without 有, 無 has no way to bring out its use"; one should know that the two "are one and cannot be divided".
+DE: The text sets the two lines side by side and does not say which matters more; this book translates them side by side.

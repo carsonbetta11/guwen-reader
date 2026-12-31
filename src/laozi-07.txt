@@ -1,0 +1,63 @@
+# 老子・德道經 第七章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 天長地久。
+Z: ㄊㄧㄢ ㄔㄤˊ ㄉㄧˋ ㄐㄧㄡˇ
+B: 天長存，地久在。
+E: Heaven lasts; earth stays.
+N: 長、久|ㄔㄤˊ ㄐㄧㄡˇ|兩個字都說時間長遠。《說文》：「長：久遠也」。「長」讀ㄔㄤˊ，不讀ㄓㄤˇ。|Both words speak of time: lasting long, staying long. Usage: 長 is read ㄔㄤˊ, not ㄓㄤˇ "to grow".
+C: 天地真的沒有盡頭嗎？蘇轍說，天地再大也「未離於形數」，還是有形體、有數量的東西，所以它們的長久「蓋有量矣」；老子只是舉人看得到的最長久的東西來說。
+CE: Are heaven and earth really without end? Su Che (Song) says that however great, they "have not left shape and number behind", and so their lasting "has, after all, its measure"; Laozi only takes the longest-lasting things that people can see.
+
+---
+T: 天地之所以~能長且久者，/以亓不自生也，/故能長生。
+Z: ㄊㄧㄢ ㄉㄧˋ ㄓ ㄙㄨㄛˇ ㄧˇ ㄋㄥˊ ㄔㄤˊ ㄑㄧㄝˇ ㄐㄧㄡˇ ㄓㄜˇ ㄧˇ ㄑㄧˊ ㄅㄨˋ ㄗˋ ㄕㄥ ㄧㄝˇ ㄍㄨˋ ㄋㄥˊ ㄔㄤˊ ㄕㄥ
+B: 天地能夠長存又久在的原因，是它們不為自己求生，所以能夠長久生存。
+E: The reason that heaven and earth can both last and stay is that they do not live for themselves; and so they can live long.
+N: 之所以……者，以……也|ㄓ ㄙㄨㄛˇ ㄧˇ ㄓㄜˇ ㄧˇ ㄧㄝˇ|說明原因的句式：「……的原因，是因為……」。前一個「以」連著「所」，後一個「以」是「因為」。甲本也有「之」；王弼、河上公、傅奕本作「天地所以」。|A pattern that gives a reason: "the reason why … is that …". Usage: the second 以 is "because". Copy A also has 之; the received texts have 天地所以.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。它們，指天地。甲本作「其」。|Variant form: 亓 → 其. They, heaven and earth. Usage: copy A has 其.
+N: 不自生|ㄅㄨˋ ㄗˋ ㄕㄥ|不為自己求生。「自」放在動詞前面，意思卻是動詞的對象：生存只為了自己。抄寫的人漏了「生」字，後來補在兩行之間。|Not to live for oneself. Usage: 自 "self" stands before the verb, but the living is aimed at it. The scribe left out 生 and added it later between the columns.
+N: 長生|ㄔㄤˊ ㄕㄥ|長久生存。王弼、河上公、傅奕本也作「長生」；想爾注和司馬光的本子作「長久」。|To live long. Usage: the received texts have 長生 too; the Xiang'er and Sima Guang texts have 長久.
+C: 「不自生」是怎樣的？王弼說是不爭：「自生則與物爭，不自生則物歸也。」河上公說是不求：天地「施不求報」，不像人「汲汲求自饒之利，奪人以自與」。司馬光說有血氣的東西「皆營為以求生。惟天地無為而自生」，他說的「自生」是不用力、自然活著，和正文的「自生」意思不同。
+CE: What is it not to live for oneself? For Wang Bi it is not contending: "One who lives for self contends with things; one who does not live for self has things come home to him." For Heshang Gong it is not seeking: heaven and earth "give and ask for no return", unlike people, who are "ever anxious to seek gain that enriches themselves, robbing others to give to themselves". Sima Guang (Song) says that all creatures of blood and breath "strive and act to seek life. Only heaven and earth do nothing and live of themselves"; his 自生 means living without effort, and is not the 自生 of the text.
+K: 生（不自生）。帛書原來漏寫「生」字，抄寫的人後來補在兩行之間；1980年和2014年整理本都這樣說明。
+KE: Reading: 生 (in 不自生). The scribe first left 生 out and then added it between the columns, as the 1980 and 2014 editions both note.
+
+@p2
+T: 是以𦔻人~退亓身而身先，/外亓身而身先，/外亓身而身存。
+Z: ㄕˋ ㄧˇ ㄕㄥˋ ㄖㄣˊ ㄊㄨㄟˋ ㄑㄧˊ ㄕㄣ ㄦˊ ㄕㄣ ㄒㄧㄢ ㄨㄞˋ ㄑㄧˊ ㄕㄣ ㄦˊ ㄕㄣ ㄒㄧㄢ ㄨㄞˋ ㄑㄧˊ ㄕㄣ ㄦˊ ㄕㄣ ㄘㄨㄣˊ
+B: 因此聖人把自己退到後面，自己反而在前面；把自己放在外面，自己反而在前面；把自己放在外面，自己反而保存下來。
+E: And so the sage draws the self back, and yet the self is in front; sets the self outside, and yet the self is in front; sets the self outside, and yet the self is kept safe.
+N: 外亓身而身先|ㄨㄞˋ ㄑㄧˊ ㄕㄣ ㄦˊ ㄕㄣ ㄒㄧㄢ|中間這一行一般認為是抄寫時多出來的，想看原來的意思，可以跳過它，只讀「退亓身而身先，外亓身而身存」。甲本和王弼、河上公、傅奕本都沒有這一行。兩種整理本都說是重複誤抄；2014年的整理者指出，多出來的究竟是哪六個字，不能確定。帛書上這些字很清楚，所以本書照印照譯。|This middle line is generally held to be a copying slip. To get the sentence that was meant, skip it and read only 退亓身而身先，外亓身而身存: "draws the self back, and yet the self is in front; sets the self outside, and yet the self is kept safe". Usage: copy A and the received texts do not have the line. Both modern editions see a repetition; the 2014 edition adds that one cannot say exactly which six characters are the extra ones. The words are clear on the silk, so this book prints and translates them.
+N: 𦔻人|ㄕㄥˋ ㄖㄣˊ|異體字：𦔻 → 聖。懂得道的最高統治者。說明見第二章。甲本寫作「聲人」；王弼、河上公、傅奕本作「聖人」。|Variant form: 𦔻 → 聖. The sage, one who rules by the Way. Usage: see chapter 2. Copy A writes 聲人; the received texts have 聖人.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。他自己的；三個都是。|Variant form: 亓 → 其. The sage's own; all three.
+N: 退亓身|ㄊㄨㄟˋ ㄑㄧˊ ㄕㄣ|讓自己退後。「退」在這裡帶賓語，「使……退」。甲本寫作「芮」，2014年的整理者也讀作「退」。王弼、河上公、傅奕本和《淮南子．道應》作「後其身」。河上公：「先人而後己也。」|To make oneself step back. Usage: 退 takes an object here. Copy A writes 芮, which the 2014 edition also reads as 退. The received texts and the Huainanzi have 後其身 "put oneself behind".
+N: 外亓身|ㄨㄞˋ ㄑㄧˊ ㄕㄣ|把自己放在外面，不先顧自己。「外」是動詞。河上公：「薄己而厚人也。」|To set oneself outside, not to look to oneself first. Usage: 外 "outside" is a verb here.
+N: 身|ㄕㄣ|自己、自身。每一行的前一個「身」是動詞的對象，後一個是「先」、「存」的主語。|One's own person, the self. Usage: in each line the first 身 is the object of the verb, the second the subject of 先 or 存.
+C: 為什麼反而在前面、反而保存？河上公說是別人的回應：「天下敬之，先以為長」，「百姓愛之如父母」。想爾注說的是求長生的人：不費心求財養身，「不與俗爭，即為後其身也」，因此得到仙壽，就在世俗的人前面了。
+CE: Why "in front" and "safe" after all? For Heshang Gong it is how others answer: "all under heaven respect them and put them first as their leaders"; "the people love them like father and mother". The Xiang'er commentary speaks of those who seek long life: they do not wear out their minds seeking wealth to feed the body; "not to contend with the common world is to put oneself behind". So they gain an immortal's years, and are ahead of the common people.
+K: 外亓身而身先。帛書照片上，這六個字和下面的「外亓身而身存」都很清楚；維基文庫、1980年和2014年整理本也都有。兩種整理本認為是抄寫時多出來的，甲本沒有。本書照帛書印出。
+KE: Reading: 外亓身而身先. On the silk photograph these six characters and the 外亓身而身存 after them are both clear, and Wikisource and the 1980 and 2014 editions all have them. Both editions hold that the scribe wrote them by mistake; copy A does not have them. We print them as they stand on the silk.
+
+---
+T: 不以亓无私輿？/故能成亓私。
+Z: ㄅㄨˋ ㄧˇ ㄑㄧˊ ㄨˊ ㄙ ㄩˊ ㄍㄨˋ ㄋㄥˊ ㄔㄥˊ ㄑㄧˊ ㄙ
+B: 這不是因為他沒有私心嗎？所以能成就他自己的「私」。
+E: Is it not because the sage holds nothing as private? And so what is the sage's own can come to completion.
+N: 以|ㄧˇ|因為。「不以……輿」是反問，「不是因為……嗎」，等著人回答「是」。王弼、河上公本作「非以其無私邪」；陸德明見到的河上公本「直云：以其無私」，不是問句。|Because. Usage: 不以 … 輿 is a question that expects "yes". The Wang Bi and Heshang Gong texts have 非以其無私邪; the Heshang Gong text that Lu Deming saw had a plain statement, "because of having no 私".
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。他（的），指聖人；兩個都是。|Variant form: 亓 → 其. The sage, and the sage's; both.
+N: 无|ㄨˊ|異體字：无 → 無。沒有。|Variant form: 无 → 無. To have no.
+N: 私|ㄙ|屬於自己的、為自己的。前一個是為自己打算的心，後一個是自己得到的，見爭議說明。|What is one's own, private. Usage: first the thought of one's own interest, then what comes to oneself; see the dispute note.
+N: 輿|ㄩˊ|通假：輿 → 歟。句末疑問語氣詞，「嗎」。「輿」平常是車，這裡是借音，跟第五章「橐籥輿」一樣。甲本也寫「輿」。1980年整理本讀作「與」，是同一個語氣詞。|Loan character: 輿 → 歟. A final question particle. Usage: 輿 "carriage" is borrowed for its sound, as in chapter 5. Copy A also has 輿. The 1980 edition reads 與, the same particle.
+D: 這裡有三個問題：是「私」還是別的字？成就的「私」是什麼？沒有私心，是不是為了得到私利？
+D: 先說文字。乙本、王弼、河上公、傅奕本都是「私」。想爾注本作「以其無屍，故能成其屍」（「屍」就是「尸」）：不照道做的人「身皆屍行耳」，像行走的屍體；得道的人「不行屍行」，所以能成仙。
+D: 再說成就了什麼。王弼說是上一句的結果：「無私者，無為於身也。身先身存，故曰，能成其私也。」河上公說「聖人無私而己自厚」，自己自然豐厚。司馬光分大小：「衆人之私小，聖人之私大」，大到「享祚百世」。
+D: 最後說是不是手段。《淮南子．道應》引這幾句來總結公儀休的故事：他愛吃魚，卻不收人送的魚，因為收了會丟掉相位，不收才能長久有魚吃；書中說他「明於爲人爲己」。這樣看，不求私利正好對自己有利。蘇轍說「彼其無私，非以求成私也」，結果只是自然如此。林希逸說這個「私」是「就身上說來，非公私之私也」，否則就不是「無容心」了。
+D: 本書照帛書的「私」；成就了什麼，依王弼，因為他接著上一句的「身先」、「身存」講。是不是手段，原文沒有說，譯文也不說。
+DE: There are three questions. Is the word 私 "private", or another? What is the 私 that is completed? And is having no 私 a means of getting it?
+DE: First, the word. Copy B and the Wang Bi, Heshang Gong and Fu Yi texts have 私. The Xiang'er text is different: "because they have no corpse, they can complete their corpse". People who do not live by the Way "are in body all walking corpses"; those who have the Way "do not walk the corpse's walk", and so can become immortals.
+DE: Next, what is completed. For Wang Bi it is the result named in the sentence before: "To have no 私 is to do nothing for one's own person. The person is in front, the person is preserved; so it is said that they can complete their 私." Heshang Gong: "The sage has no 私, and is amply provided for all the same." Sima Guang (Song) distinguishes sizes: "The 私 of ordinary people is small, the 私 of the sage is great", so great as to "enjoy the throne for a hundred generations".
+DE: Last, whether it is a means. The Huainanzi, "Responses of the Way", quotes these lines to sum up a story: Gongyi Xiu loved fish and refused all gifts of fish, because taking them could cost him his post as minister, and only by refusing could he go on having fish to eat. The book says that he "understood how to act for others and for himself". Seen so, not seeking one's own interest serves it. Su Che (Song): "Their having no 私 is not in order to complete their 私"; it only turns out so. Lin Xiyi (Song) says that this 私 is "said of one's own person, not the 私 that is opposed to 公 'public'"; otherwise the sage would not be free of intent.
+DE: This book keeps the silk's 私. On what is completed it follows Wang Bi, because he explains it by "in front" and "preserved" in the sentence before. Whether it is a means the text does not say, and neither do the translations.

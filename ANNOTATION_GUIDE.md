@@ -370,6 +370,11 @@ Everything above applies, with the same look and features. Only these things are
 
 **Fix log (Chris, 2026-12-31).** When finished chapters are corrected, write each fix into `src/laozi-batch/fix-log.md` first (original, fix, reason, kind of error); then a separate reviewer checks the fixes.
 
+**After the blind recheck (2026-12-31; counts in `src/laozi-batch/blind-recheck/RESULTS.md`).** These hold for every new chapter:
+- **What the text leaves out (blind recheck, 2026-12-31).** 13 of 66 grammar points a novice needs were visible only in the 白話. For every sentence ask, and say in a 字詞 note when the answer is not obvious: who is the subject; what object is left out after 以, 弗 or a verb; is there an unmarked "if", "yet" or "so"; how far does a word like 欲, 使 or 相 reach; is 可以 "can be used to". Say that something is left out only when it is; otherwise "here we understand …".
+- **Arguing for the chosen reading.** Give the best evidence against it as well, above all in the words next to the quotation. If it cuts both ways, say that it does not decide.
+- **Several commentators.** "They agree" only on the exact point on which each says it. "Follows X" only if the book also has X's grammar; otherwise say which part is taken.
+
 **Repeat marks (Chris, 2026-12-30).** Where the silk writes ﹦ after a character instead of writing it again, `T:` prints the character in full (祿﹦ → 祿祿; 道生一﹦生二 → 道生一，一生二). No 〔 〕, because the mark itself is on the silk.
 - 字詞 says so in Chinese and English, in the note on that word: call it 重複號「﹦」, "the repeat mark ﹦", and say that the character before it is read again. One note may cover several marks in a sentence.
 - Marks on neighbouring characters can repeat the whole phrase (玄﹦德﹦ → 玄德，玄德), not each character by itself. Decide by the sense and the other copies.

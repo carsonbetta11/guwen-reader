@@ -7,7 +7,7 @@ T: 吾言易知也，~易行也；/而天下~莫之能知也，/莫之能行也�
 Z: ㄨˊ ㄧㄢˊ ㄧˋ ㄓ ㄧㄝˇ ㄧˋ ㄒㄧㄥˊ ㄧㄝˇ ㄦˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄇㄛˋ ㄓ ㄋㄥˊ ㄓ ㄧㄝˇ ㄇㄛˋ ㄓ ㄋㄥˊ ㄒㄧㄥˊ ㄧㄝˇ
 B: 我說的話容易懂，也容易實行；可是天下沒有人能懂它，沒有人能實行它。
 E: What I say is easy to know and easy to live by; and yet no one under heaven is able to know it, no one is able to live by it.
-N: 易|ㄧˋ|容易。甲本和王弼、河上公、嚴遵、傅奕本作「甚易」，非常容易；乙本沒有「甚」，也沒有殘缺。|Easy. Usage: copy A and all the received texts have 甚易 "very easy". Copy B has no 甚, and nothing is torn there.
+N: 易|ㄧˋ|容易。「易知、易行」是容易被人懂、容易被人照著做，「吾言」不是「知」的主語。甲本和王弼、河上公、嚴遵、傅奕本作「甚易」，非常容易；乙本沒有「甚」，也沒有殘缺。|Easy. Usage: 易知 is "easy to be understood"; 吾言 "my words" are what is understood, not who understands. Copy A and all the received texts have 甚易 "very easy". Copy B has no 甚, and nothing is torn there.
 N: 行|ㄒㄧㄥˊ|照著去做、實行，不是「走路」。第四十一章「堇能行之」也是這個用法。|To put into practice. Usage: literally "to walk", as with the Way in chapter 41.
 N: 而|ㄦˊ|可是，表示轉折：本來容易，結果卻沒有人做到。|And yet. Usage: marks the turn from "easy" to "no one can".
 N: 莫之能知|ㄇㄛˋ ㄓ ㄋㄥˊ ㄓ|「莫能知之」的倒裝：沒有人能懂它。「莫」是「沒有人」；「之」指「吾言」。否定句裡，代詞「之」提到動詞前面。「莫之能行」也一樣。王弼、河上公、嚴遵本作「莫能知，莫能行」，沒有「之」。|No one is able to know it. Usage: in a negative sentence the pronoun 之 "it" (my words) moves in front of the verb; the same in 莫之能行. The Wang Bi, Heshang Gong and Yan Zun texts leave 之 out.

@@ -716,3 +716,212 @@ Kind: a choice made final. Reason: Chris asked to close the open points. The tra
   - After: 本書選擇這樣譯，有三個理由：傳世各本都作「救」；早期注家只講解過「救」；上面說塞住、關上就「終身不堇」，這裡說打開、多事就「終身不救」，一好一壞，前後正好相對。正文和注音仍照帛書作「棘」。
 - Before: we keep it for now because 救 is the only word the early commentators explain.
   - After: We chose this for three reasons: the received texts all have 救; it is the only word the early commentators explain; and it gives the contrast with the line before, where blocking and shutting bring a life without toil, while opening up and adding to one's business here bring a life without rescue. The text and its zhuyin keep 棘, as on the silk.
+
+## 2026-12-31: blind recheck of 30 random sentences
+
+Method, counts and patterns: `blind-recheck/RESULTS.md`. No printed character, zhuyin or 白話 changed, and one line of English (64-009, see the end). Left as they were: 39-006 亓 (both readings already given), 49-003 (its note already sends the reader to 49-002), 62-002 and 79-003 on copy A's spelling (needs the printed editions).
+
+- **65, sentence 1: wrong: commentator mistranslated.** 生知 is verb and object, parallel to 起事, 開世, 導俗; 嚴遵 says in the same chapter 「民知則欲生，欲生則事始」.
+  - Before: did not use inborn knowledge to start undertakings, open up the age and lead its customs
+    - After: did not use it to give rise to knowing and start undertakings, to open up the age and lead its customs
+  - Before: 使民不得知，歸之自然也。」目的
+    - After: 使民不得知，歸之自然也。」（「生知」是使人生出智巧。）目的
+
+- **79, sentence 3: wrong: commentators merged.** Only 河上公 says that such a ruler looks only to the pledge. 王弼: 「有德之人念思其契，不念怨生而後責於人也」.
+  - Before: 早期三家相同：有德的人只看契約合不合，沒有德的人專門找人民的錯。
+    - After: 早期三家對「徹」的看法相同：沒有德的人專門找人民的錯。對「司契」就不一樣：河上公說「司察契信而已」，只看契約守不守信；王弼說「念思其契，不念怨生而後責於人也」，心裡記著自己的契約，不等怨恨生出來才去責怪別人。
+  - Before: The three early commentators agree: those with virtue look only at whether the tally matches, those without it look for what the people do wrong.
+    - After: On 徹 the three early commentators agree: those without virtue look for what the people do wrong. On 司契 they differ. Heshang Gong: such a ruler "only watches over the good faith of the tally". Wang Bi: one "keeps one's tally in mind, and does not wait until a grudge has arisen and then lay the blame on others".
+  - Before: to set the two kinds of ruler against each other.
+    - After: to set the two kinds of people against each other.
+
+- **64, sentence 9: wrong: the object left out.** What is left out after 為 is the things themselves (cf. 為之者敗之 in 64-004), not a task done for them.
+  - Before: 「弗敢為」就是「不敢替它們做」。
+    - After: 「弗敢為」就是「不敢對它們刻意作為」，省去的是「萬物」。
+  - Before: "does not dare to do it". Group C
+    - After: "does not dare to act upon them", the ten thousand things. Group C
+
+- **64, sentence 9: minor: commentator.** 韓非子 speaks of relying on 萬物之自然 instead of one man's cleverness (「不隨道理之數而學一人之智」), not on the things.
+  - Before: 是聖人依靠萬物。
+    - After: 是聖人依靠萬物自己的自然，不靠一個人的聰明。
+  - Before: Here the sage does not help things but depends on them
+    - After: Here the sage does not help things but relies on their being so of themselves, not on one man's cleverness
+
+- **45, sentence 5: incomplete: one-sided.** The words just before the quotation are about the level and the plumb line, which favors "standard".
+  - Before: 那一篇講的是做君主的方法，前面剛說過「可以言君道也」，所以對第一種講法比較有利，而且「可以為天下正」跟甲本的字句完全一樣。
+    - After: 「可以為天下正」跟甲本的字句完全一樣。那一篇講做君主的方法，前面說過「可以言君道也」，對第一種講法有利；但是緊接在前面的是「有准不以平，有繩不以正」，拿水準和墨繩作比喻，「正」是弄直，又對第二種講法有利，所以不能靠它決定。
+  - Before: That chapter is about how to be a ruler, and has just said "with this one can speak of the way of the ruler", which favors the first view.
+    - After: That chapter is about how to be a ruler, and says a little earlier "with this one can speak of the way of the ruler", which favors the first view. But the words just before are "it has a level but does not level with it, it has a plumb line but does not straighten with it", where 正 is "to make straight", which favors the second. So the passage does not decide.
+
+- **50, sentence 4: incomplete: one-sided.** 革 cannot wound, but 兵 can, and the next sentence takes up its blade.
+  - Before: 乙本寫的是「兵革」，「革」是鎧甲，只能穿，不能傷人，所以本書讀「披」。
+    - After: 兩種讀法各有依據。乙本寫的是「兵革」：「革」是鎧甲，是穿的，不能傷人，對「披」有利；「兵」是兵器，會傷人，下一句又說「兵无所容亓刃」，對「遭受」有利。本書讀「披」，但不能說是定論。
+  - Before: Copy B has 兵革, and 革 is leather armor, which one can wear but cannot be wounded by; so this book reads "wear".
+    - After: Each reading has support. Copy B has 兵革: 革 is leather armor, which one wears and cannot be wounded by, and this favors "wear"; 兵 is a weapon, which does wound, and the next sentence says that it finds no place for its blade, and this favors "suffer". This book reads "wear", but the question is not settled.
+
+- **42, sentence 6: incomplete: possible sense not mentioned.** 42-005 is about teaching (所教, 教人) and the 教育部 lists 斅 as a variant of both 教 and 學.
+  - Before: 一、文字：帛書兩本和傅奕本是「學」，從學的人來說；王弼、河上公、嚴遵本是「教」，從教的人來說。
+    - After: 一、文字：帛書兩本和傅奕本是「學」，王弼、河上公、嚴遵本是「教」。照字面，一個從學的人來說，一個從教的人來說。但「學」在這裡也可能就是「教」的意思：「斅」這個字，教育部既列為「教」的異體字，也列為「學」的異體字，而上一句正說「所教」、「教人」。那樣兩個詞就沒有分別。
+  - Before: First, the wording: both silk copies and Fu Yi's text have 學 "learning", from the learner's side; Wang Bi, Heshang Gong and Yan Zun have 教 "teaching", from the teacher's side.
+    - After: First, the wording: both silk copies and Fu Yi's text have 學, Wang Bi, Heshang Gong and Yan Zun have 教. Taken literally, one speaks from the learner's side and the other from the teacher's. But 學 may also mean "teach" here: the dictionary lists 斅 as a variant of both 教 and 學, and the sentence before is about teaching (所教, 教人). The two words would then mean the same.
+  - Before: 學習上的「父」，這裡理解為老師。
+    - After: 學習上的「父」，這裡理解為老師。「學」也可能是「教」的意思，見爭議說明。
+  - Before: The father of learning, here a teacher. Usage:
+    - After: The father of learning, here a teacher. Usage: 學 may also mean "teach" here, see the dispute note.
+
+- **42, sentence 6: minor: card.** The 教育部 gives this sense only for the compound 強梁, so the card of 梁 does not show it.
+  - Before: 教育部辭典「良」沒有這個用法。|Loan character: 良 → 梁.
+    - After: 單獨一個「梁」字沒有這個意思，要「強梁」兩個字合起來講。教育部辭典「良」沒有這個用法。|Loan character: 良 → 梁.
+  - Before: 良 "good" is borrowed only for its sound. The received texts write 強梁
+    - After: 良 "good" is borrowed only for its sound. 梁 alone does not mean "violent"; the sense belongs to the compound. The received texts write 強梁
+
+- **42, sentence 1: minor: absolute claim.** 王弼 does speak of 沖氣 (「雖有萬形，沖氣一焉」), but not to explain the numbers.
+  - Before: 王弼不講氣，只講「無」和語言：
+    - After: 王弼解釋這幾個數目不用氣，只用「無」和語言：
+  - Before: Wang Bi speaks not of breaths but of non-being (無) and language:
+    - After: Wang Bi explains these numbers not by breaths but by non-being (無) and language:
+
+- **42, sentence 1: minor: quotation.** 〈天文訓〉 quotes only from 一生二 and has the Way begin at one.
+  - Before: 西漢的《淮南子．天文訓》引這一段，也從陰陽講：
+    - After: 西漢的《淮南子．天文訓》只從「一生二」引起，沒有「道生一」，說道「始於一」，也從陰陽講：
+  - Before: The Huainanzi (Western Han), which quotes this passage in its chapter on the heavens, also explains it by yin and yang:
+    - After: The Huainanzi (Western Han), in its chapter on the heavens, quotes only from "one gives birth to two", without "the Way gives birth to one"; it says that the Way "begins at one", and it too explains by yin and yang:
+
+- **62, sentence 2: incomplete: grammar of the reading followed.** 王弼 takes 美 and 尊行 as verbs with the Way as object (美言之, 尊行之); the book takes nouns, as 河上公 does.
+  - Before: 「加人」依王弼，是影響到別人。
+    - After: 「加人」的意思依王弼，是影響到別人；但王弼把「美言」、「尊行」當動詞，說的是道：「美言之」、「尊行之」。本書依河上公當名詞：美好的話、受尊敬的品行。
+  - Before: and for the second line follows Wang Bi: such conduct has an effect on others.
+    - After: and takes the sense of 加人 from Wang Bi: to have an effect on others. But he reads 美言 and 尊行 as verbs with the Way as their object, "speak well of it", "honor it and practice it". This book, like Heshang Gong, reads them as nouns: fine words, honored conduct.
+
+- **62, sentence 2: incomplete: missing grammar note.** 可以 is 可 + 以 here, as noted in 44, 45 and 59.
+  - Before: N: 美言|ㄇㄟˇ ㄧㄢˊ|美好、動聽的言詞。|Fine words, words that please.
+    - After: N: 美言|ㄇㄟˇ ㄧㄢˊ|美好、動聽的言詞。|Fine words, words that please. / N: 可以|ㄎㄜˇ ㄧˇ|可以用來。「以」是「用」，後面省去「之」，指前面的「美言」和「尊行」。不是「准許」。|Can be used to. Usage: 以 keeps its sense "with, by means of"; its object, the fine words or the honored conduct, is left out. It is not "may, is allowed to".
+
+- **62, sentence 2: minor: variant not mentioned.** 傅奕本 differs: 「美言可以於市，尊言可以加於人」.
+  - Before: 帛書沒有第二個「美」；
+    - After: 傅奕本作「美言可以於市，尊言可以加於人」，兩句都說言語。帛書沒有第二個「美」；
+  - Before: The silk has no second 美;
+    - After: Fu Yi's text has 尊言, "honored words", in the second line, so that both lines are about speech. The silk has no second 美;
+
+- **38, sentence 4: minor: commentator half reported.** 嚴遵 also names an aim: 「好舉大功，以建鴻號」.
+  - Before: 嚴遵則稱讚上義之君「威而不暴，和而不淫」，並沒有河上公那種貶意。
+    - After: 嚴遵說上義之君「好舉大功，以建鴻號」，要立大功、成大名，卻仍稱讚他「威而不暴，和而不淫」，並沒有河上公那種貶意。
+  - Before: Yan Zun, by contrast, praises the ruler of highest rightness as "awesome but not violent, gentle but not lax", with none of Heshang Gong's blame.
+    - After: Yan Zun says that the ruler of highest rightness "loves to undertake great works, so as to build a great name", yet praises that ruler as "awesome but not violent, gentle but not lax", with none of Heshang Gong's blame.
+
+- **41, sentence 10: minor: conclusion rested on 北大.** 嚴遵 (Western Han) has 貸 in his own explanation too: 「貸於不貸」.
+  - Before: 據王博的論文，北大漢簡（來歷不明）則已經作「善貸且成」；如果這份竹簡可靠，兩種文字在西漢就都有了。
+    - After: 嚴遵是西漢人，他的說解也講「貸於不貸」，可見「貸」字在西漢可能已經有了；據王博的論文，北大漢簡（來歷不明）也作「善貸且成」。
+  - Before: The Peking University bamboo text (origin unknown), as Wang Bo quotes it, already has "good at lending and completing"; if that manuscript can be relied on, both wordings were current in the Western Han.
+    - After: Yan Zun, of the Western Han, also speaks in his explanation of "lending in not lending", so 貸 may already have been current then; the Peking University bamboo text (origin unknown), as Wang Bo quotes it, has the same wording.
+
+- **50, sentence 5: minor: card.** The 教育部 has no sense "ram, stab" under 揣 and no entry for 椯.
+  - Before: 所以照「椯」本字講也通。兩字聲旁都是「耑」。
+    - After: 所以照「椯」本字講也通。兩字聲旁都是「耑」。教育部辭典「揣」沒有「撞、刺」的意思，也沒有收「椯」。
+  - Before: "to stab" as one sense of 椯, so it also works as written.
+    - After: "to stab" as one sense of 椯, so it also works as written. The dictionary does not give this sense under 揣 and has no entry for 椯.
+
+- **52, sentence 6: minor: commentator left out.** 嚴遵 stands with 河上公 here: 「復歸其內，神明不耗」.
+  - Before: 看重生命，接近河上公。二、
+    - After: 看重生命，接近河上公。嚴遵說「復歸其內，神明不耗」，也接近河上公。二、
+  - Before: which is closer to Heshang Gong. (2) 襲常
+    - After: which is closer to Heshang Gong. Yan Zun's "it goes back to what is within, and the spirit-like brightness is not used up" is also close to Heshang Gong. (2) 襲常
+
+- **52, sentence 6: grammar left unsaid.** 毋 can also state the result, as 河上公 explains it.
+  - Before: N: 毋|ㄨˊ|不要。
+    - After: N: 毋|ㄨˊ|不要。也可以理解成結果：這樣做，就不會給自己帶來災禍。
+  - Before: |Do not. Usage: copy A also has 毋;
+    - After: |Do not. Usage: it can also be read as the result: and so one brings no calamity on oneself. Copy A also has 毋;
+
+- **38, sentence 3: grammar left unsaid.** 而 is "yet" here and "and" in the next sentence.
+  - Before: 「之」不指特定的事。|To act, to do something, in contrast to 无為. Usage: 之 is a general object, "it".
+    - After: 「之」不指特定的事。後面的「而」是「卻」：有所作為，卻不為了什麼；下一句的「而」是「而且」。|To act, to do something, in contrast to 无為. Usage: 之 is a general object, "it". The 而 that follows is "yet" here, but "and" in the next sentence.
+
+- **41, sentence 10: grammar left unsaid.** 始 and 成 are verbs whose object is not stated.
+  - Before: N: 善|ㄕㄢˋ|善於、擅長，不是善良。|To be good at. Usage: here not "kind, virtuous".
+    - After: N: 善|ㄕㄢˋ|善於、擅長，不是善良。後面的「始」和「成」都是動詞：開始、完成；開始什麼、完成什麼，原文沒有說，指的是萬物。|To be good at. Usage: here not "kind, virtuous". 始 "to begin" and 成 "to complete" are verbs after it; their object, things in general, is left out.
+
+- **52, sentence 3: grammar left unsaid.** No word marks the condition.
+  - Before: N: 塞|ㄙㄜˋ|堵住。讀ㄙㄜˋ。|To stop up, plug. Usage: read ㄙㄜˋ.
+    - After: N: 塞|ㄙㄜˋ|堵住。讀ㄙㄜˋ。這一句沒有主語，也沒有「如果……就……」：前面兩件事是條件，「冬身不堇」是結果。|To stop up, plug. Usage: read ㄙㄜˋ. The sentence has no subject and no word for "if": the first two phrases are the condition, 冬身不堇 the result.
+
+- **61, sentence 5: grammar left unsaid.** How far 欲 and 人 reach.
+  - Before: N: 人|ㄖㄣˊ|別人、別國的人。兩個「人」都是跟自己相對的別人。|Others, the people of other states; both times.
+    - After: N: 人|ㄖㄣˊ|別人、別國的人。兩個「人」都是跟自己相對的別人。|Others, the people of other states; both times. / N: 不過欲|ㄅㄨˋ ㄍㄨㄛˋ ㄩˋ|只是想要。「不過」是「不超過、只是」，不是「但是」；「欲」管到後面兩個動詞：并、畜／入、事，「人」是它們的賓語。|Want no more than. Usage: 不過 is "no more than", not the modern "but"; 欲 governs both verbs that follow, and 人 is their object.
+
+- **70, sentence 1: grammar left unsaid.** 吾言 is what is known, not who knows.
+  - Before: N: 易|ㄧˋ|容易。
+    - After: N: 易|ㄧˋ|容易。「易知、易行」是容易被人懂、容易被人照著做，「吾言」不是「知」的主語。
+  - Before: |Easy. Usage: copy A and
+    - After: |Easy. Usage: 易知 is "easy to be understood"; 吾言 "my words" are what is understood, not who understands. Copy A and
+
+- **74, sentence 3: grammar left unsaid.** An existence sentence without a subject.
+  - Before: N: 又|ㄧㄡˇ|通假：又 → 有。存在。
+    - After: N: 又|ㄧㄡˇ|通假：又 → 有。存在。「恆又……」前面沒有主語，是說「總是有……」。
+  - Before: There is. Read ㄧㄡˇ, not ㄧㄡˋ. Usage: 又 "again"
+    - After: There is. Read ㄧㄡˇ, not ㄧㄡˋ. Usage: 恆又 … has no subject, "there is always …". 又 "again"
+
+- **77, sentence 1: grammar left unsaid.** The doer of the four verbs is not named.
+  - Before: 後面的「之」再指回它，「把它壓低」。|
+    - After: 後面的「之」再指回它，「把它壓低」。誰來壓、來舉，四行都沒有說：從比喻看是裝弦的人，從道理看是天的道。|
+  - Before: and 之 "it" after the verb points back to it.
+    - After: and 之 "it" after the verb points back to it. Who presses and lifts is left unsaid: in the picture, the one stringing the bow; in the meaning, the way of heaven.
+
+- **79, sentence 3: grammar left unsaid.** 者 is left out.
+  - Before: N: 又|ㄧㄡˇ|通假：又 → 有。有。
+    - After: N: 又|ㄧㄡˇ|通假：又 → 有。有。「又德」、「无德」後面都省去了「者」：有德的人、沒有德的人。
+  - Before: To have; read ㄧㄡˇ, not ㄧㄡˋ. Usage: 又 "again"
+    - After: To have; read ㄧㄡˇ, not ㄧㄡˋ. Usage: 者 is left out after 又德 and 无德: "those who have / do not have virtue". 又 "again"
+
+- **79, sentence 4: grammar left unsaid.** One subject for both halves; no connecting word.
+  - Before: N: 恆|ㄏㄥˊ|永遠、一直。王弼
+    - After: N: 恆|ㄏㄥˊ|永遠、一直。這半句的主語還是「天道」；兩半之間沒有連接詞，意思是「沒有偏愛，只是總站在善人那邊」。王弼
+  - Before: |Always. Usage: the received texts have 常
+    - After: |Always. Usage: 天道 is still the subject. No word joins the halves: it has no favorites, it is only that it always sides with the good. The received texts have 常
+
+- **80, sentence 4: grammar left unsaid.** Who 相 refers to, and the unmarked "yet".
+  - Before: N: 往來|ㄨㄤˇ ㄌㄞˊ|來往、交往。
+    - After: N: 往來|ㄨㄤˇ ㄌㄞˊ|來往、交往。「相」指兩國的人民之間，不是說同一國的人不來往。前面說那麼近，這裡卻不來往，中間沒有寫「而」（卻）。
+  - Before: |To go and come, have dealings. Usage: a modern
+    - After: |To go and come, have dealings. Usage: 相 is between the peoples of the two states, not among neighbors at home. The turn ("so near, and yet …") has no word such as 而. A modern
+
+### Changes after the separate review of these fixes
+
+The reviewer read all 28 and found ten points to correct, all accepted. One is in a translation: the English of 64-009 had the same mistake as its note.
+
+- **61.** Before: 「人」是它們的賓語。
+  - After: 「人」是「并、畜」和「事」的賓語；「入」是「進去」，不帶賓語。
+- **61.** Before: and 人 is their object.
+  - After: and 人 is the object of 并, 畜 and 事, but not of 入 "go in".
+- **42.** Before: 單獨一個「梁」字沒有這個意思，要「強梁」兩個字合起來講。
+  - After: 教育部辭典單獨的「梁」字沒有列這個意思，只列在「強梁」下；嚴遵卻把兩個字拆開來用（見注疏）。
+- **42.** Before: 梁 alone does not mean "violent"; the sense belongs to the compound.
+  - After: The dictionary gives this sense only under the compound 強梁, though Yan Zun uses 梁 alone for it (see the commentary).
+- **79.** Before: 不等怨恨生出來才去責怪別人
+  - After: 不去想等怨恨生出來以後再向別人追討
+- **79.** Before: and does not wait until a grudge has arisen and then lay the blame on others
+  - After: and does not think of letting a grudge arise and then making demands on others
+- **42.** Before: 那樣兩個詞就沒有分別。
+  - After: 那樣兩個詞就沒有分別。不過教育部「學」字下沒有「教」的意思，甲本前一句也寫「教」，這裡才寫「學」，所以這只是一種可能。
+- **42.** Before: The two words would then mean the same.
+  - After: The two words would then mean the same. But the dictionary gives no such sense under 學, and copy A writes 教 in the sentence before and 學 only here, so this is no more than a possibility.
+- **41.** Before: 原文沒有說，指的是萬物。
+  - After: 原文沒有說，這裡理解為萬物。
+- **41.** Before: their object, things in general, is left out.
+  - After: no object is stated; here we understand the ten thousand things.
+- **41.** Before: 可見「貸」字在西漢可能已經有了
+  - After: 所以這一句作「貸」的本子，西漢可能已經有了
+- **41.** Before: so 貸 may already have been current then
+  - After: so texts with 貸 in this line may already have existed then
+- **64.** Before: and does not dare to do it for them
+  - After: and does not dare to act upon them
+- **38.** Before: 卻仍稱讚他「威而不暴
+  - After: 又稱讚他「威而不暴
+- **38.** Before: ", yet praises that ruler as
+  - After: ", and praises that ruler as
+- **42.** Before: 只從「一生二」引起，沒有「道生一」，說道「始於一」，也從陰陽講
+  - After: 只從「一生二」開始引，沒有引「道生一」；它說「道」是「始於一」的，也從陰陽講
+- **79.** Before: 後面都省去了「者」：有德的人、沒有德的人。
+  - After: 在這裡指人，後面不必加「者」：有德的人、沒有德的人。
+- **79.** Before: 者 is left out after 又德 and 无德: "those
+  - After: 又德 and 无德 here stand for people, without 者: "those

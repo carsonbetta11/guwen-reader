@@ -401,15 +401,15 @@
      "term": "又",
      "zhuyin": "ㄧㄡˇ",
      "pinyin": "yǒu",
-     "gloss": "通假：又 → 有。有。讀ㄧㄡˇ，不讀ㄧㄡˋ。「又」是「有」的聲旁；甲本和王弼、河上公、嚴遵、傅奕本都作「有」。",
-     "gloss_en": "Loan character: 又 → 有. To have; read ㄧㄡˇ, not ㄧㄡˋ. Usage: 又 \"again\" is the phonetic part of 有, which copy A and all the received texts have."
+     "gloss": "通假：又 → 有。有。「又德」、「无德」在這裡指人，後面不必加「者」：有德的人、沒有德的人。讀ㄧㄡˇ，不讀ㄧㄡˋ。「又」是「有」的聲旁；甲本和王弼、河上公、嚴遵、傅奕本都作「有」。",
+     "gloss_en": "Loan character: 又 → 有. To have; read ㄧㄡˇ, not ㄧㄡˋ. Usage: 又德 and 无德 here stand for people, without 者: \"those who have / do not have virtue\". 又 \"again\" is the phonetic part of 有, which copy A and all the received texts have."
     },
     {
      "term": "司",
      "zhuyin": "ㄙ",
      "pinyin": "sī",
      "gloss": "掌管、負責。兩個「司」句式相同，用來對比。",
-     "gloss_en": "To be in charge of. Usage: the same pattern twice, to set the two kinds of ruler against each other."
+     "gloss_en": "To be in charge of. Usage: the same pattern twice, to set the two kinds of people against each other."
     },
     {
      "term": "芥",
@@ -434,8 +434,8 @@
     }
    ],
    "disputed": true,
-   "disputed_note": "「徹」是什麼？一、監察過失：王弼說「徹，司人之過也」；河上公說沒有德的君主「背其契信，司人所失」；嚴遵說「專司民失，督以嚴刑」。早期三家相同：有德的人只看契約合不合，沒有德的人專門找人民的錯。二、稅法：周代的田稅叫「徹」，《孟子．滕文公上》說「周人百畝而徹」，教育部解作十分取一。明代焦竑《老子翼》注「徹，徹法也」，指的就是這種稅。照這樣，有德的人拿著契約不去討，沒有德的人像收稅一樣，一定要收到。三、通：宋代蘇轍說「徹，通也」，沒有德的人想把別人一個一個弄通，白費力氣。四、明白：宋代林希逸說「徹，明也」，一定要跟人算清楚。本書依王弼等早期三家。稅法一說和「契」、「責」都是收取的事，意思也很順，不過本書查到的，明代才有人這樣講。",
-   "disputed_note_en": "What is 徹? (1) Keeping watch for faults. Wang Bi: \"徹 is keeping watch over people's faults.\" Heshang Gong: the ruler without virtue \"turns his back on the pledge of the tally and watches for where people fail\". Yan Zun: such a one \"attends only to the people's failings and drives them with harsh punishments\". The three early commentators agree: those with virtue look only at whether the tally matches, those without it look for what the people do wrong. (2) A tax. The land tax of the Zhou was called 徹; the Mencius says \"the people of Zhou had a hundred mu each and paid the che\", which the Ministry of Education dictionary explains as one part in ten. Jiao Hong (Ming) notes in his Laozi yi: \"徹 is the che system.\" On this reading those with virtue hold the tally and do not press for payment; those without it are like tax collectors, who will have what is due. (3) \"To get through\". Su Che (Song): \"徹 is 通\", those without virtue want to get through to people one by one, and labour in vain. (4) \"Clear\". Lin Xiyi (Song): \"徹 is clear\", they insist on settling every account with others. This book follows Wang Bi and the other early commentators. The tax fits well with the tally and the demand for payment, but the earliest holder of that view we have found is Ming.",
+   "disputed_note": "「徹」是什麼？一、監察過失：王弼說「徹，司人之過也」；河上公說沒有德的君主「背其契信，司人所失」；嚴遵說「專司民失，督以嚴刑」。早期三家對「徹」的看法相同：沒有德的人專門找人民的錯。對「司契」就不一樣：河上公說「司察契信而已」，只看契約守不守信；王弼說「念思其契，不念怨生而後責於人也」，心裡記著自己的契約，不去想等怨恨生出來以後再向別人追討。二、稅法：周代的田稅叫「徹」，《孟子．滕文公上》說「周人百畝而徹」，教育部解作十分取一。明代焦竑《老子翼》注「徹，徹法也」，指的就是這種稅。照這樣，有德的人拿著契約不去討，沒有德的人像收稅一樣，一定要收到。三、通：宋代蘇轍說「徹，通也」，沒有德的人想把別人一個一個弄通，白費力氣。四、明白：宋代林希逸說「徹，明也」，一定要跟人算清楚。本書依王弼等早期三家。稅法一說和「契」、「責」都是收取的事，意思也很順，不過本書查到的，明代才有人這樣講。",
+   "disputed_note_en": "What is 徹? (1) Keeping watch for faults. Wang Bi: \"徹 is keeping watch over people's faults.\" Heshang Gong: the ruler without virtue \"turns his back on the pledge of the tally and watches for where people fail\". Yan Zun: such a one \"attends only to the people's failings and drives them with harsh punishments\". On 徹 the three early commentators agree: those without virtue look for what the people do wrong. On 司契 they differ. Heshang Gong: such a ruler \"only watches over the good faith of the tally\". Wang Bi: one \"keeps one's tally in mind, and does not think of letting a grudge arise and then making demands on others\". (2) A tax. The land tax of the Zhou was called 徹; the Mencius says \"the people of Zhou had a hundred mu each and paid the che\", which the Ministry of Education dictionary explains as one part in ten. Jiao Hong (Ming) notes in his Laozi yi: \"徹 is the che system.\" On this reading those with virtue hold the tally and do not press for payment; those without it are like tax collectors, who will have what is due. (3) \"To get through\". Su Che (Song): \"徹 is 通\", those without virtue want to get through to people one by one, and labour in vain. (4) \"Clear\". Lin Xiyi (Song): \"徹 is clear\", they insist on settling every account with others. This book follows Wang Bi and the other early commentators. The tax fits well with the tally and the demand for payment, but the earliest holder of that view we have found is Ming.",
    "textual_note": "勶。維基文庫作「徹」；1980年和2014年兩種整理本都作「勶」，讀作「徹」。今從兩種整理本。",
    "textual_note_en": "Reading: 勶. Wikisource has 徹; the 1980 and 2014 editions both have 勶, read as 徹. We follow the two editions."
   },
@@ -557,8 +557,8 @@
      "term": "恆",
      "zhuyin": "ㄏㄥˊ",
      "pinyin": "héng",
-     "gloss": "永遠、一直。王弼、河上公、嚴遵、傅奕本作「常」，意思相同。一般認為後來的本子把「恆」改成「常」，是避漢文帝劉恆的名字。",
-     "gloss_en": "Always. Usage: the received texts have 常, with the same meaning. The usual explanation is that 恆 was replaced because it was the name of Emperor Wen of Han, Liu Heng (劉恆)."
+     "gloss": "永遠、一直。這半句的主語還是「天道」；兩半之間沒有連接詞，意思是「沒有偏愛，只是總站在善人那邊」。王弼、河上公、嚴遵、傅奕本作「常」，意思相同。一般認為後來的本子把「恆」改成「常」，是避漢文帝劉恆的名字。",
+     "gloss_en": "Always. Usage: 天道 is still the subject. No word joins the halves: it has no favorites, it is only that it always sides with the good. The received texts have 常, with the same meaning. The usual explanation is that 恆 was replaced because it was the name of Emperor Wen of Han, Liu Heng (劉恆)."
     },
     {
      "term": "與",

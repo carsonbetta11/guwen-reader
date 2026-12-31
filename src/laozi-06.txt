@@ -1,0 +1,69 @@
+# 老子・德道經 第六章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 浴神不死，/是胃玄牝。
+Z: ㄍㄨˇ ㄕㄣˊ ㄅㄨˋ ㄙˇ ㄕˋ ㄨㄟˋ ㄒㄩㄢˊ ㄆㄧㄣˋ
+B: 山谷之神不會死，這叫做玄牝，幽深的雌性。
+E: There is no dying for the valley spirit: this is what is meant by the dark female.
+N: 浴|ㄍㄨˇ|或通假：浴 → 谷。山谷。讀ㄍㄨˇ，不讀ㄩˋ。「浴」平常是洗澡；它以「谷」為聲旁，第三十九、四十一、六十六章也用它寫「谷」。甲本也寫「浴」；王弼、河上公本和《列子．天瑞》作「谷」。陸德明卻說「河上本作浴。浴者，養也」，照字講成養，見爭議說明。|Possible loan: 浴 → 谷. Valley; read ㄍㄨˇ, not ㄩˋ. Usage: 浴 "to bathe" has 谷 as its phonetic part and stands for it in chapters 39, 41 and 66 as well. Copy A also has 浴; the Wang Bi and Heshang Gong texts and the Liezi have 谷. But Lu Deming reports a Heshang Gong text with 浴, explained as "to nourish"; see the dispute note.
+N: 神|ㄕㄣˊ|神靈、看不見而能起作用的力量。司馬光：「不測故曰神」，因為測度不到，所以叫神。|Spirit, a power that works unseen. Usage: Sima Guang (Song): it is called spirit because it cannot be fathomed.
+N: 是胃|ㄕˋ ㄨㄟˋ|通假：胃 → 謂。這叫做。「是」是「這」，不是現代的「是」。「謂」以「胃」為聲旁，同音借用。王弼、河上公、傅奕本作「是謂」。|Loan character: 胃 → 謂. This is called. Usage: 是 is "this", not the modern verb "to be". 胃 "stomach" is the phonetic part of 謂, which the received texts have.
+N: 玄|ㄒㄩㄢˊ|幽深、看不清楚，跟第一章「玄之又玄」的「玄」一樣。河上公講成天，見爭議說明。|Dark, deep, as in chapter 1. Usage: Heshang Gong takes it as heaven; see the dispute note.
+N: 牝|ㄆㄧㄣˋ|雌性的動物；這裡比喻能生育、又安靜在下的。《說文》：「牝：畜母也。」|A female animal; here a figure for what gives birth, still and low. Usage: the opposite of 牡 "male". See also chapter 61.
+C: 《列子．天瑞》引了這一整章，卻說出自《黃帝書》，用來說明能生萬物的，自己不被生出來：「故生物者不生，化物者不化」。
+CE: The Liezi, "Heaven's Gifts", quotes this whole chapter, but says that it comes from the Book of the Yellow Emperor. It uses the words to show that what gives birth to things is not itself born: "So what gives birth to things is not born, and what transforms things does not transform."
+D: 這裡有兩個問題：「浴（谷）神」是什麼？「玄牝」是什麼？
+D: 先說「谷神」。王弼照山谷講：「谷中央無谷也。無形無影，無逆無違，處卑不動，守靜不衰」，山谷靠中間的空才成為山谷。司馬光說「中虛故曰谷，不測故曰神」，蘇轍也說是「虛而無形」。
+D: 河上公說「谷，養也。人能養神則不死也」，「神」是五臟的神，全句說的是養生。想爾注說「谷者，欲也」，「欲令神不死，當結精自守」，「谷」是「想要」。兩家的「神」都是人身上的，不死也就是人不死。
+D: 再說「玄牝」。河上公分成兩樣：「玄，天也，於人為鼻。牝，地也，於人為口」。想爾注說「牝者，地也。體性安，女像之」。王弼不分開講，說它「處卑而不可得名」。司馬光說「玄者，言其微妙。牝者，萬物之母」。
+D: 本書依王弼，「谷」取山谷，「玄牝」當作一個詞。
+DE: There are two questions: what is the 谷神, and what is the 玄牝?
+DE: First, 谷神. Wang Bi explains it by a valley: "the middle of the valley, where there is no valley. Without shape or shadow, without going against anything, it stays low and does not move, keeps still and does not decay"; a valley is a valley by the emptiness in its middle. Sima Guang (Song): "It is empty in the middle, and so is called a valley; it cannot be fathomed, and so is called a spirit." Su Che (Song) also has "empty and without shape".
+DE: Heshang Gong: "谷 is to nourish. If people can nourish the spirits, they do not die"; the spirits are those of the five organs, and the sentence is about preserving life. The Xiang'er commentary: "谷 is to want"; "if one wants the spirit not to die, one should bind the essence and guard oneself". For both, the spirit is that of a human body, and not dying means that the person does not die.
+DE: Next, 玄牝. Heshang Gong makes two things of it: "玄 is heaven, in people the nose; 牝 is earth, in people the mouth". The Xiang'er commentary: "牝 is earth. Its nature is to be at rest, and woman is like it." Wang Bi does not divide the term; he says that it "stays low and cannot be given a name". Sima Guang: "'Dark' speaks of how faint and subtle it is; the female is the mother of the ten thousand things."
+DE: This book follows Wang Bi: 谷 is a valley, and 玄牝 is one term.
+
+---
+T: 玄牝之門，/是胃天地之根。
+Z: ㄒㄩㄢˊ ㄆㄧㄣˋ ㄓ ㄇㄣˊ ㄕˋ ㄨㄟˋ ㄊㄧㄢ ㄉㄧˋ ㄓ ㄍㄣ
+B: 玄牝的門戶，這叫做天地的根。
+E: The gate of the dark female: this is what is meant by the root of heaven and earth.
+N: 玄牝|ㄒㄩㄢˊ ㄆㄧㄣˋ|帛書在「玄」、「牝」後面各加一個重複號「﹦」，表示前面的字再讀一次：「是胃玄﹦牝﹦之門」讀成「是胃玄牝。玄牝之門」。甲本也這樣寫。|The dark female. Usage: in the silk 玄 and 牝 each carry the repeat mark ﹦: the characters before the marks are read again as a phrase, so that 玄﹦牝﹦之門 is 玄牝。玄牝之門. Copy A has the marks too.
+N: 門|ㄇㄣˊ|門戶，出入的地方。指什麼，見爭議說明。|Gate, the way in and out. Usage: what it stands for is disputed; see the dispute note.
+N: 是胃|ㄕˋ ㄨㄟˋ|通假：胃 → 謂。這叫做。說明見上一句。|Loan character: 胃 → 謂. This is called. Usage: see the sentence above.
+N: 根|ㄍㄣ|樹根，比喻根源。《說文》：「根：木株也。」|Root: a figure for the source.
+D: 「玄牝之門」指什麼？
+D: 王弼說「門，玄牝之所由也，本其所由，與極同體，故謂之天地之根也」：門是玄牝所經由的地方，追到根本，跟最終極的是一體。司馬光說「天地由之以生」。
+D: 河上公承接上一句的鼻和口：「言鼻口之門，是乃通天地之元氣所從往來也」，是人呼吸的地方，連著天地的元氣。
+D: 想爾注照男女講：「陰孔為門，死生之官也，最要故名根」。
+D: 王弼和司馬光說的是天地的根源，河上公和想爾注說的是人的身體。本書照字面譯，不指定是哪一處。
+DE: What does "the gate of the dark female" stand for?
+DE: Wang Bi: "The gate is what the dark female comes by. Trace back what it comes by, and it is of one body with the ultimate; so it is called the root of heaven and earth." Sima Guang (Song): "Heaven and earth are born by it."
+DE: Heshang Gong goes on from the nose and mouth of the sentence before: "the gates of nose and mouth are where the original breath that runs through heaven and earth goes in and out": the place where a person breathes, joined to the breath of heaven and earth.
+DE: The Xiang'er commentary explains it by man and woman: "the woman's opening is the gate, the office of death and life; being the most essential, it is named the root".
+DE: Wang Bi and Sima Guang speak of the source of heaven and earth, Heshang Gong and the Xiang'er commentary of the human body. This book translates the words as they stand and does not fix on one place.
+
+---
+T: 縣縣呵，~亓若存，/用之不堇。
+Z: ㄇㄧㄢˊ ㄇㄧㄢˊ ㄏㄜ ㄑㄧˊ ㄖㄨㄛˋ ㄘㄨㄣˊ ㄩㄥˋ ㄓ ㄅㄨˋ ㄑㄧㄣˊ
+B: 綿綿不斷啊，它好像存在著；使用它，也不勞累。
+E: On and on, fine as a thread! It is as though it were there; and in the using of it there is no toil.
+N: 縣縣|ㄇㄧㄢˊ ㄇㄧㄢˊ|通假：縣 → 綿。細微而連續不斷。讀ㄇㄧㄢˊ，不讀ㄒㄧㄢˋ。「綿」古時寫作「緜」，《說文》：「緜：聮微也」，把細絲連起來。王弼本作「緜緜」，河上公、傅奕本作「綿綿」；甲本也寫「縣」。2014年的整理者介紹趙平安的意見：「緜」是從「縣」分化出來的；也有人認為只是借用。帛書第二個字只寫重複號「﹦」，表示前面的字再讀一次。|Loan character: 縣 → 綿. Fine and unbroken; read ㄇㄧㄢˊ, not ㄒㄧㄢˋ. Usage: an older form of 綿 is 緜, explained in the Shuowen as joining fine strands. The Wang Bi text has 緜緜, the Heshang Gong and Fu Yi texts 綿綿; copy A also writes 縣. The 2014 edition reports the view of Zhao Ping'an that 緜 grew out of 縣; others think it only a borrowing. The second character is written with the repeat mark ﹦: the character before it is read again.
+N: 呵|ㄏㄜ|語氣詞，「啊」。王弼、河上公、傅奕本沒有這個字。|An exclamation. Usage: the received texts do not have it.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。它，指上面說的。甲本和王弼、河上公、傅奕本沒有這個字。|Variant form: 亓 → 其. It, what has just been spoken of. Usage: copy A and the received texts do not have the word.
+N: 若存|ㄖㄨㄛˋ ㄘㄨㄣˊ|好像存在。王弼：「欲言存邪，則不見其形，欲言亡邪，萬物以之生」，說它存在，看不見形狀；說它不存在，萬物又靠它生長。|As though it were there. Usage: Wang Bi: say that it is there, and no shape is seen; say that it is not, and the ten thousand things live by it.
+N: 堇|ㄑㄧㄣˊ|通假：堇 → 勤。勞苦、疲累。讀ㄑㄧㄣˊ，不讀ㄐㄧㄣˇ。「堇」本來是黏土，《說文》：「堇：黏土也」；「勤」以「堇」為聲旁。甲本也寫「堇」；王弼、河上公、傅奕本和《列子》作「勤」。第五十二章「冬身不堇」是同一個詞。也有人講成「用盡」，見爭議說明。|Loan character: 堇 → 勤. To toil, be worn out; read ㄑㄧㄣˊ, not ㄐㄧㄣˇ. Usage: 堇 "clay" is the phonetic part of 勤. Copy A also has 堇; the received texts and the Liezi have 勤. Chapter 52 has the same word. Some take it as "to be used up"; see the dispute note.
+D: 「不堇（勤）」是不勞累，還是用不完？是誰在用？
+D: 講成勞累的，王弼說「無物不成，用而不勞也」：萬物都靠它完成，它自己不勞累。蘇轍說能像這樣，整天用它也「用之而不勞矣」。河上公講的是呼吸：「用氣當寬舒，不當急疾懃勞也」，用氣的人不要急迫。
+D: 講成用盡的，1980年的整理者引《淮南子．原道》，那裡說道「旋縣而不可究，纖微而不可勤」，「勤」和「究」（窮盡）相對，舊注也說是「盡」；同一篇還有「布施而不既，用之而不勤」，「既」也是盡。2014年的整理者也贊成。照這個講法，是怎麼用都用不完。
+D: 想爾注用在男女之事上：在「綿綿若存」下說要教年輕人節制，「不教之勤力也」，在這一句卻說「不可不勤也」，不可以不努力。
+D: 本書取「勞累」，跟第五十二章一致。這一點王弼和河上公相同，但是誰不勞累，兩家說的不一樣，譯文不指明。
+DE: Does 不堇 (勤) mean "without toil" or "never used up"? And who does the using?
+DE: As toil: Wang Bi says "there is nothing it does not complete; it is used and does not toil": all things are completed by it, and it is not wearied. Su Che (Song) says of those who can be like this that "though they use it all day long, they do not toil". Heshang Gong speaks of breathing: "in using the breath one should be easy and relaxed, not hurried and laboring"; it is the person who breathes that should not strain.
+DE: As used up: the editors of 1980 cite the Huainanzi, "Tracing the Way to Its Source", which says of the Way "it goes round and round and cannot be followed to its end, it is fine and faint and cannot be 勤"; 勤 stands parallel to 究 "to reach the end of", and an old note explains it as 盡 "used up". The same chapter has "it gives out and is not finished, it is used and is not 勤", where 既 "finished" is again the parallel. The editors of 2014 agree. On this view, however much it is used, there is always more.
+DE: The Xiang'er commentary applies the line to relations between man and woman. On "on and on, as though it were there" it says that the young are taught restraint and "are not taught to labor at it"; but on this phrase it says that "one must not fail to be diligent".
+DE: This book takes the word as "toil", as in chapter 52. Wang Bi and Heshang Gong agree on that sense, but not on who is free of toil, and the translations do not say.
+K: 縣縣。1980年整理本作「緜」；維基文庫和2014年整理本作「縣」，2014年讀作「緜」。帛書照片上右邊的「系」和重複號「﹦」清楚，左邊不能確定。今從2014年整理本作「縣」。
+KE: Reading: 縣縣. The 1980 edition has 緜; Wikisource and the 2014 edition have 縣, which the 2014 edition reads as 緜. On the silk photograph 系 on the right and the repeat mark ﹦ are clear, but the left side is uncertain. We follow the 2014 edition and print 縣.

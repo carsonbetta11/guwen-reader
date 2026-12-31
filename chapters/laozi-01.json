@@ -1,0 +1,742 @@
+{
+ "id": "laozi01",
+ "order": 1,
+ "section": "道經",
+ "title": "道可道",
+ "title_full": "道可道（今本第一章）",
+ "title_en": "A Way That Will Go into Words",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）、1980年文物出版社《馬王堆漢墓帛書〔壹〕》和2014年中華書局《長沙馬王堆漢墓簡帛集成》逐字對校，有疑問時再看圖版照片。以甲本及河上公、王弼、傅奕各本互校。保留帛書原來的寫法（恆、眇、噭、胃等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。淺色字是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章都據甲本。",
+  "commentary": "河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《韓非子．解老》、《莊子》〈大宗師〉、〈知北遊〉、〈天下〉，《史記．日者列傳》、《淮南子．道應》，司馬光《道德真經論》：維基文庫。李榮《道德真經註》、蘇轍《道德真經註》、林希逸《道德真經口義》，彭耜《道德真經集註》所引黃茂材：漢籍リポジトリ。洪家義、郭永秉、蔣錫昌的意見由2014年整理本轉引。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-31"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi01-001",
+   "paragraph": 1,
+   "text": "道可道也，〔非恆道也；名可名也，非〕恆名也。",
+   "chars": [
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě"
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "非",
+     "zhuyin": "ㄈㄟ",
+     "pinyin": "fēi",
+     "fill": true
+    },
+    {
+     "c": "恆",
+     "zhuyin": "ㄏㄥˊ",
+     "pinyin": "héng",
+     "fill": true
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào",
+     "fill": true
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě",
+     "fill": true
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "名",
+     "zhuyin": "ㄇㄧㄥˊ",
+     "pinyin": "míng",
+     "fill": true
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě",
+     "fill": true
+    },
+    {
+     "c": "名",
+     "zhuyin": "ㄇㄧㄥˊ",
+     "pinyin": "míng",
+     "fill": true
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě",
+     "fill": true
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "非",
+     "zhuyin": "ㄈㄟ",
+     "pinyin": "fēi",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "恆",
+     "zhuyin": "ㄏㄥˊ",
+     "pinyin": "héng"
+    },
+    {
+     "c": "名",
+     "zhuyin": "ㄇㄧㄥˊ",
+     "pinyin": "míng"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "可以說出來的道，不是恆常的道；可以叫出來的名，不是恆常的名。",
+   "english": "A way that will go into words is not the Way that always holds; a name that can be given is not the name that always holds.",
+   "notes": [
+    {
+     "term": "非恆道也；名可名也，非",
+     "zhuyin": "ㄈㄟ ㄏㄥˊ ㄉㄠˋ ㄧㄝˇ ㄇㄧㄥˊ ㄎㄜˇ ㄇㄧㄥˊ ㄧㄝˇ ㄈㄟ",
+     "pinyin": "fēi héng dào yě míng kě míng yě fēi",
+     "gloss": "補字：據甲本。甲本這一句完整，補的八個字和乙本的空位相合。王弼、河上公、傅奕本作「非常道；名可名，非常名」，四個「也」都沒有。",
+     "gloss_en": "Supplied from: silk copy A. Usage: copy A has the whole sentence, and its eight characters fit the gap in copy B. The Wang Bi, Heshang Gong and Fu Yi texts have none of the four 也, and 常 for 恆."
+    },
+    {
+     "term": "可道",
+     "zhuyin": "ㄎㄜˇ ㄉㄠˋ",
+     "pinyin": "kě dào",
+     "gloss": "可以說出來。同一個「道」字用了三次：第一個和第三個是名詞，道路、道理；中間這個在「可」後面，是動詞，「說」，現代「說三道四」的「道」還是這個意思。",
+     "gloss_en": "Can be spoken, put into words. Usage: 道 stands here three times. The first and third are the noun \"way\"; the middle one, after 可 \"can\", is a verb, \"to say\"."
+    },
+    {
+     "term": "可名",
+     "zhuyin": "ㄎㄜˇ ㄇㄧㄥˊ",
+     "pinyin": "kě míng",
+     "gloss": "可以叫出來、可以起名字。跟「可道」一樣，三個「名」字中間的那個是動詞。《說文》：「名：自命也」，自己報出名字。",
+     "gloss_en": "Can be named. Usage: as with 可道, the middle one of the three 名 is a verb, \"to name\"."
+    },
+    {
+     "term": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě",
+     "gloss": "句中的「也」（道可道也、名可名也）表示停頓，句末的「也」表示判斷。停頓以前是一個話題，還是一句完整的話，會影響整句的意思，見爭議說明。",
+     "gloss_en": "A particle. Usage: at the end of the sentence it marks a statement; in the middle it marks a pause. Whether what stands before the pause is a topic or a full statement affects the sense; see the dispute note."
+    },
+    {
+     "term": "恆",
+     "zhuyin": "ㄏㄥˊ",
+     "pinyin": "héng",
+     "gloss": "長久不變的，這裡形容「道」和「名」。王弼、河上公、傅奕本都作「常」，意思相同。一般認為後來的本子把「恆」改成「常」，是避漢文帝劉恆的名字。也有人講成「平常的」，見爭議說明。",
+     "gloss_en": "Lasting, unchanging; here it describes 道 and 名. Usage: the received texts have 常, with the same meaning. The usual explanation is that 恆 was replaced because it was the name of Emperor Wen of Han, Liu Heng (劉恆). Some take it as \"ordinary\"; see the dispute note."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這句是說「說得出來的道，就不是恆常的道」，還是說「道可以說，但不是平常所謂的道」？\n早期的講法是第一種。韓非子〈解老〉說，和天地一同存在、不死不衰的才叫「常」；常的東西沒有固定的理，「是以不可道也」，所以說「道之可道，非常道也」。王弼說「可道之道，可名之名，指事造形，非其常也」，能說的都是指著具體的事物說的。河上公說能說的是「經術政教之道」，不是「自然生長之道」。\n第二種講法把「常」當作「平常」。唐代李榮說「非是人間常俗之道也」；宋代司馬光反對道「不可名言」的說法，認為「道亦可言道耳，然非常人之所謂道也」。據2014年整理本的介紹，洪家義和郭永秉也這樣讀帛書，整理者贊成：「道可道也」有「也」字，是一句完整的話，「道是可以說的」。「恆」也確實有「平常」的意思，《莊子．大宗師》有「恆物之大情」。\n「也」字兩邊都用得上：第六十五章「民之難治也，以亓知也」，前一個「也」只是提出話題。乙本德經裡的「恆」，如「恆无事」、「恆自然」，是「一直」，但是放在動詞或形容詞前面，和「恆道」的用法不同，也不能決定。\n本書依韓非子、王弼和河上公，取第一種，因為這是現存最早的解釋。",
+   "disputed_note_en": "Does the sentence say \"a way that can be spoken is not the lasting Way\", or \"the Way can be spoken of, but it is not what is ordinarily called the way\"?\nThe early explanations take it in the first sense. Han Feizi, \"Explaining Laozi\", says that only what exists together with heaven and earth, neither dying nor failing, is called constant; the constant has no fixed pattern, \"and therefore cannot be spoken\", and so \"a way that can be spoken is not the constant Way\". Wang Bi: \"A way that can be spoken and a name that can be named point to affairs and give shapes; they are not the constant ones\"; whatever can be said is said of particular things. For Heshang Gong the way that can be spoken is \"the way of classical learning and government\", not \"the way of what lives and grows of itself\".\nThe second takes 常 as \"ordinary\". Li Rong (Tang) says \"it is not the common, vulgar way of the human world\". Sima Guang (Song) objects to those who say that the Way \"cannot be put in words\": \"the Way too can be spoken of, only it is not what ordinary people call the way\". According to the notes of the 2014 edition, Hong Jiayi and Guo Yongbing also read the silk so, and its editors agree: with its 也, 道可道也 is a full statement, \"the Way can be spoken of\". And 恆 can indeed mean \"ordinary\": the Zhuangzi, \"The Great Ancestral Teacher\", has 恆物之大情, \"the great truth of ordinary things\".\nThe 也 can be used for either side: in chapter 65, \"that the people are hard to govern 也 is because of their knowledge 也\", the first 也 only sets out a topic. In copy B's 德經 恆 means \"always\", as in 恆无事 and 恆自然, but there it stands before a verb or an adjective, not a noun as here, so that does not decide either.\nThis book follows Han Feizi, Wang Bi and Heshang Gong in the first reading, because theirs are the earliest explanations we have.",
+   "commentary": "《莊子．知北遊》也說：「道不可言，言而非也」，又說「道不當名」。《淮南子．道應》用一個故事講這一句：做車輪的輪扁說，他手上的功夫能「應於手，厭於心」，卻沒有辦法教給自己的兒子；聖人真正懂得的，也沒有留在書裡。",
+   "commentary_en": "The Zhuangzi, \"Knowledge Wandered North\", says too: \"The Way cannot be spoken; what is spoken is not it\", and \"the Way does not answer to a name\". The Huainanzi, \"Responses of the Way\", explains this line with a story. The wheelwright Bian says that the skill \"answers in the hand and satisfies the heart\", yet he has no means of teaching it to his own son; what the sages truly understood did not stay behind in their books either."
+  },
+  {
+   "id": "laozi01-002",
+   "paragraph": 1,
+   "text": "无名，萬物之始也；有名，萬物之母也。",
+   "chars": [
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "lo": [
+      [
+       "異體字",
+       "無"
+      ]
+     ]
+    },
+    {
+     "c": "名",
+     "zhuyin": "ㄇㄧㄥˊ",
+     "pinyin": "míng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "萬",
+     "zhuyin": "ㄨㄢˋ",
+     "pinyin": "wàn"
+    },
+    {
+     "c": "物",
+     "zhuyin": "ㄨˋ",
+     "pinyin": "wù"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "始",
+     "zhuyin": "ㄕˇ",
+     "pinyin": "shǐ"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "名",
+     "zhuyin": "ㄇㄧㄥˊ",
+     "pinyin": "míng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "萬",
+     "zhuyin": "ㄨㄢˋ",
+     "pinyin": "wàn"
+    },
+    {
+     "c": "物",
+     "zhuyin": "ㄨˋ",
+     "pinyin": "wù"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "母",
+     "zhuyin": "ㄇㄨˇ",
+     "pinyin": "mǔ"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "沒有名稱的，是萬物的開始；有名稱的，是萬物的母親。",
+   "english": "What has no name is where the ten thousand things begin; what has a name is mother to the ten thousand things.",
+   "notes": [
+    {
+     "term": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "gloss": "異體字：无 → 無。沒有。乙本通常寫「无」；王弼、河上公、傅奕本作「無」。",
+     "gloss_en": "Variant form: 无 → 無. To have no. Usage: copy B's usual spelling; the received texts have 無."
+    },
+    {
+     "term": "萬物之始",
+     "zhuyin": "ㄨㄢˋ ㄨˋ ㄓ ㄕˇ",
+     "pinyin": "wàn wù zhī shǐ",
+     "gloss": "萬物的開始。「萬物」是天地間所有的東西，「萬」表示極多。帛書兩本前後都作「萬物」；王弼、河上公、傅奕本前一句作「天地之始」。可是王弼的注說「則為萬物之始」，《史記．日者列傳》引老子，也說「無名者萬物之始也」。1980年的整理者認為，傳世本的「天地」是後來改的。",
+     "gloss_en": "The beginning of the ten thousand things, of everything there is. Usage: both silk copies have 萬物 in both halves. The received texts have 天地之始, \"the beginning of heaven and earth\", in the first. Yet Wang Bi's own comment says \"the beginning of the ten thousand things\", and so does a quotation of Laozi in the Records of the Historian. The editors of 1980 take 天地 to be a later change."
+    },
+    {
+     "term": "母",
+     "zhuyin": "ㄇㄨˇ",
+     "pinyin": "mǔ",
+     "gloss": "母親，比喻生養萬物的。河上公：「如母之養子也。」",
+     "gloss_en": "Mother: a figure for what bears and feeds the ten thousand things."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「无名」、「有名」是一個詞，還是要在「无」、「有」後面斷開？兩者各指什麼？\n王弼把「無名」連讀：「『未形』『無名』之時，則為萬物之始」，到了「有形」、「有名」的時候，就養育萬物，「為其母也」。照他說，這是同一個道的兩個階段。\n河上公也連讀，但是說成兩樣東西：「無名者謂道」，「有名謂天地」。\n宋代司馬光讀作「無，名天地之始；有，名萬物之母」，「名」是動詞，「稱為」：「故名天地之始曰無」、「故名萬物之母曰有」。天地是有形的，它的開始一定是「無」。\n帛書的「也」都在句末，不能決定在哪裡斷。第四十一章說道「无名」，可見「无名」可以是一個詞。\n本書依王弼、河上公連讀，譯文不指明「有名」的是道還是天地。",
+   "disputed_note_en": "Are 无名 \"no name\" and 有名 \"having a name\" single terms, or is there a pause after 无 and 有? And what is each of them?\nWang Bi reads 無名 together: \"the time when there is no shape and no name is the beginning of the ten thousand things\"; when there are shapes and names, it raises them and \"is their mother\". For him these are two stages of one Way.\nHeshang Gong reads them together as well, but makes two things of them: \"what has no name is the Way\", \"what has a name is heaven and earth\".\nSima Guang (Song) reads 無，名天地之始；有，名萬物之母, with 名 as a verb: \"so the beginning of heaven and earth is named Nothing\" and \"so the mother of the ten thousand things is named Something\". Heaven and earth have shape, and what they begin from must be without it.\nThe silk has its 也 only at the end of each half, which does not show where to pause. Chapter 41 says that the Way is 无名, so 无名 can be a single term.\nThis book reads the words together, with Wang Bi and Heshang Gong, and does not say in the translation whether what has a name is the Way or heaven and earth."
+  },
+  {
+   "id": "laozi01-003",
+   "paragraph": 1,
+   "text": "故恆无欲也，〔以觀亓眇〕；恆又欲也，以觀亓所噭。",
+   "chars": [
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "恆",
+     "zhuyin": "ㄏㄥˊ",
+     "pinyin": "héng"
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "lo": [
+      [
+       "異體字",
+       "無"
+      ]
+     ]
+    },
+    {
+     "c": "欲",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "fill": true
+    },
+    {
+     "c": "觀",
+     "zhuyin": "ㄍㄨㄢ",
+     "pinyin": "guān",
+     "fill": true
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "fill": true,
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "眇",
+     "zhuyin": "ㄇㄧㄠˋ",
+     "pinyin": "miào",
+     "fill": true,
+     "lo": [
+      [
+       "古今字",
+       "妙"
+      ]
+     ]
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "恆",
+     "zhuyin": "ㄏㄥˊ",
+     "pinyin": "héng"
+    },
+    {
+     "c": "又",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu",
+     "lo": [
+      [
+       "通假",
+       "有"
+      ]
+     ]
+    },
+    {
+     "c": "欲",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "觀",
+     "zhuyin": "ㄍㄨㄢ",
+     "pinyin": "guān"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "所",
+     "zhuyin": "ㄙㄨㄛˇ",
+     "pinyin": "suǒ"
+    },
+    {
+     "c": "噭",
+     "zhuyin": "ㄐㄧㄠˋ",
+     "pinyin": "jiào",
+     "lo": [
+      [
+       "通假",
+       "徼"
+      ]
+     ]
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "所以永遠沒有欲望，用這個來觀看它的微妙；永遠有欲望，用這個來觀看它所歸向的地方。",
+   "english": "And so: always without desire, and by this to look upon how faint and fine it is; always with desire, and by this to look upon where it goes back to.",
+   "notes": [
+    {
+     "term": "以觀亓眇",
+     "zhuyin": "ㄧˇ ㄍㄨㄢ ㄑㄧˊ ㄇㄧㄠˋ",
+     "pinyin": "yǐ guān qí miào",
+     "gloss": "補字：據甲本。甲本「亓」寫作「其」，這裡依乙本的習慣寫「亓」。",
+     "gloss_en": "Supplied from: silk copy A. Usage: copy A writes 其, given here as 亓, as copy B writes it."
+    },
+    {
+     "term": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "gloss": "異體字：无 → 無。沒有。",
+     "gloss_en": "Variant form: 无 → 無. To have no."
+    },
+    {
+     "term": "恆",
+     "zhuyin": "ㄏㄥˊ",
+     "pinyin": "héng",
+     "gloss": "永遠、一直。這裡修飾「无欲」和「又欲」，跟第一句形容「道」的用法不同。王弼、河上公、傅奕本作「常」。",
+     "gloss_en": "Always. Usage: here an adverb with 无欲 and 又欲; in the first sentence it described a noun. The received texts have 常."
+    },
+    {
+     "term": "又",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu",
+     "gloss": "通假：又 → 有。具有。讀ㄧㄡˇ，不讀ㄧㄡˋ。「又」是「有」的聲旁，所以借用，第七十四、八十章也這樣寫。甲本和王弼、河上公、傅奕本都作「有」。本章最後的「玄之又玄」，「又」照本字讀。",
+     "gloss_en": "Loan character: 又 → 有. To have. Read ㄧㄡˇ, not ㄧㄡˋ. Usage: 又 \"again\" is the phonetic part of 有, which copy A and the received texts have; chapters 74 and 80 have the same spelling. The 又 in 玄之又玄 at the end of this chapter is \"again\", as written."
+    },
+    {
+     "term": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "gloss": "用、憑著，後面省去了「之」：用無欲（或有欲）的狀態來觀看。",
+     "gloss_en": "By means of. Usage: the object is left out: \"by this\", that is, by being without desire, or with it."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。它的；兩個都是。指什麼，見爭議說明。",
+     "gloss_en": "Variant form: 亓 → 其. Its; both times. Usage: what it points to is disputed; see the dispute note."
+    },
+    {
+     "term": "眇",
+     "zhuyin": "ㄇㄧㄠˋ",
+     "pinyin": "miào",
+     "gloss": "古今字：眇 → 妙。微細、奧妙。讀ㄇㄧㄠˋ，不讀ㄇㄧㄠˇ。《說文》說「眇」是「一目小也」，一隻眼睛小，引申為微小；教育部也列「微小」一義。「微妙」的意思後來寫作「妙」。王弼：「妙者，微之極也」，細微到了極點。甲本也寫「眇」；王弼、河上公、傅奕本作「妙」。",
+     "gloss_en": "Older form: 眇 → 妙. Minute, subtle. Read ㄇㄧㄠˋ, not ㄇㄧㄠˇ. Usage: 眇 was first \"one eye small\", then \"tiny\"; the sense \"subtle\" came to be written 妙. Wang Bi: \"the extreme of the faint\". Copy A also has 眇, the received texts 妙."
+    },
+    {
+     "term": "所噭",
+     "zhuyin": "ㄙㄨㄛˇ ㄐㄧㄠˋ",
+     "pinyin": "suǒ jiào",
+     "gloss": "通假：噭 → 徼。歸向的地方。「所」放在動詞前面，把動詞變成名詞性的詞組，所以「噭」在這裡是動詞。《說文》說「噭」是「吼也」，喊叫，和這裡無關；兩個字都以「敫」為聲旁。甲本也作「所噭」；王弼、河上公、傅奕本作「徼」，前面沒有「所」。「徼」的意思各家不同，見爭議說明。",
+     "gloss_en": "Loan character: 噭 → 徼. Where it returns to. Usage: 所 before a verb makes a noun phrase of it, so 噭 is a verb here. 噭 itself is \"to shout\"; both characters have the phonetic part 敫. Copy A also has 所噭; the received texts have 徼 without 所. The sense of 徼 is disputed; see the dispute note."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這裡有三個問題：在哪裡斷句，「噭」（徼）是什麼意思，「亓」指什麼。\n先說斷句。王弼說「故常無欲空虛，可以觀其始物之妙」，河上公說「人常能無欲，則可以觀道之要」，都把「無欲」、「有欲」連讀。帛書兩本在「欲」後面有「也」，停頓也在這裡。這樣讀的困難是，「有欲」怎麼能是永遠的？宋代黃茂材就問過：「有欲謂之常可乎」；他自己回答說，生命都從欲而來，沒有完的時候，「故有欲亦謂之常」。\n宋代有人在「無」、「有」後面斷開：「常無，欲以觀其妙；常有，欲以觀其徼」。司馬光說「聖人常存無不去，欲以窮神化之微妙也」，蘇轍和林希逸也這樣讀。《莊子．天下》說關尹、老聃的學說「建之以常无有」，可以用來支持把「常無」、「常有」當作詞。這樣讀，帛書「欲」後面的「也」就不好解釋。\n再說「噭」。王弼說「徼，歸終也」；河上公說「徼，歸也」，看到的是「世俗之所歸趣也」。陸德明記「小道也，邊也」，司馬光說「邊際也」；「邊」是名詞，和傳世本相合，帛書卻多一個「所」，後面要用動詞。據2014年整理本的介紹，帛書出土以前蔣錫昌就把「徼」講成「求」（這個意思今天讀ㄧㄠ），整理者贊成，「所噭」是所求的。「歸」和「求」都是動詞，都接得上「所」。\n最後說「亓」。王弼說是「始物之妙」、「終物之徼」，指使萬物開始和完成的；河上公說無欲看到的是道，有欲看到的是世俗。\n本書依帛書的「也」，把「欲」連上讀；「噭」依王弼、河上公取「歸」；「亓」只譯「它」，不指明。",
+   "disputed_note_en": "There are three questions: where to pause, what 噭 (徼) means, and what 亓 \"its\" refers to.\nFirst, the pause. Wang Bi: \"so if one is always without desire, empty, one can look upon the subtlety with which it begins things\"; Heshang Gong: \"if a person can always be without desire, that person can look upon the essential of the Way\". Both read 無欲 \"without desire\" and 有欲 \"with desire\" together. Both silk copies have 也 after 欲, and the pause is there too. The difficulty is how \"with desire\" can be something constant. Huang Maocai (Song) raised the question, \"can having desire be called constant?\", and answered it himself: living things come from desire, without end, \"and so having desire is called constant too\".\nIn the Song some paused after 無 and 有: \"always Nothing: one wishes by it to look upon its subtlety; always Something: one wishes by it to look upon its 徼\". Sima Guang: \"the sage always keeps Nothing and does not let it go, wishing by it to follow the faint and subtle workings of spirit to the end\"; Su Che and Lin Xiyi read it so as well. The Zhuangzi, \"All under Heaven\", says that the teaching of Guan Yin and Lao Dan was \"founded on 常无有\", which can be used to support taking 常無 and 常有 as terms. On this reading the 也 after 欲 in the silk is hard to explain.\nNext, 噭. Wang Bi: \"徼 is returning at the end\"; Heshang Gong: \"徼 is returning\", and what one sees is \"where the common world turns to\". Lu Deming records \"a small path; an edge\", and Sima Guang has \"the boundary\". An edge is a noun and fits the received texts, but the silk adds 所, which needs a verb after it. According to the notes of the 2014 edition, Jiang Xichang took 徼 as \"to seek\" (read ㄧㄠ today in that sense) even before the silk was found, and its editors agree: 所噭 is what is sought. \"Return\" and \"seek\" are both verbs, and both can follow 所.\nLast, 亓. For Wang Bi it is that which begins and completes things: \"the subtlety with which it begins things\", \"the return with which it ends things\". For Heshang Gong, those without desire see the Way, and those with desire see the common world.\nThis book reads 欲 with the words before it, because of the silk's 也; it takes 噭 as \"return\", with Wang Bi and Heshang Gong; and it translates 亓 only as \"it\", without saying what it is."
+  },
+  {
+   "id": "laozi01-004",
+   "paragraph": 2,
+   "text": "兩者同出，異名同胃。",
+   "chars": [
+    {
+     "c": "兩",
+     "zhuyin": "ㄌㄧㄤˇ",
+     "pinyin": "liǎng"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "同",
+     "zhuyin": "ㄊㄨㄥˊ",
+     "pinyin": "tóng"
+    },
+    {
+     "c": "出",
+     "zhuyin": "ㄔㄨ",
+     "pinyin": "chū"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "異",
+     "zhuyin": "ㄧˋ",
+     "pinyin": "yì"
+    },
+    {
+     "c": "名",
+     "zhuyin": "ㄇㄧㄥˊ",
+     "pinyin": "míng"
+    },
+    {
+     "c": "同",
+     "zhuyin": "ㄊㄨㄥˊ",
+     "pinyin": "tóng"
+    },
+    {
+     "c": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "lo": [
+      [
+       "通假",
+       "謂"
+      ]
+     ]
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "這兩者一同出來，名稱不同，所說的相同。",
+   "english": "The two come out together: unlike in name, alike in what is meant.",
+   "notes": [
+    {
+     "term": "兩者",
+     "zhuyin": "ㄌㄧㄤˇ ㄓㄜˇ",
+     "pinyin": "liǎng zhě",
+     "gloss": "這兩樣。指前面的哪兩樣，見爭議說明。王弼、河上公、傅奕本前面還有「此」。",
+     "gloss_en": "These two. Usage: which two is disputed; see the dispute note. The received texts add 此 \"these\" in front."
+    },
+    {
+     "term": "同出",
+     "zhuyin": "ㄊㄨㄥˊ ㄔㄨ",
+     "pinyin": "tóng chū",
+     "gloss": "一同出來，或者出自同一個地方。王弼說「同出於玄也」，河上公說「同出人心也」；原文沒有說從哪裡出來。",
+     "gloss_en": "To come out together, or from the same place. Usage: Wang Bi says from the dark, Heshang Gong from the human heart; the line itself does not say where from."
+    },
+    {
+     "term": "異名",
+     "zhuyin": "ㄧˋ ㄇㄧㄥˊ",
+     "pinyin": "yì míng",
+     "gloss": "名稱不同。「異」是不同，不是現代的「奇異」。",
+     "gloss_en": "Different names. Usage: 異 is \"different\", not \"strange\"."
+    },
+    {
+     "term": "同胃",
+     "zhuyin": "ㄊㄨㄥˊ ㄨㄟˋ",
+     "pinyin": "tóng wèi",
+     "gloss": "通假：胃 → 謂。所說的是同一個。「胃」平常是腸胃；「謂」以「胃」為聲旁，同音借用。「謂」在這裡不是「叫做」，而是名稱所指的內容：1980年的整理者說是意義相同，2014年的整理者說是指的同一個東西。王弼、河上公、傅奕本作「同謂之玄」，見爭議說明。",
+     "gloss_en": "Loan character: 胃 → 謂. What is meant is the same. Usage: 胃 \"stomach\" is the phonetic part of 謂. Here 謂 is not \"to be called\" but what the names say: the editors of 1980 take it as the same sense, those of 2014 as the same thing referred to. The received texts have 同謂之玄; see the dispute note."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這裡有兩個問題：「兩者」是哪兩樣？名稱不同，那麼相同的是什麼？\n先說「兩者」。王弼說「兩者，始與母也」：在開頭叫做始，在終了叫做母。河上公說「兩者，謂有欲無欲也」，都出自人心，結果卻不同：「名無欲者長存，名有欲者亡身也」。宋代蘇轍、林希逸說是有和無，林希逸的話是「有與無雖爲兩者，雖有異名，其實同出」。\n再說「同」。王弼、河上公、傅奕本作「同出而異名，同謂之玄」：照字面，兩者都叫做「玄」。王弼說玄是「始、母之所出也」；河上公說玄是天，有欲的人和無欲的人「同受氣於天也」。帛書兩本都作「異名同胃」，到這裡就完了：兩者名稱不同，說的卻是一樣的；「玄」要到下一句才出現，不是兩者共同的名稱。\n本書照帛書譯「同胃」；「兩者」緊接在「始、母」和「无欲、又欲」後面，都可以指，譯文不替它決定。",
+   "disputed_note_en": "There are two questions: which two are meant? And if the names differ, what is it that is the same?\nFirst, \"the two\". Wang Bi: \"The two are the beginning and the mother\"; it is called the beginning at the start and the mother at the end. Heshang Gong: \"The two are having desire and being without desire\"; both come from the human heart but end differently: \"the one named 'without desire' lasts long; the one named 'with desire' loses his life\". Su Che and Lin Xiyi (Song) take them as Something and Nothing; in Lin's words, \"though Something and Nothing are two, and though they have different names, in fact they come out together\".\nNext, \"the same\". The Wang Bi, Heshang Gong and Fu Yi texts have 同出而異名，同謂之玄: as the words stand, both are called \"the dark\". Wang Bi says that the dark is \"that from which the beginning and the mother come\"; for Heshang Gong it is heaven, and people with desire and without it \"alike receive their breath from heaven\". Both silk copies have 異名同胃 and stop there: the two differ in name, but what is said is the same. 玄 comes only in the next sentence and is not a name the two share.\nThis book translates 同胃 as the silk has it. \"The two\" comes just after both \"beginning, mother\" and \"without desire, with desire\" and could point to either pair; the translation does not decide."
+  },
+  {
+   "id": "laozi01-005",
+   "paragraph": 2,
+   "text": "玄之又玄，眾眇之門。",
+   "chars": [
+    {
+     "c": "玄",
+     "zhuyin": "ㄒㄩㄢˊ",
+     "pinyin": "xuán"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "又",
+     "zhuyin": "ㄧㄡˋ",
+     "pinyin": "yòu"
+    },
+    {
+     "c": "玄",
+     "zhuyin": "ㄒㄩㄢˊ",
+     "pinyin": "xuán"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "眾",
+     "zhuyin": "ㄓㄨㄥˋ",
+     "pinyin": "zhòng"
+    },
+    {
+     "c": "眇",
+     "zhuyin": "ㄇㄧㄠˋ",
+     "pinyin": "miào",
+     "lo": [
+      [
+       "古今字",
+       "妙"
+      ]
+     ]
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "門",
+     "zhuyin": "ㄇㄣˊ",
+     "pinyin": "mén"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "幽深又幽深，是一切微妙的門戶。",
+   "english": "Dark, and dark again: the gate of all that is faint and fine.",
+   "notes": [
+    {
+     "term": "玄",
+     "zhuyin": "ㄒㄩㄢˊ",
+     "pinyin": "xuán",
+     "gloss": "幽深、看不清楚。《說文》：「玄：幽遠也。黑而有赤色者爲玄。」本來是黑裡帶紅的顏色。",
+     "gloss_en": "Dark, deep, out of sight. Usage: the Shuowen explains it as \"hidden and far off\", and as a black with some red in it."
+    },
+    {
+     "term": "玄之又玄",
+     "zhuyin": "ㄒㄩㄢˊ ㄓ ㄧㄡˋ ㄒㄩㄢˊ",
+     "pinyin": "xuán zhī yòu xuán",
+     "gloss": "幽深了，還要更幽深。「之」在這裡沒有實在的意思，只把前後連起來。「又」是「再」，照本字讀ㄧㄡˋ；甲本作「有」，是另一種寫法。這句沒有說「玄」的是什麼，前面的「兩者」、道，都可以。",
+     "gloss_en": "Dark, and then dark beyond that. Usage: 之 only links the two parts. 又 is \"again\", read ㄧㄡˋ; copy A writes 有. The line does not say what is dark: the two of the sentence before, or the Way."
+    },
+    {
+     "term": "眾眇",
+     "zhuyin": "ㄓㄨㄥˋ ㄇㄧㄠˋ",
+     "pinyin": "zhòng miào",
+     "gloss": "古今字：眇 → 妙。一切微妙的東西。形容詞「眇」在這裡當名詞用。甲本也寫「眇」；王弼、河上公、傅奕本作「妙」。說明見第三句。",
+     "gloss_en": "Older form: 眇 → 妙. All that is minute and subtle. Usage: an adjective used as a noun. Copy A also has 眇, the received texts 妙. See sentence 3."
+    },
+    {
+     "term": "門",
+     "zhuyin": "ㄇㄣˊ",
+     "pinyin": "mén",
+     "gloss": "門戶，出入的地方。王弼：「眾妙皆從而出，故曰眾妙之門也。」",
+     "gloss_en": "Gate, the way in and out. Usage: Wang Bi: \"all subtle things come out from it\"."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「玄」是形容幽深，還是指天？\n王弼說「玄者，冥默無有也」，是始和母所從出的，叫不出名字；為什麼要說「又玄」？因為「不可以定乎一玄而已」，如果把它固定成一個叫「玄」的東西，那又是一個名稱了。\n河上公說「玄，天也」，「又玄」是「天中復有天也」：人從天得到的氣有厚有薄，懂得這一點，「除情去慾，守中和」，就是知道了「道要之門戶」。\n宋代蘇轍說「凡遠而無所至極者，其色必玄」，還有「玄」的念頭在，就再「玄」一次，才算到了盡頭。\n本書依王弼，取「幽深」。",
+   "disputed_note_en": "Does 玄 describe something dark and deep, or does it mean heaven?\nWang Bi: \"玄 is what is dim and silent and has nothing in it\", from which the beginning and the mother come, and it cannot be given a name. Why \"dark again\"? Because \"it cannot be fixed at one 'dark' and left there\": pinned down as a thing called \"the dark\", it would once more be a name.\nHeshang Gong: \"玄 is heaven\", and \"dark again\" is \"within heaven there is yet another heaven\": the breath people receive from heaven is thick or thin, and whoever understands this, \"removes passion and desire and keeps to balance and harmony\", knows \"the door to the essentials of the Way\".\nSu Che (Song): \"Whatever is so far off that it has no end is bound to be dark in color\"; as long as the thought of \"dark\" is still there, one goes \"dark\" once more, and then it is complete.\nThis book follows Wang Bi and takes it as \"dark and deep\"."
+  }
+ ],
+ "paragraph_count": 2
+}

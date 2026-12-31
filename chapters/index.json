@@ -322,6 +322,48 @@
      "title": "禾大怨",
      "title_en": "Half of a Tally",
      "file": "chapters/laozi-79.json"
+    },
+    {
+     "id": "laozi01",
+     "order": 1,
+     "title": "道可道",
+     "title_en": "A Way That Will Go into Words",
+     "file": "chapters/laozi-01.json"
+    },
+    {
+     "id": "laozi02",
+     "order": 2,
+     "title": "天下皆知",
+     "title_en": "Beauty Known as Beauty",
+     "file": "chapters/laozi-02.json"
+    },
+    {
+     "id": "laozi03",
+     "order": 3,
+     "title": "不上賢",
+     "title_en": "Heart Empty, Belly Full",
+     "file": "chapters/laozi-03.json"
+    },
+    {
+     "id": "laozi04",
+     "order": 4,
+     "title": "道沖",
+     "title_en": "Hollow, and Never Full",
+     "file": "chapters/laozi-04.json"
+    },
+    {
+     "id": "laozi05",
+     "order": 5,
+     "title": "天地不仁",
+     "title_en": "Between Heaven and Earth",
+     "file": "chapters/laozi-05.json"
+    },
+    {
+     "id": "laozi06",
+     "order": 6,
+     "title": "浴神不死",
+     "title_en": "No Dying for the Valley Spirit",
+     "file": "chapters/laozi-06.json"
     }
    ]
   },

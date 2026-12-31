@@ -1,0 +1,539 @@
+{
+ "id": "laozi05",
+ "order": 5,
+ "section": "道經",
+ "title": "天地不仁",
+ "title_full": "天地不仁（今本第五章）",
+ "title_en": "Between Heaven and Earth",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）、1980年文物出版社《馬王堆漢墓帛書〔壹〕》和2014年中華書局《長沙馬王堆漢墓簡帛集成》逐字對校，有疑問時再看圖版照片。以甲本及想爾注本、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（閒、猷、輿、淈、俞等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。淺色字是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章都據甲本。",
+  "commentary": "河上公《老子章句》、王弼《老子注》、《老子想爾注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《莊子．天運》、《淮南子》〈道應〉、〈齊俗〉，司馬光《道德真經論》：維基文庫。蘇轍《道德真經註》、林希逸《道德真經口義》：漢籍リポジトリ。郭店竹簡甲組有本章中段（「天地之間」到「動而愈出」），文字和讀法據陳偉、彭浩主編《楚地出土戰國簡冊合集（一）郭店楚墓竹書》（文物出版社，2011，書中稱「2011年《郭店楚墓竹書》整理本」）。郭店竹簡只用來核對，不拿來補字。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-31"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi05-001",
+   "paragraph": 1,
+   "text": "天地不仁，以萬物為芻狗；𦔻人不仁，〔以〕百姓為芻狗。",
+   "chars": [
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "地",
+     "zhuyin": "ㄉㄧˋ",
+     "pinyin": "dì"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "仁",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "萬",
+     "zhuyin": "ㄨㄢˋ",
+     "pinyin": "wàn"
+    },
+    {
+     "c": "物",
+     "zhuyin": "ㄨˋ",
+     "pinyin": "wù"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "芻",
+     "zhuyin": "ㄔㄨˊ",
+     "pinyin": "chú"
+    },
+    {
+     "c": "狗",
+     "zhuyin": "ㄍㄡˇ",
+     "pinyin": "gǒu"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "𦔻",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng",
+     "lo": [
+      [
+       "異體字",
+       "聖"
+      ]
+     ]
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "仁",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "百",
+     "zhuyin": "ㄅㄞˇ",
+     "pinyin": "bǎi"
+    },
+    {
+     "c": "姓",
+     "zhuyin": "ㄒㄧㄥˋ",
+     "pinyin": "xìng"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "芻",
+     "zhuyin": "ㄔㄨˊ",
+     "pinyin": "chú"
+    },
+    {
+     "c": "狗",
+     "zhuyin": "ㄍㄡˇ",
+     "pinyin": "gǒu"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "天地不講仁愛，把萬物當作草紮的狗；聖人不講仁愛，把百姓當作草紮的狗。",
+   "english": "Heaven and earth show no humaneness: to them the ten thousand things are straw dogs. The sage shows no humaneness: to the sage the people are straw dogs.",
+   "notes": [
+    {
+     "term": "不仁",
+     "zhuyin": "ㄅㄨˋ ㄖㄣˊ",
+     "pinyin": "bù rén",
+     "gloss": "不講仁愛、不施恩惠。《說文》：「仁：親也。」是任由自然還是輕賤萬物，見爭議說明。",
+     "gloss_en": "To show no humaneness or kindness. Usage: whether this means leaving things to themselves or holding them cheap is discussed in the dispute note."
+    },
+    {
+     "term": "以……為",
+     "zhuyin": "ㄧˇ ㄨㄟˊ",
+     "pinyin": "yǐ wéi",
+     "gloss": "把……當作。「為」讀ㄨㄟˊ。",
+     "gloss_en": "To treat as, take to be. Usage: 以 X 為 Y; 為 is read ㄨㄟˊ."
+    },
+    {
+     "term": "芻狗",
+     "zhuyin": "ㄔㄨˊ ㄍㄡˇ",
+     "pinyin": "chú gǒu",
+     "gloss": "用草紮成的狗，祭祀時用，用完就丟掉。「芻」是草。《莊子．天運》說，還沒擺出來時用竹箱裝、用繡巾蓋；用過以後，走路的人踩它，撿柴的人拿去燒。注家另有講法，見爭議說明。",
+     "gloss_en": "Straw dogs, used in sacrifices and thrown away afterward. Usage: 芻 is straw or fodder. The Zhuangzi tells how they are kept in boxes under embroidered cloths before the rite, and trodden on and burned after it. For how the commentators take it, see the dispute note."
+    },
+    {
+     "term": "𦔻人",
+     "zhuyin": "ㄕㄥˋ ㄖㄣˊ",
+     "pinyin": "shèng rén",
+     "gloss": "異體字：𦔻 → 聖。懂得道的最高統治者。說明見第二章。王弼、河上公、傅奕本作「聖人」。",
+     "gloss_en": "Variant form: 𦔻 → 聖. The sage, one who rules by the Way. Usage: see chapter 2. The received texts have 聖人."
+    },
+    {
+     "term": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "gloss": "補字：據甲本。把。和前半句的「以」相同，王弼、河上公、傅奕本也有。",
+     "gloss_en": "Supplied from: silk copy A. To take. Usage: the same word as in the first half; the received texts have it too."
+    },
+    {
+     "term": "百姓",
+     "zhuyin": "ㄅㄞˇ ㄒㄧㄥˋ",
+     "pinyin": "bǎi xìng",
+     "gloss": "人民。甲本寫作「百省」。",
+     "gloss_en": "The people. Usage: copy A writes 百省."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這裡有兩個問題：「不仁」是什麼意思？「芻狗」是什麼？\n先說「不仁」。王弼說「天地任自然，無為無造，萬物自相治理，故不仁也」；有心施恩，反而使「物失其真」。河上公也說「不以仁恩，任自然也」。照他們說，是不刻意施恩。林希逸提到，也有人說這是把人民看得像草芥一樣，他認為「則誤矣」。想爾注卻說天地有愛有不愛：「仁于諸善，不仁于諸惡」。\n再說「芻狗」。《莊子．天運》的「芻狗」是祭祀用的草狗，用過就丟；《淮南子．齊俗》也說剛做好時裝飾得很漂亮，用完只是泥土和草。宋代蘇轍照這個講：裝飾起來供奉，「夫豈愛之」；丟掉踐踏，「夫豈惡之」，只是時候到了。\n王弼和河上公分成草和狗兩樣。王弼說「地不為獸生芻，而獸食芻；不為人生狗，而人食狗」，天地沒有安排，萬物自己各得其用。河上公說看待萬物「如芻草狗畜，不貴望其報也」。想爾注先說「如芻草如茍畜」，後面又說黃帝「結芻草為茍」（「茍」就是狗），兩種都有。\n本書的「不仁」依王弼和河上公；「芻狗」不依他們，取草紮的狗，因為《莊子》和《淮南子》時代較早，都把它當作一樣東西。",
+   "disputed_note_en": "There are two questions: what does \"no humaneness\" mean, and what are 芻狗?\nFirst, \"no humaneness\". Wang Bi: \"Heaven and earth leave things to be as they are of themselves; they do nothing and make nothing, and the ten thousand things order one another; so they are not humane.\" Kindness given on purpose would make \"things lose what is genuine in them\". Heshang Gong also says: \"not by humaneness and favor, but leaving it to what is so of itself\". For them it means not doing favors on purpose. Lin Xiyi (Song) mentions that some explain it as looking on the people as so much grass and weeds, and holds that this \"is a mistake\". The Xiang'er commentary, however, says that heaven and earth do love some and not others: \"humane to all that is good, not humane to all that is evil\".\nNext, 芻狗. In the Zhuangzi, \"The Turning of Heaven\", they are straw dogs for sacrifice, thrown away after use; the Huainanzi, \"Equalizing Customs\", also says that they are finely decked out when new and only soil and grass afterward. Su Che (Song) explains the line by this: when they are dressed up and offered, \"is that love?\" When they are thrown away and trodden on, \"is that hatred?\" It is only that their time has come.\nWang Bi and Heshang Gong make two things of it, grass and dogs. Wang Bi: \"The earth does not grow grass for the beasts, yet beasts eat grass; it does not bring forth dogs for people, yet people eat dogs\"; nothing is arranged, and each thing finds its use. Heshang Gong says that the ten thousand things are looked on \"like grass and dogs, with no expectation of a return\". The Xiang'er commentary first has \"like grass, like dogs\", and later says that the Yellow Emperor \"tied grass into dogs\", so it has both.\nThis book follows Wang Bi and Heshang Gong on \"no humaneness\", but not on 芻狗, which it takes as straw dogs, because the Zhuangzi and the Huainanzi are earlier and both treat it as one thing."
+  },
+  {
+   "id": "laozi05-002",
+   "paragraph": 2,
+   "text": "天地之閒，亓猷橐籥輿？",
+   "chars": [
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "地",
+     "zhuyin": "ㄉㄧˋ",
+     "pinyin": "dì"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "閒",
+     "zhuyin": "ㄐㄧㄢ",
+     "pinyin": "jiān",
+     "lo": [
+      [
+       "古今字",
+       "間"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "猷",
+     "zhuyin": "ㄧㄡˊ",
+     "pinyin": "yóu",
+     "lo": [
+      [
+       "異體字",
+       "猶"
+      ]
+     ]
+    },
+    {
+     "c": "橐",
+     "zhuyin": "ㄊㄨㄛˊ",
+     "pinyin": "tuó"
+    },
+    {
+     "c": "籥",
+     "zhuyin": "ㄩㄝˋ",
+     "pinyin": "yuè"
+    },
+    {
+     "c": "輿",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú",
+     "lo": [
+      [
+       "通假",
+       "歟"
+      ]
+     ]
+    },
+    {
+     "c": "？",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "天地之間，大概就像風箱和簫管吧？",
+   "english": "What lies between heaven and earth: is it not like bellows and pipe?",
+   "notes": [
+    {
+     "term": "閒",
+     "zhuyin": "ㄐㄧㄢ",
+     "pinyin": "jiān",
+     "gloss": "古今字：閒 → 間。中間。讀ㄐㄧㄢ，不讀ㄒㄧㄢˊ。「閒」本來就有空隙、中間的意思，後來另外寫成「間」。第四十三章「无閒」是「縫隙」，讀ㄐㄧㄢˋ。王弼、河上公、傅奕本作「間」。",
+     "gloss_en": "Older form: 閒 → 間. The space between; read ㄐㄧㄢ, not ㄒㄧㄢˊ. Usage: 間 later took over this sense. In chapter 43 the same character is \"gap\", read ㄐㄧㄢˋ. The received texts have 間."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。大概，表示推測的語氣，和句末的「輿」配合：「大概就像……吧？」",
+     "gloss_en": "Variant form: 亓 → 其. A particle of conjecture. Usage: it works together with 輿 at the end: \"is it not perhaps like …?\""
+    },
+    {
+     "term": "猷",
+     "zhuyin": "ㄧㄡˊ",
+     "pinyin": "yóu",
+     "gloss": "異體字：猷 → 猶。好像。兩個字都由「酋」和「犬」（犭）組成，只是左右換了位置。甲本和王弼、河上公、傅奕本作「猶」。第六十三章也寫「猷」，那裡是「尚且」。",
+     "gloss_en": "Variant form: 猷 → 猶. To be like. Usage: both are made of 酋 and 犬 \"dog\", placed the other way round. Copy A and the received texts have 猶. Chapter 63 also writes 猷, there for \"even\"."
+    },
+    {
+     "term": "橐籥",
+     "zhuyin": "ㄊㄨㄛˊ ㄩㄝˋ",
+     "pinyin": "tuó yuè",
+     "gloss": "風箱和竹管。「橐」本來是口袋，冶煉時用皮袋鼓風，也叫「橐」；「籥」是吹奏的竹管。兩樣中間都是空的，都有氣出來。也有人說合起來就是風箱，見爭議說明。",
+     "gloss_en": "Bellows and pipe. Usage: 橐 was a sack, and then the leather bag that blows air into a furnace; 籥 is a bamboo pipe to be played. Both are hollow, and air comes out of both. Others take the two as one thing, a bellows; see the dispute note."
+    },
+    {
+     "term": "輿",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú",
+     "gloss": "通假：輿 → 歟。句末疑問語氣詞，「吧、嗎」。「輿」平常是車，和疑問無關；《說文》「歟」是「从欠與聲」，「輿」和「與」字形、讀音都相近。甲本也寫「輿」；王弼、河上公、傅奕本作「乎」。",
+     "gloss_en": "Loan character: 輿 → 歟. A final question particle. Usage: 輿 \"carriage\" is borrowed for its sound. Copy A also has 輿; the received texts have 乎."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「橐籥」是一樣東西還是兩樣？\n講成兩樣的，王弼說「橐，排橐也。籥，樂籥也」，一個是鼓風的皮袋，一個是奏樂的管子，中間都是空的，「無情無為」。想爾注說橐是冶煉工人用的，「龠者可吹竹，氣動有聲，不可見」。司馬光也說「籥，樂籥」。\n講成一樣的，宋代林希逸說「籥者，橐之管也」，籥是風箱上的管子，教育部辭典也把「橐籥」解作風箱。\n河上公只說「橐籥中空虛，人能有聲氣」，沒有分開講。\n據2011年《郭店楚墓竹書》整理本，郭店竹簡這兩個字的寫法不同，後一個字也許是「管」的意思，兩種講法都用得上。\n本書依王弼，譯成兩樣。",
+   "disputed_note_en": "Is 橐籥 one thing or two?\nTwo things: Wang Bi says \"橐 is the bellows bag; 籥 is the musical pipe\", the one for blowing a fire, the other for music, both hollow inside, \"without feeling and doing nothing\". The Xiang'er commentary says that the 橐 is used by smiths and \"the 籥 is bamboo that can be blown; when the breath moves there is a sound, but it cannot be seen\". Sima Guang (Song) also has \"籥 is the musical pipe\".\nOne thing: Lin Xiyi (Song) says \"the 籥 is the tube of the 橐\", the pipe on the bellows, and the Ministry of Education dictionary also explains 橐籥 as a bellows.\nHeshang Gong says only that \"the 橐籥 is empty inside, and people can get sound and breath from it\", and does not take them apart.\nAccording to the 2011 edition, the Guodian bamboo text writes the two words with other characters, the second perhaps meaning \"tube\"; that would suit either view.\nThis book follows Wang Bi and translates two things."
+  },
+  {
+   "id": "laozi05-003",
+   "paragraph": 2,
+   "text": "虛而不淈，動而俞出。",
+   "chars": [
+    {
+     "c": "虛",
+     "zhuyin": "ㄒㄩ",
+     "pinyin": "xū"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "淈",
+     "zhuyin": "ㄑㄩ",
+     "pinyin": "qū",
+     "lo": [
+      [
+       "通假",
+       "屈"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "動",
+     "zhuyin": "ㄉㄨㄥˋ",
+     "pinyin": "dòng"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "俞",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù",
+     "lo": [
+      [
+       "通假",
+       "愈"
+      ]
+     ]
+    },
+    {
+     "c": "出",
+     "zhuyin": "ㄔㄨ",
+     "pinyin": "chū"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "空虛，卻不會耗盡；一動，出來的就更多。",
+   "english": "Hollow, yet it does not give out; set it moving, and all the more comes forth.",
+   "notes": [
+    {
+     "term": "淈",
+     "zhuyin": "ㄑㄩ",
+     "pinyin": "qū",
+     "gloss": "通假：淈 → 屈。耗盡。讀ㄑㄩ，不讀ㄍㄨˇ。「淈」本來是「濁也」（《說文》），水混濁，和耗盡無關；它以「屈」為聲旁。甲本也寫「淈」；王弼、河上公本和想爾注作「屈」。陸德明說：「河上本作屈，屈竭也」，音「求物反」，是古代的讀法。",
+     "gloss_en": "Loan character: 淈 → 屈. To be used up; read ㄑㄩ, not ㄍㄨˇ. Usage: 淈 \"muddy\" has 屈 as its phonetic part. Copy A also has 淈; the Wang Bi, Heshang Gong and Xiang'er texts have 屈, which is not \"to bend\" here."
+    },
+    {
+     "term": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér",
+     "gloss": "兩個「而」不同：前一個是「卻」，空虛，卻用不完；後一個是「就」，動了就更多。",
+     "gloss_en": "Two uses. Usage: the first 而 is \"yet\" (empty, yet not used up), the second \"and then\" (it moves, and more comes out)."
+    },
+    {
+     "term": "俞",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù",
+     "gloss": "通假：俞 → 愈。更加。讀ㄩˋ，不讀ㄩˊ。「俞」是「愈」的聲旁，第八十一章也這樣寫；教育部辭典：通「愈」。王弼、河上公本作「愈」，甲本、傅奕本也寫「俞」。",
+     "gloss_en": "Loan character: 俞 → 愈. All the more; read ㄩˋ, not ㄩˊ. Usage: 俞 is the phonetic part of 愈, as in chapter 81. The Wang Bi and Heshang Gong texts have 愈; copy A and Fu Yi also write 俞."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "王弼用橐籥解釋天地：「橐籥之中空洞，無情無為，故虛而不得窮屈，動而不可竭盡也」。中間是空的，不出主意，所以要多少有多少。",
+   "commentary_en": "Wang Bi explains heaven and earth by the bellows and pipe: \"Inside, bellows and pipe are hollow, without feeling and doing nothing; so, empty, they cannot be exhausted, and, moving, they cannot be used up.\" Being empty, with no plans of their own, they give as much as is asked."
+  },
+  {
+   "id": "laozi05-004",
+   "paragraph": 3,
+   "text": "多聞數窮，不若守於中。",
+   "chars": [
+    {
+     "c": "多",
+     "zhuyin": "ㄉㄨㄛ",
+     "pinyin": "duō"
+    },
+    {
+     "c": "聞",
+     "zhuyin": "ㄨㄣˊ",
+     "pinyin": "wén"
+    },
+    {
+     "c": "數",
+     "zhuyin": "ㄕㄨㄛˋ",
+     "pinyin": "shuò"
+    },
+    {
+     "c": "窮",
+     "zhuyin": "ㄑㄩㄥˊ",
+     "pinyin": "qióng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "若",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "守",
+     "zhuyin": "ㄕㄡˇ",
+     "pinyin": "shǒu"
+    },
+    {
+     "c": "於",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú"
+    },
+    {
+     "c": "中",
+     "zhuyin": "ㄓㄨㄥ",
+     "pinyin": "zhōng"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "聽得多，常常會走到盡頭，不如守在當中。",
+   "english": "Hear much, and time and again you come to the end of it; better to keep to the center.",
+   "notes": [
+    {
+     "term": "多聞",
+     "zhuyin": "ㄉㄨㄛ ㄨㄣˊ",
+     "pinyin": "duō wén",
+     "gloss": "聽得多、學得多。甲本和想爾注也作「多聞」；王弼、河上公、傅奕本作「多言」，見爭議說明。",
+     "gloss_en": "To hear much, learn much. Usage: copy A and the Xiang'er text also have 多聞; the Wang Bi, Heshang Gong and Fu Yi texts have 多言 \"to speak much\". See the dispute note."
+    },
+    {
+     "term": "數",
+     "zhuyin": "ㄕㄨㄛˋ",
+     "pinyin": "shuò",
+     "gloss": "屢次、常常。讀ㄕㄨㄛˋ，不讀ㄕㄨˋ。也有人讀ㄕㄨˋ，「定數、道理」，見爭議說明。",
+     "gloss_en": "Often, time and again; read ㄕㄨㄛˋ. Usage: others read it ㄕㄨˋ, \"number, what is bound to happen\"; see the dispute note."
+    },
+    {
+     "term": "窮",
+     "zhuyin": "ㄑㄩㄥˊ",
+     "pinyin": "qióng",
+     "gloss": "走到盡頭、沒有辦法了，不是「沒有錢」。",
+     "gloss_en": "To come to the end, be at a loss. Usage: not \"poor\" here."
+    },
+    {
+     "term": "不若",
+     "zhuyin": "ㄅㄨˋ ㄖㄨㄛˋ",
+     "pinyin": "bù ruò",
+     "gloss": "不如、比不上。甲本也作「不若」；王弼、河上公、傅奕本作「不如」。",
+     "gloss_en": "Is not as good as; it is better to. Usage: copy A also has 不若, the received texts 不如."
+    },
+    {
+     "term": "守於中",
+     "zhuyin": "ㄕㄡˇ ㄩˊ ㄓㄨㄥ",
+     "pinyin": "shǒu yú zhōng",
+     "gloss": "守在當中。甲本也有「於」；王弼、河上公、傅奕本和想爾注作「守中」。「中」是哪裡，見爭議說明。",
+     "gloss_en": "To keep to the center. Usage: copy A also has 於 \"in, at\"; the received texts and the Xiang'er text have 守中. What the center is, see the dispute note."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這裡有三個問題：「多聞」還是「多言」，「數」怎麼讀，「中」是什麼。\n先說「聞」和「言」。帛書兩本和想爾注本作「多聞」，想爾注說「多知浮華，不如守道全身」，批評的是學得多。王弼、河上公、傅奕本作「多言」，河上公說「多言害身」，王弼的注也談到「言」。《淮南子．道應》也引作「多言數窮」，講的卻是王壽聽徐馮說「書者，言之所出也」，就燒掉自己的書；書既是言語，也是學問，兩邊都可以用。\n再說「數」。林希逸說「數猶曰每每也」，讀ㄕㄨㄛˋ；想爾注「壽盡輒窮，數數非一也」，也是屢次。王弼說「必窮之數也」，陸德明記王弼的解釋是「理數也」，讀ㄕㄨˋ，照道理一定會窮盡。\n最後說「中」。河上公說「不如守德於中，育養精神」，是人的內心。想爾注說「守中和之道」。王弼接著上文的風箱講，風箱守住它的中空，就「無窮盡」；蘇轍也說是「虛中」。\n本書照帛書譯「聞」；「數」依想爾注，它的正文也是「多聞」；「中」只譯「當中」，不說定是哪一種。",
+   "disputed_note_en": "There are three questions: \"hear much\" or \"speak much\", how to read 數, and what the center is.\nFirst, 聞 and 言. Both silk copies and the Xiang'er text have \"hear much\"; the Xiang'er commentary says \"much knowledge is showy and hollow; it is not as good as keeping to the Way and preserving oneself\", and so it finds fault with much learning. The Wang Bi, Heshang Gong and Fu Yi texts have \"speak much\"; Heshang Gong says \"much speaking harms the self\", and Wang Bi's comment too speaks of words. The Huainanzi, \"Responses of the Way\", also quotes it with \"speak much\", but its story is of Wang Shou, who burned his own books when Xu Feng told him that \"books are what words produce\". Books are both words and learning, so this can be used for either side.\nNext, 數. Lin Xiyi (Song): \"數 is like saying 'every time'\", read ㄕㄨㄛˋ; the Xiang'er commentary, \"when the life span is used up, one is at once at the end; 數數 means not just once\", also has \"repeatedly\". Wang Bi speaks of \"a reckoning that is sure to end in exhaustion\", and Lu Deming records his explanation as \"the reckoning of principle\"; it is then read ㄕㄨˋ: in the nature of things one is bound to reach the end.\nLast, the center. Heshang Gong: \"better to keep virtue within and nurture the spirit\": it is inside a person. The Xiang'er commentary: \"to keep to the way of balance and harmony\". Wang Bi goes on from the bellows, which keeps its hollow middle and so \"has no end\"; Su Che (Song) also speaks of \"the empty middle\".\nThis book translates \"hear\", as in the silk. On 數 it follows the Xiang'er commentary, whose text also has \"hear much\". \"The center\" is left as it is, without saying which one is meant.",
+   "commentary": "據2011年《郭店楚墓竹書》整理本，郭店竹簡只有這一章中間「天地之間」到「動而愈出」的部分。2014年的整理者認為，這一章前、中、後三段連得不緊，原來也許是分開的。",
+   "commentary_en": "According to the 2011 edition, the Guodian bamboo text has only the middle of this chapter, from \"between heaven and earth\" to \"all the more comes forth\". The editors of 2014 think that its three parts hang together loosely and may once have been separate."
+  }
+ ],
+ "paragraph_count": 3
+}

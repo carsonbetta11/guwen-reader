@@ -1,0 +1,673 @@
+{
+ "id": "laozi03",
+ "order": 3,
+ "section": "道經",
+ "title": "不上賢",
+ "title_full": "不上賢（今本第三章）",
+ "title_en": "Heart Empty, Belly Full",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）、1980年文物出版社《馬王堆漢墓帛書〔壹〕》和2014年中華書局《長沙馬王堆漢墓簡帛集成》逐字對校，有疑問時再看圖版照片。以甲本及想爾注本、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（上、見、𦔻、亓、无等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。本章乙本沒有需要補的字。",
+  "commentary": "河上公《老子章句》、王弼《老子注》、《老子想爾注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。想爾注殘卷從本章「不見可欲」開始，前面殘缺。《韓非子．解老》、《淮南子》〈道應〉、〈齊俗〉，司馬光《道德真經論》：維基文庫。蘇轍《道德真經註》、林希逸《道德真經口義》：漢籍リポジトリ。朱謙之的意見由2014年整理本轉引。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-31"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi03-001",
+   "paragraph": 1,
+   "text": "不上賢，使民不爭；不貴難得之貨，使民不為盜；不見可欲，使民不亂。",
+   "chars": [
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "上",
+     "zhuyin": "ㄕㄤˋ",
+     "pinyin": "shàng",
+     "lo": [
+      [
+       "或通假",
+       "尚"
+      ]
+     ]
+    },
+    {
+     "c": "賢",
+     "zhuyin": "ㄒㄧㄢˊ",
+     "pinyin": "xián"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "使",
+     "zhuyin": "ㄕˇ",
+     "pinyin": "shǐ"
+    },
+    {
+     "c": "民",
+     "zhuyin": "ㄇㄧㄣˊ",
+     "pinyin": "mín"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "爭",
+     "zhuyin": "ㄓㄥ",
+     "pinyin": "zhēng"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "貴",
+     "zhuyin": "ㄍㄨㄟˋ",
+     "pinyin": "guì"
+    },
+    {
+     "c": "難",
+     "zhuyin": "ㄋㄢˊ",
+     "pinyin": "nán"
+    },
+    {
+     "c": "得",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "貨",
+     "zhuyin": "ㄏㄨㄛˋ",
+     "pinyin": "huò"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "使",
+     "zhuyin": "ㄕˇ",
+     "pinyin": "shǐ"
+    },
+    {
+     "c": "民",
+     "zhuyin": "ㄇㄧㄣˊ",
+     "pinyin": "mín"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "盜",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "見",
+     "zhuyin": "ㄒㄧㄢˋ",
+     "pinyin": "xiàn",
+     "lo": [
+      [
+       "古今字",
+       "現"
+      ]
+     ]
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě"
+    },
+    {
+     "c": "欲",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "使",
+     "zhuyin": "ㄕˇ",
+     "pinyin": "shǐ"
+    },
+    {
+     "c": "民",
+     "zhuyin": "ㄇㄧㄣˊ",
+     "pinyin": "mín"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "亂",
+     "zhuyin": "ㄌㄨㄢˋ",
+     "pinyin": "luàn"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "不推崇賢能，使人民不爭奪；不看重難得的財物，使人民不做盜賊；不展示引人動心的東西，使人民不混亂。",
+   "english": "Do not raise up the worthy, and you keep the people from contending; do not prize goods that are hard to get, and you keep the people from turning thief; do not put on show what tempts desire, and you keep the people from falling into disorder.",
+   "notes": [
+    {
+     "term": "上",
+     "zhuyin": "ㄕㄤˋ",
+     "pinyin": "shàng",
+     "gloss": "或通假：上 → 尚。推崇、抬高。王弼、河上公、傅奕本作「尚」；甲本作「上」，《淮南子．齊俗》引這一句也作「不上賢」。「上」和「尚」同音；照本字讀，「上賢」是把賢人放在上位，也講得通，意思相近。",
+     "gloss_en": "Possible loan: 上 → 尚. To honor, raise up. Usage: the received texts have 尚; copy A has 上, and so does the quotation in the Huainanzi. The two sound the same. As written, 上 \"to put on top\" gives nearly the same sense."
+    },
+    {
+     "term": "賢",
+     "zhuyin": "ㄒㄧㄢˊ",
+     "pinyin": "xián",
+     "gloss": "有才能的人。《說文》：「賢：多才也。」王弼說「賢，猶能也」；河上公說是「世俗之賢，辯口明文」，口才好、文章漂亮的那種人。",
+     "gloss_en": "The able, the worthy. Usage: Wang Bi takes it as ability; Heshang Gong as those the common world calls worthy, clever in speech and writing."
+    },
+    {
+     "term": "貴",
+     "zhuyin": "ㄍㄨㄟˋ",
+     "pinyin": "guì",
+     "gloss": "看重，動詞，「以……為貴」。後面的「難得之貨」是難得的財物。第六十四章也有「不貴難得之貨」。",
+     "gloss_en": "To prize, set a high value on; a verb here. Usage: its object is 難得之貨, \"goods that are hard to get\". Chapter 64 has the same phrase."
+    },
+    {
+     "term": "使",
+     "zhuyin": "ㄕˇ",
+     "pinyin": "shǐ",
+     "gloss": "讓、使得。三行都是「不……，使民……」：前半是在上位的人不做的事，後半是人民因此怎樣。",
+     "gloss_en": "To cause, let. Usage: each line has the same pattern: what those above do not do, and what follows for the people."
+    },
+    {
+     "term": "為盜",
+     "zhuyin": "ㄨㄟˊ ㄉㄠˋ",
+     "pinyin": "wéi dào",
+     "gloss": "做盜賊、偷竊。「為」讀ㄨㄟˊ，「做」。",
+     "gloss_en": "To be thieves. Usage: 為 is read ㄨㄟˊ."
+    },
+    {
+     "term": "見",
+     "zhuyin": "ㄒㄧㄢˋ",
+     "pinyin": "xiàn",
+     "gloss": "古今字：見 → 現。展示、讓人看見。讀ㄒㄧㄢˋ，不讀ㄐㄧㄢˋ。「見」是看見，讓人看見就是顯現；兩個意思相關，古時都寫「見」，後來才另寫「現」。也有人讀ㄐㄧㄢˋ，「看見」，見爭議說明。",
+     "gloss_en": "Older form: 見 → 現. To show, let be seen; read ㄒㄧㄢˋ, not ㄐㄧㄢˋ. Usage: 見 \"to see\" also covered \"to be seen\", which was later written 現. Others read ㄐㄧㄢˋ \"to see\"; see the dispute note."
+    },
+    {
+     "term": "可欲",
+     "zhuyin": "ㄎㄜˇ ㄩˋ",
+     "pinyin": "kě yù",
+     "gloss": "能引起欲望的東西。韓非子〈解老〉：「邪心誘於可欲」，邪念是被它引出來的。第四十六章也有這個詞。",
+     "gloss_en": "What tempts desire. Usage: Han Feizi says that the crooked heart is lured by it. The word also stands in chapter 46."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這裡有兩個問題：「見」是「展示」還是「看見」？不亂的是人民，還是心？\n先說「見」。講成「展示」的，是說在上位的人不拿它引誘人民；蘇轍說，如果「衒可欲以示之」，人民就會貪求爭奪。王弼說「可欲不見，則心無所亂也」，讀成「不顯現」或「不被看見」都可以。\n講成「看見」的，是說自己不去看。想爾注說「不欲視之，比如不見，勿令心動」。《淮南子．道應》說楚莊王不肯去強臺，因為那裡太快樂，怕「留而不能反」，最後引「不見可欲，使心不亂」。河上公說「放鄭聲，遠美人」，也是君主自己避開。\n再說誰不亂。帛書作「使民不亂」；王弼、傅奕本作「使民心不亂」；河上公本、想爾注和《淮南子》作「使心不亂」，沒有「民」，所以可以是自己的心。2014年的整理者認為「民不亂」是較早的文字。\n本書照帛書譯「使民不亂」；「見」取「展示」，因為三行句式相同，前半都是在上位的人對人民不做的事。",
+   "disputed_note_en": "There are two questions: is 見 \"to show\" or \"to see\"? And is it the people or the heart that is not in disorder?\nFirst, 見. As \"to show\": those above do not use such things to tempt the people. Su Che (Song) says that if one \"parades what tempts desire and shows it to them\", the people will crave and fight for it. Wang Bi's \"if what tempts desire does not appear, the heart has nothing to be disturbed by\" can be taken either as \"is not shown\" or as \"is not seen\".\nAs \"to see\": one does not look at them oneself. The Xiang'er commentary: \"do not wish to look at it; be as if you did not see it; do not let the heart be moved\". The Huainanzi, \"Responses of the Way\", tells how King Zhuang of Chu would not go to the Qiang Terrace, because the pleasure there was so great that he feared to \"stay and be unable to return\", and it ends with \"do not see what tempts desire, and keep the heart from disorder\". Heshang Gong's \"banish the tunes of Zheng, keep beautiful women at a distance\" also has the ruler himself keep away.\nNext, who is not in disorder. The silk has 使民不亂, \"the people\". The Wang Bi and Fu Yi texts have \"the people's hearts\"; the Heshang Gong text, the Xiang'er commentary and the Huainanzi have \"the heart\", without \"people\", so that it can be one's own. The editors of 2014 take \"the people are not in disorder\" as the older wording.\nThis book translates \"the people\", as in the silk, and takes 見 as \"to show\", because the three lines have one pattern, and each first half is something that those above refrain from doing toward the people.",
+   "commentary": "不推崇賢能，不等於不用有才能的人。《淮南子．齊俗》說：「故老子曰『不上賢』者，言不致魚於木，沉鳥於淵」，魚不放到樹上，鳥不沉到水裡，各人放在適合的地方就好。蘇轍也說聖人「未嘗不用賢也，獨不尚賢耳」。王弼擔心的是名聲：「尚賢顯名，榮過其任」，名聲超過了擔當的事，大家就來爭。",
+   "commentary_en": "Not raising up the worthy is not the same as not employing the able. The Huainanzi, \"Equalizing Customs\": \"When Laozi says 'do not raise up the worthy', he means that one does not put fish in trees or sink birds in deep water\": let each be where it fits. Su Che too says that the sage \"never fails to use the worthy; he only does not exalt them\". What worries Wang Bi is fame: \"when the worthy are exalted and names made much of, the glory goes beyond the task\", and everyone comes to compete."
+  },
+  {
+   "id": "laozi03-002",
+   "paragraph": 2,
+   "text": "是以𦔻人之治也，虛亓心，實亓腹；弱亓志，強亓骨。",
+   "chars": [
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "𦔻",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng",
+     "lo": [
+      [
+       "異體字",
+       "聖"
+      ]
+     ]
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "治",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "虛",
+     "zhuyin": "ㄒㄩ",
+     "pinyin": "xū"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "心",
+     "zhuyin": "ㄒㄧㄣ",
+     "pinyin": "xīn"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "實",
+     "zhuyin": "ㄕˊ",
+     "pinyin": "shí"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "腹",
+     "zhuyin": "ㄈㄨˋ",
+     "pinyin": "fù"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "弱",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "志",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "強",
+     "zhuyin": "ㄑㄧㄤˊ",
+     "pinyin": "qiáng"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "骨",
+     "zhuyin": "ㄍㄨˇ",
+     "pinyin": "gǔ"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "因此聖人的治理，是使心空虛，使肚子充實；使志向柔弱，使筋骨強健。",
+   "english": "And so this is how the sage governs: emptying the heart and filling the belly, softening the will and strengthening the bones.",
+   "notes": [
+    {
+     "term": "𦔻人",
+     "zhuyin": "ㄕㄥˋ ㄖㄣˊ",
+     "pinyin": "shèng rén",
+     "gloss": "異體字：𦔻 → 聖。懂得道的最高統治者。說明見第二章。王弼、河上公、傅奕本作「聖人」。",
+     "gloss_en": "Variant form: 𦔻 → 聖. The sage, one who rules by the Way. Usage: see chapter 2. The received texts have 聖人."
+    },
+    {
+     "term": "治",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì",
+     "gloss": "治理。「𦔻人之治也」用「之」和「也」提出話題，下面四件事說明怎樣治理。",
+     "gloss_en": "To govern. Usage: 之 … 也 sets out the topic, \"as for the sage's governing\"; the four phrases after it say how it is done."
+    },
+    {
+     "term": "虛、實、弱、強",
+     "zhuyin": "ㄒㄩ ㄕˊ ㄖㄨㄛˋ ㄑㄧㄤˊ",
+     "pinyin": "xū shí ruò qiáng",
+     "gloss": "四個形容詞都當動詞用，後面帶賓語：使它空虛、使它充實、使它柔弱、使它強健。",
+     "gloss_en": "Four adjectives used as verbs with an object: to make empty, full, weak, strong."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。他（們）的；四個都是。是聖人自己的，還是人民的，見爭議說明。",
+     "gloss_en": "Variant form: 亓 → 其. His or their; all four. Usage: whether it is the sage's own or the people's is disputed; see the dispute note."
+    },
+    {
+     "term": "志",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì",
+     "gloss": "心裡想要去做的、志向。《說文》：「志：意也。」",
+     "gloss_en": "What the heart is set on, the will."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "四個「亓」是誰的，聖人自己的，還是人民的？\n河上公講成修養自己，再推到治國：「說聖人治國與治身同也」。虛心是「除嗜欲，去亂煩」，實腹是「懷道抱一」，強骨是「愛精重施，髓滿骨堅」。想爾注也講身體：肚子是「道囊」，是裝道的袋子，「虛去心中兇惡，道來歸之，腹則實矣」。\n宋代的司馬光和林希逸講成人民的。司馬光說實腹是「足食也」；林希逸說「聖人但使民飽於食而無他思慕」，身體強壯，不去奔走競爭。這樣讀，跟緊接著的「恆使民无知无欲也」相連。\n王弼說「心懷智而腹懷食，虛有智而實無知也」，又說「骨無知以幹，志生事以亂」：心和志會生事，腹和骨不會。他沒有說是誰的。\n原文沒有說明，本書的白話和英文都不寫是誰的。",
+   "disputed_note_en": "Whose heart, belly, will and bones are these, the sage's own or the people's?\nHeshang Gong takes them as work on oneself, which then extends to the state: \"this says that for the sage governing the state and governing the self are the same\". Emptying the heart is \"removing cravings and desires, getting rid of confusion\"; filling the belly is \"cherishing the Way and embracing the One\"; strengthening the bones is \"sparing the essence and being slow to spend it; the marrow is full and the bones are firm\". The Xiang'er commentary also speaks of the body: the belly is \"the sack of the Way\"; \"empty the heart of its evil, and the Way comes home to it; then the belly is full\".\nSima Guang and Lin Xiyi (Song) take them as the people's. For Sima Guang filling the belly is \"enough to eat\"; Lin Xiyi says that \"the sages only let the people eat their fill and have no other longings\", strong in body and not running after gain. Read so, the line connects with the words that follow directly, \"always keep the people without knowledge and without desire\".\nWang Bi: \"The heart holds cleverness, the belly holds food; empty what has cleverness and fill what has no knowledge\", and \"the bones, without knowledge, hold one upright; the will starts affairs and so brings disorder\". Heart and will make trouble; belly and bones do not. He does not say whose they are.\nThe text does not tell us, and neither translation in this book says whose they are."
+  },
+  {
+   "id": "laozi03-003",
+   "paragraph": 2,
+   "text": "恆使民无知无欲也，使夫知不敢弗為而已，則无不治矣。",
+   "chars": [
+    {
+     "c": "恆",
+     "zhuyin": "ㄏㄥˊ",
+     "pinyin": "héng"
+    },
+    {
+     "c": "使",
+     "zhuyin": "ㄕˇ",
+     "pinyin": "shǐ"
+    },
+    {
+     "c": "民",
+     "zhuyin": "ㄇㄧㄣˊ",
+     "pinyin": "mín",
+     "br": "half"
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "lo": [
+      [
+       "異體字",
+       "無"
+      ]
+     ]
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "lo": [
+      [
+       "異體字",
+       "無"
+      ]
+     ]
+    },
+    {
+     "c": "欲",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "使",
+     "zhuyin": "ㄕˇ",
+     "pinyin": "shǐ"
+    },
+    {
+     "c": "夫",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "敢",
+     "zhuyin": "ㄍㄢˇ",
+     "pinyin": "gǎn",
+     "br": "half"
+    },
+    {
+     "c": "弗",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "已",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "則",
+     "zhuyin": "ㄗㄜˊ",
+     "pinyin": "zé"
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "lo": [
+      [
+       "異體字",
+       "無"
+      ]
+     ]
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "治",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì"
+    },
+    {
+     "c": "矣",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "永遠使人民沒有知識、沒有欲望，使他們只知道不敢、不去做，這樣就沒有什麼治理不好的了。",
+   "english": "Always keep the people without knowledge and without desire; let them know only not to dare and not to do, and then there is nothing that is not in good order.",
+   "notes": [
+    {
+     "term": "恆",
+     "zhuyin": "ㄏㄥˊ",
+     "pinyin": "héng",
+     "gloss": "永遠、一直。王弼、河上公、傅奕本作「常」。",
+     "gloss_en": "Always. Usage: the received texts have 常."
+    },
+    {
+     "term": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "gloss": "異體字：无 → 無。沒有；三個都是。「无不」是沒有一樣不。",
+     "gloss_en": "Variant form: 无 → 無. To have no; all three. Usage: 无不 is \"nothing that is not\"."
+    },
+    {
+     "term": "无知",
+     "zhuyin": "ㄨˊ ㄓ",
+     "pinyin": "wú zhī",
+     "gloss": "沒有知識，指沒有巧詐的心思。王弼說「守其真也」，保住本來的真；河上公說「返樸守淳」。想爾注說不要懂的是「耶文」（邪文），不要貪的是「寶貨」。",
+     "gloss_en": "Without knowledge, that is, without scheming. Usage: Wang Bi explains it as keeping what is genuine, Heshang Gong as going back to plainness. For the Xiang'er commentary it is false writings that should not be known and treasures that should not be coveted."
+    },
+    {
+     "term": "夫",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú",
+     "gloss": "那些人、他們，這裡指上面的「民」，是「使」的對象。讀ㄈㄨˊ，不讀ㄈㄨ。也有人和「知」連讀，見爭議說明。",
+     "gloss_en": "Those people, them: the 民 of the line above, the object of 使. Usage: read ㄈㄨˊ. Others read it with 知; see the dispute note."
+    },
+    {
+     "term": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "gloss": "知道，後面的「不敢弗為」是它的賓語。本書照帛書這樣讀，所以注ㄓ；讀成「智」（ㄓˋ），是聰明的人，見爭議說明。",
+     "gloss_en": "To know, with 不敢弗為 as its object. Usage: we read it ㄓ, as a verb. Read as 智 (ㄓˋ), it is \"the clever\"; see the dispute note."
+    },
+    {
+     "term": "不敢弗為",
+     "zhuyin": "ㄅㄨˋ ㄍㄢˇ ㄈㄨˊ ㄨㄟˊ",
+     "pinyin": "bù gǎn fú wéi",
+     "gloss": "不敢、不去做，本書當作兩件事。連成一件事讀，「不敢不做」，意思就相反了，見爭議說明。「為」讀ㄨㄟˊ，「做」。",
+     "gloss_en": "Not to dare and not to do; we take them as two things. Usage: read as one phrase, \"not dare not to do\", it would mean the opposite; see the dispute note. 為 is read ㄨㄟˊ."
+    },
+    {
+     "term": "而已",
+     "zhuyin": "ㄦˊ ㄧˇ",
+     "pinyin": "ér yǐ",
+     "gloss": "罷了，沒有別的。「已」是「止」，到此為止。",
+     "gloss_en": "And that is all. Usage: 已 is literally \"to stop\"."
+    },
+    {
+     "term": "治",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì",
+     "gloss": "治理得好、有秩序，和「亂」相反。",
+     "gloss_en": "To be well governed, in good order; the opposite of 亂 \"disorder\"."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「使夫知不敢弗為而已」怎麼讀？帛書和傳世本的文字也不同。\n第一種在「不敢」後面停頓：使他們知道不敢、不做，如此而已。「夫」指人民，「知」是動詞。2014年的整理者這樣斷，並介紹朱謙之的意見：「不敢」和「不為」是兩件事。不過原文在「不敢」後面沒有任何停頓的記號，四個字也可以連讀，那就成了第三種。\n第二種把「知」讀作「智」，聰明的人。王弼本作「使夫智者不敢為也。為無為，則無不治」，河上公本「智」寫作「知」：聰明人不敢妄動，然後用「無為」去做。王弼說「知者謂知為也」，是懂得要有所作為的人；陸德明也說「音智」。1980年整理本在帛書這一句中間不加逗號。乙本這裡沒有「者」，也沒有「為無為」。\n第三種把「不敢弗為」連讀，是不敢不做。想爾注的正文就是「使知者不敢不為」，意思是在上位的人勤於行道，有邪心的聰明人「亦不敢不為也」，也只好跟著做。這跟乙本的字最接近，但是有「者」；而且這樣讀，「而已」就不容易接上。\n本書依2014年整理本取第一種，因為乙本沒有「者」和「為無為」，有「而已」。王弼、河上公注的是另一種文字。",
+   "disputed_note_en": "How is 使夫知不敢弗為而已 to be read? The silk and the received texts also differ in wording.\nThe first reading pauses after 不敢: let them know not to dare and not to do, and no more than that. 夫 is the people and 知 is a verb. The editors of 2014 divide it so, and report the view of Zhu Qianzhi that \"not daring\" and \"not doing\" are two things. Nothing in the text itself marks a pause after 不敢, though, and the four characters can also be read straight on, which gives the third reading.\nThe second reads 知 as 智, the clever. The Wang Bi and Heshang Gong texts have \"let the clever not dare to act. Act by not acting, and there is nothing that is not in good order\": the clever do not dare to meddle, and then one works by non-action. Wang Bi: \"the clever are those who know about acting\"; Lu Deming also says that the word is \"pronounced 智\". The 1980 edition prints the silk's line without a comma. Copy B has neither 者 \"those who\" nor 為無為 \"act by not acting\" here.\nThe third reads 不敢弗為 as one phrase, \"not dare not to do\". The Xiang'er text itself has 使知者不敢不為, \"let the clever not dare not to do it\", and explains that when those above are tireless in the Way, clever people with crooked hearts \"also do not dare not to do it\", and have to go along. This is closest to the characters of copy B, but it has 者; and on this reading 而已 \"and that is all\" is hard to fit in.\nThis book follows the 2014 edition in the first reading, because copy B lacks 者 and 為無為 and has 而已. Wang Bi and Heshang Gong comment on a different wording.",
+   "commentary": "這一章常被當作愚民的主張。早期注家說的，卻是回到樸實，而且在上位的人自己先要做到：河上公在「使民不為盜」下說「上化清靜，下無貪人」；想爾注說「上之化下，猶風之靡草。欲如此，上要當知信道」，在上位的人感化下面，像風吹倒草，所以自己先要信道。",
+   "commentary_en": "This chapter is often taken as a call to keep the people ignorant. The early commentators speak of a return to plainness, which those above must first reach themselves. Heshang Gong, on \"not turning thief\": \"when those above transform them by clear stillness, there are no greedy people below\". The Xiang'er commentary: \"Those above transform those below as the wind bends the grass. If one wants it to be so, those above must know the Way and trust it.\""
+  }
+ ],
+ "paragraph_count": 2
+}

@@ -485,6 +485,19 @@ Everything above applies, with the same look and features. Only these things are
 - Repeat marks: 73 𧙔.
 - After 79 the silk has the title 《德》 and the scribe's count 三千卌一 (3,041); the chapter `source` note says so.
 
+**Chapters 1 to 6** (published 2026-12-31; the start of the 道經): 25 sentences, 22 disputed. Text settled from 維基文庫, 1980, 2014 and the photographs as above; the three agree on every character of copy B here except spelling.
+- Disputed: 1, 5 of 5 (可道 and 恆; where 无名/有名 is divided; where 无欲/有欲 is divided, 噭, 亓; 兩者 and 同; 玄). 2, 4 of 5 (why beauty is ugly; 盈/傾; 始/辭; what does not leave). 3, 3 of 3 (見, and who is not disordered; whose heart; 使夫知不敢弗為). 4, 4 of 5 (沖; who does the four things; 或存; 吾 and what is not known). 5, 3 of 4 (不仁 and 芻狗; 橐籥; 聞/言, 數, 中). 6, 3 of 3 (谷神 and 玄牝; the gate; 堇).
+- 校字: 4 s3 (塵), s4 (佁, written mirror-reversed); 6 s3 (縣, marked 存疑).
+- Fills, all from 甲本: 1 s1, s3; 2 s2; 5 s1.
+- 無欲 and 無名 are read as units, because the silk has 也 after 欲. The division after 無 and 有 (司馬光, 蘇轍, 林希逸) is in 爭議.
+- 3 s3 is divided 使夫知不敢、弗為而已 with 2014, and 知 is the verb. 王弼 and 河上公 comment on another wording there.
+- 5 芻狗 is "straw dogs", after 莊子 and 淮南子, against 王弼 and 河上公 (grass and dogs). The note says so openly. 不仁 follows 王弼 and 河上公.
+- 6 堇 is "toil", as in 52, though 1980 and 2014 prefer "used up". 2 盈 "fill" is the book's own reading, and the note says so.
+- Left open in the translation because the silk leaves them open: 亓 in 1 s3 and 3 s2, 兩者 in 1 s4, the subject of 4 s3, 中 in 5 s4, who does not toil in 6 s3.
+- Zhuyin exceptions: 眇 ㄇㄧㄠˋ, 又 ㄧㄡˇ, 亞 ㄜˋ, 昔 ㄗㄨㄛˋ, 兌 ㄖㄨㄟˋ, 佁 ㄙˋ, 淈 ㄑㄩ, 浴 ㄍㄨˇ, 縣 ㄇㄧㄢˊ, 堇 ㄑㄧㄣˊ, 𦔻 ㄕㄥˋ.
+- Repeat marks: 6 玄牝, 縣.
+- 郭店 covers only 2 and the 天地之間 lines of 5 here.
+
 ## 12. Making a 老子 batch
 
 What worked for the 德經, about six chapters at a time in silk order, one batch after another. Briefs and scripts: `src/laozi-batch/` (its README explains each file). In 維基文庫 page titles: 王弼 `道德經 (王弼本)`, 河上公 `老子河上公章句/上` (道經) and `/德經`, 想爾注 `老子想爾注`, 傅奕 `道德經古本篇`, 嚴遵 `老子指歸/卷N`, 韓非子 `韓非子/解老` and `/喻老`.

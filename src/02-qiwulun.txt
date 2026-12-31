@@ -50,8 +50,16 @@ N: 偃|ㄧㄢˇ|子游的名。老師直呼弟子的名。|Yan, Ziyou's given na
 N: 而|ㄦˊ|通假：而 → 爾。你。「不亦善乎，而問之也」＝你這樣問，不是很好嗎。仍讀ㄦˊ，教育部「你」這個意思就列在ㄦˊ音下，不改讀ㄦˇ。「而」平常是連接詞，跟「你」沒有意義關係，這裡是用聲音相近的字來寫第二人稱代詞，後來多寫「爾」。成疏：「而，由汝也」；王先謙：「而同爾」。辨認的方法：「而」後面直接跟動詞、前面又沒有可以連接的成分時，常常就是「你」。|Loan character: 而 → 爾. You. Usage: normally the conjunction "and", 而 is borrowed for its sound to write the second-person pronoun usually written 爾; it keeps its own reading. Suspect this when 而 stands where a subject should be.
 N: 今者|ㄐㄧㄣ ㄓㄜˇ|剛才。|Just now. Usage: 者 after a time word marks a time phrase.
 N: 吾喪我|ㄨˊ ㄙㄤˋ ㄨㄛˇ|「吾」失去了「我」。同一個人分出兩個「我」：說話的主體「吾」放下了執著的自我「我」。教育部「忘我」條說「語本《莊子．齊物論》：『今者吾喪我。』」|"I lost me." Usage: 吾 (the speaking self) loses 我 (the self one holds onto); the line is the root of the word 忘我, forgetting oneself.
-D: 「吾」和「我」差在哪裡，各家說法不同。郭象說：「吾喪我，我自忘矣」，成玄英說：「喪，由忘也」，都只講忘掉自己，沒有替兩個字分工。宋代林希逸《莊子口義》說：「吾即我也」，兩字本是同義，莊子故意不說「我喪我」，是要點出人只要還有一毫私心，吾和我之間就有了分別。宋末元初羅勉道《南華真經循本》分成「吾神也，我形也」，是精神忘了形體；明代憨山德清《莊子內篇註》說「吾自指真我」，喪掉的是血肉之軀。現代學者陳鼓應把「吾」解作真我，把「我」解作偏執的我。本書白話依郭、成，只照字面譯作「我失去了我自己」。
-DE: Readers disagree on how 吾 and 我, both "I", differ. Guo Xiang says "I lost me: I have forgotten myself," and Cheng Xuanying "to lose is like to forget"; both speak only of forgetting oneself and give the two words no separate roles. Lin Xiyi (Song) says "吾 is simply 我": the words mean the same, but Zhuangzi avoids saying 我喪我 to show that as long as a trace of selfishness remains, a gap opens between 吾 and 我. Luo Miandao (late Song to early Yuan) divides them: "吾 is the spirit, 我 is the body," so the spirit forgets the body; Hanshan Deqing (Ming) says "吾 refers to the true self," and what is lost is the body of flesh and blood. The modern scholar Chen Guying takes 吾 as the true self and 我 as the self stuck in its own views. Our 白話 follows Guo and Cheng and keeps to the letter: "I lost myself."
+D: 「吾」和「我」意思一樣，還是有分別？
+D: 郭象說：「吾喪我，我自忘矣」，成玄英說：「喪，由忘也」，都只講忘掉自己，沒有替兩個字分工。
+D: 宋代林希逸《莊子口義》說：「吾即我也」，兩字本是同義，莊子故意不說「我喪我」，是要點出人只要還有一毫私心，吾和我之間就有了分別。
+D: 宋末元初羅勉道《南華真經循本》分成「吾神也，我形也」，是精神忘了形體；明代憨山德清《莊子內篇註》說「吾自指真我」，喪掉的是血肉之軀。現代學者陳鼓應把「吾」解作真我，把「我」解作偏執的我。
+D: 本書白話依郭、成，只照字面譯作「我失去了我自己」。
+DE: Do 吾 and 我, both "I", mean the same, or are they different?
+DE: Guo Xiang says "I lost me: I have forgotten myself," and Cheng Xuanying "to lose is like to forget"; both speak only of forgetting oneself and give the two words no separate roles.
+DE: Lin Xiyi (Song) says "吾 is simply 我": the words mean the same, but Zhuangzi avoids saying 我喪我 to show that as long as a trace of selfishness remains, a gap opens between 吾 and 我.
+DE: Luo Miandao (late Song to early Yuan) divides them: "吾 is the spirit, 我 is the body," so the spirit forgets the body; Hanshan Deqing (Ming) says "吾 refers to the true self," and what is lost is the body of flesh and blood. The modern scholar Chen Guying takes 吾 as the true self and 我 as the self stuck in its own views.
+DE: Our 白話 follows Guo and Cheng and keeps to the letter: "I lost myself."
 C: 郭象：「吾喪我，我自忘矣，我自忘矣，天下有何物足識哉。故都忘外內，然後超然俱得。」忘了自己，天下就沒有什麼需要分辨的了；內外都忘，才能超然得到一切。成疏也說：「喪，由忘也。」
 CE: Guo Xiang: "'I lost me' means I forgot myself; and once I have forgotten myself, what in the world is there worth telling apart? So only after forgetting both outer and inner does one rise above it all and gain everything." Cheng Xuanying likewise says: "喪 means to forget."
 ---
@@ -79,8 +87,14 @@ E: Ziqi said, "The great mass of the world breathes out, and its name is wind.
 N: 夫|ㄈㄨˊ|句首發語詞，引出議論，讀ㄈㄨˊ。|Sentence-opening particle that introduces a statement, read ㄈㄨˊ.
 N: 大塊|ㄉㄚˋ ㄎㄨㄞˋ|字面是「大的一團」。所指為何，見爭議說明。|"The great lump". Usage: see the dispute note for what it refers to.
 N: 噫氣|ㄧ ㄑㄧˋ|吐氣。教育部「噫氣」讀ㄧ ㄑㄧˋ，釋為「氣壅塞而忽通，即吐氣」，正引本句。《釋文》：「乙戒反」。|To breathe out, belch out air. Usage: the dictionary quotes this line.
-D: 「大塊」指什麼，古注不同。郭象說：「大塊者，無物也」，認為並沒有一個吐氣的東西，只是「氣塊然而自噫耳」；成玄英說：「大塊者，造物之名，亦自然之稱也」；《釋文》引司馬彪：「大朴之貌」，又說解者「或以為無，或以為元氣，或以為混成，或以為天」。所以「大塊」可以是虛無、元氣、天，或整個自然。後世注家說得更具體：宋代林希逸《莊子口義》解作「大塊，天地也」，褚伯秀《義海纂微》也傾向指天地之間；清代俞樾（郭慶藩《莊子集釋》引）駁古注，主張「大塊者，地也」，因為「塊」就是土塊，而這裡談的正是「地籟」，王先謙《莊子集解》採用此說。本書白話依成玄英，譯作「大自然」。
-DE: Early commentators disagree about what 大塊 "the great lump" is. Guo Xiang says: "the great lump is no thing": there is nothing that breathes out, only "breath that, lump-like, breathes out of itself." Cheng Xuanying says: "the great lump is a name for what makes things, and also a name for the self-so (nature)." The Shiwen quotes Sima Biao: "the look of the great unhewn," and reports that interpreters took it "as nothingness, as the primal breath, as the undivided whole, or as Heaven." So the great lump may be emptiness, primal breath, Heaven, or nature as a whole. Later commentators are more concrete: Lin Xiyi (Song) says "the great lump is heaven and earth," and Chu Boxiu (Song) likewise leans toward the space between heaven and earth. Yu Yue (Qing, quoted by Guo Qingfan) rejects the early readings: "the great lump is the earth," since 塊 is a clod of soil and the passage is about the flutes of earth; Wang Xianqian (Qing) adopts this. Our 白話 follows Cheng Xuanying and renders it 大自然 "nature".
+D: 「大塊」是無物、自然、天地，還是大地？
+D: 郭象說：「大塊者，無物也」，認為並沒有一個吐氣的東西，只是「氣塊然而自噫耳」；成玄英說：「大塊者，造物之名，亦自然之稱也」；《釋文》引司馬彪：「大朴之貌」，又說解者「或以為無，或以為元氣，或以為混成，或以為天」。所以「大塊」可以是虛無、元氣、天，或整個自然。
+D: 後世注家說得更具體：宋代林希逸《莊子口義》解作「大塊，天地也」，褚伯秀《義海纂微》也傾向指天地之間；清代俞樾（郭慶藩《莊子集釋》引）駁古注，主張「大塊者，地也」，因為「塊」就是土塊，而這裡談的正是「地籟」，王先謙《莊子集解》採用此說。
+D: 本書白話依成玄英，譯作「大自然」。
+DE: Is 大塊 "the great lump" no thing at all, nature, heaven and earth, or the earth?
+DE: Guo Xiang says: "the great lump is no thing": there is nothing that breathes out, only "breath that, lump-like, breathes out of itself." Cheng Xuanying says: "the great lump is a name for what makes things, and also a name for the self-so (nature)." The Shiwen quotes Sima Biao: "the look of the great unhewn," and reports that interpreters took it "as nothingness, as the primal breath, as the undivided whole, or as Heaven." So the great lump may be emptiness, primal breath, Heaven, or nature as a whole.
+DE: Later commentators are more concrete: Lin Xiyi (Song) says "the great lump is heaven and earth," and Chu Boxiu (Song) likewise leans toward the space between heaven and earth. Yu Yue (Qing, quoted by Guo Qingfan) rejects the early readings: "the great lump is the earth," since 塊 is a clod of soil and the passage is about the flutes of earth; Wang Xianqian (Qing) adopts this.
+DE: Our 白話 follows Cheng Xuanying and renders it 大自然 "nature".
 ---
 T: 是唯無作，作則萬竅怒呺。
 Z: ㄕˋ ㄨㄟˊ ㄨˊ ㄗㄨㄛˋ ㄗㄨㄛˋ ㄗㄜˊ ㄨㄢˋ ㄑㄧㄠˋ ㄋㄨˋ ㄏㄠˊ
@@ -112,8 +126,16 @@ N: 圈|ㄐㄩㄢˋ|關牲畜的欄圈。成疏：「圈，畜獸闌也。」《�
 N: 臼|ㄐㄧㄡˋ|舂米用的石臼，中間凹下。|A mortar for pounding grain.
 N: 洼|ㄨㄚ|異體字：洼 → 窪。深陷的水池。讀ㄨㄚ。「洼」和「窪」是同一個詞的兩種寫法，今天多寫「窪」（低窪、水窪）。教育部「洼」釋為「窪下有水的地方」。《釋文》引司馬彪：「若洼曲」；王先謙引宣穎：「洼，深池」。|Variant form: 洼 → 窪. A deep hollow holding water. Usage: the same word as modern 窪 in another spelling.
 N: 汙|ㄨ|低窪積水的地方。《釋文》：「音烏」，引司馬彪：「若汚下」。《註疏》經文作「污」。|A low, puddled place. Usage: read ㄨ.
-D: 「畏隹」的意思，古注不同。郭象說：「大風必所扇動也」，成玄英說：「畏佳，扇動之貌」，都指山林被大風吹得搖動起伏（《註疏》本作「佳」）。《釋文》引李頤：「畏隹，山阜貌」，指山林高低起伏的地勢；崔譔本「畏」字作「㟪」。前一說是風中的動態，後一說是地形。後世也分兩邊：宋代林希逸《莊子口義》說是「林木搖動之貌」，憨山德清也解作搖動；宋末元初羅勉道《南華真經循本》則解作山勢卷曲，清代王先謙《莊子集解》說「即㟪崔，猶崔巍」，指山高峻；近人奚侗（錢穆《莊子纂箋》引）更認為「林」是「陵」的誤字，「畏隹」就是「崔嵬」，整句說的是山陵高峻。本書白話依郭、成。
-DE: Early commentators disagree on 畏隹. Guo Xiang says it is "what a great wind is bound to fan into motion," and Cheng Xuanying says "畏佳 is the look of being fanned and shaken": both mean the mountain forest tossing and swaying in a great wind (their text has 佳). The Shiwen quotes Li Yi: "畏隹 is the look of hills and mounds," the rise and fall of the wooded heights; Cui Zhuan's text writes 畏 as 㟪. The first reading describes motion in the wind, the second a landform. Later readers also split. Lin Xiyi (Song) says "the look of trees swaying," and Hanshan Deqing (Ming) likewise takes it as swaying; Luo Miandao (late Song to early Yuan) takes it as the twisting of the mountains, and Wang Xianqian (Qing) says "it is 㟪崔, the same as 崔巍," high and craggy. The modern scholar Xi Tong (quoted in Qian Mu's Zhuangzi zuanjian) goes further: 林 "forest" is a miswriting of 陵 "hill" and 畏隹 is the same as 崔嵬 "towering," so the phrase describes high, steep hills. Our 白話 follows Guo and Cheng.
+D: 「畏隹」是山林被風吹動的樣子，還是山勢高低的樣子？
+D: 郭象說：「大風必所扇動也」，成玄英說：「畏佳，扇動之貌」，都指山林被大風吹得搖動起伏（《註疏》本作「佳」）。
+D: 《釋文》引李頤：「畏隹，山阜貌」，指山林高低起伏的地勢；崔譔本「畏」字作「㟪」。前一說是風中的動態，後一說是地形。
+D: 後世也分兩邊：宋代林希逸《莊子口義》說是「林木搖動之貌」，憨山德清也解作搖動；宋末元初羅勉道《南華真經循本》則解作山勢卷曲，清代王先謙《莊子集解》說「即㟪崔，猶崔巍」，指山高峻；近人奚侗（錢穆《莊子纂箋》引）更認為「林」是「陵」的誤字，「畏隹」就是「崔嵬」，整句說的是山陵高峻。
+D: 本書白話依郭、成。
+DE: Is 畏隹 the forest swaying in the wind, or the rise and fall of the hills?
+DE: Guo Xiang says it is "what a great wind is bound to fan into motion," and Cheng Xuanying says "畏佳 is the look of being fanned and shaken": both mean the mountain forest tossing and swaying in a great wind (their text has 佳).
+DE: The Shiwen quotes Li Yi: "畏隹 is the look of hills and mounds," the rise and fall of the wooded heights; Cui Zhuan's text writes 畏 as 㟪. The first reading describes motion in the wind, the second a landform.
+DE: Later readers also split. Lin Xiyi (Song) says "the look of trees swaying," and Hanshan Deqing (Ming) likewise takes it as swaying; Luo Miandao (late Song to early Yuan) takes it as the twisting of the mountains, and Wang Xianqian (Qing) says "it is 㟪崔, the same as 崔巍," high and craggy. The modern scholar Xi Tong (quoted in Qian Mu's Zhuangzi zuanjian) goes further: 林 "forest" is a miswriting of 陵 "hill" and 畏隹 is the same as 崔嵬 "towering," so the phrase describes high, steep hills.
+DE: Our 白話 follows Guo and Cheng.
 ---
 T: 激者，謞者，叱者，吸者，叫者，譹者，宎者，咬者，
 Z: ㄐㄧ ㄓㄜˇ ㄒㄩㄝˋ ㄓㄜˇ ㄔˋ ㄓㄜˇ ㄒㄧ ㄓㄜˇ ㄐㄧㄠˋ ㄓㄜˇ ㄏㄠˊ ㄓㄜˇ ㄧㄠˇ ㄓㄜˇ ㄐㄧㄠ ㄓㄜˇ
@@ -171,8 +193,16 @@ N: 咸|ㄒㄧㄢˊ|都、全。|All.
 N: 自取|ㄗˋ ㄑㄩˇ|自己取得、由自己決定。成疏：「自取，由自得也。」|To take of oneself; to come out as it does by itself.
 N: 怒者|ㄋㄨˋ ㄓㄜˇ|使它們奮起發聲的那一位。|The one who rouses them.
 N: 邪|ㄧㄝˊ|通假：邪 → 耶。句末疑問語氣詞，相當於「呢、嗎」。讀ㄧㄝˊ，不讀ㄒㄧㄝˊ。「邪」平常是「邪惡、不正」，跟語氣詞沒有意義關係，古書只是借它的聲音；後來語氣詞多寫作「耶」，兩字就分工了。教育部ㄧㄝˊ音下說「用於句末，表示疑問或感嘆的語氣」，同「耶」。本篇句末的「邪」全是這個用法。|Loan character: 邪 → 耶. Final question particle. Usage: read ㄧㄝˊ, not ㄒㄧㄝˊ (crooked, evil); 邪 is borrowed for its sound, and later texts write 耶. Every sentence-final 邪 in this chapter is this particle.
-D: 這句有兩個問題：「自己」還是「自已」，以及「怒者」究竟有沒有。郭象讀「自己」，說「自己而然，則謂之天然」，又說「誰主怒之使然哉」：末句是反問，背後並沒有主使者，現代學者牟宗三也這樣理解。司馬彪（郭慶藩《莊子集釋》引《文選》注）則讀「自已」：「已，止也，使各得其性而止」，清代王先謙《莊子集解》同樣解作風讓各孔竅自己停下。至於「怒者」，後世不少注家認為真有所指：宋代林希逸《莊子口義》說「吹之者造物也」；明代憨山德清說這一問是「要人識取真宰」；王先謙說答案就是「下文所謂『真君』」。這樣，末句就從否定主宰變成引人去尋找主宰。本書白話依郭象。
-DE: Two things are at issue: whether the text reads 自己 "of itself" or 自已 "stops of itself," and whether there is anyone who "rouses" the sounds. Guo Xiang reads 自己: "what is so of itself is called natural," and asks "who is in charge of rousing them and making them so?" For him the last question is rhetorical, and no one stands behind the sounds; the modern philosopher Mou Zongsan understands it the same way. Sima Biao (from notes to the Wenxuan quoted by Guo Qingfan) reads 自已: "已 means to stop: each is made to stop as its nature allows," and Wang Xianqian (Qing) also explains that the wind lets each hollow stop by itself. As for the one who rouses, many later commentators think someone is meant: Lin Xiyi (Song) says "what blows them is the maker of things"; Hanshan Deqing (Ming) says the question is asked so that "people will recognize the true ruler"; Wang Xianqian says the answer is "what is called the true lord below." The line then turns from denying a master to sending us in search of one. Our 白話 follows Guo Xiang.
+D: 這句有兩個問題：「自己」還是「自已」，以及「怒者」究竟有沒有。
+D: 郭象讀「自己」，說「自己而然，則謂之天然」，又說「誰主怒之使然哉」：末句是反問，背後並沒有主使者，現代學者牟宗三也這樣理解。
+D: 司馬彪（郭慶藩《莊子集釋》引《文選》注）則讀「自已」：「已，止也，使各得其性而止」，清代王先謙《莊子集解》同樣解作風讓各孔竅自己停下。
+D: 至於「怒者」，後世不少注家認為真有所指：宋代林希逸《莊子口義》說「吹之者造物也」；明代憨山德清說這一問是「要人識取真宰」；王先謙說答案就是「下文所謂『真君』」。這樣，末句就從否定主宰變成引人去尋找主宰。
+D: 本書白話依郭象。
+DE: Two things are at issue: whether the text reads 自己 "of itself" or 自已 "stops of itself," and whether there is anyone who "rouses" the sounds.
+DE: Guo Xiang reads 自己: "what is so of itself is called natural," and asks "who is in charge of rousing them and making them so?" For him the last question is rhetorical, and no one stands behind the sounds; the modern philosopher Mou Zongsan understands it the same way.
+DE: Sima Biao (from notes to the Wenxuan quoted by Guo Qingfan) reads 自已: "已 means to stop: each is made to stop as its nature allows," and Wang Xianqian (Qing) also explains that the wind lets each hollow stop by itself.
+DE: As for the one who rouses, many later commentators think someone is meant: Lin Xiyi (Song) says "what blows them is the maker of things"; Hanshan Deqing (Ming) says the question is asked so that "people will recognize the true ruler"; Wang Xianqian says the answer is "what is called the true lord below." The line then turns from denying a master to sending us in search of one.
+DE: Our 白話 follows Guo Xiang.
 C: 郭象：「夫天籟者，豈復別有一物哉？即眾竅比竹之屬，接乎有生之類，會而共成一天耳。」又說：「物皆自得之耳，誰主怒之使然哉。」天籟不是另一種聲音，而是萬物各自發聲、自然而然這件事本身，背後並沒有主使者。
 CE: Guo Xiang: "As for the flutes of Heaven, how could they be some other thing? They are simply the hollows, the bamboo pipes and the like, joined with all living kinds, which together make up one Heaven." And: "Things all attain it of themselves; who is there to rouse them and make them so?" The flutes of Heaven are not another sound but the very fact that each thing sounds of itself; no one stands behind it giving orders.
 
@@ -184,8 +214,18 @@ E: Great wisdom is broad and at ease; small wisdom picks and divides.
 N: 知|ㄓˋ|古今字：知 → 智。智慧、聰明。讀ㄓˋ，不讀ㄓ。「知道」和「智慧」本是一個詞分出來的兩個意思，早期都寫「知」；後來加「日」造出「智」，專管「智慧」，「知」就只留「知道」。這不是隨便借字，而是後起字分走了一個意思。《釋文》：「音智」；成疏也直接寫作「智惠寬大之人」「小智狹劣之人」。遇到「知」要先分辨：作名詞、前面有「大、小」或「其、之」時，多半讀ㄓˋ。|Older form: 知 → 智. Wisdom, cleverness. Usage: read ㄓˋ, not ㄓ (to know). 知 once covered both senses; 智 was later made from it for "wisdom". After 大, 小, 其 or 之 it is usually the noun.
 N: 閑閑|ㄒㄧㄢˊ ㄒㄧㄢˊ|寬廣從容的樣子。成疏：「閑閑，寬裕也。」《釋文》引簡文帝：「廣博之貌」。教育部釋為「廣闊博大的樣子」，正引本句。|Broad and unhurried.
 N: 間間|ㄐㄧㄢ ㄐㄧㄢ|細細分別、處處區隔的樣子。成疏：「間間，分別也。」《釋文》作「閒閒」，釋為有所間隔分別。教育部「閒閒」讀ㄐㄧㄢ ㄐㄧㄢ，釋為「有所分別」，注明「也作間間」。|Discriminating, dividing everything up. Usage: read ㄐㄧㄢ ㄐㄧㄢ, not ㄒㄧㄢˊ.
-D: 這兩句是褒大知、貶小知，還是兩種都批評，看法不同。成玄英認為大知「率性虛淡，無是無非」，小知「有取有捨」，一高一低；宋代林希逸《莊子口義》也說大知「從容自得」、小知斤斤計較。郭象只說這是「知之不同」，不評高下。宋末元初羅勉道《南華真經循本》把「閑閑」解作處處設防：「防閑又防閑」；明代憨山德清《莊子內篇註》也把「閑」解作防人越界的柵欄，並說兩種知「皆小知，乃世俗之知耳」，大知一樣受批評。「間間」一詞，清代俞樾（郭慶藩《莊子集釋》引）另解作窺伺：「謂好覗察人也」，王先謙從之。本書白話依成玄英。
-DE: Readers disagree whether these lines praise great wisdom and fault small wisdom, or fault both. Cheng Xuanying says great wisdom "follows its nature, empty and plain, with no right and no wrong," while small wisdom "picks and discards": one is high, the other low. Lin Xiyi (Song) also calls great wisdom "at ease and content" and small wisdom calculating. Guo Xiang says only that this is "how kinds of knowing differ," without ranking them. Luo Miandao (late Song to early Yuan) takes 閑閑 as being on guard everywhere, "fencing off and fencing off again"; Hanshan Deqing (Ming) likewise explains 閑 as a railing that keeps people from overstepping, and says both kinds "are small knowing, merely the knowing of the world," so great wisdom is criticized too. For 間間, Yu Yue (Qing, quoted by Guo Qingfan) proposes "to spy": "it means being fond of prying into others," and Wang Xianqian (Qing) follows him. Our 白話 follows Cheng Xuanying.
+D: 這兩句是褒大知、貶小知，還是兩種都批評？
+D: 成玄英認為大知「率性虛淡，無是無非」，小知「有取有捨」，一高一低；宋代林希逸《莊子口義》也說大知「從容自得」、小知斤斤計較。
+D: 郭象只說這是「知之不同」，不評高下。
+D: 宋末元初羅勉道《南華真經循本》把「閑閑」解作處處設防：「防閑又防閑」；明代憨山德清《莊子內篇註》也把「閑」解作防人越界的柵欄，並說兩種知「皆小知，乃世俗之知耳」，大知一樣受批評。
+D: 「間間」一詞，清代俞樾（郭慶藩《莊子集釋》引）另解作窺伺：「謂好覗察人也」，王先謙從之。
+D: 本書白話依成玄英。
+DE: Do these lines praise great wisdom and fault small wisdom, or fault both?
+DE: Cheng Xuanying says great wisdom "follows its nature, empty and plain, with no right and no wrong," while small wisdom "picks and discards": one is high, the other low. Lin Xiyi (Song) also calls great wisdom "at ease and content" and small wisdom calculating.
+DE: Guo Xiang says only that this is "how kinds of knowing differ," without ranking them.
+DE: Luo Miandao (late Song to early Yuan) takes 閑閑 as being on guard everywhere, "fencing off and fencing off again"; Hanshan Deqing (Ming) likewise explains 閑 as a railing that keeps people from overstepping, and says both kinds "are small knowing, merely the knowing of the world," so great wisdom is criticized too.
+DE: For 間間, Yu Yue (Qing, quoted by Guo Qingfan) proposes "to spy": "it means being fond of prying into others," and Wang Xianqian (Qing) follows him.
+DE: Our 白話 follows Cheng Xuanying.
 C: 成玄英：「夫智惠寬大之人，率性虛淡，無是無非；小智狹劣之人，性靈褊促，有取有拾。」大智沒有是非要守，所以從容；小智忙著取捨，所以處處分別。
 CE: Cheng Xuanying: "People of broad, great wisdom follow their nature, empty and plain, without right or wrong; people of narrow, small wisdom are cramped in spirit, always taking this and discarding that." Great wisdom has no right and wrong to defend, so it is at ease; small wisdom is busy choosing, so it divides everything.
 ---
@@ -195,8 +235,16 @@ B: 大言論氣勢猛烈，小言論瑣碎嘮叨。
 E: Great words blaze; small words chatter.
 N: 炎炎|ㄧㄢˊ ㄧㄢˊ|或通假：炎 → 淡。兩種讀法。照原字讀ㄧㄢˊ，是氣勢猛烈，像火燃燒，本書依此。若照通假讀，「炎」是「淡」：大言平淡無味，不分是非。「淡」以「炎」作聲旁，所以兩字能互通。證據在《釋文》：「又音談。李作淡，徒濫反」，並引李頤解作「同是非也」。成玄英則說「炎炎，猛烈也」，不改字。見爭議說明。|Possible loan: 炎 → 淡. Blazing, forceful. Usage: this book reads the character as written, with Cheng Xuanying; Li Yi's text had 淡 (bland), which contains 炎 as its phonetic, making great words flavourless instead.
 N: 詹詹|ㄓㄢ ㄓㄢ|話多而瑣碎。成疏：「詹詹，詞費也。」《釋文》引李頤：「小辯之貌」，又說「崔本作閻」。教育部釋為「話多而瑣碎的樣子」，正引本句。|Talkative and petty.
-D: 「炎炎」的字和義都有異說。成玄英：「炎炎，猛烈也」，說大言「由如猛火炎燎原野，清蕩無遺」；《釋文》引簡文帝：「美盛貌」。但李頤本作「淡」（「徒濫反」），解作「同是非也」，即大言平淡，不分是非。依前說，大言像火一樣有力；依李頤，大言反而平淡無味。後世多從火焰義，但褒貶不一：宋代林希逸《莊子口義》說「有光輝也」，是好話；宋末元初羅勉道《南華真經循本》說是「爍人貌」，明代憨山德清說這種言論氣焰薰人、「使不敢犯」，則是批評；清代王先謙也說「有氣焰」。本書白話依成玄英。
-DE: Both the wording and the meaning of 炎炎 are disputed. Cheng Xuanying: "炎炎 means fierce," and great words are "like a fierce fire blazing across the plains, sweeping everything clean"; the Shiwen quotes Emperor Jianwen: "the look of splendor and abundance." But Li Yi's text has 淡 "bland" instead, which he explains as "making right and wrong the same": great words are plain and do not take sides. On the first reading great words are forceful like fire; on Li Yi's they are flat and mild. Later commentators mostly keep the sense of flame but judge it differently: for Lin Xiyi (Song) it is praise, "having radiance"; Luo Miandao (late Song to early Yuan) says "the look of scorching people," and Hanshan Deqing (Ming) says such talk smokes people out "so that they dare not offend," which is criticism; Wang Xianqian (Qing) also says "having a fiery air." Our 白話 follows Cheng Xuanying.
+D: 「炎炎」是猛烈、光輝，還是平淡？
+D: 成玄英：「炎炎，猛烈也」，說大言「由如猛火炎燎原野，清蕩無遺」；《釋文》引簡文帝：「美盛貌」。
+D: 但李頤本作「淡」（「徒濫反」），解作「同是非也」，即大言平淡，不分是非。依前說，大言像火一樣有力；依李頤，大言反而平淡無味。
+D: 後世多從火焰義，但褒貶不一：宋代林希逸《莊子口義》說「有光輝也」，是好話；宋末元初羅勉道《南華真經循本》說是「爍人貌」，明代憨山德清說這種言論氣焰薰人、「使不敢犯」，則是批評；清代王先謙也說「有氣焰」。
+D: 本書白話依成玄英。
+DE: Is 炎炎 fierce or radiant like fire, or is it "bland"?
+DE: Cheng Xuanying: "炎炎 means fierce," and great words are "like a fierce fire blazing across the plains, sweeping everything clean"; the Shiwen quotes Emperor Jianwen: "the look of splendor and abundance."
+DE: But Li Yi's text has 淡 "bland" instead, which he explains as "making right and wrong the same": great words are plain and do not take sides. On the first reading great words are forceful like fire; on Li Yi's they are flat and mild.
+DE: Later commentators mostly keep the sense of flame but judge it differently: for Lin Xiyi (Song) it is praise, "having radiance"; Luo Miandao (late Song to early Yuan) says "the look of scorching people," and Hanshan Deqing (Ming) says such talk smokes people out "so that they dare not offend," which is criticism; Wang Xianqian (Qing) also says "having a fiery air."
+DE: Our 白話 follows Cheng Xuanying.
 ---
 T: 其寐也魂交，其覺也形開。
 Z: ㄑㄧˊ ㄇㄟˋ ㄧㄝˇ ㄏㄨㄣˊ ㄐㄧㄠ ㄑㄧˊ ㄐㄩㄝˊ ㄧㄝˇ ㄒㄧㄥˊ ㄎㄞ
@@ -305,8 +353,14 @@ E: Enough, enough! Morning and evening we come by them: this must be how they ar
 N: 已|ㄧˇ|停止。成疏：「已，止也。」「已乎已乎」＝算了吧、罷了。|To stop. Usage: 已乎已乎 = "enough, let it be".
 N: 旦暮|ㄉㄢˋ ㄇㄨˋ|早晚，指時時刻刻。《釋文》：「本又作莫」。|Morning and evening; all the time.
 N: 所由以生|ㄙㄨㄛˇ ㄧㄡˊ ㄧˇ ㄕㄥ|賴以產生的根由。郭象只注一句：「言其自生。」|That from which they arise. Usage: Guo Xiang says only that they arise of themselves.
-D: 「旦暮得此」的「此」指什麼，早期和後世的理解不同。郭象只注「言其自生」：這些情態早晚出現，都是自己產生的，背後沒有根源。後世注家多把「此」看成那個根源本身：北宋呂惠卿（褚伯秀《義海纂微》引）說這要「以心契之」；宋代林希逸《莊子口義》說「此者，造物也。這一『此』字甚重」；明代憨山德清說這個字暗中點出「真宰」；清代王先謙《莊子集解》說「此者，生之根也」，人在早晚俯仰之間就可能悟得它。依郭象，這句是說不必再追問；依後世，則是說萬物所由以生的根源可以在朝夕之間領悟。本書白話依郭象。
-DE: Early and later readers understand 此 "this" in 旦暮得此 differently. Guo Xiang notes only "this says they arise of themselves": these moods come morning and evening, produced by themselves, with no source behind them. Later commentators mostly take "this" as the source itself. Lü Huiqing (Northern Song, quoted by Chu Boxiu) says one must "match it with the mind"; Lin Xiyi (Song) says "this is the maker of things; this word 'this' carries great weight"; Hanshan Deqing (Ming) says the word quietly points to the "true ruler"; Wang Xianqian (Qing) says "this is the root of life," which one may come to see between a morning and an evening. For Guo Xiang the line says there is nothing further to ask; for the later readers it says that what things live from can be grasped any day. Our 白話 follows Guo Xiang.
+D: 「旦暮得此」的「此」是這些情態，還是它們產生的根源？
+D: 郭象只注「言其自生」：這些情態早晚出現，都是自己產生的，背後沒有根源。
+D: 後世注家多把「此」看成那個根源本身：北宋呂惠卿（褚伯秀《義海纂微》引）說這要「以心契之」；宋代林希逸《莊子口義》說「此者，造物也。這一『此』字甚重」；明代憨山德清說這個字暗中點出「真宰」；清代王先謙《莊子集解》說「此者，生之根也」，人在早晚俯仰之間就可能悟得它。依郭象，這句是說不必再追問；依後世，則是說萬物所由以生的根源可以在朝夕之間領悟。
+D: 本書白話依郭象。
+DE: Is 此 "this" in 旦暮得此 these moods, or the source they come from?
+DE: Guo Xiang notes only "this says they arise of themselves": these moods come morning and evening, produced by themselves, with no source behind them.
+DE: Later commentators mostly take "this" as the source itself. Lü Huiqing (Northern Song, quoted by Chu Boxiu) says one must "match it with the mind"; Lin Xiyi (Song) says "this is the maker of things; this word 'this' carries great weight"; Hanshan Deqing (Ming) says the word quietly points to the "true ruler"; Wang Xianqian (Qing) says "this is the root of life," which one may come to see between a morning and an evening. For Guo Xiang the line says there is nothing further to ask; for the later readers it says that what things live from can be grasped any day.
+DE: Our 白話 follows Guo Xiang.
 ---
 T: 非彼無我，非我無所取，是亦近矣，而不知其所為使。
 Z: ㄈㄟ ㄅㄧˇ ㄨˊ ㄨㄛˇ ㄈㄟ ㄨㄛˇ ㄨˊ ㄙㄨㄛˇ ㄑㄩˇ ㄕˋ ㄧˋ ㄐㄧㄣˋ ㄧˇ ㄦˊ ㄅㄨˋ ㄓ ㄑㄧˊ ㄙㄨㄛˇ ㄨㄟˊ ㄕˇ
@@ -315,8 +369,16 @@ E: Without that there would be no me; without me there would be nothing to recei
 N: 彼|ㄅㄧˇ|那個。郭象、成玄英都說：「彼，自然也。」後世或指造物、真宰，或指上文喜怒哀樂等情態（近人朱桂曜），見爭議說明。|That. Usage: "the self-so" (nature) for Guo Xiang and Cheng Xuanying; the maker of things or true ruler for many later commentators; the feelings just listed for the modern scholar Zhu Guiyao. See the dispute note.
 N: 取|ㄑㄩˇ|取得、稟受。成疏：「取，稟受也。」|To take, receive.
 N: 所為使|ㄙㄨㄛˇ ㄨㄟˊ ㄕˇ|是什麼在主使、被什麼役使。「為」讀ㄨㄟˊ，表被動。|What makes it so. Usage: 為 marks the passive here.
-D: 「彼」指什麼，決定了整句的意思。郭象、成玄英都說：「彼，自然也」：沒有自然就沒有我。後世注家多往主宰的方向解：宋代林希逸《莊子口義》說「言非造物則我不能如此」，宋末元初羅勉道也說是造物；明代憨山德清《莊子內篇註》說是「真宰」；清代宣穎（王先謙《莊子集解》引）說「彼，即上之『此』也」，承接上句「旦暮得此」。近人朱桂曜《莊子內篇證補》則認為「彼」指上文「喜怒哀樂，慮嘆變慹，姚佚啟態」這些心理現象。依這一說，句子講的是情緒與「我」互相依存：沒有它們就沒有我，沒有我它們也無從顯現。本書白話依郭、成。
-DE: What 彼 "that" refers to decides the meaning of the whole line. Guo Xiang and Cheng Xuanying both say "彼 is the self-so (nature)": without nature there is no me. Later commentators mostly lean toward a master: Lin Xiyi (Song) says "without the maker of things I could not be like this," and Luo Miandao (late Song to early Yuan) also names the maker; Hanshan Deqing (Ming) says it is the "true ruler"; Xuan Ying (Qing, quoted by Wang Xianqian) says "彼 is the 此 above," linking it to "morning and evening we come by this." The modern scholar Zhu Guiyao instead holds that 彼 means the states of mind just listed, "joy and anger, sorrow and delight …." On this reading the line says that moods and self depend on each other: without them no me, without me nowhere for them to appear. Our 白話 follows Guo and Cheng.
+D: 「彼」是自然，是造物或真宰，還是上文的種種心情？
+D: 郭象、成玄英都說：「彼，自然也」：沒有自然就沒有我。
+D: 後世注家多往主宰的方向解：宋代林希逸《莊子口義》說「言非造物則我不能如此」，宋末元初羅勉道也說是造物；明代憨山德清《莊子內篇註》說是「真宰」；清代宣穎（王先謙《莊子集解》引）說「彼，即上之『此』也」，承接上句「旦暮得此」。
+D: 近人朱桂曜《莊子內篇證補》則認為「彼」指上文「喜怒哀樂，慮嘆變慹，姚佚啟態」這些心理現象。依這一說，句子講的是情緒與「我」互相依存：沒有它們就沒有我，沒有我它們也無從顯現。
+D: 本書白話依郭、成。
+DE: Is 彼 "that" nature, a maker or true ruler, or the moods listed above?
+DE: Guo Xiang and Cheng Xuanying both say "彼 is the self-so (nature)": without nature there is no me.
+DE: Later commentators mostly lean toward a master: Lin Xiyi (Song) says "without the maker of things I could not be like this," and Luo Miandao (late Song to early Yuan) also names the maker; Hanshan Deqing (Ming) says it is the "true ruler"; Xuan Ying (Qing, quoted by Wang Xianqian) says "彼 is the 此 above," linking it to "morning and evening we come by this."
+DE: The modern scholar Zhu Guiyao instead holds that 彼 means the states of mind just listed, "joy and anger, sorrow and delight …." On this reading the line says that moods and self depend on each other: without them no me, without me nowhere for them to appear.
+DE: Our 白話 follows Guo and Cheng.
 C: 郭象：「凡物云云，皆自爾耳，非相為使也，故任之而理自至矣。」萬物都是自己如此，並非互相役使，所以放任它們，條理自然就到了。
 CE: Guo Xiang: "All the many things are simply so of themselves; they do not drive one another, so if we leave them be, order comes of itself." Things are as they are by themselves, not because something makes them so.
 ---
@@ -327,8 +389,16 @@ E: It seems there is a true ruler, yet we just cannot find a trace of it.
 N: 真宰|ㄓㄣ ㄗㄞˇ|真正的主宰。教育部「真宰」正引本句。|A true ruler, a real master.
 N: 特|ㄊㄜˋ|只是、偏偏。《釋文》引崔譔：「特辭也」。|Just, merely.
 N: 朕|ㄓㄣˋ|或通假：朕 → 眹。跡象、徵兆。讀ㄓㄣˋ。這裡不是「我」。教育部「朕」本有「徵兆、預兆」一義，所以照原字讀也通。《釋文》這裡寫「眹」，引李頤：「兆也」；教育部「眹」釋為「預兆、跡象」，引的正是本句，並注明通「朕」。兩字同音。成疏用「朕迹」解釋。|Possible loan: 朕 → 眹. A trace, a sign. Usage: not the pronoun "I" here. 朕 can itself mean "sign, omen", so it works as written; the Shiwen has the homophone 眹 (sign, omen), and the dictionary treats the two as interchangeable.
-D: 究竟有沒有「真宰」，是這一篇的大問題。郭象認為沒有：去找真宰的痕跡「而亦終不得，則明物皆自然，無使物然也」。後世注家多半認為有，只是無形：北宋王雱《南華真經新傳》說「真宰者，至道之妙，宰制造化者也」；宋代林希逸《莊子口義》說「真宰，造物也」，但「不敢以為實有」；明代憨山德清說「真宰在人身中，本來無形」，是每個人該認取的真主人。現代學者陳鼓應把它解作真正的自我；近人朱桂曜也認為真有其物，相當於西方哲學所說的靈魂。本書白話照字面譯出「好像有」，注疏依郭象。
-DE: Whether there really is a "true ruler" is one of the great questions of this chapter. Guo Xiang says no: one looks for its traces "and in the end cannot find them, which makes clear that things are all so of themselves and nothing makes them so." Most later commentators say yes, only it has no form: Wang Pang (Northern Song) says "the true ruler is the mystery of the utmost Way, which governs creation"; Lin Xiyi (Song) says "the true ruler is the maker of things," though Zhuangzi "does not dare to take it as really existing"; Hanshan Deqing (Ming) says "the true ruler is within the human body and has no form of its own," the real master each of us should recognize. Among modern scholars, Chen Guying takes it as the real self, and Zhu Guiyao also thinks it truly exists, as the counterpart of what Western philosophy calls the soul. Our 白話 keeps to the letter, "it seems there is"; the commentary note follows Guo Xiang.
+D: 究竟有沒有「真宰」？這是本篇的大問題。
+D: 郭象認為沒有：去找真宰的痕跡「而亦終不得，則明物皆自然，無使物然也」。
+D: 後世注家多半認為有，只是無形：北宋王雱《南華真經新傳》說「真宰者，至道之妙，宰制造化者也」；宋代林希逸《莊子口義》說「真宰，造物也」，但「不敢以為實有」；明代憨山德清說「真宰在人身中，本來無形」，是每個人該認取的真主人。
+D: 現代學者陳鼓應把它解作真正的自我；近人朱桂曜也認為真有其物，相當於西方哲學所說的靈魂。
+D: 本書白話照字面譯出「好像有」，注疏依郭象。
+DE: Is there really a "true ruler"? This is one of the great questions of the chapter.
+DE: Guo Xiang says no: one looks for its traces "and in the end cannot find them, which makes clear that things are all so of themselves and nothing makes them so."
+DE: Most later commentators say yes, only it has no form: Wang Pang (Northern Song) says "the true ruler is the mystery of the utmost Way, which governs creation"; Lin Xiyi (Song) says "the true ruler is the maker of things," though Zhuangzi "does not dare to take it as really existing"; Hanshan Deqing (Ming) says "the true ruler is within the human body and has no form of its own," the real master each of us should recognize.
+DE: Among modern scholars, Chen Guying takes it as the real self, and Zhu Guiyao also thinks it truly exists, as the counterpart of what Western philosophy calls the soul.
+DE: Our 白話 keeps to the letter, "it seems there is"; the commentary note follows Guo Xiang.
 C: 郭象：「起索真宰之朕迹，而亦終不得，則明物皆自然，無使物然也。」去找主宰的痕跡始終找不到，正好說明萬物都是自然而然，沒有誰使它們如此。
 CE: Guo Xiang: "We set out to look for traces of a true ruler and never find any; this shows that all things are so of themselves, and nothing makes them so." The failure to find a ruler is itself the lesson.
 ---
@@ -338,8 +408,16 @@ B: 它能運行，這已經可以確信，卻看不見它的形體；它有實�
 E: That it acts is already certain, yet its shape is not seen; it is real but has no form.
 N: 已信|ㄧˇ ㄒㄧㄣˋ|已經可以確信。見爭議說明。|Already confirmed. Usage: see the dispute note.
 N: 情|ㄑㄧㄥˊ|實情、實在（不是「感情」）。|Reality, the real facts (not "feeling").
-D: 這一句底本與《南華真經註疏》經文不同：註疏本作「可行己信」。郭象解作「今夫行者，信己可得行也」，成玄英說「信己而用，可意而行」：人只要相信自己就能行動，不必依靠外物。依底本的「已」，則是「（它的作用）能夠運行，這一點已經可以確信」。兩字只差一筆，意思卻是「相信自己」與「已經可信」之別。後世主要注家也都讀「已信」，並認為說的是真宰：宋代林希逸《莊子口義》說「已信者，甚實也」；明代憨山德清說「信有真實之體可信」；清代王先謙《莊子集解》說「可運動者，已信能之，而不見運動我之形」。本書白話依底本。
-DE: The base text and the text in the Nanhua zhenjing zhushu differ here: the latter reads 可行己信, with 己 "oneself" instead of 已 "already." Guo Xiang explains: "whoever walks trusts that he himself can walk," and Cheng Xuanying: "trusting himself he puts it to use, and goes as he intends": one acts simply by trusting oneself, with no need of anything outside. With the base text's 已, the line means "that it works is already certain." The two characters differ by one stroke, but the sense moves between "trusting oneself" and "already proven." The main later commentators also read 已信 and take the subject to be the true ruler: Lin Xiyi (Song) says "已信 means quite real"; Hanshan Deqing (Ming) says "there truly is a real substance that can be trusted"; Wang Xianqian (Qing) says "that it can move me is already certain, yet I do not see the form of what moves me." Our 白話 follows the base text.
+D: 這裡說的是「已信」，已經可以確信，還是「己信」，相信自己？
+D: 這一句底本與《南華真經註疏》經文不同：註疏本作「可行己信」。郭象解作「今夫行者，信己可得行也」，成玄英說「信己而用，可意而行」：人只要相信自己就能行動，不必依靠外物。
+D: 依底本的「已」，則是「（它的作用）能夠運行，這一點已經可以確信」。兩字只差一筆，意思卻是「相信自己」與「已經可信」之別。
+D: 後世主要注家也都讀「已信」，並認為說的是真宰：宋代林希逸《莊子口義》說「已信者，甚實也」；明代憨山德清說「信有真實之體可信」；清代王先謙《莊子集解》說「可運動者，已信能之，而不見運動我之形」。
+D: 本書白話依底本。
+DE: Does the line say 已信 "already certain", or 己信 "trusting oneself"?
+DE: The base text and the text in the Nanhua zhenjing zhushu differ here: the latter reads 可行己信, with 己 "oneself" instead of 已 "already." Guo Xiang explains: "whoever walks trusts that he himself can walk," and Cheng Xuanying: "trusting himself he puts it to use, and goes as he intends": one acts simply by trusting oneself, with no need of anything outside.
+DE: With the base text's 已, the line means "that it works is already certain." The two characters differ by one stroke, but the sense moves between "trusting oneself" and "already proven."
+DE: The main later commentators also read 已信 and take the subject to be the true ruler: Lin Xiyi (Song) says "已信 means quite real"; Hanshan Deqing (Ming) says "there truly is a real substance that can be trusted"; Wang Xianqian (Qing) says "that it can move me is already certain, yet I do not see the form of what moves me."
+DE: Our 白話 follows the base text.
 ---
 T: 百骸九竅六藏，賅而存焉，吾誰與為親？
 Z: ㄅㄞˇ ㄏㄞˊ ㄐㄧㄡˇ ㄑㄧㄠˋ ㄌㄧㄡˋ ㄗㄤˋ ㄍㄞ ㄦˊ ㄘㄨㄣˊ ㄧㄢ ㄨˊ ㄕㄟˊ ㄩˇ ㄨㄟˊ ㄑㄧㄣ
@@ -374,8 +452,16 @@ B: 還是它們輪流做君主和臣子呢？其中應該有一個真正的君�
 E: Or do they take turns as ruler and subject? Surely there is a true lord present among them.
 N: 遞|ㄉㄧˋ|輪流、交替。《釋文》：「音弟」。|In turn, alternately.
 N: 真君|ㄓㄣ ㄐㄩㄣ|真正的君主，即上文的「真宰」。教育部釋為「主宰者」，正引本句。|A true lord; the same as the true ruler above.
-D: 這一句是肯定還是設問，古注不同。成玄英先說：「直置忘懷，無勞措意，此即真君妙道，存乎其中矣」，即有真君存在；又列一說：「真君即前之真宰也……故假設疑問，以明無有真君也」，認為這是反問，要說明根本沒有真君。郭象只說：「任之而自爾，則非偽也」，真君不過是萬物任其自然的那份真實。後世注家多採肯定的讀法：宋代林希逸《莊子口義》說「造物為真君」；明代憨山德清說「既有真君在我，而人何不自求之耶」；清代王先謙《莊子集解》說「然有真君在焉。即上『真宰』也」。現代學者陳鼓應也認為真君、真宰同義，都指真實的自我。本書標點依底本作陳述句，白話依成玄英的前一說。
-DE: Early readers disagree whether this line states or asks. Cheng Xuanying first says: "Simply let it be and forget about it, without straining the mind: this is the true lord, the wondrous Way, present within." So there is a true lord. He then gives another view: "The true lord is the true ruler mentioned earlier … so the question is posed only to show that there is no true lord," taking the line as a rhetorical question. Guo Xiang says only: "Let them be and they are so of themselves; then nothing is false," so the "true lord" is simply the genuineness of things left to themselves. Later commentators mostly take the line as affirming a true lord: Lin Xiyi (Song) says "the maker of things is the true lord"; Hanshan Deqing (Ming) says "since there is a true lord in me, why do people not seek it themselves?"; Wang Xianqian (Qing) says "yet there is a true lord there: it is the 'true ruler' above." The modern scholar Chen Guying also treats true lord and true ruler as synonyms for the real self. Our punctuation follows the base text (a statement), and our 白話 follows Cheng's first reading.
+D: 這一句是說有真君，還是反問，說沒有真君？
+D: 成玄英先說：「直置忘懷，無勞措意，此即真君妙道，存乎其中矣」，即有真君存在；又列一說：「真君即前之真宰也……故假設疑問，以明無有真君也」，認為這是反問，要說明根本沒有真君。
+D: 郭象只說：「任之而自爾，則非偽也」，真君不過是萬物任其自然的那份真實。
+D: 後世注家多採肯定的讀法：宋代林希逸《莊子口義》說「造物為真君」；明代憨山德清說「既有真君在我，而人何不自求之耶」；清代王先謙《莊子集解》說「然有真君在焉。即上『真宰』也」。現代學者陳鼓應也認為真君、真宰同義，都指真實的自我。
+D: 本書標點依底本作陳述句，白話依成玄英的前一說。
+DE: Does this line say that there is a true lord, or is it a rhetorical question that denies it?
+DE: Cheng Xuanying first says: "Simply let it be and forget about it, without straining the mind: this is the true lord, the wondrous Way, present within." So there is a true lord. He then gives another view: "The true lord is the true ruler mentioned earlier … so the question is posed only to show that there is no true lord," taking the line as a rhetorical question.
+DE: Guo Xiang says only: "Let them be and they are so of themselves; then nothing is false," so the "true lord" is simply the genuineness of things left to themselves.
+DE: Later commentators mostly take the line as affirming a true lord: Lin Xiyi (Song) says "the maker of things is the true lord"; Hanshan Deqing (Ming) says "since there is a true lord in me, why do people not seek it themselves?"; Wang Xianqian (Qing) says "yet there is a true lord there: it is the 'true ruler' above." The modern scholar Chen Guying also treats true lord and true ruler as synonyms for the real self.
+DE: Our punctuation follows the base text (a statement), and our 白話 follows Cheng's first reading.
 ---
 T: 如求得其情與不得，無益損乎其真。
 Z: ㄖㄨˊ ㄑㄧㄡˊ ㄉㄜˊ ㄑㄧˊ ㄑㄧㄥˊ ㄩˇ ㄅㄨˋ ㄉㄜˊ ㄨˊ ㄧˋ ㄙㄨㄣˇ ㄏㄨ ㄑㄧˊ ㄓㄣ
@@ -432,8 +518,16 @@ E: Is human life truly as blind as this? Or am I alone blind, while others are n
 N: 固|ㄍㄨˋ|本來。|Originally, by nature.
 N: 芒|ㄇㄤˊ|通假：芒 → 茫。迷茫、昏昧。讀ㄇㄤˊ。「芒」本指草木或穀物上的細刺，跟「迷茫」無關，因為和「茫」同音而借用；今天寫「茫」。成疏：「芒，昧闇也」；《釋文》「又音亡」，解作「芒昧也」。古注只解釋意思，沒有直接舉出「茫」字，這是由文意判斷的。又引簡文帝：「芒，同也」，是另一種解法。本句三個「芒」都是這個意思。|Loan character: 芒 → 茫. Muddled, in the dark. Usage: 芒 (the bristle on grain) is written for the homophone 茫 (vague, lost). All three in this sentence are the same.
 N: 其|ㄑㄧˊ|還是、抑或（表選擇的疑問語氣）。|Or (introduces an alternative question).
-D: 「芒」和「其我獨芒」怎麼理解，郭、成明顯不同。郭象說：「凡此上事，皆不知其所以然而然」，又說「萬物雖異，至於生不由知，則未有不同者也，故天下莫不芒也」：「芒」只是不知道自己為何如此，人人皆然，並非缺點。成玄英則說：「芒，昧闇也」，又說「莊子體道真人，智用明達，俯同塵俗，故云而我獨芒」，認為莊子本來明達，只是謙稱自己也迷昧，並明言「郭注稍乖，今不依用」。後世注家多不從郭象，而把「芒」當作應該醒悟的昏昧：北宋陳祥道（褚伯秀《義海纂微》引）說「芒者人也，不芒者天也」，天生的本心不芒，是人自己弄昏的；宋代林希逸《莊子口義》說「芒芒然，無見識也」，這一問是要喚醒人；清代王先謙也引成玄英的解釋。本書白話依郭象，把「芒」理解為人人都有的不知其所以然。
-DE: Guo Xiang and Cheng Xuanying clearly part ways on 芒 "blind, in the dark" and on "am I alone blind." Guo Xiang says: "All the things above become so without knowing why they are so," and "though the ten thousand things differ, in that their living does not come from knowing, none is different; so everything in the world is in the dark." For him 芒 just means not knowing why one is as one is; everyone is like this, and it is no fault. Cheng Xuanying says: "芒 means dim and dark," and "Zhuangzi, a true person who embodies the Way, clear and penetrating in wisdom, stoops to share the dust of the world, and so says 'am I alone blind'": Zhuangzi in fact sees clearly and only humbly counts himself among the confused. Cheng says outright: "Guo's note is a little off; I do not follow it here." Later commentators mostly leave Guo Xiang and take 芒 as a confusion one should wake from: Chen Xiangdao (Northern Song, quoted by Chu Boxiu) says "being in the dark is man's part; not being in the dark is Heaven's," so the inborn mind is clear and people cloud it themselves; Lin Xiyi (Song) says "dim, dim, without insight," and hears the question as a wake-up call; Wang Xianqian (Qing) also quotes Cheng's gloss. Our 白話 follows Guo Xiang, taking 芒 as the not-knowing-why that everyone shares.
+D: 「芒」是人人都有的不知其所以然，還是應該醒悟的昏昧？
+D: 郭象說：「凡此上事，皆不知其所以然而然」，又說「萬物雖異，至於生不由知，則未有不同者也，故天下莫不芒也」：「芒」只是不知道自己為何如此，人人皆然，並非缺點。
+D: 成玄英則說：「芒，昧闇也」，又說「莊子體道真人，智用明達，俯同塵俗，故云而我獨芒」，認為莊子本來明達，只是謙稱自己也迷昧，並明言「郭注稍乖，今不依用」。
+D: 後世注家多不從郭象，而把「芒」當作應該醒悟的昏昧：北宋陳祥道（褚伯秀《義海纂微》引）說「芒者人也，不芒者天也」，天生的本心不芒，是人自己弄昏的；宋代林希逸《莊子口義》說「芒芒然，無見識也」，這一問是要喚醒人；清代王先謙也引成玄英的解釋。
+D: 本書白話依郭象，把「芒」理解為人人都有的不知其所以然。
+DE: Is 芒 "in the dark" a not-knowing that everyone shares, or a confusion one should wake from?
+DE: Guo Xiang says: "All the things above become so without knowing why they are so," and "though the ten thousand things differ, in that their living does not come from knowing, none is different; so everything in the world is in the dark." For him 芒 just means not knowing why one is as one is; everyone is like this, and it is no fault.
+DE: Cheng Xuanying says: "芒 means dim and dark," and "Zhuangzi, a true person who embodies the Way, clear and penetrating in wisdom, stoops to share the dust of the world, and so says 'am I alone blind'": Zhuangzi in fact sees clearly and only humbly counts himself among the confused. Cheng says outright: "Guo's note is a little off; I do not follow it here."
+DE: Later commentators mostly leave Guo Xiang and take 芒 as a confusion one should wake from: Chen Xiangdao (Northern Song, quoted by Chu Boxiu) says "being in the dark is man's part; not being in the dark is Heaven's," so the inborn mind is clear and people cloud it themselves; Lin Xiyi (Song) says "dim, dim, without insight," and hears the question as a wake-up call; Wang Xianqian (Qing) also quotes Cheng's gloss.
+DE: Our 白話 follows Guo Xiang, taking 芒 as the not-knowing-why that everyone shares.
 ---
 T: 夫隨其成心而師之，誰獨且無師乎？
 Z: ㄈㄨˊ ㄙㄨㄟˊ ㄑㄧˊ ㄔㄥˊ ㄒㄧㄣ ㄦˊ ㄕ ㄓ ㄕㄟˊ ㄉㄨˊ ㄑㄧㄝˇ ㄨˊ ㄕ ㄏㄨ
@@ -442,8 +536,18 @@ E: If we follow the formed mind and take it as our teacher, who is without a tea
 N: 成心|ㄔㄥˊ ㄒㄧㄣ|已經形成的心。教育部釋為「成見，對人事存有主觀的見解」，正引本句；郭、成的不同理解見爭議說明。|The formed mind. Usage: today 成心 means "a preconceived view"; on Guo Xiang's and Cheng Xuanying's readings see the dispute note.
 N: 師|ㄕ|以……為老師、效法。|To take as one's teacher.
 N: 獨且|ㄉㄨˊ ㄑㄧㄝˇ|偏偏會、難道會。|Could it be that… alone.
-D: 「成心」的評價，郭、成正好相反，整句的意思也因此不同。郭象：「夫心之足以制一身之用者，謂之成心。人自師其成心，則人各自有師矣。人各自有師，故付之而自當。」成心是足以主導一身的心，人人都有自己的老師，任它去就各自妥當。成玄英：「夫域情滯著，執一家之偏見者，謂之成心」，成心是偏見，世人都奉偏見為老師，句子成了批評。後世的分歧更大。一派把成心抬得比郭象更高：北宋呂惠卿說是「吾所受於天」的心；宋代林希逸《莊子口義》說是「天理渾然而無不備者」；明代憨山德清說是「現成本有之真心」。另一派同於成玄英：褚伯秀《義海纂微》認為成心正是是非分別萌生的地方，「不可以善言之」；清代郭嵩燾（郭慶藩《莊子集釋》引）說是「先入而為之主」的是非；現代學者馮友蘭、陳鼓應也都解作成見、偏見。本書白話依郭象，把「成心」譯作中性的「已經形成的心」。
-DE: Guo Xiang and Cheng Xuanying judge the "formed mind" in opposite ways, and so the line means different things. Guo Xiang: "The mind that is sufficient to govern the workings of one's whole body is called the formed mind. People take their own formed mind as teacher, so everyone has a teacher. Since everyone has a teacher, leave them to it and each will be right." On this reading the formed mind is a sufficient guide that everyone has. Cheng Xuanying: "Feeling fenced in and stuck, clinging to one school's partial view: this is called the formed mind." For him it is prejudice, which everyone takes as teacher, and the line becomes a criticism. Later readers split even further. One side ranks the formed mind higher than Guo Xiang did: Lü Huiqing (Northern Song) calls it the mind "I received from Heaven"; Lin Xiyi (Song) "Heaven's pattern, whole and lacking nothing"; Hanshan Deqing (Ming) "the true mind, ready-made and originally ours." The other side agrees with Cheng Xuanying: Chu Boxiu (Song) says it is exactly where distinctions of right and wrong sprout and "cannot be spoken of as good"; Guo Songtao (Qing, quoted by Guo Qingfan) says it is right and wrong that "entered first and became master"; and the modern scholars Feng Youlan and Chen Guying also read it as preconception, bias. Our 白話 follows Guo Xiang and renders 成心 neutrally as "the mind already formed."
+D: 「成心」是人人可以依靠的心，還是偏見？
+D: 郭象：「夫心之足以制一身之用者，謂之成心。人自師其成心，則人各自有師矣。人各自有師，故付之而自當。」成心是足以主導一身的心，人人都有自己的老師，任它去就各自妥當。
+D: 成玄英：「夫域情滯著，執一家之偏見者，謂之成心」，成心是偏見，世人都奉偏見為老師，句子成了批評。
+D: 後世的分歧更大。一派把成心抬得比郭象更高：北宋呂惠卿說是「吾所受於天」的心；宋代林希逸《莊子口義》說是「天理渾然而無不備者」；明代憨山德清說是「現成本有之真心」。
+D: 另一派同於成玄英：褚伯秀《義海纂微》認為成心正是是非分別萌生的地方，「不可以善言之」；清代郭嵩燾（郭慶藩《莊子集釋》引）說是「先入而為之主」的是非；現代學者馮友蘭、陳鼓應也都解作成見、偏見。
+D: 本書白話依郭象，把「成心」譯作中性的「已經形成的心」。
+DE: Is the "formed mind" a guide that everyone has, or is it prejudice?
+DE: Guo Xiang: "The mind that is sufficient to govern the workings of one's whole body is called the formed mind. People take their own formed mind as teacher, so everyone has a teacher. Since everyone has a teacher, leave them to it and each will be right." On this reading the formed mind is a sufficient guide that everyone has.
+DE: Cheng Xuanying: "Feeling fenced in and stuck, clinging to one school's partial view: this is called the formed mind." For him it is prejudice, which everyone takes as teacher, and the line becomes a criticism.
+DE: Later readers split even further. One side ranks the formed mind higher than Guo Xiang did: Lü Huiqing (Northern Song) calls it the mind "I received from Heaven"; Lin Xiyi (Song) "Heaven's pattern, whole and lacking nothing"; Hanshan Deqing (Ming) "the true mind, ready-made and originally ours."
+DE: The other side agrees with Cheng Xuanying: Chu Boxiu (Song) says it is exactly where distinctions of right and wrong sprout and "cannot be spoken of as good"; Guo Songtao (Qing, quoted by Guo Qingfan) says it is right and wrong that "entered first and became master"; and the modern scholars Feng Youlan and Chen Guying also read it as preconception, bias.
+DE: Our 白話 follows Guo Xiang and renders 成心 neutrally as "the mind already formed."
 ---
 T: 奚必知代而心自取者有之，愚者與有焉。
 Z: ㄒㄧ ㄅㄧˋ ㄓ ㄉㄞˋ ㄦˊ ㄒㄧㄣ ㄗˋ ㄑㄩˇ ㄓㄜˇ ㄧㄡˇ ㄓ ㄩˊ ㄓㄜˇ ㄩˋ ㄧㄡˇ ㄧㄢ
@@ -460,8 +564,20 @@ B: 還沒形成成見就已經有了是非，這就好比今天動身去越國�
 E: To have right and wrong before the mind is formed is like setting out for Yue today and arriving yesterday.
 N: 今日適越|ㄐㄧㄣ ㄖˋ ㄕˋ ㄩㄝˋ|今天動身到越國去。「適」＝往。越國在今浙江一帶，從中原去路途遙遠。|Leaving for Yue today. Usage: 適 = "to go to"; Yue lay far to the southeast.
 N: 昔|ㄒㄧˊ|或通假：昔 → 夕。昨天。讀ㄒㄧˊ，本書依這個讀法。《釋文》引崔譔：「昔，夕也」，則把「昔」當作「夕」：今天出發，傍晚就到。兩字聲音相近，教育部「昔」也有「夜晚」一義，注明通「夕」（讀音仍是ㄒㄧˊ）。向秀、郭象、成玄英都不改字，作「昨日」解。見爭議說明。|Possible loan: 昔 → 夕. Yesterday. Usage: read as written, with Xiang Xiu, Guo Xiang and Cheng Xuanying; Cui Zhuan took it as 夕 (evening), so that one leaves today and arrives by nightfall.
-D: 「昔」字有兩解。《釋文》引向秀：「昔者昨日之謂也」，成玄英也說「今朝發途，昨日何由至哉」，即今天出發、昨天到達，是不可能的事。《釋文》又引崔譔：「昔，夕也」，讀作今天出發、傍晚就到，強調快得不合常理。郭象：「今日適越，昨日何由至哉？」與向秀相同。整句的用意也有兩讀。郭象說：「未成乎心，是非何由生哉？」沒有成心而有是非，根本不可能。後世把成心當作好的心，讀法就變了：明代憨山德清說這是指人還沒悟到「本有之真心」就自立是非；清代王先謙《莊子集解》說是「未成凝一之心，妄起意見」，像還沒動身就自誇已到。王先謙又指出，〈天下〉記惠施等辯者有「今日適越而昔來」的命題，莊子借來作比喻。本書白話依向、郭、成。
-DE: 昔 has two readings. The Shiwen quotes Xiang Xiu: "昔 means yesterday," and Cheng Xuanying likewise says "setting out this morning, how could one have arrived yesterday?": leaving today and arriving yesterday, which is impossible. The Shiwen also quotes Cui Zhuan: "昔 means evening," reading "leave today and arrive this evening," which stresses an impossible speed. Guo Xiang: "Going to Yue today, how could one have arrived yesterday?", agreeing with Xiang Xiu. The point of the whole sentence is also read in two ways. Guo Xiang says: "If nothing is formed in the mind, where would right and wrong come from?" Right and wrong without a formed mind is simply impossible. Those who later took the formed mind as something good read it differently: Hanshan Deqing (Ming) says it describes people who set up right and wrong before awakening to "the true mind they originally have"; Wang Xianqian (Qing) says "they have not yet formed a single, collected mind and recklessly raise opinions," like boasting of arrival before setting out. Wang also points out that the Tianxia chapter lists "going to Yue today and arriving in the past" among the theses of Hui Shi and the debaters, which Zhuangzi borrows here as a comparison. Our 白話 follows Xiang, Guo and Cheng.
+D: 這裡有兩個問題：「昔」是昨天還是傍晚，整句又是什麼用意。
+D: 先說「昔」。《釋文》引向秀：「昔者昨日之謂也」，成玄英也說「今朝發途，昨日何由至哉」，即今天出發、昨天到達，是不可能的事。郭象：「今日適越，昨日何由至哉？」與向秀相同。
+D: 《釋文》又引崔譔：「昔，夕也」，讀作今天出發、傍晚就到，強調快得不合常理。
+D: 再說整句的用意。郭象說：「未成乎心，是非何由生哉？」沒有成心而有是非，根本不可能。
+D: 後世把成心當作好的心，讀法就變了：明代憨山德清說這是指人還沒悟到「本有之真心」就自立是非；清代王先謙《莊子集解》說是「未成凝一之心，妄起意見」，像還沒動身就自誇已到。
+D: 王先謙又指出，〈天下〉記惠施等辯者有「今日適越而昔來」的命題，莊子借來作比喻。
+D: 本書白話依向、郭、成。
+DE: There are two questions: whether 昔 is "yesterday" or "evening", and what the whole sentence is meant to say.
+DE: First, 昔. The Shiwen quotes Xiang Xiu: "昔 means yesterday," and Cheng Xuanying likewise says "setting out this morning, how could one have arrived yesterday?": leaving today and arriving yesterday, which is impossible. Guo Xiang: "Going to Yue today, how could one have arrived yesterday?", agreeing with Xiang Xiu.
+DE: The Shiwen also quotes Cui Zhuan: "昔 means evening," reading "leave today and arrive this evening," which stresses an impossible speed.
+DE: Next, the point of the sentence. Guo Xiang says: "If nothing is formed in the mind, where would right and wrong come from?" Right and wrong without a formed mind is simply impossible.
+DE: Those who later took the formed mind as something good read it differently: Hanshan Deqing (Ming) says it describes people who set up right and wrong before awakening to "the true mind they originally have"; Wang Xianqian (Qing) says "they have not yet formed a single, collected mind and recklessly raise opinions," like boasting of arrival before setting out.
+DE: Wang also points out that the Tianxia chapter lists "going to Yue today and arriving in the past" among the theses of Hui Shi and the debaters, which Zhuangzi borrows here as a comparison.
+DE: Our 白話 follows Xiang, Guo and Cheng.
 ---
 T: 是以無有為有。無有為有，雖有神禹，且不能知，吾獨且奈何哉？
 Z: ㄕˋ ㄧˇ ㄨˊ ㄧㄡˇ ㄨㄟˊ ㄧㄡˇ ㄨˊ ㄧㄡˇ ㄨㄟˊ ㄧㄡˇ ㄙㄨㄟ ㄧㄡˇ ㄕㄣˊ ㄩˇ ㄑㄧㄝˇ ㄅㄨˋ ㄋㄥˊ ㄓ ㄨˊ ㄉㄨˊ ㄑㄧㄝˇ ㄋㄞˋ ㄏㄜˊ ㄗㄞ
@@ -543,8 +659,16 @@ B: 想要肯定他們所否定的、否定他們所肯定的，不如用「明�
 E: If you want to affirm what they deny and deny what they affirm, nothing is better than using clarity (letting each side shed light on the other).
 N: 莫若|ㄇㄛˋ ㄖㄨㄛˋ|不如、沒有比……更好。|Nothing is better than.
 N: 以明|ㄧˇ ㄇㄧㄥˊ|或通假：以 → 已。用「明」。「以」照原字讀，本書依此。現代學者樓宇烈把「以」讀作同音的「已」（停止），「以明」便是不再用智巧。這是本篇反覆出現的關鍵語，見爭議說明。|Possible loan: 以 → 已. "Using clarity". Usage: this book reads 以 as written; the modern scholar Lou Yulie reads it as its homophone 已 (to stop), so that 以明 means giving up cleverness. A key phrase that recurs in this chapter; see the dispute note.
-D: 「以明」是本篇最有名的難題。郭象說：「欲明無是無非，則莫若還以儒墨反覆相明」，成玄英同樣說「無過還用彼我，反覆相明」：讓儒墨互相照見，是非自然抵消。唐以前的注家在這裡並無異說。從宋代起，多數人把「明」解作一種超出是非的明白：北宋呂惠卿（褚伯秀《義海纂微》引）說「明者，復命知常之謂也」；林希逸《莊子口義》說「明者，天理也」；羅勉道說是知道真宰所在；清代王先謙《莊子集解》說「莫若即以本然之明照之」。現代學者勞思光、陳鼓應沿著這條路，解作用虛靜清明的心去觀照。清代郭嵩燾（郭慶藩《莊子集釋》引）仍主張互相照明，但認為是拿彼此各自明白的道理來對證，並說「郭注誤」；現代學者樓宇烈則把「以」讀作「已」（停止），「以明」是不再用智巧。本書白話依郭象、成玄英，譯作用「明」，即讓雙方反過來互相照明。
-DE: 以明 is the most famous puzzle of this chapter. Guo Xiang says: "To make clear that there is no right and no wrong, nothing is better than turning the Confucians and Mohists back on each other so that each makes the other clear." Cheng Xuanying likewise says "nothing beats turning that and this back on each other so that each makes the other clear": let the two sides light each other up, and their rights and wrongs cancel out. The commentators up to the Tang show no disagreement here. From the Song on, most readers take 明 as an insight that stands above right and wrong: Lü Huiqing (Northern Song, quoted by Chu Boxiu) says "clarity means returning to one's destiny and knowing the constant"; Lin Xiyi (Song) says "clarity is Heaven's pattern"; Luo Miandao (late Song to early Yuan) says it is knowing where the true ruler is; Wang Xianqian (Qing) says "nothing is better than to illuminate it with one's original clarity." The modern scholars Lao Sze-kwang and Chen Guying go the same way: looking on with an empty, still, clear mind. Guo Songtao (Qing, quoted by Guo Qingfan) keeps the idea of mutual light, but as checking what each side sees clearly against the other, and says "Guo Xiang's note is mistaken." The modern scholar Lou Yulie reads 以 as 已 "to stop," so that 以明 means giving up the use of cleverness. Our 白話 follows Guo Xiang and Cheng Xuanying: "using clarity," that is, letting the two sides shed light on each other.
+D: 「以明」是讓雙方互相照明，還是用一種超出是非的明白？這是本篇最有名的難題。
+D: 郭象說：「欲明無是無非，則莫若還以儒墨反覆相明」，成玄英同樣說「無過還用彼我，反覆相明」：讓儒墨互相照見，是非自然抵消。唐以前的注家在這裡並無異說。
+D: 從宋代起，多數人把「明」解作一種超出是非的明白：北宋呂惠卿（褚伯秀《義海纂微》引）說「明者，復命知常之謂也」；林希逸《莊子口義》說「明者，天理也」；羅勉道說是知道真宰所在；清代王先謙《莊子集解》說「莫若即以本然之明照之」。現代學者勞思光、陳鼓應沿著這條路，解作用虛靜清明的心去觀照。
+D: 清代郭嵩燾（郭慶藩《莊子集釋》引）仍主張互相照明，但認為是拿彼此各自明白的道理來對證，並說「郭注誤」；現代學者樓宇烈則把「以」讀作「已」（停止），「以明」是不再用智巧。
+D: 本書白話依郭象、成玄英，譯作用「明」，即讓雙方反過來互相照明。
+DE: Does 以明 mean letting the two sides light each other up, or using an insight that stands above right and wrong? It is the most famous puzzle of this chapter.
+DE: Guo Xiang says: "To make clear that there is no right and no wrong, nothing is better than turning the Confucians and Mohists back on each other so that each makes the other clear." Cheng Xuanying likewise says "nothing beats turning that and this back on each other so that each makes the other clear": let the two sides light each other up, and their rights and wrongs cancel out. The commentators up to the Tang show no disagreement here.
+DE: From the Song on, most readers take 明 as an insight that stands above right and wrong: Lü Huiqing (Northern Song, quoted by Chu Boxiu) says "clarity means returning to one's destiny and knowing the constant"; Lin Xiyi (Song) says "clarity is Heaven's pattern"; Luo Miandao (late Song to early Yuan) says it is knowing where the true ruler is; Wang Xianqian (Qing) says "nothing is better than to illuminate it with one's original clarity." The modern scholars Lao Sze-kwang and Chen Guying go the same way: looking on with an empty, still, clear mind.
+DE: Guo Songtao (Qing, quoted by Guo Qingfan) keeps the idea of mutual light, but as checking what each side sees clearly against the other, and says "Guo Xiang's note is mistaken." The modern scholar Lou Yulie reads 以 as 已 "to stop," so that 以明 means giving up the use of cleverness.
+DE: Our 白話 follows Guo Xiang and Cheng Xuanying: "using clarity," that is, letting the two sides shed light on each other.
 ---
 T: 物無非彼，物無非是，自彼則不見，自知則知之。
 Z: ㄨˋ ㄨˊ ㄈㄟ ㄅㄧˇ ㄨˋ ㄨˊ ㄈㄟ ㄕˋ ㄗˋ ㄅㄧˇ ㄗㄜˊ ㄅㄨˋ ㄐㄧㄢˋ ㄗˋ ㄓ ㄗㄜˊ ㄓ ㄓ
@@ -572,8 +696,14 @@ B: 即使如此，剛生就是剛死，剛死就是剛生；剛認可就是剛�
 E: Even so, just as there is life there is death, and just as there is death there is life; just as a thing is acceptable it is unacceptable, and just as it is unacceptable it is acceptable.
 N: 雖然|ㄙㄨㄟ ㄖㄢˊ|即使如此。「雖」＝即使，「然」＝這樣，不是現代的轉折連詞。|"Even so". Usage: 雖 "although" + 然 "so"; not the modern conjunction "although".
 N: 方|ㄈㄤ|正當……的時候。|Just as, at the very moment that.
-D: 這裡的「生」和「死」是不是真的指生死，早期和後世看法不同。郭象說：「夫死生之變，猶春秋冬夏四時行耳」，直接當作人的生死來講。宋代林希逸《莊子口義》則說，這是造出「方生」這個詞「來做譬喻」：有生必有死，就像有可必有不可；明代憨山德清也說是拿生死來比是非。清代王先謙《莊子集解》更明白反駁：「其說隨生隨滅，隨滅隨生，浮游無定。郭以此言死生之變，非是。」生滅的是「彼」「是」這些說法。本書白話照字面譯，兩種讀法都容得下；注疏依郭象。
-DE: Early and later readers disagree whether "life" and "death" here are meant literally. Guo Xiang says "the change between death and life is only like the passing of the four seasons," taking it directly as human life and death. Lin Xiyi (Song) says that Zhuangzi coins the word 方生 "to serve as a comparison": life must bring death, just as "acceptable" must bring "unacceptable"; Hanshan Deqing (Ming) also says that right and wrong are being compared to life and death. Wang Xianqian (Qing) contradicts Guo outright: "These claims perish as soon as they arise and arise as soon as they perish, drifting and never settled. Guo takes this as speaking of the change of death and life; that is wrong." What arises and perishes are the claims of "that" and "this." Our 白話 is literal and leaves room for both; the commentary note follows Guo Xiang.
+D: 這裡的「生」和「死」是真的指生死，還是比喻？
+D: 郭象說：「夫死生之變，猶春秋冬夏四時行耳」，直接當作人的生死來講。
+D: 宋代林希逸《莊子口義》則說，這是造出「方生」這個詞「來做譬喻」：有生必有死，就像有可必有不可；明代憨山德清也說是拿生死來比是非。清代王先謙《莊子集解》更明白反駁：「其說隨生隨滅，隨滅隨生，浮游無定。郭以此言死生之變，非是。」生滅的是「彼」「是」這些說法。
+D: 本書白話照字面譯，兩種讀法都容得下；注疏依郭象。
+DE: Are "life" and "death" here meant literally, or as a comparison?
+DE: Guo Xiang says "the change between death and life is only like the passing of the four seasons," taking it directly as human life and death.
+DE: Lin Xiyi (Song) says that Zhuangzi coins the word 方生 "to serve as a comparison": life must bring death, just as "acceptable" must bring "unacceptable"; Hanshan Deqing (Ming) also says that right and wrong are being compared to life and death. Wang Xianqian (Qing) contradicts Guo outright: "These claims perish as soon as they arise and arise as soon as they perish, drifting and never settled. Guo takes this as speaking of the change of death and life; that is wrong." What arises and perishes are the claims of "that" and "this."
+DE: Our 白話 is literal and leaves room for both; the commentary note follows Guo Xiang.
 C: 郭象：「夫死生之變，猶春秋冬夏四時行耳。故死生之狀雖異，其於各安所遇，一也。」生死像四季輪轉，形態不同，各自安於所遇卻是一樣的。
 CE: Guo Xiang: "The changes of death and life are like the four seasons, spring, autumn, winter and summer, going their round. So though death and life look different, in each resting in what it meets they are one."
 ---
@@ -584,8 +714,16 @@ E: Following right brings wrong; following wrong brings right. So the sage does 
 N: 由|ㄧㄡˊ|經由、走這條路。|To go by, take this road.
 N: 照之于天|ㄓㄠˋ ㄓ ㄩˊ ㄊㄧㄢ|異體字：于 → 於。用天（自然）來照見它。「于」和「於」是同一個介詞的兩種寫法，在這裡意思一樣，今天用「於」；教育部「于」的「在」義注明同「於」，讀ㄩˊ。成疏：「天，自然也。」|Variant form: 于 → 於. To light it up by Heaven, by what is naturally so. Usage: 于 and 於 are two spellings of the same preposition.
 N: 因是|ㄧㄣ ㄕˋ|順著這個、因任事物的本然。這是本篇的關鍵語，下文一再出現。|Going along with this, following things as they are. Usage: a key phrase that recurs in the chapter.
-D: 末句「亦因是也」的「因是」，是專門的主張，還是普通的「因為這樣」，看法不同。郭象說聖人「因天下之是非而自無是非也」，是順著事物去；宋代林希逸《莊子口義》說是「因其所是而是之」；明代焦竑《莊子翼》說「因之一字，老莊之要旨」；清代林雲銘甚至認為「因是」就是全篇的主旨。另一派讀得平淡：清代王先謙《莊子集解》說「是，此也」，蘇輿說「猶言職是故也」，即聖人不走是非的路，就是因為這個緣故。近人王叔岷《莊子校詮》也指出，這個「因是」承接上句「照之于天」，與前面「因是因非」的「因是」意思不同。英國漢學家葛瑞漢（A. C. Graham）則把「因是」看作隨情況而定的「是」，與固執認定的「為是」相對。本書白話依郭象，譯作「順著事物本來的樣子」。
-DE: Is the 因是 in the closing 亦因是也 a doctrine of its own, or just an ordinary "because of this"? Guo Xiang says the sage "goes along with the world's rights and wrongs and has no right or wrong of his own": he follows things. Lin Xiyi (Song) says he "affirms them by what they affirm"; Jiao Hong (Ming) says "the one word 因, going along, is the essence of Laozi and Zhuangzi"; Lin Yunming (Qing) even holds that 因是 is the theme of the whole chapter. Others read it plainly: Wang Xianqian (Qing) says "是 means this," and Su Yu (Qing) says "it is like saying: for this very reason," so the line only says why the sage does not take the road of right and wrong. The modern scholar Wang Shumin points out that this 因是 refers back to "lets Heaven shine on it" and differs in meaning from the 因是 of 因是因非 above. The British sinologist A. C. Graham treats 因是 as a "this is it" that shifts with circumstances, opposed to 為是, a "this is it" fixed by decree. Our 白話 follows Guo Xiang: "going along with things as they are."
+D: 末句「亦因是也」的「因是」，是專門的主張，還是普通的「因為這樣」？
+D: 郭象說聖人「因天下之是非而自無是非也」，是順著事物去；宋代林希逸《莊子口義》說是「因其所是而是之」；明代焦竑《莊子翼》說「因之一字，老莊之要旨」；清代林雲銘甚至認為「因是」就是全篇的主旨。
+D: 另一派讀得平淡：清代王先謙《莊子集解》說「是，此也」，蘇輿說「猶言職是故也」，即聖人不走是非的路，就是因為這個緣故。近人王叔岷《莊子校詮》也指出，這個「因是」承接上句「照之于天」，與前面「因是因非」的「因是」意思不同。
+D: 英國漢學家葛瑞漢（A. C. Graham）則把「因是」看作隨情況而定的「是」，與固執認定的「為是」相對。
+D: 本書白話依郭象，譯作「順著事物本來的樣子」。
+DE: Is the 因是 in the closing 亦因是也 a doctrine of its own, or just an ordinary "because of this"?
+DE: Guo Xiang says the sage "goes along with the world's rights and wrongs and has no right or wrong of his own": he follows things. Lin Xiyi (Song) says he "affirms them by what they affirm"; Jiao Hong (Ming) says "the one word 因, going along, is the essence of Laozi and Zhuangzi"; Lin Yunming (Qing) even holds that 因是 is the theme of the whole chapter.
+DE: Others read it plainly: Wang Xianqian (Qing) says "是 means this," and Su Yu (Qing) says "it is like saying: for this very reason," so the line only says why the sage does not take the road of right and wrong. The modern scholar Wang Shumin points out that this 因是 refers back to "lets Heaven shine on it" and differs in meaning from the 因是 of 因是因非 above.
+DE: The British sinologist A. C. Graham treats 因是 as a "this is it" that shifts with circumstances, opposed to 為是, a "this is it" fixed by decree.
+DE: Our 白話 follows Guo Xiang: "going along with things as they are."
 C: 郭象：「夫懷豁者，因天下之是非而自無是非也。」心胸開闊的人順著天下的是非，自己卻沒有是非。
 CE: Guo Xiang: "One whose heart is open goes along with the world's rights and wrongs and has no right and wrong of his own."
 ---
@@ -654,8 +792,14 @@ B: 天地就是一根手指，萬物就是一匹馬。
 E: Heaven and earth are one finger; the ten thousand things are one horse.
 N: 一指|ㄧ ㄓˇ|一根手指。成疏：「天地雖大，一指可以蔽之；萬物雖多，一馬可以理盡。」|One finger.
 N: 馬|ㄇㄚˇ|或通假：馬 → 碼。馬。本書照字面讀；依成玄英則是計數的籌碼。見爭議說明。|Possible loan: 馬 → 碼. Horse. Usage: or a gaming counter, if one follows Cheng Xuanying; see the disputed note.
-D: 「指」和「馬」指什麼，說法不一。郭象、成玄英都把「指」當手指；「馬」，成玄英說是「戲籌」，即遊戲時計數的籌碼。《釋文》引崔譔：「指百體之一體，馬萬物之一物」，即手指是身體的一部分，馬是萬物中的一物，都只是隨手舉的例子。另一說認為這裡針對名家公孫龍的〈指物論〉、〈白馬論〉。就本書所查，最早提出的是北宋陳景元（號碧虛，褚伯秀《義海纂微》引），他指出從司馬彪到唐代名家都以為這是莊子自創的比喻，其實公孫龍的〈白馬〉、〈指物〉二論「有白馬非馬而指非指」的說法；宋末元初羅勉道也說本篇多處是在質問公孫龍，近代章太炎也說這個比喻是要破公孫龍的論點。依這一說，「指」是指稱、概念，「馬」是「白馬非馬」的馬。後世也有人仍從舊說：宋代林希逸把「馬」解作博戲的籌碼，清代王先謙《莊子集解》說一個取自身體、一個取自外物。本書白話照字面作手指和馬，與郭象、崔譔相合。
-DE: What 指 and 馬 refer to is disputed. Guo Xiang and Cheng Xuanying both take 指 as a finger; Cheng says 馬 is a "game tally," a counter used for scoring in games. The Shiwen quotes Cui Zhuan: "a finger is one part of the hundred parts of the body; a horse is one thing among the ten thousand things," so both are just handy examples. Another view is that the passage answers the logician Gongsun Long's essays "On Pointing and Things" (指物論) and "On the White Horse" (白馬論). The earliest this book has found saying so is Chen Jingyuan (Northern Song, called Bixu, quoted by Chu Boxiu): from Sima Biao to the famous scholars of the Tang everyone had thought the image was Zhuangzi's own invention, but Gongsun Long's two essays already have the claims that "a white horse is not a horse and a pointer is not a pointer." Luo Miandao (late Song to early Yuan) also says that much of the chapter is questioning Gongsun Long, and the modern scholar Zhang Taiyan also says that the image is meant to refute Gongsun Long. On this reading 指 means "pointing, designation, concept" and 馬 is the horse of "a white horse is not a horse." Others stayed with the older view: Lin Xiyi (Song) takes 馬 as a gaming counter, and Wang Xianqian (Qing) says one example is taken from the body and one from things outside. Our 白話 keeps the literal "finger" and "horse," in line with Guo Xiang and Cui Zhuan.
+D: 「指」和「馬」是隨手舉的例子，還是針對公孫龍的論點？
+D: 郭象、成玄英都把「指」當手指；「馬」，成玄英說是「戲籌」，即遊戲時計數的籌碼。《釋文》引崔譔：「指百體之一體，馬萬物之一物」，即手指是身體的一部分，馬是萬物中的一物，都只是隨手舉的例子。後世也有人這樣講：宋代林希逸把「馬」解作博戲的籌碼，清代王先謙《莊子集解》說一個取自身體、一個取自外物。
+D: 另一說認為這裡針對名家公孫龍的〈指物論〉、〈白馬論〉。就本書所查，最早提出的是北宋陳景元（號碧虛，褚伯秀《義海纂微》引），他指出從司馬彪到唐代名家都以為這是莊子自創的比喻，但公孫龍的〈白馬〉、〈指物〉二論「有白馬非馬而指非指」的說法；宋末元初羅勉道也說本篇多處是在質問公孫龍，近代章太炎也說這個比喻是要破公孫龍的論點。依這一說，「指」是指稱、概念，「馬」是「白馬非馬」的馬。
+D: 本書白話照字面作手指和馬，與郭象、崔譔相合。
+DE: Are 指 and 馬 just handy examples, or an answer to Gongsun Long?
+DE: Guo Xiang and Cheng Xuanying both take 指 as a finger; Cheng says 馬 is a "game tally," a counter used for scoring in games. The Shiwen quotes Cui Zhuan: "a finger is one part of the hundred parts of the body; a horse is one thing among the ten thousand things," so both are just handy examples. Some later readers also explain it in this way: Lin Xiyi (Song) takes 馬 as a gaming counter, and Wang Xianqian (Qing) says one example is taken from the body and one from things outside.
+DE: Another view is that the passage answers the logician Gongsun Long's essays "On Pointing and Things" (指物論) and "On the White Horse" (白馬論). The earliest this book has found saying so is Chen Jingyuan (Northern Song, called Bixu, quoted by Chu Boxiu): from Sima Biao to the famous scholars of the Tang everyone had thought the image was Zhuangzi's own invention, but Gongsun Long's two essays already have the claims that "a white horse is not a horse and a pointer is not a pointer." Luo Miandao (late Song to early Yuan) also says that much of the chapter is questioning Gongsun Long, and the modern scholar Zhang Taiyan also says that the image is meant to refute Gongsun Long. On this reading 指 means "pointing, designation, concept" and 馬 is the horse of "a white horse is not a horse."
+DE: Our 白話 keeps the literal "finger" and "horse," in line with Guo Xiang and Cui Zhuan.
 ---
 T: 可乎可，不可乎不可。
 Z: ㄎㄜˇ ㄏㄨ ㄎㄜˇ ㄅㄨˋ ㄎㄜˇ ㄏㄨ ㄅㄨˋ ㄎㄜˇ
@@ -672,8 +816,14 @@ E: The Way comes about by being walked; things are so by being called so.
 N: 行|ㄒㄧㄥˊ|行走、運行。|To walk, travel, move.
 N: 謂|ㄨㄟˋ|稱呼、叫做。|To call, name.
 N: 然|ㄖㄢˊ|如此、這樣；作動詞用，「是這樣」。|So, thus; as a verb, "to be so".
-D: 「道」是大道，還是道路，早期和後世理解不同。郭象說「道無不成也」，把它當作大道；宋代林希逸《莊子口義》也說「道無精粗，行之即成」，宋末元初羅勉道則說道本來沒有名稱，人去實行才有了「道」這個名。清代宣穎（王先謙《莊子集解》引）說「道，路也」；王先謙進一步說，這就是《孟子》所說的路因人走而成，「為下句取譬，與理道無涉」：路是人走出來的，同樣，事物的名稱也是人叫出來的。本書白話依郭象，譯作在運行中成就的「道」；英文 "being walked" 則兩義都容得下。
-DE: Early and later readers disagree whether 道 is the Way or simply a road. Guo Xiang says "the Way completes everything," taking it as the great Way; Lin Xiyi (Song) also says "the Way knows no fine or coarse; practice it and it is complete," and Luo Miandao (late Song to early Yuan) says that the Way has no name in itself and gets the name 道 when people practice it. Xuan Ying (Qing, quoted by Wang Xianqian) says "道 is a road"; Wang Xianqian adds that this is Mencius's remark that a path is made by use, "a comparison for the next clause, with nothing to do with the Way": roads are made by people walking them, and in the same way the names of things are made by people using them. Our 白話 follows Guo Xiang and speaks of the Way completed in its working; the English "being walked" leaves room for both.
+D: 「道」是大道，還是道路？
+D: 郭象說「道無不成也」，把它當作大道；宋代林希逸《莊子口義》也說「道無精粗，行之即成」，宋末元初羅勉道則說道本來沒有名稱，人去實行才有了「道」這個名。
+D: 清代宣穎（王先謙《莊子集解》引）說「道，路也」；王先謙進一步說，這就是《孟子》所說的路因人走而成，「為下句取譬，與理道無涉」：路是人走出來的，同樣，事物的名稱也是人叫出來的。
+D: 本書白話依郭象，譯作在運行中成就的「道」；英文 "being walked" 則兩義都容得下。
+DE: Is 道 the Way, or simply a road?
+DE: Guo Xiang says "the Way completes everything," taking it as the great Way; Lin Xiyi (Song) also says "the Way knows no fine or coarse; practice it and it is complete," and Luo Miandao (late Song to early Yuan) says that the Way has no name in itself and gets the name 道 when people practice it.
+DE: Xuan Ying (Qing, quoted by Wang Xianqian) says "道 is a road"; Wang Xianqian adds that this is Mencius's remark that a path is made by use, "a comparison for the next clause, with nothing to do with the Way": roads are made by people walking them, and in the same way the names of things are made by people using them.
+DE: Our 白話 follows Guo Xiang and speaks of the Way completed in its working; the English "being walked" leaves room for both.
 ---
 T: 惡乎然？然於然。惡乎不然？不然於不然。
 Z: ㄨ ㄏㄨ ㄖㄢˊ ㄖㄢˊ ㄩˊ ㄖㄢˊ ㄨ ㄏㄨ ㄅㄨˋ ㄖㄢˊ ㄅㄨˋ ㄖㄢˊ ㄩˊ ㄅㄨˋ ㄖㄢˊ
@@ -704,8 +854,14 @@ N: 厲|ㄌㄧˋ|或通假：厲 → 癩。醜陋的病人。本書照原字讀�
 N: 西施|ㄒㄧ ㄕ|春秋時越國的美女。成疏：「西施，吳王美姬也。」|Xi Shi, a famous beauty of Yue.
 N: 恢恑憰怪|ㄏㄨㄟ ㄍㄨㄟˇ ㄐㄩㄝˊ ㄍㄨㄞˋ|異體字：恑 → 詭。異體字：憰 → 譎。寬大、詭變、詭詐、怪異。「恑」讀ㄍㄨㄟˇ，就是「詭」，心旁換成言旁，盧文弨說「恑字與詭同」；「憰」讀ㄐㄩㄝˊ，就是「譎」，也是心旁和言旁之別，教育部只收「譎」（欺詐的）。成疏：「恢者，寬大之名。恑者，奇變之稱。憰者，矯詐之心。怪者，妖異之物。」《釋文》引李頤：「憰，乖也」。《註疏》經文「憰」作「橘」，是抄寫的錯字。|Variant form: 恑 → 詭. Variant form: 憰 → 譎. Vast, uncanny, tricky, weird. Usage: 恑 and 憰 are 詭 and 譎 written with the heart radical instead of the speech radical.
 N: 道通為一|ㄉㄠˋ ㄊㄨㄥ ㄨㄟˊ ㄧ|從道來看，彼此相通而成為一體。|The Way runs through them and they become one.
-D: 「莛」是屋梁還是草莖，決定「莛與楹」在比什麼。郭象說「莛橫而楹縱」，《釋文》引司馬彪說是「屋梁也」：一橫一直，比的是方向；宋代林希逸《莊子口義》也說「梁橫而柱直」。清代俞樾（郭慶藩《莊子集釋》引）根據《說文》「莛，莖也」，又舉《漢書》「以莛撞鍾」為證，認為古書說「莛」都是取它的細小，所以「莛楹以大小言，厲西施以好醜言。舊說非是」：細草莖對粗柱子，正好與醜人對美女相稱。王先謙《莊子集解》採用俞說。兩說都說得通，重點同樣是把相反的東西通而為一。本書白話依郭象、司馬彪，譯作屋梁。
-DE: Whether 莛 is a beam or a stalk decides what 莛 and 楹 are being compared for. Guo Xiang says "the 莛 lies across and the pillar stands upright," and the Shiwen quotes Sima Biao: "a roof beam," so the contrast is of direction; Lin Xiyi (Song) also says "the beam is horizontal and the pillar vertical." Yu Yue (Qing, quoted by Guo Qingfan) relies on the Shuowen dictionary, "莛 is a stalk," and on the Han History's phrase "striking a bell with a 莛," and argues that old books mention the 莛 for its smallness; so "stalk and pillar are named for small and large, the leper and Xi Shi for ugly and beautiful. The old explanation is wrong." A thin stalk against a thick pillar matches the ugly against the beautiful. Wang Xianqian (Qing) adopts this. Both readings work, and the point is the same: opposites run together into one. Our 白話 follows Guo Xiang and Sima Biao: "roof beam."
+D: 「莛」是屋梁，還是草莖？這決定「莛與楹」比的是什麼。
+D: 郭象說「莛橫而楹縱」，《釋文》引司馬彪說是「屋梁也」：一橫一直，比的是方向；宋代林希逸《莊子口義》也說「梁橫而柱直」。
+D: 清代俞樾（郭慶藩《莊子集釋》引）根據《說文》「莛，莖也」，又舉《漢書》「以莛撞鍾」為證，認為古書說「莛」都是取它的細小，所以「莛楹以大小言，厲西施以好醜言。舊說非是」：細草莖對粗柱子，正好與醜人對美女相稱。王先謙《莊子集解》採用俞說。
+D: 兩說都說得通，重點同樣是把相反的東西通而為一。本書白話依郭象、司馬彪，譯作屋梁。
+DE: Is 莛 a beam or a stalk? This decides what 莛 and 楹 are being compared for.
+DE: Guo Xiang says "the 莛 lies across and the pillar stands upright," and the Shiwen quotes Sima Biao: "a roof beam," so the contrast is of direction; Lin Xiyi (Song) also says "the beam is horizontal and the pillar vertical."
+DE: Yu Yue (Qing, quoted by Guo Qingfan) relies on the Shuowen dictionary, "莛 is a stalk," and on the Han History's phrase "striking a bell with a 莛," and argues that old books mention the 莛 for its smallness; so "stalk and pillar are named for small and large, the leper and Xi Shi for ugly and beautiful. The old explanation is wrong." A thin stalk against a thick pillar matches the ugly against the beautiful. Wang Xianqian (Qing) adopts this.
+DE: Both readings work, and the point is the same: opposites run together into one. Our 白話 follows Guo Xiang and Sima Biao: "roof beam."
 C: 郭象：「所謂齊者，豈必齊形狀，同規矩哉。」又說：「理雖萬殊而性同得，故曰道通為一也。」所謂「齊物」，不是把形狀拉平，而是讓各物都得其本性。
 CE: Guo Xiang: "What we call equal: why must it mean making shapes equal or fitting them to one compass and square?" And: "Though their patterns differ in ten thousand ways, they are alike in attaining their natures; so it says the Way runs through them and makes them one." Seeing things as equal does not flatten differences; it lets each thing attain its own nature.
 ---
@@ -734,8 +890,16 @@ E: Only one who has seen through knows how they run together into one; for this 
 N: 達者|ㄉㄚˊ ㄓㄜˇ|通達事理的人。|One who has understood thoroughly.
 N: 為是|ㄨㄟˋ ㄕˋ|因此。「為」讀ㄨㄟˋ。|For this reason; 為 is read ㄨㄟˋ.
 N: 寓諸庸|ㄩˋ ㄓㄨ ㄩㄥ|寄託在平常的功用中。「寓」＝寄（成疏：「寓，寄也」），「諸」＝之於，「庸」＝用（成疏：「庸，用也」）。後世也有人把「庸」解作平常（清代王先謙）或眾人（明代憨山德清），見爭議說明。|To lodge it in the ordinary, in everyday use. Usage: 諸 is a fusion of 之於. Later readers take 庸 as "the ordinary" (Wang Xianqian, Qing) or "the many" (Hanshan Deqing, Ming); see the dispute note.
-D: 「不用」的是什麼，「庸」又是什麼，說法不同。成玄英說聖人「成功不處，用而忘用，寄用群才也」：不用的是自己的功用，「庸」就是「用」，把作用寄託在萬物自己的作用裡，與郭象相近。後世多認為不用的是自己的「是」或成見：宋代林希逸《莊子口義》說「去其是者不用之」；明代憨山德清說不執著己見，並把「庸」解作「眾」，順隨眾人；清代王先謙《莊子集解》說「不用己見而寓諸尋常之理」，「庸」是平常，趙以夫（褚伯秀《義海纂微》引）也說「庸，常也」。「為是」一般都解作「因此」；英國漢學家葛瑞漢（A. C. Graham）把它看作固執認定的「是」，與「因是」相對。本書白話依成玄英；英文補出的 "his own views" 則接近王先謙。
-DE: Readers differ on what is "not used" and on what 庸 is. Cheng Xuanying says the sage "does not dwell on his achievement; he uses and forgets the use, and lodges the use in the many talents": what he does not use is his own usefulness, 庸 simply means "use," and he leaves the work to what things do themselves; Guo Xiang is close to this. Later commentators mostly say that what is not used is one's own "right," one's own view: Lin Xiyi (Song) says "he removes his 'this is right' and does not use it"; Hanshan Deqing (Ming) says he does not cling to his own view, and takes 庸 as "the many," going along with people; Wang Xianqian (Qing) says "he does not use his own view but lodges in ordinary reason," with 庸 as "ordinary," as Zhao Yifu (Song, quoted by Chu Boxiu) also says: "庸 is the constant." 為是 is generally taken as "therefore"; A. C. Graham saw in it a "this is it" fixed by decree, the opposite of 因是. Our 白話 follows Cheng Xuanying; the words "his own views" supplied in our English are closer to Wang Xianqian.
+D: 「不用」的是什麼，「庸」又是什麼？
+D: 成玄英說聖人「成功不處，用而忘用，寄用群才也」：不用的是自己的功用，「庸」就是「用」，把作用寄託在萬物自己的作用裡，與郭象相近。
+D: 後世多認為不用的是自己的「是」或成見：宋代林希逸《莊子口義》說「去其是者不用之」；明代憨山德清說不執著己見，並把「庸」解作「眾」，順隨眾人；清代王先謙《莊子集解》說「不用己見而寓諸尋常之理」，「庸」是平常，趙以夫（褚伯秀《義海纂微》引）也說「庸，常也」。
+D: 「為是」一般都解作「因此」；英國漢學家葛瑞漢（A. C. Graham）把它看作固執認定的「是」，與「因是」相對。
+D: 本書白話依成玄英；英文補出的 "his own views" 則接近王先謙。
+DE: What is it that is "not used", and what is 庸?
+DE: Cheng Xuanying says the sage "does not dwell on his achievement; he uses and forgets the use, and lodges the use in the many talents": what he does not use is his own usefulness, 庸 simply means "use," and he leaves the work to what things do themselves; Guo Xiang is close to this.
+DE: Later commentators mostly say that what is not used is one's own "right," one's own view: Lin Xiyi (Song) says "he removes his 'this is right' and does not use it"; Hanshan Deqing (Ming) says he does not cling to his own view, and takes 庸 as "the many," going along with people; Wang Xianqian (Qing) says "he does not use his own view but lodges in ordinary reason," with 庸 as "ordinary," as Zhao Yifu (Song, quoted by Chu Boxiu) also says: "庸 is the constant."
+DE: 為是 is generally taken as "therefore"; A. C. Graham saw in it a "this is it" fixed by decree, the opposite of 因是.
+DE: Our 白話 follows Cheng Xuanying; the words "his own views" supplied in our English are closer to Wang Xianqian.
 C: 成玄英：「為是義故，成功不處，用而忘用，寄用群才也。」
 CE: Cheng Xuanying: "For this reason he does not dwell in his achievements; he uses and forgets the using, and entrusts the use to all the talents around him."
 ---
@@ -747,8 +911,16 @@ N: 也者|ㄧㄝˇ ㄓㄜˇ|「A也者，B也」＝所謂A，就是B。教育部
 N: 適|ㄕˋ|恰好、正好。|Just, exactly.
 N: 幾|ㄐㄧ|盡、接近極致。郭象、成疏：「幾，盡也。」《釋文》：「音機，盡也」。後世多解作「近」：北宋王雱：「幾者近而未至也」；清代王先謙：「幾於道矣」。|To the end, the utmost (Guo Xiang, Cheng Xuanying). Usage: Wang Pang (Northern Song) and Wang Xianqian (Qing) take it as "near": near to the Way.
 N: 已|ㄧˇ|或通假：已 → 矣。句末語氣詞，罷了。讀ㄧˇ。可以當作「矣」的借字，教育部「已」有一義：「用於句尾。相當於『矣』」；也可以照「已」的「停止」義引申，讀作「如此而已」。兩種讀法都不是「已經」。本書取「罷了」。|Possible loan: 已 → 矣. Final particle: "and that is all". Usage: either the particle 矣 written with a homophone, or short for 而已; never "already" here.
-D: 這句有三個問題。一、文字：從「庸也者，用也」到「適得而幾矣」像是在替上句的「庸」字作注，後世另有一說，認為這是注解混入正文，應當刪去（本書未能查得出處）；但郭象、成玄英已經在這幾句下作注，可見早期的本子就有這幾句。二、「幾」：郭象說「幾，盡也」，自得就到了極致；後世多解作「近」，北宋王雱《南華真經新傳》說「幾者，近而未至也」，清代王先謙《莊子集解》說「適然自得，則幾於道矣」，自得只是接近道。三、「因是已」：王先謙說「因，任也。任天之謂也」，同於郭象；宋代趙以夫（褚伯秀《義海纂微》引）把「已」解作停止，連「是」也一併停息；近人王叔岷則認為「因是」只是承接上句。本書白話依郭象。
-DE: This sentence raises three questions. First, the text: from "the ordinary is use" to "to come near the end" it looks like a gloss on the word 庸 in the line before, and another later reading holds that a commentary slipped into the text and should be cut (this book could not trace its source); but Guo Xiang and Cheng Xuanying already comment on this passage, so early copies had them. Second, 幾: Guo Xiang says "幾 is to the utmost," so in attaining oneself one has arrived. Later readers mostly take it as "near": Wang Pang (Northern Song) says "幾 is near but not yet there," and Wang Xianqian (Qing) says "to attain oneself aptly is to be near the Way." Third, 因是已: Wang Xianqian says "因 is to let be: it means letting Heaven be," which agrees with Guo Xiang; Zhao Yifu (Song, quoted by Chu Boxiu) takes 已 as "to stop," so that even "right" comes to rest; the modern scholar Wang Shumin holds that 因是 here only refers back to the clause before. Our 白話 follows Guo Xiang.
+D: 這裡有三個問題：這幾句是不是原文，「幾」是極致還是接近，「因是已」又怎麼講。
+D: 先說文字。從「庸也者，用也」到「適得而幾矣」像是在替上句的「庸」字作注，後世另有一說，認為這是注解混入正文，應當刪去（本書未能查得出處）；但郭象、成玄英已經在這幾句下作注，可見早期的本子就有這幾句。
+D: 再說「幾」。郭象說「幾，盡也」，自得就到了極致；後世多解作「近」，北宋王雱《南華真經新傳》說「幾者，近而未至也」，清代王先謙《莊子集解》說「適然自得，則幾於道矣」，自得只是接近道。
+D: 最後說「因是已」。王先謙說「因，任也。任天之謂也」，同於郭象；宋代趙以夫（褚伯秀《義海纂微》引）把「已」解作停止，連「是」也一併停息；近人王叔岷則認為「因是」只是承接上句。
+D: 本書白話依郭象。
+DE: There are three questions: whether these words belong to the original text, whether 幾 is "to the utmost" or "near", and how to take 因是已.
+DE: First, the text. From "the ordinary is use" to "to come near the end" it looks like a gloss on the word 庸 in the line before, and another later reading holds that a commentary slipped into the text and should be cut (this book could not trace its source); but Guo Xiang and Cheng Xuanying already comment on this passage, so early copies had it.
+DE: Next, 幾. Guo Xiang says "幾 is to the utmost," so in attaining oneself one has arrived. Later readers mostly take it as "near": Wang Pang (Northern Song) says "幾 is near but not yet there," and Wang Xianqian (Qing) says "to attain oneself aptly is to be near the Way."
+DE: Last, 因是已. Wang Xianqian says "因 is to let be: it means letting Heaven be," which agrees with Guo Xiang; Zhao Yifu (Song, quoted by Chu Boxiu) takes 已 as "to stop," so that even "right" comes to rest; the modern scholar Wang Shumin holds that 因是 here only refers back to the clause before.
+DE: Our 白話 follows Guo Xiang.
 C: 郭象：「幾，盡也。至理盡於自得也。」又說：「達者因而不作。」
 CE: Guo Xiang: "幾 means to come to the end. The highest principle comes to its end in attaining by oneself." And: "One who has understood goes along and does not contrive."
 ---
@@ -757,8 +929,14 @@ Z: ㄧˇ ㄦˊ ㄅㄨˋ ㄓ ㄑㄧˊ ㄖㄢˊ ㄨㄟˋ ㄓ ㄉㄠˋ
 B: 這樣做了卻不知道為什麼如此，就叫做道。
 E: Doing so without knowing why it is so: this is called the Way.
 N: 已而|ㄧˇ ㄦˊ|承接上文，「這樣之後」。成疏：「已而者，仍前生後之辭也。」宋代林希逸《莊子口義》說，這個「已」字是故意接著上句「因是已」的「已」來寫，是莊子的文字遊戲；清代宣穎（王先謙《莊子集解》引）說「已」指已經「通為一」。|"Having done so", linking to what precedes. Lin Xiyi (Song) sees wordplay: this 已 picks up the 已 of 因是已 just before. Xuan Ying (Qing): "once they have been seen as one".
-D: 這裡的斷句有異。《釋文》說「向郭絶句」，即向秀、郭象在「謂之道」斷句，下一句從「勞神明為一」開始，本書依此。崔譔則讀為「謂之道勞」，說「因自然是道之功也」，把「勞」當作功勞，連上讀；這樣下一句就只從「神明為一」開始。郭象注：「不知所以因而自因耳，故謂之道也。」後世林希逸、王先謙等主要注家也都在「謂之道」斷句。本書白話依向、郭。
-DE: The sentence division is disputed. The Shiwen notes that "Xiang Xiu and Guo Xiang end the sentence" after 謂之道, so the next sentence begins with 勞神明為一; we follow this. Cui Zhuan instead reads 謂之道勞, "this is called the merit of the Way," explaining: "going along with what is so of itself is the achievement of the Way." He takes 勞 as "merit" and attaches it to this sentence, so the next one would begin only at 神明為一. Guo Xiang's note: "He goes along of himself without knowing why he goes along; so it is called the Way." The main later commentators, such as Lin Xiyi (Song) and Wang Xianqian (Qing), also end the sentence at 謂之道. Our 白話 follows Xiang and Guo.
+D: 斷句在「謂之道」，還是在「謂之道勞」？
+D: 《釋文》說「向郭絶句」，即向秀、郭象在「謂之道」斷句，下一句從「勞神明為一」開始。郭象注：「不知所以因而自因耳，故謂之道也。」後世林希逸、王先謙等主要注家也都在「謂之道」斷句。
+D: 崔譔則讀為「謂之道勞」，說「因自然是道之功也」，把「勞」當作功勞，連上讀；這樣下一句就只從「神明為一」開始。
+D: 本書白話依向、郭。
+DE: Does the sentence end at 謂之道, or at 謂之道勞?
+DE: The Shiwen notes that "Xiang Xiu and Guo Xiang end the sentence" after 謂之道, so the next sentence begins with 勞神明為一. Guo Xiang's note: "He goes along of himself without knowing why he goes along; so it is called the Way." The main later commentators, such as Lin Xiyi (Song) and Wang Xianqian (Qing), also end the sentence at 謂之道.
+DE: Cui Zhuan instead reads 謂之道勞, "this is called the merit of the Way," explaining: "going along with what is so of itself is the achievement of the Way." He takes 勞 as "merit" and attaches it to this sentence, so the next one would begin only at 神明為一.
+DE: Our 白話 follows Xiang and Guo.
 ---
 T: 勞神明為一，而不知其同也，謂之朝三。
 Z: ㄌㄠˊ ㄕㄣˊ ㄇㄧㄥˊ ㄨㄟˊ ㄧ ㄦˊ ㄅㄨˋ ㄓ ㄑㄧˊ ㄊㄨㄥˊ ㄧㄝˇ ㄨㄟˋ ㄓ ㄓㄠ ㄙㄢ
@@ -767,8 +945,16 @@ E: To wear out the spirit trying to make things one, without knowing that they a
 N: 勞|ㄌㄠˊ|使……勞苦、耗費。|To wear out, exhaust.
 N: 神明|ㄕㄣˊ ㄇㄧㄥˊ|精神、心神。教育部此義正引本句。|The spirit, one's mental powers.
 N: 朝三|ㄓㄠ ㄙㄢ|早上三個。「朝」讀ㄓㄠ，＝早晨。成語「朝三暮四」出自下文。|"Three in the morning". Usage: 朝 is read ㄓㄠ "morning"; the source of the idiom 朝三暮四.
-D: 「勞神明為一」批評的是誰，說法不同。郭象說：「若勞神明於為一，不足賴也，與彼不一者無以異矣」：對象是刻意追求齊一的人。明代憨山德清、清代王先謙《莊子集解》也這樣讀，王先謙說「勞神明以求一，而不知其本同」。宋代林希逸《莊子口義》卻把「一」解作一偏：「勞苦精神自為一偏之說，強相是非而不知理本同者」；宋末元初羅勉道也說是「一偏之見」，批評的就成了儒墨那樣各執一端的人。「朝三」這個名稱，清代郭嵩燾（郭慶藩《莊子集釋》引）認為重點在「朝」：猴子「所見惟目前之一隅」，只看到眼前這一頓。本書白話依郭象。
-DE: Readers differ on who is being criticized in 勞神明為一. Guo Xiang says: "To wear out the spirit in making things one is nothing to rely on; it is no different from those who do not make them one," so the target is people who strain after oneness. Hanshan Deqing (Ming) and Wang Xianqian (Qing) read it this way too; Wang says "wearing out the spirit to seek oneness, without knowing that things are the same to begin with." Lin Xiyi (Song), however, takes 一 as one side: "wearing out the mind on one's own one-sided theory, forcing right and wrong on each other without knowing that the principle is the same"; Luo Miandao (late Song to early Yuan) also says "a one-sided view," so the target becomes people like the Confucians and Mohists, each holding to one end. As for the name "three in the morning," Guo Songtao (Qing, quoted by Guo Qingfan) puts the stress on "morning": the monkeys "see only the one corner before their eyes," just the meal in front of them. Our 白話 follows Guo Xiang.
+D: 「勞神明為一」批評的是刻意追求齊一的人，還是各執一端的人？
+D: 郭象說：「若勞神明於為一，不足賴也，與彼不一者無以異矣」：對象是刻意追求齊一的人。明代憨山德清、清代王先謙《莊子集解》也這樣讀，王先謙說「勞神明以求一，而不知其本同」。
+D: 宋代林希逸《莊子口義》卻把「一」解作一偏：「勞苦精神自為一偏之說，強相是非而不知理本同者」；宋末元初羅勉道也說是「一偏之見」，批評的就成了儒墨那樣各執一端的人。
+D: 「朝三」這個名稱，清代郭嵩燾（郭慶藩《莊子集釋》引）認為重點在「朝」：猴子「所見惟目前之一隅」，只看到眼前這一頓。
+D: 本書白話依郭象。
+DE: Does 勞神明為一 criticize people who strain after oneness, or people who each hold to one side?
+DE: Guo Xiang says: "To wear out the spirit in making things one is nothing to rely on; it is no different from those who do not make them one," so the target is people who strain after oneness. Hanshan Deqing (Ming) and Wang Xianqian (Qing) read it this way too; Wang says "wearing out the spirit to seek oneness, without knowing that things are the same to begin with."
+DE: Lin Xiyi (Song), however, takes 一 as one side: "wearing out the mind on one's own one-sided theory, forcing right and wrong on each other without knowing that the principle is the same"; Luo Miandao (late Song to early Yuan) also says "a one-sided view," so the target becomes people like the Confucians and Mohists, each holding to one end.
+DE: As for the name "three in the morning," Guo Songtao (Qing, quoted by Guo Qingfan) puts the stress on "morning": the monkeys "see only the one corner before their eyes," just the meal in front of them.
+DE: Our 白話 follows Guo Xiang.
 C: 郭象：「若勞神明於為一，不足賴也，與彼不一者無以異矣。」刻意去求齊一，和那些不求齊一的人並沒有兩樣。
 CE: Guo Xiang: "If one wears out the spirit trying to make things one, it cannot be relied on; it is no different from those who do not make them one."
 ---
@@ -795,8 +981,14 @@ E: Neither the name nor the reality was diminished, yet joy and anger came into 
 N: 名實|ㄇㄧㄥˊ ㄕˊ|名稱和實際。總數都是七。成疏：「朝三暮四，朝四暮三，其於七數，並皆是一。名既不虧，實亦無損」。|Name and reality. Usage: either way the total is seven.
 N: 虧|ㄎㄨㄟ|減損。|To diminish.
 N: 為用|ㄨㄟˊ ㄩㄥˋ|發生作用、派上用場。|To come into play.
-D: 「亦因是也」說的是猴子還是養猴人，兩讀褒貶相反。郭象說：「亦同眾狙之惑，因所好而自是也」，成玄英也說「亦同其所好，自以為是」：指猴子順著自己的喜好而自以為是，是批評。後世注家多改指養猴人：宋末元初羅勉道《南華真經循本》說狙公「順其所欲而無虧於名實，亦因是之道也」；明代焦竑《莊子翼》也用狙公來說明「因」的道理；清代王先謙《莊子集解》說「喜怒為其所用，順其天性而已，亦因任之義也」。這樣，「因是」就成了值得效法的做法，正好接上下句的聖人「和之以是非」，「喜怒為用」也變成狙公善用猴子的喜怒。本書白話依郭象、成玄英。
-DE: Is 亦因是也 said of the monkeys or of their keeper? The two readings judge the act in opposite ways. Guo Xiang says: "It is the same as the monkeys' confusion, who go by what they like and think themselves right," and Cheng Xuanying likewise "going by what they like, they take themselves to be right": the monkeys are being criticized. Later commentators mostly apply it to the keeper: Luo Miandao (late Song to early Yuan) says he "goes along with what they want without any loss in name or reality, and this too is the way of going along with what is so"; Jiao Hong (Ming) also uses the keeper to illustrate "going along"; Wang Xianqian (Qing) says "their joy and anger are put to use by him; he simply follows their nature, and this too is the sense of letting be." 因是 then becomes something to imitate, which leads straight into the next line, where the sage "harmonizes things with right and wrong," and 喜怒為用 means that the keeper makes good use of the monkeys' moods. Our 白話 follows Guo Xiang and Cheng Xuanying.
+D: 「亦因是也」說的是猴子，還是養猴人？前者是批評，後者是肯定。
+D: 郭象說：「亦同眾狙之惑，因所好而自是也」，成玄英也說「亦同其所好，自以為是」：指猴子順著自己的喜好而自以為是，是批評。
+D: 後世注家多改指養猴人：宋末元初羅勉道《南華真經循本》說狙公「順其所欲而無虧於名實，亦因是之道也」；明代焦竑《莊子翼》也用狙公來說明「因」的道理；清代王先謙《莊子集解》說「喜怒為其所用，順其天性而已，亦因任之義也」。這樣，「因是」就成了值得效法的做法，接上下句的聖人「和之以是非」，「喜怒為用」也變成狙公善用猴子的喜怒。
+D: 本書白話依郭象、成玄英。
+DE: Is 亦因是也 said of the monkeys or of their keeper? The first is criticism, the second approval.
+DE: Guo Xiang says: "It is the same as the monkeys' confusion, who go by what they like and think themselves right," and Cheng Xuanying likewise "going by what they like, they take themselves to be right": the monkeys are being criticized.
+DE: Later commentators mostly apply it to the keeper: Luo Miandao (late Song to early Yuan) says he "goes along with what they want without any loss in name or reality, and this too is the way of going along with what is so"; Jiao Hong (Ming) also uses the keeper to illustrate "going along"; Wang Xianqian (Qing) says "their joy and anger are put to use by him; he simply follows their nature, and this too is the sense of letting be." 因是 then becomes something to imitate, which leads into the next line, where the sage "harmonizes things with right and wrong," and 喜怒為用 means that the keeper makes good use of the monkeys' moods.
+DE: Our 白話 follows Guo Xiang and Cheng Xuanying.
 C: 郭象：「亦同眾狙之惑，因所好而自是也。」
 CE: Guo Xiang: "It is the same as the monkeys' delusion: following what one likes and taking oneself to be right."
 ---
@@ -808,8 +1000,16 @@ N: 和|ㄏㄜˊ|調和，讀ㄏㄜˊ。|To harmonize, reconcile; read ㄏㄜˊ.
 N: 休|ㄒㄧㄡ|休息、安止。|To rest.
 N: 天均|ㄊㄧㄢ ㄐㄩㄣ|或通假：均 → 鈞。自然的均平。讀ㄐㄩㄣ。本書照「均」字讀，依成疏：「天均者，自然均平之理也」。若讀作「鈞」，就是製陶的轉輪：《釋文》本作「天鈞」，云「本又作均」，引崔譔「鈞，陶鈞也」。兩字同音，都以「勻」作聲旁，古書通用；王先謙採用作「鈞」的本子，卻仍解作均平，說那是「用通借字」。維基文庫底本另作「天鈞」。見爭議說明。|Possible loan: 均 → 鈞. The evenness of nature. Usage: 均 (even) and 鈞 (potter's wheel) are homophones used for each other; this book follows 均, while Cui Zhuan understood the wheel.
 N: 兩行|ㄌㄧㄤˇ ㄒㄧㄥˊ|讓是與非兩方面都行得通。郭象：「任天下之是非。」成疏：「不離是非而得無是非，故謂之兩行。」後世哪「兩」樣並行，說法不一：宋代林希逸、明代憨山德清說是「是」與「非」並行；清代王先謙《莊子集解》說「物與我各得其所，是兩行也」；明代焦竑《莊子翼》則說是外面順著人的是非，內心安於無是無非，兩面並行不礙。|Letting both go forward. Usage: "both" is right and wrong for Guo Xiang, Lin Xiyi (Song) and Hanshan Deqing (Ming); things and self for Wang Xianqian (Qing); for Jiao Hong (Ming), going along with others' right and wrong outwardly while resting inwardly where there is none.
-D: 「天均」有兩解。郭象說：「莫之偏任，故付之自均而止也」，成玄英說：「天均者，自然均平之理也」，都讀作「均平」，即自然的平衡。《釋文》作「天鈞」，云「本又作均」，引崔譔：「鈞，陶鈞也」，即製陶的轉輪：輪子不停旋轉，中心卻不動，正像聖人居中應物。後世主要注家仍取均平義：宋代林希逸《莊子口義》說「均平而無彼此也」；清代王先謙《莊子集解》引〈寓言〉「始卒若環，莫得其倫，是謂天均」，認為「鈞」只是「均」的通借字。本書白話依郭象、成玄英，譯作「自然均平」。
-DE: 天均 has two readings. Guo Xiang says: "He favors neither side, and so leaves them to even themselves out and stops there"; Cheng Xuanying says: "天均 is the principle of natural evenness and balance": both read 均 as "even, balanced," a natural equilibrium. The Shiwen writes 天鈞, noting "another text has 均," and quotes Cui Zhuan: "鈞 is the potter's wheel": the wheel keeps turning while its center stays still, like the sage who stays at the center and responds to things. The main later commentators keep the sense of evenness: Lin Xiyi (Song) says "even, with no that and this"; Wang Xianqian (Qing) cites the Yuyan chapter, "beginning and end are like a ring, no one can find its order: this is called Heaven's evenness," and holds that 鈞 is merely a loan character for 均. Our 白話 follows Guo Xiang and Cheng Xuanying: "natural evenness," hence the English "Heaven's evenness."
+D: 「天均」是自然的平衡，還是製陶的轉輪？
+D: 郭象說：「莫之偏任，故付之自均而止也」，成玄英說：「天均者，自然均平之理也」，都讀作「均平」，即自然的平衡。
+D: 《釋文》作「天鈞」，云「本又作均」，引崔譔：「鈞，陶鈞也」，即製陶的轉輪：輪子不停旋轉，中心卻不動，正像聖人居中應物。
+D: 後世主要注家仍取均平義：宋代林希逸《莊子口義》說「均平而無彼此也」；清代王先謙《莊子集解》引〈寓言〉「始卒若環，莫得其倫，是謂天均」，認為「鈞」是「均」的通借字。
+D: 本書白話依郭象、成玄英，譯作「自然均平」。
+DE: Is 天均 a natural balance, or a potter's wheel?
+DE: Guo Xiang says: "He favors neither side, and so leaves them to even themselves out and stops there"; Cheng Xuanying says: "天均 is the principle of natural evenness and balance": both read 均 as "even, balanced," a natural equilibrium.
+DE: The Shiwen writes 天鈞, noting "another text has 均," and quotes Cui Zhuan: "鈞 is the potter's wheel": the wheel keeps turning while its center stays still, like the sage who stays at the center and responds to things.
+DE: The main later commentators keep the sense of evenness: Lin Xiyi (Song) says "even, with no that and this"; Wang Xianqian (Qing) cites the Yuyan chapter, "beginning and end are like a ring, no one can find its order: this is called Heaven's evenness," and holds that 鈞 is a loan character for 均.
+DE: Our 白話 follows Guo Xiang and Cheng Xuanying: "natural evenness," hence the English "Heaven's evenness."
 
 @p5
 T: 古之人，其知有所至矣。惡乎至？
@@ -885,8 +1085,18 @@ N: 知|ㄓˋ|古今字：知 → 智。才智，讀ㄓˋ。《釋文》：「音
 N: 幾|ㄐㄧ|盡、到了極處。郭象：「幾，盡也。」|To come to the end; the utmost.
 N: 盛|ㄕㄥˋ|興盛、最出色。|Flourishing, at its height.
 N: 載|ㄗㄞˋ|從事、承載。見爭議說明。|To carry on; see the dispute note.
-D: 這句有幾處讀法不一。一、「枝策」：《釋文》引司馬彪：「枝，柱也」，策是杖，即拄杖；崔譔：「舉杖以擊節」；成玄英說「策，打鼓枝也。亦言擊節枝也」，指擊節的鼓槌。宋代林希逸《莊子口義》說是拿著槌子敲擊，清代王先謙《莊子集解》說是「拄其策而不擊」。二、「據梧」：司馬彪、崔譔把「梧」解作琴瑟，宋末元初羅勉道《南華真經循本》相同；成玄英說「梧，琴也；今謂不爾」，認為是靠著梧几談說，「猶隱几者也」，林希逸、王先謙從此說。郭象說「或枝策假寐，或據梧而暝」，兩者都是疲累休息的樣子。三、「幾乎」：郭、成、林希逸都說「幾，盡也」，三人的才智已到盡頭；另一派讀作「近」：北宋林疑獨（褚伯秀《義海纂微》引）說「皆近道而未至」，羅勉道說三人的才智彼此相近，王先謙說「其庶幾乎」。四、「載之末年」：郭象說「賴其盛，故能久」，即憑著興盛而持續到晚年，林希逸也解作終身從事；崔譔說「書之於今也」，即記載流傳後世，王先謙同此。本書白話依郭象。
-DE: Several points in this line are read differently. 1. 枝策: the Shiwen quotes Sima Biao, "枝 means to prop," with 策 as a staff, so "leaning on a staff"; Cui Zhuan: "raising a stick to beat time"; Cheng Xuanying says "策 is a drumstick; it is also called a stick for beating time." Lin Xiyi (Song, Zhuangzi kouyi) says he is holding the stick and striking; Wang Xianqian (Qing, Zhuangzi jijie) says he "props up his stick and does not strike." 2. 據梧: Sima Biao and Cui Zhuan take 梧 as a zither, and so does Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben); Cheng Xuanying writes "梧 is a zither; I now say it is not so," taking it as leaning on a wutong-wood table to debate, "like one who leans on an armrest," and Lin Xiyi and Wang Xianqian agree with him. Guo Xiang: "one propped on his staff, dozing; one leaning on the wutong, asleep," both pictures of weary rest. 3. 幾乎: Guo, Cheng and Lin Xiyi all say "幾 means to the full": the knowledge of the three had gone as far as it could. Others read "near": Lin Yidu (Northern Song, quoted in Chu Boxiu's Yihai zuanwei) says all three "came near the Way but did not reach it"; Luo Miandao says the three were near to one another in knowledge; Wang Xianqian says they were "surely almost there." 4. 載之末年: Guo Xiang says "relying on their flourishing, they could last," that is, they carried on into their late years, and Lin Xiyi also takes it as a lifelong pursuit; Cui Zhuan says "written down to the present day," that is, recorded for later ages, and Wang Xianqian agrees. Our 白話 follows Guo Xiang.
+D: 這句有四個問題：「枝策」、「據梧」、「幾乎」、「載之末年」各是什麼意思。
+D: 先說「枝策」。《釋文》引司馬彪：「枝，柱也」，策是杖，即拄杖；崔譔：「舉杖以擊節」；成玄英說「策，打鼓枝也。亦言擊節枝也」，指擊節的鼓槌。宋代林希逸《莊子口義》說是拿著槌子敲擊，清代王先謙《莊子集解》說是「拄其策而不擊」。
+D: 再說「據梧」。司馬彪、崔譔把「梧」解作琴瑟，宋末元初羅勉道《南華真經循本》相同；成玄英說「梧，琴也；今謂不爾」，認為是靠著梧几談說，「猶隱几者也」，林希逸、王先謙從此說。郭象說「或枝策假寐，或據梧而暝」，兩者都是疲累休息的樣子。
+D: 接著是「幾乎」。郭、成、林希逸都說「幾，盡也」，三人的才智已到盡頭；另一派讀作「近」：北宋林疑獨（褚伯秀《義海纂微》引）說「皆近道而未至」，羅勉道說三人的才智彼此相近，王先謙說「其庶幾乎」。
+D: 最後是「載之末年」。郭象說「賴其盛，故能久」，即憑著興盛而持續到晚年，林希逸也解作終身從事；崔譔說「書之於今也」，即記載流傳後世，王先謙同此。
+D: 本書白話依郭象。
+DE: There are four questions: what 枝策, 據梧, 幾乎 and 載之末年 each mean.
+DE: First, 枝策. The Shiwen quotes Sima Biao, "枝 means to prop," with 策 as a staff, so "leaning on a staff"; Cui Zhuan: "raising a stick to beat time"; Cheng Xuanying says "策 is a drumstick; it is also called a stick for beating time." Lin Xiyi (Song, Zhuangzi kouyi) says he is holding the stick and striking; Wang Xianqian (Qing, Zhuangzi jijie) says he "props up his stick and does not strike."
+DE: Next, 據梧. Sima Biao and Cui Zhuan take 梧 as a zither, and so does Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben); Cheng Xuanying writes "梧 is a zither; I now say it is not so," taking it as leaning on a wutong-wood table to debate, "like one who leans on an armrest," and Lin Xiyi and Wang Xianqian agree with him. Guo Xiang: "one propped on his staff, dozing; one leaning on the wutong, asleep," both pictures of weary rest.
+DE: Then 幾乎. Guo, Cheng and Lin Xiyi all say "幾 means to the full": the knowledge of the three had gone as far as it could. Others read "near": Lin Yidu (Northern Song, quoted in Chu Boxiu's Yihai zuanwei) says all three "came near the Way but did not reach it"; Luo Miandao says the three were near to one another in knowledge; Wang Xianqian says they were "surely almost there."
+DE: Last, 載之末年. Guo Xiang says "relying on their flourishing, they could last," that is, they carried on into their late years, and Lin Xiyi also takes it as a lifelong pursuit; Cui Zhuan says "written down to the present day," that is, recorded for later ages, and Wang Xianqian agrees.
+DE: Our 白話 follows Guo Xiang.
 ---
 T: 唯其好之也，以異於彼；其好之也，欲以明之。
 Z: ㄨㄟˊ ㄑㄧˊ ㄏㄠˋ ㄓ ㄧㄝˇ ㄧˇ ㄧˋ ㄩˊ ㄅㄧˇ ㄑㄧˊ ㄏㄠˋ ㄓ ㄧㄝˇ ㄩˋ ㄧˇ ㄇㄧㄥˊ ㄓ
@@ -894,8 +1104,16 @@ B: 只因為他們愛好自己的技藝，要藉此顯得與別人不同；他�
 E: Only because they loved their arts, to set themselves apart from others; loving them, they wanted to make them clear to others.
 N: 好|ㄏㄠˋ|愛好，讀ㄏㄠˋ。《釋文》：「呼報反」。|To love, be fond of; read ㄏㄠˋ.
 N: 明|ㄇㄧㄥˊ|使……明白、顯示給人看。|To make clear, show.
-D: 這裡的斷句有異。底本標作「唯其好之也，以異於彼其好之也，欲以明之」，「彼其」連讀，句意是他們的愛好與別人的愛好不同。郭象則在「彼」字斷開，說三子「自以殊於眾人」，並把「其好之也，欲以明之」另作一句注解：「明示眾人，欲使同乎我之所好」；成玄英同樣分作兩句。清代宣穎（王先謙《莊子集解》引）也這樣理解：「惟自以為異於人，且欲以曉於人。」明代憨山德清《莊子內篇註》和王先謙還把下一句開頭的「彼」字移到這句末尾，讀作「欲以明之彼。非所明而明之」，意思是：想把它講明給別人；那不是該講明的，卻硬要講明；大意相近，只是「彼」成了講明的對象。本書依郭、成斷句，標點因此與底本不同。
-DE: The sentence division is disputed. The base text punctuates 唯其好之也，以異於彼其好之也，欲以明之, reading 彼其 together, so that their love of their arts differed from others' love of them. Guo Xiang breaks after 彼: the three "took themselves to be different from the crowd," and he comments on 其好之也，欲以明之 as a separate sentence: "they showed it to the crowd, wanting others to share their own love." Cheng Xuanying divides it the same way. The Qing commentator Xuan Ying (quoted in Wang Xianqian's Zhuangzi jijie) understands it so too: "they simply thought themselves different from others, and also wanted to make others understand." Hanshan Deqing (Ming, Zhuangzi neipian zhu) and Wang Xianqian (Qing) also move the 彼 that opens the next sentence to the end of this one: 欲以明之彼。非所明而明之, "they wanted to make it clear to others. It was not a thing to be made clear, yet they made it clear." The sense is close, but 彼 becomes the people it is explained to. We follow Guo and Cheng's division, so our punctuation differs from the base text here.
+D: 這裡在哪裡斷句，「彼」又屬哪一句？
+D: 底本標作「唯其好之也，以異於彼其好之也，欲以明之」，「彼其」連讀，句意是他們的愛好與別人的愛好不同。
+D: 郭象則在「彼」字斷開，說三子「自以殊於眾人」，並把「其好之也，欲以明之」另作一句注解：「明示眾人，欲使同乎我之所好」；成玄英同樣分作兩句。清代宣穎（王先謙《莊子集解》引）也這樣理解：「惟自以為異於人，且欲以曉於人。」
+D: 明代憨山德清《莊子內篇註》和王先謙還把下一句開頭的「彼」字移到這句末尾，讀作「欲以明之彼。非所明而明之」，意思是：想把它講明給別人；那不是該講明的，卻硬要講明；大意相近，只是「彼」成了講明的對象。
+D: 本書依郭、成斷句，標點因此與底本不同。
+DE: Where do these sentences divide, and to which of them does 彼 belong?
+DE: The base text punctuates 唯其好之也，以異於彼其好之也，欲以明之, reading 彼其 together, so that their love of their arts differed from others' love of them.
+DE: Guo Xiang breaks after 彼: the three "took themselves to be different from the crowd," and he comments on 其好之也，欲以明之 as a separate sentence: "they showed it to the crowd, wanting others to share their own love." Cheng Xuanying divides it the same way. The Qing commentator Xuan Ying (quoted in Wang Xianqian's Zhuangzi jijie) understands it so too: "they simply thought themselves different from others, and also wanted to make others understand."
+DE: Hanshan Deqing (Ming, Zhuangzi neipian zhu) and Wang Xianqian (Qing) also move the 彼 that opens the next sentence to the end of this one: 欲以明之彼。非所明而明之, "they wanted to make it clear to others. It was not a thing to be made clear, yet they made it clear." The sense is close, but 彼 becomes the people it is explained to.
+DE: We follow Guo and Cheng's division, so our punctuation differs from the base text here.
 ---
 T: 彼非所明而明之，故以堅白之昧終；
 Z: ㄅㄧˇ ㄈㄟ ㄙㄨㄛˇ ㄇㄧㄥˊ ㄦˊ ㄇㄧㄥˊ ㄓ ㄍㄨˋ ㄧˇ ㄐㄧㄢ ㄅㄞˊ ㄓ ㄇㄟˋ ㄓㄨㄥ
@@ -934,8 +1152,18 @@ N: 滑疑|ㄍㄨˇ ㄧˊ|通假：滑 → 汩。迷亂可疑。「滑」讀ㄍ�
 N: 耀|ㄧㄠˋ|光彩、炫耀。|Glare, dazzle.
 N: 圖|ㄊㄨˊ|謀劃、設法處置。讀ㄊㄨˊ，本書照原字讀，依郭象「圖而域之」。近人王叔岷《莊子校詮》把「圖」解作「鄙」（鄙棄、看輕），認為滑疑之耀是聖人所鄙棄的；「圖」和「鄙」的關係在字形，兩字都含「啚」，並不是聲音相近，郭象、成玄英、《釋文》都沒有這一說。見爭議說明。|To plan, to deal with. Usage: read as written, with Guo Xiang; the modern scholar Wang Shumin reads 鄙 (to despise). That proposal rests on the shared element 啚, not on sound, and no early commentator has it.
 N: 以明|ㄧˇ ㄇㄧㄥˊ|或通假：以 → 已。用「明」。呼應前文「莫若以明」，見那裡的爭議說明。|Possible loan: 以 → 已. Using clarity. Usage: echoes 莫若以明, "nothing is better than using clarity"; see the dispute note there.
-D: 「滑疑之耀」是好是壞，「圖」是什麼意思，歷來有相反的讀法。郭象說：「故滑疑之耀，則圖而域之」，即聖人為這些炫目的東西劃定範圍，「使群異各安其所安」。成玄英則從聖人自身來說：聖人「韜光接物，終不眩耀群品，亂惑蒼生」，自己收斂光芒，不以炫耀惑亂眾人。後代一派認為它是壞的，聖人要除掉它：北宋呂惠卿（褚伯秀《義海纂微》引）說「圖而去之」，清代王先謙《莊子集解》說「聖人必謀去之，為其有害大道也」；近人王叔岷《莊子校詮》把「滑疑」解作滑稽多智的樣子，把「圖」解作「鄙」，即聖人所鄙棄的。另一派認為它是好的，正是聖人所求：宋代林希逸《莊子口義》說它是似明而不明的光，「圖，欲也」；明代憨山德清《莊子內篇註》說是「韜晦和光」、不炫耀自己的意思，並和下文的「葆光」連起來看。本書白話依郭象。
-DE: Is 滑疑之耀 good or bad, and what does 圖 mean? The readings are opposed. Guo Xiang says: "so with the dazzle of confusion and doubt, he maps it out and gives it bounds": the sage marks out limits for these dazzling things, "letting all the different kinds rest in what they rest in." Cheng Xuanying speaks of the sage himself: the sage "hides his light in meeting things and never dazzles the multitudes or confuses the people," dimming his own brilliance rather than misleading others with display. One later group takes the dazzle as bad, something the sage gets rid of: Lü Huiqing (Northern Song, quoted in Chu Boxiu's Yihai zuanwei) says "he plans against it and removes it"; Wang Xianqian (Qing, Zhuangzi jijie) says "the sage must plan to remove it, because it harms the great Way"; the modern scholar Wang Shumin (Zhuangzi jiaoquan) takes 滑疑 as glib cleverness and 圖 as 鄙 "to disdain", so it is what the sage scorns. Another group takes it as good, exactly what the sage seeks: Lin Xiyi (Song, Zhuangzi kouyi) calls it a light that seems bright yet is not, and says "圖 means to desire"; Hanshan Deqing (Ming, Zhuangzi neipian zhu) says it means "hiding one's brilliance and softening one's light", not showing off, and links it with 葆光, "the shaded light", further on. Our 白話 follows Guo Xiang.
+D: 「滑疑之耀」是好是壞？「圖」又是什麼意思？
+D: 郭象說：「故滑疑之耀，則圖而域之」，即聖人為這些炫目的東西劃定範圍，「使群異各安其所安」。
+D: 成玄英則從聖人自身來說：聖人「韜光接物，終不眩耀群品，亂惑蒼生」，自己收斂光芒，不以炫耀惑亂眾人。
+D: 後代一派認為它是壞的，聖人要除掉它：北宋呂惠卿（褚伯秀《義海纂微》引）說「圖而去之」，清代王先謙《莊子集解》說「聖人必謀去之，為其有害大道也」；近人王叔岷《莊子校詮》把「滑疑」解作滑稽多智的樣子，把「圖」解作「鄙」，即聖人所鄙棄的。
+D: 另一派認為它是好的，正是聖人所求：宋代林希逸《莊子口義》說它是似明而不明的光，「圖，欲也」；明代憨山德清《莊子內篇註》說是「韜晦和光」、不炫耀自己的意思，並和下文的「葆光」連起來看。
+D: 本書白話依郭象。
+DE: Is 滑疑之耀 good or bad, and what does 圖 mean?
+DE: Guo Xiang says: "so with the dazzle of confusion and doubt, he maps it out and gives it bounds": the sage marks out limits for these dazzling things, "letting all the different kinds rest in what they rest in."
+DE: Cheng Xuanying speaks of the sage himself: the sage "hides his light in meeting things and never dazzles the multitudes or confuses the people," dimming his own brilliance rather than misleading others with display.
+DE: One later group takes the dazzle as bad, something the sage gets rid of: Lü Huiqing (Northern Song, quoted in Chu Boxiu's Yihai zuanwei) says "he plans against it and removes it"; Wang Xianqian (Qing, Zhuangzi jijie) says "the sage must plan to remove it, because it harms the great Way"; the modern scholar Wang Shumin (Zhuangzi jiaoquan) takes 滑疑 as glib cleverness and 圖 as 鄙 "to disdain", so it is what the sage scorns.
+DE: Another group takes it as good, exactly what the sage seeks: Lin Xiyi (Song, Zhuangzi kouyi) calls it a light that seems bright yet is not, and says "圖 means to desire"; Hanshan Deqing (Ming, Zhuangzi neipian zhu) says it means "hiding one's brilliance and softening one's light", not showing off, and links it with 葆光, "the shaded light", further on.
+DE: Our 白話 follows Guo Xiang.
 
 @p6
 T: 今且有言於此，不知其與是類乎？其與是不類乎？
@@ -955,8 +1183,16 @@ E: Of a kind or not of a kind, once they are lumped together as one kind, mine i
 N: 相與|ㄒㄧㄤ ㄩˇ|一起、共同。|Together, jointly.
 N: 彼|ㄅㄧˇ|那、他們，指其他各家的言論。|That, those; here the others' statements.
 N: 無以異|ㄨˊ ㄧˇ ㄧˋ|沒有什麼可以區別的。|There is nothing to set them apart.
-D: 這句是批評還是肯定，讀法不同。郭象說，主張「無是非」的人和主張「有是非」的人雖然不同，「然此雖是非不同，亦未免於有是非也，則與彼類矣」：只要開口立論，就和別人的是非之論落在同一類，所以他接著說要把是非一層層放下。清代王先謙《莊子集解》也讀成批評：一心求勝，硬把不同類的拉來當同類，就和對方沒有分別。宋代林希逸《莊子口義》則讀成肯定：把他當我看、把我當他看，就會「見我與他一般」，和前文「以指喻指」是同一個道理。明代憨山德清《莊子內篇註》認為「彼」指聖人：不必計較像不像聖人，只要和聖人的心相契，就「與彼聖人無以異，了無是非矣」。本書白話依郭象。
-DE: Is this line a criticism or an affirmation? Guo Xiang says that those who hold "there is no right and wrong" differ from those who hold that there is, but "although they differ over right and wrong, they still have not escaped having right and wrong, and so are of a kind with the others": once you state a position you fall into the same class as everyone else's arguments, which is why he goes on to say that right and wrong must be let go layer by layer. Wang Xianqian (Qing, Zhuangzi jijie) also reads it as criticism: someone set on winning, who drags in unlike things as if they were alike, is no different from his opponent. Lin Xiyi (Song, Zhuangzi kouyi) reads it as affirmation: look at him as me and at me as him, and one will "see that I and he are the same", the same point as the earlier "using a finger to explain a finger". Hanshan Deqing (Ming, Zhuangzi neipian zhu) takes 彼 as the sage: never mind whether you resemble him; if your mind matches his, you are "no different from that sage, with no right and wrong at all". Our 白話 follows Guo Xiang.
+D: 這句是批評，還是肯定？
+D: 郭象說，主張「無是非」的人和主張「有是非」的人雖然不同，「然此雖是非不同，亦未免於有是非也，則與彼類矣」：只要開口立論，就和別人的是非之論落在同一類，所以他接著說要把是非一層層放下。清代王先謙《莊子集解》也讀成批評：一心求勝，硬把不同類的拉來當同類，就和對方沒有分別。
+D: 宋代林希逸《莊子口義》則讀成肯定：把他當我看、把我當他看，就會「見我與他一般」，和前文「以指喻指」是同一個道理。
+D: 明代憨山德清《莊子內篇註》認為「彼」指聖人：不必計較像不像聖人，只要和聖人的心相契，就「與彼聖人無以異，了無是非矣」。
+D: 本書白話依郭象。
+DE: Is this line a criticism, or an affirmation?
+DE: Guo Xiang says that those who hold "there is no right and wrong" differ from those who hold that there is, but "although they differ over right and wrong, they still have not escaped having right and wrong, and so are of a kind with the others": once you state a position you fall into the same class as everyone else's arguments, which is why he goes on to say that right and wrong must be let go layer by layer. Wang Xianqian (Qing, Zhuangzi jijie) also reads it as criticism: someone set on winning, who drags in unlike things as if they were alike, is no different from his opponent.
+DE: Lin Xiyi (Song, Zhuangzi kouyi) reads it as affirmation: look at him as me and at me as him, and one will "see that I and he are the same", the same point as the earlier "using a finger to explain a finger".
+DE: Hanshan Deqing (Ming, Zhuangzi neipian zhu) takes 彼 as the sage: never mind whether you resemble him; if your mind matches his, you are "no different from that sage, with no right and wrong at all".
+DE: Our 白話 follows Guo Xiang.
 C: 郭象：「然則將大不類，莫若無心，既遣是非，又遣其遣。遣之又遣之以至於無遣，然後無遣無不遣而是非自去矣。」要真正和是非之論不同，只有「無心」：放下是非，連「放下」也放下。成疏把這叫做「重玄」：「既而遣之又遣，方至重玄也。」
 CE: Guo Xiang: "So if you want to be truly unlike them, nothing is better than having no mind: send away right and wrong, and then send away the sending. Send it away and send it away again until there is nothing left to send away; then there is neither sending away nor not sending away, and right and wrong depart of themselves." To be really different from the arguers you can only let go of right and wrong, and then let go of the letting go. Cheng Xuanying calls this "the doubly dark": "Only when one sends away and sends away again does one reach the doubly dark."
 ---
@@ -976,8 +1212,18 @@ E: There is a beginning. There is a not yet having had a beginning. There is a n
 N: 未始|ㄨㄟˋ ㄕˇ|未曾、從來沒有。成疏：「未始，猶未曾也。」|Never yet, not ever.
 N: 也者|ㄧㄝˇ ㄓㄜˇ|提出一個話題、概念：「有始也者」＝有所謂「開始」這回事。|Marks a topic or notion: "there is what is called a beginning".
 N: 夫|ㄈㄨˊ|指示代詞「那」：「未始有夫未始有始」＝未曾有「那個未曾有開始」。|Demonstrative "that". Usage: 夫 points back to the phrase before it.
-D: 從「有始也者」到下文「有未始有夫未始有無也者」，這七句到底在講什麼，讀法不同。郭象、成玄英當作一層層放下執著的工夫：「有始則有終」，先放下始終，再放下「無始終」，最後連這個也放下。宋代以後有人讀成宇宙的來源：林希逸《莊子口義》說「始，太極也，未始有始，無極也」，再往上還有一層；明代憨山德清《莊子內篇註》說這就是《老子》的「無名天地之始」。北宋呂惠卿（褚伯秀《義海纂微》引）則說是追問分別彼此是非的心從哪裡開始。清代王先謙《莊子集解》讀得最平實：前三句說一件事由發生倒推到「事端未露」，後四句說言論由有到無，再倒推到連開口的念頭都還沒萌生。本書白話只照字面譯，注疏依郭、成。
-DE: What are these seven phrases, from here to "not yet having begun not yet having begun to have nothing" below, really about? Guo Xiang and Cheng Xuanying take them as an exercise in letting go layer by layer: "where there is a beginning there is an end"; first let go of beginning and end, then of "no beginning and end", and finally of that too. From the Song on, some read them as the origin of the cosmos: Lin Xiyi (Zhuangzi kouyi) says "the beginning is the Supreme Ultimate; 'not yet begun to have a beginning' is the Limitless", with one more layer above that; Hanshan Deqing (Ming, Zhuangzi neipian zhu) says it is the Laozi's "nameless, the beginning of heaven and earth". Lü Huiqing (Northern Song, quoted in Chu Boxiu's Yihai zuanwei) says it asks where the mind that divides self from other and right from wrong begins. Wang Xianqian (Qing, Zhuangzi jijie) is the most down to earth: the first three phrases trace an affair back to when "no sign of it had yet appeared", and the next four trace speech back from saying something to saying nothing, to the point where even the thought of speaking has not sprouted. Our 白話 keeps to the literal wording, and the commentary note follows Guo and Cheng.
+D: 從這裡到下文「有未始有夫未始有無也者」的七句，說的是一層層放下的工夫、宇宙的來源，還是事情和言論的由來？
+D: 郭象、成玄英當作一層層放下執著的工夫：「有始則有終」，先放下始終，再放下「無始終」，最後連這個也放下。
+D: 宋代以後有人讀成宇宙的來源：林希逸《莊子口義》說「始，太極也，未始有始，無極也」，再往上還有一層；明代憨山德清《莊子內篇註》說這就是《老子》的「無名天地之始」。
+D: 北宋呂惠卿（褚伯秀《義海纂微》引）則說是追問分別彼此是非的心從哪裡開始。
+D: 清代王先謙《莊子集解》讀得很具體：前三句說一件事由發生倒推到「事端未露」，後四句說言論由有到無，再倒推到連開口的念頭都還沒萌生。
+D: 本書白話只照字面譯，注疏依郭、成。
+DE: Seven phrases run from here to "not yet having begun not yet having begun to have nothing" below. Are they about letting go layer by layer, the origin of the cosmos, or how affairs and speech arise?
+DE: Guo Xiang and Cheng Xuanying take them as an exercise in letting go layer by layer: "where there is a beginning there is an end"; first let go of beginning and end, then of "no beginning and end", and finally of that too.
+DE: From the Song on, some read them as the origin of the cosmos: Lin Xiyi (Zhuangzi kouyi) says "the beginning is the Supreme Ultimate; 'not yet begun to have a beginning' is the Limitless", with one more layer above that; Hanshan Deqing (Ming, Zhuangzi neipian zhu) says it is the Laozi's "nameless, the beginning of heaven and earth".
+DE: Lü Huiqing (Northern Song, quoted in Chu Boxiu's Yihai zuanwei) says it asks where the mind that divides self from other and right from wrong begins.
+DE: Wang Xianqian (Qing, Zhuangzi jijie) reads them concretely: the first three phrases trace an affair back to when "no sign of it had yet appeared", and the next four trace speech back from saying something to saying nothing, to the point where even the thought of speaking has not sprouted.
+DE: Our 白話 keeps to the literal wording, and the commentary note follows Guo and Cheng.
 C: 郭象：「有始則有終。」再進一層的「未始有始」，郭象說是「謂無終始而一死生」。成玄英把這三句看作層層遣除：先遣「始終」，再遣「無始終」，最後連「無始無終」也遣去。
 CE: Guo Xiang: "If there is a beginning, there is an end." The next step, "not yet having had a beginning", he explains as "meaning no end and no beginning, and death and life as one." Cheng Xuanying reads the three phrases as a step-by-step clearing away: first of "beginning and end", then of "no beginning and end", and finally even of "neither beginning nor end".
 ---
@@ -1019,8 +1265,18 @@ N: 彭祖|ㄆㄥˊ ㄗㄨˇ|傳說中極長壽的人，見〈逍遙遊〉。|Pen
 N: 夭|ㄧㄠ|短命、早死。|To die young.
 N: 並生|ㄅㄧㄥˋ ㄕㄥ|一同生存。|To live alongside, be born together.
 N: （而）|ㄦˊ|維基文庫底本把這個「而」字放在括號裡，表示可能是多出來的字；《南華真經註疏》經文有「而」。有沒有它，意思都一樣。|The base text brackets this 而 as possibly superfluous; the commentary edition has it. Usage: the meaning is the same either way.
-D: 秋毫為什麼可以說大、泰山為什麼可以說小，各家的理由不同，整句的意思也跟著不同。郭象說「若各據其性分，物冥其極，則形大未為有餘，形小不為不足」：每樣東西在自己的本性上都是足夠的，所以沒有大小可比；成玄英相同。宋代林希逸《莊子口義》從相對和名稱來說：秋毫已經是「秋毫」的極限，再大一點就不能叫秋毫；泰山之外還有更大的天地，所以說它小也可以。明代憨山德清《莊子內篇註》從道來看：秋毫雖小，「體合太虛」，泰山有形，只是太虛中的一塊石頭。清代王先謙《莊子集解》直接批評舊說「誠虛誕妄作矣」，認為意思只是：泰山和秋毫都是天地間的一物，比起大過泰山千萬倍的東西，泰山和秋毫也差不多；彭祖終究會死，和早夭的孩子也差不多。本書白話照字面譯，注疏依郭象。
-DE: Why may an autumn hair be called big and Mount Tai small? The commentators give different reasons, and the sense of the whole sentence shifts with them. Guo Xiang: "if each keeps to its own nature and allotment and things rest in their own limit, the large in form has nothing to spare and the small in form is not lacking": each thing is sufficient in its own nature, so there is no big and small to compare. Cheng Xuanying agrees. Lin Xiyi (Song, Zhuangzi kouyi) argues from relativity and names: the autumn hair is already the limit of "autumn hair", and anything a bit larger could not be called that; beyond Mount Tai there are heaven and earth, larger still, so one may call it small. Hanshan Deqing (Ming, Zhuangzi neipian zhu) looks from the Way: small as it is, the autumn hair "is one in body with the great void", while Mount Tai, having form, is only a stone in that void. Wang Xianqian (Qing, Zhuangzi jijie) rejects the old explanations outright as "truly empty and reckless"; he thinks the point is only that Mount Tai and the hair are both single things in the world, and beside what is a thousand or ten thousand times larger than Mount Tai the two are much alike; Pengzu too dies in the end, and so is much like the dead child. Our 白話 is literal, and the commentary note follows Guo Xiang.
+D: 秋毫為什麼可以說大，泰山為什麼可以說小？各家的理由不同。
+D: 郭象說「若各據其性分，物冥其極，則形大未為有餘，形小不為不足」：每樣東西在自己的本性上都是足夠的，所以沒有大小可比；成玄英相同。
+D: 宋代林希逸《莊子口義》從相對和名稱來說：秋毫已經是「秋毫」的極限，再大一點就不能叫秋毫；泰山之外還有更大的天地，所以說它小也可以。
+D: 明代憨山德清《莊子內篇註》從道來看：秋毫雖小，「體合太虛」，泰山有形，只是太虛中的一塊石頭。
+D: 清代王先謙《莊子集解》直接批評舊說「誠虛誕妄作矣」，認為意思只是：泰山和秋毫都是天地間的一物，比起大過泰山千萬倍的東西，泰山和秋毫也差不多；彭祖終究會死，和早夭的孩子也差不多。
+D: 本書白話照字面譯，注疏依郭象。
+DE: Why may an autumn hair be called big and Mount Tai small? The commentators give different reasons.
+DE: Guo Xiang: "if each keeps to its own nature and allotment and things rest in their own limit, the large in form has nothing to spare and the small in form is not lacking": each thing is sufficient in its own nature, so there is no big and small to compare. Cheng Xuanying agrees.
+DE: Lin Xiyi (Song, Zhuangzi kouyi) argues from relativity and names: the autumn hair is already the limit of "autumn hair", and anything a bit larger could not be called that; beyond Mount Tai there are heaven and earth, larger still, so one may call it small.
+DE: Hanshan Deqing (Ming, Zhuangzi neipian zhu) looks from the Way: small as it is, the autumn hair "is one in body with the great void", while Mount Tai, having form, is only a stone in that void.
+DE: Wang Xianqian (Qing, Zhuangzi jijie) rejects the old explanations outright as "truly empty and reckless"; he thinks the point is only that Mount Tai and the hair are both single things in the world, and beside what is a thousand or ten thousand times larger than Mount Tai the two are much alike; Pengzu too dies in the end, and so is much like the dead child.
+DE: Our 白話 is literal, and the commentary note follows Guo Xiang.
 C: 郭象：「若各據其性分，物冥其極，則形大未為有餘，形小不為不足。」如果從每樣東西都在本性上自足來看，秋毫並不嫌小，泰山也不算多餘，大小、壽夭都可以齊一。
 CE: Guo Xiang: "If each relies on its own nature and allotment, and each thing is at one with its limit, then a large form is not too much and a small form is not too little." Seen from each thing being complete in its own nature, the autumn hair lacks nothing and Mount Tai has nothing extra, so large and small, long life and short, are all equal.
 ---
@@ -1077,8 +1333,14 @@ N: 常|ㄔㄤˊ|固定不變的準則。郭注：「彼此言之，故是非無�
 N: 為是|ㄨㄟˋ ㄕˋ|因為這個緣故。「為」讀ㄨㄟˋ，《釋文》：「于偽反」。郭注：「道無封，故萬物得恣其分域。」宋代趙以夫、林希逸把「是」讀作是非的「是」，見爭議說明。|Because of this. Usage: 為 meaning "because of" is read ㄨㄟˋ. Song readers such as Zhao Yifu and Lin Xiyi take 是 as "being right"; see the dispute note.
 N: 畛|ㄓㄣˇ|田間的界路，引申為界限。《釋文》：「徐之忍反，郭李音真，謂封域畛陌也。」教育部辭典「界限」義正引本篇。|A path dividing fields; a boundary. Usage: the 教育部 dictionary quotes this passage for "boundary".
 N: 道|ㄉㄠˋ|道。《釋文》在本句下引崔譔：「齊物七章，此連上章，而班固說在外篇。」即崔本把這段接在上一章，班固的本子卻把它放在外篇。|The Way. Usage: the Shiwen notes that Cui Zhuan's edition joins this section to the one before, while Ban Gu's placed it among the outer chapters.
-D: 「為是而有畛也」的「是」，有兩種讀法。郭象注：「道無封，故萬物得恣其分域」，把「為是」讀作「因為這樣」：正因為道沒有界限，萬物才能各有各的領域，分界本身並不壞。清代王先謙《莊子集解》也讀作「因為這樣」，不過歸因於言論：「為言無常，而後有畛域。」南宋人則把「是」讀作是非的「是」：趙以夫（褚伯秀《義海纂微》引）說「為欲明其是，然後有封畛」，即為了證明自己對，才畫出分界；林希逸《莊子口義》說「因人心之私，有箇是字，故生出許多疆界」。明代憨山德清《莊子內篇註》相同，說執著一個「是」字是病根。照這一讀，分界是爭論造成的毛病。「為」在兩種讀法裡都讀ㄨㄟˋ。本書白話依郭象。
-DE: The 是 in 為是而有畛也 is read in two ways. Guo Xiang comments: "the Way has no boundaries, so the ten thousand things can each enjoy their own domain", reading 為是 as "because of this": precisely because the Way has no borders, each thing can have its own sphere, and the divisions are not bad in themselves. Wang Xianqian (Qing, Zhuangzi jijie) also reads "because of this", but puts the cause in speech: "because words have no constancy, there come to be boundaries." Southern Song readers take 是 as the "right" of "right and wrong": Zhao Yifu (quoted in Chu Boxiu's Yihai zuanwei) says "because people want to show that they are right, there come to be borders and paths"; Lin Xiyi (Zhuangzi kouyi) says "because of the selfishness of the human mind there is this word 'right', and so many borders arise." Hanshan Deqing (Ming, Zhuangzi neipian zhu) agrees and calls clinging to the word "right" the root of the illness. On this reading the divisions are a fault produced by argument. 為 is read ㄨㄟˋ either way. Our 白話 follows Guo Xiang.
+D: 「為是」是「因為這樣」，還是為了爭一個「是」？
+D: 郭象注：「道無封，故萬物得恣其分域」，把「為是」讀作「因為這樣」：正因為道沒有界限，萬物才能各有各的領域，分界本身並不壞。清代王先謙《莊子集解》也讀作「因為這樣」，不過歸因於言論：「為言無常，而後有畛域。」
+D: 南宋人則把「是」讀作是非的「是」：趙以夫（褚伯秀《義海纂微》引）說「為欲明其是，然後有封畛」，即為了證明自己對，才畫出分界；林希逸《莊子口義》說「因人心之私，有箇是字，故生出許多疆界」。明代憨山德清《莊子內篇註》相同，說執著一個「是」字是病根。照這一讀，分界是爭論造成的毛病。
+D: 「為」在兩種讀法裡都讀ㄨㄟˋ。本書白話依郭象。
+DE: Does 為是 mean "because of this", or "for the sake of being right"?
+DE: Guo Xiang comments: "the Way has no boundaries, so the ten thousand things can each enjoy their own domain", reading 為是 as "because of this": precisely because the Way has no borders, each thing can have its own sphere, and the divisions are not bad in themselves. Wang Xianqian (Qing, Zhuangzi jijie) also reads "because of this", but puts the cause in speech: "because words have no constancy, there come to be boundaries."
+DE: Southern Song readers take 是 as the "right" of "right and wrong": Zhao Yifu (quoted in Chu Boxiu's Yihai zuanwei) says "because people want to show that they are right, there come to be borders and paths"; Lin Xiyi (Zhuangzi kouyi) says "because of the selfishness of the human mind there is this word 'right', and so many borders arise." Hanshan Deqing (Ming, Zhuangzi neipian zhu) agrees and calls clinging to the word "right" the root of the illness. On this reading the divisions are a fault produced by argument.
+DE: 為 is read ㄨㄟˋ either way. Our 白話 follows Guo Xiang.
 C: 成疏：「道理虛通，既無限域，故言教隨物，亦無常定也。」
 CE: Cheng Xuanying: "The Way is empty and passes through everything; since it has no limits, teaching in words follows things and has no fixed form either."
 ---
@@ -1092,8 +1354,16 @@ N: 分|ㄈㄣ|區分。《釋文》：「如字」。郭注：「群分而類別
 N: 辯|ㄅㄧㄢˋ|通假：辯 → 辨。分辨、辨別。成疏：「辯，別也。」|Loan character: 辯 → 辨. To distinguish.
 N: 競|ㄐㄧㄥˋ|競逐。郭象解釋：一起追逐叫「競」，面對面爭辯叫「爭」。|To vie, race. Usage: Guo Xiang: chasing side by side is 競, arguing face to face is 爭.
 N: 八德|ㄅㄚ ㄉㄜˊ|八種表現、八種作用。成疏：「德者，功用之名也。」這裡的「德」不是道德。|Eight "virtues", i.e. eight workings. Usage: 德 here is not "morality" but "power, function".
-D: 這兩句文字有異文。《釋文》說「有左有右」一句「崔本作有在宥也」，即崔譔本「左右」作「在宥」；「有倫有義」一句「崔本作有論有議」。依崔本，八德之中有「論」「議」，正好接上下文「存而不論」「論而不議」「議而不辯」，八德就成了言論由淺入深的層次；依通行本，左右、倫義、分辯、競爭是萬物各有分域的八種表現。郭注「物物有理，事事有宜」、成疏「倫，理也。義，宜也」都依通行本。清代俞樾（郭慶藩《莊子集釋》引）主張改字，說「崔本作有論有議，當從之」，理由正是下文的「論」「議」「分」「辯」；王先謙《莊子集解》贊成，說「倫義非畛也」：倫和義不是分界。宋代林希逸《莊子口義》則依通行本，提醒不必逐字細分，「八德之名，只是物我對立之意」。本書白話依通行本。
-DE: The wording of these two phrases differs between editions. The Shiwen notes that for 有左有右 "Cui's edition has 有在宥", i.e. Cui Zhuan's text has 在宥 ("letting be, being lenient") instead of 左右 "left and right"; and for 有倫有義 "Cui's edition has 有論有議" ("there is discussing, there is judging"). In Cui's text the eight would include 論 "discussing" and 議 "judging", which links neatly to the following lines about the sage who "keeps it and does not discuss", "discusses but does not judge", and "judges but does not argue", so the Eight Virtues become stages of speech from shallow to deep. In the received text, left and right, order and propriety, dividing and distinguishing, vying and contending are eight ways in which things come to have their separate domains. Guo Xiang ("every thing has its pattern, every affair its fitness") and Cheng Xuanying ("倫 means pattern, 義 means fitting") both follow the received text. In the Qing, Yu Yue (quoted in Guo Qingfan's Zhuangzi jishi) wants to change the text: "Cui's edition has 有論有議, and it should be followed", precisely because 論, 議, 分 and 辯 come up again below; Wang Xianqian (Zhuangzi jijie) agrees: "倫 and 義 are not boundaries." Lin Xiyi (Song, Zhuangzi kouyi) keeps the received text and warns against splitting hairs over each word: "the names of the Eight Virtues only mean that things and self stand opposed." Our 白話 follows the received text.
+D: 這裡該依通行本的「左右」、「倫義」，還是崔譔本的「在宥」、「論議」？
+D: 《釋文》說「有左有右」一句「崔本作有在宥也」，即崔譔本「左右」作「在宥」；「有倫有義」一句「崔本作有論有議」。依崔本，八德之中有「論」「議」，接上下文「存而不論」「論而不議」「議而不辯」，八德就成了言論由淺入深的層次；依通行本，左右、倫義、分辯、競爭是萬物各有分域的八種表現。
+D: 郭注「物物有理，事事有宜」、成疏「倫，理也。義，宜也」都依通行本。宋代林希逸《莊子口義》則依通行本，提醒不必逐字細分，「八德之名，只是物我對立之意」。
+D: 清代俞樾（郭慶藩《莊子集釋》引）主張改字，說「崔本作有論有議，當從之」，理由正是下文的「論」「議」「分」「辯」；王先謙《莊子集解》贊成，說「倫義非畛也」：倫和義不是分界。
+D: 本書白話依通行本。
+DE: Should the text read 左右 and 倫義, as in the received text, or 在宥 and 論議, as in Cui Zhuan's?
+DE: The Shiwen notes that for 有左有右 "Cui's edition has 有在宥", i.e. Cui Zhuan's text has 在宥 ("letting be, being lenient") instead of 左右 "left and right"; and for 有倫有義 "Cui's edition has 有論有議" ("there is discussing, there is judging"). In Cui's text the eight would include 論 "discussing" and 議 "judging", which links to the following lines about the sage who "keeps it and does not discuss", "discusses but does not judge", and "judges but does not argue", so the Eight Virtues become stages of speech from shallow to deep. In the received text, left and right, order and propriety, dividing and distinguishing, vying and contending are eight ways in which things come to have their separate domains.
+DE: Guo Xiang ("every thing has its pattern, every affair its fitness") and Cheng Xuanying ("倫 means pattern, 義 means fitting") both follow the received text. Lin Xiyi (Song, Zhuangzi kouyi) keeps the received text and warns against splitting hairs over each word: "the names of the Eight Virtues only mean that things and self stand opposed."
+DE: In the Qing, Yu Yue (quoted in Guo Qingfan's Zhuangzi jishi) wants to change the text: "Cui's edition has 有論有議, and it should be followed", precisely because 論, 議, 分 and 辯 come up again below; Wang Xianqian (Zhuangzi jijie) agrees: "倫 and 義 are not boundaries."
+DE: Our 白話 follows the received text.
 ---
 T: 六合之外，聖人存而不論。
 Z: ㄌㄧㄡˋ ㄏㄜˊ ㄓ ㄨㄞˋ ㄕㄥˋ ㄖㄣˊ ㄘㄨㄣˊ ㄦˊ ㄅㄨˋ ㄌㄨㄣˋ
@@ -1121,8 +1391,18 @@ N: 春秋經世|ㄔㄨㄣ ㄑㄧㄡ ㄐㄧㄥ ㄕˋ|成疏：「春秋者，時�
 N: 先王|ㄒㄧㄢ ㄨㄤˊ|古代的聖王。成疏：「先王者，三皇五帝也。」|The former kings, the sage-rulers of antiquity.
 N: 志|ㄓˋ|古今字：志 → 誌。記載。讀ㄓˋ。「志」有「記住、記錄」的意思，後來加「言」旁造出「誌」，專表記載；不是「志願、志向」。成疏解釋本句就寫「誌，記也」。教育部「志」的「記載、記錄」一義注明通「誌」。|Older form: 志 → 誌. A record. Usage: not "ambition"; 志 also meant "to keep in mind, record", and 誌 was later made from it for that sense.
 N: 辯|ㄅㄧㄢˋ|爭辯是非。|To argue, dispute.
-D: 「春秋」指什麼，「經世」怎麼講，讀法不同。成玄英說「春秋者，時代也。經者，典誥也」，即記錄歷代的典籍，不是一部書名，「經世」也不是一個動詞。宋代以後常讀成書名：林希逸《莊子口義》說「《春秋》，史書之名也」，凡是記在史冊上的，「皆是先王經世之意」；南宋趙以夫（褚伯秀《義海纂微》引）和明代憨山德清《莊子內篇註》更明白地當作孔子刪定的《春秋》，趙說它「寓是非於褒貶」，憨山說它是治理人倫的大法。宋末元初羅勉道《南華真經循本》把整句解作史書。清代王先謙《莊子集解》反對指孔子的書：「謂有年時以經緯世事，非孔子所作春秋也」，即按年月來條理世事。如果是孔子的《春秋》，這句就成了莊子對孔子的評語；如果不是，就只是泛說史書。本書白話依成玄英。
-DE: What 春秋 refers to and how to take 經世 are disputed. Cheng Xuanying says "春秋 means the eras; 經 means the canonical documents": writings that record the successive ages, not the title of one book, and 經世 is not a verb phrase. From the Song on it is often read as a title: Lin Xiyi (Zhuangzi kouyi) says "Chunqiu is the name of a history", and whatever is recorded in the histories "is all the former kings' intention in ordering the world"; Zhao Yifu (Southern Song, quoted in Chu Boxiu's Yihai zuanwei) and Hanshan Deqing (Ming, Zhuangzi neipian zhu) plainly take it as the Spring and Autumn Annals edited by Confucius: Zhao says it "lodges right and wrong in praise and blame", and Hanshan calls it the great law for ordering human relations. Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben) takes the whole phrase as histories. Wang Xianqian (Qing, Zhuangzi jijie) rejects Confucius's book: "it means having years and seasons with which to set the world's affairs in order; it is not the Chunqiu that Confucius composed." If it is Confucius's book, the line is Zhuangzi's comment on Confucius; if not, it speaks of historical records in general. Our 白話 follows Cheng Xuanying.
+D: 「春秋」泛指時代和史書，還是孔子的《春秋》？「經世」又怎麼講？
+D: 成玄英說「春秋者，時代也。經者，典誥也」，即記錄歷代的典籍，不是一部書名，「經世」也不是一個動詞。
+D: 宋代以後常讀成書名：林希逸《莊子口義》說「《春秋》，史書之名也」，凡是記在史冊上的，「皆是先王經世之意」；南宋趙以夫（褚伯秀《義海纂微》引）和明代憨山德清《莊子內篇註》更明白地當作孔子刪定的《春秋》，趙說它「寓是非於褒貶」，憨山說它是治理人倫的大法。
+D: 宋末元初羅勉道《南華真經循本》把整句解作史書。清代王先謙《莊子集解》反對指孔子的書：「謂有年時以經緯世事，非孔子所作春秋也」，即按年月來條理世事。
+D: 如果是孔子的《春秋》，這句就成了莊子對孔子的評語；如果不是，就只是泛說史書。
+D: 本書白話依成玄英。
+DE: Is 春秋 the eras and their records in general, or the Spring and Autumn Annals of Confucius? And how should 經世 be taken?
+DE: Cheng Xuanying says "春秋 means the eras; 經 means the canonical documents": writings that record the successive ages, not the title of one book, and 經世 is not a verb phrase.
+DE: From the Song on it is often read as a title: Lin Xiyi (Zhuangzi kouyi) says "Chunqiu is the name of a history", and whatever is recorded in the histories "is all the former kings' intention in ordering the world"; Zhao Yifu (Southern Song, quoted in Chu Boxiu's Yihai zuanwei) and Hanshan Deqing (Ming, Zhuangzi neipian zhu) plainly take it as the Spring and Autumn Annals edited by Confucius: Zhao says it "lodges right and wrong in praise and blame", and Hanshan calls it the great law for ordering human relations.
+DE: Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben) takes the whole phrase as histories. Wang Xianqian (Qing, Zhuangzi jijie) rejects Confucius's book: "it means having years and seasons with which to set the world's affairs in order; it is not the Chunqiu that Confucius composed."
+DE: If it is Confucius's book, the line is Zhuangzi's comment on Confucius; if not, it speaks of historical records in general.
+DE: Our 白話 follows Cheng Xuanying.
 C: 成疏：「而聖人議論，利益當時，終不執是辯非，滯於陳迹。」
 CE: Cheng Xuanying: "The sage discusses them to benefit his own time, but never holds on to his right in order to argue against others' wrong, nor gets stuck in old footprints."
 ---
@@ -1153,8 +1433,16 @@ N: 大仁不仁|ㄉㄚˋ ㄖㄣˊ ㄅㄨˋ ㄖㄣˊ|真正的大仁不刻意施�
 N: 廉|ㄌㄧㄢˊ|廉潔、有節操。|Integrity, scrupulousness.
 N: 嗛|ㄑㄧㄢ|或通假：嗛 → 謙。謙讓。讀ㄑㄧㄢ。「嗛」本義是嘴裡銜著東西（教育部：「嘴裡叼著東西」），跟謙讓無關；借作「謙」，因為兩字都以「兼」作聲旁。《釋文》：「徐音謙」；成疏「何所遜讓」也從謙讓解；教育部「嗛」ㄑㄧㄢ音注明同「謙」。郭象不這樣讀，注「無所容其嗛盈」，取不足、滿足之意。見爭議說明。|Possible loan: 嗛 → 謙. Modest, self-effacing. Usage: 嗛 (to hold in the mouth) is written for 謙, which shares its phonetic, as Xu Miao and Cheng Xuanying read it; Guo Xiang took it as a sense of lack or fullness.
 N: 忮|ㄓˋ|違逆、傷害。成疏：「忮，逆也。」《釋文》：「害也」。|To oppose, harm.
-D: 「嗛」字讀音和意思不一。《釋文》：「郭欺簟反，徐音謙。」郭象讀近ㄑㄧㄢˇ，取「不足、滿足」之意，注：「夫至足者，物之去來非我也」，所以「無所容其嗛盈」：真正廉潔的人本來自足，心裡沒有欠缺或滿足的計較。徐邈讀作「謙」，成玄英也從謙讓解：「物我俱空，何所遜讓」，即大廉不必刻意謙讓。後代則多解作自滿：宋代林希逸《莊子口義》說「嗛，滿也，猴藏物曰嗛」，把廉潔當成廉潔就有自滿的意思；宋末元初羅勉道《南華真經循本》說字義本是「口銜物也」，大廉的人「不以廉自足也」；明代憨山德清《莊子內篇註》也解作「滿」。本書注音依徐邈讀ㄑㄧㄢ，白話依成疏；依郭象則讀ㄑㄧㄢˇ，意思是「大廉不覺得有所欠缺」；依林希逸則是大廉不以廉潔自滿。
-DE: The reading and meaning of 嗛 are disputed. The Shiwen: "Guo reads it 欺簟反 (close to ㄑㄧㄢˇ); Xu reads it as 謙." Guo Xiang takes it in the sense of "lacking / satisfied": "For one who is perfectly content, the coming and going of things is not himself", so "there is no room in him for lack or fullness": the person of true integrity is complete in himself and keeps no account of what he lacks or has. Xu Miao reads it as 謙 "modest, yielding", and Cheng Xuanying also explains it as yielding: "things and self are both empty; what is there to give way over?", i.e. great integrity has no need for a show of modesty. Later commentators mostly take it as self-satisfaction: Lin Xiyi (Song, Zhuangzi kouyi) says "嗛 means full; when a monkey stores food in its cheeks it is called 嗛", so counting one's integrity as integrity is already being full of oneself; Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben) says the word means "to hold something in the mouth", and one of great integrity "does not feel self-satisfied over it"; Hanshan Deqing (Ming, Zhuangzi neipian zhu) also glosses it as "full". Our zhuyin follows Xu Miao (ㄑㄧㄢ) and the 白話 follows Cheng; on Guo Xiang's reading it would be read ㄑㄧㄢˇ and mean "great integrity feels no lack"; on Lin Xiyi's, "great integrity is not smug about its integrity".
+D: 「嗛」是欠缺或滿足、謙讓，還是自滿？
+D: 《釋文》：「郭欺簟反，徐音謙。」郭象讀近ㄑㄧㄢˇ，取「不足、滿足」之意，注：「夫至足者，物之去來非我也」，所以「無所容其嗛盈」：真正廉潔的人本來自足，心裡沒有欠缺或滿足的計較。
+D: 徐邈讀作「謙」，成玄英也從謙讓解：「物我俱空，何所遜讓」，即大廉不必刻意謙讓。
+D: 後代則多解作自滿：宋代林希逸《莊子口義》說「嗛，滿也，猴藏物曰嗛」，把廉潔當成廉潔就有自滿的意思；宋末元初羅勉道《南華真經循本》說字義本是「口銜物也」，大廉的人「不以廉自足也」；明代憨山德清《莊子內篇註》也解作「滿」。
+D: 本書注音依徐邈讀ㄑㄧㄢ，白話依成疏；依郭象則讀ㄑㄧㄢˇ，意思是「大廉不覺得有所欠缺」；依林希逸則是大廉不以廉潔自滿。
+DE: Is 嗛 lacking or having enough, yielding, or being self-satisfied?
+DE: The Shiwen: "Guo reads it 欺簟反 (close to ㄑㄧㄢˇ); Xu reads it as 謙." Guo Xiang takes it in the sense of "lacking / satisfied": "For one who is perfectly content, the coming and going of things is not himself", so "there is no room in him for lack or fullness": the person of true integrity is complete in himself and keeps no account of what he lacks or has.
+DE: Xu Miao reads it as 謙 "modest, yielding", and Cheng Xuanying also explains it as yielding: "things and self are both empty; what is there to give way over?", i.e. great integrity has no need for a show of modesty.
+DE: Later commentators mostly take it as self-satisfaction: Lin Xiyi (Song, Zhuangzi kouyi) says "嗛 means full; when a monkey stores food in its cheeks it is called 嗛", so counting one's integrity as integrity is already being full of oneself; Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben) says the word means "to hold something in the mouth", and one of great integrity "does not feel self-satisfied over it"; Hanshan Deqing (Ming, Zhuangzi neipian zhu) also glosses it as "full".
+DE: Our zhuyin follows Xu Miao (ㄑㄧㄢ) and the 白話 follows Cheng; on Guo Xiang's reading it would be read ㄑㄧㄢˇ and mean "great integrity feels no lack"; on Lin Xiyi's, "great integrity is not smug about its integrity".
 ---
 T: 道昭而不道，言辯而不及，仁常而不成，廉清而不信，勇忮而不成，五者园而幾向方矣。
 Z: ㄉㄠˋ ㄓㄠ ㄦˊ ㄅㄨˋ ㄉㄠˋ ㄧㄢˊ ㄅㄧㄢˋ ㄦˊ ㄅㄨˋ ㄐㄧˊ ㄖㄣˊ ㄔㄤˊ ㄦˊ ㄅㄨˋ ㄔㄥˊ ㄌㄧㄢˊ ㄑㄧㄥ ㄦˊ ㄅㄨˋ ㄒㄧㄣˋ ㄩㄥˇ ㄓˋ ㄦˊ ㄅㄨˋ ㄔㄥˊ ㄨˇ ㄓㄜˇ ㄩㄢˊ ㄦˊ ㄐㄧ ㄒㄧㄤˋ ㄈㄤ ㄧˇ
@@ -1167,8 +1455,14 @@ N: 清|ㄑㄧㄥ|清高（而外露）。郭注說這種人是「食名者耳」
 N: 园|ㄩㄢˊ|異體字：园 → 圓。圓形。讀ㄩㄢˊ，就是「圓」，不是「園」的簡體字。成疏：「园，圓也。」《釋文》引司馬彪：「圓也」，又記崔譔「音刓」、郭象「音團」。教育部辭典把「园」列為「圓」的異體字，沒有單獨注音，這裡依「圓」讀。|Variant form: 园 → 圓. Round. Usage: an old variant of 圓; not the modern simplified form of 園 (garden).
 N: 幾|ㄐㄧ|接近、幾乎。成疏：「幾，近也。」《釋文》：「徐其衣反」。|Nearly, close to.
 N: 向方|ㄒㄧㄤˋ ㄈㄤ|趨向方形。「向」《釋文》：「本亦作嚮」。|Tending toward the square.
-D: 「五者园而幾向方矣」是說變壞還是說接近道，讀法相反。郭象說是「猶以园學方」：本來圓的，卻去學方的，失去本性；成玄英說「园，圓也」「幾，近也」，也是由圓變方。北宋一派卻把「园」當動詞，把「方」讀作「道」（方向、門徑）：呂惠卿（褚伯秀《義海纂微》引）說五者「皆圓而剉其銳，則趨於道矣」，林疑獨、陳祥道也說磨去稜角就近於道；南宋趙以夫直接說「幾向方，近於道也」。照這一讀，句意是：這五者若能磨圓，就差不多走上正路了。宋代林希逸《莊子口義》、宋末元初羅勉道《南華真經循本》、清代宣穎（王先謙《莊子集解》引）則和郭、成一致；宣穎說：「五者本渾然圓通，今滯於跡而近向方，不可行也。」本書白話依郭、成。
-DE: Does 五者园而幾向方矣 say that things have gone wrong, or that they are close to the Way? The readings are opposite. Guo Xiang says it is "like the round studying to be square": what was round imitates the square and loses its nature; Cheng Xuanying glosses "园 means round" and "幾 means near", also from round to square. A Northern Song group instead takes 园 as a verb and 方 as "the Way" (a direction, a path): Lü Huiqing (quoted in Chu Boxiu's Yihai zuanwei) says that when all five "are rounded and their sharp edges filed off, they tend toward the Way"; Lin Yidu and Chen Xiangdao also say that filing off the corners brings one near the Way; Zhao Yifu (Southern Song) says plainly "幾向方 means close to the Way". On this reading the line means: if these five can be rounded off, one is almost on the right path. Lin Xiyi (Song, Zhuangzi kouyi), Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben) and Xuan Ying (Qing, quoted in Wang Xianqian's Zhuangzi jijie) agree with Guo and Cheng; Xuan Ying says: "the five were originally seamlessly round and flowing; now they are stuck in their traces and are near to square, and cannot move." Our 白話 follows Guo and Cheng.
+D: 「五者园而幾向方矣」是說變壞，還是說接近道？
+D: 郭象說是「猶以园學方」：本來圓的，卻去學方的，失去本性；成玄英說「园，圓也」「幾，近也」，也是由圓變方。宋代林希逸《莊子口義》、宋末元初羅勉道《南華真經循本》、清代宣穎（王先謙《莊子集解》引）則和郭、成一致；宣穎說：「五者本渾然圓通，今滯於跡而近向方，不可行也。」
+D: 北宋一派卻把「园」當動詞，把「方」讀作「道」（方向、門徑）：呂惠卿（褚伯秀《義海纂微》引）說五者「皆圓而剉其銳，則趨於道矣」，林疑獨、陳祥道也說磨去稜角就近於道；南宋趙以夫直接說「幾向方，近於道也」。照這一讀，句意是：這五者若能磨圓，就差不多走上正路了。
+D: 本書白話依郭、成。
+DE: Does 五者园而幾向方矣 say that things have gone wrong, or that they are close to the Way?
+DE: Guo Xiang says it is "like the round studying to be square": what was round imitates the square and loses its nature; Cheng Xuanying glosses "园 means round" and "幾 means near", also from round to square. Lin Xiyi (Song, Zhuangzi kouyi), Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben) and Xuan Ying (Qing, quoted in Wang Xianqian's Zhuangzi jijie) agree with Guo and Cheng; Xuan Ying says: "the five were originally seamlessly round and flowing; now they are stuck in their traces and are near to square, and cannot move."
+DE: A Northern Song group instead takes 园 as a verb and 方 as "the Way" (a direction, a path): Lü Huiqing (quoted in Chu Boxiu's Yihai zuanwei) says that when all five "are rounded and their sharp edges filed off, they tend toward the Way"; Lin Yidu and Chen Xiangdao also say that filing off the corners brings one near the Way; Zhao Yifu (Southern Song) says plainly "幾向方 means close to the Way". On this reading the line means: if these five can be rounded off, one is almost on the right path.
+DE: Our 白話 follows Guo and Cheng.
 C: 郭象：「夫外不可求而求之，譬猶以园學方，以魚慕鳥耳。」本來圓融的德行，一旦向外追求表現，就像圓的去學方的，失去了本性。
 CE: Guo Xiang: "To seek outside what cannot be sought outside is like the round learning to be square, or a fish longing to be a bird." Virtues that are by nature whole and round lose their nature once they are turned outward for display, like a circle trying to become a square.
 ---
@@ -1229,8 +1523,14 @@ B: 從前十個太陽一起出來，萬物都被照亮，何況是德行超過�
 E: Once, ten suns rose together and all things were lit up. How much more a virtue that surpasses the sun!"
 N: 十日並出|ㄕˊ ㄖˋ ㄅㄧㄥˋ ㄔㄨ|神話：堯的時候十個太陽同時出來。成疏引《淮南子》：「昔堯時十日並出，焦禾稼，殺草木」。|Ten suns rising at once, a myth set in Yao's time.
 N: 進|ㄐㄧㄣˋ|超過。成疏：「進，過也。」|To surpass.
-D: 「德之進乎日」通常讀作讚美：德比十個太陽照得更廣。郭象用它來責備堯：德既然無所不照，就該讓三子安於蓬艾，「而今欲奪蓬艾之願而伐使從己，於至道豈弘哉」；成玄英相同。宋代林希逸《莊子口義》也說是「況我之德猶勝於日，而不能容此三子者乎」，並說十日就是「莫若以明」的比喻；明代憨山德清《莊子內篇註》說這是指出堯的德還沒到家。清代郭嵩燾（郭慶藩《莊子集釋》引）的讀法相反，認為這是警告：一個太陽無心地照，萬物還能承受；十日並出，「皆求得萬物而照之，則萬物之神必敝」；有心用德去分辨是非，比太陽更逼人，人連手腳都沒處放。照他的說法，末句是說：更何況那比太陽還厲害的德呢。本書白話依郭、成。
-DE: "Virtue that surpasses the sun" is usually read as praise: virtue shines more widely than ten suns. Guo Xiang uses it to reproach Yao: since virtue lights everything, he should let the three lords rest among their weeds; "yet now he wants to take away their wish for weeds and mugwort and attack them to make them follow him: how could that be broad in the ultimate Way?" Cheng Xuanying agrees. Lin Xiyi (Song, Zhuangzi kouyi) also has "how much more when my virtue surpasses the sun; can it not make room for these three?", and says the ten suns are a figure for "nothing is better than using clarity"; Hanshan Deqing (Ming, Zhuangzi neipian zhu) says it points out that Yao's virtue is not yet complete. Guo Songtao (Qing, quoted in Guo Qingfan's Zhuangzi jishi) reads it the opposite way, as a warning: one sun shines without intending to, and things can bear it; but when ten suns come out, "all seeking to get at the ten thousand things and light them up, the spirit of the ten thousand things must be worn out"; virtue that deliberately sorts right from wrong presses harder than the sun, and people have nowhere to put their hands and feet. On his view the last clause means "how much worse, then, a virtue fiercer than the sun!" Our 白話 follows Guo Xiang and Cheng.
+D: 「德之進乎日」是讚美，還是警告？
+D: 「德之進乎日」通常讀作讚美：德比十個太陽照得更廣。郭象用它來責備堯：德既然無所不照，就該讓三子安於蓬艾，「而今欲奪蓬艾之願而伐使從己，於至道豈弘哉」；成玄英相同。宋代林希逸《莊子口義》也說是「況我之德猶勝於日，而不能容此三子者乎」，並說十日就是「莫若以明」的比喻；明代憨山德清《莊子內篇註》說這是指出堯的德還沒到家。
+D: 清代郭嵩燾（郭慶藩《莊子集釋》引）的讀法相反，認為這是警告：一個太陽無心地照，萬物還能承受；十日並出，「皆求得萬物而照之，則萬物之神必敝」；有心用德去分辨是非，比太陽更逼人，人連手腳都沒處放。照他的說法，末句是說：更何況那比太陽還厲害的德呢。
+D: 本書白話依郭、成。
+DE: Is "virtue that surpasses the sun" praise, or a warning?
+DE: "Virtue that surpasses the sun" is usually read as praise: virtue shines more widely than ten suns. Guo Xiang uses it to reproach Yao: since virtue lights everything, he should let the three lords rest among their weeds; "yet now he wants to take away their wish for weeds and mugwort and attack them to make them follow him: how could that be broad in the ultimate Way?" Cheng Xuanying agrees. Lin Xiyi (Song, Zhuangzi kouyi) also has "how much more when my virtue surpasses the sun; can it not make room for these three?", and says the ten suns are a figure for "nothing is better than using clarity"; Hanshan Deqing (Ming, Zhuangzi neipian zhu) says it points out that Yao's virtue is not yet complete.
+DE: Guo Songtao (Qing, quoted in Guo Qingfan's Zhuangzi jishi) reads it the opposite way, as a warning: one sun shines without intending to, and things can bear it; but when ten suns come out, "all seeking to get at the ten thousand things and light them up, the spirit of the ten thousand things must be worn out"; virtue that deliberately sorts right from wrong presses harder than the sun, and people have nowhere to put their hands and feet. On his view the last clause means "how much worse, then, a virtue fiercer than the sun!"
+DE: Our 白話 follows Guo Xiang and Cheng.
 C: 郭象：「而今欲奪蓬艾之願而伐使從己，於至道豈弘哉。」想奪走他們安居蓬艾的心願、用武力逼他們服從，離至道就太狹隘了。
 CE: Guo Xiang: "Now to want to take away their wish to live among the weeds, and to attack them to make them follow you: how is that broad, measured by the highest Way?" Wanting to rob them of the life they are content with and force them to submit falls far short of the great Way.
 @p9
@@ -1389,8 +1689,14 @@ N: 務|ㄨˋ|事務。成疏：「務，猶事也。」|Affairs, business.
 N: 就|ㄐㄧㄡˋ|趨向、追求。|To go toward, pursue.
 N: 違|ㄨㄟˊ|避開。成疏：「違，避也。」|To avoid.
 N: 緣道|ㄩㄢˊ ㄉㄠˋ|攀附於道。成疏：「固不以攀緣之心行乎虛通至道者也」。|To cling to the Way.
-D: 「夫子」指誰，各家理解不同。《釋文》引向秀說是「瞿鵲之師」；成玄英更明白地說「瞿鵲是長梧弟子，故謂師為夫子」，也就是瞿鵲子在向長梧子轉述長梧子自己說過的話。南宋趙以夫（褚伯秀《義海纂微》引）也說這些話是長梧平時告訴瞿鵲的。宋代以後，更多人認為「夫子」是孔子：林希逸《莊子口義》說「夫子，指孔子也」，認為這段在批評孔門學者；宋末褚伯秀、明代憨山德清《莊子內篇註》相同；清代俞樾（郭慶藩《莊子集釋》引）說「瞿鵲子必七十子之後人，所稱聞之夫子，謂聞之孔子也」，理由是下文「而丘也何足以知之」的「丘」正是孔子的名。照這一讀，下面以為是「孟浪之言」的人是孔子。這個分歧和下文「丘」是誰連在一起（見下文爭議說明）。本書白話依向秀、成玄英，把「夫子」理解為長梧子本人。
-DE: Who "the master" (夫子) is has been understood differently. The Shiwen quotes Xiang Xiu: "Qu Que's teacher." Cheng Xuanying is more explicit: "Qu Que is Changwu's disciple, so he calls his teacher 'master'", which means Qu Quezi is repeating to Changwuzi words that Changwuzi himself once said. Zhao Yifu (Southern Song, quoted in Chu Boxiu's Yihai zuanwei) also says these are things Changwu used to tell Qu Que. From the Song on, more readers take "the master" to be Confucius: Lin Xiyi (Zhuangzi kouyi) says "'the master' refers to Confucius", and thinks the passage criticizes the Confucian school; Chu Boxiu (late Song) and Hanshan Deqing (Ming, Zhuangzi neipian zhu) agree; Yu Yue (Qing, quoted in Guo Qingfan's Zhuangzi jishi) says "Qu Quezi must be a descendant of the seventy disciples, and what he says he heard from the master he heard from Confucius", because the Qiu in "how could Qiu understand it" below is Confucius's personal name. On this reading the one who finds the words wild and careless is Confucius. This disagreement goes together with the question of who Qiu is (see the dispute note below). Our 白話 follows Xiang Xiu and Cheng Xuanying and takes "the master" to be Changwuzi himself.
+D: 「夫子」是長梧子，還是孔子？
+D: 《釋文》引向秀說是「瞿鵲之師」；成玄英更明白地說「瞿鵲是長梧弟子，故謂師為夫子」，也就是瞿鵲子在向長梧子轉述長梧子自己說過的話。南宋趙以夫（褚伯秀《義海纂微》引）也說這些話是長梧平時告訴瞿鵲的。
+D: 宋代以後，更多人認為「夫子」是孔子：林希逸《莊子口義》說「夫子，指孔子也」，認為這段在批評孔門學者；宋末褚伯秀、明代憨山德清《莊子內篇註》相同；清代俞樾（郭慶藩《莊子集釋》引）說「瞿鵲子必七十子之後人，所稱聞之夫子，謂聞之孔子也」，理由是下文「而丘也何足以知之」的「丘」正是孔子的名。照這一讀，下面以為是「孟浪之言」的人是孔子。
+D: 這個分歧和下文「丘」是誰連在一起（見下文爭議說明）。本書白話依向秀、成玄英，把「夫子」理解為長梧子本人。
+DE: Is "the master" (夫子) Changwuzi, or Confucius?
+DE: The Shiwen quotes Xiang Xiu: "Qu Que's teacher." Cheng Xuanying is more explicit: "Qu Que is Changwu's disciple, so he calls his teacher 'master'", which means Qu Quezi is repeating to Changwuzi words that Changwuzi himself once said. Zhao Yifu (Southern Song, quoted in Chu Boxiu's Yihai zuanwei) also says these are things Changwu used to tell Qu Que.
+DE: From the Song on, more readers take "the master" to be Confucius: Lin Xiyi (Zhuangzi kouyi) says "'the master' refers to Confucius", and thinks the passage criticizes the Confucian school; Chu Boxiu (late Song) and Hanshan Deqing (Ming, Zhuangzi neipian zhu) agree; Yu Yue (Qing, quoted in Guo Qingfan's Zhuangzi jishi) says "Qu Quezi must be a descendant of the seventy disciples, and what he says he heard from the master he heard from Confucius", because the Qiu in "how could Qiu understand it" below is Confucius's personal name. On this reading the one who finds the words wild and careless is Confucius.
+DE: This disagreement goes together with the question of who Qiu is (see the dispute note below). Our 白話 follows Xiang Xiu and Cheng Xuanying and takes "the master" to be Changwuzi himself.
 ---
 T: 無謂有謂，有謂無謂，而遊乎塵垢之外。』
 Z: ㄨˊ ㄨㄟˋ ㄧㄡˇ ㄨㄟˋ ㄧㄡˇ ㄨㄟˋ ㄨˊ ㄨㄟˋ ㄦˊ ㄧㄡˊ ㄏㄨ ㄔㄣˊ ㄍㄡˋ ㄓ ㄨㄞˋ
@@ -1417,8 +1723,18 @@ N: 黃帝|ㄏㄨㄤˊ ㄉㄧˋ|傳說中的古帝王軒轅氏。另有一本作�
 N: 聽瑩|ㄊㄧㄥ ㄧㄥˊ|通假：瑩 → 熒。聽了疑惑不明。讀ㄊㄧㄥ ㄧㄥˊ。「瑩」是玉石光潔，意思正好相反，這裡借作「熒」（眩惑），兩字同音，上半部的聲旁也相同。《釋文》字就作「熒」，云「本亦作瑩」，引向秀、司馬彪：「聽熒，疑惑也」；教育部「熒」有「眩惑」一義，引〈人間世〉「而目將熒之」為例。成疏：「聽瑩，疑惑不明之貌也。」林希逸則照原字解「瑩，明也」，意思變成黃帝聽了才能明白，與古注相反。「聽」《釋文》：「勑定反」，今依教育部讀ㄊㄧㄥ。|Loan character: 瑩 → 熒. To be bewildered by what one hears. Usage: 瑩 (bright, polished) is written for the homophone 熒 (dazzled, confused), the character in the Shiwen. Lin Xiyi alone kept 瑩 as "clear".
 N: 丘|ㄑㄧㄡ|人名，見爭議說明。|Qiu, a personal name; see the dispute note.
 N: 何足以|ㄏㄜˊ ㄗㄨˊ ㄧˇ|哪裡夠得上、怎麼能夠。|How could one be able to.
-D: 這句有三處分歧。一、「丘」是誰。《釋文》引崔譔說長梧子「名丘」，成玄英也說「丘是長梧名也」，照這樣是長梧子謙稱自己；宋末元初羅勉道《南華真經循本》仍從此說。北宋呂惠卿（褚伯秀《義海纂微》引）說「夫子何足以知之」，已把「丘」當作上文的「夫子」；明代憨山德清《莊子內篇註》明指孔子。清代俞樾（郭慶藩《莊子集釋》引）提出證據：下文「丘也與女皆夢也，予謂女夢亦夢也」，「予」是長梧子自稱，「丘」就不可能也是他。二、「聽瑩」。向秀、司馬彪、成玄英都解作聽了疑惑不明；北宋陳祥道（褚伯秀引）、宋代林希逸《莊子口義》卻解作聽而能明，林說「瑩，明也，言必黃帝聽此而後能明之」，句意正好相反：黃帝才聽得懂，孔丘哪裡能懂。三、異文。《釋文》出「皇帝」，說「本又作黄帝」；成疏說「雖復三皇五帝，乃是聖人」，又說「本亦有作黃字者，則是軒轅」，可見所據本作「皇帝」，泛指三皇五帝；郭注說「雖復黃帝」，所據本則作「黃帝」。本書文字依底本作「黃帝」，「丘」依崔、成作長梧子自稱，「聽瑩」依成玄英。
-DE: Three points are disputed here. 1. Who Qiu is. The Shiwen quotes Cui Zhuan saying that Changwuzi was "named Qiu", and Cheng Xuanying also says "Qiu is Changwu's name"; on this reading Changwuzi is speaking modestly of himself, and Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben) still holds it. Lü Huiqing (Northern Song, quoted in Chu Boxiu's Yihai zuanwei) says "how could the master understand it", already identifying Qiu with "the master" above; Hanshan Deqing (Ming, Zhuangzi neipian zhu) plainly names Confucius. Yu Yue (Qing, quoted in Guo Qingfan's Zhuangzi jishi) offers an argument: in "Qiu and you are both dreaming, and when I say you are dreaming, that too is a dream" below, "I" is Changwuzi speaking of himself, so Qiu cannot also be him. 2. 聽瑩. Xiang Xiu, Sima Biao and Cheng Xuanying all take it as being bewildered on hearing; but Chen Xiangdao (Northern Song, quoted by Chu Boxiu) and Lin Xiyi (Song, Zhuangzi kouyi) take it as hearing and understanding. Lin says "瑩 means clear; it takes the Yellow Emperor to hear this and understand it." The sense is then the reverse: only the Yellow Emperor could understand such words, so how could Confucius? 3. A textual variant. The Shiwen's lemma is 皇帝, with the note "another text has 黄帝 (the Yellow Emperor)"; Cheng writes "even the Three Sovereigns and Five Emperors, sages though they were", and adds "some texts have the character 黃, which would be Xuanyuan (the Yellow Emperor)", which shows that his text read 皇帝, the ancient sovereigns in general. Guo Xiang's note says "even the Yellow Emperor", so his text read 黃帝. We keep 黃帝 as in the base text, take Qiu as Changwuzi speaking of himself with Cui and Cheng, and follow Cheng on 聽瑩.
+D: 這句有三個問題：「丘」是誰，「聽瑩」是迷惑還是明白，原文是「黃帝」還是「皇帝」。
+D: 先說「丘」。《釋文》引崔譔說長梧子「名丘」，成玄英也說「丘是長梧名也」，照這樣是長梧子謙稱自己；宋末元初羅勉道《南華真經循本》仍從此說。
+D: 北宋呂惠卿（褚伯秀《義海纂微》引）說「夫子何足以知之」，已把「丘」當作上文的「夫子」；明代憨山德清《莊子內篇註》明指孔子。清代俞樾（郭慶藩《莊子集釋》引）提出證據：下文「丘也與女皆夢也，予謂女夢亦夢也」，「予」是長梧子自稱，「丘」就不可能也是他。
+D: 再說「聽瑩」。向秀、司馬彪、成玄英都解作聽了疑惑不明；北宋陳祥道（褚伯秀引）、宋代林希逸《莊子口義》卻解作聽而能明，林說「瑩，明也，言必黃帝聽此而後能明之」，句意正好相反：黃帝才聽得懂，孔丘哪裡能懂。
+D: 最後說文字。《釋文》出「皇帝」，說「本又作黄帝」；成疏說「雖復三皇五帝，乃是聖人」，又說「本亦有作黃字者，則是軒轅」，可見所據本作「皇帝」，泛指三皇五帝；郭注說「雖復黃帝」，所據本則作「黃帝」。
+D: 本書文字依底本作「黃帝」，「丘」依崔、成作長梧子自稱，「聽瑩」依成玄英。
+DE: There are three questions: who Qiu is, whether 聽瑩 is being bewildered or understanding, and whether the text reads 黃帝 or 皇帝.
+DE: First, Qiu. The Shiwen quotes Cui Zhuan saying that Changwuzi was "named Qiu", and Cheng Xuanying also says "Qiu is Changwu's name"; on this reading Changwuzi is speaking modestly of himself, and Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben) still holds it.
+DE: Lü Huiqing (Northern Song, quoted in Chu Boxiu's Yihai zuanwei) says "how could the master understand it", already identifying Qiu with "the master" above; Hanshan Deqing (Ming, Zhuangzi neipian zhu) plainly names Confucius. Yu Yue (Qing, quoted in Guo Qingfan's Zhuangzi jishi) offers an argument: in "Qiu and you are both dreaming, and when I say you are dreaming, that too is a dream" below, "I" is Changwuzi speaking of himself, so Qiu cannot also be him.
+DE: Next, 聽瑩. Xiang Xiu, Sima Biao and Cheng Xuanying all take it as being bewildered on hearing; but Chen Xiangdao (Northern Song, quoted by Chu Boxiu) and Lin Xiyi (Song, Zhuangzi kouyi) take it as hearing and understanding. Lin says "瑩 means clear; it takes the Yellow Emperor to hear this and understand it." The sense is then the reverse: only the Yellow Emperor could understand such words, so how could Confucius?
+DE: Last, the text. The Shiwen's lemma is 皇帝, with the note "another text has 黄帝 (the Yellow Emperor)"; Cheng writes "even the Three Sovereigns and Five Emperors, sages though they were", and adds "some texts have the character 黃, which would be Xuanyuan (the Yellow Emperor)", which shows that his text read 皇帝, the ancient sovereigns in general. Guo Xiang's note says "even the Yellow Emperor", so his text read 黃帝.
+DE: We keep 黃帝 as in the base text, take Qiu as Changwuzi speaking of himself with Cui and Cheng, and follow Cheng on 聽瑩.
 ---
 T: 且汝亦大早計，見卵而求時夜，見彈而求鴞炙。
 Z: ㄑㄧㄝˇ ㄖㄨˇ ㄧˋ ㄊㄞˋ ㄗㄠˇ ㄐㄧˋ ㄐㄧㄢˋ ㄌㄨㄢˇ ㄦˊ ㄑㄧㄡˊ ㄕˊ ㄧㄝˋ ㄐㄧㄢˋ ㄉㄢˋ ㄦˊ ㄑㄧㄡˊ ㄒㄧㄠ ㄓˋ
@@ -1439,8 +1755,14 @@ N: 予|ㄩˊ|我。|I, me.
 N: 為汝|ㄨㄟˋ ㄖㄨˇ|替你、對你。「為」讀ㄨㄟˋ，《釋文》：「于偽反」。|For you. Usage: 為 meaning "for" is read ㄨㄟˋ.
 N: 妄|ㄨㄤˋ|隨便、不必當真。郭注：「言之則孟浪也，故試妄言之。」|Recklessly, not to be taken as fixed truth.
 N: 奚|ㄒㄧ|何，怎麼樣。成疏：「奚者即何之聲也」。|What about it? Usage: a question word at the end.
-D: 句末的「奚」屬上句還是下句，斷句不同。郭象、成玄英在「奚」字斷開，成疏說「奚者即何之聲也」，即「你也隨便聽聽，怎麼樣？」；宋代林希逸《莊子口義》也說「奚，何如也，此一字奇」。明代焦竑《莊子翼》則說「奚，何不也，屬下句讀」，意思成為：你就隨便聽聽；何不依傍日月，懷抱宇宙？清代郭嵩燾（郭慶藩《莊子集釋》引）也把「奚旁日月，挾宇宙」讀成一句，不過「奚」是「怎樣」，問的是憑什麼方法超出天地之外。這樣讀，下文就由描寫聖人變成勸勉或提問。本書依郭、成斷句。
-DE: Does the final 奚 belong to this sentence or to the next? Guo Xiang and Cheng Xuanying break after 奚; Cheng says "奚 is the sound of 'how'", so: "you listen recklessly too; how about it?" Lin Xiyi (Song, Zhuangzi kouyi) also says "奚 means 'how would that be?'; a striking use of a single word." Jiao Hong (Ming, Zhuangzi yi) instead says "奚 means 'why not', and is read with the next sentence": "just listen recklessly. Why not lean on the sun and moon and tuck the universe under your arm?" Guo Songtao (Qing, quoted in Guo Qingfan's Zhuangzi jishi) also reads 奚旁日月，挾宇宙 as one sentence, but with 奚 as "how": by what means does one rise beyond heaven and earth? Read this way, what follows is no longer a description of the sage but an exhortation or a question. We follow Guo Xiang and Cheng's division.
+D: 句末的「奚」屬上句，還是屬下句？
+D: 郭象、成玄英在「奚」字斷開，成疏說「奚者即何之聲也」，即「你也隨便聽聽，怎麼樣？」；宋代林希逸《莊子口義》也說「奚，何如也，此一字奇」。
+D: 明代焦竑《莊子翼》則說「奚，何不也，屬下句讀」，意思成為：你就隨便聽聽；何不依傍日月，懷抱宇宙？清代郭嵩燾（郭慶藩《莊子集釋》引）也把「奚旁日月，挾宇宙」讀成一句，不過「奚」是「怎樣」，問的是憑什麼方法超出天地之外。這樣讀，下文就由描寫聖人變成勸勉或提問。
+D: 本書依郭、成斷句。
+DE: Does the final 奚 belong to this sentence, or to the next?
+DE: Guo Xiang and Cheng Xuanying break after 奚; Cheng says "奚 is the sound of 'how'", so: "you listen recklessly too; how about it?" Lin Xiyi (Song, Zhuangzi kouyi) also says "奚 means 'how would that be?'; a striking use of a single word."
+DE: Jiao Hong (Ming, Zhuangzi yi) instead says "奚 means 'why not', and is read with the next sentence": "just listen recklessly. Why not lean on the sun and moon and tuck the universe under your arm?" Guo Songtao (Qing, quoted in Guo Qingfan's Zhuangzi jishi) also reads 奚旁日月，挾宇宙 as one sentence, but with 奚 as "how": by what means does one rise beyond heaven and earth? Read this way, what follows is no longer a description of the sage but an exhortation or a question.
+DE: We follow Guo Xiang and Cheng's division.
 ---
 T: 旁日月，挾宇宙，為其䐇合，置其滑涽，以隸相尊；
 Z: ㄅㄤˋ ㄖˋ ㄩㄝˋ ㄒㄧㄝˊ ㄩˇ ㄓㄡˋ ㄨㄟˊ ㄑㄧˊ ㄨㄣˇ ㄏㄜˊ ㄓˋ ㄑㄧˊ ㄍㄨˇ ㄏㄨㄣ ㄧˇ ㄌㄧˋ ㄒㄧㄤ ㄗㄨㄣ
@@ -1453,8 +1775,16 @@ N: 䐇合|ㄨㄣˇ ㄏㄜˊ|異體字：䐇 → 吻。吻合、渾然合一。�
 N: 滑涽|ㄍㄨˇ ㄏㄨㄣ|通假：滑 → 汩。異體字：涽 → 昏。紛亂昏暗。讀ㄍㄨˇ ㄏㄨㄣ。「滑」＝亂，不是光滑；《釋文》：「亂也。向本作汩，音同」，向秀的本子就寫「汩」。「涽」就是「昏」加了水旁，《釋文》：「徐音昏」，引向秀「汩昏，未定之謂」，直接寫成「昏」。成疏：「滑，亂也」，「湣，闇也」。「涽」教育部辭典未收，所以依「昏」讀ㄏㄨㄣ；《釋文》又說崔譔本作「緡」。|Loan character: 滑 → 汩. Variant form: 涽 → 昏. Muddled and murky. Usage: 滑 is read ㄍㄨˇ and stands for 汩 (disorder), as Xiang Xiu's text shows; 涽 is 昏 (dim) with a water radical.
 N: 隸|ㄌㄧˋ|奴僕，地位低賤的人。成疏：「隸，皂僕之類也，蓋賤稱也。」|Servants, the lowly.
 N: 以隸相尊|ㄧˇ ㄌㄧˋ ㄒㄧㄤ ㄗㄨㄣ|把卑賤的也一樣尊重，貴賤齊一。成疏：「一於貴賤也」。|Honoring the lowly alike.
-D: 「置其滑涽，以隸相尊」是聖人的作法，還是世人的毛病，讀法不同。成玄英把「置」解作「任」：紛亂昏昧都任它去，「以隸相尊，一於貴賤也」，把卑賤的也一樣尊重；清代王先謙《莊子集解》從此說：「此貴賤一視。」郭象的意思已有些不同：「以有所賤，故尊卑生焉」，世上因此紛亂，不如「置之勿言」。宋代以後多順著這個方向，把「以隸相尊」看作聖人要擱在一邊的東西：林希逸《莊子口義》說，士尊大夫，大夫又把士當僕役，一層層往上都是這樣，這種「以隸而相尊者，皆置之而不言也」；北宋呂惠卿（褚伯秀《義海纂微》引）、明代憨山德清《莊子內篇註》也這樣讀。宋末元初羅勉道《南華真經循本》又用道家修煉來講：日月是藥材，宇宙是鼎器，「以隸相尊」是讓百骸九竅六臟聽真宰的命令。本書白話依成玄英。
-DE: Does 置其滑涽，以隸相尊 describe what the sage does, or what is wrong with the world? Cheng Xuanying takes 置 as "to leave alone": let muddle and murk be, and "honoring each other with the menial means treating noble and base as one", so the lowly are honored alike; Wang Xianqian (Qing, Zhuangzi jijie) follows him: "this is seeing noble and base as the same." Guo Xiang is already somewhat different: "because some are held base, high and low arise", the world falls into confusion over it, and it is best "to set it aside and say nothing". From the Song on, most readers go this way and take 以隸相尊 as something the sage sets aside: Lin Xiyi (Zhuangzi kouyi) says the clerk honors the grandee while the grandee treats the clerk as a menial, and so on all the way up; "those who honor one another as menials, all this he sets aside and does not speak of". Lü Huiqing (Northern Song, quoted in Chu Boxiu's Yihai zuanwei) and Hanshan Deqing (Ming, Zhuangzi neipian zhu) read it so too. Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben) explains it by Taoist inner cultivation: sun and moon are the ingredients, the universe is the cauldron, and 以隸相尊 means making the bones, openings and organs obey the true lord within. Our 白話 follows Cheng Xuanying.
+D: 「置其滑涽，以隸相尊」是聖人的作法，還是世人的毛病？
+D: 成玄英把「置」解作「任」：紛亂昏昧都任它去，「以隸相尊，一於貴賤也」，把卑賤的也一樣尊重；清代王先謙《莊子集解》從此說：「此貴賤一視。」
+D: 郭象的意思已有些不同：「以有所賤，故尊卑生焉」，世上因此紛亂，不如「置之勿言」。宋代以後多順著這個方向，把「以隸相尊」看作聖人要擱在一邊的東西：林希逸《莊子口義》說，士尊大夫，大夫又把士當僕役，一層層往上都是這樣，這種「以隸而相尊者，皆置之而不言也」；北宋呂惠卿（褚伯秀《義海纂微》引）、明代憨山德清《莊子內篇註》也這樣讀。
+D: 宋末元初羅勉道《南華真經循本》又用道家修煉來講：日月是藥材，宇宙是鼎器，「以隸相尊」是讓百骸九竅六臟聽真宰的命令。
+D: 本書白話依成玄英。
+DE: Does 置其滑涽，以隸相尊 describe what the sage does, or what is wrong with the world?
+DE: Cheng Xuanying takes 置 as "to leave alone": let muddle and murk be, and "honoring each other with the menial means treating noble and base as one", so the lowly are honored alike; Wang Xianqian (Qing, Zhuangzi jijie) follows him: "this is seeing noble and base as the same."
+DE: Guo Xiang is already somewhat different: "because some are held base, high and low arise", the world falls into confusion over it, and it is best "to set it aside and say nothing". From the Song on, most readers go this way and take 以隸相尊 as something the sage sets aside: Lin Xiyi (Zhuangzi kouyi) says the clerk honors the grandee while the grandee treats the clerk as a menial, and so on all the way up; "those who honor one another as menials, all this he sets aside and does not speak of". Lü Huiqing (Northern Song, quoted in Chu Boxiu's Yihai zuanwei) and Hanshan Deqing (Ming, Zhuangzi neipian zhu) read it so too.
+DE: Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben) explains it by Taoist inner cultivation: sun and moon are the ingredients, the universe is the cauldron, and 以隸相尊 means making the bones, openings and organs obey the true lord within.
+DE: Our 白話 follows Cheng Xuanying.
 C: 郭象：「以死生為晝夜，旁日月之喻也；以萬物為一體，挾宇宙之譬也。」
 CE: Guo Xiang: "Taking death and life as day and night is what 'leaning on sun and moon' stands for; taking all things as one body is what 'holding the universe' stands for."
 ---
@@ -1476,8 +1806,16 @@ E: All things are just so, and in this way they enfold one another.
 N: 盡然|ㄐㄧㄣˋ ㄖㄢˊ|全都如此。郭注：「無物不然。」|All are so.
 N: 以是|ㄧˇ ㄕˋ|因此、就這樣。|In this way.
 N: 蘊|ㄩㄣˋ|積聚、包藏。郭注：「蘊，積也。」|To gather, enfold.
-D: 「以是相蘊」是好是壞，讀法不同。郭象注：「蘊，積也。積是於萬歲，則萬歲一是也；積然於萬物，則萬物盡然也」：每個時代、每樣東西都有它的「是」，全都積在一起也沒有衝突，這正是聖人的眼光。清代王先謙《莊子集解》相近：「但以一是相蘊積。」宋代林希逸《莊子口義》卻讀成批評：萬物各自認為自己對，「人人皆有私意，所以天地之間，自古及今，積無限箇是字」，一層壓著一層。明代憨山德清《莊子內篇註》折衷：萬物本來相通，所以說「盡然」；但眾人「只以一是字蘊成我見」，才有生死是非的爭辯。成玄英也偏向這一邊，說世人執著，古今都自以為是。本書白話依郭象。
-DE: Is 以是相蘊 a good thing or a bad one? Guo Xiang comments: "蘊 means to pile up. Pile up what is right over ten thousand years, and the ten thousand years are one right; pile up what is so over the ten thousand things, and the ten thousand things are all so": each age and each thing has its own rightness, and all of them heaped together do not clash; this is how the sage sees. Wang Xianqian (Qing, Zhuangzi jijie) is close to this: "they are simply stored up together in one rightness." Lin Xiyi (Song, Zhuangzi kouyi) reads it as criticism: each thing thinks itself right; "everyone has a private view, so that between heaven and earth, from antiquity until now, countless 'rights' have piled up", one pressing on another. Hanshan Deqing (Ming, Zhuangzi neipian zhu) takes a middle way: things are at root connected, hence "all are so"; but ordinary people "merely store up one word 'right' into a view of self", and so come the disputes over life and death, right and wrong. Cheng Xuanying also leans this way, saying that people are attached and in every age think themselves right. Our 白話 follows Guo Xiang.
+D: 「以是相蘊」是聖人的眼光，還是眾人的毛病？
+D: 郭象注：「蘊，積也。積是於萬歲，則萬歲一是也；積然於萬物，則萬物盡然也」：每個時代、每樣東西都有它的「是」，全都積在一起也沒有衝突，這正是聖人的眼光。清代王先謙《莊子集解》相近：「但以一是相蘊積。」
+D: 宋代林希逸《莊子口義》卻讀成批評：萬物各自認為自己對，「人人皆有私意，所以天地之間，自古及今，積無限箇是字」，一層壓著一層。成玄英也偏向這一邊，說世人執著，古今都自以為是。
+D: 明代憨山德清《莊子內篇註》折衷：萬物本來相通，所以說「盡然」；但眾人「只以一是字蘊成我見」，才有生死是非的爭辯。
+D: 本書白話依郭象。
+DE: Is 以是相蘊 how the sage sees, or a fault of ordinary people?
+DE: Guo Xiang comments: "蘊 means to pile up. Pile up what is right over ten thousand years, and the ten thousand years are one right; pile up what is so over the ten thousand things, and the ten thousand things are all so": each age and each thing has its own rightness, and all of them heaped together do not clash; this is how the sage sees. Wang Xianqian (Qing, Zhuangzi jijie) is close to this: "they are simply stored up together in one rightness."
+DE: Lin Xiyi (Song, Zhuangzi kouyi) reads it as criticism: each thing thinks itself right; "everyone has a private view, so that between heaven and earth, from antiquity until now, countless 'rights' have piled up", one pressing on another. Cheng Xuanying also leans this way, saying that people are attached and in every age think themselves right.
+DE: Hanshan Deqing (Ming, Zhuangzi neipian zhu) takes a middle way: things are at root connected, hence "all are so"; but ordinary people "merely store up one word 'right' into a view of self", and so come the disputes over life and death, right and wrong.
+DE: Our 白話 follows Guo Xiang.
 C: 郭象：「積是於萬歲，則萬歲一是也；積然於萬物，則萬物盡然也。」
 CE: Guo Xiang: "Gather 'right' over ten thousand years, and the ten thousand years are one 'right'; gather 'so' over all things, and all things are entirely so."
 ---
@@ -1556,8 +1894,18 @@ E: "Lord!" (for what they like), "Herdsman!" (for what they dislike): how narrow
 N: 君|ㄐㄩㄣ|君主、尊貴的人。|Lord, ruler.
 N: 牧|ㄇㄨˋ|放牧牲口的人，卑賤的人。成疏：「牛曰牧、馬曰圉也。」|Herdsman, the lowly.
 N: 固|ㄍㄨˋ|固陋、頑固淺見。郭注：「可謂固陋矣」。|Stubborn, narrow-minded.
-D: 這三句怎麼讀，理解不同。郭象：「故竊竊然，以所好為君上，而所惡為牧圉，欣然信一家之偏見，可謂固陋矣。」成疏同樣說「情之好者為君上，情之惡者同牧圉」：愚人把自己喜歡的奉為君上，把厭惡的看作牧人僕役，固執己見。宋代以後多直接理解為世人分出的尊卑貴賤：林希逸《莊子口義》說「愚人處世方在夢中，切切自分貴賤，豈非固蔽乎」；清代王先謙《莊子集解》反問「其孰真為君上之貴乎？孰真為牧圉之賤乎？」；北宋陳景元（褚伯秀《義海纂微》引）說是把自己看得像君主，把別人看得像僕役。明代憨山德清《莊子內篇註》連斷句也不同，把下一句的「丘也」接上來，讀作「固哉丘也」：君指堯、舜以下的君主，牧指伊尹、呂尚以下的大臣，固陋的就是孔子，他們都在夢中說夢。文字上也有異文：《釋文》說「牧乎」一句「崔本作跂乎」，解作「踶跂强羊貌」，大意是勉強用力、倔強不馴的樣子，意思又不同。本書白話依郭象、成玄英。
-DE: How to read these three exclamations is disputed. Guo Xiang: "So, prying and sharp-eyed, they take what they like as lord and master and what they dislike as herdsman and groom, gladly trusting the one-sided view of their own school: this can be called narrow." Cheng Xuanying says the same: "what they like they make lord and master; what they dislike they treat as herdsman and groom": fools exalt what they like and despise what they dislike, and cling to their own views. From the Song on, most take 君 and 牧 directly as the ranks people set up: Lin Xiyi (Zhuangzi kouyi) says "fools live in the world in the midst of a dream, anxiously sorting themselves into noble and base: is that not blind and narrow?"; Wang Xianqian (Qing, Zhuangzi jijie) asks "who is truly noble as a lord? who is truly base as a groom?"; Chen Jingyuan (Northern Song, quoted in Chu Boxiu's Yihai zuanwei) says it means honoring oneself as a lord and looking on others as grooms. Hanshan Deqing (Ming, Zhuangzi neipian zhu) even divides the text differently, joining the next words 丘也 to this line: 固哉丘也, "how narrow, that Qiu!" On his view the lords are the kings from Yao and Shun on, the herdsmen are the ministers from Yi Yin and Lü Shang on, and the narrow one is Confucius; all of them are telling dreams within a dream. There is also a textual variant: the Shiwen says that for 牧乎 "Cui's edition has 跂乎", which Cui explains as "the look of straining on tiptoe and stubborn as a goat", a different meaning again. Our 白話 follows Guo Xiang and Cheng Xuanying.
+D: 「君」和「牧」是愚人的喜好和厭惡，還是世人分出的貴賤？
+D: 郭象：「故竊竊然，以所好為君上，而所惡為牧圉，欣然信一家之偏見，可謂固陋矣。」成疏同樣說「情之好者為君上，情之惡者同牧圉」：愚人把自己喜歡的奉為君上，把厭惡的看作牧人僕役，固執己見。
+D: 宋代以後多直接理解為世人分出的尊卑貴賤：林希逸《莊子口義》說「愚人處世方在夢中，切切自分貴賤，豈非固蔽乎」；清代王先謙《莊子集解》反問「其孰真為君上之貴乎？孰真為牧圉之賤乎？」；北宋陳景元（褚伯秀《義海纂微》引）說是把自己看得像君主，把別人看得像僕役。
+D: 明代憨山德清《莊子內篇註》連斷句也不同，把下一句的「丘也」接上來，讀作「固哉丘也」：君指堯、舜以下的君主，牧指伊尹、呂尚以下的大臣，固陋的就是孔子，他們都在夢中說夢。
+D: 文字上也有異文：《釋文》說「牧乎」一句「崔本作跂乎」，解作「踶跂强羊貌」，大意是勉強用力、倔強不馴的樣子，意思又不同。
+D: 本書白話依郭象、成玄英。
+DE: Are 君 "lord" and 牧 "herdsman" what fools like and dislike, or the ranks that people set up?
+DE: Guo Xiang: "So, prying and sharp-eyed, they take what they like as lord and master and what they dislike as herdsman and groom, gladly trusting the one-sided view of their own school: this can be called narrow." Cheng Xuanying says the same: "what they like they make lord and master; what they dislike they treat as herdsman and groom": fools exalt what they like and despise what they dislike, and cling to their own views.
+DE: From the Song on, most take 君 and 牧 directly as the ranks people set up: Lin Xiyi (Zhuangzi kouyi) says "fools live in the world in the midst of a dream, anxiously sorting themselves into noble and base: is that not blind and narrow?"; Wang Xianqian (Qing, Zhuangzi jijie) asks "who is truly noble as a lord? who is truly base as a groom?"; Chen Jingyuan (Northern Song, quoted in Chu Boxiu's Yihai zuanwei) says it means honoring oneself as a lord and looking on others as grooms.
+DE: Hanshan Deqing (Ming, Zhuangzi neipian zhu) even divides the text differently, joining the next words 丘也 to this line: 固哉丘也, "how narrow, that Qiu!" On his view the lords are the kings from Yao and Shun on, the herdsmen are the ministers from Yi Yin and Lü Shang on, and the narrow one is Confucius; all of them are telling dreams within a dream.
+DE: There is also a textual variant: the Shiwen says that for 牧乎 "Cui's edition has 跂乎", which Cui explains as "the look of straining on tiptoe and stubborn as a goat", a different meaning again.
+DE: Our 白話 follows Guo Xiang and Cheng Xuanying.
 ---
 T: 丘也與汝皆夢也，予謂汝夢，亦夢也。
 Z: ㄑㄧㄡ ㄧㄝˇ ㄩˇ ㄖㄨˇ ㄐㄧㄝ ㄇㄥˋ ㄧㄝˇ ㄩˊ ㄨㄟˋ ㄖㄨˇ ㄇㄥˋ ㄧˋ ㄇㄥˋ ㄧㄝˇ
@@ -1660,8 +2008,16 @@ E: So then, you, I and the others cannot know it among ourselves. Shall we wait 
 N: 然則|ㄖㄢˊ ㄗㄜˊ|既然這樣，那麼。|So then.
 N: 待彼|ㄉㄞˋ ㄅㄧˇ|等待另一個人。成疏：「若別待一人，亦與前何異。」|To wait for someone else.
 N: 邪|ㄧㄝˊ|通假：邪 → 耶。疑問語氣詞，讀ㄧㄝˊ。|Loan character: 邪 → 耶. Final question particle, read ㄧㄝˊ.
-D: 「待彼」的「彼」是誰，讀法不同。成玄英解作另外再找一個人：「若別待一人，亦與前何異」；郭象也說「待彼不足以正此」，所以這是反問，意思是不必再等。北宋呂惠卿（褚伯秀《義海纂微》引）、清代王先謙《莊子集解》相同，王說「更何待邪」。宋代林希逸《莊子口義》卻認為不是反問，而是指出答案：「此彼字便是造化矣，便是天倪矣」，人與人都判不了，只能交給自然，正好接上下文的「天倪」。宋末元初羅勉道《南華真經循本》說「彼」是上文萬世之後才遇得到的大聖人。明代憨山德清《莊子內篇註》兩說都收：近指那位大覺的聖人，遠指每個人本有的「真宰」。本書白話依郭、成。
-DE: Who is 彼 in "wait for 彼"? Cheng Xuanying takes it as looking for yet another person: "if we wait for one more person, how is that different from before?"; Guo Xiang also says "waiting for that one is not enough to set this right", so it is a rhetorical question: there is no need to wait. Lü Huiqing (Northern Song, quoted in Chu Boxiu's Yihai zuanwei) and Wang Xianqian (Qing, Zhuangzi jijie) agree; Wang says "what more is there to wait for?" Lin Xiyi (Song, Zhuangzi kouyi) thinks it is not rhetorical but points to the answer: "this 彼 is the Creator of change, it is Heaven's boundaries"; since no person can judge for another, it can only be left to nature, which leads straight into "Heaven's boundaries" in the next line. Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben) says 彼 is the great sage above who may be met only after ten thousand generations. Hanshan Deqing (Ming, Zhuangzi neipian zhu) keeps both: nearby it points to that greatly awakened sage, further off to the "true ruler" within each person. Our 白話 follows Guo Xiang and Cheng.
+D: 「待彼」的「彼」是另外一個人、自然，還是將來的大聖人？
+D: 成玄英解作另外再找一個人：「若別待一人，亦與前何異」；郭象也說「待彼不足以正此」，所以這是反問，意思是不必再等。北宋呂惠卿（褚伯秀《義海纂微》引）、清代王先謙《莊子集解》相同，王說「更何待邪」。
+D: 宋代林希逸《莊子口義》卻認為不是反問，而是指出答案：「此彼字便是造化矣，便是天倪矣」，人與人都判不了，只能交給自然，接上下文的「天倪」。
+D: 宋末元初羅勉道《南華真經循本》說「彼」是上文萬世之後才遇得到的大聖人。明代憨山德清《莊子內篇註》兩說都收：近指那位大覺的聖人，遠指每個人本有的「真宰」。
+D: 本書白話依郭、成。
+DE: In "wait for 彼", is 彼 yet another person, nature, or a great sage to come?
+DE: Cheng Xuanying takes it as looking for yet another person: "if we wait for one more person, how is that different from before?"; Guo Xiang also says "waiting for that one is not enough to set this right", so it is a rhetorical question: there is no need to wait. Lü Huiqing (Northern Song, quoted in Chu Boxiu's Yihai zuanwei) and Wang Xianqian (Qing, Zhuangzi jijie) agree; Wang says "what more is there to wait for?"
+DE: Lin Xiyi (Song, Zhuangzi kouyi) thinks it is not rhetorical but points to the answer: "this 彼 is the Creator of change, it is Heaven's boundaries"; since no person can judge for another, it can only be left to nature, which leads into "Heaven's boundaries" in the next line.
+DE: Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben) says 彼 is the great sage above who may be met only after ten thousand generations. Hanshan Deqing (Ming, Zhuangzi neipian zhu) keeps both: nearby it points to that greatly awakened sage, further off to the "true ruler" within each person.
+DE: Our 白話 follows Guo Xiang and Cheng.
 C: 郭象：「各自正耳。待彼不足以正此，則天下莫能相正也，故付之自正而至矣。」
 CE: Guo Xiang: "Each sets itself right. Waiting for another is not enough to set this one right, so no one in the world can set another right; leave each to set itself right, and that is the utmost."
 @p11
@@ -1693,8 +2049,14 @@ E: The shifting voices of right and wrong depend on one another, and yet it is a
 N: 化聲|ㄏㄨㄚˋ ㄕㄥ|變化不定的言論。郭注：「是非之辯為化聲。」清代郭嵩燾（郭慶藩《莊子集釋》引）相近：「言隨物而變，謂之化聲。」宋代林希逸《莊子口義》解作用言語去「化服」（說服）對方；宋末元初羅勉道《南華真經循本》解作聖人感化人的聲教。明代憨山德清《莊子內篇註》說是空谷的回響，近人馬其昶《莊子故》說就是「天籟」，今人張默生也說是自然之聲：照這些說法，化聲是好的，不是是非之爭。|Changing voices: the shifting talk of right and wrong. Others: words meant to win people over (Lin Xiyi), the sage's transforming teaching (Luo Miandao), an echo or a natural sound, even the piping of Heaven (Hanshan Deqing, Ma Qichang, Zhang Mosheng).
 N: 相待|ㄒㄧㄤ ㄉㄞˋ|互相依待，彼此對立而存在。|To depend on one another.
 N: 若其|ㄖㄨㄛˋ ㄑㄧˊ|如同它們……。宋代林希逸《莊子口義》解作比較：「『若其』猶言何似也」，即「哪裡比得上」；清代郭嵩燾（王先謙《莊子集解》引）也說「若，與也」。照這兩說，句意是：與其互相對待，不如不相待。|As if they… Lin Xiyi (Song) and Guo Songtao (Qing) take it as a comparison instead: rather than depend on one another, better not to.
-D: 這幾句的位置，有不同看法。郭象、成玄英所據本和底本一樣，把「化聲之相待，若其不相待。和之以天倪，因之以曼衍，所以窮年也」這二十五個字放在「何謂和之以天倪」一問之後；郭注：「夫化聲之相待，俱不足以相正，故若不相待也。」就本書所查，最早懷疑這是錯簡的是北宋呂惠卿：褚伯秀《義海纂微》轉述他的附說，認為這一段應在「何謂和之以天倪」之上，因「簡編脫略，因誤次於此」。清代宣穎的本子就把它移到前面，接在「而待彼也邪」之後，王先謙《莊子集解》照辦：「此二十五字，在後『亦無辯』下，今從宣本移正。」移動以後，「相待」正好承接「待彼」，先說「和之以天倪」，再問什麼叫「和之以天倪」，也比較順。宋代林希逸、宋末元初羅勉道、明代憨山德清的本子則都照舊，郭、成和《釋文》也沒有提到移動。本書依底本和郭、成的順序；讀別的版本時，若看到這幾句在前面，就是用了呂、宣的說法。
-DE: Where these lines belong is disputed. Guo Xiang's and Cheng Xuanying's texts, like our base text, put these twenty-five characters, "The shifting voices depend on one another, as if they did not depend on one another. Harmonize them with Heaven's boundaries, go along with their endless unfolding, and so live out your years", after the question "What is meant by harmonizing them with Heaven's boundaries?" Guo Xiang comments: "The shifting voices depend on one another, yet none of them can set another right, so it is as if they did not depend on one another." The earliest person this book found suspecting displaced bamboo slips is Lü Huiqing (Northern Song): Chu Boxiu's Yihai zuanwei reports his appended remark that the passage should stand before "What is meant by harmonizing them with Heaven's boundaries?", and that "the slips came apart and it was wrongly placed here". Xuan Ying's edition (Qing) moved it forward, right after "Shall we wait for someone else?", and Wang Xianqian (Zhuangzi jijie) did the same: "These twenty-five characters stood further on, after 'there is nothing to argue about'; I now follow Xuan's edition and move them to their right place." After the move, "depend on one another" picks up "wait for someone else", and the text first says "harmonize them with Heaven's boundaries" and then asks what that means, which reads more smoothly. The editions of Lin Xiyi (Song), Luo Miandao (late Song to early Yuan) and Hanshan Deqing (Ming) all keep the old order, and Guo, Cheng and the Shiwen say nothing about such a move. We keep the order of the base text and of Guo and Cheng; if you see these lines earlier in another edition, it is following Lü and Xuan.
+D: 這幾句本來就在這裡，還是應該移到前面？
+D: 郭象、成玄英所據本和底本一樣，把「化聲之相待，若其不相待。和之以天倪，因之以曼衍，所以窮年也」這二十五個字放在「何謂和之以天倪」一問之後；郭注：「夫化聲之相待，俱不足以相正，故若不相待也。」宋代林希逸、宋末元初羅勉道、明代憨山德清的本子也都照舊，郭、成和《釋文》也沒有提到移動。
+D: 就本書所查，最早懷疑這是錯簡的是北宋呂惠卿：褚伯秀《義海纂微》轉述他的附說，認為這一段應在「何謂和之以天倪」之上，因「簡編脫略，因誤次於此」。清代宣穎的本子就把它移到前面，接在「而待彼也邪」之後，王先謙《莊子集解》照辦：「此二十五字，在後『亦無辯』下，今從宣本移正。」移動以後，「相待」正好承接「待彼」，先說「和之以天倪」，再問什麼叫「和之以天倪」，也比較順。
+D: 本書依底本和郭、成的順序；讀別的版本時，若看到這幾句在前面，就是用了呂、宣的說法。
+DE: Do these lines belong here, or should they stand earlier?
+DE: Guo Xiang's and Cheng Xuanying's texts, like our base text, put these twenty-five characters, "The shifting voices depend on one another, as if they did not depend on one another. Harmonize them with Heaven's boundaries, go along with their endless unfolding, and so live out your years", after the question "What is meant by harmonizing them with Heaven's boundaries?" Guo Xiang comments: "The shifting voices depend on one another, yet none of them can set another right, so it is as if they did not depend on one another." The editions of Lin Xiyi (Song), Luo Miandao (late Song to early Yuan) and Hanshan Deqing (Ming) all keep the old order, and Guo, Cheng and the Shiwen say nothing about such a move.
+DE: The earliest person this book found suspecting displaced bamboo slips is Lü Huiqing (Northern Song): Chu Boxiu's Yihai zuanwei reports his appended remark that the passage should stand before "What is meant by harmonizing them with Heaven's boundaries?", and that "the slips came apart and it was wrongly placed here". Xuan Ying's edition (Qing) moved it forward, right after "Shall we wait for someone else?", and Wang Xianqian (Zhuangzi jijie) did the same: "These twenty-five characters stood further on, after 'there is nothing to argue about'; I now follow Xuan's edition and move them to their right place." After the move, "depend on one another" picks up "wait for someone else", and the text first says "harmonize them with Heaven's boundaries" and then asks what that means, which reads more smoothly.
+DE: We keep the order of the base text and of Guo and Cheng; if you see these lines earlier in another edition, it is following Lü and Xuan.
 ---
 T: 和之以天倪，因之以曼衍，所以窮年也。
 Z: ㄏㄜˊ ㄓ ㄧˇ ㄊㄧㄢ ㄋㄧˊ ㄧㄣ ㄓ ㄧˇ ㄇㄢˋ ㄧㄢˇ ㄙㄨㄛˇ ㄧˇ ㄑㄩㄥˊ ㄋㄧㄢˊ ㄧㄝˇ
@@ -1717,8 +2079,16 @@ N: 忘義|ㄨㄤˋ ㄧˋ|忘掉是非的裁斷。成疏：「義者，裁於是�
 N: 振|ㄓㄣˋ|暢行（依成疏），見爭議說明。|To range freely (following Cheng); see the dispute note.
 N: 竟|ㄐㄧㄥˋ|古今字：竟 → 境。窮盡、邊際。讀ㄐㄧㄥˋ。「竟」本義是終了，土地終了的地方就是邊界；後來加「土」旁造出「境」，專指疆界、境域。《釋文》：「如字，極也」，成疏：「竟，窮也」，照原字解作窮盡；又說「崔作境」，崔譔本直接寫「境」。兩種寫法意思相通，「無竟」＝沒有盡頭的境域。|Older form: 竟 → 境. Limit, end. Usage: 竟 means "to end", hence where the land ends; 境 (boundary, realm) was later made from it, and Cui Zhuan's text has it here.
 N: 寓諸|ㄩˋ ㄓㄨ|寄託在……。「諸」＝之於。成疏：「寓，寄也。」|To lodge in.
-D: 「振」字有幾種解法。成玄英：「振，暢也」，「振於無竟」是在無窮的境域中暢行無阻；郭注說「至理暢於無極」，也是這個意思，清代王先謙《莊子集解》從此說。《釋文》則說「振，如字」，又引崔譔：「止也」，照此是「止於無窮之境」，在無窮之中安歇下來。宋代以後多取「振」的本義「振動、奮起」：林希逸《莊子口義》說是「振動鼓舞於無物之境，此振字，便是逍遙之意」；明代憨山德清《莊子內篇註》說真人「振作舉動」都與道合一；宋末元初羅勉道《南華真經循本》以「振」為發動、「寓」為停止：「發於無極，故止於無極」，兩句正好一動一靜。本書白話依郭、成。
-DE: 振 is explained in several ways. Cheng Xuanying: "振 means to range freely", so 振於無竟 means moving without hindrance through the boundless; Guo Xiang's note, "the highest principle ranges freely in the limitless", points the same way, and Wang Xianqian (Qing, Zhuangzi jijie) follows them. The Shiwen says 振 is read in its ordinary way and quotes Cui Zhuan: "it means to stop", which gives "coming to rest in the boundless", settling down within the limitless. From the Song on, most take the basic sense of 振, "to shake, to rouse": Lin Xiyi (Zhuangzi kouyi) has "stirring and dancing in the realm where there are no things; this 振 is the idea of roaming at ease"; Hanshan Deqing (Ming, Zhuangzi neipian zhu) says that whatever the true person "rouses himself to do" is one with the Way; Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben) takes 振 as setting out and 寓 as stopping: "set out from the limitless, and so stop in the limitless", one clause for movement and one for rest. Our 白話 follows Guo and Cheng.
+D: 「振」是暢行、停止，還是振動奮起？
+D: 成玄英：「振，暢也」，「振於無竟」是在無窮的境域中暢行無阻；郭注說「至理暢於無極」，也是這個意思，清代王先謙《莊子集解》從此說。
+D: 《釋文》則說「振，如字」，又引崔譔：「止也」，照此是「止於無窮之境」，在無窮之中安歇下來。
+D: 宋代以後多取「振」的本義「振動、奮起」：林希逸《莊子口義》說是「振動鼓舞於無物之境，此振字，便是逍遙之意」；明代憨山德清《莊子內篇註》說真人「振作舉動」都與道合一；宋末元初羅勉道《南華真經循本》以「振」為發動、「寓」為停止：「發於無極，故止於無極」，兩句正好一動一靜。
+D: 本書白話依郭、成。
+DE: Does 振 mean to range freely, to stop, or to stir and rouse?
+DE: Cheng Xuanying: "振 means to range freely", so 振於無竟 means moving without hindrance through the boundless; Guo Xiang's note, "the highest principle ranges freely in the limitless", points the same way, and Wang Xianqian (Qing, Zhuangzi jijie) follows them.
+DE: The Shiwen says 振 is read in its ordinary way and quotes Cui Zhuan: "it means to stop", which gives "coming to rest in the boundless", settling down within the limitless.
+DE: From the Song on, most take the basic sense of 振, "to shake, to rouse": Lin Xiyi (Zhuangzi kouyi) has "stirring and dancing in the realm where there are no things; this 振 is the idea of roaming at ease"; Hanshan Deqing (Ming, Zhuangzi neipian zhu) says that whatever the true person "rouses himself to do" is one with the Way; Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben) takes 振 as setting out and 寓 as stopping: "set out from the limitless, and so stop in the limitless", one clause for movement and one for rest.
+DE: Our 白話 follows Guo and Cheng.
 @p12
 T: 罔兩問景曰：「曩子行，今子止，曩子坐，今子起，何其無特操與？」
 Z: ㄨㄤˇ ㄌㄧㄤˇ ㄨㄣˋ ㄧㄥˇ ㄩㄝ ㄋㄤˇ ㄗˇ ㄒㄧㄥˊ ㄐㄧㄣ ㄗˇ ㄓˇ ㄋㄤˇ ㄗˇ ㄗㄨㄛˋ ㄐㄧㄣ ㄗˇ ㄑㄧˇ ㄏㄜˊ ㄑㄧˊ ㄨˊ ㄊㄜˋ ㄘㄠ ㄩˊ
@@ -1740,8 +2110,14 @@ N: 有待|ㄧㄡˇ ㄉㄞˋ|有所依賴。〈逍遙遊〉的關鍵詞。|Depend
 N: 然|ㄖㄢˊ|這樣、如此。|So, like this.
 N: 景|ㄧㄥˇ|古今字：景 → 影。影子，讀ㄧㄥˇ。|Older form: 景 → 影. Shadow, read ㄧㄥˇ.
 N: 邪|ㄧㄝˊ|通假：邪 → 耶。疑問語氣詞，讀ㄧㄝˊ。|Loan character: 邪 → 耶. Final question particle, read ㄧㄝˊ.
-D: 影子「所待」的到底是什麼，早期注家和後代的讀法相反。郭象說，若一層層追問影子靠什麼、形體又靠什麼，會「尋責無極，卒至於無待」：找不到最後的依靠，所以萬物都是自己如此（「獨化」）；他還特別反駁「形待造物者」的說法，問：「夫造物者，有邪無邪？」成玄英從他。北宋呂惠卿（褚伯秀《義海纂微》引）也反問形又靠什麼，結論是其實無待。但宋代以後有不少人採取郭象反駁的那一說：林疑獨（褚伯秀引）說形體「待於造化」，林希逸《莊子口義》說「我雖待形，而形又有所待者，是待造物也」；清代王先謙《莊子集解》說「影不能自立，須待形；形不自主，又待真宰」。這樣讀，影子的話是在指向一個看不見的主宰，和前文的「真宰」相應，而不是說沒有主宰。本書依郭、成。
-DE: What does the shadow finally depend on? Here the early commentators and many later ones are opposed. Guo Xiang says that if you ask step by step what the shadow relies on, and what the body relies on in turn, "the search goes on without limit and ends at last in depending on nothing": no final support is found, so each thing is so of itself ("transforming on its own", 獨化). He explicitly rejects the view that "the body depends on a maker of things", asking "this maker of things: does it exist or not?" Cheng Xuanying follows him. Lü Huiqing (Northern Song, quoted in Chu Boxiu's Yihai zuanwei) also asks what the body could depend on, and concludes that there is really no dependence. But from the Song on a good number adopt the very view Guo Xiang rejected: Lin Yidu (quoted by Chu Boxiu) says the body "depends on the Creator of change"; Lin Xiyi (Zhuangzi kouyi) says "though I depend on the body, the body too has something it depends on: it depends on the maker of things"; Wang Xianqian (Qing, Zhuangzi jijie) says "the shadow cannot stand by itself and needs the body; the body is not its own master and in turn depends on the true ruler." Read this way, the shadow's words point to an unseen master, answering to the "true ruler" earlier in the chapter, rather than denying one. We follow Guo Xiang and Cheng.
+D: 影子「所待」的，追問到底是什麼都不依靠，還是造物或真宰？
+D: 郭象說，若一層層追問影子靠什麼、形體又靠什麼，會「尋責無極，卒至於無待」：找不到最後的依靠，所以萬物都是自己如此（「獨化」）；他還特別反駁「形待造物者」的說法，問：「夫造物者，有邪無邪？」成玄英從他。北宋呂惠卿（褚伯秀《義海纂微》引）也反問形又靠什麼，結論是其實無待。
+D: 但宋代以後有不少人採取郭象反駁的那一說：林疑獨（褚伯秀引）說形體「待於造化」，林希逸《莊子口義》說「我雖待形，而形又有所待者，是待造物也」；清代王先謙《莊子集解》說「影不能自立，須待形；形不自主，又待真宰」。這樣讀，影子的話是在指向一個看不見的主宰，和前文的「真宰」相應，而不是說沒有主宰。
+D: 本書依郭、成。
+DE: If one asks to the end what the shadow depends on, is it nothing at all, or a maker or true ruler?
+DE: Guo Xiang says that if you ask step by step what the shadow relies on, and what the body relies on in turn, "the search goes on without limit and ends at last in depending on nothing": no final support is found, so each thing is so of itself ("transforming on its own", 獨化). He explicitly rejects the view that "the body depends on a maker of things", asking "this maker of things: does it exist or not?" Cheng Xuanying follows him. Lü Huiqing (Northern Song, quoted in Chu Boxiu's Yihai zuanwei) also asks what the body could depend on, and concludes that there is really no dependence.
+DE: But from the Song on a good number adopt the very view Guo Xiang rejected: Lin Yidu (quoted by Chu Boxiu) says the body "depends on the Creator of change"; Lin Xiyi (Zhuangzi kouyi) says "though I depend on the body, the body too has something it depends on: it depends on the maker of things"; Wang Xianqian (Qing, Zhuangzi jijie) says "the shadow cannot stand by itself and needs the body; the body is not its own master and in turn depends on the true ruler." Read this way, the shadow's words point to an unseen master, answering to the "true ruler" earlier in the chapter, rather than denying one.
+DE: We follow Guo Xiang and Cheng.
 C: 郭象：「若責其所待，而尋其所由，則尋責無極，卒至於無待，而獨化之理明矣。」
 CE: Guo Xiang: "If you demand what it depends on and search for where it comes from, the search never ends and finally arrives at depending on nothing; and then the principle of each thing transforming on its own is clear."
 ---
@@ -1752,8 +2128,16 @@ E: Is what I depend on like the snake's belly scales, or the cicada's wings?
 N: 蛇蚹|ㄕㄜˊ ㄈㄨˋ|蛇腹下用來爬行的橫鱗。教育部辭典「蚹」正引本句。|The scales on a snake's belly, which it crawls with.
 N: 蜩翼|ㄊㄧㄠˊ ㄧˋ|蟬的翅膀。「蜩」是蟬，《釋文》：「徐音條」。|The cicada's wings.
 N: 邪|ㄧㄝˊ|通假：邪 → 耶。疑問語氣詞，讀ㄧㄝˊ。|Loan character: 邪 → 耶. Final question particle, read ㄧㄝˊ.
-D: 「蛇蚹蜩翼」怎麼解，成玄英明白反對郭象。《釋文》引司馬彪說蛇蚹是「蛇腹下齟齬可以行者也」；成疏說：「昔諸講人及郭生，注意皆云：蛇蚹是蝮下齟齬，蜩翼者是蜩翅也」，即蛇靠腹鱗爬行、蟬靠翅膀飛行，影子也像這樣依待形體。郭注：「若待蛇蚹蜩翼，則無特操之所由，未為難識也」：如果影子只像蛇靠鱗、蟬靠翼那樣依賴形體，那就不難懂了；正因為不是這樣，它才是「獨化」。成玄英則另作解釋：「蚹者，蛇蛻皮也，蜩翼者，蜩甲也」，影子就像蛇蛻下的皮、蟬脫下的殼，看似出自形體，其實「獨化而生，蓋無待也」。後代兩邊都有人：北宋呂惠卿、宋末褚伯秀（《義海纂微》）取鱗和翅；宋代林希逸《莊子口義》、宋末元初羅勉道《南華真經循本》取蛻下的空殼，但用意和成玄英不同：形體本身就像空殼，「豈能自動耶」，要靠別的東西來推動。本書白話依司馬彪、郭象的字義。
-DE: How to understand 蛇蚹蜩翼 is a point where Cheng Xuanying openly rejects Guo Xiang. The Shiwen quotes Sima Biao: 蛇蚹 is "the ridged scales under a snake's belly that it moves with". Cheng writes: "The lecturers of old and Master Guo all say in their notes that 蛇蚹 is the ridged scales under the belly and 蜩翼 is the cicada's wings", i.e. as a snake crawls with its belly scales and a cicada flies with its wings, so the shadow depends on the body. Guo Xiang comments: "If it depended the way a snake does on its scales or a cicada on its wings, then the reason it has no constancy of its own would not be hard to see": if the shadow simply relied on the body like that, it would be easy to understand; precisely because it does not, it "transforms on its own". Cheng Xuanying explains differently: "蚹 is the skin a snake sheds, and 蜩翼 is the cicada's cast shell": the shadow is like a snake's sloughed skin or a cicada's empty shell, which seem to come from the body but in fact "come into being by transforming on their own, depending on nothing". Later readers are found on both sides: Lü Huiqing (Northern Song) and Chu Boxiu (late Song, Yihai zuanwei, which also quotes Lü) take them as scales and wings; Lin Xiyi (Song, Zhuangzi kouyi) and Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben) take them as cast-off shells, but to a different end from Cheng: the body itself is like an empty shell; "how could it move by itself?" Something else must move it. Our 白話 follows the word meanings of Sima Biao and Guo Xiang.
+D: 「蛇蚹蜩翼」是蛇的腹鱗和蟬的翅膀，還是蛻下的皮和殼？
+D: 《釋文》引司馬彪說蛇蚹是「蛇腹下齟齬可以行者也」；成疏說：「昔諸講人及郭生，注意皆云：蛇蚹是蝮下齟齬，蜩翼者是蜩翅也」，即蛇靠腹鱗爬行、蟬靠翅膀飛行，影子也像這樣依待形體。郭注：「若待蛇蚹蜩翼，則無特操之所由，未為難識也」：如果影子只像蛇靠鱗、蟬靠翼那樣依賴形體，那就不難懂了；正因為不是這樣，它才是「獨化」。
+D: 成玄英不贊成，另作解釋：「蚹者，蛇蛻皮也，蜩翼者，蜩甲也」，影子就像蛇蛻下的皮、蟬脫下的殼，看似出自形體，其實「獨化而生，蓋無待也」。
+D: 後代兩邊都有人：北宋呂惠卿、宋末褚伯秀（《義海纂微》）取鱗和翅；宋代林希逸《莊子口義》、宋末元初羅勉道《南華真經循本》取蛻下的空殼，但用意和成玄英不同：形體本身就像空殼，「豈能自動耶」，要靠別的東西來推動。
+D: 本書白話依司馬彪、郭象的字義。
+DE: Is 蛇蚹蜩翼 the snake's belly scales and the cicada's wings, or the skin and shell they cast off?
+DE: The Shiwen quotes Sima Biao: 蛇蚹 is "the ridged scales under a snake's belly that it moves with". Cheng writes: "The lecturers of old and Master Guo all say in their notes that 蛇蚹 is the ridged scales under the belly and 蜩翼 is the cicada's wings", i.e. as a snake crawls with its belly scales and a cicada flies with its wings, so the shadow depends on the body. Guo Xiang comments: "If it depended the way a snake does on its scales or a cicada on its wings, then the reason it has no constancy of its own would not be hard to see": if the shadow simply relied on the body like that, it would be easy to understand; precisely because it does not, it "transforms on its own".
+DE: Cheng Xuanying disagrees and explains differently: "蚹 is the skin a snake sheds, and 蜩翼 is the cicada's cast shell": the shadow is like a snake's sloughed skin or a cicada's empty shell, which seem to come from the body but in fact "come into being by transforming on their own, depending on nothing".
+DE: Later readers are found on both sides: Lü Huiqing (Northern Song) and Chu Boxiu (late Song, Yihai zuanwei, which also quotes Lü) take them as scales and wings; Lin Xiyi (Song, Zhuangzi kouyi) and Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben) take them as cast-off shells, but to a different end from Cheng: the body itself is like an empty shell; "how could it move by itself?" Something else must move it.
+DE: Our 白話 follows the word meanings of Sima Biao and Guo Xiang.
 ---
 T: 惡識所以然？惡識所以不然？」
 Z: ㄨ ㄕˋ ㄙㄨㄛˇ ㄧˇ ㄖㄢˊ ㄨ ㄕˋ ㄙㄨㄛˇ ㄧˇ ㄅㄨˋ ㄖㄢˊ
@@ -1805,7 +2189,17 @@ N: 與|ㄩˇ|和、跟（連詞，不是上句的語氣詞）。|And (conjunctio
 N: 分|ㄈㄣ|分別、界限。成疏：「亦不無崖分也」。|Distinction, division.
 N: 物化|ㄨˋ ㄏㄨㄚˋ|萬物之間的轉化，此物化為彼物。成疏：「故知生死往來，物理之變化也。」|The transformation of things: one thing turning into another.
 N: 胡蝶|ㄏㄨˊ ㄉㄧㄝˊ|通假：胡 → 蝴。蝴蝶。|Loan character: 胡 → 蝴. Butterfly.
-D: 前面說分不清是周還是蝶，這裡卻說「必有分」；怎麼把兩句合起來，讀法不同。郭象重視「分」：夢和醒各有各的分定，各自快意，「由其分定，非由無分也」；「物化」是時時刻刻的變化，「故昨日之夢，於今化矣」，生死也是這樣。成玄英相同，說是「物理之變化也」。宋代林希逸《莊子口義》認為莊子只說必有分別，卻「不說破」，要人自己參究。宋末元初羅勉道《南華真經循本》說「必有分別而不能自知也」，所以是非也無法判定。宋末褚伯秀《義海纂微》把「分」讀ㄈㄣˋ，「分即物之天」：萬物各有天性，天性又同出一源；他反對讀作「分別」。另一派重視合一：明代憨山德清《莊子內篇註》說「物化者，萬物化而為一也」，清代王先謙《莊子集解》說「此則一而化矣」，近人陳鼓應也把它解作物我界限的消解。現代解說多偏重周蝶不分，也有研究者批評這樣忽略了「必有分」三個字。本書白話依郭、成：有分別，而彼此轉化。
-DE: The lines before say one cannot tell Zhou from the butterfly, yet here "there must be a division"; how to fit the two together is disputed. Guo Xiang stresses the division: dreaming and waking each have their settled lot, and each is content in it, "because the lots are settled, not because there is no division"; the transformation of things is change at every moment, "so yesterday's dream has by today been transformed", and life and death are like this too. Cheng Xuanying agrees: "the changing of things by their own pattern." Lin Xiyi (Song, Zhuangzi kouyi) thinks Zhuangzi says only that there must be a distinction but "does not spell it out", so that readers will work on it themselves. Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben) says "there must be a distinction, but they cannot know it themselves", and so right and wrong cannot be judged either. Chu Boxiu (late Song, Yihai zuanwei) reads 分 as ㄈㄣˋ: "分 is the Heaven in each thing": each has its own nature, yet all natures share one source; he rejects the sense "distinction". Another group stresses oneness: Hanshan Deqing (Ming, Zhuangzi neipian zhu) says "the transformation of things means that the ten thousand things transform and become one"; Wang Xianqian (Qing, Zhuangzi jijie) says "this is being one and transforming"; the modern scholar Chen Guying also takes it as the dissolving of the line between self and things. Modern explanations tend to stress that Zhou and the butterfly cannot be told apart, though some researchers object that this overlooks the words "there must be a division". Our 白話 follows Guo and Cheng: there is a division, and one turns into the other.
+D: 前面說分不清是周還是蝶，這裡卻說「必有分」；兩句怎麼合起來？
+D: 郭象重視「分」：夢和醒各有各的分定，各自快意，「由其分定，非由無分也」；「物化」是時時刻刻的變化，「故昨日之夢，於今化矣」，生死也是這樣。成玄英相同，說是「物理之變化也」。
+D: 宋代林希逸《莊子口義》認為莊子只說必有分別，卻「不說破」，要人自己參究。宋末元初羅勉道《南華真經循本》說「必有分別而不能自知也」，所以是非也無法判定。宋末褚伯秀《義海纂微》把「分」讀ㄈㄣˋ，「分即物之天」：萬物各有天性，天性又同出一源；他反對讀作「分別」。
+D: 另一派重視合一：明代憨山德清《莊子內篇註》說「物化者，萬物化而為一也」，清代王先謙《莊子集解》說「此則一而化矣」，近人陳鼓應也把它解作物我界限的消解。
+D: 現代解說多偏重周蝶不分，也有研究者批評這樣忽略了「必有分」三個字。
+D: 本書白話依郭、成：有分別，而彼此轉化。
+DE: The lines before say one cannot tell Zhou from the butterfly, yet here "there must be a division". How do the two fit together?
+DE: Guo Xiang stresses the division: dreaming and waking each have their settled lot, and each is content in it, "because the lots are settled, not because there is no division"; the transformation of things is change at every moment, "so yesterday's dream has by today been transformed", and life and death are like this too. Cheng Xuanying agrees: "the changing of things by their own pattern."
+DE: Lin Xiyi (Song, Zhuangzi kouyi) thinks Zhuangzi says only that there must be a distinction but "does not spell it out", so that readers will work on it themselves. Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben) says "there must be a distinction, but they cannot know it themselves", and so right and wrong cannot be judged either. Chu Boxiu (late Song, Yihai zuanwei) reads 分 as ㄈㄣˋ: "分 is the Heaven in each thing": each has its own nature, yet all natures share one source; he rejects the sense "distinction".
+DE: Another group stresses oneness: Hanshan Deqing (Ming, Zhuangzi neipian zhu) says "the transformation of things means that the ten thousand things transform and become one"; Wang Xianqian (Qing, Zhuangzi jijie) says "this is being one and transforming"; the modern scholar Chen Guying also takes it as the dissolving of the line between self and things.
+DE: Modern explanations tend to stress that Zhou and the butterfly cannot be told apart, though some researchers object that this overlooks the words "there must be a division".
+DE: Our 白話 follows Guo and Cheng: there is a division, and one turns into the other.
 C: 郭象：「夫時不暫停，而今不遂存，故昨日之夢，於今化矣。死生之變，豈異於此，而勞心於其間哉。」
 CE: Guo Xiang: "Time never pauses for a moment, and the present does not last, so yesterday's dream has turned into today. How is the change between death and life any different from this, that we should wear out our hearts over it?"

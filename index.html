@@ -100,6 +100,11 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 :root[data-py=on] .pyc{display:inline}
 .colophon{margin-top:56px;padding-top:20px;border-top:1px solid var(--rule);font-size:calc(14px*var(--us,1));color:var(--soft);display:grid;gap:6px;max-width:68ch}
 .colophon a{color:inherit}
+.chnav{display:flex;justify-content:space-between;margin-top:20px;font-size:calc(16px*var(--us,1))}
+.chnav a{display:flex;align-items:center;gap:.4em;min-width:56px;min-height:44px;color:var(--soft);text-decoration:none;font-variant-numeric:tabular-nums}
+.chnav a:hover{color:var(--ink)}
+.chnav .nx{margin-left:auto;justify-content:flex-end}
+.chnav+.colophon{margin-top:12px}
 .colophon b{color:var(--ink);font-weight:500}
 
 /* study panel */
@@ -551,13 +556,21 @@ $('#menu').addEventListener('click',e=>{if(!e.target.closest('#bkpick'))showBook
 $('#chapList').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;closeMenu();go(b.dataset.id);});
 
 /* reading view */
+// quiet links to the chapter before and after: 老子 by number in the manuscript's order, 莊子 by title
+const chapNav=bk=>{
+ const list=bk.parts?bk.parts.flatMap(p=>p.order).map(n=>bk.chapters.find(c=>c.order===n)):bk.chapters;
+ const all=list.filter(c=>c&&c.file), i=all.findIndex(c=>c.id===chap.id);
+ const link=(c,cls,word)=>{if(!c)return '';const n=esc(bk.parts?c.order:c.title), a='<span aria-hidden="true">'+(cls==='pv'?'‹':'›')+'</span>';
+  return '<a class="'+cls+'" href="#'+esc(c.id)+'" aria-label="'+word+'：'+(bk.parts?'第'+cn(c.order)+'章':n)+'">'+(cls==='pv'?a+' '+n:n+' '+a)+'</a>';};
+ return '<nav class="chnav" aria-label="前後章">'+link(all[i-1],'pv','上一章')+link(all[i+1],'nx','下一章')+'</nav>';
+};
 const renderChapter=()=>{
  const S=chap.sentences, paras=[], bk=curBook();
  $('#openMenu').innerHTML=esc(bk.title)+' <small>'+esc(bk.parts?chap.section:bk.section)+' ▾</small>';
  S.forEach((s,i)=>{(paras[s.paragraph]=paras[s.paragraph]||[]).push('<span class="s" tabindex="0" role="button" data-i="'+i+'" aria-label="'+esc(s.text)+(s.disputed?'（釋義有爭議）':'')+'">'+charsHTML(s.chars,s.disputed?'<span class="dm" title="釋義有爭議" aria-hidden="true"></span>':'')+'</span>');});
  const src=chap.source||{};
  $('#main').innerHTML='<div class="title"><h1>'+esc(chap.title)+'</h1>'+(bk.parts?'<span class="cn">今本第'+cn(chap.order)+'章</span>':'')+(chap.verse?'<button class="bw" id="bw" aria-pressed="'+!!st.bw+'" title="白文：不加標點，不分行">白文</button>':'')+'</div>'+
-  '<div class="text'+(chap.verse?' vb':'')+'">'+paras.filter(Boolean).map(p=>'<p class="para'+(chap.verse?' verse':'')+'">'+p.join('')+'</p>').join('')+'</div>'+
+  '<div class="text'+(chap.verse?' vb':'')+'">'+paras.filter(Boolean).map(p=>'<p class="para'+(chap.verse?' verse':'')+'">'+p.join('')+'</p>').join('')+'</div>'+chapNav(bk)+
   '<div class="colophon"><div><b>底本</b>　'+esc(src.text)+'</div><div><b>注疏</b>　'+esc(src.commentary)+'</div><div><b>注音</b>　'+esc(src.zhuyin)+'</div><div><b>拼音</b>　由上列已核對的注音逐音節轉成漢語拼音（不從漢字另行推斷），再與教育部辭典所列拼音逐一比對。</div><div><b>繁簡</b>　側欄的簡體由 OpenCC（opencc-js）自臺灣繁體轉換；正文、字卡與所引教育部釋義一律繁體。</div><div><b>字卡</b>　教育部《重編國語辭典修訂本》，CC BY-ND 3.0 TW；中文釋義原文照錄，英文為本書所加。</div><div><b>字型</b>　全字庫正楷體（TW-Kai），國家發展委員會，政府資料開放授權條款第1版。</div><div>白話與英文為本書自譯。</div><div><a href="credits.html">來源與授權・Sources and licences</a></div></div>';
  if(chap.verse)$('#bw').onclick=()=>{st.bw=!st.bw;save();$('#bw').setAttribute('aria-pressed',st.bw);keepPlace(apply);};
  document.title=chap.title+'・'+bk.title+' Reader';

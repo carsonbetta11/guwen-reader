@@ -309,8 +309,8 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
 #cc .vn span{display:block;line-height:1.45;white-space:nowrap}
 #cc .hd.wide .vn{order:1;flex-basis:100%}
 #cc .wm{font-family:var(--text);font-size:calc(26px*var(--us,1));line-height:1;margin:0 2px 0 -8px;white-space:nowrap}
-/* probable scribal slips (疑為誤字): one solid red underline, in the text, the panel's 原文, the 字詞 term and the translations (Chris, 2026-12-30) */
-.sl,.ch[data-lo*="疑為誤字"] .h{text-decoration:underline solid var(--red);text-decoration-thickness:max(1.5px,.06em);text-underline-offset:.18em;text-decoration-skip-ink:none}
+/* probable scribal slips (疑為誤字): the characters themselves are red, in the text, the panel's 原文, the 字詞 term and the translations; zhuyin and pinyin keep their colour, and red wins over a supplied character's faded ink (Chris, 2026-12-31) */
+.sl,.ch[data-lo*="疑為誤字"] .h{color:var(--red)}
 #cc .to{font-size:calc(22px*var(--us,1));color:var(--soft);margin:0 -4px}
 #cc h4.of{font-family:var(--text);font-size:calc(24px*var(--us,1));font-weight:400;margin:14px 0 2px;padding-top:8px;border-top:2px solid var(--rule)}
 #cc .hd+h4.of{margin-top:4px}
@@ -806,7 +806,7 @@ const ccEntry=(c,zy)=>{
   return h+'</div>';
  }).join('');
 };
-/* words of the translation that follow a corrected slip (疑為誤字, guide §11) get the red underline */
+/* words of the translation that follow a corrected slip (疑為誤字, guide §11) are red */
 const withSlips=(t,spans)=>{
  let h='',at=0;
  for(const [i,n] of spans||[]){h+=esc(t.slice(at,i))+'<span class="sl">'+esc(t.slice(i,i+n))+'</span>';at=i+n;}

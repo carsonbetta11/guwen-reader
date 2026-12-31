@@ -61,7 +61,7 @@ Chris's own list. None of these has been started or designed.
 | "Disputed" is only for real disagreement that changes the meaning | §6 |
 | A separate reviewer checks every chapter and every new card before it is published | §8 |
 | No filler or hint text in the interface; the first-visit guide is the one exception, because nothing is obvious to a new reader | §9 |
-| The red * means disputed and nothing else; a red underline means a probable scribal slip | §9, §11 |
+| The red * means disputed and nothing else; red characters mean a probable scribal slip | §9, §11 |
 | 教育部 definitions are quoted unchanged and never shown in simplified characters | §10 |
 | The 老子 prints silk copy B in the silk's order, gaps filled by a fixed rule, published editions trusted over our own reading of the photographs | §11 |
 | True parallels in the 老子 line up under each other | §11 |

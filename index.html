@@ -1,16 +1,14 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><script>/* the reader's chosen theme, before anything is drawn; with none chosen the page follows the device */try{const t=JSON.parse(localStorage.getItem('zz-reader-v1')).theme;if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,"TW-Kai ExtB",sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>古文 Reader</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet">
 <style>
-@font-face{font-family:"TW-Kai";src:url("fonts/tw-kai-subset.woff2?v=b7005dfa4b") format("woff2");font-weight:100 900;font-display:swap}
-@font-face{font-family:"TW-Kai ExtB";src:url("fonts/tw-kai-extb-subset.woff2?v=bf85468fe3") format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+20000-3FFFF}
+@font-face{font-family:"TW-Kai";src:url("fonts/tw-kai-subset.woff2?v=b7005dfa4b") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"TW-Kai ExtB";src:url("fonts/tw-kai-extb-subset.woff2?v=bf85468fe3") format("woff2");font-weight:400;font-display:swap;unicode-range:U+20000-3FFFF}
 /* VOICE everyday, contemplative: a book to sit with, not an app to operate
    IDEA a woodblock-printed thread-bound page: paper ground, ink text, vermilion editor's marks (朱批) for disputes
    PICTURE the classical text itself, large, with Taiwan-style vertical zhuyin beside each character
    COLOUR paper #f4f1e8, ink #24221d, vermilion #b0392b, slate-blue zhuyin #52677a; night is the same page by lamplight
-   TYPE Songti TC / TW-Kai (全字庫正楷體, bundled subset) for the text, PingFang TC for zhuyin and interface
+   TYPE TW-Kai (全字庫正楷體, bundled subset) for the text, PingFang TC for zhuyin and interface
    LAYOUT laptop: text column with a quiet study panel beside it; phone: text full width, panel rises as a sheet */
 :root{color-scheme:light dark;
 --bg:light-dark(#f4f1e8,#17160f);--paper:light-dark(#fbf9f3,#1f1d16);--ink:light-dark(#24221d,#e8e2d2);--soft:light-dark(#6d675a,#a59e8c);
@@ -19,10 +17,9 @@
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.6 "TW-Kai ExtB","PingFang TC","Heiti TC","Noto Sans TC",system-ui,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
-:root{--song:"TW-Kai ExtB","Songti TC","LiSong Pro","STSong","PMingLiU","Noto Serif TC","Songti SC","Noto Serif SC",serif;--kai:"TW-Kai","TW-Kai ExtB","BiauKai","Kaiti TC","STKaiti","Kaiti SC","DFKai-SB",serif;--zyf:"TW-Kai ExtB","PingFang TC","Heiti TC","Noto Sans TC",sans-serif;--fs:28px;--text:var(--song);--th:max(var(--fs)*1.25,clamp(30px,4.8vw,40px)*var(--us,1));--bk:calc((var(--fs) + var(--th))/2)}
+:root{--kai:"TW-Kai","TW-Kai ExtB","BiauKai","Kaiti TC","STKaiti","Kaiti SC","DFKai-SB",serif;--zyf:"TW-Kai ExtB","PingFang TC","Heiti TC","Noto Sans TC",sans-serif;--fs:28px;--text:var(--kai);--th:max(var(--fs)*1.25,clamp(30px,4.8vw,40px)*var(--us,1));--bk:calc((var(--fs) + var(--th))/2)}
 /* text (--fs) < book name in the top bar (--bk) < chapter title (--th), at every text size and width. The line above is the phone's; wider screens: */
 @media(min-width:601px){:root{--th:max(var(--fs)*7/6,clamp(28px,4.4vw,36px)*var(--us,1));--bk:max(var(--fs)*1.08,var(--th) - 6px)}}
-:root[data-font=kai]{--text:var(--kai)}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
 button:focus-visible,.s:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:4px}
 .wrap{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
@@ -338,8 +335,6 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
  <div class="tools">
   <div class="grp"><span class="lab">標音</span><div class="seg" id="zySeg" role="group" aria-label="標音：注音、拼音">
    <button data-v="zy" aria-pressed="true" title="注音（字的右側），可與拼音同時顯示">注</button><button data-v="py" aria-pressed="false" title="拼音（字的上方），可與注音同時顯示">拼</button><button data-v="off" aria-pressed="false" title="不顯示注音和拼音">關</button></div></div>
-  <div class="grp"><span class="lab">字體</span><div class="seg" id="fontSeg" role="group" aria-label="字體">
-   <button data-v="song" aria-pressed="false">宋</button><button data-v="kai" aria-pressed="true">楷</button></div></div>
   <button class="sbtn" id="sbtn" aria-label="搜尋" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button>
   <div class="grp"><span class="lab">字級</span><div class="seg" role="group" aria-label="字級">
    <button id="fsDown" title="縮小">A−</button><button id="fsUp" title="放大">A+</button></div></div>
@@ -408,16 +403,15 @@ phone.addEventListener('change',()=>apply());
 const setSeg=(seg,v)=>seg.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));
 const apply=()=>{
  const zyOn=st.zy!=='off', pyOn=st.py==='on';
- root.dataset.zy=zyOn?'on':'off'; root.dataset.py=pyOn?'on':'off'; root.dataset.font=st.font||'kai'; root.dataset.bw=st.bw?'on':'off';
+ root.dataset.zy=zyOn?'on':'off'; root.dataset.py=pyOn?'on':'off'; root.dataset.bw=st.bw?'on':'off';
  if(st.fs) root.style.setProperty('--fs',st.fs+'px'); else root.style.removeProperty('--fs');
  const u=st.fs?st.fs/(phone.matches?24:28):1, cap=max=>Math.round(Math.min(max,Math.max(.85,u))*100)/100;
  root.style.setProperty('--us',cap(1.5)); root.style.setProperty('--ub',cap(1.3));
  root.toggleAttribute('data-big',cap(1.5)>1.15);
  $('#zySeg').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v==='zy'?zyOn:b.dataset.v==='py'?pyOn:(!zyOn&&!pyOn)));
- setSeg($('#fontSeg'),st.font||'kai');
  layoutAll();
 };
-/* 注／拼, 宋／楷 and A−/A+ reflow the whole text: return to the highlighted sentence, or with none, to the character at the top of the screen */
+/* 注／拼 and A−/A+ reflow the whole text: return to the highlighted sentence, or with none, to the character at the top of the screen */
 let held=null; // the character held last time, reused until the reader scrolls so flipping back returns exactly
 const keepPlace=change=>{
  const top=$('header').getBoundingClientRect().bottom;
@@ -447,7 +441,6 @@ const keepPlace=change=>{
 $('#zySeg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const v=b.dataset.v;
  if(v==='zy')st.zy=st.zy==='off'?'on':'off'; else if(v==='py')st.py=st.py==='on'?'off':'on'; else{st.zy='off';st.py='off';}
  save();keepPlace(apply);});
-$('#fontSeg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.font=b.dataset.v;save();keepPlace(apply);});
 const curFs=()=>parseFloat(getComputedStyle(root).getPropertyValue('--fs'))||28;
 $('#fsUp').onclick=()=>{st.fs=Math.min(44,curFs()+2);save();keepPlace(apply);};
 $('#fsDown').onclick=()=>{st.fs=Math.max(18,curFs()-2);save();keepPlace(apply);};

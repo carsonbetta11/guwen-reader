@@ -314,7 +314,7 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
 #cc .vn span{display:block;line-height:1.45;white-space:nowrap}
 #cc .hd.wide .vn{order:1;flex-basis:100%}
 #cc .wm{font-family:var(--text);font-size:calc(26px*var(--us,1));line-height:1;margin:0 2px 0 -8px;white-space:nowrap}
-/* probable scribal slips (疑為誤字): the characters themselves are red, in the text, the panel's 原文, the 字詞 term and the translations; zhuyin and pinyin keep their colour, and red wins over a supplied character's faded ink (Chris, 2026-12-31) */
+/* possible scribal slips (疑為誤字): the characters themselves are red, in the text, the panel's 原文, the 字詞 term and the translations; zhuyin and pinyin keep their colour, and red wins over a supplied character's faded ink (Chris, 2026-12-31) */
 .sl,.ch[data-lo*="疑為誤字"] .h{color:var(--red)}
 #cc .to{font-size:calc(22px*var(--us,1));color:var(--soft);margin:0 -4px}
 #cc h4.of{font-family:var(--text);font-size:calc(24px*var(--us,1));font-weight:400;margin:14px 0 2px;padding-top:8px;border-top:2px solid var(--rule)}
@@ -821,7 +821,7 @@ const withSlips=(t,spans)=>{
    A loan that is only possible (或通假) keeps the written character's entry as well, and so does a
    scribal slip (疑為誤字): [kind, character, word meant, its zhuyin], 千 → 仁（仞）; a fifth item is the
    pair as written when one character was miswritten as two, 之心 → 志（恃）. */
-const LOAN={'通假':'Loan character','古今字':'Older form','異體字':'Variant form','或通假':'Possible loan','疑為誤字':'Probable slip'};
+const LOAN={'通假':'Loan character','古今字':'Older form','異體字':'Variant form','或通假':'Possible loan','疑為誤字':'Possible slip'};
 /* a card label: Chinese over English, so no separator is left hanging when the line is narrow */
 const two=(zh,en)=>'<span>'+zh+'</span><span lang="en">'+en+'</span>';
 const ccHTML=(c,zy,lo)=>{

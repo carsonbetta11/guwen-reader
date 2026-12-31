@@ -689,3 +689,8 @@ Where an entry here replaces text from the first list, this one is what stands.
     - After: 現代學者彭浩引《禮記》
   - Before: Peng Hao cites
     - After: the modern scholar Peng Hao cites
+- `laozi-51.txt`: 甲本 writes 志 for 恃 in chapter 2 too (1980 and 2014 editions, looked up 2026-12-31).
+  - Before: 郭店竹簡沒有本章，但是相當於第二章的地方也有「為而弗志」，郭店竹簡的整理者正讀作「恃」（據2011年《郭店楚墓竹書》整理本）。
+    - After: 第二章有相同的一句，帛書甲本和郭店竹簡正寫作「為而弗志」，整理者都把「志」讀作「恃」（郭店竹簡據2011年《郭店楚墓竹書》整理本）。
+  - Before: The Guodian bamboo text does not have this chapter, but in the part that matches chapter 2 it has 為而弗志, and the editors of the bamboo text read 志 there as 恃 (see the 2011 edition of the Guodian bamboo slips).
+    - After: Chapter 2 has the same phrase, and there silk copy A and the Guodian bamboo text both write 為而弗志, with 志 read as 恃 by their editors (for the bamboo text, see the 2011 edition of the Guodian bamboo slips).

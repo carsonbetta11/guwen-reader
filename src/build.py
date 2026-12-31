@@ -8,7 +8,7 @@ def is_han(ch):
     return unicodedata.category(ch) == 'Lo' and not ('㄀' <= ch <= 'ㄯ')
 sents, para, cur, errs = [], 0, None, []
 LOAN = re.compile(r'(或通假|通假|古今字|異體字)：(.) → (.)。')
-SLIP = re.compile(r'疑為誤字：(.{1,2}) → (.)(?:（(.)）)? ?([ㄅ-ㄩ]+[ˊˇˋ]?)。')  # a probable scribal slip (guide §11)
+SLIP = re.compile(r'疑為誤字：(.{1,2}) → (.)(?:（(.)）)? ?([ㄅ-ㄩ]+[ˊˇˋ]?)。')  # a possible scribal slip (guide §11)
 def mark_loans(sid, chars, notes, only):
     """Put each 通假 label (guide §5a) on the characters it covers, so their 字卡 shows the word meant (guide §9).
     A label covers every occurrence in the sentence read as the note reads it; LN: narrows that."""

@@ -12,8 +12,18 @@ N: 胃|ㄨㄟˋ|通假：胃 → 謂。說。「胃」平常是腸胃，和說�
 N: 我|ㄨㄛˇ|說話的人自稱。指老子自己，還是指他說的道，各家講法不同，見爭議說明。|I, the speaker. Usage: whether this is Laozi or the Way he speaks of is disputed; see the dispute note.
 N: 大，大|ㄉㄚˋ ㄉㄚˋ|帛書在「大」後面加一個重複號「﹦」，表示前面的字再讀一次：「胃我大﹦而不宵」讀成「胃我大，大而不宵」。前一個「大」結束「天下」的話，後一個「大」開始說這個「大」是什麼樣子。|In the silk 大 carries the repeat mark ﹦: the character before it is read again. Usage: the first 大 ends what all under heaven say; the second begins the description of this greatness.
 N: 宵|ㄒㄧㄠˋ|通假：宵 → 肖。像、相似。讀ㄒㄧㄠˋ，不讀ㄒㄧㄠ。「宵」平常是夜晚，和相像無關；《說文》說它是「肖聲」，聲旁就是「肖」，所以借用。甲本下文也寫「宵」；王弼、河上公、嚴遵、傅奕本都作「肖」。《說文》：「肖：骨肉相似也。」本來指孩子長得像父母。另一種講法是「賢能」，見爭議說明。|Loan character: 宵 → 肖. To resemble, take after; read ㄒㄧㄠˋ, not ㄒㄧㄠ. Usage: 宵 "night" has 肖 as its phonetic part. Copy A also writes 宵 below; the received texts have 肖. The Shuowen explains 肖 as the likeness between blood relations. For the other sense, "able, worthy", see the dispute note.
-D: 一、「我」是誰？王弼本作「我道大」，大的是道；河上公說「天下謂我德大」，大的是老子的德；嚴遵說的是「聖人似不肖」。帛書只說「我大」，沒有「道」字。二、「不肖」是什麼意思？「肖」可以是「像」，「不肖」就是什麼都不像；也可以是「賢能」，「不肖」就是沒有才能，現代還說「不肖子孫」。河上公取第二種：「肖，善也」，老子有大德，卻「佯愚似不肖」，裝傻，看起來沒有才能。嚴遵也把「肖」說成世俗稱讚的能幹。王弼沒有解釋「肖」字，只說「肖，則失其所以為大矣」。三、傳世各本都有「似」，「似不肖」是「看起來不肖」；乙本作「大而不宵」，沒有「似」，是直接說它「不肖」，沒有假裝的意思。所以本書取「不像任何東西」。「我」照字面譯，不補「道」或「德」。
-DE: (1) Who is "I"? The Wang Bi text has 我道大: what is great is the Way. Heshang Gong says "all under heaven say that my virtue is great": what is great is Laozi's virtue. Yan Zun speaks of the sage: "the sage seems 不肖". The silk says only "I am great", without the word "Way". (2) What is 不肖? 肖 can be "to resemble", and 不肖 is then "resembling nothing". It can also be "able, worthy", and 不肖 is then "good for nothing", as in the modern phrase for unworthy descendants. Heshang Gong takes the second: "肖 is good"; Laozi has great virtue but "plays the fool and seems 不肖". Yan Zun too uses 肖 for the kind of ability the world praises. Wang Bi does not gloss the word; he says only that "if it were 肖, it would lose what makes it great". (3) All the received texts have 似 "to seem": "seems 不肖". Copy B has no 似. It says outright that this greatness is 不肖, with no hint of pretending. This book therefore takes it as "resembling nothing", and leaves "I" as it stands, adding neither "Way" nor "virtue".
+D: 這裡有兩個問題：「我」是誰，「不肖」是「什麼都不像」還是「沒有才能」？
+D: 先說「我」。王弼本作「我道大」，大的是道；河上公說「天下謂我德大」，大的是老子的德；嚴遵說的是「聖人似不肖」。帛書只說「我大」，沒有「道」字。
+D: 再說「不肖」。「肖」可以是「像」，「不肖」就是什麼都不像；也可以是「賢能」，「不肖」就是沒有才能，現代還說「不肖子孫」。王弼沒有解釋「肖」字，只說「肖，則失其所以為大矣」。
+D: 河上公取「賢能」的意思：「肖，善也」，老子有大德，卻「佯愚似不肖」，裝傻，看起來沒有才能。嚴遵也把「肖」說成世俗稱讚的能幹。
+D: 傳世各本都有「似」，「似不肖」是「看起來不肖」；乙本作「大而不宵」，沒有「似」，是直接說它「不肖」，沒有假裝的意思。
+D: 本書照乙本，取「不像任何東西」。「我」照字面譯，不補「道」或「德」。
+DE: There are two questions: who "I" is, and whether 不肖 means "resembling nothing" or "good for nothing".
+DE: First, "I". The Wang Bi text has 我道大: what is great is the Way. Heshang Gong says "all under heaven say that my virtue is great": what is great is Laozi's virtue. Yan Zun speaks of the sage: "the sage seems 不肖". The silk says only "I am great", without the word "Way".
+DE: Next, 不肖. 肖 can be "to resemble", and 不肖 is then "resembling nothing". It can also be "able, worthy", and 不肖 is then "good for nothing", as in the modern phrase for unworthy descendants. Wang Bi does not gloss the word; he says only that "if it were 肖, it would lose what makes it great".
+DE: Heshang Gong takes the latter sense: "肖 is good"; Laozi has great virtue but "plays the fool and seems 不肖". Yan Zun too uses 肖 for the kind of ability the world praises.
+DE: All the received texts have 似 "to seem": "seems 不肖". Copy B has no 似. It says outright that this greatness is 不肖, with no hint of pretending.
+DE: This book follows copy B and takes it as "resembling nothing", and leaves "I" as it stands, adding neither "Way" nor "virtue".
 
 ---
 T: 夫唯不宵，~故能大。/若宵，~久矣亓細也夫。
@@ -27,8 +37,18 @@ N: 久矣亓細也夫|ㄐㄧㄡˇ ㄧˇ ㄑㄧˊ ㄒㄧˋ ㄧㄝˇ ㄈㄨˊ|「�
 N: 亓|ㄑㄧˊ|異體字：亓 → 其。它，指前面說的「大」的那個。教育部辭典說「亓」是「其的古字」。|Variant form: 亓 → 其. It, the one called great. Usage: an old way of writing 其.
 N: 細|ㄒㄧˋ|微小，和「大」相反。《說文》：「細：微也。」|Tiny, slight; the opposite of 大. Usage: not "thin" or "fine" here.
 N: 也夫|ㄧㄝˇ ㄈㄨˊ|句末語氣詞連用，帶感嘆，像現代的「啊」。「夫」讀ㄈㄨˊ。|Two final particles together, giving the tone of an exclamation. Usage: 夫 is read ㄈㄨˊ.
-D: 一、因果的方向相反。乙本說「夫唯不宵，故能大」：因為什麼都不像，所以大。甲本作「夫唯□，故不宵」，缺了一個字；王弼、河上公、傅奕本作「夫唯大，故似不肖」（嚴遵本也一樣）：因為大，所以看起來不肖。照乙本，「不像」是原因，「大」是結果；照其他各本正好倒過來。後面一句「若宵，久矣亓細也夫」說，像了什麼就小了，跟乙本的次序接得很緊。二、後一句怎麼斷？王弼把「久」和「細」連起來講，是早就渺小了。河上公本斷作「若肖久矣。其細也夫」，成了兩件事：聰明善辯的人，由來已久；這種人「唯如小人，非長者」。甲本作「若宵，細久矣」，嚴遵本作「若肖，久其小矣」，「久」和「細、小」都在同一句裡，支持王弼。本書依乙本的文字和王弼的斷法。
-DE: (1) Cause and result run opposite ways. Copy B says "just because I am like nothing else, I am able to be great". Copy A has 夫唯□，故不宵, with one character lost. The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have 夫唯大，故似不肖, "just because of being great, I seem 不肖". In copy B unlikeness is the cause and greatness the result; in the others it is the other way round. The line that follows, "had I been like some other thing, I would have turned out small", fits closely with copy B's order. (2) How is the second half divided? Wang Bi joins 久 "long" to 細 "small": it would long have been small. The Heshang Gong text divides it into two statements, 若肖久矣。其細也夫: clever and well-spoken people have been around for a long time, and such people "are only like small-minded people, not like worthy elders". Copy A has 若宵，細久矣 and Yan Zun's text 若肖，久其小矣; in both, 久 "long" and "small" stand in one statement, which supports Wang Bi. This book follows the wording of copy B and Wang Bi's division.
+D: 這裡有兩個問題：是因為不肖所以大，還是因為大所以不肖？後一句又怎麼斷？
+D: 先說因果。乙本說「夫唯不宵，故能大」：因為什麼都不像，所以大。後面一句「若宵，久矣亓細也夫」說，像了什麼就小了，跟乙本的次序相接。
+D: 甲本作「夫唯□，故不宵」，缺了一個字；王弼、河上公、傅奕本作「夫唯大，故似不肖」（嚴遵本也一樣）：因為大，所以看起來不肖。照乙本，「不像」是原因，「大」是結果；照其他各本正好倒過來。
+D: 再說後一句。王弼把「久」和「細」連起來講，是早就渺小了。甲本作「若宵，細久矣」，嚴遵本作「若肖，久其小矣」，「久」和「細、小」都在同一句裡，和王弼相合。
+D: 河上公本斷作「若肖久矣。其細也夫」，成了兩件事：聰明善辯的人，由來已久；這種人「唯如小人，非長者」。
+D: 本書依乙本的文字和王弼的斷法。
+DE: There are two questions: is one great because of being like nothing, or like nothing because of being great? And how is the second half divided?
+DE: First, cause and result. Copy B says "just because I am like nothing else, I am able to be great". The line that follows, "had I been like some other thing, I would have turned out small", fits with copy B's order.
+DE: Copy A has 夫唯□，故不宵, with one character lost. The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have 夫唯大，故似不肖, "just because of being great, I seem 不肖". In copy B unlikeness is the cause and greatness the result; in the others it is the other way round.
+DE: Next, the second half. Wang Bi joins 久 "long" to 細 "small": it would long have been small. Copy A has 若宵，細久矣 and Yan Zun's text 若肖，久其小矣; in both, 久 "long" and "small" stand in one statement, which agrees with Wang Bi.
+DE: The Heshang Gong text divides it into two statements, 若肖久矣。其細也夫: clever and well-spoken people have been around for a long time, and such people "are only like small-minded people, not like worthy elders".
+DE: This book follows the wording of copy B and Wang Bi's division.
 
 @p2
 T: 我恆有三𤥯，/市而𤥯之：/一曰茲，/二曰檢，/三曰不敢~為天下先。
@@ -62,8 +82,18 @@ N: 廣|ㄍㄨㄤˇ|寬廣，用得開、施得遠。王弼：「節儉愛費，�
 N: 成器長|ㄔㄥˊ ㄑㄧˋ ㄓㄤˇ|「成器」的首長。「長」讀ㄓㄤˇ，首領，不讀ㄔㄤˊ；《釋文》「器長」注「張丈反」。「成器」字面是已經做成的器物，指什麼，見爭議說明。甲本作「成事長」，韓非子也一樣。王弼、河上公、嚴遵、傅奕本作「故能成器長」，沒有「為」。|Chief of the 成器, literally "finished vessels". Usage: 長 is read ㄓㄤˇ, "head, chief". What the vessels are is disputed; see the dispute note. Copy A and Han Feizi have 成事長. The received texts have 能成器長, without 為 "to be".
 C: 慈愛的人怎麼會勇敢？韓非子這樣解釋：慈母一心要孩子好，就會仔細想辦法，想透了就不猶豫，「不疑之謂勇」。儉省怎麼會寬廣？他說「智士儉用其財則家富」，又說「人君重戰其卒則民衆，民衆則國廣」：君主愛惜士兵，不輕易打仗，人民就多，國土就廣。捨不得浪費，才有東西可以給出去。
 CE: How does tender care make one brave? Han Feizi explains: a loving mother is set on her child's good, so she thinks hard about what to do, and once she has thought it through she does not hesitate; "not to hesitate is called brave". And how does sparing use reach wide? "When wise people are sparing with their goods, the household grows rich"; and "when a ruler is slow to send soldiers into battle, the people are many, and when the people are many, the state is wide". Only one who hates waste has something left to give.
-D: 「成器長」是什麼？一、王弼本沒有「為」，他解釋說：「立成器為天下利，為物之長也」。「成器」是做成的、對天下有用的器物，「長」是萬物的首長。二、河上公說「成器長，謂得道人也。我能為得道人之長也」，「器」指的是人，我能當得道的人的首長。三、甲本和韓非子作「成事長」，不是「器」。韓非子說「處大官之謂爲成事長」，就是擔任大官，主管事情。斷句也有不同的可能：傳世本的「能成器長」，可以讀成「能成／器長」（成為器的首長），也可以讀成「能／成器長」；乙本多一個「為」，「為」已經是「成為」，所以「成器」是一個詞，「長」是它的首長。本書照乙本譯出「成器」，不替它決定是物還是人。
-DE: What is 成器長? (1) The Wang Bi text lacks 為, and Wang Bi explains: one "sets up finished vessels for the profit of all under heaven, and is chief over things". The finished vessels are things made and of use to all, and the chief is chief over things. (2) Heshang Gong: "成器長 means people who have attained the Way: I can be chief over the people who have attained the Way." The vessels are people. (3) Copy A and Han Feizi have 成事長, with 事 "affairs" for 器. Han Feizi says that "to hold high office is what is meant by being 成事長": to be in charge of affairs. The division is open too. The received 能成器長 can be read 能成／器長, "can become chief of the vessels", or 能／成器長. Copy B has 為, which already means "to be"; so 成器 is one term, and 長 is its chief. This book translates "finished vessels" as copy B has it, and does not decide whether they are things or people.
+D: 「成器長」是什麼？
+D: 王弼本沒有「為」，他解釋說：「立成器為天下利，為物之長也」。「成器」是做成的、對天下有用的器物，「長」是萬物的首長。
+D: 河上公說「成器長，謂得道人也。我能為得道人之長也」，「器」指的是人，我能當得道的人的首長。
+D: 甲本和韓非子作「成事長」，不是「器」。韓非子說「處大官之謂爲成事長」，就是擔任大官，主管事情。
+D: 斷句也有不同的可能：傳世本的「能成器長」，可以讀成「能成／器長」（成為器的首長），也可以讀成「能／成器長」；乙本多一個「為」，「為」已經是「成為」，所以「成器」是一個詞，「長」是它的首長。
+D: 本書照乙本譯出「成器」，不替它決定是物還是人。
+DE: What is 成器長?
+DE: The Wang Bi text lacks 為, and Wang Bi explains: one "sets up finished vessels for the profit of all under heaven, and is chief over things". The finished vessels are things made and of use to all, and the chief is chief over things.
+DE: Heshang Gong: "成器長 means people who have attained the Way: I can be chief over the people who have attained the Way." The vessels are people.
+DE: Copy A and Han Feizi have 成事長, with 事 "affairs" for 器. Han Feizi says that "to hold high office is what is meant by being 成事長": to be in charge of affairs.
+DE: The division is open too. The received 能成器長 can be read 能成／器長, "can become chief of the vessels", or 能／成器長. Copy B has 為, which already means "to be"; so 成器 is one term, and 長 is its chief.
+DE: This book translates "finished vessels" as copy B has it, and does not decide whether they are things or people.
 K: 男。維基文庫和1980年整理本作「勇」；2014年整理本印作「男」，讀作「勇」。帛書照片上，上面像「田」，下面是「力」，大致可以確定。今印「男」。
 KE: Reading: 男. Wikisource and the 1980 edition have 勇; the 2014 edition prints 男 and reads it as 勇. On the silk photograph the upper part looks like 田 and the lower part is 力; we are fairly sure. We print 男.
 
@@ -102,5 +132,15 @@ N: 如|ㄖㄨˊ|好像。甲本寫作「女」，也是「如」。王弼、河�
 N: 垣|ㄩㄢˊ|牆；這裡當動詞，築牆圍起來保護。《說文》：「垣：牆也。」甲本也作「垣」；韓非子和王弼、河上公、嚴遵、傅奕本都作「衛」，保衛，意思相近，但沒有牆的形象。|A wall; here a verb, to wall round and so protect. Usage: copy A also has 垣. Han Feizi and the received texts have 衛 "to guard", close in sense but without the picture of a wall.
 C: 慈愛怎麼能打勝仗？王弼說「相慜而不避於難，故勝也」：彼此憐惜，有難就不逃避，所以勝。河上公說「百姓親附，並心一意」，人民親近歸附，同心合力。韓非子分成兩件事：「慈於士吏則戰勝敵，慈於器械則城堅固」，愛惜士兵和官吏就能戰勝，愛惜器械，城就守得住。
 CE: How can tender care win a battle? Wang Bi: "They feel for one another and do not run from danger, and so they win." Heshang Gong: "the people draw close and are of one heart and one mind". Han Feizi makes two things of it: "be caring toward soldiers and officers, and you defeat the enemy in battle; be caring toward weapons and gear, and the city wall is solid".
-D: 最後兩行，帛書和傳世本用字不同，慈是誰的慈也有不同講法。一、帛書兩本作「天將建之，如以茲垣之」：上天「樹立」他，用慈當「牆」圍著他；王弼、河上公、嚴遵、傅奕本作「天將救之，以慈衛之」：上天「救助」他，用慈「保衛」他。「救」是已經有了危難，「建」沒有這個意思。二、慈從哪裡來？河上公說上天要救助善人，「必與慈仁之性，使能自營助也」：天給他慈愛的本性，讓他能幫助自己。韓非子在解釋前面「吾有三寶，持而寶之」時卻說「若以慈衛之也，事必萬全」：用慈來保衛的是人自己，「若」是「如果」。三、帛書多一個「如」，可以是「好像」：天沒有真的築牆，慈就像一道牆；也可以像韓非子的「若」，是「如果」。但是「如果」放在這裡，後面沒有結果的句子。所以本書取「好像」，用慈圍護的主語仍然是天。
-DE: In the last two lines the silk and the received texts differ in wording, and readers differ on whose tender care it is. (1) Both silk copies have 天將建之，如以茲垣之: heaven "sets up" a person, with care for a "wall". The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have 天將救之，以慈衛之: heaven "rescues" and "guards". "Rescue" supposes a danger already there; "set up" does not. (2) Where does the care come from? Heshang Gong says that when heaven means to rescue good people it "is sure to give them a caring and humane nature, so that they can help themselves". Han Feizi, in explaining the earlier line on the three treasures, says, "If one guards it with tender care, the affair is sure to be wholly safe": here it is the person who does the guarding, and 若 is "if". (3) The silk has one word more, 如. It may be "as though": heaven builds no real wall, but care is like one. Or it may be "if", like Han Feizi's 若. But an "if" here would have no clause to follow it. This book therefore takes "as though", with heaven still the one that builds the wall.
+D: 最後兩行，帛書和傳世本用字不同，慈從哪裡來也有不同講法。
+D: 先說用字。帛書兩本作「天將建之，如以茲垣之」：上天「樹立」他，用慈當「牆」圍著他；王弼、河上公、嚴遵、傅奕本作「天將救之，以慈衛之」：上天「救助」他，用慈「保衛」他。「救」是已經有了危難，「建」沒有這個意思。
+D: 再說慈從哪裡來。河上公說上天要救助善人，「必與慈仁之性，使能自營助也」：天給他慈愛的本性，讓他能幫助自己。
+D: 韓非子在解釋前面「吾有三寶，持而寶之」時說「若以慈衛之也，事必萬全」：用慈來保衛的是人自己，「若」是「如果」。
+D: 帛書多一個「如」，可以是「好像」：天沒有真的築牆，慈就像一道牆；也可以像韓非子的「若」，是「如果」。「如果」放在這裡，後面沒有結果的句子。
+D: 本書取「好像」，用慈圍護的主語仍然是天。
+DE: In the last two lines the silk and the received texts differ in wording, and readers differ on where the tender care comes from.
+DE: First, the wording. Both silk copies have 天將建之，如以茲垣之: heaven "sets up" a person, with care for a "wall". The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have 天將救之，以慈衛之: heaven "rescues" and "guards". "Rescue" supposes a danger already there; "set up" does not.
+DE: Next, where the care comes from. Heshang Gong says that when heaven means to rescue good people it "is sure to give them a caring and humane nature, so that they can help themselves".
+DE: Han Feizi, in explaining the earlier line on the three treasures, says, "If one guards it with tender care, the affair is sure to be wholly safe": here it is the person who does the guarding, and 若 is "if".
+DE: The silk has one word more, 如. It may be "as though": heaven builds no real wall, but care is like one. Or it may be "if", like Han Feizi's 若. An "if" here would have no clause to follow it.
+DE: This book takes "as though", with heaven still the one that builds the wall.

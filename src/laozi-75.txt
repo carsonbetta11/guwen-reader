@@ -13,8 +13,14 @@ N: 亓|ㄑㄧˊ|異體字：亓 → 其。那個、他們的。照本書的講�
 N: 取|ㄑㄩˇ|拿取、徵收。王弼、河上公、嚴遵、傅奕本都沒有這個字，也和《後漢書》的引文一樣，在「食稅」前面有「上」（在上位的人）。|To take, to levy. Usage: the received texts do not have it; they have 上 "those above" before "food tax".
 N: 食𨁑|ㄕˊ ㄕㄨㄟˋ|糧食的稅，用糧食交的稅。「食」讀ㄕˊ。如果依傳世本的「上食稅」，「食」也可以是動詞，靠稅收過活。|Tax on food, tax paid in grain. Usage: 食 is read ㄕˊ. In the received wording, 上食稅, it can also be a verb: those above live on the tax.
 N: 𨁑|ㄕㄨㄟˋ|或通假：𨁑 → 稅。稅，向人民徵收的東西。這個字左邊是「足」，右邊是「兌」，教育部辭典沒有收；《說文》「稅」是「从禾兌聲」，聲旁也是「兌」。甲本這個字从「辶」，也从「兌」。王弼、河上公、嚴遵、傅奕本都作「稅」，1980年的整理者也讀作「稅」，本書依這個讀法。2014年的整理者讀作「隧」（ㄙㄨㄟˋ），是道路、途徑，意思完全不同，見爭議說明。|Possible loan: 𨁑 → 稅. Tax. Usage: the character has 足 "foot" beside 兌, and the dictionary does not list it. 兌 is also the phonetic part of 稅, which all the received texts have; the editors of 1980 read it so too, and this book follows them. Copy A writes 兌 with 辶 "to go". The editors of 2014 read 隧 (ㄙㄨㄟˋ), "road, way", which gives a quite different sense; see the dispute note.
-D: 「取食𨁑」是什麼？一、稅。王弼、河上公、嚴遵、傅奕本都作「上食稅之多」，在上位的人收的糧稅太多。河上公：「以其君上稅食下太多」；東漢郎顗也引這句話，勸皇帝節儉。1980年的整理者讀「稅」，另外提到也可能讀「術」，是方法。二、途徑。2014年整理本從裘錫圭說，讀作「隧」，是道路：人們挨餓，是因為謀取食物的門路太多，大家都去做別的營生，種田的人就少了。理由是：帛書兩本這一句都沒有「上」，卻有「取」；「人」泛指一般人；而且本章三句寫法相同，都是為了某個目的去做，結果正好相反。這樣，錯不在徵稅的人，在人們自己。本書依早期注家讀「稅」；帛書沒有「上」，所以白話也不加。讀「隧」，「亓」（他們的）就直接指前面的「人」，文句更順，值得留意。
-DE: What is 取食𨁑? (1) Tax. The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts all have 上食稅之多: those above take too much in food tax. Heshang Gong: "because their ruler above taxes the food of those below too heavily". Lang Yi of the Later Han also quoted the line when he urged the emperor to live simply. The editors of 1980 read 稅, and mention that 術 "method" is possible too. (2) Ways. The 2014 edition, following the modern scholar Qiu Xigui, reads 隧 "road, way": people go hungry because they have too many ways of getting food; they all turn to other trades, and few are left to farm. The reasons are these: neither silk copy has "those above" in this line, but both have 取 "to take, get"; 人 means people in general; and the chapter's three sentences are built alike, each with something done for a purpose that brings about the opposite. The fault then lies not with the tax collectors but with people themselves. This book follows the early commentators and reads "tax"; since the silk has no "those above" here, the translation does not add it. With 隧 "ways", 亓 "their" refers simply to the "people" just named, and the line runs more smoothly, which is worth bearing in mind.
+D: 「取食𨁑」是糧稅，還是謀取食物的門路？
+D: 講作稅：王弼、河上公、嚴遵、傅奕本都作「上食稅之多」，在上位的人收的糧稅太多。河上公：「以其君上稅食下太多」；東漢郎顗也引這句話，勸皇帝節儉。1980年的整理者讀「稅」，另外提到也可能讀「術」，是方法。
+D: 講作途徑：2014年整理本從裘錫圭說，讀作「隧」，是道路：人們挨餓，是因為謀取食物的門路太多，大家都去做別的營生，種田的人就少了。理由是：帛書兩本這一句都沒有「上」，卻有「取」；「人」泛指一般人；而且本章三句寫法相同，都是為了某個目的去做，結果正好相反。這樣，錯不在徵稅的人，在人們自己。讀「隧」，「亓」（他們的）就直接指前面的「人」，文句更順。
+D: 本書依早期注家讀「稅」；帛書沒有「上」，所以白話也不加。
+DE: Is 取食𨁑 the taking of food tax, or the ways of getting food?
+DE: As tax: the Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts all have 上食稅之多: those above take too much in food tax. Heshang Gong: "because their ruler above taxes the food of those below too heavily". Lang Yi of the Later Han also quoted the line when he urged the emperor to live simply. The editors of 1980 read 稅, and mention that 術 "method" is possible too.
+DE: As ways: the 2014 edition, following the modern scholar Qiu Xigui, reads 隧 "road, way": people go hungry because they have too many ways of getting food; they all turn to other trades, and few are left to farm. The reasons are these: neither silk copy has "those above" in this line, but both have 取 "to take, get"; 人 means people in general; and the chapter's three sentences are built alike, each with something done for a purpose that brings about the opposite. The fault then lies not with the tax collectors but with people themselves. With 隧 "ways", 亓 "their" refers simply to the "people" just named, and the line runs more smoothly.
+DE: This book follows the early commentators and reads "tax"; since the silk has no "those above" here, the translation does not add it.
 K: 𨁑。維基文庫作「稅」；1980年和2014年兩種整理本都作「𨁑」。1980年讀作「稅」，又說或許是「術」；2014年認為讀「隧」較好。今印「𨁑」，暫讀作「稅」。
 KE: Reading: 𨁑. Wikisource has 稅; the 1980 and 2014 editions both have 𨁑. The 1980 edition reads it as 稅, or possibly 術; the 2014 edition prefers 隧. We print 𨁑 and for now read it as 稅.
 
@@ -29,8 +35,16 @@ N: 亓|ㄑㄧˊ|異體字：亓 → 其。他們的，指百姓；「亓上」�
 N: 之|ㄓ|放在主語「亓上」和「有以為」中間，把整句變成一個原因，不是「的」。|Between the subject 亓上 and its predicate. Usage: it makes the whole clause into the cause; it is not a possessive.
 N: 有以為|ㄧㄡˇ ㄧˇ ㄨㄟˊ|為了什麼而做，做事另有目的。「以」後面省去賓語，讀成「有以／為」，不是現代的「以為」。「為」讀ㄨㄟˊ。第三十八章「上義為之，而有以為也」是同一個說法。|To have something for the sake of which one acts, an aim behind what one does. Usage: divide it 有以 + 為; it is not the modern 以為 "to think". 為 is read ㄨㄟˊ. Chapter 38 says the same of the highest rightness.
 N: 是|ㄕˋ|補字：據甲本。這。「是以」就是「因此」。王弼、河上公、嚴遵、傅奕本也有這個字。|Supplied from: silk copy A. This; 是以 is "because of this, therefore". Usage: all the received texts have it too.
-D: 「有以為」還是「有為」？乙本作「有以為」，甲本也有「以」；王弼、河上公、嚴遵、傅奕本都沒有「以」，作「有為」。「有為」是有所作為，毛病在做得太多：河上公說「以其君上多欲，好有為也」，人民受了影響，也變得虛偽難治。「有以為」是做事另有目的，毛病在動機：在上位的人為了自己的打算去做，百姓就不安定。王弼沒有單獨解釋這幾個字，只總說「民之所以僻，治之所以亂，皆由上不由其下也」：人民走偏、政治混亂，根源都在上面，不在下面。這一點各本相同。本書照帛書，譯作「有所為而為」。
-DE: "To have an aim in acting", or simply "to act"? Copy B has 有以為, and copy A also has 以. The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts lack 以 and have 有為. 有為 is "to act, take things in hand": the fault is in doing too much. Heshang Gong: "because their ruler above has many desires and is fond of taking action"; the people are changed by this and become false and hard to govern. 有以為 is "to have something for the sake of which one acts": the fault is in the motive. Those above act for ends of their own, and the people are not at peace. Wang Bi does not explain these words separately, but says of the whole: "That the people go astray and that government falls into disorder comes in every case from those above, not from those below." On this all the texts agree. This book follows the silk.
+D: 是「有以為」還是「有為」？毛病在動機，還是在做得太多？
+D: 乙本作「有以為」，甲本也有「以」。「有以為」是做事另有目的，毛病在動機：在上位的人為了自己的打算去做，百姓就不安定。
+D: 王弼、河上公、嚴遵、傅奕本都沒有「以」，作「有為」。「有為」是有所作為，毛病在做得太多：河上公說「以其君上多欲，好有為也」，人民受了影響，也變得虛偽難治。
+D: 王弼沒有單獨解釋這幾個字，只總說「民之所以僻，治之所以亂，皆由上不由其下也」：人民走偏、政治混亂，根源都在上面，不在下面。這一點各本相同。
+D: 本書照帛書，譯作「有所為而為」。
+DE: "To have an aim in acting", or simply "to act"? Does the fault lie in the motive, or in doing too much?
+DE: Copy B has 有以為, and copy A also has 以. 有以為 is "to have something for the sake of which one acts": the fault is in the motive. Those above act for ends of their own, and the people are not at peace.
+DE: The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts lack 以 and have 有為. 有為 is "to act, take things in hand": the fault is in doing too much. Heshang Gong: "because their ruler above has many desires and is fond of taking action"; the people are changed by this and become false and hard to govern.
+DE: Wang Bi does not explain these words separately, but says of the whole: "That the people go astray and that government falls into disorder comes in every case from those above, not from those below." On this all the texts agree.
+DE: This book follows the silk and translates "to have an aim in acting".
 
 ---
 T: 民之輕死也，/以亓求生=之厚也，/是以輕死。
@@ -41,8 +55,14 @@ N: 輕死|ㄑㄧㄥ ㄙˇ|把死看得很輕，不顧性命去冒險。「輕」
 N: 亓|ㄑㄧˊ|異體字：亓 → 其。他們，照本書的讀法指人民自己；也可以指在上位的人，見爭議說明。|Variant form: 亓 → 其. They, as this book takes it the people themselves; it could also be those above. See the dispute note.
 N: 求生|ㄑㄧㄡˊ ㄕㄥ|追求生活、追求活得好，不是現代的「在危險中求活命」。|To go after life and good living. Usage: not the modern sense, to struggle to survive in danger.
 N: 厚|ㄏㄡˋ|多、過度。跟「輕死」的「輕」相對：對生看得太重，對死反而看得輕。|Thick, heavy; to excess. Usage: it answers to 輕 "light": the more heavily life is weighed, the more lightly death.
-D: 是誰「求生之厚」？一、在上位的人。王弼、河上公、傅奕本作「以其上求生之厚」，有「上」字：統治者奉養自己太豐厚，人民活不下去，才看輕死亡。王弼總說前三句「皆由上不由其下也，民從上也」。二、人民自己。河上公本雖然有「上」，注卻說「以其求生活之道太厚，貪利以自危」，人民貪圖利益，讓自己陷入危險。嚴遵本沒有「上」，他也說人民「不顧其身」，是因為「欲名之榮而求生之厚也」。帛書兩本同樣沒有「上」，而前一句「亓上之有以為」就寫了「上」，所以本書依嚴遵和河上公的注，讀作人民自己。如果把前兩句的意思連下來，仍然可以說根源在上位的人。
-DE: Who is it that goes after life so heavily? (1) Those above. The Wang Bi, Heshang Gong and Fu Yi texts have 以其上求生之厚, with 上 "those above": the rulers provide for themselves so richly that the people cannot live, and so hold death light. Wang Bi says of all three sentences that it "comes in every case from those above, not from those below; the people follow those above". (2) The people themselves. Although the Heshang Gong text has "those above", its comment says "because their way of going after a living is too lavish; greedy for profit, they put themselves in danger". Yan Zun's text does not have "those above", and he too says that the people "give no thought to their own persons" because "they want the glory of a name and go after life to excess". Both silk copies likewise have no "those above" here, though they write the word in the sentence before. This book therefore follows Yan Zun and Heshang Gong's comment, and takes it of the people themselves. If the thought of the first two sentences is carried on, the root can still be said to lie with those above.
+D: 「求生之厚」的是在上位的人，還是人民自己？
+D: 在上位的人：王弼、河上公、傅奕本作「以其上求生之厚」，有「上」字：統治者奉養自己太豐厚，人民活不下去，才看輕死亡。王弼總說前三句「皆由上不由其下也，民從上也」。
+D: 人民自己：河上公本雖然有「上」，注卻說「以其求生活之道太厚，貪利以自危」，人民貪圖利益，讓自己陷入危險。嚴遵本沒有「上」，他也說人民「不顧其身」，是因為「欲名之榮而求生之厚也」。
+D: 帛書兩本同樣沒有「上」，而前一句「亓上之有以為」就寫了「上」。本書依嚴遵和河上公的注，讀作人民自己。如果把前兩句的意思連下來，仍然可以說根源在上位的人。
+DE: Who goes after life so heavily, those above or the people themselves?
+DE: Those above: the Wang Bi, Heshang Gong and Fu Yi texts have 以其上求生之厚, with 上 "those above": the rulers provide for themselves so richly that the people cannot live, and so hold death light. Wang Bi says of all three sentences that it "comes in every case from those above, not from those below; the people follow those above".
+DE: The people themselves: although the Heshang Gong text has "those above", its comment says "because their way of going after a living is too lavish; greedy for profit, they put themselves in danger". Yan Zun's text does not have "those above", and he too says that the people "give no thought to their own persons" because "they want the glory of a name and go after life to excess".
+DE: Both silk copies likewise have no "those above" here, though they write the word in the sentence before. This book follows Yan Zun and Heshang Gong's comment, and takes it of the people themselves. If the thought of the first two sentences is carried on, the root can still be said to lie with those above.
 
 @p2
 T: 夫唯无以生~為者，/是賢貴生。

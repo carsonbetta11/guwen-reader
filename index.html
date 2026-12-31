@@ -73,6 +73,9 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 :root[data-py=on] .para{line-height:2.9}
 :root[data-py=on] .orig{line-height:2.75}
 .s{border-radius:.18em;transition:background-color .15s;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:.06em 0}
+/* running prose: the highlight box clears the pinyin above and the tallest zhuyin below; padding on inline text never moves a line (Chris, 2026-12-31) */
+.para:not(.verse) .s{padding-bottom:.2em}
+:root[data-py=on] .para:not(.verse) .s{padding-top:.4em}
 .s.on{background:var(--hl)}
 .s.pinned{background:var(--hl);box-shadow:0 0 0 1px var(--soft)}
 /* 爭議: a red * at the top right of the sentence's last punctuation; it lives inside that character's group, so it never wraps away (Chris, 2026-12-30) */

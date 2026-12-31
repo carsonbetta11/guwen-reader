@@ -14,7 +14,7 @@ Quote exactly, and only from the source files supplied. State a 郭店 reading o
 5. **Early readings missed:** 韓非子, 淮南子, 莊子, 史記.
 6. **Loans overclaimed.** 通假 only with evidence, 或通假 where contested. Explain recurring loans (胃, 亓, 无, 弗, 𦔻) as the finished chapters do.
 
-白話 and English follow the silk's own words. Where 王弼, 河上公 and 嚴遵 agree, the translation follows them unless the silk's words forbid it; a reading that is the book's own is called so. At most eight notes a sentence, loans and fills not counted. A novice in classical Chinese must be able to follow. No filler.
+白話 and English follow the silk's own words. Where 王弼, 河上公 and 嚴遵 agree, the translation follows them unless the silk's words forbid it; a reading that is the book's own is called so. At most eight notes a sentence, loans and fills not counted. Someone with rudimentary classical Chinese must be able to follow, using the translations and the notes together. No filler.
 
 A fill's term is the bracket's content exactly as in `T:`, without `/`, `~`, `=` or `^`. A loan inside a bracket gets its own note. Repeat marks are explained in both languages.
 
@@ -23,6 +23,6 @@ Build each chapter (no errors), compare its `.han.txt` with the settled characte
 
 ## Added after the blind recheck of 2026-12-31
 
-- **What the text leaves out (blind recheck, 2026-12-31).** 13 of 66 grammar points a novice needs were visible only in the 白話. For every sentence ask, and say in a 字詞 note when the answer is not obvious: who is the subject; what object is left out after 以, 弗 or a verb; is there an unmarked "if", "yet" or "so"; how far does a word like 欲, 使 or 相 reach; is 可以 "can be used to". Say that something is left out only when it is; otherwise "here we understand …".
+- **What the text leaves out (Chris, 2026-12-31, after the blind recheck).** How the reader is used: the classical line, the translation, back to the line, the word notes, back to the line, until it is clear how the sentence works. It is for people with some rudimentary classical Chinese, not a guided course from zero. So a subject, object, "if", "yet" or "so" that the text leaves out needs no note when the translation already shows it. Write a 字詞 note only where the gap can be filled in more than one way, where the translation cannot show it, or where a word behaves unexpectedly (可以 as "can be used to"; how far 欲, 使 or 相 reaches). This puts the weight on the translations: both must make the left-out parts visible and get them right. Polish still does not matter. Say that something is left out only when it is; otherwise "here we understand …".
 - **Arguing for the chosen reading.** Give the best evidence against it as well, above all in the words next to the quotation. If it cuts both ways, say that it does not decide.
 - **Several commentators.** "They agree" only on the exact point on which each says it. "Follows X" only if the book also has X's grammar; otherwise say which part is taken.

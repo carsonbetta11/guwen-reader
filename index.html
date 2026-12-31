@@ -257,6 +257,9 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
 .menu .grid button:disabled{cursor:default;opacity:.42}
 .menu .note{font-size:calc(13px*var(--us,1));color:var(--soft);margin:0 0 18px}
 .menu ol{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+/* 老子: a chapter number's title, for mouse and keyboard only; phones and tablets never show it */
+.numtip{position:fixed;z-index:41;pointer-events:none;white-space:nowrap;padding:5px 12px 6px;border:1px solid var(--rule);border-radius:8px;background:var(--paper);color:var(--ink);box-shadow:0 4px 14px rgb(0 0 0 / .18);font:calc(20px*var(--us,1))/1.4 var(--kai);letter-spacing:.08em}
+.numtip[hidden]{display:none}
 /* ?: replays the guide */
 .hbtn{flex:none;width:calc(32px*var(--ub,1));height:calc(32px*var(--ub,1));border:1px solid var(--rule);border-radius:50%;background:var(--paper);font:600 calc(16px*var(--ub,1))/1 var(--zyf);color:var(--soft)}
 .hbtn:hover{background:var(--hl);color:var(--ink)}
@@ -340,6 +343,7 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
 </div>
 
 <div id="cc" hidden role="dialog" aria-label="字卡"></div>
+<div class="numtip" id="numtip" hidden aria-hidden="true"></div>
 
 <div class="menu" id="menu" hidden role="dialog" aria-modal="true" aria-label="篇目">
  <div class="veil" id="veil"></div>
@@ -507,8 +511,8 @@ let shown=null; // the book whose chapters the menu lists
 const bookOf=c=>manifest.books.find(b=>b.id===c.book);
 const curBook=()=>chap?bookOf(manifest.chapters.find(c=>c.id===chap.id)):manifest.books[0];
 const showBooks=o=>{$('#bookList').hidden=!o;$('#bookBtn').setAttribute('aria-expanded',o);};
-const openMenu=()=>{showBooks(false);if(manifest){shown=curBook();renderMenu();}$('#menu').hidden=false;const b=$('#chapList button[aria-current=true]')||$('#chapList button:not(:disabled)');b&&b.focus();};
-const closeMenu=()=>{$('#menu').hidden=true;$('#openMenu').focus();};
+const openMenu=()=>{hideTip();showBooks(false);if(manifest){shown=curBook();renderMenu();}$('#menu').hidden=false;const b=$('#chapList button[aria-current=true]')||$('#chapList button:not(:disabled)');b&&b.focus();};
+const closeMenu=()=>{hideTip();$('#menu').hidden=true;$('#openMenu').focus();};
 $('#openMenu').onclick=openMenu; $('#veil').onclick=closeMenu;
 const renderMenu=()=>{
  const b=shown||curBook(), attr=c=>(c&&c.file?' data-id="'+esc(c.id)+'"':' disabled')+(c&&chap&&chap.id===c.id?' aria-current="true"':'');
@@ -517,13 +521,23 @@ const renderMenu=()=>{
  $('#bookList').innerHTML=manifest.books.map(x=>'<li><button data-b="'+esc(x.id)+'"'+(x===b?' aria-current="true"':'')+'>'+name(x)+'</button></li>').join('');
  $('#chapList').innerHTML=b.parts
   // 老子: chapters in the order of the manuscript, under their familiar numbers
-  ?b.parts.map(p=>'<h3>'+esc(p.title)+'</h3><div class="grid">'+p.order.map(n=>{const c=b.chapters.find(x=>x.order===n);return '<button'+attr(c)+' aria-label="第'+cn(n)+'章'+(c?'　'+esc(c.title):'')+'">'+n+'</button>';}).join('')+'</div>').join('')
+  ?b.parts.map(p=>'<h3>'+esc(p.title)+'</h3><div class="grid">'+p.order.map(n=>{const c=b.chapters.find(x=>x.order===n);return '<button'+attr(c)+(c&&c.file?' data-tip="'+esc(c.title)+'"':'')+' aria-label="第'+cn(n)+'章'+(c?'　'+esc(c.title):'')+'">'+n+'</button>';}).join('')+'</div>').join('')
   :'<ol>'+b.chapters.map(c=>'<li><button'+attr(c)+'><span class="n">'+cn(c.order)+'</span><span class="t">'+esc(c.title)+'</span><span class="e">'+esc(c.title_en||'')+(c.file?'':'・尚未加入')+'</span></button></li>').join('')+'</ol>';
 };
+// chapter title over its number: above it (below if there is no room), kept inside the window
+const hideTip=()=>{$('#numtip').hidden=true;};
+const showTip=b=>{const t=$('#numtip');if(!fine.matches||!b||!b.dataset.tip){hideTip();return;}
+ t.textContent=b.dataset.tip;t.hidden=false;const r=b.getBoundingClientRect(),w=t.offsetWidth,h=t.offsetHeight;
+ t.style.left=Math.max(8,Math.min(innerWidth-w-8,r.left+r.width/2-w/2))+'px';t.style.top=(r.top-h-6<8?r.bottom+6:r.top-h-6)+'px';};
+$('#chapList').addEventListener('pointerover',e=>{if(e.pointerType==='mouse')showTip(e.target.closest('button'));});
+$('#chapList').addEventListener('pointerout',e=>{const b=e.target.closest('button');if(b&&!b.contains(e.relatedTarget))hideTip();});
+$('#chapList').addEventListener('focusin',e=>{if(e.target.matches(':focus-visible'))showTip(e.target.closest('button'));});
+$('#chapList').addEventListener('focusout',hideTip);
+$('#menu nav').addEventListener('scroll',hideTip,{passive:true});
 // book drop-down: lists every book in chapters/index.json
 const bookItem=()=>$('#bookList button[aria-current=true]')||$('#bookList button');
 $('#bookBtn').onclick=()=>showBooks($('#bookList').hidden);
-$('#bookList').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;shown=manifest.books.find(x=>x.id===t.dataset.b);renderMenu();showBooks(false);$('#bookBtn').focus();});
+$('#bookList').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;shown=manifest.books.find(x=>x.id===t.dataset.b);hideTip();renderMenu();showBooks(false);$('#bookBtn').focus();});
 $('#bkpick').addEventListener('keydown',e=>{const open=!$('#bookList').hidden;
  if(e.key==='Escape'&&open){e.stopPropagation();showBooks(false);$('#bookBtn').focus();return;}
  if(!['ArrowDown','ArrowUp','Home','End'].includes(e.key))return;

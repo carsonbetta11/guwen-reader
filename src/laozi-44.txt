@@ -16,8 +16,8 @@ N: 貨|ㄏㄨㄛˋ|財物的總稱，不只是商品。|Goods, wealth of every k
 N: 多|ㄉㄨㄛ|分量重、值得看重，不是問數量。教育部「多」字有「稱美、稱讚」和「勝、超過」的意思，和這裡相近。河上公、王弼則仍從數量去講，河上公說「財多則害身也」。|To count for more, weigh more. Usage: not a question about quantity; 多 can also mean "to prize" and "to surpass".
 N: 亡|ㄨㄤˊ|失去，和「得」相對；不是「死亡」。|To lose, the opposite of 得 "to get". Usage: not "to die" here.
 N: 病|ㄅㄧㄥˋ|有害、造成損害，不是生病。教育部有「損害」一義。|Harmful. Usage: not "ill".
-D: 「得與亡孰病」的「得」和「亡」，各指得到什麼、失去什麼？王弼說得到的是利，失去的是自己：「得多利而亡其身，何者為病也。」嚴遵說兩邊都是名和貨，反而是得到的有害：「得名得貨，道德不居，神明不留」，失去名和貨，倒能得到道德和神明的幫助。河上公偏重「得」的一面：「好得利則病於行也」，一心求利就會損害品行。依王弼，這是在問利和命哪個要緊；依嚴遵，這是在說一般人以為失去才糟，其實得到才糟。原文只說「得」和「亡」，本書白話照字面翻，不補出是什麼。
-DE: In "getting or losing, which does the harm", what is got and what is lost? For Wang Bi, what one gets is profit and what one loses is oneself: "to gain much profit and lose one's own self: which of these is the harm?" For Yan Zun both sides are about fame and goods, and it is the getting that harms: "get fame and get goods, and the Way and its virtue will not dwell with you, the spirit-like and luminous will not stay"; to lose them is to be helped by these powers. Heshang Gong stresses the side of getting: "to be fond of gaining profit does harm to one's conduct." With Wang Bi the question is whether profit or life matters more; with Yan Zun the point is that people think losing is the bad thing, when really it is getting. The text says only "getting" and "losing", and our 白話 translates just that, without adding what.
+D: 「得與亡孰病」的「得」和「亡」，各指得到什麼、失去什麼？王弼說得到的是利，失去的是自己：「得多利而亡其身，何者為病也。」嚴遵說兩邊都是名和貨，反而是得到的有害：「得名得貨，道德不居，神明不留」，失去名和貨，倒能得到道德和神明的幫助。河上公偏重「得」的一面：「好得利則病於行也」，一心求利就會損害品行。依王弼，這是在問利和命哪個要緊；依嚴遵，這是在說一般人以為失去才糟，其實得到才糟。原文只說「得」和「亡」，本書白話照字面翻，不補出是什麼。郭店竹簡「得」的位置上是另一種寫法，1998年的整理者讀作「得」，2011年《郭店楚墓竹書》整理本依現代學者陳偉讀作「持」，拿著、保有，也跟「亡」相對。
+DE: In "getting or losing, which does the harm", what is got and what is lost? For Wang Bi, what one gets is profit and what one loses is oneself: "to gain much profit and lose one's own self: which of these is the harm?" For Yan Zun both sides are about fame and goods, and it is the getting that harms: "get fame and get goods, and the Way and its virtue will not dwell with you, the spirit-like and luminous will not stay"; to lose them is to be helped by these powers. Heshang Gong stresses the side of getting: "to be fond of gaining profit does harm to one's conduct." With Wang Bi the question is whether profit or life matters more; with Yan Zun the point is that people think losing is the bad thing, when really it is getting. The text says only "getting" and "losing", and our 白話 translates just that, without adding what. In the place of 得 the Guodian bamboo text has a different form: its first editors (1998) read it as 得, and the 2011 edition, after the modern scholar Chen Wei, as 持 "to hold", which is also the opposite of losing.
 
 ---
 @p2
@@ -25,7 +25,7 @@ T: 〔甚愛必大費，/多藏必厚亡。〕
 Z: ㄕㄣˋ ㄞˋ ㄅㄧˋ ㄉㄚˋ ㄈㄟˋ ㄉㄨㄛ ㄘㄤˊ ㄅㄧˋ ㄏㄡˋ ㄨㄤˊ
 B: 過分愛惜，必定大大耗費；儲藏得多，必定損失得重。
 E: Love a thing too much and it is sure to cost you dearly; store up much and you are sure to lose heavily.
-N: 甚愛必大費，多藏必厚亡。|ㄕㄣˋ ㄞˋ ㄅㄧˋ ㄉㄚˋ ㄈㄟˋ ㄉㄨㄛ ㄘㄤˊ ㄅㄧˋ ㄏㄡˋ ㄨㄤˊ|補字：據王弼本。乙本這裡全缺，甲本只剩頭尾的「甚」和「亡」，中間缺八個字，正好合得上。王弼本前面還有「是故」（所以）兩字，甲本沒有，乙本的空位也容不下，所以不補。|Supplied from: the Wang Bi text. Usage: copy B is lost here, and copy A keeps only the first character 甚 and the last 亡; the eight missing between them fit exactly. The Wang Bi text opens with 是故 "therefore"; copy A does not have it and copy B has no room for it, so we leave it out.
+N: 甚愛必大費，多藏必厚亡。|ㄕㄣˋ ㄞˋ ㄅㄧˋ ㄉㄚˋ ㄈㄟˋ ㄉㄨㄛ ㄘㄤˊ ㄅㄧˋ ㄏㄡˋ ㄨㄤˊ|補字：據王弼本。乙本這裡全缺，甲本只剩頭尾的「甚」和「亡」，中間缺八個字，正好合得上。王弼本前面還有「是故」（所以）兩字，甲本沒有，乙本的空位也容不下，所以不補。郭店竹簡後一句作「厚藏必多亡」，「厚」和「多」對調，意思差不多；它也沒有「是故」（據2011年《郭店楚墓竹書》整理本）。|Supplied from: the Wang Bi text. Usage: copy B is lost here, and copy A keeps only the first character 甚 and the last 亡; the eight missing between them fit exactly. The Wang Bi text opens with 是故 "therefore"; copy A does not have it and copy B has no room for it, so we leave it out. The Guodian bamboo text has 厚藏必多亡, with 厚 and 多 the other way round and much the same meaning; it has no 是故 either (see the 2011 edition of the Guodian bamboo slips).
 N: 甚|ㄕㄣˋ|過分、過度。|Too much, to excess. Usage: stronger than the modern "very".
 N: 愛|ㄞˋ|貪愛、捨不得，連上文看，指對名聲和財貨的執著。|To be attached to, unable to let go of. Usage: from the lines before, fame and goods are meant.
 N: 費|ㄈㄟˋ|耗費、消耗。嚴遵本作「廢」，敗壞。見爭議說明。|To spend, use up. Usage: Yan Zun's text has 廢 "ruin" instead; see the dispute note.
@@ -42,7 +42,7 @@ T: 〔故知足不辱，/知止不殆，/可以長久。〕
 Z: ㄍㄨˋ ㄓ ㄗㄨˊ ㄅㄨˋ ㄖㄨˋ ㄓ ㄓˇ ㄅㄨˋ ㄉㄞˋ ㄎㄜˇ ㄧˇ ㄔㄤˊ ㄐㄧㄡˇ
 B: 所以知道滿足，就不會受辱；知道停止，就不會遇到危險，可以因此長久。
 E: So whoever knows what is enough is not shamed, and whoever knows to stop is not endangered; by this one can last long.
-N: 故知足不辱，知止不殆，可以長久。|ㄍㄨˋ ㄓ ㄗㄨˊ ㄅㄨˋ ㄖㄨˋ ㄓ ㄓˇ ㄅㄨˋ ㄉㄞˋ ㄎㄜˇ ㄧˇ ㄔㄤˊ ㄐㄧㄡˇ|補字：據甲本。甲本這一句完整。王弼、河上公本沒有開頭的「故」，嚴遵本有。|Supplied from: silk copy A, which is complete here. Usage: Wang Bi and Heshang Gong lack the opening 故 "so"; Yan Zun's text has it.
+N: 故知足不辱，知止不殆，可以長久。|ㄍㄨˋ ㄓ ㄗㄨˊ ㄅㄨˋ ㄖㄨˋ ㄓ ㄓˇ ㄅㄨˋ ㄉㄞˋ ㄎㄜˇ ㄧˇ ㄔㄤˊ ㄐㄧㄡˇ|補字：據甲本。甲本這一句完整。王弼、河上公本沒有開頭的「故」，嚴遵本和郭店竹簡（據2011年《郭店楚墓竹書》整理本）有。|Supplied from: silk copy A, which is complete here. Usage: Wang Bi and Heshang Gong lack the opening 故 "so"; Yan Zun's text has it, and so does the Guodian bamboo text (2011 edition).
 N: 知足|ㄓ ㄗㄨˊ|知道已經夠了，心裡滿足。「足」是足夠，不是腳。|To know that one has enough. Usage: 足 means "enough" here, not "foot".
 N: 不辱|ㄅㄨˋ ㄖㄨˋ|不會受到羞辱。動詞「辱」在這裡是被動的意思。|Not to be disgraced. Usage: passive in sense, though nothing in the wording marks it.
 N: 止|ㄓˇ|停止，適可而止。河上公：「知可止，則財利不累於身，聲色不亂於耳目，則身不危殆也。」|To stop, to stop in time.

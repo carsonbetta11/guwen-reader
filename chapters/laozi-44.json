@@ -7,7 +7,7 @@
  "title_en": "Your Name or Your Self",
  "source": {
   "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。標點、分行和分段為本書所加；帛書原文連續書寫，不分行。淺色字是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章乙本只剩開頭「名與」兩字，「甚愛必大費，多藏必厚亡」據王弼本，其餘據甲本。",
-  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。韓非子〈解老〉〈喻老〉沒有解釋本章，〈六反〉引了「知足不辱，知止不殆」兩句（維基文庫）；郭店竹簡有本章（甲組），但本書沒有查到可靠的釋文，所以不引它的文字。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。韓非子〈解老〉〈喻老〉沒有解釋本章，〈六反〉引了「知足不辱，知止不殆」兩句（維基文庫）；郭店竹簡甲組有本章，文字和讀法據陳偉、彭浩主編《楚地出土戰國簡冊合集（一）郭店楚墓竹書》（文物出版社，2011，書中稱「2011年《郭店楚墓竹書》整理本」）；文中引到的整理者和學者意見，除另外註明的以外，也由這本書轉引。郭店竹簡只用來核對，不拿來補字。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-30"
  },
@@ -197,8 +197,8 @@
     }
    ],
    "disputed": true,
-   "disputed_note": "「得與亡孰病」的「得」和「亡」，各指得到什麼、失去什麼？王弼說得到的是利，失去的是自己：「得多利而亡其身，何者為病也。」嚴遵說兩邊都是名和貨，反而是得到的有害：「得名得貨，道德不居，神明不留」，失去名和貨，倒能得到道德和神明的幫助。河上公偏重「得」的一面：「好得利則病於行也」，一心求利就會損害品行。依王弼，這是在問利和命哪個要緊；依嚴遵，這是在說一般人以為失去才糟，其實得到才糟。原文只說「得」和「亡」，本書白話照字面翻，不補出是什麼。",
-   "disputed_note_en": "In \"getting or losing, which does the harm\", what is got and what is lost? For Wang Bi, what one gets is profit and what one loses is oneself: \"to gain much profit and lose one's own self: which of these is the harm?\" For Yan Zun both sides are about fame and goods, and it is the getting that harms: \"get fame and get goods, and the Way and its virtue will not dwell with you, the spirit-like and luminous will not stay\"; to lose them is to be helped by these powers. Heshang Gong stresses the side of getting: \"to be fond of gaining profit does harm to one's conduct.\" With Wang Bi the question is whether profit or life matters more; with Yan Zun the point is that people think losing is the bad thing, when really it is getting. The text says only \"getting\" and \"losing\", and our 白話 translates just that, without adding what."
+   "disputed_note": "「得與亡孰病」的「得」和「亡」，各指得到什麼、失去什麼？王弼說得到的是利，失去的是自己：「得多利而亡其身，何者為病也。」嚴遵說兩邊都是名和貨，反而是得到的有害：「得名得貨，道德不居，神明不留」，失去名和貨，倒能得到道德和神明的幫助。河上公偏重「得」的一面：「好得利則病於行也」，一心求利就會損害品行。依王弼，這是在問利和命哪個要緊；依嚴遵，這是在說一般人以為失去才糟，其實得到才糟。原文只說「得」和「亡」，本書白話照字面翻，不補出是什麼。郭店竹簡「得」的位置上是另一種寫法，1998年的整理者讀作「得」，2011年《郭店楚墓竹書》整理本依現代學者陳偉讀作「持」，拿著、保有，也跟「亡」相對。",
+   "disputed_note_en": "In \"getting or losing, which does the harm\", what is got and what is lost? For Wang Bi, what one gets is profit and what one loses is oneself: \"to gain much profit and lose one's own self: which of these is the harm?\" For Yan Zun both sides are about fame and goods, and it is the getting that harms: \"get fame and get goods, and the Way and its virtue will not dwell with you, the spirit-like and luminous will not stay\"; to lose them is to be helped by these powers. Heshang Gong stresses the side of getting: \"to be fond of gaining profit does harm to one's conduct.\" With Wang Bi the question is whether profit or life matters more; with Yan Zun the point is that people think losing is the bad thing, when really it is getting. The text says only \"getting\" and \"losing\", and our 白話 translates just that, without adding what. In the place of 得 the Guodian bamboo text has a different form: its first editors (1998) read it as 得, and the 2011 edition, after the modern scholar Chen Wei, as 持 \"to hold\", which is also the opposite of losing."
   },
   {
    "id": "laozi44-002",
@@ -290,8 +290,8 @@
      "term": "甚愛必大費，多藏必厚亡。",
      "zhuyin": "ㄕㄣˋ ㄞˋ ㄅㄧˋ ㄉㄚˋ ㄈㄟˋ ㄉㄨㄛ ㄘㄤˊ ㄅㄧˋ ㄏㄡˋ ㄨㄤˊ",
      "pinyin": "shèn ài bì dà fèi duō cáng bì hòu wáng",
-     "gloss": "補字：據王弼本。乙本這裡全缺，甲本只剩頭尾的「甚」和「亡」，中間缺八個字，正好合得上。王弼本前面還有「是故」（所以）兩字，甲本沒有，乙本的空位也容不下，所以不補。",
-     "gloss_en": "Supplied from: the Wang Bi text. Usage: copy B is lost here, and copy A keeps only the first character 甚 and the last 亡; the eight missing between them fit exactly. The Wang Bi text opens with 是故 \"therefore\"; copy A does not have it and copy B has no room for it, so we leave it out."
+     "gloss": "補字：據王弼本。乙本這裡全缺，甲本只剩頭尾的「甚」和「亡」，中間缺八個字，正好合得上。王弼本前面還有「是故」（所以）兩字，甲本沒有，乙本的空位也容不下，所以不補。郭店竹簡後一句作「厚藏必多亡」，「厚」和「多」對調，意思差不多；它也沒有「是故」（據2011年《郭店楚墓竹書》整理本）。",
+     "gloss_en": "Supplied from: the Wang Bi text. Usage: copy B is lost here, and copy A keeps only the first character 甚 and the last 亡; the eight missing between them fit exactly. The Wang Bi text opens with 是故 \"therefore\"; copy A does not have it and copy B has no room for it, so we leave it out. The Guodian bamboo text has 厚藏必多亡, with 厚 and 多 the other way round and much the same meaning; it has no 是故 either (see the 2011 edition of the Guodian bamboo slips)."
     },
     {
      "term": "甚",
@@ -455,8 +455,8 @@
      "term": "故知足不辱，知止不殆，可以長久。",
      "zhuyin": "ㄍㄨˋ ㄓ ㄗㄨˊ ㄅㄨˋ ㄖㄨˋ ㄓ ㄓˇ ㄅㄨˋ ㄉㄞˋ ㄎㄜˇ ㄧˇ ㄔㄤˊ ㄐㄧㄡˇ",
      "pinyin": "gù zhī zú bù rù zhī zhǐ bù dài kě yǐ cháng jiǔ",
-     "gloss": "補字：據甲本。甲本這一句完整。王弼、河上公本沒有開頭的「故」，嚴遵本有。",
-     "gloss_en": "Supplied from: silk copy A, which is complete here. Usage: Wang Bi and Heshang Gong lack the opening 故 \"so\"; Yan Zun's text has it."
+     "gloss": "補字：據甲本。甲本這一句完整。王弼、河上公本沒有開頭的「故」，嚴遵本和郭店竹簡（據2011年《郭店楚墓竹書》整理本）有。",
+     "gloss_en": "Supplied from: silk copy A, which is complete here. Usage: Wang Bi and Heshang Gong lack the opening 故 \"so\"; Yan Zun's text has it, and so does the Guodian bamboo text (2011 edition)."
     },
     {
      "term": "知足",

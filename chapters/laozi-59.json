@@ -7,7 +7,7 @@
  "title_en": "Ordering People, Serving Heaven",
  "source": {
   "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。維基文庫和1980年整理本留作缺文、而2014年整理本從反印墨跡或殘片讀出的字，從2014年整理本，並在校字中說明。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（蚤、胃、探、氐等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。淺色字是乙本殘缺或漏抄、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；甲本本章前半全部殘缺，本章「德，則无」和「无」都據王弼本，依乙本的習慣寫「无」。帛上的重複號「﹦」，本書把字句重寫出來。",
-  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《韓非子．解老》：維基文庫。《呂氏春秋》一句據教育部辭典所引。郭店竹簡乙組有本章，「備」字據金琪然〈《韓非子》的《解老》《喻老》引《老子》考〉（《文獻語言學》7，2019）。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《韓非子．解老》：維基文庫。《呂氏春秋》一句據教育部辭典所引。郭店竹簡乙組有本章，文字和讀法據陳偉、彭浩主編《楚地出土戰國簡冊合集（一）郭店楚墓竹書》（文物出版社，2011，書中稱「2011年《郭店楚墓竹書》整理本」）；文中引到的整理者和學者意見，除另外註明的以外，也由這本書轉引。郭店竹簡只用來核對，不拿來補字。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-30"
  },
@@ -248,8 +248,8 @@
     }
    ],
    "disputed": true,
-   "disputed_note": "「服」是什麼？一、韓非子說是順從道理：「夫能嗇也，是從於道而服於理者也」；一般人碰到禍患還不知道退，聖人在禍患出現以前就順從了，所以說「早」。二、河上公說是得到：「早，先也。服，得也」，「能先得天道也」。三、王弼說是回到常態：「早服，常也」。陸德明所見的王弼本作「早復」，他注「音服」；「復」是返回，跟王弼說的「常」正好相合。四、據金琪然的論文，郭店竹簡這個字寫作「備」，讀作「服」；如果就照「備」字講，就是及早準備。這幾種講法，早一步是相同的，不同的是做什麼：順從、得到、返回、準備。本書依韓非子，這是最早的解釋。",
-   "disputed_note_en": "What is 服? (1) For Han Feizi it is to submit to the pattern of things: \"To be able to be sparing is to follow the Way and submit to its pattern.\" Ordinary people do not draw back even in the midst of trouble; the sage complies before any trouble has shown itself, and that is why it says \"early\". (2) For Heshang Gong it is to obtain: \"'Early' is first; 服 is to get\", \"one can be the first to obtain the way of heaven\". (3) For Wang Bi it is a return to the constant: \"早服 is the constant.\" The Wang Bi text that Lu Deming saw had 早復, and he notes that 復 is to be read like 服; 復 is \"to return\", which fits Wang Bi's \"constant\" well. (4) According to Jin Qiran's paper, the Guodian bamboo text writes 備 here, to be read as 服; taken as written, 備 would mean to prepare early. All agree on being early; they differ on what is done: to submit, obtain, return or prepare. This book follows Han Feizi, whose explanation is the oldest.",
+   "disputed_note": "「服」是什麼？一、韓非子說是順從道理：「夫能嗇也，是從於道而服於理者也」；一般人碰到禍患還不知道退，聖人在禍患出現以前就順從了，所以說「早」。二、河上公說是得到：「早，先也。服，得也」，「能先得天道也」。三、王弼說是回到常態：「早服，常也」。陸德明所見的王弼本作「早復」，他注「音服」；「復」是返回，跟王弼說的「常」正好相合。四、據2011年《郭店楚墓竹書》整理本，郭店竹簡這個字寫作「備」，整理者讀作「服」；現代學者劉信芳主張就照「備」字講，是及早準備。這幾種講法，早一步是相同的，不同的是做什麼：順從、得到、返回、準備。本書依韓非子，這是最早的解釋。",
+   "disputed_note_en": "What is 服? (1) For Han Feizi it is to submit to the pattern of things: \"To be able to be sparing is to follow the Way and submit to its pattern.\" Ordinary people do not draw back even in the midst of trouble; the sage complies before any trouble has shown itself, and that is why it says \"early\". (2) For Heshang Gong it is to obtain: \"'Early' is first; 服 is to get\", \"one can be the first to obtain the way of heaven\". (3) For Wang Bi it is a return to the constant: \"早服 is the constant.\" The Wang Bi text that Lu Deming saw had 早復, and he notes that 復 is to be read like 服; 復 is \"to return\", which fits Wang Bi's \"constant\" well. (4) According to the 2011 edition of the Guodian bamboo slips, that text writes 備 here, which its editors read as 服; the modern scholar Liu Xinfang takes 備 as written, to prepare early. All agree on being early; they differ on what is done: to submit, obtain, return or prepare. This book follows Han Feizi, whose explanation is the oldest.",
    "textual_note": "德。維基文庫和1980年整理本都當作缺字；2014年整理本據殘片讀出，是乙本自己的文字。今照印。",
    "textual_note_en": "Reading: 德. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from a loose fragment. We print it."
   },

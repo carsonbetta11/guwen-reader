@@ -4,7 +4,7 @@ Read `ANNOTATION_GUIDE.md` §4, §4a, §5, §5a, §6 and all of §11. Format and
 
 You get a skeleton per chapter with the `T:` lines already settled. Under each, add Z, B, E, N…, D/DE, C/CE. **Do not change a `T:` line**: report doubts. Leave out `K:`/`KE:` (added afterwards). You also get a findings file: what is a fill, what is recovered, which readings are disputed. It lists facts, not finished wording.
 
-Quote exactly, and only from the source files supplied. State a 郭店 or 北大漢簡 reading only from a scholarly page you opened, and give its address.
+Quote exactly, and only from the source files supplied. State a 郭店 reading only from the 2011 edition (guide §11, "郭店, how to use it"), and a 北大漢簡 reading only from a scholarly page you opened, with its address.
 
 ## Mistakes earlier reviews caught
 1. **Claims credited to commentators who do not make them.** Before "河上公說…" reread his whole comment with the line it belongs to. Write "the received texts all have X" only after checking 王弼, 河上公, 嚴遵 and 傅奕 one by one.

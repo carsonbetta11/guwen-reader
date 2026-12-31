@@ -703,3 +703,16 @@ Where an entry here replaces text from the first list, this one is what stands.
     - After: 第二章有相同的一句，帛書甲本和郭店竹簡正寫作「為而弗志」，整理者都把「志」讀作「恃」（郭店竹簡據2011年《郭店楚墓竹書》整理本）。
   - Before: The Guodian bamboo text does not have this chapter, but in the part that matches chapter 2 it has 為而弗志, and the editors of the bamboo text read 志 there as 恃 (see the 2011 edition of the Guodian bamboo slips).
     - After: Chapter 2 has the same phrase, and there silk copy A and the Guodian bamboo text both write 為而弗志, with 志 read as 恃 by their editors (for the bamboo text, see the 2011 edition of the Guodian bamboo slips).
+
+## 2026-12-31: 不棘 in chapter 52
+
+Kind: a choice made final. Reason: Chris asked to close the open points. The translation is unchanged; the notes no longer call it provisional, and they give the reasons.
+
+- Before: 整句照「急」怎麼講還不確定，白話和英文暫時照「救」的意思，見爭議說明。
+  - After: 整句照「急」怎麼講，學者還沒有定論；本書正文照帛書作「棘」，白話和英文照傳世本的「救」譯，見爭議說明。
+- Before: How the whole line runs with "urgent" is not settled, so for now our translation follows 救; see the dispute note.
+  - After: Scholars have not settled how the whole line runs with "urgent". We print 棘, as on the silk, and translate the received 救; see the dispute note.
+- Before: 暫時這樣譯，因為早期注家只講解過「救」。
+  - After: 本書選擇這樣譯，有三個理由：傳世各本都作「救」；早期注家只講解過「救」；上面說塞住、關上就「終身不堇」，這裡說打開、多事就「終身不救」，一好一壞，前後正好相對。正文和注音仍照帛書作「棘」。
+- Before: we keep it for now because 救 is the only word the early commentators explain.
+  - After: We chose this for three reasons: the received texts all have 救; it is the only word the early commentators explain; and it gives the contrast with the line before, where blocking and shutting bring a life without toil, while opening up and adding to one's business here bring a life without rescue. The text and its zhuyin keep 棘, as on the silk.

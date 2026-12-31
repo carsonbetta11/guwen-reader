@@ -60,7 +60,7 @@ E: Perhaps, then, there is nothing that stays upright? What is upright turns rou
 N: 妖|ㄧㄠ|補字：據王弼本。反常、邪怪的事物。甲本這裡殘缺。2014年的整理者指出，乙本「人」字前面沒有這個字的位置，是抄寫的人漏了。嚴遵本也作「妖」，河上公本作「訞」，傅奕本作「祆」，都是同一個詞。|Supplied from: the Wang Bi text. Something uncanny and evil. Usage: copy A is lost here. The 2014 editors point out that copy B has no room for the character before 人, so the scribe left it out. Yan Zun also has 妖; Heshang Gong 訞 and Fu Yi 祆 are other spellings of the same word.
 N: 亓|ㄑㄧˊ|異體字：亓 → 其。放在句首表示推測，「恐怕、大概」；也可以當「它」，見爭議說明。|Variant form: 亓 → 其. Here it makes the statement tentative, "perhaps, it may be that". Usage: it can also be "it"; see the dispute note.
 N: 无正|ㄨˊ ㄓㄥˋ|異體字：无 → 無。沒有「正」。「正」是端正、可以作標準的，見爭議說明。|Variant form: 无 → 無. There is no 正, nothing upright to serve as a standard. Usage: see the dispute note.
-N: 也|ㄧㄝˇ|句末語氣詞。只有帛書有，王弼、河上公、嚴遵、傅奕本都沒有。標點是本書所加，這裡當作問句。|Final particle. Usage: only the silk has it; none of the received texts does. The punctuation is ours, and we take the line as a question.
+N: 也|ㄧㄝˇ|句末語氣詞。只有帛書有，王弼、河上公、嚴遵、傅奕本都沒有。標點是本書所加，這裡當作問句。|Final particle. Usage: only the silk has it; none of the received texts do. The punctuation is ours, and we take the line as a question.
 N: 復|ㄈㄨˋ|又、反過來，轉回到另一面。|Again, turning back the other way.
 N: 奇|ㄑㄧˊ|怪異、不正。河上公說是「詐也」。跟第五十七章「以畸用兵」的「畸（奇）」是同一個詞，王弼就用那一句來解釋。|Strange, not upright. Usage: Heshang Gong: "deceit". The same word as the 畸 (奇) of 以畸用兵 in chapter 57, by which Wang Bi explains it.
 D: 「无正」有幾種講法：缺了「正」是壞事，還是不立「正」才好，還是說「正」本來就不固定？

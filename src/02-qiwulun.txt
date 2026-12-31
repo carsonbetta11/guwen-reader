@@ -71,7 +71,7 @@ N: 籟|ㄌㄞˋ|簫，一種竹管樂器；也指它的聲音。郭象：「籟�
 N: 汝|ㄖㄨˇ|你。《釋文》本作「女」，「音汝」。|You. Usage: some editions write 女, read ㄖㄨˇ here.
 N: 夫|ㄈㄨˊ|句末語氣詞，表感嘆，讀ㄈㄨˊ。《釋文》：「音扶」。|Sentence-final particle of exclamation, read ㄈㄨˊ.
 C: 郭象：「聲雖萬殊，而所稟之度一也，然則優劣無所錯其間矣。」簫管長短不同，聲音萬殊，各自所稟受的分寸卻同樣完足，所以談不上優劣。
-CE: Guo Xiang: "Though the sounds differ in ten thousand ways, the measure each receives is one and the same, so there is no room for better and worse among them." Pipes long and short sound different, but each is complete in what it was given, so none is superior.
+CE: Guo Xiang: "Though the sounds differ in ten thousand ways, the measure each receives is one and the same, so there is no room for better and worse among them." Pipes long and short sound different, but each is complete in what it was given, so none are superior.
 ---
 T: 子游曰：「敢問其方？」
 Z: ㄗˇ ㄧㄡˊ ㄩㄝ ㄍㄢˇ ㄨㄣˋ ㄑㄧˊ ㄈㄤ
@@ -173,7 +173,7 @@ N: 之|ㄓ|指示代詞「這些」：「之調調之刁刁」＝這些搖動、
 N: 調調、刁刁|ㄊㄧㄠˊ ㄊㄧㄠˊ、ㄉㄧㄠ ㄉㄧㄠ|草木隨風搖動的樣子。郭象：「調調刁刁，動搖貌也。」教育部「調調」讀ㄊㄧㄠˊ ㄊㄧㄠˊ、「刁刁」讀ㄉㄧㄠ ㄉㄧㄠ，都引本句；《釋文》「調調」音「條」。|The swaying and quivering of trees and grass after the wind.
 N: 而|ㄦˊ|通假：而 → 爾。你，與上文「而獨不聞」的「而」相同。成疏在本句正說：「而，汝也」。|Loan character: 而 → 爾. You. Usage: the same borrowing as in 而獨不聞 above; Cheng Xuanying glosses it "you" here.
 C: 郭象：「動雖不同，其得齊一耳，豈調調獨是而刁刁獨非乎。」搖動的樣子各不相同，各得其所卻是一樣的，哪有一種是對、一種是錯。
-CE: Guo Xiang: "Though their motions differ, what they attain is equal; how could swaying alone be right and quivering alone be wrong?" Each moves differently, yet each is fully itself, so none is right or wrong.
+CE: Guo Xiang: "Though their motions differ, what they attain is equal; how could swaying alone be right and quivering alone be wrong?" Each moves differently, yet each is fully itself, so none are right or wrong.
 ---
 T: 子游曰：「地籟則眾竅是已，人籟則比竹是已。敢問天籟？」
 Z: ㄗˇ ㄧㄡˊ ㄩㄝ ㄉㄧˋ ㄌㄞˋ ㄗㄜˊ ㄓㄨㄥˋ ㄑㄧㄠˋ ㄕˋ ㄧˇ ㄖㄣˊ ㄌㄞˋ ㄗㄜˊ ㄅㄧˋ ㄓㄨˊ ㄕˋ ㄧˇ ㄍㄢˇ ㄨㄣˋ ㄊㄧㄢ ㄌㄞˋ

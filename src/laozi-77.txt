@@ -26,7 +26,7 @@ DE: Heshang Gong: "in stringing a bow one brings it into tune, and only so can i
 DE: Yan Zun speaks of the bow maker: "where the string is high and tense he loosens and eases it; where it is slack and low he takes it in and raises it; where there is too much he pares it away; where there is not enough he fills it out". All four lines are about the bow.
 DE: Jiao Hong (Ming): "the two lines on pressing and lifting are about stringing the bow, the two on too much and not enough are about the way of heaven". When a bow is strung, its middle, which stood high, goes down, and its two ends, which hung low, come up; the last two lines leave the bow behind.
 DE: Lin Xiyi (Song): it is "as a bow that is strung must before long be let slack"; what is stretched tight always loosens.
-DE: 張 can also be "to pull the bowstring back" (Ministry of Education dictionary), and the picture is then of someone drawing a bow; none of the commentators above says in so many words that it is about drawing and taking aim.
+DE: 張 can also be "to pull the bowstring back" (Ministry of Education dictionary), and the picture is then of someone drawing a bow; none of the commentators above say in so many words that it is about drawing and taking aim.
 DE: The silk says only "is like stringing a bow" and then has four lines of one pattern, with no sign of where the bow would end. This book takes 張 in the Shuowen's sense, to string, and reads all four lines as what bow and heaven have in common, which is close to Heshang Gong and Yan Zun.
 
 ---
@@ -52,7 +52,7 @@ E: Who, then, can have some to spare, and have the means to take from it and off
 N: 夫孰|ㄈㄨˊ ㄕㄨˊ|「夫」放在句首，引起下文，讀ㄈㄨˊ。「孰」是誰。王弼、河上公、嚴遵、傅奕本和甲本都沒有「夫」。|Who, then. Usage: 夫, read ㄈㄨˊ, opens the question; 孰 is "who". Neither copy A nor the received texts have 夫.
 N: 又|ㄧㄡˇ|通假：又 → 有。有；兩個「又」都是，「又余」是有餘，「又道」是有道。讀ㄧㄡˇ，不讀ㄧㄡˋ。|Loan character: 又 → 有. To have; both in this sentence, in "have some to spare" and "have the Way". Read ㄧㄡˇ, not ㄧㄡˋ.
 N: 余|ㄩˊ|通假：余 → 餘。多出來的。說明見第一句。|Loan character: 余 → 餘. Left over, more than is needed. Usage: see the first sentence.
-N: 有以取|ㄧㄡˇ ㄧˇ ㄑㄩˇ|補字：據甲本。「有以」是有可以用來……的，「有以取」是有東西可以取出來。乙本的空隙只容得下兩個字左右，原來可能少一個字；本書仍照規則補甲本的三個字。王弼、河上公、嚴遵、傅奕本都沒有這三個字。|Supplied from: silk copy A. To have something from which, or by which, to take. Usage: 有以 before a verb is "to have the means to". The gap in copy B has room for only about two characters, so it may have had one fewer; by our rule we still supply copy A's three. None of the received texts has these words.
+N: 有以取|ㄧㄡˇ ㄧˇ ㄑㄩˇ|補字：據甲本。「有以」是有可以用來……的，「有以取」是有東西可以取出來。乙本的空隙只容得下兩個字左右，原來可能少一個字；本書仍照規則補甲本的三個字。王弼、河上公、嚴遵、傅奕本都沒有這三個字。|Supplied from: silk copy A. To have something from which, or by which, to take. Usage: 有以 before a verb is "to have the means to". The gap in copy B has room for only about two characters, so it may have had one fewer; by our rule we still supply copy A's three. None of the received texts have these words.
 N: 奉於天|ㄈㄥˋ ㄩˊ ㄊㄧㄢ|奉獻給天。「於」表示對象，「給、向」。甲本也作「奉於天」；王弼、河上公本作「奉天下」，見爭議說明。|To offer up to heaven. Usage: 於 marks the one who receives. Copy A has the same words; the Wang Bi and Heshang Gong texts have 奉天下 "offer to all under heaven". See the dispute note.
 N: 者|ㄓㄜˇ|「……的人」。前一個「者」把整個問題收成「能這樣做的人」，後一個「又道者」是有道的人。|The one who. Usage: the first 者 gathers up the whole question, "one who can do all this"; the second makes 又道者, "one who has the Way".
 N: 唯……乎|ㄨㄟˊ ㄏㄨ|只有……吧。「唯」是只有，讀ㄨㄟˊ；「乎」帶推測、反問的語氣。傅奕本也有「乎」；王弼、河上公、嚴遵本沒有，直接回答「唯有道者」。|Surely only …? Usage: 唯 is "only"; 乎 turns the answer into a question that expects "yes". Fu Yi's text also has 乎; the Wang Bi, Heshang Gong and Yan Zun texts answer plainly.
@@ -77,7 +77,7 @@ N: 為|ㄨㄟˊ|做事、有所作為。讀ㄨㄟˊ。河上公說是「聖人�
 N: 弗又|ㄈㄨˊ ㄧㄡˇ|通假：又 → 有。不占有它。讀ㄧㄡˇ，不讀ㄧㄡˋ。「弗」是不，後面的動詞常省去賓語「它」。第五十一章的「生而弗有」是同一種說法。王弼、河上公、嚴遵、傅奕本作「不恃」，見爭議說明。|Loan character: 又 → 有. Does not possess it, lays no claim; read ㄧㄡˇ, not ㄧㄡˋ. Usage: 弗 often implies an object that is left out, "it". Compare 生而弗有 in chapter 51. The received texts have 不恃 "does not lean on it"; see the dispute note.
 N: 成功|ㄔㄥˊ ㄍㄨㄥ|把功業做成。兩個字是動詞加賓語，不是現代「成功」（達到目標）的意思。|To bring work to completion. Usage: a verb with its object, not the modern word "success".
 N: 弗居|ㄈㄨˊ ㄐㄩ|不停留在功勞上，不把功勞算在自己身上。現代還說「居功」。河上公：「功成事就，不處其位。」|Does not settle in it, takes no credit. Usage: modern Chinese still says 居功 "to claim credit".
-N: 若此|ㄖㄨㄛˋ ㄘˇ|像這樣，指上面的「弗又」和「弗居」；下面說出原因。王弼、河上公、嚴遵、傅奕本都沒有這兩個字，甲本殘缺。|Like this, pointing back to the two lines above; what follows gives the reason. Usage: none of the received texts has these words, and copy A is lost here.
+N: 若此|ㄖㄨㄛˋ ㄘˇ|像這樣，指上面的「弗又」和「弗居」；下面說出原因。王弼、河上公、嚴遵、傅奕本都沒有這兩個字，甲本殘缺。|Like this, pointing back to the two lines above; what follows gives the reason. Usage: none of the received texts have these words, and copy A is lost here.
 N: 亓|ㄑㄧˊ|異體字：亓 → 其。他，指聖人。教育部辭典說「亓」是「其的古字」。|Variant form: 亓 → 其. He or she, the sage. Usage: an old way of writing 其.
 N: 見|ㄒㄧㄢˋ|古今字：見 → 現。顯露、讓人看見。讀ㄒㄧㄢˋ，不讀ㄐㄧㄢˋ；焦竑《老子翼》在這一句下注「賢遍反」，正是這個音。「見」是看見，讓人看見就是顯現，後來才另寫「現」。第七十二章「不自見」也是這個意思。|Older form: 見 → 現. To show, let be seen; read ㄒㄧㄢˋ, not ㄐㄧㄢˋ. Usage: 見 "to see" also covered "to be seen, appear", later written 現. So too in chapter 72.
 N: 賢|ㄒㄧㄢˊ|才能德行勝過別人的地方。《說文》：「賢：多才也。」王弼說「不欲示其賢」，河上公說「不欲使人知己之賢」。|Worth, being abler and better than others. Usage: both Wang Bi and Heshang Gong take it as the sage's own worth.

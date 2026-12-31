@@ -1,0 +1,534 @@
+{
+ "id": "laozi17",
+ "order": 17,
+ "section": "道經",
+ "title": "大上下知又之",
+ "title_full": "大上下知又之（今本第十七章）",
+ "title_en": "The Highest Ruler, and the Lowest",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）、1980年文物出版社《馬王堆漢墓帛書〔壹〕》和2014年中華書局《長沙馬王堆漢墓簡帛集成》逐字對校，有疑問時再看圖版照片。以甲本及想爾注本、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（大、又、母、猷、胃等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。淺色的「之」和「次」是據甲本補的，乙本這裡殘缺。",
+  "commentary": "河上公《老子章句》、王弼《老子注》、《老子想爾注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《韓非子．難三》、《淮南子．主術》，司馬光《道德真經論》：維基文庫。李榮《道德真經註》、蘇轍《道德真經註》、林希逸《道德真經口義》：漢籍リポジトリ。郭店竹簡的文字據2011年文物出版社《楚地出土戰國簡冊合集（一）郭店楚墓竹書》，只作參考，不用來補字。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-31"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi17-001",
+   "paragraph": 1,
+   "text": "大上，下知又〔之〕；亓〔次〕，親譽之；亓次，畏之；亓下，母之。",
+   "chars": [
+    {
+     "c": "大",
+     "zhuyin": "ㄊㄞˋ",
+     "pinyin": "tài",
+     "lo": [
+      [
+       "古今字",
+       "太"
+      ]
+     ]
+    },
+    {
+     "c": "上",
+     "zhuyin": "ㄕㄤˋ",
+     "pinyin": "shàng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "又",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu",
+     "lo": [
+      [
+       "通假",
+       "有"
+      ]
+     ]
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "次",
+     "zhuyin": "ㄘˋ",
+     "pinyin": "cì",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "親",
+     "zhuyin": "ㄑㄧㄣ",
+     "pinyin": "qīn"
+    },
+    {
+     "c": "譽",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "次",
+     "zhuyin": "ㄘˋ",
+     "pinyin": "cì"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "畏",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "母",
+     "zhuyin": "ㄨˇ",
+     "pinyin": "wǔ",
+     "lo": [
+      [
+       "通假",
+       "侮"
+      ]
+     ]
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "最上等的君主，下面的人知道有他；次一等的，下面的人親近他、稱讚他；再次一等的，下面的人害怕他；最下等的，下面的人輕慢他。",
+   "english": "With the highest, those below know that there is one; with the next, they feel close and give praise; with the next, they are afraid; with the lowest, they show contempt.",
+   "notes": [
+    {
+     "term": "大上",
+     "zhuyin": "ㄊㄞˋ ㄕㄤˋ",
+     "pinyin": "tài shàng",
+     "gloss": "古今字：大 → 太。最上等。讀ㄊㄞˋ，不讀ㄉㄚˋ。「太」是從「大」分出來的字。這裡理解為最上等的君主，原文沒有寫出「君主」；別的講法見爭議說明。甲本也寫「大」；王弼、河上公、傅奕本作「太」。",
+     "gloss_en": "Older form: 大 → 太. The highest; read ㄊㄞˋ, not ㄉㄚˋ. Usage: 太 split off from 大. Here we understand the highest kind of ruler, whom the text does not name; for another view see the dispute note. Copy A also has 大, the received texts 太."
+    },
+    {
+     "term": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià",
+     "gloss": "在下面的人、人民。四行的「知、親譽、畏、母」都是他們做的。最後一行的「亓下」不同，是「最下等的」。",
+     "gloss_en": "Those below, the people. Usage: in all four lines it is they who know, praise, fear and despise. The 下 of the last line is another use: 亓下 is \"the lowest of them\"."
+    },
+    {
+     "term": "又",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu",
+     "gloss": "通假：又 → 有。有、存在。讀ㄧㄡˇ，不讀ㄧㄡˋ。「又」是「有」的聲旁，第一章也這樣寫。甲本和王弼、河上公、傅奕本作「有」。",
+     "gloss_en": "Loan character: 又 → 有. There is; read ㄧㄡˇ, not ㄧㄡˋ. Usage: 又 is the phonetic part of 有, as in chapter 1. Copy A and the received texts have 有."
+    },
+    {
+     "term": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "gloss": "補字：據甲本。他，指上面的君主。後面三個「之」也是。",
+     "gloss_en": "Supplied from: silk copy A. The ruler above. Usage: so are the other three 之."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。那些當中的；三個都是。",
+     "gloss_en": "Variant form: 亓 → 其. Of them; all three."
+    },
+    {
+     "term": "次",
+     "zhuyin": "ㄘˋ",
+     "pinyin": "cì",
+     "gloss": "補字：據甲本。次一等的。",
+     "gloss_en": "Supplied from: silk copy A. The next in rank."
+    },
+    {
+     "term": "親譽",
+     "zhuyin": "ㄑㄧㄣ ㄩˋ",
+     "pinyin": "qīn yù",
+     "gloss": "親近、稱讚，兩個動詞。王弼本作「親而譽之」，河上公本作「親之譽之」；傅奕本分成兩等：「其次，親之。其次，譽之」。",
+     "gloss_en": "To feel close to and praise; two verbs. Usage: the Wang Bi text has 親而譽之, the Heshang Gong text 親之譽之; Fu Yi's text makes two grades of them."
+    },
+    {
+     "term": "母",
+     "zhuyin": "ㄨˇ",
+     "pinyin": "wǔ",
+     "gloss": "通假：母 → 侮。輕慢、看不起。讀ㄨˇ，不讀ㄇㄨˇ。兩字音近。甲本也寫「母」；兩種整理本都讀作「侮」，王弼、河上公、傅奕本作「侮」。",
+     "gloss_en": "Loan character: 母 → 侮. To slight, treat with contempt; read ㄨˇ, not ㄇㄨˇ. Usage: near in sound. Copy A also has 母. Both modern editions read 侮, which the received texts have."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「太上」是最上等的君主，還是上古時代？\n說是等級：王弼說「太上，謂大人也」，大人在上，「居無為之事，行不言之教」，人民只知道有他；下面一等一等，換成立善施恩、威權、智巧。帛書兩本最後一行作「亓下」，也是等級的說法。《韓非子．難三》引「太上，下智有之」，說「此言太上之下民無說也」，君主不靠恩惠討人喜歡。《淮南子．主術》引這一句，說的是賞罰都照功過，君主不動喜怒。\n說是時代：河上公說「太上，謂太古無名之君」，陸德明記顧氏說「太古上德之人也」。林希逸說「太上，言上古之世也」，後面三等是「世道愈降愈下」。照這樣講，後面的「次」是後來的時代。河上公的注也說到人民「不臣事，質樸也」。\n想爾注讀法完全不同：「知道，上知也。知也惡事，下知也」，是上等的知和下等的知；後面幾句說的是怎樣對待善人和惡人，不是人民怎樣對待君主。\n本書取等級的講法，因為帛書最後一行是「亓下」。",
+   "disputed_note_en": "Is 太上 the highest kind of ruler, or the age of high antiquity?\nAs a rank: Wang Bi says \"太上 means the great man\"; with the great man above, who \"stays with the work of doing nothing and carries on the teaching without words\", the people merely know that there is such a one; in the grades below this gives way to doing good and handing out kindness, to authority, and to cleverness. In both silk copies the last line has 亓下 \"the lowest\", which is also said of ranks. Han Feizi, \"Objections III\", quotes \"with the highest, those below know there is one\" and says that \"this means that the people under the highest have no delight in him\": the ruler does not win them by favors. The Huainanzi, \"The Ruler's Arts\", quotes the line of a state where reward and punishment go by what each has done, and the ruler has no anger or favor in it.\nAs an age: Heshang Gong says \"太上 means the nameless rulers of highest antiquity\", and Lu Deming records from Gu \"people of highest virtue in highest antiquity\". Lin Xiyi (Song): \"太上 speaks of the age of high antiquity\"; the other three are \"the way of the world going down and down\". On this view each \"next\" is a later age. Heshang Gong also says that the people then \"did not serve him as subjects: they were plain and simple\".\nThe Xiang'er commentary reads quite differently: \"To know the Way is higher knowing; to know evil things is lower knowing.\" The lines after it then say how one should deal with good people and with bad, and not how the people take their ruler.\nThis book takes 太上 as a rank, because the last line in the silk has \"the lowest\"."
+  },
+  {
+   "id": "laozi17-002",
+   "paragraph": 1,
+   "text": "信不足，安有不信。",
+   "chars": [
+    {
+     "c": "信",
+     "zhuyin": "ㄒㄧㄣˋ",
+     "pinyin": "xìn"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "足",
+     "zhuyin": "ㄗㄨˊ",
+     "pinyin": "zú"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "安",
+     "zhuyin": "ㄢ",
+     "pinyin": "ān"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "信",
+     "zhuyin": "ㄒㄧㄣˋ",
+     "pinyin": "xìn"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "誠信不夠，於是就有不信任。",
+   "english": "Where good faith is not enough, there comes to be a lack of faith.",
+   "notes": [
+    {
+     "term": "信",
+     "zhuyin": "ㄒㄧㄣˋ",
+     "pinyin": "xìn",
+     "gloss": "誠信、信任。前一個「信」是誰的，見爭議說明。",
+     "gloss_en": "Good faith, trust. Usage: whose the first 信 is, is disputed; see the dispute note."
+    },
+    {
+     "term": "安",
+     "zhuyin": "ㄢ",
+     "pinyin": "ān",
+     "gloss": "於是、就，連接前因後果，不是「安定」。甲本寫「案」。教育部「安」和「案」都有「乃、於是」一義，所以不算借字。1980年的整理者說「安」、「案」跟「焉」音義相近，就是「於是」。第十八章四個「安」，本書也這樣讀。也可能是「怎麼」，見爭議說明。",
+     "gloss_en": "Thereupon, then; it joins cause and result and is not \"peace\". Usage: copy A writes 案. The dictionary lists \"then\" as a sense of both 安 and 案, so this is not a loan. The 1980 edition says that 安 and 案 are near to 焉 in sound and sense. This book takes the four 安 of chapter 18 in the same way. It could also be \"how?\"; see the dispute note."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這裡有兩個問題：「安」是「於是」還是「怎麼」？不夠的是誰的誠信？\n先說「安」。當作「於是」：1980年的整理者這樣講，還認為後來的抄本把「焉」當成句末的字，才在後半句又加一個「焉」，成為王弼本的「信不足焉，有不信焉」。教育部「安」也有「乃、於是」一義，引《荀子》為例。王弼解釋說「信不足焉，則有不信」，「則」就是這個意思；河上公也說「下則應之以不信」。維基文庫的傅奕本作「故信不足，焉有不信」。\n當作「怎麼」：教育部「安」有「豈、怎麼」一義，這一句就是「誠信不夠，怎麼會有不信任？」照字面，這跟前半句接不上，除非另作解釋。據2011年《郭店楚墓竹書》整理本，郭店竹簡也作「安有不信」，整理者把「於是」和「怎麼」兩種可能都列出來。\n再說誰的誠信。河上公說「君信不足於下，下則應之以不信」；李榮說上面的人「不能信下，下亦不信於上」。蘇轍說是君主不能「自信」，才加上仁義刑政，「民始不信矣」。王弼說得更寬：治理違背了事物的真，毛病就出來。想爾注說是惡人自己「內信不足，故不信善人之言也」。\n本書依1980年整理本，取「於是」；不說是誰的誠信。",
+   "disputed_note_en": "There are two questions. Is 安 \"then\" or \"how\"? And whose good faith is not enough?\nFirst, 安. As \"then\": so the editors of 1980, who also think that later copyists took 焉 as the end of the first clause and added another 焉 to the second, which gave the Wang Bi text its 信不足焉，有不信焉. The dictionary also lists \"then\" as a sense of 安, with an example from the Xunzi. Wang Bi explains \"where good faith is not enough, then (則) there is lack of faith\", and Heshang Gong too has \"those below then answer it with lack of faith\". Fu Yi's text on Wikisource has 故信不足，焉有不信.\nAs \"how\": the dictionary lists 安 as a question word, \"how?\", and the line would be \"Where good faith is not enough, how could there be lack of faith?\" Taken literally this does not go with the first half, unless it is explained in some other way. By the 2011 edition the Guodian slips also have 安有不信, and the editors list both possibilities, \"then\" and \"how\".\nNext, whose good faith. Heshang Gong: \"The ruler's good faith toward those below is not enough, and those below then answer it with lack of faith.\" Li Rong (Tang) says that where those above \"cannot trust those below, those below do not trust those above either\". For Su Che (Song) it is the ruler who cannot trust himself, and so adds humaneness and rightness, punishments and government, \"and the people begin to lack faith\". Wang Bi puts it more widely: where the ordering of things loses what is genuine in them, flaws appear. For the Xiang'er commentary it is bad people whose own \"good faith within is not enough, and so they do not believe the words of good people\".\nThis book follows the 1980 edition and takes 安 as \"then\". It does not say whose good faith is meant."
+  },
+  {
+   "id": "laozi17-003",
+   "paragraph": 2,
+   "text": "猷呵，亓貴言也。成功遂事，而百姓胃我自然。",
+   "chars": [
+    {
+     "c": "猷",
+     "zhuyin": "ㄧㄡˊ",
+     "pinyin": "yóu",
+     "lo": [
+      [
+       "異體字",
+       "猶"
+      ]
+     ]
+    },
+    {
+     "c": "呵",
+     "zhuyin": "ㄏㄜ",
+     "pinyin": "hē"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "貴",
+     "zhuyin": "ㄍㄨㄟˋ",
+     "pinyin": "guì"
+    },
+    {
+     "c": "言",
+     "zhuyin": "ㄧㄢˊ",
+     "pinyin": "yán"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "成",
+     "zhuyin": "ㄔㄥˊ",
+     "pinyin": "chéng"
+    },
+    {
+     "c": "功",
+     "zhuyin": "ㄍㄨㄥ",
+     "pinyin": "gōng"
+    },
+    {
+     "c": "遂",
+     "zhuyin": "ㄙㄨㄟˋ",
+     "pinyin": "suì"
+    },
+    {
+     "c": "事",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "百",
+     "zhuyin": "ㄅㄞˇ",
+     "pinyin": "bǎi"
+    },
+    {
+     "c": "姓",
+     "zhuyin": "ㄒㄧㄥˋ",
+     "pinyin": "xìng"
+    },
+    {
+     "c": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "br": "half",
+     "lo": [
+      [
+       "通假",
+       "謂"
+      ]
+     ]
+    },
+    {
+     "c": "我",
+     "zhuyin": "ㄨㄛˇ",
+     "pinyin": "wǒ"
+    },
+    {
+     "c": "自",
+     "zhuyin": "ㄗˋ",
+     "pinyin": "zì"
+    },
+    {
+     "c": "然",
+     "zhuyin": "ㄖㄢˊ",
+     "pinyin": "rán"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "遲疑慎重啊，他把話看得很貴重。功業完成了，事情辦成了，百姓卻說：「我們自己就是這樣的。」",
+   "english": "So slow about it! That is how dearly words are held. The work is completed, the task is carried through, and yet the people say: \"We are so of ourselves.\"",
+   "notes": [
+    {
+     "term": "猷",
+     "zhuyin": "ㄧㄡˊ",
+     "pinyin": "yóu",
+     "gloss": "異體字：猷 → 猶。遲疑、慎重，跟第十五章一樣。河上公、傅奕本作「猶」，王弼本作「悠」。陸德明說孫登等人的本子作「由」。別的講法見爭議說明。",
+     "gloss_en": "Variant form: 猷 → 猶. Slow, holding back, as in chapter 15. Usage: the Heshang Gong and Fu Yi texts have 猶, the Wang Bi text 悠; Lu Deming notes copies with 由. For other views see the dispute note."
+    },
+    {
+     "term": "呵",
+     "zhuyin": "ㄏㄜ",
+     "pinyin": "hē",
+     "gloss": "語氣詞，「啊」。王弼、河上公、傅奕本作「兮」。",
+     "gloss_en": "An exclamation. Usage: the received texts have 兮."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。他，本書理解為上面說的君主。",
+     "gloss_en": "Variant form: 亓 → 其. That one; here we understand the ruler."
+    },
+    {
+     "term": "貴言",
+     "zhuyin": "ㄍㄨㄟˋ ㄧㄢˊ",
+     "pinyin": "guì yán",
+     "gloss": "把話看得貴重，不輕易說。「貴」是動詞。",
+     "gloss_en": "To hold words dear and not speak lightly. Usage: 貴 is a verb."
+    },
+    {
+     "term": "遂",
+     "zhuyin": "ㄙㄨㄟˋ",
+     "pinyin": "suì",
+     "gloss": "完成、做成。「成功遂事」是兩個動詞各帶賓語；王弼、河上公、傅奕本作「功成事遂」。",
+     "gloss_en": "To carry through. Usage: 成 and 遂 are verbs with their objects; the received texts have 功成事遂."
+    },
+    {
+     "term": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "gloss": "通假：胃 → 謂。說。後面是百姓說的話。王弼、河上公本作「皆謂」，傅奕本作「皆曰」，都多一個「皆」。",
+     "gloss_en": "Loan character: 胃 → 謂. To say; what follows is what the people say. Usage: the Wang Bi and Heshang Gong texts have 皆謂, Fu Yi's 皆曰, with 皆 \"all\" added."
+    },
+    {
+     "term": "自然",
+     "zhuyin": "ㄗˋ ㄖㄢˊ",
+     "pinyin": "zì rán",
+     "gloss": "自己就這樣。不是現代說的「大自然」。第五十一、六十四章也有。",
+     "gloss_en": "So of itself, so of oneself. Usage: not the modern \"Nature\". Also in chapters 51 and 64."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這裡有兩個問題：「猶」和「貴言」說的是好還是不好？「我自然」是誰？\n先說「貴言」。說是好的：河上公說上古的君主做事慎重，「貴重於言，恐離道失自然也」；蘇轍說聖人「猶然貴之，不輕出諸口」。王弼本作「悠」，他說沒有什麼能改變他的話，「言必有應，故曰悠兮其貴言也」。\n說是不好的：林希逸說人民已經不信任了，治理的人「猶安然以言語為貴」，還在發號施令；李榮說中古的時候「未能忘言」。司馬光說「猶當作由」，「欲盡復其言，必不能周」，話說多了，就不能都兌現。\n再說「我自然」。說「我」是百姓：河上公說百姓不知道君主的德，「反以為己自當然也」；林希逸說「天下之人陰受其賜而不自知，皆曰我自然如此」。\n說「我」是別人：想爾注說「我，仙士也」，百姓看見仙士成功，「意我自然」，以為他天生如此。帛書「百姓胃我自然」，「胃」後面直接接「我」，字面上也可以說成「百姓說我（君主）是自然的」；但是河上公、林希逸等人都不這樣講。\n本書依河上公。",
+   "disputed_note_en": "There are two questions. Are 猶 and 貴言 praise or blame? And who is the \"I\" or \"we\" of 我自然?\nFirst, 貴言. As praise: Heshang Gong says that the rulers of highest antiquity were hesitant in what they did and \"held words weighty, for fear of leaving the Way and losing what is so of itself\". Su Che (Song) says of the sage: \"slowly, holding them dear, and not letting them lightly out of the mouth\". The Wang Bi text has 悠, and he says that nothing can change such a one's words: \"words are sure to be answered; hence 'far off, so dearly are words held'\".\nAs blame: Lin Xiyi (Song) says that the people have already lost faith, and those who govern \"still complacently hold speech dear\" and go on giving orders. Li Rong (Tang) speaks of middle antiquity, which \"could not yet forget words\". Sima Guang (Song): \"猶 should be 由\"; \"if one wants to make good all one's words, one is sure not to manage it\": of many words, not all can be kept.\nNext, 我自然. \"We\" are the people: Heshang Gong says that they do not know the ruler's virtue and \"suppose that they are naturally so by themselves\". Lin Xiyi: \"The people of all under heaven receive his gifts unseen and do not know it, and all say: we are so of ourselves.\"\n\"I\" is someone else: the Xiang'er commentary says \"'I' is the immortal\". The people see the immortal succeed and \"think that I am so of myself\", born that way. In the silk's 百姓胃我自然, 我 comes right after 胃, and by the words it could also be \"the people say that I, the ruler, am so of myself\"; but Heshang Gong, Lin Xiyi and others do not take it so.\nThis book follows Heshang Gong."
+  }
+ ],
+ "paragraph_count": 2
+}

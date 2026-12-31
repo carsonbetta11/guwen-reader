@@ -406,6 +406,48 @@
      "title": "五色使人目盲",
      "title_en": "For the Belly",
      "file": "chapters/laozi-12.json"
+    },
+    {
+     "id": "laozi13",
+     "order": 13,
+     "title": "弄辱若驚",
+     "title_en": "Favor, Disgrace, and Having a Body",
+     "file": "chapters/laozi-13.json"
+    },
+    {
+     "id": "laozi14",
+     "order": 14,
+     "title": "視之而弗見",
+     "title_en": "No Head, No Back",
+     "file": "chapters/laozi-14.json"
+    },
+    {
+     "id": "laozi15",
+     "order": 15,
+     "title": "古之善為道者",
+     "title_en": "Seven Likenesses",
+     "file": "chapters/laozi-15.json"
+    },
+    {
+     "id": "laozi16",
+     "order": 16,
+     "title": "至虛極也",
+     "title_en": "Each Goes Home to Its Root",
+     "file": "chapters/laozi-16.json"
+    },
+    {
+     "id": "laozi17",
+     "order": 17,
+     "title": "大上下知又之",
+     "title_en": "The Highest Ruler, and the Lowest",
+     "file": "chapters/laozi-17.json"
+    },
+    {
+     "id": "laozi18",
+     "order": 18,
+     "title": "大道廢",
+     "title_en": "When the Way Is Laid Aside",
+     "file": "chapters/laozi-18.json"
     }
    ]
   },

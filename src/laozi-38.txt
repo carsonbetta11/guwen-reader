@@ -46,7 +46,7 @@ T: 上〔義〕為之，=而有以為也。
 Z: ㄕㄤˋ ㄧˋ ㄨㄟˊ ㄓ ㄦˊ ㄧㄡˇ ㄧˇ ㄨㄟˊ ㄧㄝˇ
 B: 上等的義有所作為，而且是為了什麼才做的。
 E: Highest rightness does something, and for the sake of something.
-N: 義|ㄧˋ|補字：據甲本。乙本這個位置寫的是「德」字，照片上看得到字上塗了紅色，似乎是抄錯後塗掉，卻沒有補寫正確的字。甲本作「上義」，韓非子、王弼、河上公、傅奕各本也都是「義」。括號〔〕表示這個字不是乙本原有的。|Supplied from: silk copy A. Rightness, doing what is fitting. Usage: here copy B has 德 with red smeared over it, apparently a copying slip that was cancelled and never corrected. The brackets 〔〕 mark text that is not from copy B itself.
+N: 義|ㄧˋ|補字：據甲本。乙本這個位置寫的是「德」字，照片上看得到字上塗了紅色，似乎是抄錯後塗掉，卻沒有補寫正確的字。甲本作「上義」，韓非子、王弼、河上公、傅奕各本也都是「義」。淺色字表示這個字不是乙本原有的。|Supplied from: silk copy A. Rightness, doing what is fitting. Usage: here copy B has 德 with red smeared over it, apparently a copying slip that was cancelled and never corrected. The faded color marks text that is not from copy B itself.
 N: 上義|ㄕㄤˋ ㄧˋ|上等的義。「義」是合宜，做該做的事。韓非子：「義者，謂其宜也，宜而為之。」|The highest rightness. Usage: Han Feizi explains 義 by 宜 "fitting": one acts because it is the fitting thing to do.
 N: 有以為|ㄧㄡˇ ㄧˇ ㄨㄟˊ|有拿來作為「為」的理由，也就是為了什麼而做，跟「无以為」相反。讀成「有以／為」。|To have something for the sake of which one acts, the opposite of 无以為. Usage: divide it 有以 + 為.
 D: 各本文字相同，但「為了什麼」講法不同。韓非子說是為了合宜：君臣、父子、朋友各有該盡的本分，「宜而為之」，這是好的理由。王弼說是有了偏向：愛不能普遍，於是「忿枉祐直，助彼攻此」，幫一邊、打一邊。河上公說得最重，是為了自己：「動作以為己，殺人以成威，賊下以自奉也」。嚴遵則稱讚上義之君「威而不暴，和而不淫」，並沒有河上公那種貶意。白話只說「為了什麼」，不替讀者決定是哪一種；從上下文看，義因為有所為，所以比仁低一層。

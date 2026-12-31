@@ -14,7 +14,7 @@
    LAYOUT laptop: text column with a quiet study panel beside it; phone: text full width, panel rises as a sheet */
 :root{color-scheme:light dark;
 --bg:light-dark(#f4f1e8,#17160f);--paper:light-dark(#fbf9f3,#1f1d16);--ink:light-dark(#24221d,#e8e2d2);--soft:light-dark(#6d675a,#a59e8c);
---rule:light-dark(#dcd5c4,#3a372c);--zh:light-dark(#52677a,#8fa6b9);--red:light-dark(#b0392b,#e0705e);--hl:light-dark(#ece3cc,#2c2a1f);--pin:light-dark(#e6d6b0,#3a3524)}
+--rule:light-dark(#dcd5c4,#3a372c);--zh:light-dark(#52677a,#8fa6b9);--red:light-dark(#b0392b,#e0705e);--hl:light-dark(#ece3cc,#2c2a1f);--pin:light-dark(#e6d6b0,#3a3524);--fill:light-dark(#96703f,#a59e8c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
@@ -43,8 +43,10 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 .stage{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr);gap:48px;padding-block:28px 80px}
 .title{display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap;margin:8px 0 28px;padding-bottom:22px;border-bottom:1px solid var(--rule)}
 .title .cn{font-size:15px;color:var(--soft);padding-bottom:.35em}
-/* 〔…〕 = characters lost in the base manuscript and supplied from another copy */
-.fl{color:var(--soft)}
+/* characters lost in the base manuscript and supplied from another copy: faded, no brackets on screen.
+   The brackets stay in the DOM (display:none) so that copied text still marks what was supplied */
+.fl{color:var(--fill)}
+.p.fl{display:none}
 /* verse (老子): one line of the poem per line; a line too long for the screen wraps with an indent */
 .verse{text-align:start}
 .verse .s{display:block;width:fit-content;max-width:100%}
@@ -841,7 +843,7 @@ const fold=ch=>{if(!occ)return ch;let v=cache.get(ch);if(v===undefined){try{v=oc
 const prep=(str,han)=>{let n='',map=[];[...str].forEach((c,i)=>{if(!/[\p{L}\p{N}]/u.test(c))return;n+=han?fold(c):c.toLowerCase();map.push(i);});return {n,map,chars:[...str]};};
 const loadIdx=()=>idxP||(idxP=Promise.all(manifest.chapters.filter(c=>c.file).map(async c=>{
   const d=chap&&chap.id===c.id?chap:await fetch(c.file).then(r=>r.json());
-  return d.sentences.map((s,i)=>({cid:c.id,ctitle:c.title,bk:bookOf(c),order:c.order,i,para:s.paragraph,pi:d.verse?i+1:d.sentences.filter((x,j)=>x.paragraph===s.paragraph&&j<=i).length,f:{t:s.text,b:s.baihua||'',e:s.english||''}}));
+  return d.sentences.map((s,i)=>({cid:c.id,ctitle:c.title,bk:bookOf(c),order:c.order,i,para:s.paragraph,pi:d.verse?i+1:d.sentences.filter((x,j)=>x.paragraph===s.paragraph&&j<=i).length,f:{t:s.text.replace(/[〔〕]/g,''),b:s.baihua||'',e:s.english||''}}));
  })).then(a=>IDX=a.flat()).catch(()=>{idxP=null;return null;}));
 const hlHTML=(P,pos,len)=>{const ch=P.chars;const a=P.map[pos],b=P.map[pos+len-1]+1;const from=Math.max(0,a-14),to=Math.min(ch.length,b+30);
  return (from>0?'…':'')+esc(ch.slice(from,a).join(''))+'<mark>'+esc(ch.slice(a,b).join(''))+'</mark>'+esc(ch.slice(b,to).join(''))+(to<ch.length?'…':'');};

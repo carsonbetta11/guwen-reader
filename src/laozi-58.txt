@@ -9,7 +9,7 @@ B: 政治昏昏悶悶，不去分辨，人民就淳厚樸實；政治明明察�
 E: Where government is dim and blurred, its people are simple and whole; where government is keen and prying, its state is chipped and cracked.
 N: 國夬夬|ㄍㄨㄛˊ ㄑㄩㄝ ㄑㄩㄝ|補字：據甲本。甲本作「邦夬夬」，「夬」只寫一次，後面加重複號；依乙本的習慣把「邦」寫成「國」。傳世各本這裡都作「民」，見爭議說明。|Supplied from: silk copy A. Usage: copy A has 邦夬夬, writing 夬 once with the repeat mark; for 邦 we write 國 "state", as copy B does. The received texts have 民 "people" here; see the dispute note.
 N: 夬夬|ㄑㄩㄝ ㄑㄩㄝ|通假：夬 → 缺。殘缺、破損的樣子。讀ㄑㄩㄝ，不讀ㄍㄨㄞˋ。《說文》：「夬，分決也。」「缺，器破也。」「缺」字右邊就是「夬」，《說文》說是「決省聲」，「決」也從「夬」。王弼、河上公、嚴遵、傅奕本都作「缺缺」，《淮南子．道應訓》引文也是。|Loan character: 夬 → 缺. Chipped, broken; read ㄑㄩㄝ, not ㄍㄨㄞˋ. Usage: 夬 is the phonetic part of 缺, properly "a broken vessel". The received texts and the Huainanzi have 缺缺.
-N: 亓|ㄑㄧˊ|異體字：亓 → 其。那個、它的；指治理的一方，也指他治下的國和人。|Variant form: 亓 → 其. Its, the. Usage: of the one who governs, and of the state and people governed.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。他的、它的；都指治理的一方：他的政治、他的人民、他的國家。|Variant form: 亓 → 其. His, its. Usage: each time of the one who governs, whose government, people and state they are.
 N: 正|ㄓㄥˋ|古今字：正 → 政。政治、治理；兩個都是。《說文》：「政，正也。从攴从正，正亦聲。」治理就是使人端正，「政」是在「正」上加偏旁的字。王弼、河上公、嚴遵、傅奕本都作「政」。|Older form: 正 → 政. Government; both. Usage: to govern is to set right, and 政 is 正 with a part added. All the received texts have 政.
 N: 閔閔|ㄇㄧㄣˇ ㄇㄧㄣˇ|或通假：閔 → 悶。昏昧、不分明的樣子，在這裡是好話：不苛細、不逼人。帛書只寫一個「閔」，後面加重複號「﹦」，表示再讀一次；下面的「屯屯」、「察察」也是。傅奕本也作「閔閔」，王弼、河上公、嚴遵本作「悶悶」（ㄇㄣˋ ㄇㄣˋ）。「閔」是憐憫，「悶」是煩悶，兩個字的平常意思在這裡都用不上，是同一個疊詞的兩種寫法；沒有注家說哪個是本字，所以照「閔」注音。|Possible loan: 閔 → 悶. Dim, blurred, not sorting things out; said in praise here. Usage: the silk writes 閔 once with the repeat mark ﹦, which means that the character before it is read again; so too 屯屯 and 察察. Fu Yi's text also has 閔閔; Wang Bi, Heshang Gong and Yan Zun have 悶悶 (ㄇㄣˋ ㄇㄣˋ). Neither 閔 "to pity" nor 悶 "gloomy" fits in its everyday sense: they are two spellings of one doubled word.
 N: 屯屯|ㄔㄨㄣˊ ㄔㄨㄣˊ|或通假：屯 → 純。純樸厚道的樣子。讀ㄔㄨㄣˊ，不讀ㄊㄨㄣˊ。「屯」是聚集，跟這裡無關；《說文》說「純」是「从糸屯聲」。《淮南子．道應訓》引作「純純」，王弼本作「淳淳」，河上公本作「醇醇」，傅奕本作「偆偆」，看來是記同一個聲音。2014年的整理者認為，它可能和「沌沌」是同一個詞，渾然不分的樣子。|Possible loan: 屯 → 純. Simple and honest; read ㄔㄨㄣˊ, not ㄊㄨㄣˊ. Usage: 屯 "to gather" is the phonetic part of 純. The Huainanzi quotes 純純; the received texts have 淳淳, 醇醇 and 偆偆, apparently all writing down one sound. The 2014 editors think it may be the same word as 沌沌, "undivided, all in one".
@@ -55,10 +55,10 @@ KE: Reading: 禍 (first character). Wikisource and the 1980 edition both suppose
 ---
 T: 亓无正也？/正復為奇，/善復為〔妖〕。
 Z: ㄑㄧˊ ㄨˊ ㄓㄥˋ ㄧㄝˇ ㄓㄥˋ ㄈㄨˋ ㄨㄟˊ ㄑㄧˊ ㄕㄢˋ ㄈㄨˋ ㄨㄟˊ ㄧㄠ
-B: 難道就沒有一個端正不變的標準嗎？端正的又變成怪異的，善良的又變成妖邪的。
-E: Is there nothing, then, that stays upright? What is upright turns round into the strange; what is good turns round into the uncanny.
+B: 恐怕沒有一個端正不變的標準吧？端正的又變成怪異的，善良的又變成妖邪的。
+E: Perhaps, then, there is nothing that stays upright? What is upright turns round into the strange; what is good turns round into the uncanny.
 N: 妖|ㄧㄠ|補字：據王弼本。反常、邪怪的事物。甲本這裡殘缺。2014年的整理者指出，乙本「人」字前面沒有這個字的位置，是抄寫的人漏了。嚴遵本也作「妖」，河上公本作「訞」，傅奕本作「祆」，都是同一個詞。|Supplied from: the Wang Bi text. Something uncanny and evil. Usage: copy A is lost here. The 2014 editors point out that copy B has no room for the character before 人, so the scribe left it out. Yan Zun also has 妖; Heshang Gong 訞 and Fu Yi 祆 are other spellings of the same word.
-N: 亓|ㄑㄧˊ|異體字：亓 → 其。放在句首表示推測、反問，「難道、大概」；也可以當「它」，見爭議說明。|Variant form: 亓 → 其. Here it gives the sentence a questioning tone, "can it be that". Usage: it can also be "it"; see the dispute note.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。放在句首表示推測，「恐怕、大概」；也可以當「它」，見爭議說明。|Variant form: 亓 → 其. Here it makes the statement tentative, "perhaps, it may be that". Usage: it can also be "it"; see the dispute note.
 N: 无正|ㄨˊ ㄓㄥˋ|異體字：无 → 無。沒有「正」。「正」是端正、可以作標準的，見爭議說明。|Variant form: 无 → 無. There is no 正, nothing upright to serve as a standard. Usage: see the dispute note.
 N: 也|ㄧㄝˇ|句末語氣詞。只有帛書有，王弼、河上公、嚴遵、傅奕本都沒有。標點是本書所加，這裡當作問句。|Final particle. Usage: only the silk has it; none of the received texts does. The punctuation is ours, and we take the line as a question.
 N: 復|ㄈㄨˋ|又、反過來，轉回到另一面。|Again, turning back the other way.
@@ -101,8 +101,8 @@ KE: Readings: 人, 𢘻. 人: Wikisource and the 1980 edition treat this as lost
 @p3
 T: 是以方而不割，/兼而不劌，/直而不紲，/光而不眺。
 Z: ㄕˋ ㄧˇ ㄈㄤ ㄦˊ ㄅㄨˋ ㄍㄜ ㄌㄧㄢˊ ㄦˊ ㄅㄨˋ ㄍㄨㄟˋ ㄓˊ ㄦˊ ㄅㄨˋ ㄙˋ ㄍㄨㄤ ㄦˊ ㄅㄨˋ ㄧㄠˋ
-B: 所以要方正而不割人，有稜角而不刺傷人，正直而不放肆，明亮而不耀眼。
-E: And so there is squareness that slices nothing, an edge that wounds no one, straightness that does not push its way, light that dazzles no one.
+B: 所以有道的人方正卻不割人，有稜角卻不刺傷人，正直卻不放肆，明亮卻不耀眼。
+E: And so one who has the Way is square and yet slices no one, has an edge and yet wounds no one, is straight and yet does not push, is bright and yet dazzles no one.
 N: 是以|ㄕˋ ㄧˇ|因此。王弼、河上公、傅奕本下面有「聖人」兩字，帛書沒有；韓非子的引文和嚴遵本也沒有；據金琪然的論文，北大漢簡（來歷不明）同樣沒有。乙本沒有說是誰。|For this reason. Usage: the Wang Bi, Heshang Gong and Fu Yi texts go on with 聖人 "the sage"; the silk does not, nor do Han Feizi and Yan Zun, nor, according to a paper by the modern scholar Jin Qiran, the Peking University bamboo text (origin unknown). Copy B does not say who is meant.
 N: 方|ㄈㄤ|方正。本來說形狀：有直的邊；用在人身上是品行端正。韓非子說是「内外相應也，言行相稱也」。|Square; of a person, upright and correct. Usage: Han Feizi: inside and outside agree, words and deeds match.
 N: 割|ㄍㄜ|切開、割傷。方的東西有角，會割人；下面三句都是這樣，前面是好的品質，「而不」後面是它容易帶來的害處。|To cut. Usage: square things have corners that cut. Each of the four lines names a good quality and then, after 而不 "yet not", the harm it easily does.

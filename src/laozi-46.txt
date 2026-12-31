@@ -19,7 +19,7 @@ CE: Han Feizi: "When their strength is stored up in the fields, they are sure to
 ---
 T: 无道，~戎馬生於郊。
 Z: ㄨˊ ㄉㄠˋ ㄖㄨㄥˊ ㄇㄚˇ ㄕㄥ ㄩˊ ㄐㄧㄠ
-B: 天下無道的時候，戰馬就在城郊生下小馬。
+B: 天下無道的時候，戰馬就在城郊出生。
 E: When it is without the Way, war horses are born just outside the city walls.
 N: 无道|ㄨˊ ㄉㄠˋ|異體字：无 → 無。不合乎道，政治混亂。甲本和王弼等本作「天下無道」，乙本這裡沒有「天下」兩字，也沒有殘缺；意思承接上句，仍指天下。|Variant form: 无 → 無. To be without the Way, badly governed. Usage: the other texts have 天下無道. Copy B leaves out 天下 and nothing is torn here; it is understood from the line before.
 N: 戎馬|ㄖㄨㄥˊ ㄇㄚˇ|戰馬。「戎」是軍事、兵車。|War horses. Usage: 戎 is "war, arms".

@@ -25,7 +25,7 @@ N: 執|ㄓˊ|拿著、握住。|To hold in the hand.
 N: 芥|ㄑㄧˋ|通假：芥 → 契。契約、借據。讀ㄑㄧˋ，不讀ㄐㄧㄝˋ。古代把約定刻在竹片或木片上，剖成兩半，雙方各拿一半，要兌現時合起來核對；《說文》說「券」是「以刀判契其旁」，用刀剖分、在旁邊刻記號。「芥」平常是芥菜、小草，跟契約無關，是借音，《說文》說它「从艸介聲」；甲本就寫「介」。王弼、河上公、嚴遵、傅奕本都作「契」，《釋文》「苦計反」。教育部辭典「芥」沒有這個音義。|Loan character: 芥 → 契. A tally, a contract; read ㄑㄧˋ, not ㄐㄧㄝˋ. Usage: the terms were cut into a slip of bamboo or wood, which was split so that each side kept half; to settle, the halves were matched. 芥 "mustard plant, blade of grass" is borrowed for its sound. Copy A writes its phonetic part, 介. All the received texts have 契.
 N: 左芥|ㄗㄨㄛˇ ㄑㄧˋ|左邊的一半。教育部說「左契」是契約，也作「左券」，引的就是這一句。甲本作「右介」，是右邊的一半；左右的分別見爭議說明。|The left half. Usage: copy A has "right"; what the two sides stood for is explained in the dispute note.
 N: 以|ㄧˇ|用、拿，後面省去「之」，指左契。甲本也有「以」；王弼、河上公、嚴遵、傅奕本作「而不責於人」，沒有「以」。|To use, with "it" (the tally) left out. Usage: copy A also has 以; the received texts do not.
-N: 責|ㄗㄜˊ|索取、討債。教育部有「要求、索取」一義。這裡不是「責備」；「責」又同「債」，本來就跟欠錢有關。|To demand payment. Usage: not "to blame" here. 責 is also an old way of writing 債 "debt".
+N: 責|ㄗㄜˊ|索取、討債。教育部有「要求、索取」一義。這裡跟契約連用，不照「責備」講（嚴遵說「求過於我，不尤於民」，意思偏向責備）；「責」又同「債」，本來就跟欠錢有關。|To demand payment. Usage: with the tally it is not "to blame" here, though Yan Zun's comment, "seek the fault in oneself and do not reproach the people", leans that way. 責 is also an old way of writing 債 "debt".
 D: 聖人拿的是左半還是右半？
 D: 乙本作「左芥」，王弼、河上公、嚴遵、傅奕本也都作「左契」。王弼說「左契，防怨之所由生也」，拿著它，是防止怨恨發生；河上公說是「合符信也」，用來核對，「不責人以他事也」。宋代鮑彪注《戰國策》說，左契「待合而已」；照他的分法讀「左」，聖人手上是等人來核對的一半，本來就不主動去討。
 D: 甲本作「右介」。《禮記．曲禮上》「獻粟者執右契」，鄭玄注「右為尊」；《史記．平原君列傳》說「操右券以責」，拿右半去討。鮑彪的注說：「左契，待合而已；右契，可以責取。」1980年的整理者認為甲本的「右」對：聖人有權討，卻不去討；2014年整理本指出北大漢簡（來歷不明）和乙本一樣作「左」，並引學者高明的意見：「右」才對，古文字「左」、「右」容易相混，作「左」的各本都是沿襲錯誤。

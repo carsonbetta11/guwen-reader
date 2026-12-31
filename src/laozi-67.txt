@@ -5,7 +5,7 @@
 @p1
 T: 天下〔皆〕~胃我大，/大而不宵。
 Z: ㄊㄧㄢ ㄒㄧㄚˋ ㄐㄧㄝ ㄨㄟˋ ㄨㄛˇ ㄉㄚˋ ㄉㄚˋ ㄦˊ ㄅㄨˋ ㄒㄧㄠˋ
-B: 天下人都說我大，大，卻什麼都不像。
+B: 天下人都說我大，大，而且什麼都不像。
 E: All under heaven say that I am great: great, and like nothing else there is.
 N: 皆|ㄐㄧㄝ|補字：據王弼本。都。甲本這裡也殘缺，所以用王弼本補；河上公、傅奕本也有「皆」，嚴遵本沒有。|Supplied from: the Wang Bi text. All. Usage: copy A is broken here too. The Heshang Gong and Fu Yi texts also have the word; Yan Zun's does not.
 N: 胃|ㄨㄟˋ|通假：胃 → 謂。說。「胃」平常是腸胃，和說話無關；《說文》「謂」是「从言胃聲」，聲旁就是「胃」，所以借用。王弼、河上公、嚴遵、傅奕本都作「謂」。|Loan character: 胃 → 謂. To say. Usage: 胃 "stomach" is the phonetic part of 謂, which all the received texts have.
@@ -28,13 +28,13 @@ DE: This book follows copy B and takes it as "resembling nothing", and leaves "I
 ---
 T: 夫唯不宵，~故能大。/若宵，~久矣亓細也夫。
 Z: ㄈㄨˊ ㄨㄟˊ ㄅㄨˋ ㄒㄧㄠˋ ㄍㄨˋ ㄋㄥˊ ㄉㄚˋ ㄖㄨㄛˋ ㄒㄧㄠˋ ㄐㄧㄡˇ ㄧˇ ㄑㄧˊ ㄒㄧˋ ㄧㄝˇ ㄈㄨˊ
-B: 正因為什麼都不像，所以才能大。如果像什麼東西，它早就是渺小的了！
+B: 正因為什麼都不像，所以才能大。如果像什麼東西，我早就是渺小的了！
 E: It is just because I am like nothing else that I am able to be great. Had I been like some other thing, I would have turned out small, and that long ago!
 N: 夫唯|ㄈㄨˊ ㄨㄟˊ|正因為。常跟後面的「故」或「是以」配合：正因為這樣，所以那樣。「夫」讀ㄈㄨˊ，不讀ㄈㄨ。|Just because. Usage: pairs with 故 or 是以 "therefore". 夫 is read ㄈㄨˊ.
 N: 宵|ㄒㄧㄠˋ|通假：宵 → 肖。像、相似。兩個「宵」都是，說明見上一句。|Loan character: 宵 → 肖. To resemble, take after; both times. Usage: see the sentence above.
 N: 若|ㄖㄨㄛˋ|如果。提出一個跟事實相反的假設。|If. Usage: here it brings in a supposition that is contrary to fact.
-N: 久矣亓細也夫|ㄐㄧㄡˇ ㄧˇ ㄑㄧˊ ㄒㄧˋ ㄧㄝˇ ㄈㄨˊ|「亓細也久矣」倒過來說：它渺小，已經很久了。把「久矣」提到前面，語氣更強。王弼：「久矣其細，猶曰其細久矣。」甲本作「細久矣」，沒有倒裝，意思相同。|"Long since, its being small!" Usage: inverted for emphasis from 亓細也久矣. Wang Bi explains it in this way, and copy A has the plain order, 細久矣.
-N: 亓|ㄑㄧˊ|異體字：亓 → 其。它，指前面說的「大」的那個。教育部辭典說「亓」是「其的古字」。|Variant form: 亓 → 其. It, the one called great. Usage: an old way of writing 其.
+N: 久矣亓細也夫|ㄐㄧㄡˇ ㄧˇ ㄑㄧˊ ㄒㄧˋ ㄧㄝˇ ㄈㄨˊ|「亓細也久矣」倒過來說：我渺小，已經很久了。把「久矣」提到前面，語氣更強。王弼：「久矣其細，猶曰其細久矣。」甲本作「細久矣」，沒有倒裝，意思相同。|"Long since, my being small!" Usage: inverted for emphasis from 亓細也久矣. Wang Bi explains it in this way, and copy A has the plain order, 細久矣.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。這裡指「我」，就是上一句說「大」的那個。教育部辭典說「亓」是「其的古字」。|Variant form: 亓 → 其. Here "my": it points back to the "I" who is called great. Usage: an old way of writing 其.
 N: 細|ㄒㄧˋ|微小，和「大」相反。《說文》：「細：微也。」|Tiny, slight; the opposite of 大. Usage: not "thin" or "fine" here.
 N: 也夫|ㄧㄝˇ ㄈㄨˊ|句末語氣詞連用，帶感嘆，像現代的「啊」。「夫」讀ㄈㄨˊ。|Two final particles together, giving the tone of an exclamation. Usage: 夫 is read ㄈㄨˊ.
 D: 這裡有兩個問題：是因為不肖所以大，還是因為大所以不肖？後一句又怎麼斷？

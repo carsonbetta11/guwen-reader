@@ -55,9 +55,9 @@ T: 天之道，/不單=2而善朕，/不言=2而善應，/弗召=2而自來，/�
 Z: ㄊㄧㄢ ㄓ ㄉㄠˋ ㄅㄨˋ ㄓㄢˋ ㄦˊ ㄕㄢˋ ㄕㄥˋ ㄅㄨˋ ㄧㄢˊ ㄦˊ ㄕㄢˋ ㄧㄥˋ ㄈㄨˊ ㄓㄠˋ ㄦˊ ㄗˋ ㄌㄞˊ ㄊㄢˇ ㄦˊ ㄕㄢˋ ㄇㄡˊ
 B: 天的道，不作戰卻善於得勝，不說話卻善於回應，不召喚，萬物卻自己到來，坦蕩寬平卻善於謀劃。
 E: The way of heaven fights no battle, and yet is skilled at winning; it says nothing, and yet is skilled at answering; it sends out no call, and yet things come of themselves; it is level and open, and yet is skilled at planning.
-N: 天之道|ㄊㄧㄢ ㄓ ㄉㄠˋ|天運行的方式。單獨成一行，是下面四行共同的主語。|The way of heaven, how heaven goes about things. Usage: it stands alone as the subject of all four lines that follow.
+N: 天之道|ㄊㄧㄢ ㄓ ㄉㄠˋ|天運行的方式。單獨成一行，是下面四行共同的主語；不過「自來」的是萬物。|The way of heaven, how heaven goes about things. Usage: it stands alone as the subject of all four lines that follow, though in 自來 it is the things that come.
 N: 不單|ㄅㄨˋ ㄓㄢˋ|通假：單 → 戰。不作戰。這是第一個「單」，讀ㄓㄢˋ，不讀ㄉㄢ。「單」平常是單獨，和作戰無關；《說文》「戰」是「从戈單聲」，聲旁就是「單」。第六十七、六十八章也這樣寫。王弼、河上公、嚴遵、傅奕本這裡不作「戰」，作「爭」，見爭議說明。|Loan character: 單 → 戰. Not to do battle. Usage: this is the first 單 in the sentence, read ㄓㄢˋ, not ㄉㄢ. 單 "single" is the phonetic part of 戰; chapters 67 and 68 have the same spelling. The received texts have another word here, 爭 "to contend"; see the dispute note.
-N: 而|ㄦˊ|卻。四行都是「不做什麼，卻得到什麼」，前後意思相反，所以是轉折。|And yet. Usage: in all four lines it joins two halves that seem to pull against each other.
+N: 而|ㄦˊ|卻。四行前後的意思都好像相反，所以是轉折：前三行是「不做什麼，卻得到什麼」；第四行沒有「不」，是「坦蕩寬平，卻善於謀劃」。|And yet. Usage: in all four lines it joins two halves that seem to pull against each other.
 N: 朕|ㄕㄥˋ|通假：朕 → 勝。得勝。讀ㄕㄥˋ，不讀ㄓㄣˋ。「朕」平常是「我」，跟這裡無關；《說文》「勝」是「从力朕聲」，聲旁就是「朕」。王弼、河上公、嚴遵、傅奕本都作「勝」。第六十七、六十八章也這樣寫。|Loan character: 朕 → 勝. To win; read ㄕㄥˋ, not ㄓㄣˋ. Usage: 朕 "I" is the phonetic part of 勝, which all the received texts have. Chapters 67 and 68 have the same spelling.
 N: 應|ㄧㄥˋ|回應。讀ㄧㄥˋ，不讀ㄧㄥ。河上公：「天不言，萬物自動以應時」，天不說話，萬物自己隨著時節動起來。王弼說的是吉凶：「順則吉，逆則凶。」|To answer, respond; read ㄧㄥˋ, not ㄧㄥ. Usage: for Heshang Gong it is the things that move with the seasons; for Wang Bi heaven answers with good or bad fortune.
 N: 弗召|ㄈㄨˊ ㄓㄠˋ|不召喚它們。「弗」是「不」，後面的動詞常省去賓語。王弼、河上公、嚴遵、傅奕本作「不召」。王弼：「處下則物自歸」，處在低處，萬物自然歸向它。|Does not call them. Usage: 弗 is "not", often before a verb whose object is left out. The received texts have 不. Wang Bi: stay low, and things come home of themselves.

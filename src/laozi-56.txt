@@ -56,7 +56,7 @@ B: 所以對這樣的人，沒有辦法親近，也沒有辦法疏遠；
 E: And so there is no drawing such a one close, and no keeping such a one at a distance;
 N: 疏|ㄕㄨ|疏遠，和「親」相反。讀ㄕㄨ，在這裡是動詞。|To keep at a distance, the opposite of 親. Usage: read ㄕㄨ; a verb here.
 N: 故|ㄍㄨˋ|所以。承接上面的「玄同」，管到「不可得而賤」為止：親疏、利害、貴賤三組都是玄同的結果。三組都用「不可得而……，亦不可得而……」，句式一直重複；最後一句再用一個「故」另起，總結全章。|And so. Usage: it draws the result from "sameness in the dark" and reaches over three pairs, to the end of 不可得而賤, as the repeated pattern shows. A new 故 then opens the closing sentence.
-N: 不可得而|ㄅㄨˋ ㄎㄜˇ ㄉㄜˊ ㄦˊ|不能夠。「得」是能夠做到，「而」連接後面的動詞；整個就是「沒有辦法……」。省去的對象是達到玄同的人。|There is no way to. Usage: 得 is "to manage to" and 而 links it to the verb. The object left out is the person who has reached that sameness.
+N: 不可得而|ㄅㄨˋ ㄎㄜˇ ㄉㄜˊ ㄦˊ|不能夠。「得」是能夠做到，「而」連接後面的動詞；整個就是「沒有辦法……」。省去的主語是達到玄同的人，他是被親近、被疏遠的一方。|There is no way to. Usage: 得 is "to manage to" and 而 links it to the verb. The subject left out is the person who has reached that sameness, the one whom others would draw close or keep away.
 N: 也|ㄧㄝˇ|放在前半句末尾，表示停頓。甲本和王弼等本都沒有這個字。|Marks a pause after the first half. Usage: neither copy A nor the received texts have it.
 C: 親近和疏遠是一起來的。王弼：「可得而親，則可得而疏也。」能讓人拉近的，也就能讓人推開。嚴遵說這樣的人「好之不能近，惡之不能遠」：喜歡他，不能更近；討厭他，也不能更遠。
 CE: Closeness and distance come together. Wang Bi: "What can be drawn close can also be kept at a distance." Yan Zun says of such a person: "Those who like him cannot get nearer, those who hate him cannot get farther away."
@@ -91,7 +91,7 @@ CE: Wang Bi: "What can be made noble can also be made lowly." The rank that othe
 ---
 T: 故為天下貴。
 Z: ㄍㄨˋ ㄨㄟˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄍㄨㄟˋ
-B: 所以他是天下最尊貴的。
+B: 所以他為天下人所尊崇。
 E: And so such a one is what all under heaven honors most.
 N: 故|ㄍㄨˋ|所以。這個「故」另起一句，總結上面三組。|And so. Usage: a second 故, which opens a new sentence and draws the conclusion from the three pairs.
 N: 為|ㄨㄟˊ|是、成為。讀ㄨㄟˊ，不讀ㄨㄟˋ（為了）。|To be, become; read ㄨㄟˊ, not ㄨㄟˋ "for".

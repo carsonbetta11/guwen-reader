@@ -55,8 +55,8 @@ DE: This book divides as the silk does, and takes the sense of 加人 from Wang 
 ---
 T: 人之不善，~何〔棄之有〕？
 Z: ㄖㄣˊ ㄓ ㄅㄨˋ ㄕㄢˋ ㄏㄜˊ ㄑㄧˋ ㄓ ㄧㄡˇ
-B: 人就算不善，又有什麼好拋棄的呢？
-E: Though a person is not good, what is there to throw away?
+B: 人就算不善，又哪有拋棄他的道理呢？
+E: Though a person is not good, what casting off can there be?
 N: 棄之有|ㄑㄧˋ ㄓ ㄧㄡˇ|補字：據甲本。「棄」是拋棄；整個句式見下一條。甲本留有「棄」和「有」，中間的「之」也殘缺，據王弼本補；河上公、嚴遵、傅奕本也有「之」。|Supplied from: silk copy A. To throw away. Usage: copy A keeps 棄 and 有; the 之 between them is lost there too and comes from the Wang Bi text. The other received texts also have it.
 N: 何……之有|ㄏㄜˊ ㄓ ㄧㄡˇ|「有何……」的倒裝：有什麼……呢？表示反問，意思是「沒有」。「何棄」提到「有」的前面，中間用「之」標出來。現代還說「何難之有」。|What … is there? Usage: 有何棄 turned round for emphasis, with 之 marking the object that has been moved to the front; a rhetorical question that means "there is none".
 N: 人之不善|ㄖㄣˊ ㄓ ㄅㄨˋ ㄕㄢˋ|人不善這件事、人不善的時候。帛書「人」字後面有重複號「﹦」：前一句「可以賀人」和這一句的「人之不善」，「人」只寫一次，要讀兩次。「之」放在主語和謂語中間，不是「人的」。甲本後面多一個「也」。|That a person is not good. Usage: the silk writes 人 once with the repeat mark ﹦, so it is read twice: it closes the sentence above and opens this one. 之 between subject and predicate makes the clause a topic. Copy A adds 也.
@@ -96,7 +96,7 @@ KE: Readings: 故, 共之. Wikisource and the 1980 edition treat these as lost; 
 @p3
 T: 古之所以貴此〔者〕何也？/不胃求以得，/有罪以免與？/故為天下貴。
 Z: ㄍㄨˇ ㄓ ㄙㄨㄛˇ ㄧˇ ㄍㄨㄟˋ ㄘˇ ㄓㄜˇ ㄏㄜˊ ㄧㄝˇ ㄅㄨˋ ㄨㄟˋ ㄑㄧㄡˊ ㄧˇ ㄉㄜˊ ㄧㄡˇ ㄗㄨㄟˋ ㄧˇ ㄇㄧㄢˇ ㄩˊ ㄍㄨˋ ㄨㄟˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄍㄨㄟˋ
-B: 古人看重這個，是為了什麼呢？不就是說，有所求的人靠它就能得到，有罪的人靠它就能免罪嗎？所以它是天下最尊貴的。
+B: 古人看重這個，是為了什麼呢？不就是說，有所求的人靠它就能得到，有罪的人靠它就能免罪嗎？所以它是天下人最看重的。
 E: Why did the people of old honor this? Is it not said that those who seek will by it receive, and those with guilt will by it be let off? And so it is what all under heaven honors most.
 N: 者|ㄓㄜˇ|補字：據甲本。放在「何也」前面，把前面的話變成一個話題：「……的原因，是什麼呢」。乙本這個位置其實有一個殘字，看不清楚；2014年的整理者覺得不像「者」，可能是「道」，但不能確定。王弼、河上公、嚴遵、傅奕本作「此道者」，兩個字都有。|Supplied from: silk copy A. Usage: it turns the words before it into a topic: "the reason why …, what is it?" Copy B does have a character here, but it cannot be made out; to the 2014 editors it does not look like 者 and may be 道, though they are not certain. The received texts have both, 此道者.
 N: 所以|ㄙㄨㄛˇ ㄧˇ|……的原因。不是現代表示結果的「所以」。|The reason why. Usage: not the modern conjunction "so".

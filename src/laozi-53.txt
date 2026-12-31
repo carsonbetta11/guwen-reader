@@ -32,7 +32,7 @@ KE: Reading: 佗. Wikisource has 他, the 2014 edition 佗; the 1980 edition rea
 T: 大道甚夷，/民甚好𠎿。
 Z: ㄉㄚˋ ㄉㄠˋ ㄕㄣˋ ㄧˊ ㄇㄧㄣˊ ㄕㄣˋ ㄏㄠˋ ㄐㄧㄥˋ
 B: 大路非常平坦，人們卻非常喜歡走旁邊的岔路。
-E: The great Way is ever so level, and people are ever so fond of side roads.
+E: The great Way is ever so level, yet people are ever so fond of side roads.
 N: 甚|ㄕㄣˋ|很、非常。這句兩個「甚」前後對照；下一句還有三個，語氣一路加重。|Very. Usage: used twice here to set the two lines against each other, and three times more in the next sentence.
 N: 夷|ㄧˊ|平坦。河上公：「夷，平易也。」不是「蠻夷」。|Level, flat. Usage: not "barbarian".
 N: 民|ㄇㄧㄣˊ|人們。王弼、河上公、嚴遵、傅奕本作「而民好徑」，用「而」（卻）連接；帛書用第二個「甚」對照。|People. Usage: the received texts have 而民好徑, joined by 而 "yet"; the silk instead repeats 甚.

@@ -35,15 +35,15 @@ KE: Reading: 籋 (twice). Wikisource has 彌; the 1980 edition prints 籋, the 2
 @p2
 T: 〔是以聖人/不行而知，/不見〕而名，/弗為而成。
 Z: ㄕˋ ㄧˇ ㄕㄥˋ ㄖㄣˊ ㄅㄨˋ ㄒㄧㄥˊ ㄦˊ ㄓ ㄅㄨˋ ㄐㄧㄢˋ ㄦˊ ㄇㄧㄥˊ ㄈㄨˊ ㄨㄟˊ ㄦˊ ㄔㄥˊ
-B: 因此聖人不必遠行就知道，不必親眼看見就能說出名稱，不去做就能成功。
+B: 因此聖人不必遠行就知道，不必親眼看見就能說出名稱，不去做，事情就能完成。
 E: And so the sage does not travel, and knows; does not see, and gives the name; does not do it, and it is done.
 N: 是以聖人不行而知，不見|ㄕˋ ㄧˇ ㄕㄥˋ ㄖㄣˊ ㄅㄨˋ ㄒㄧㄥˊ ㄦˊ ㄓ ㄅㄨˋ ㄐㄧㄢˋ|補字：據王弼本。甲本這裡也殘缺。連同上句的「少」一共十一個字，正好合乎乙本的空位。|Supplied from: the Wang Bi text. Usage: copy A is lost here too. With 少 from the sentence before it makes eleven characters, which fits the gap in copy B exactly.
-N: 是以聖人|ㄕˋ ㄧˇ ㄕㄥˋ ㄖㄣˊ|因此聖人。「聖人」只寫一次，卻是下面三句共同的主語：聖人不行而知，聖人不見而名，聖人弗為而成。三句都是「不（弗）怎樣而怎樣」，句式一直重複到章末，可以看出來都在說聖人。|Therefore the sage. Usage: written once, but it is the subject of all three lines. The pattern "not X, yet Y" repeats to the end of the chapter and shows how far it reaches.
+N: 是以聖人|ㄕˋ ㄧˇ ㄕㄥˋ ㄖㄣˊ|因此聖人。「聖人」只寫一次，卻是下面三句共同的主語：聖人不行而知，聖人不見而名，聖人弗為而成（「弗為」的是聖人，「成」的是事情）。三句都是「不（弗）怎樣而怎樣」，句式一直重複到章末，可以看出來都在說聖人。|Therefore the sage. Usage: written once, but it is the subject of all three lines (in the last, of 弗為; what is completed is the affairs). The pattern "not X, yet Y" repeats to the end of the chapter and shows how far it reaches.
 N: 行|ㄒㄧㄥˊ|走、出行，不是「實行」。|To go, to travel. Usage: not "to put into practice" here.
 N: 而|ㄦˊ|卻、就，連接「不行」和「知」。三句都是。|And yet. Usage: the same in all three lines.
 N: 名|ㄇㄧㄥˊ|或通假：名 → 明。說出名稱、分辨清楚，是動詞。本書照本字講；另一種讀法是「明」，看得明白，兩字同音。韓非子〈喻老〉引作「不見而明」，見爭議說明。|Possible loan: 名 → 明. To name, to tell what a thing is; a verb. Usage: this book takes it as written. The other reading is 明 "to see clearly", with the same sound, as Han Feizi quotes it; see the dispute note.
 N: 弗|ㄈㄨˊ|不。王弼等本作「不」。「弗為」有「不去做它」的意思，常省去「它」。|Not. Usage: 弗 often implies an object that is left out, "not do it". The received texts have 不.
-N: 成|ㄔㄥˊ|完成、成就。|To be accomplished, completed.
+N: 成|ㄔㄥˊ|完成。本書看作事情、萬物完成，依河上公：「萬物自化就也。」|To be completed. Usage: we take it of things and affairs, with Heshang Gong.
 D: 這裡該讀「名」還是「明」？「不見而名」，帛書乙本「而名」兩字還在，王弼、河上公、嚴遵、傅奕本也都作「名」；韓非子〈喻老〉引作「不見而明」。
 D: 照「名」：不必親眼看見，就能說出那是什麼。王弼：「識物之宗，故雖不見，而是非之理可得而名也。」嚴遵把它說成「不見一家之好惡而命萬家之事」，「命」也是命名、判定。
 D: 照「明」：不必親眼看見，就能看得明白。韓非子的解釋是「能並視，故曰：『不見而明。』」，能同時看到各方面。「明」和上句的「知」意思接近，韓非子的時代也早。

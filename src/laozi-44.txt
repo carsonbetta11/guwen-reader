@@ -58,7 +58,7 @@ CE: Heshang Gong says of those who store up much: "Alive, they have the worry of
 ---
 T: 〔故知足不辱，/知止不殆，/可以長久。〕
 Z: ㄍㄨˋ ㄓ ㄗㄨˊ ㄅㄨˋ ㄖㄨˋ ㄓ ㄓˇ ㄅㄨˋ ㄉㄞˋ ㄎㄜˇ ㄧˇ ㄔㄤˊ ㄐㄧㄡˇ
-B: 所以知道滿足，就不會受辱；知道停止，就不會遇到危險，可以因此長久。
+B: 所以知道滿足，就不會受辱；知道停止，就不會遇到危險；這樣就可以長久。
 E: So whoever knows what is enough is not shamed, and whoever knows to stop is not endangered; by this one can last long.
 N: 故知足不辱，知止不殆，可以長久。|ㄍㄨˋ ㄓ ㄗㄨˊ ㄅㄨˋ ㄖㄨˋ ㄓ ㄓˇ ㄅㄨˋ ㄉㄞˋ ㄎㄜˇ ㄧˇ ㄔㄤˊ ㄐㄧㄡˇ|補字：據甲本。甲本這一句完整。王弼、河上公本沒有開頭的「故」，嚴遵本和郭店竹簡（據2011年《郭店楚墓竹書》整理本）有。|Supplied from: silk copy A, which is complete here. Usage: Wang Bi and Heshang Gong lack the opening 故 "so"; Yan Zun's text has it, and so does the Guodian bamboo text (2011 edition).
 N: 知足|ㄓ ㄗㄨˊ|知道已經夠了，心裡滿足。「足」是足夠，不是腳。|To know that one has enough. Usage: 足 means "enough" here, not "foot".

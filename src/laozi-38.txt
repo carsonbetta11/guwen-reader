@@ -34,7 +34,7 @@ Z: ㄕㄤˋ ㄉㄜˊ ㄨˊ ㄨㄟˊ ㄦˊ ㄨˊ ㄧˇ ㄨㄟˊ ㄧㄝˇ
 B: 上等的德無所作為，而且不為了什麼。
 E: Highest virtue does nothing, and does it for the sake of nothing.
 N: 无為|ㄨˊ ㄨㄟˊ|異體字：无 → 無。不刻意作為。河上公：「謂法道安靜，無所施為也。」「為」讀ㄨㄟˊ，做。|Variant form: 无 → 無. Non-action: not doing things by deliberate effort. Usage: 為 is read ㄨㄟˊ, "to do".
-N: 无以為|ㄨˊ ㄧˇ ㄨㄟˊ|異體字：无 → 無。沒有什麼拿來作為「為」的理由，也就是不為了什麼。「以」是「拿、憑」，後面省去了賓語；跟現代的「以為」（認為）無關，要讀成「无以／為」。河上公：「言無以名號為也」，不為名號而做；王弼：「無以為者，無所偏為也」，沒有偏向哪一方的作為。|Variant form: 无 → 無. To have nothing for the sake of which one acts. Usage: divide it 无以 + 為; it is not the modern word 以為 "to think". Heshang Gong: not for name or title. Wang Bi: without leaning to any side.
+N: 无以為|ㄨˊ ㄧˇ ㄨㄟˊ|異體字：无 → 無。沒有什麼拿來作為「為」的理由，也就是不為了什麼。「以」是「拿、憑」，所憑的就是「无」說沒有的那個東西；跟現代的「以為」（認為）無關，要讀成「无以／為」。河上公：「言無以名號為也」，不為名號而做；王弼：「無以為者，無所偏為也」，沒有偏向哪一方的作為。|Variant form: 无 → 無. To have nothing for the sake of which one acts. Usage: divide it 无以 + 為; it is not the modern word 以為 "to think". Heshang Gong: not for name or title. Wang Bi: without leaning to any side.
 D: 這裡有兩個文字問題：第一句該讀「無以為」還是「無不為」，後面是不是還有一句「下德」？
 D: 先看第一個問題。帛書乙本、王弼、河上公都作「無以為」（甲本這裡殘缺，還看得到「无以為也」），韓非子和傅奕本卻作「無不為」：雖然無為，卻沒有一件事不成就。
 D: 意思差別很大：前者講動機，後者講效果。據蕭振聲的論文，鄭良樹認為「無不為」是法家改的，帛書才近於原貌；蕭振聲自己則認為「無不為」更能呼應「是以有德」。

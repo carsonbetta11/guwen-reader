@@ -12,7 +12,7 @@ N: 而攻堅強者莫之能先也|ㄦˊ ㄍㄨㄥ ㄐㄧㄢ ㄑㄧㄤˊ ㄓㄜˇ
 N: 攻|ㄍㄨㄥ|攻擊、侵蝕。《說文》：「攻：擊也。」河上公舉的例子是水能「磨鐵消銅」。|To attack, wear away. Usage: Heshang Gong's example is water grinding down iron and copper.
 N: 莫之能先|ㄇㄛˋ ㄓ ㄋㄥˊ ㄒㄧㄢ|沒有什麼能走在它前面，就是沒有什麼能勝過它。「之」是「它」，指水；否定句裡，代詞「之」放到動詞前面，順著說是「莫能先之」。「先」是動詞。嚴遵、傅奕本作「先」，王弼、河上公本作「勝」。|Nothing can go ahead of it, nothing does better. Usage: 先 is a verb. In a negative sentence the pronoun 之 "it" moves in front of the verb. The Wang Bi and Heshang Gong texts have 勝 "overcome" instead of 先.
 N: 以|ㄧˇ|兩個「以」不同。「以亓」的「以」是因為；「无以」的「以」是用來，「無以」就是沒有可以用來……的。甲本和傅奕本也有前一個「以」；王弼、河上公、嚴遵本只作「其無以易之」。|Usage: the two 以 differ. The first is "because"; in 無以 "to have nothing with which to" it is "by means of". Copy A and Fu Yi's text also have the first 以; the Wang Bi, Heshang Gong and Yan Zun texts do not.
-N: 亓|ㄑㄧˊ|異體字：亓 → 其。它，指水。王弼：「其，謂水也。」|Variant form: 亓 → 其. It, that is, water, as Wang Bi says.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。它，指水；「易之」的「之」也是水。王弼：「其，謂水也。」河上公說「夫攻堅強者，無以易於水」，把「亓」當作攻擊堅強的那些東西：它們沒有什麼可以代替水。整句的意思差不多。|Variant form: 亓 → 其. It, that is, water, as Wang Bi says. Usage: the 之 of 易之 is water too. Heshang Gong takes 亓 as those that attack the hard and strong: they have nothing to put in water's place. The sense of the whole is much the same.
 N: 無|ㄨˊ|沒有。乙本多半寫「无」，這裡寫的是筆畫多的「無」，和第六十九章「無敵」一樣；兩個是同一個詞。|There is nothing. Usage: copy B usually writes 无; here, as in chapter 69, it has the fuller form 無 of the same word.
 N: 易|ㄧˋ|替換、代替；不是「容易」。教育部有「交換」一義。王弼：「言用水之柔弱，無物可以易之也。」|To replace, take the place of. Usage: not "easy" here. Wang Bi: there is nothing that could be put in the place of water's softness.
 C: 河上公先說水有多軟：「圓中則圓，方中則方，壅之則止，決之則行」，放在圓的裡面就圓，方的裡面就方，堵住就停，挖開就流；再說它的力量：「水能懷山襄陵，磨鐵消銅」，能漫過山陵，磨掉銅鐵。嚴遵也說「攻堅陷大，非水不行」。第四十三章「天下之至柔」馳騁「天下之至堅」，說的是同一件事。

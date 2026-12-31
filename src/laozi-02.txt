@@ -1,0 +1,109 @@
+# 老子・德道經 第二章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 天下皆知~美之為美，~亞已；/皆知善，~斯不善矣。
+Z: ㄊㄧㄢ ㄒㄧㄚˋ ㄐㄧㄝ ㄓ ㄇㄟˇ ㄓ ㄨㄟˊ ㄇㄟˇ ㄜˋ ㄧˇ ㄐㄧㄝ ㄓ ㄕㄢˋ ㄙ ㄅㄨˋ ㄕㄢˋ ㄧˇ
+B: 天下人都知道美是美，那就是醜了；都知道善，那就是不善了。
+E: Once all under heaven know beauty as beauty, that is ugliness; once all know what is good, that is what is not good.
+N: 美之為美|ㄇㄟˇ ㄓ ㄨㄟˊ ㄇㄟˇ|美是美。「之」放在主語和謂語中間，把「美為美」這句話變成「知」的賓語；「為」讀ㄨㄟˊ，「是」。下半句乙本只說「善」，沒有「之為善」；甲本前半作「美為美」，沒有「之」，後半也只說「善」；王弼、河上公、傅奕本兩半都有。|That beauty is beauty. Usage: 之 between subject and predicate turns the clause into the object of 知 "to know"; 為 is read ㄨㄟˊ, "to be". Copy B's second half has only 善 "good", without 之為善. Copy A has 美為美, without 之, in the first half and only 善 in the second; the received texts have 之為 in both.
+N: 亞|ㄜˋ|通假：亞 → 惡。醜，和「美」相反。讀ㄜˋ，不讀ㄧㄚˋ，也不讀ㄨˋ（討厭）。「惡」以「亞」為聲旁，所以可以只寫「亞」。甲本和王弼、河上公、傅奕本都作「惡」。《說文》說「亞：醜也」，照這個講法，「亞」本來就有醜的意思。|Loan character: 亞 → 惡. Ugly, the opposite of 美. Read ㄜˋ, not ㄧㄚˋ, nor ㄨˋ "to hate". Usage: 亞 is the phonetic part of 惡, which copy A and the received texts have. The Shuowen explains 亞 itself as "ugly"; if so, the sense was there from the start.
+N: 已|ㄧˇ|通假：已 → 矣。句末語氣詞，「了」，不是「已經」。下半句同樣的位置就寫「矣」。教育部「已」有一義：「用於句尾。相當於『矣』」。|Loan character: 已 → 矣. A final particle, not "already". Usage: the second half has 矣 in the same place.
+N: 斯|ㄙ|就、那就。王弼、河上公、傅奕本前半句也有，作「斯惡已」。|Then. Usage: the received texts have it in the first half too, 斯惡已.
+D: 為什麼大家都知道美，就是醜了？
+D: 王弼說美和醜是一起來的：「美惡，猶喜怒也；善不善，猶是非也。喜怒同根，是非同門，故不可得偏舉也」，舉出一邊，另一邊就跟著出現。下一句接著說的正是成對的東西。
+D: 河上公說的是人的表現：「自揚己美，使彰顯也」，結果「有危亡也」；有了善的名聲，就成了「人所爭也」。美善一經標榜，就變壞了。
+D: 《淮南子．道應》把後半句用在「知」上：道是「弗知之深，而知之淺」，說得出來的就不是，所以大家都知道的善就不是善。
+D: 宋代司馬光說「為衆所知，非美之至者也」，大家都知道的，不是最高的美；蘇轍也懷疑：「其所謂美且善者，豈信美且善哉」。
+D: 原文只說「亞已」、「斯不善矣」，本書照字面譯，不替它說明原因。
+DE: Why, once everyone knows beauty, is that ugliness?
+DE: Wang Bi says that beauty and ugliness come together: "Beautiful and ugly are like joy and anger; good and not good are like right and wrong. Joy and anger have the same root, right and wrong the same gate, and so one side cannot be put forward alone." Name the one, and the other appears. The next sentence goes on to speak of just such pairs.
+DE: Heshang Gong thinks of how people behave: "making a display of one's own beauty so that it stands out", and then "there is danger and ruin"; a name for goodness becomes "what people contend for". Once beauty and goodness are advertised, they go bad.
+DE: The Huainanzi, "Responses of the Way", applies the second half to knowing: with the Way, "not knowing it is deep and knowing it is shallow"; what can be told is not it, and so the good that everyone knows is not good.
+DE: Sima Guang (Song): "What is known to everybody is not the height of beauty." Su Che too has his doubts: "what they call beautiful and good, is it truly beautiful and good?"
+DE: The text says no more than "ugly, then" and "then not good". This book translates it literally and does not supply a reason.
+
+---
+T: 〔有无之相〕生也，/難易之相成也，/長短之相刑也，/高下之相盈也，/音聲之相和也，/先後之相隋，~恆也。
+Z: ㄧㄡˇ ㄨˊ ㄓ ㄒㄧㄤ ㄕㄥ ㄧㄝˇ ㄋㄢˊ ㄧˋ ㄓ ㄒㄧㄤ ㄔㄥˊ ㄧㄝˇ ㄔㄤˊ ㄉㄨㄢˇ ㄓ ㄒㄧㄤ ㄒㄧㄥˊ ㄧㄝˇ ㄍㄠ ㄒㄧㄚˋ ㄓ ㄒㄧㄤ ㄧㄥˊ ㄧㄝˇ ㄧㄣ ㄕㄥ ㄓ ㄒㄧㄤ ㄏㄜˋ ㄧㄝˇ ㄒㄧㄢ ㄏㄡˋ ㄓ ㄒㄧㄤ ㄙㄨㄟˊ ㄏㄥˊ ㄧㄝˇ
+B: 有和無互相產生，難和易互相成就，長和短互相顯出形狀，高和低互相充滿，樂音和聲音互相應和，先和後互相跟隨，永遠是這樣。
+E: That what is there and what is not there give birth to each other, that hard and easy complete each other, that long and short give each other shape, that high and low fill each other, that note and sound answer each other, that first and last follow each other: it is always so.
+N: 有无之相|ㄧㄡˇ ㄨˊ ㄓ ㄒㄧㄤ|補字：據甲本。乙本這裡正好缺四個字。王弼、河上公本作「故有無相生」，傅奕本作「故有無之相生」；帛書兩本都沒有「故」。|Supplied from: silk copy A. Usage: just four characters are missing in copy B. The received texts begin with 故 "so", which copy A does not have.
+N: 无|ㄨˊ|異體字：无 → 無。沒有，這裡當名詞用，和「有」相對。|Variant form: 无 → 無. What is not there. Usage: a noun here, the opposite of 有.
+N: 之|ㄓ|六行都是「甲乙之相……」：「之」放在主語和謂語中間，讓每一行都不能獨立，等最後的「恆也」把話說完。王弼、河上公本沒有這六個「之」；甲本、傅奕本有。|Usage: in all six lines 之 stands between subject and predicate, so that no line is complete by itself; the sentence is finished only by 恆也 at the end. The Wang Bi and Heshang Gong texts lack these 之; copy A and Fu Yi's text have them.
+N: 刑|ㄒㄧㄥˊ|通假：刑 → 形。顯出形狀：有了長才看得出短。「刑」平常是刑罰，兩字同音，所以借用，第四十一、五十一章也這樣寫。甲本也作「刑」，傅奕本作「形」；王弼、河上公本作「較」，是相比。|Loan character: 刑 → 形. To give shape: only beside the long does the short show. Usage: 刑 "punishment" is borrowed for its sound, as in chapters 41 and 51. Copy A also has 刑, Fu Yi 形; the Wang Bi and Heshang Gong texts have 較 "to compare".
+N: 盈|ㄧㄥˊ|或通假：盈 → 呈。充滿。本書照本字讀；1980年的整理者認為是借作「呈」（ㄔㄥˊ），顯現。《說文》：「盈：滿器也。」王弼、河上公、傅奕本作「傾」，見爭議說明。|Possible loan: 盈 → 呈. To fill, as written, which is how this book reads it. Usage: the editors of 1980 take it as a loan for 呈 (ㄔㄥˊ) "to show". The received texts have 傾 "to lean, slant"; see the dispute note.
+N: 音聲|ㄧㄣ ㄕㄥ|「音」是有組織的樂音，「聲」是單純的聲音；林希逸說「聲成文謂之音」，聲音有了組織才叫音。甲本「音」字寫成另一個字，兩種整理本都改正為「音」。|Music and plain sound. Usage: 音 is sound arranged into music; 聲 is sound as such. Copy A has another character for 音, which both editions correct.
+N: 和|ㄏㄜˋ|應和，這邊一唱，那邊跟著響。讀ㄏㄜˋ，不讀ㄏㄜˊ。《說文》：「和：相譍也」，「譍」就是「應」。河上公：「上唱下必和也。」|To answer, chime in with. Usage: read ㄏㄜˋ, not ㄏㄜˊ.
+N: 隋|ㄙㄨㄟˊ|通假：隋 → 隨。跟隨。「隋」本來是「裂肉也」（《說文》），後來是朝代名，和跟隨無關，借它的音。甲本也寫「隋」；王弼、河上公、傅奕本作「隨」。|Loan character: 隋 → 隨. To follow. Usage: borrowed for its sound. Copy A also has 隋, the received texts 隨.
+N: 先後|ㄒㄧㄢ ㄏㄡˋ|在先的和在後的。王弼、河上公、傅奕本作「前後」；郭店竹簡也作「先後」（據2011年《郭店楚墓竹書》整理本）。|First and last. Usage: the received texts have 前後; the Guodian bamboo text, like the silk, has 先後 (2011 edition).
+N: 恆也|ㄏㄥˊ ㄧㄝˇ|永遠這樣。這裡理解為總結六行，不只說最後一行。甲本也有這兩個字，王弼、河上公、傅奕本和郭店竹簡沒有（郭店據2011年《郭店楚墓竹書》整理本）。2014年的整理者認為原來就有，因為沒有它，句子就不完整。|It is always so. Usage: we take it as closing all six lines, not only the last. Copy A has it too; the received texts and the Guodian bamboo text (2011 edition) do not. The editors of 2014 think it original, because without it the sentence is left unfinished.
+C: 王弼說這六對是「不可偏舉之明數也」，都不能只舉出一邊。河上公卻講成人的作為。前四對是「見有而為無也」、「見難而為易也」這一類，看見有，卻做得像沒有；看見難，卻從容易的地方做。後兩對是上下的關係：「上唱下必和也」、「上行下必隨也」。
+CE: Wang Bi says that these six show "plainly that one side cannot be put forward alone". Heshang Gong takes them as things people do. The first four are of the kind "seeing there is, one acts as if there were not", "seeing the hard, one does the easy". The last two are about those above and those below: "when those above sing, those below are sure to join in"; "when those above go, those below are sure to follow".
+D: 高和低怎麼樣？帛書是「相盈」，傳世本是「相傾」。
+D: 王弼、河上公、傅奕本都作「傾」。陸德明說是「高下不正貌」，一高一低，就不平正。唐代李榮說「傾，危也」，高的靠低的做基礎，彼此牽動，就會有危險。
+D: 帛書兩本作「盈」，郭店竹簡也是（據2011年《郭店楚墓竹書》整理本）。1980年的整理者認為，「傾」是為了避漢惠帝劉盈的名字而改的；又認為「盈」是借字，應讀作「呈」，顯現：有高才顯出低來。據2014年整理本的介紹，研究郭店竹簡的學者也有這樣讀的。這樣講，跟上一行「相刑（形）」意思很近。
+D: 照本字讀，「盈」是滿：低處由高處來填滿。這是本書自己的理解，我們查過的注家都沒有這樣說。
+D: 本書照帛書的字，譯作「充滿」。
+DE: What do high and low do to each other? The silk has 盈 "fill", the received texts have 傾 "lean".
+DE: The Wang Bi, Heshang Gong and Fu Yi texts all have 傾. Lu Deming explains it as "high and low, not level". Li Rong (Tang): "傾 is danger": the high rests on the low, each pulls at the other, and so there is danger.
+DE: Both silk copies have 盈, and so has the Guodian bamboo text (2011 edition). The editors of 1980 think that 傾 was put in to avoid the name of Emperor Hui of Han, Liu Ying (劉盈); they also think that 盈 is a loan, to be read 呈 "to show": only with the high does the low show. According to the notes of the 2014 edition, some scholars of the Guodian text read it so too. The sense is then very close to "give each other shape" in the line before.
+DE: Read as written, 盈 is "full": the low is filled from the high. This is our own understanding; none of the commentators we consulted says it.
+DE: This book keeps to the character on the silk and translates "fill".
+
+@p2
+T: 是以𦔻人~居无為之事，/行不言之教。
+Z: ㄕˋ ㄧˇ ㄕㄥˋ ㄖㄣˊ ㄐㄩ ㄨˊ ㄨㄟˊ ㄓ ㄕˋ ㄒㄧㄥˊ ㄅㄨˋ ㄧㄢˊ ㄓ ㄐㄧㄠˋ
+B: 因此聖人守著無為的事，施行不用言語的教導。
+E: And so the sage stays with the work of doing nothing and carries on the teaching that goes without a word.
+N: 𦔻人|ㄕㄥˋ ㄖㄣˊ|異體字：𦔻 → 聖。懂得道的最高統治者。「聖」只寫「耳」和「口」，第四十九、六十六章也這樣寫；教育部辭典沒有這個字形。甲本寫作「聲」，王弼、河上公、傅奕本作「聖人」。|Variant form: 𦔻 → 聖. The sage, one who rules by the Way. Usage: 聖 written with only 耳 "ear" and 口 "mouth", as in chapters 49 and 66. Copy A writes 聲; the received texts have 聖人.
+N: 居|ㄐㄩ|處在、守著。王弼、河上公、傅奕本作「處」，意思一樣。|To stay in, keep to. Usage: the received texts have 處, with the same sense.
+N: 无為|ㄨˊ ㄨㄟˊ|異體字：无 → 無。不刻意作為、不用力強求。「為」讀ㄨㄟˊ。「无為之事」是用無為的方式做的事，不是什麼都不做。王弼：「自然已足，為則敗也。」|Variant form: 无 → 無. Non-action, not forcing things. Usage: 為 is read ㄨㄟˊ, "to do". 无為之事 is work done in this way, not idleness.
+N: 不言之教|ㄅㄨˋ ㄧㄢˊ ㄓ ㄐㄧㄠˋ|不靠言語的教導。河上公：「以身師導之也」，用自己的行為帶領人。「教」讀ㄐㄧㄠˋ。第四十三章也有「不言之教」。|Teaching without words, by one's own example. Usage: 教 is read ㄐㄧㄠˋ. The phrase also stands in chapter 43.
+C: 「事」和「无為」，「教」和「不言」，看起來互相矛盾。蘇轍說：「當事而爲，無爲之之心；當教而言，無言之之意」，該做的還是做，該說的還是說，只是心裡不執著要做、要說。這樣，就不會落入上面一對對的相對裡。
+CE: Work and doing nothing, teaching and no words: these look like contradictions. Su Che (Song): "When there is work, act, without a mind to act; when there is teaching to do, speak, without an intent to speak." What has to be done is still done and what has to be said is still said, only without being set on it. In this way one does not fall into the pairs of opposites just listed.
+
+---
+T: 萬物昔而弗始，/為而弗侍也，/成功而弗居也。
+Z: ㄨㄢˋ ㄨˋ ㄗㄨㄛˋ ㄦˊ ㄈㄨˊ ㄕˇ ㄨㄟˊ ㄦˊ ㄈㄨˊ ㄕˋ ㄧㄝˇ ㄔㄥˊ ㄍㄨㄥ ㄦˊ ㄈㄨˊ ㄐㄩ ㄧㄝˇ
+B: 萬物興起，聖人不去發動它們；聖人有所作為，卻不仗恃；成就了功業，卻不居功。
+E: The ten thousand things rise up, and the sage does not start them; the sage acts and does not lean on it, brings the work to completion and does not settle down in it.
+N: 昔|ㄗㄨㄛˋ|通假：昔 → 作。興起、生長起來。讀ㄗㄨㄛˋ，不讀ㄒㄧˊ。「昔」平常是從前，和興起無關，是借音。《說文》：「作：起也。」王弼、河上公、傅奕本都作「作」，兩種整理本也讀作「作」。第五十章的「昔」讀作「措」，是另一個詞。|Loan character: 昔 → 作. To rise up, spring to life; read ㄗㄨㄛˋ, not ㄒㄧˊ. Usage: 昔 "former times" is borrowed for its sound. The received texts have 作, and both modern editions read it so. In chapter 50 昔 stands for another word, 措.
+N: 弗|ㄈㄨˊ|不。「弗」後面的動詞常省去賓語：不發動它們、不仗恃它、不居它。三行的主語沒有全寫出來：先是「萬物」，從「弗始」起，本書理解為上一句的聖人。河上公在「為而不恃」這一行說的卻是道：「道所施為，不恃望其報也」。王弼、河上公本前兩行作「不」。|Not. Usage: 弗 often implies an object left out: does not start them, lean on it, settle in it. The subject is first the ten thousand things; from 弗始 on we take it to be the sage of the sentence before. For 為而不恃 Heshang Gong takes it to be the Way, which acts and does not count on being repaid. The Wang Bi and Heshang Gong texts have 不 in the first two lines.
+N: 始|ㄕˇ|開始，這裡是動詞，使它開始、帶頭發動。王弼、河上公本作「辭」，見爭議說明。|To start, set going; a verb here. Usage: the Wang Bi and Heshang Gong texts have 辭; see the dispute note.
+N: 侍|ㄕˋ|通假：侍 → 恃。依靠、仗恃。「侍」平常是伺候人，和仗恃無關；兩個字都以「寺」為聲旁，讀音相同。《說文》：「恃：賴也。」王弼、河上公、傅奕本作「恃」。甲本寫「志」，郭店竹簡也是（據2011年《郭店楚墓竹書》整理本），整理者也讀作「恃」。|Loan character: 侍 → 恃. To lean on, presume on. Usage: 侍 "to wait upon" and 恃 share the phonetic part 寺. The received texts have 恃. Copy A and the Guodian bamboo text (2011 edition) write 志, which is also read as 恃.
+N: 居|ㄐㄩ|停留、占住；「弗居」是不居功。河上公：「功成事就，退避不居其位。」第七十七章也有「成功而弗居也」。|To settle in, take one's place in. Usage: 弗居 is not to claim the credit or the place that goes with it. The same words stand in chapter 77.
+D: 聖人對萬物是「不始」還是「不辭」？「辭」又是什麼意思？
+D: 帛書乙本作「弗始」，郭店竹簡也作「弗始」（據2011年《郭店楚墓竹書》整理本），甲本只剩殘跡。傅奕本作「萬物作而不為始」，也有「始」字：萬物自己興起，聖人不帶頭發動。
+D: 王弼、河上公本作「不辭」，後代注家多照「辭」字講。河上公說「不辭謝而逆止」，不推辭，也不去阻止。司馬光說「物至而應，無所辭拒」；蘇轍說「萬物爲我作，而我無所辭」：萬物來了，聖人就承當。
+D: 兩個字聲音相近，1980年的整理者認為是互相借用。2014年的整理者根據郭店竹簡，認為「辭」也應該讀作「始」。
+D: 傳世本在這後面還有「生而不有」，帛書兩本和郭店竹簡都沒有。
+D: 本書照帛書的字，依「始」譯。
+DE: Does the sage "not start" the ten thousand things, or "not 辭" them? And what would 辭 mean?
+DE: Copy B has 弗始, and so has the Guodian bamboo text (2011 edition); copy A keeps only traces. Fu Yi's text, "the ten thousand things rise and he is not their beginner", has 始 too: things spring up of themselves, and the sage does not go first and set them off.
+DE: The Wang Bi and Heshang Gong texts have 不辭, and later commentators mostly explain that word. Heshang Gong: "does not decline them and go against them to stop them". Sima Guang: "when things come he responds, and there is nothing he refuses". Su Che: "the ten thousand things rise up for me, and there is nothing I decline": when things come, the sage takes them on.
+DE: The two characters sound alike, and the editors of 1980 think that one was borrowed for the other. The editors of 2014, on the evidence of the Guodian text, think that 辭 too should be read as 始.
+DE: After this the received texts add 生而不有, "gives them life and does not possess them", which neither silk copy nor the Guodian text has.
+DE: This book keeps to the character on the silk and translates 始 "start".
+
+---
+T: 夫唯弗居，/是以弗去。
+Z: ㄈㄨˊ ㄨㄟˊ ㄈㄨˊ ㄐㄩ ㄕˋ ㄧˇ ㄈㄨˊ ㄑㄩˋ
+B: 正因為不居功，所以功勞也不會離開他。
+E: Just because the sage does not settle down in it, the credit for it does not go away.
+N: 夫唯|ㄈㄨˊ ㄨㄟˊ|正因為。跟後面的「是以」（因此）配合。「夫」讀ㄈㄨˊ，不讀ㄈㄨ。|Just because. Usage: pairs with 是以 "therefore". 夫 is read ㄈㄨˊ.
+N: 弗居|ㄈㄨˊ ㄐㄩ|不居功，接著上一句說。甲本漏了「弗」字，只作「夫唯居」。|Does not settle in it; takes up the sentence before. Usage: copy A dropped the 弗 here.
+N: 去|ㄑㄩˋ|離開，不是現代的「前往」。離開的是什麼，見爭議說明。|To leave. Usage: not the modern "to go to". What it is that does not leave is disputed; see the dispute note.
+C: 《淮南子．道應》用子發的故事講這一句：楚國將軍子發攻下蔡國，國君要賞他土地和爵位，他說勝利是靠國君的德、將軍的威和人民的力得來的，「夫乘民之功勞，而取其爵祿者，非仁義之道也」，於是推辭不受。
+CE: The Huainanzi, "Responses of the Way", explains this line with the story of Zifa. This general of Chu took the state of Cai, and his ruler wanted to reward him with land and a title. He said that the victory came from the ruler's virtue, the general's authority and the people's strength: "to ride on what the people have achieved and take rank and pay for it is not the way of humaneness and rightness", and he declined.
+D: 不離開他的是什麼？原文只說「弗去」。
+D: 王弼說是功勞：「使功在己，則功不可久也」，把功勞算在自己身上，功勞就不能長久。
+D: 河上公說是福德：「福德常在，不去其身也」。
+D: 宋代蘇轍從另一面講：「我且不居，彼尚何從去哉」，我本來就沒有占住它，它又能離開哪裡呢？
+D: 本書依王弼，因為上一句說的正是「成功」。
+DE: What is it that does not leave him? The text says only "does not go".
+DE: For Wang Bi it is the achievement: "if one lets the achievement rest with oneself, the achievement cannot last".
+DE: For Heshang Gong it is blessing and virtue: "blessing and virtue are always there and do not leave his person".
+DE: Su Che (Song) comes at it from the other side: "I myself do not settle in it; from where then could it go away?" What was never held cannot be lost.
+DE: This book follows Wang Bi, because the sentence before speaks of the achievement.

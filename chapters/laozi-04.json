@@ -1,0 +1,596 @@
+{
+ "id": "laozi04",
+ "order": 4,
+ "section": "道經",
+ "title": "道沖",
+ "title_full": "道沖（今本第四章）",
+ "title_en": "Hollow, and Never Full",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）、1980年文物出版社《馬王堆漢墓帛書〔壹〕》和2014年中華書局《長沙馬王堆漢墓簡帛集成》逐字對校，有疑問時再看圖版照片。以甲本及想爾注本、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（沖、有、佁、銼、兌、芬等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。本章乙本沒有需要補的字。",
+  "commentary": "河上公《老子章句》、王弼《老子注》、《老子想爾注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《淮南子．道應》：維基文庫。李榮《道德真經註》、蘇轍《道德真經註》、林希逸《道德真經口義》：漢籍リポジトリ。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-31"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi04-001",
+   "paragraph": 1,
+   "text": "道沖，而用之有弗盈也。",
+   "chars": [
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "沖",
+     "zhuyin": "ㄔㄨㄥ",
+     "pinyin": "chōng",
+     "lo": [
+      [
+       "通假",
+       "盅"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "用",
+     "zhuyin": "ㄩㄥˋ",
+     "pinyin": "yòng"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "br": "half"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˋ",
+     "pinyin": "yòu",
+     "lo": [
+      [
+       "通假",
+       "又"
+      ]
+     ]
+    },
+    {
+     "c": "弗",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "盈",
+     "zhuyin": "ㄧㄥˊ",
+     "pinyin": "yíng"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "道是空虛的，使用它，它還是不會滿。",
+   "english": "The Way is hollow; put it to use, and still it does not become full.",
+   "notes": [
+    {
+     "term": "沖",
+     "zhuyin": "ㄔㄨㄥ",
+     "pinyin": "chōng",
+     "gloss": "通假：沖 → 盅。空虛。「盅」本來指器皿中間是空的，《說文》：「盅：器虛也」，引的就是這一句「道盅而用之」；傅奕本也作「盅」。「沖」《說文》解作「涌搖也」，是水湧動，和空虛無關；兩字都以「中」為聲旁，所以借用。讀ㄔㄨㄥ，跟第四十五章「大盈如沖」一樣。王弼、河上公本也寫「沖」，河上公講成「中」，見爭議說明。",
+     "gloss_en": "Loan character: 沖 → 盅. Empty, hollow. Usage: the Shuowen defines 盅 as a vessel being empty and quotes this very line with it; Fu Yi's text has 盅 too. 沖 was \"water surging\". It is read ㄔㄨㄥ, as in chapter 45. The Wang Bi and Heshang Gong texts also write 沖; for Heshang Gong's reading see the dispute note."
+    },
+    {
+     "term": "有",
+     "zhuyin": "ㄧㄡˋ",
+     "pinyin": "yòu",
+     "gloss": "通假：有 → 又。又、還是。讀ㄧㄡˋ，不讀ㄧㄡˇ。《說文》說「有」是「从月又聲」；第四十八章也用「有」寫「又」。《淮南子．道應》引作「又弗盈」，傅奕本作「又不滿」；王弼、河上公本作「或不盈」。甲本這裡殘缺。",
+     "gloss_en": "Loan character: 有 → 又. Again, still; read ㄧㄡˋ, not ㄧㄡˇ. Usage: 又 is the phonetic part of 有; chapter 48 has the same spelling. The Huainanzi quotes the line with 又弗盈, and Fu Yi has 又不滿; the Wang Bi and Heshang Gong texts have 或不盈. Copy A is lost here."
+    },
+    {
+     "term": "盈",
+     "zhuyin": "ㄧㄥˊ",
+     "pinyin": "yíng",
+     "gloss": "滿，和「沖」相反。傅奕本作「滿」。",
+     "gloss_en": "Full, the opposite of 沖. Usage: Fu Yi's text has 滿."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「沖」是空虛還是「中」？「不盈」說的是道，還是用道的人？\n王弼取空虛，說的是道的用處沒有窮盡：「沖而用之，用乃不能窮。滿以造實，實來則溢」，滿的東西再裝就溢出來，空的才用不完；空了用，用了還是「又復不盈」。\n河上公說「沖，中也」，「道匿名藏譽，其用在中」，道常常謙虛，不自滿。想爾注把它用在人身上：「道貴中和，當中和行之，志意不可盈溢」。唐代李榮也說「沖，中也」。\n《淮南子．道應》講的是得勝的人：善於保持勝利的，「以強爲弱」，有力卻不顯出來，最後引這一句，也是不自滿。\n本書依王弼。",
+   "disputed_note_en": "Is 沖 \"empty\", or is it 中 \"the center\"? And is it the Way that is not full, or the person who uses it?\nWang Bi takes it as \"empty\" and explains that there is no end to what the Way can do: \"used while it is empty, it cannot be used up. If what is full is made still fuller, then as more comes it runs over.\" What is full spills, and only the empty never runs out; use it, and it is \"again not full\".\nHeshang Gong: \"沖 is the center\": \"the Way hides its name and conceals its praise; its working is in the center\", always modest and never full of itself. The Xiang'er commentary applies this to people: \"The Way prizes balance and harmony; one should act with balance and harmony, and the will must not fill up and run over.\" Li Rong (Tang) also says \"沖 is the center\".\nThe Huainanzi, \"Responses of the Way\", speaks of those who win: those skilled at keeping a victory \"treat strength as weakness\", have power and do not show it. It ends with this line, and the sense is again that of not being full of oneself.\nThis book follows Wang Bi."
+  },
+  {
+   "id": "laozi04-002",
+   "paragraph": 1,
+   "text": "淵呵，佁萬物之宗。",
+   "chars": [
+    {
+     "c": "淵",
+     "zhuyin": "ㄩㄢ",
+     "pinyin": "yuān"
+    },
+    {
+     "c": "呵",
+     "zhuyin": "ㄏㄜ",
+     "pinyin": "hē"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "佁",
+     "zhuyin": "ㄙˋ",
+     "pinyin": "sì",
+     "lo": [
+      [
+       "通假",
+       "似"
+      ]
+     ]
+    },
+    {
+     "c": "萬",
+     "zhuyin": "ㄨㄢˋ",
+     "pinyin": "wàn"
+    },
+    {
+     "c": "物",
+     "zhuyin": "ㄨˋ",
+     "pinyin": "wù"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "宗",
+     "zhuyin": "ㄗㄨㄥ",
+     "pinyin": "zōng"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "深邃啊，好像是萬物的祖先。",
+   "english": "So deep! It seems to be the forebear of the ten thousand things.",
+   "notes": [
+    {
+     "term": "淵",
+     "zhuyin": "ㄩㄢ",
+     "pinyin": "yuān",
+     "gloss": "深水；這裡是形容詞，深不可測。河上公：「道淵深不可知。」",
+     "gloss_en": "A deep pool; here an adjective, \"deep beyond sounding\"."
+    },
+    {
+     "term": "呵",
+     "zhuyin": "ㄏㄜ",
+     "pinyin": "hē",
+     "gloss": "語氣詞，「啊」，帛書用在感嘆的地方；王弼、傅奕本這裡作「兮」，河上公本作「乎」。",
+     "gloss_en": "An exclamation. Usage: the silk writes 呵 where the Wang Bi and Fu Yi texts have 兮; the Heshang Gong text has 乎 here."
+    },
+    {
+     "term": "佁",
+     "zhuyin": "ㄙˋ",
+     "pinyin": "sì",
+     "gloss": "通假：佁 → 似。好像。讀ㄙˋ，不讀ㄞˇ。「佁」本來是「癡皃」（《說文》），痴呆的樣子，和「好像」無關，是借音。甲本寫「始」；王弼、河上公、傅奕本作「似」，兩種整理本也讀作「似」。第五十二章的「佁」讀作「殆」，是另一個詞。",
+     "gloss_en": "Loan character: 佁 → 似. To seem; read ㄙˋ, not ㄞˇ. Usage: 佁 \"dull-looking\" is borrowed for its sound. Copy A writes 始; the received texts have 似, and both modern editions read it so. In chapter 52 佁 stands for another word, 殆."
+    },
+    {
+     "term": "宗",
+     "zhuyin": "ㄗㄨㄥ",
+     "pinyin": "zōng",
+     "gloss": "祖先、根源。《說文》說本來是「尊祖廟也」，祭祀祖先的廟。河上公：「似為萬物之宗祖。」",
+     "gloss_en": "Ancestor, source. Usage: first the ancestral temple."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "為什麼說「好像」？蘇轍說：「深眇，吾知其爲萬物宗也，而不敢正言之」，知道它是萬物的祖先，卻不敢說死。",
+   "commentary_en": "Why \"seems\"? Su Che (Song): \"So deep and subtle: I know that it is the ancestor of the ten thousand things, but I dare not say so outright.\""
+  },
+  {
+   "id": "laozi04-003",
+   "paragraph": 1,
+   "text": "銼亓兌，解亓芬；和亓光，同亓塵。",
+   "chars": [
+    {
+     "c": "銼",
+     "zhuyin": "ㄘㄨㄛˋ",
+     "pinyin": "cuò",
+     "lo": [
+      [
+       "通假",
+       "挫"
+      ]
+     ]
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "兌",
+     "zhuyin": "ㄖㄨㄟˋ",
+     "pinyin": "ruì",
+     "lo": [
+      [
+       "通假",
+       "銳"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "解",
+     "zhuyin": "ㄐㄧㄝˇ",
+     "pinyin": "jiě"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "芬",
+     "zhuyin": "ㄈㄣ",
+     "pinyin": "fēn",
+     "lo": [
+      [
+       "通假",
+       "紛"
+      ]
+     ]
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "和",
+     "zhuyin": "ㄏㄜˊ",
+     "pinyin": "hé"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "光",
+     "zhuyin": "ㄍㄨㄤ",
+     "pinyin": "guāng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "同",
+     "zhuyin": "ㄊㄨㄥˊ",
+     "pinyin": "tóng"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "塵",
+     "zhuyin": "ㄔㄣˊ",
+     "pinyin": "chén"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "磨掉銳氣，解開糾紛；調和光芒，混同塵土。",
+   "english": "Wearing down the point, working the snarl loose; tempering the light, being one with the dust.",
+   "notes": [
+    {
+     "term": "銼",
+     "zhuyin": "ㄘㄨㄛˋ",
+     "pinyin": "cuò",
+     "gloss": "通假：銼 → 挫。磨掉、壓下。「銼」本來是一種鍋，《說文》：「銼：鍑也」，跟「挫」同以「坐」為聲旁。甲本也作「銼」；王弼、河上公、傅奕本作「挫」。",
+     "gloss_en": "Loan character: 銼 → 挫. To wear down, blunt. Usage: 銼, first a kind of pot, shares the phonetic part 坐 with 挫, which the received texts have. Copy A also has 銼."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。它的、他的；四個都是。是道的還是人的，見爭議說明。",
+     "gloss_en": "Variant form: 亓 → 其. Its, or one's; all four. Usage: whether they are the Way's or a person's is disputed; see the dispute note."
+    },
+    {
+     "term": "兌",
+     "zhuyin": "ㄖㄨㄟˋ",
+     "pinyin": "ruì",
+     "gloss": "通假：兌 → 銳。尖銳、鋒芒。讀ㄖㄨㄟˋ，不讀ㄉㄨㄟˋ。《說文》：「銳：芒也。从金兌聲」，「兌」是「銳」的聲旁。王弼、河上公、傅奕本作「銳」；甲本這個字殘缺。第五十六章也這樣寫。",
+     "gloss_en": "Loan character: 兌 → 銳. The sharp point; read ㄖㄨㄟˋ, not ㄉㄨㄟˋ. Usage: 兌 is the phonetic part of 銳, which the received texts have. The character is missing in copy A. Chapter 56 has the same spelling."
+    },
+    {
+     "term": "芬",
+     "zhuyin": "ㄈㄣ",
+     "pinyin": "fēn",
+     "gloss": "通假：芬 → 紛。糾結、紛亂。「芬」平常是香氣，和「紛」同以「分」為聲旁，讀音相同。甲本和王弼、河上公、傅奕本作「紛」；陸德明說他見到的河上公本也作「芬」。",
+     "gloss_en": "Loan character: 芬 → 紛. A tangle, confusion. Usage: 芬 \"fragrance\" has the same phonetic part, 分, and the same sound. Copy A and the received texts have 紛; Lu Deming notes that the Heshang Gong text he saw also had 芬."
+    },
+    {
+     "term": "和亓光，同亓塵",
+     "zhuyin": "ㄏㄜˊ ㄑㄧˊ ㄍㄨㄤ ㄊㄨㄥˊ ㄑㄧˊ ㄔㄣˊ",
+     "pinyin": "hé qí guāng tóng qí chén",
+     "gloss": "讓光芒柔和，跟塵土混同。「和」、「同」都是動詞。四句又見第五十六章，那裡「和光、同塵」在前面，講解更詳細。",
+     "gloss_en": "To soften the light and be one with the dust. Usage: 和 and 同 are verbs here. The four phrases come again in chapter 56, there with light and dust first, and are explained more fully."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這四件事是誰做的，道還是人？原文沒有主語。\n王弼講的是道：「銳挫而無損，紛解而不勞」，和於光而不受汙，同於塵而「不渝其真」，本來的真不變。前後各句說的也都是道。\n河上公講的是人：「人欲銳精進取功名，當挫止之，法道不自見也」；有了怨恨，「當念道無為以解釋」；雖然看得比別人清楚，也不拿來擾亂人。想爾注也說「心欲為惡，挫還之，怒欲發，寬解之」，使「五藏」不受傷。蘇轍說這是聖人保全道的方法。\n第五十六章也有這四句，那裡接著說「故不可得而親也」，一般理解為說人；但是同樣的話放在這一章，不一定說的是同一個對象。\n本書的譯文不加主語。",
+   "disputed_note_en": "Who does these four things, the Way or a person? The line has no subject.\nFor Wang Bi it is the Way: \"its point is blunted and nothing is lost, tangles are undone and it does not toil\"; it blends with the light and is not soiled, is one with the dust and \"does not change what is genuine in it\". The sentences before and after are about the Way as well.\nFor Heshang Gong it is a person: \"When people want to press sharply forward to win merit and fame, they should blunt and check this, and take after the Way in not showing themselves\"; when there is resentment, one \"should think of the Way's non-action and so undo it\"; and if one sees more clearly than others, one should not use this to unsettle them. The Xiang'er commentary likewise: \"when the heart wants to do evil, blunt it and turn it back; when anger is about to break out, relax and undo it\", so that the \"five organs\" are not harmed. Su Che (Song) takes these as the sage's way of keeping the Way whole.\nThe same four phrases stand in chapter 56, where they lead on to \"so there is no drawing such a one close\", usually understood of a person; but the same words need not have the same subject in this chapter.\nThis book's translations add no subject.",
+   "textual_note": "塵。維基文庫和1980年整理本作「塵」；2014年整理本印的是筆畫更繁的古老寫法，讀作「塵」。帛書照片上只有下面的「土」清楚，上半模糊。今印「塵」，同第五十六章。",
+   "textual_note_en": "Reading: 塵. Wikisource and the 1980 edition have 塵; the 2014 edition prints an old form with more strokes and reads it as 塵. On the silk photograph only 土 at the bottom is clear, the upper part is blurred. We print 塵, as in chapter 56."
+  },
+  {
+   "id": "laozi04-004",
+   "paragraph": 1,
+   "text": "湛呵，佁或存。",
+   "chars": [
+    {
+     "c": "湛",
+     "zhuyin": "ㄓㄢˋ",
+     "pinyin": "zhàn"
+    },
+    {
+     "c": "呵",
+     "zhuyin": "ㄏㄜ",
+     "pinyin": "hē"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "佁",
+     "zhuyin": "ㄙˋ",
+     "pinyin": "sì",
+     "lo": [
+      [
+       "通假",
+       "似"
+      ]
+     ]
+    },
+    {
+     "c": "或",
+     "zhuyin": "ㄏㄨㄛˋ",
+     "pinyin": "huò"
+    },
+    {
+     "c": "存",
+     "zhuyin": "ㄘㄨㄣˊ",
+     "pinyin": "cún"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "深沉啊，好像也許存在著。",
+   "english": "So deep and still! It seems that perhaps it is there.",
+   "notes": [
+    {
+     "term": "湛",
+     "zhuyin": "ㄓㄢˋ",
+     "pinyin": "zhàn",
+     "gloss": "深沉、清靜。陸德明音「直減反」，就是ㄓㄢˋ。河上公說「湛然安靜」。《說文》「湛：沒也」，是沉沒，所以也有「隱沒看不見」的意思；林希逸說「湛者，微茫而不可見也」。",
+     "gloss_en": "Deep and still. Usage: Heshang Gong takes it as calm. The Shuowen has \"to sink from sight\", and Lin Xiyi (Song) takes it as \"too dim to be seen\"."
+    },
+    {
+     "term": "呵",
+     "zhuyin": "ㄏㄜ",
+     "pinyin": "hē",
+     "gloss": "語氣詞，「啊」。王弼、河上公、傅奕本作「兮」。",
+     "gloss_en": "An exclamation. Usage: the received texts have 兮."
+    },
+    {
+     "term": "佁",
+     "zhuyin": "ㄙˋ",
+     "pinyin": "sì",
+     "gloss": "通假：佁 → 似。好像。說明見第二句。帛書這裡「佁」字左右寫反了，兩種整理本都說明了這一點。",
+     "gloss_en": "Loan character: 佁 → 似. To seem; see sentence 2. Usage: the character is written mirror-reversed here, as both modern editions note."
+    },
+    {
+     "term": "或",
+     "zhuyin": "ㄏㄨㄛˋ",
+     "pinyin": "huò",
+     "gloss": "也許，表示不確定。河上公本作「似若存」，想爾注本作「似常存」，見爭議說明。",
+     "gloss_en": "Perhaps. Usage: the Heshang Gong text has 似若存, the Xiang'er text 似常存; see the dispute note."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「或存」是「也許存在」，還是「長存」？\n王弼、傅奕本和帛書一樣有「或」字。宋代蘇轍說「雖存而人莫之識，故曰似或存耳」：它一直在，只是沒有人認得出來，所以說「好像也許」。\n河上公本作「似若存」，他說「言當湛然安靜，故能長存不亡」。想爾注本作「湛似常存」，說「如此湛然常在不亡」。他們說的是像道那樣安靜，就能長久存在。\n本書照帛書的「或」，取「也許」。",
+   "disputed_note_en": "Is 或存 \"perhaps it is there\", or \"it lasts long\"?\nThe Wang Bi and Fu Yi texts have 或, like the silk. Su Che (Song): \"It is there, but no one recognizes it, and so it is said that it seems perhaps to be there.\"\nThe Heshang Gong text has 似若存, and he explains: \"this says that one should be clear and still, and so can last long and not perish\". The Xiang'er text has 湛似常存, \"clear, it seems to be always there\", with the comment \"clear like this, one is always there and does not perish\". They mean that whoever is as still as the Way will last.\nThis book keeps to the silk's 或 and takes it as \"perhaps\".",
+   "textual_note": "佁。各本釋文都作「佁」。1980年和2014年整理本都指出這個字左右寫反，帛書照片上也看得出來。今印正常的寫法。",
+   "textual_note_en": "Reading: 佁. All the editions have 佁. The 1980 and 2014 editions both note that the character is written mirror-reversed, and this shows on the silk photograph. We print the normal form."
+  },
+  {
+   "id": "laozi04-005",
+   "paragraph": 2,
+   "text": "吾不知亓誰之子也，象帝之先。",
+   "chars": [
+    {
+     "c": "吾",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "br": "half"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "誰",
+     "zhuyin": "ㄕㄟˊ",
+     "pinyin": "shéi"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "子",
+     "zhuyin": "ㄗˇ",
+     "pinyin": "zǐ"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "象",
+     "zhuyin": "ㄒㄧㄤˋ",
+     "pinyin": "xiàng"
+    },
+    {
+     "c": "帝",
+     "zhuyin": "ㄉㄧˋ",
+     "pinyin": "dì"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "先",
+     "zhuyin": "ㄒㄧㄢ",
+     "pinyin": "xiān"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "我不知道它是誰的孩子，好像在天帝以前就有了。",
+   "english": "I do not know whose child it is; it looks to have been here before the lord of heaven.",
+   "notes": [
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。它，指道。王弼、河上公、傅奕本沒有這個字。也可以當作表示推測的語氣詞，「到底」，大意不變。",
+     "gloss_en": "Variant form: 亓 → 其. It, the Way. Usage: the received texts do not have the word. It could also be a particle that marks a guess, \"whose child might it be\"; the sense stays much the same."
+    },
+    {
+     "term": "誰之子",
+     "zhuyin": "ㄕㄟˊ ㄓ ㄗˇ",
+     "pinyin": "shéi zhī zǐ",
+     "gloss": "誰的孩子，比喻從哪裡生出來。河上公：「我不知，道所從生。」",
+     "gloss_en": "Whose child: a figure for what it was born from."
+    },
+    {
+     "term": "象",
+     "zhuyin": "ㄒㄧㄤˋ",
+     "pinyin": "xiàng",
+     "gloss": "好像。教育部「象」有「相似」一義，通「像」。王弼講成「似」：「不亦似帝之先乎」。",
+     "gloss_en": "To seem, look like. Usage: the noun \"image\" is not meant; Wang Bi explains it with 似 \"to seem\"."
+    },
+    {
+     "term": "帝",
+     "zhuyin": "ㄉㄧˋ",
+     "pinyin": "dì",
+     "gloss": "天帝，不是人間的皇帝。王弼：「帝，天帝也。」",
+     "gloss_en": "The lord of heaven, not a human emperor."
+    },
+    {
+     "term": "先",
+     "zhuyin": "ㄒㄧㄢ",
+     "pinyin": "xiān",
+     "gloss": "在前、以前。河上公說「道自在天帝之前」。",
+     "gloss_en": "What comes before. Usage: Heshang Gong: \"the Way was there before the lord of heaven\"."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「吾」是誰，不知道的又是什麼？\n河上公說「吾」是老子：「老子言：我不知，道所從生」，道「先天地之生」，比天帝還早。王弼說天和地都比不上道，「不亦似帝之先乎」。兩人都說這句講的是道。\n想爾注說「吾」是道，「未知誰家子能行此道」：道說，不知道誰家的孩子能實行它；能實行的人「便像道也，似帝先矣」，像帝之先的是人。它的正文作「吾不知誰子」，沒有「亓」，也沒有「之」。\n本書依河上公和王弼；帛書「亓誰之子」多一個「亓」，這樣讀是指道。",
+   "disputed_note_en": "Who is \"I\", and what is it that \"I\" do not know?\nFor Heshang Gong \"I\" is Laozi: \"Laozi says: I do not know what the Way was born from\"; the Way \"was born before heaven and earth\" and is older than the lord of heaven. Wang Bi says that neither heaven nor earth comes up to it: \"does it not seem to be before the lord?\" For both of them the sentence is about the Way.\nFor the Xiang'er commentary \"I\" is the Way: \"it is not known whose child can practice this Way\". The Way says that it does not know which family's child can carry it out; one who can \"is then like the Way and seems to be before the lord\". What seems so is a person. Its text has 吾不知誰子, without 亓 and without 之.\nThis book follows Heshang Gong and Wang Bi. The silk has one word more, 亓, which on this reading points to the Way."
+  }
+ ],
+ "paragraph_count": 2
+}

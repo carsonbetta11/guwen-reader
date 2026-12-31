@@ -1,0 +1,73 @@
+# 老子・德道經 第十九章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 絕𦔻棄知，=而民利百倍；/絕仁棄義，=而民復孝茲；/絕巧棄利，=盜賊无有。
+Z: ㄐㄩㄝˊ ㄕㄥˋ ㄑㄧˋ ㄓˋ ㄦˊ ㄇㄧㄣˊ ㄌㄧˋ ㄅㄞˇ ㄅㄟˋ ㄐㄩㄝˊ ㄖㄣˊ ㄑㄧˋ ㄧˋ ㄦˊ ㄇㄧㄣˊ ㄈㄨˋ ㄒㄧㄠˋ ㄘˊ ㄐㄩㄝˊ ㄑㄧㄠˇ ㄑㄧˋ ㄌㄧˋ ㄉㄠˋ ㄗㄟˊ ㄨˊ ㄧㄡˇ
+B: 斷絕聖明，拋棄智巧，人民就得到百倍的好處；斷絕仁愛，拋棄道義，人民就回到孝順和慈愛；斷絕技巧，拋棄財利，就沒有盜賊。
+E: Be done with sageliness, throw out cleverness, and the people are a hundred times the better for it; be done with humaneness, throw out rightness, and the people come back to filial duty and tender love; be done with skill, throw out profit, and there are no thieves or robbers.
+N: 絕……棄|ㄐㄩㄝˊ ㄑㄧˋ|斷絕……拋棄。沒有說是誰做的；河上公在第三行說「上化公正，下無邪私」，理解為在上位的人。|To cut off … to throw away. Usage: who does it is not said; Heshang Gong, on the third line, thinks of those above.
+N: 𦔻|ㄕㄥˋ|異體字：𦔻 → 聖。這裡不是「聖人」，是聖明、無所不通的才能。《說文》：「聖：通也。」甲本寫「聲」；王弼、河上公、傅奕本作「聖」。|Variant form: 𦔻 → 聖. Sageliness, a mind that sees through everything; here the quality and not the person. Usage: copy A writes 聲; the Wang Bi, Heshang Gong and Fu Yi texts have 聖.
+N: 知|ㄓˋ|古今字：知 → 智。智巧、聰明。讀ㄓˋ，不讀ㄓ，跟第十八章「知慧」一樣。甲本、傅奕本也作「知」；王弼、河上公本作「智」。|Older form: 知 → 智. Cleverness; read ㄓˋ, not ㄓ, as in 知慧 in chapter 18. Usage: copy A and Fu Yi's text also have 知, the Wang Bi and Heshang Gong texts 智.
+N: 利|ㄌㄧˋ|前一個，「民利百倍」，是得到好處；後一個，「棄利」，是財利。河上公把「棄利」說成「塞貪路閉權門也」。|In 民利百倍, to gain, be better off; in 棄利, profit, gain in goods.
+N: 復|ㄈㄨˋ|回到。原來有過，失去了，現在回來。也可以理解為「再、又」，大意相同。|To come back to. Usage: it could also be "again", with much the same sense.
+N: 茲|ㄘˊ|通假：茲 → 慈。慈愛，長輩對晚輩的愛。讀ㄘˊ，不讀ㄗ。說明見第十八章。甲本也寫「茲」；王弼、河上公、傅奕本作「慈」。|Loan character: 茲 → 慈. Tender love, of the old for the young; read ㄘˊ, not ㄗ. Usage: see chapter 18. Copy A also has 茲, the Wang Bi, Heshang Gong and Fu Yi texts 慈.
+N: 巧|ㄑㄧㄠˇ|技巧、機巧。河上公講成「詐偽亂真」；蘇轍說「巧所以便事也」，是使事情方便的本領。|Skill, ingenuity. Usage: Heshang Gong takes it as trickery, Su Che (Song) as what makes work easier.
+N: 无|ㄨˊ|異體字：无 → 無。沒有。|Variant form: 无 → 無. To have no.
+C: 河上公一行一行說明結果：第一行「農事修，公無私」，農事辦好了，公家沒有私心；第二行「德化淳也」，德的感化淳厚；第三行「上化公正，下無邪私」，上面公正，下面就不邪惡自私。
+CE: Heshang Gong explains the result line by line. On the first: "the work of the fields is well done, and what is public has no private ends in it"; on the second: "the change worked by virtue is pure and whole"; on the third: "those above, in their influence, are fair and upright, and those below have nothing crooked or selfish in them".
+D: 這裡有兩個問題：要丟開的是聖智、仁義本身，還是假的、走了樣的？這三行原來又是怎樣的文字？
+D: 先說第一個。說是本身：《莊子．胠篋》說「聖人生而大盜起」，所以「絕聖棄知，大盜乃止」。《淮南子．道應》說盜賊的心「必托聖人之道而後可行」，再引這一句。李榮說「言聖不及於忘聖」。王弼說這三樣是才能、為人、功用上的「善」，原文卻直接說「絕」，要接上後面的話才看得出用意。第十八章說大道廢了才有仁義，方向也相近。
+D: 說是假的、走了樣的：想爾注說「絕詐聖耶知，不絕真聖道知也」；司馬光說「聖智所以利民也」，到了末流，有人「假聖智以害民」；蘇轍說人們「竊仁義之名以要利於世」。林希逸說害處從「名」來，又說「此亦一時憤世之言」。《老子》別的地方也常稱讚「聖人」。但是這三行沒有「假」或「名」的字樣。
+D: 河上公兩面都有：「絕聖制作，反初守元」，連聖人創制的東西也不要；仁義卻是「絕仁之見恩惠，棄義之尚華言」，不要的是表面的恩惠和漂亮話。
+D: 再說文字。據2011年《郭店楚墓竹書》整理本，郭店竹簡的三行是絕智棄辯、絕巧棄利、絕偽棄慮（最後一字也有人讀「詐」），沒有「聖」和「仁義」，次序也不同。帛書兩本和王弼、河上公、傅奕、想爾注本都有，《莊子》的〈胠篋〉和〈在宥〉也作「絕聖棄知」。
+D: 據2014年整理本的介紹，裘錫圭認為竹簡接近原來的文字，後來激烈反對儒、墨的人才改成「絕聖」和「絕仁棄義」。據2011年整理本，李學勤的看法相反：改動過的是竹簡。
+D: 本書翻譯的是帛書，所以照字面說聖、智、仁、義，不加「假」字，也不判斷哪一種文字在先。
+DE: There are two questions. Is it sageliness, cleverness, humaneness and rightness themselves that are to go, or false and decayed forms of them? And what was the first wording of these three lines?
+DE: Take the first question. The things themselves: the Zhuangzi, "Rifling Trunks", says "when sages are born, great robbers arise", and so "cut off sageliness and throw away knowing, and the great robbers will stop". The Huainanzi, "Responses of the Way", says that a robber's heart "has to lean on the Way of the sages before it can act", and then quotes this line. Li Rong (Tang): "to speak of sageliness is not so good as to forget sageliness". Wang Bi says that these three are what is good in talent, in people and in use, and yet the text flatly says "cut off"; only what follows shows the point. Chapter 18, where humaneness and rightness come only after the great Way is laid aside, goes much the same way.
+DE: False or decayed forms: the Xiang'er commentary says "cut off false sageliness and crooked cleverness; it does not cut off true sageliness and the knowledge of the Way". Sima Guang (Song): "sageliness and cleverness are the means to benefit the people", but at the tail end of things some "borrow sageliness and cleverness to harm the people". Su Che (Song) says that people "steal the names of humaneness and rightness to get profit from the world". Lin Xiyi (Song) holds that the harm comes from the names, and adds "these are also the words of one indignant at the age". Elsewhere, too, the Laozi often praises "the sage". But the three lines have no word for "false" or "name".
+DE: Heshang Gong has something of both: "cut off what the sages instituted and made, go back to the beginning and keep to the origin", so that even the sages' creations go; but of humaneness and rightness he says "cut off humaneness that shows off its favors, throw out rightness that sets store by flowery talk".
+DE: Next, the wording. By the 2011 edition the three lines of the Guodian slips are 絕智棄辯 "cut off cleverness, throw out argument", 絕巧棄利 "cut off skill, throw out profit" and 絕偽棄慮 "cut off artifice, throw out planning" (some read the last word as 詐 "deceit"). They have neither "sageliness" nor "humaneness and rightness", and the order is different. Both silk copies and the Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts have both, and the Zhuangzi, in "Rifling Trunks" and "Leaving Alone", also has 絕聖棄知.
+DE: As the 2014 edition reports, Qiu Xigui thinks that the slips are close to the first wording, and that later people strongly opposed to the Confucians and Mohists changed it to "cut off sageliness" and "cut off humaneness, throw out rightness". By the 2011 edition, Li Xueqin thinks the reverse: it is the slips that were altered.
+DE: This book translates the silk, and so it names sageliness, cleverness, humaneness and rightness as they stand, without adding "false". It does not judge which wording came first.
+
+@p2
+T: 此三言也，/以為文未足，/故令之有所屬：
+Z: ㄘˇ ㄙㄢ ㄧㄢˊ ㄧㄝˇ ㄧˇ ㄨㄟˊ ㄨㄣˊ ㄨㄟˋ ㄗㄨˊ ㄍㄨˋ ㄌㄧㄥˋ ㄓ ㄧㄡˇ ㄙㄨㄛˇ ㄓㄨˇ
+B: 這三句話，當作文辭還不夠，所以要使其有所歸屬：
+E: These three sayings, taken as words, are not yet enough; and so let there be something to belong to:
+N: 三言|ㄙㄢ ㄧㄢˊ|三句話，就是上面三行。甲本、想爾注本也作「三言」；據2011年《郭店楚墓竹書》整理本，郭店竹簡也是。王弼、河上公、傅奕本作「三者」，就是「三樣事」。|Three sayings, the three lines above. Usage: copy A, the Xiang'er text and, by the 2011 edition, the Guodian slips also have 三言. The Wang Bi, Heshang Gong and Fu Yi texts have 三者 "three things".
+N: 以為|ㄧˇ ㄨㄟˊ|拿（它們）當作。「以」後面省去了賓語。蘇轍當作「認為」，說的是世人的想法。|To take (them) as. Usage: the object after 以 is left out. Su Che (Song) takes it as "to think that", of what the world thinks.
+N: 文|ㄨㄣˊ|本書取文辭、話語；也可以是文飾，見爭議說明。|Words, what is said. Usage: it could also be "ornament"; see the dispute note.
+N: 令|ㄌㄧㄥˋ|使、讓。|To make, let.
+N: 之|ㄓ|代詞。指人民，還是指三句話，見爭議說明。甲本也有這個字；王弼、河上公、傅奕、想爾注本沒有。|A pronoun; whether for the people or for the three sayings is disputed. Usage: copy A has it too; the received texts do not.
+N: 屬|ㄓㄨˇ|連接、歸附到。讀ㄓㄨˇ，不讀ㄕㄨˇ。《說文》：「屬：連也。」陸德明音「之欲反」。歸到哪裡，就是下面兩行。|To join on to, belong to; read ㄓㄨˇ, not ㄕㄨˇ. Usage: what is joined on to comes in the next two lines.
+D: 這裡有兩個問題：「文」是什麼？「令之有所屬」的「之」是誰？
+D: 先說「文」。說是文辭、教人的話：王弼說只講「絕」，「文甚不足」；河上公說「文不足以教民」；李榮把「文」講成「教」，說只叫人拋棄，學的人不知道該把心放在哪裡。想爾注也說文字再多也不夠。
+D: 說是文飾、文治：司馬光說聖智、仁義、巧利本來都是好的，「由後世徒用之以為文飾，而內誠不足」；蘇轍說世人看重這三樣，以為天下不安是因為「文之不足」，想「以文治之」，結果更不安；林希逸說「是文也反不足以治天下」。照這樣講，下一句的「素」和「樸」正好跟「文」相對。
+D: 據2011年《郭店楚墓竹書》整理本，郭店竹簡「以為」後面的字有「史」、「文」、「使」等讀法，沒有定論，所以幫不上忙。
+D: 再說「之」。王弼說「故令人有所屬，屬之於素樸寡欲」，是人；林希逸說「屬民而使之見素抱樸」，也是人民。李榮把「屬」講成「繼」，是三句話後面接上下文；司馬光說「令三者皆著於名而喪其實」，是三樣事附著在名上。
+D: 本書的「文」依王弼和河上公；「之」是誰，譯文不指明。
+DE: There are two questions. What is 文? And who or what is the 之 of 令之有所屬?
+DE: First, 文. As words, what one teaches with: Wang Bi says that if the text only says "cut off", "the wording is far from enough". Heshang Gong: "the words are not enough to teach the people". Li Rong (Tang) takes 文 as "teaching"; told only to throw things out, learners do not know where to set their hearts. The Xiang'er commentary too says that any amount of writing would not be enough.
+DE: As ornament, or rule by culture: Sima Guang (Song) says that sageliness and cleverness, humaneness and rightness, skill and profit were all good, but "later ages used them only as ornament, and within there was not enough sincerity". Su Che (Song) says that the world prizes these three, thinks that all under heaven is not at rest because "there is not enough culture", wants "to order it by culture", and makes the unrest worse. Lin Xiyi (Song): "this culture is after all not enough to order all under heaven". On this view the "undyed" and the "unworked" of the next sentence are just the opposite of 文.
+DE: By the 2011 edition, the word after 以為 on the Guodian slips has been read as 史, as 文 and as 使, and nothing is settled, so that it does not help here.
+DE: Next, 之. Wang Bi: "so let people have something to belong to: attach them to the plain and unworked and to having few desires". Lin Xiyi: "gather the people and let them show the undyed and hold to the unworked". For both it is people. Li Rong takes 屬 as "to continue": the three sayings are carried on by the words that follow. Sima Guang has the three things "all fastened to names, and their substance lost".
+DE: This book follows Wang Bi and Heshang Gong on 文. It does not say who or what 之 is.
+
+---
+T: 見素抱樸，/少厶而寡欲。
+Z: ㄒㄧㄢˋ ㄙㄨˋ ㄅㄠˋ ㄆㄨˊ ㄕㄠˇ ㄙ ㄦˊ ㄍㄨㄚˇ ㄩˋ
+B: 顯出沒有染過的絲那樣的本色，抱住沒有加工的木頭，少為自己打算，也少些欲望。
+E: Let the undyed silk show, and keep your arms around the unworked wood; look little to your own, and want little.
+N: 見|ㄒㄧㄢˋ|古今字：見 → 現。顯出、表現，跟第三章一樣。讀ㄒㄧㄢˋ，不讀ㄐㄧㄢˋ；陸德明音「賢遍反」。也有人照「看見」講：宋代黃茂材說「所見者素，其見無非道矣」，看見的是素，看到的就都是道。|Older form: 見 → 現. To let be seen, show, as in chapter 3; read ㄒㄧㄢˋ, not ㄐㄧㄢˋ, as Lu Deming notes. Usage: some take it as "to see": so Huang Maocai (Song), for whom to see the plain is to see nothing but the Way.
+N: 素|ㄙㄨˋ|沒有染色的絲織品，比喻本來的樣子。《說文》：「素：白緻繒也。」河上公：「當抱素守真，不尚文飾也。」|Undyed silk: a figure for what one is before anything is added.
+N: 抱|ㄅㄠˋ|抱住、守住。|To hold in the arms, keep to.
+N: 樸|ㄆㄨˊ|沒有加工過的木材，跟第十五章一樣；比喻質樸。《說文》：「樸：木素也。」|Wood that has not been worked, as in chapter 15; a figure for simplicity.
+N: 厶|ㄙ|古今字：厶 → 私。為自己打算的心。教育部說「厶」是「私」的古字；《說文》的「私」本來是一種禾的名稱，後來都用它寫「公私」的「私」。王弼、河上公、傅奕本作「私」。|Older form: 厶 → 私. The thought of one's own interest. Usage: the dictionary calls 厶 the ancient character for 私, which was first the name of a grain. The Wang Bi, Heshang Gong and Fu Yi texts have 私.
+N: 寡欲|ㄍㄨㄚˇ ㄩˋ|使欲望減少；「少」和「寡」都是動詞。王弼、河上公、傅奕本沒有「而」；《莊子．山木》「少私而寡欲」正好也有。|To make desires few; 少 and 寡 are both verbs here. Usage: the Wang Bi, Heshang Gong and Fu Yi texts have no 而, but the Zhuangzi, "The Mountain Tree", has the same words with 而: 少私而寡欲.
+C: 王安石注意到說的是「少」，不是「沒有」：「不言無私而言少私，不言絶欲而言寡欲」。他認為這是一步一步來，先少私，才能無私。
+CE: Wang Anshi (Song) points out that the words are "little" and not "none": "it does not say 'have nothing private' but 'have little that is private'; it does not say 'cut off desire' but 'make desires few'". He takes this as going step by step: first less of what is private, and only then none.
+K: 厶。維基文庫當作缺字；1980年整理本印「私」；2014年整理本作「厶」，是「私」較早的寫法。帛書照片上這個字破損得很厲害，只剩零星筆畫，不能確定。今從2014年整理本，存疑。
+KE: Reading: 厶. Wikisource treats it as lost; the 1980 edition prints 私; the 2014 edition reads 厶, an older form of 私. On the silk photograph the character is badly damaged and only traces are left, so it cannot be settled. We follow the 2014 edition and mark it uncertain.

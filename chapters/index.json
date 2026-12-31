@@ -448,6 +448,48 @@
      "title": "大道廢",
      "title_en": "When the Way Is Laid Aside",
      "file": "chapters/laozi-18.json"
+    },
+    {
+     "id": "laozi19",
+     "order": 19,
+     "title": "絕聖棄知",
+     "title_en": "Something to Belong To",
+     "file": "chapters/laozi-19.json"
+    },
+    {
+     "id": "laozi20",
+     "order": 20,
+     "title": "絕學无憂",
+     "title_en": "Before the First Smile",
+     "file": "chapters/laozi-20.json"
+    },
+    {
+     "id": "laozi21",
+     "order": 21,
+     "title": "孔德之容",
+     "title_en": "An Image, a Something, an Essence",
+     "file": "chapters/laozi-21.json"
+    },
+    {
+     "id": "laozi24",
+     "order": 24,
+     "title": "炊者不立",
+     "title_en": "Leftover Food",
+     "file": "chapters/laozi-24.json"
+    },
+    {
+     "id": "laozi22",
+     "order": 22,
+     "title": "曲則全",
+     "title_en": "Curved, Then Whole",
+     "file": "chapters/laozi-22.json"
+    },
+    {
+     "id": "laozi23",
+     "order": 23,
+     "title": "希言自然",
+     "title_en": "Not the Whole Morning Through",
+     "file": "chapters/laozi-23.json"
     }
    ]
   },

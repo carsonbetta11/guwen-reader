@@ -1,0 +1,813 @@
+{
+ "id": "laozi22",
+ "order": 22,
+ "section": "道經",
+ "title": "曲則全",
+ "title_full": "曲則全（今本第二十二章）",
+ "title_en": "Curved, Then Whole",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）、1980年文物出版社《馬王堆漢墓帛書〔壹〕》和2014年中華書局《長沙馬王堆漢墓簡帛集成》逐字對校，有疑問時再看圖版照片。以甲本及想爾注本、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（汪、洼、𧝬、𦔻、幾、才等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。本章在帛書兩本裡都排在第二十四章後面，本書照帛書的次序。本章沒有補字。",
+  "commentary": "河上公《老子章句》、王弼《老子注》、《老子想爾注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《莊子．天下》，《淮南子》的〈道應〉、〈齊俗〉和〈詮言〉，《呂氏春秋．有度》：維基文庫。李榮《道德真經註》、蘇轍《道德真經註》、林希逸《道德真經口義》、彭耜《道德真經集註》（引王安石）：漢籍リポジトリ。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-31"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi22-001",
+   "paragraph": 1,
+   "text": "曲則全，汪則正；洼則盈，𧝬則新；少則得，多則惑。",
+   "chars": [
+    {
+     "c": "曲",
+     "zhuyin": "ㄑㄩ",
+     "pinyin": "qū"
+    },
+    {
+     "c": "則",
+     "zhuyin": "ㄗㄜˊ",
+     "pinyin": "zé"
+    },
+    {
+     "c": "全",
+     "zhuyin": "ㄑㄩㄢˊ",
+     "pinyin": "quán"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "汪",
+     "zhuyin": "ㄨㄤˇ",
+     "pinyin": "wǎng",
+     "lo": [
+      [
+       "通假",
+       "枉"
+      ]
+     ]
+    },
+    {
+     "c": "則",
+     "zhuyin": "ㄗㄜˊ",
+     "pinyin": "zé"
+    },
+    {
+     "c": "正",
+     "zhuyin": "ㄓㄥˋ",
+     "pinyin": "zhèng"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "洼",
+     "zhuyin": "ㄨㄚ",
+     "pinyin": "wā",
+     "lo": [
+      [
+       "異體字",
+       "窪"
+      ]
+     ]
+    },
+    {
+     "c": "則",
+     "zhuyin": "ㄗㄜˊ",
+     "pinyin": "zé"
+    },
+    {
+     "c": "盈",
+     "zhuyin": "ㄧㄥˊ",
+     "pinyin": "yíng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "𧝬",
+     "zhuyin": "ㄅㄧˋ",
+     "pinyin": "bì",
+     "lo": [
+      [
+       "異體字",
+       "敝"
+      ]
+     ]
+    },
+    {
+     "c": "則",
+     "zhuyin": "ㄗㄜˊ",
+     "pinyin": "zé"
+    },
+    {
+     "c": "新",
+     "zhuyin": "ㄒㄧㄣ",
+     "pinyin": "xīn"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "少",
+     "zhuyin": "ㄕㄠˇ",
+     "pinyin": "shǎo"
+    },
+    {
+     "c": "則",
+     "zhuyin": "ㄗㄜˊ",
+     "pinyin": "zé"
+    },
+    {
+     "c": "得",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "多",
+     "zhuyin": "ㄉㄨㄛ",
+     "pinyin": "duō"
+    },
+    {
+     "c": "則",
+     "zhuyin": "ㄗㄜˊ",
+     "pinyin": "zé"
+    },
+    {
+     "c": "惑",
+     "zhuyin": "ㄏㄨㄛˋ",
+     "pinyin": "huò"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "彎曲，就能保全；歪斜，就能端正；低窪，就能充滿；破舊，就能更新；少，就能得到；多，就會迷惑。",
+   "english": "Curved, then whole; crooked, then true; sunken, then full; worn, then new; with little, one gains; with much, one goes astray.",
+   "notes": [
+    {
+     "term": "則",
+     "zhuyin": "ㄗㄜˊ",
+     "pinyin": "zé",
+     "gloss": "就，連接前後兩半；六個都是。",
+     "gloss_en": "Then; all six."
+    },
+    {
+     "term": "汪",
+     "zhuyin": "ㄨㄤˇ",
+     "pinyin": "wǎng",
+     "gloss": "通假：汪 → 枉。彎曲、不直。讀ㄨㄤˇ，不讀ㄨㄤ。「汪」平常形容水深廣，跟「枉」聲音相近。兩種整理本都讀作「枉」；甲本和王弼、河上公、傅奕本作「枉」。《說文》：「枉：衺曲也。」",
+     "gloss_en": "Loan character: 汪 → 枉. Bent, crooked; read ㄨㄤˇ, not ㄨㄤ. Usage: 汪 \"broad and deep\", of water, is near in sound. Both modern editions read 枉, as do copy A and the Wang Bi, Heshang Gong and Fu Yi texts."
+    },
+    {
+     "term": "正",
+     "zhuyin": "ㄓㄥˋ",
+     "pinyin": "zhèng",
+     "gloss": "端正。傅奕、想爾注本和《淮南子．道應》也作「正」；王弼、河上公本作「直」。甲本寫「定」，兩種整理本讀作「正」。",
+     "gloss_en": "Upright, true. Usage: the Fu Yi and Xiang'er texts and the Huainanzi also have 正, the Wang Bi and Heshang Gong texts 直 \"straight\". Copy A writes 定, which both modern editions read as 正."
+    },
+    {
+     "term": "洼",
+     "zhuyin": "ㄨㄚ",
+     "pinyin": "wā",
+     "gloss": "異體字：洼 → 窪。低下、中間凹陷的地方。王弼、河上公、傅奕本作「窪」。河上公：「地窪下，水流之。」",
+     "gloss_en": "Variant form: 洼 → 窪. A hollow, low ground. Usage: the Wang Bi, Heshang Gong and Fu Yi texts have 窪. Heshang Gong: where the ground lies low, water flows to it."
+    },
+    {
+     "term": "盈",
+     "zhuyin": "ㄧㄥˊ",
+     "pinyin": "yíng",
+     "gloss": "充滿。",
+     "gloss_en": "Full."
+    },
+    {
+     "term": "𧝬",
+     "zhuyin": "ㄅㄧˋ",
+     "pinyin": "bì",
+     "gloss": "異體字：𧝬 → 敝。破舊。說明見第十五章。甲本和王弼、河上公、傅奕本作「敝」。",
+     "gloss_en": "Variant form: 𧝬 → 敝. Worn out. Usage: see chapter 15. Copy A and the Wang Bi, Heshang Gong and Fu Yi texts have 敝."
+    },
+    {
+     "term": "惑",
+     "zhuyin": "ㄏㄨㄛˋ",
+     "pinyin": "huò",
+     "gloss": "迷惑。河上公：「財多者，惑於所守，學多者，惑於所聞。」",
+     "gloss_en": "To be confused, go astray. Usage: Heshang Gong thinks of those with much wealth, or much learning."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這幾句說的是事物本來的道理，還是教人怎麼做？\n說是教人：河上公說「曲己從眾，不自專，則全其身也」，委屈自己，久了自然得到伸直。王弼把前四行一行一行配上第三句：不自己顯出聰明，就能保全；不自以為是，就能顯明；不誇耀，功勞就在；不自大，德就長久。《莊子．天下》說老聃「人皆求福，己獨曲全」，為的是「苟免於咎」，避免災禍，也是處世的方法。王安石說「方則易挫，曲以應之」。\n說是道理：王弼對最後一行說「自然之道亦猶樹也，轉多轉遠其根，轉少轉得其本」，像樹一樣，越多，離根越遠。想爾注拿月亮作比喻，「月謙先曲後全明」，再說到學道的人。蘇轍說聖人做事「必循理」，道理有時直、有時彎。\n林希逸說前四行「皆是設喻」，都是比喻，用來說明下面不自見、不爭的意思。\n帛書沒有主語，本書也不指明是物還是人。",
+   "disputed_note_en": "Do these lines state how things are by nature, or tell people what to do?\nAs advice: Heshang Gong says \"bend yourself and go with the many, do not insist on yourself, and you keep yourself whole\"; whoever gives way will in time be set straight. Wang Bi matches the first four lines one by one with the third sentence: not to show off one's clear sight is to be whole; not to think oneself right, to shine out; not to boast, to have the merit; not to be proud, to have lasting virtue. The Zhuangzi, \"All under Heaven\", says of Lao Dan that \"others all seek good fortune, he alone was bent and whole\", in order \"to escape blame\", which is also a way of living. Wang Anshi (Song): \"what is square is easily broken, so one answers by bending\".\nAs how things are: on the last line Wang Bi says \"the way of what is so of itself is like a tree: the more there is, the farther from its root; the less, the more it gets back to its base\". The Xiang'er commentary uses the moon, which \"is modest, first curved and afterward whole and bright\", and goes on to those who study the Way. Su Che (Song) says that the sage in acting \"always follows the pattern of things\", which is sometimes straight and sometimes bent.\nLin Xiyi (Song) says that the first four lines \"are all likenesses\", set up to make plain what follows on not looking at oneself and not contending.\nThe silk has no subject here, and this book does not say whether things or people are meant.",
+   "commentary": "《淮南子．道應》說，晉公子重耳流亡的時候，曹國的釐負羈送他食物和玉璧；後來重耳打敗曹國，下令軍隊不許進入釐負羈住的里巷。最後引「曲則全，枉則正」。",
+   "commentary_en": "The Huainanzi, \"Responses of the Way\", tells how Xi Fuji of Cao gave food and a jade disk to Chong'er, a prince of Jin in exile. When Chong'er later defeated Cao, he forbade his army to enter the ward where Xi Fuji lived. The story ends with \"curved, then whole; crooked, then true\".",
+   "textual_note": "𧝬。維基文庫作「敝」；1980年和2014年整理本都作「𧝬」（「敝」下加「衣」）。帛書照片太模糊，不能確定。今從兩種整理本，存疑。",
+   "textual_note_en": "Reading: 𧝬. Wikisource has 敝; the 1980 and 2014 editions both have 𧝬, 敝 over 衣 \"clothes\". The silk photograph is too blurred to settle it. We follow the two editions and mark the form uncertain."
+  },
+  {
+   "id": "laozi22-002",
+   "paragraph": 1,
+   "text": "是以𦔻人執一，以為天下牧。",
+   "chars": [
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "𦔻",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng",
+     "lo": [
+      [
+       "異體字",
+       "聖"
+      ]
+     ]
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "執",
+     "zhuyin": "ㄓˊ",
+     "pinyin": "zhí"
+    },
+    {
+     "c": "一",
+     "zhuyin": "ㄧ",
+     "pinyin": "yī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "牧",
+     "zhuyin": "ㄇㄨˋ",
+     "pinyin": "mù"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "因此聖人握住「一」，憑它做天下的牧人。",
+   "english": "And so the sage keeps hold of the One, and by it is herdsman to all under heaven.",
+   "notes": [
+    {
+     "term": "是以",
+     "zhuyin": "ㄕˋ ㄧˇ",
+     "pinyin": "shì yǐ",
+     "gloss": "因此。",
+     "gloss_en": "And so, for this reason."
+    },
+    {
+     "term": "𦔻人",
+     "zhuyin": "ㄕㄥˋ ㄖㄣˊ",
+     "pinyin": "shèng rén",
+     "gloss": "異體字：𦔻 → 聖。懂得道的最高統治者。說明見第二章。甲本寫「聲人」；王弼、河上公、傅奕本作「聖人」。",
+     "gloss_en": "Variant form: 𦔻 → 聖. The sage, one who rules by the Way. Usage: see chapter 2. Copy A writes 聲人; the Wang Bi, Heshang Gong and Fu Yi texts have 聖人."
+    },
+    {
+     "term": "執",
+     "zhuyin": "ㄓˊ",
+     "pinyin": "zhí",
+     "gloss": "握住。甲本也作「執」；王弼、河上公、想爾注本作「抱」，傅奕本作「袌」。第十章也說「抱一」。",
+     "gloss_en": "To grasp, keep hold of. Usage: copy A also has 執; the Wang Bi, Heshang Gong and Xiang'er texts have 抱 \"to hold in the arms\", Fu Yi's 袌. Chapter 10 has 抱一 too."
+    },
+    {
+     "term": "一",
+     "zhuyin": "ㄧ",
+     "pinyin": "yī",
+     "gloss": "「一」，跟第三十九章「得一」一樣。指什麼，見爭議說明。",
+     "gloss_en": "The One, as in chapter 39. Usage: what it stands for is disputed; see the dispute note."
+    },
+    {
+     "term": "以為",
+     "zhuyin": "ㄧˇ ㄨㄟˊ",
+     "pinyin": "yǐ wéi",
+     "gloss": "用它做。「以」後面省去的是「一」。",
+     "gloss_en": "By it, to be. Usage: what is left out after 以 is the One."
+    },
+    {
+     "term": "牧",
+     "zhuyin": "ㄇㄨˋ",
+     "pinyin": "mù",
+     "gloss": "放牧牲畜的人，比喻治理人民的人。《說文》：「牧：養牛人也。」教育部也有「治理」一義。1980年的整理者講成「法」，見爭議說明。",
+     "gloss_en": "A herdsman, a figure for one who has people in care. Usage: the 1980 edition takes it as \"model\"; see the dispute note."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這裡有兩個問題：是「牧」還是「式」？「一」是什麼？\n先說「牧」。帛書兩本都作「牧」。照平常的意思，是放牧的人，也就是治理天下的人。古書說「執一」，常接著說治理：《淮南子．齊俗》說「故聖王執一而勿失」，萬物和四方就都順服；〈詮言〉說「君執一則治」；《呂氏春秋．有度》說「執一而萬物治」。\n說是法式：王弼、河上公、傅奕、想爾注本作「式」。王弼說「式，猶則之也」，河上公說「式，法也」，是天下的準則。1980年的整理者認為「牧」在這裡也是「法」的意思，那麼兩種文字的意思就相同。\n再說「一」。王弼說「一，少之極也」，接著「少則得」說；想爾注說「一，道也」，李榮也這樣說；河上公說「聖人守一，乃知萬事」。林希逸說「一者虛也，無也，不足也」；蘇轍說「抱一者復性者也」，回到本性。\n本書照帛書的「牧」，取平常的意思；「一」照字面，不指明。",
+   "disputed_note_en": "There are two questions. Is it 牧 or 式? And what is the One?\nFirst, 牧. Both silk copies have it. In its usual sense it is a herdsman, and so one who governs all under heaven. Where old books speak of \"holding to the One\", governing often follows: the Huainanzi, \"Equalizing Customs\", says \"so the sage kings hold to the One and do not lose it\", and all things and the four quarters submit; \"Explaining Words\" has \"when the ruler holds to the One, there is order\"; the Annals of Lü Buwei, \"Having Measure\", has \"hold to the One, and the ten thousand things are in order\".\nAs a standard: the Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts have 式. Wang Bi: \"式 is that they take it as their rule\"; Heshang Gong: \"式 is a model\". The editors of 1980 hold that 牧 is here also \"model\"; the two wordings then mean the same.\nNext, the One. Wang Bi says \"the One is the utmost of fewness\", going on from \"with little, one gains\". The Xiang'er commentary says \"the One is the Way\", and so does Li Rong (Tang). Heshang Gong: \"the sage keeps to the One, and so knows the ten thousand affairs\". Lin Xiyi (Song): \"the One is emptiness, is not having, is not being enough\"; Su Che (Song): \"to hold to the One is to go back to one's nature\".\nThis book keeps to the silk's 牧 in its usual sense, and says \"the One\" without explaining it further."
+  },
+  {
+   "id": "laozi22-003",
+   "paragraph": 2,
+   "text": "不自視故章，不自見也故明；不自伐故有功，弗矜故能長。",
+   "chars": [
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "自",
+     "zhuyin": "ㄗˋ",
+     "pinyin": "zì"
+    },
+    {
+     "c": "視",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì",
+     "lo": [
+      [
+       "或通假",
+       "示"
+      ]
+     ]
+    },
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "章",
+     "zhuyin": "ㄓㄤ",
+     "pinyin": "zhāng",
+     "lo": [
+      [
+       "古今字",
+       "彰"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "自",
+     "zhuyin": "ㄗˋ",
+     "pinyin": "zì"
+    },
+    {
+     "c": "見",
+     "zhuyin": "ㄐㄧㄢˋ",
+     "pinyin": "jiàn"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "明",
+     "zhuyin": "ㄇㄧㄥˊ",
+     "pinyin": "míng"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "自",
+     "zhuyin": "ㄗˋ",
+     "pinyin": "zì"
+    },
+    {
+     "c": "伐",
+     "zhuyin": "ㄈㄚ",
+     "pinyin": "fā"
+    },
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "功",
+     "zhuyin": "ㄍㄨㄥ",
+     "pinyin": "gōng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "弗",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "矜",
+     "zhuyin": "ㄐㄧㄣ",
+     "pinyin": "jīn"
+    },
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "能",
+     "zhuyin": "ㄋㄥˊ",
+     "pinyin": "néng"
+    },
+    {
+     "c": "長",
+     "zhuyin": "ㄔㄤˊ",
+     "pinyin": "cháng"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "不顯示自己，所以彰顯；不看自己，所以看得明白；不誇耀自己，所以有功勞；不抬高自己，所以能夠長久。",
+   "english": "There is no putting oneself on show, and so one shines out; no looking at oneself, and so one sees clearly; no praising oneself, and so one has merit; no making oneself great, and so one is able to last.",
+   "notes": [
+    {
+     "term": "視",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì",
+     "gloss": "或通假：視 → 示。給人看、顯示。說明見第二十四章；帛書的第二十四章在本章前面。王弼、河上公、傅奕、想爾注本作「自是」。",
+     "gloss_en": "Possible loan: 視 → 示. To show. Usage: see chapter 24, which comes before this one on the silk. The received texts have 自是 \"to think oneself right\"."
+    },
+    {
+     "term": "章",
+     "zhuyin": "ㄓㄤ",
+     "pinyin": "zhāng",
+     "gloss": "古今字：章 → 彰。明顯、顯揚。說明見第二十四章。",
+     "gloss_en": "Older form: 章 → 彰. To stand out. Usage: see chapter 24."
+    },
+    {
+     "term": "見",
+     "zhuyin": "ㄐㄧㄢˋ",
+     "pinyin": "jiàn",
+     "gloss": "看。讀ㄐㄧㄢˋ，跟第二十四章一樣；也有人讀ㄒㄧㄢˋ，見爭議說明。甲本把「明」和「章」對調了，作「不自見故章」；1980年的整理者認為是甲本抄錯，乙本是對的。",
+     "gloss_en": "To look at; read ㄐㄧㄢˋ, as in chapter 24. Usage: some read ㄒㄧㄢˋ; see the dispute note. Copy A has 明 and 章 the other way round, 不自見故章; the 1980 edition holds that its scribe crossed them, and that copy B is right."
+    },
+    {
+     "term": "伐",
+     "zhuyin": "ㄈㄚ",
+     "pinyin": "fā",
+     "gloss": "誇耀自己的功勞。",
+     "gloss_en": "To boast of one's merit."
+    },
+    {
+     "term": "弗矜",
+     "zhuyin": "ㄈㄨˊ ㄐㄧㄣ",
+     "pinyin": "fú jīn",
+     "gloss": "不自大。「弗」是不；前三行說「不自」，這一行沒有「自」，意思一樣。甲本也作「弗矜」；王弼、河上公、傅奕本作「不自矜」。",
+     "gloss_en": "Not to think oneself great. Usage: the other three lines have 不自; this one has 弗, without 自, in the same sense. Copy A also has 弗矜, the Wang Bi, Heshang Gong and Fu Yi texts 不自矜."
+    },
+    {
+     "term": "長",
+     "zhuyin": "ㄔㄤˊ",
+     "pinyin": "cháng",
+     "gloss": "長久。河上公：「故能久不危。」",
+     "gloss_en": "To last long. Usage: so Heshang Gong."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "第一行是「示」還是「是」，第二行的「見」是看還是顯露，跟第二十四章是同樣的問題，詳細見那裡。這裡只說注家在本章的話。\n說「見」是看：河上公說「聖人不以其目視千里之外也，乃因天下之目以視，故能明達也」，不靠自己的眼睛，借天下人的眼睛來看；蘇轍說「目不自見，故能見物，鏡不自照，故能照物」。\n說「見」是顯露：陸德明音「賢遍反」；想爾注說「有功不多，不見德能也」。\n第一行，河上公本作「自是」，他說「聖人不自以為是而非人，故能彰顯於世」。\n本書跟第二十四章一致：「示」和「看」。",
+   "disputed_note_en": "Whether the first line is \"show\" or \"think right\", and whether 見 in the second is \"look\" or \"display\", is the same question as in chapter 24, where it is set out in full. Here are only the commentators' words on this chapter.\n見 as \"to see\": Heshang Gong says \"the sage does not look a thousand li away with his own eyes, but uses the eyes of all under heaven to look, and so can see clearly and far\". Su Che (Song): \"the eye does not see itself, and so can see things; the mirror does not reflect itself, and so can reflect things\".\n見 as \"to display\": Lu Deming gives the reading ㄒㄧㄢˋ, and the Xiang'er commentary has \"having merit, they do not make much of it, and do not display their virtue and ability\".\nOn the first line, where his text has 自是, Heshang Gong says \"the sage does not think himself right and others wrong, and so can shine out in the world\".\nThis book keeps the same readings as in chapter 24, \"show\" and \"look\".",
+   "commentary": "這四行跟第二十四章「自視者不章」四行正好反過來。河上公說做到的是聖人；王弼把它們跟本章開頭的四行一一相配。",
+   "commentary_en": "These four lines are the four lines of chapter 24, \"Those who put themselves on show do not shine out\", turned round. For Heshang Gong it is the sage who does this. Wang Bi matches the lines one by one with the first four of this chapter."
+  },
+  {
+   "id": "laozi22-004",
+   "paragraph": 2,
+   "text": "夫唯不爭，故莫能與之爭。",
+   "chars": [
+    {
+     "c": "夫",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "唯",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "爭",
+     "zhuyin": "ㄓㄥ",
+     "pinyin": "zhēng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "莫",
+     "zhuyin": "ㄇㄛˋ",
+     "pinyin": "mò"
+    },
+    {
+     "c": "能",
+     "zhuyin": "ㄋㄥˊ",
+     "pinyin": "néng"
+    },
+    {
+     "c": "與",
+     "zhuyin": "ㄩˇ",
+     "pinyin": "yǔ"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "爭",
+     "zhuyin": "ㄓㄥ",
+     "pinyin": "zhēng"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "正因為不爭，所以沒有人能和他爭。",
+   "english": "Just because there is no contending, no one is able to contend with such a one.",
+   "notes": [
+    {
+     "term": "夫唯",
+     "zhuyin": "ㄈㄨˊ ㄨㄟˊ",
+     "pinyin": "fú wéi",
+     "gloss": "正因為，跟後面的「故」配合。「夫」讀ㄈㄨˊ。",
+     "gloss_en": "Just because. Usage: pairs with 故 \"so\"; 夫 is read ㄈㄨˊ."
+    },
+    {
+     "term": "莫",
+     "zhuyin": "ㄇㄛˋ",
+     "pinyin": "mò",
+     "gloss": "沒有人。甲本也沒有「天下」；王弼、河上公、傅奕本作「天下莫能與之爭」。第六十六章末尾也有這個意思。",
+     "gloss_en": "No one. Usage: copy A has no 天下 either; the Wang Bi, Heshang Gong and Fu Yi texts have 天下莫能與之爭, \"no one under heaven\". The end of chapter 66 has the same thought."
+    },
+    {
+     "term": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "gloss": "他，不爭的人。",
+     "gloss_en": "Such a one, who does not contend."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "《淮南子．道應》講趙襄子攻打中牟，城牆自己塌了，他卻鳴金退兵，說「君子不乘人於利，不迫人於險」，要等對方修好城再打；中牟聽了，就投降了。最後引這一句。",
+   "commentary_en": "The Huainanzi, \"Responses of the Way\", tells how Zhao Xiangzi attacked Zhongmou. When its wall fell down by itself he sounded the retreat: \"A gentleman does not take advantage of others when things favor him, nor press them when they are in danger\". They were to rebuild it first. Hearing this, Zhongmou surrendered. The story ends with this line."
+  },
+  {
+   "id": "laozi22-005",
+   "paragraph": 2,
+   "text": "古之所胃曲全者，幾語才？誠全歸之。",
+   "chars": [
+    {
+     "c": "古",
+     "zhuyin": "ㄍㄨˇ",
+     "pinyin": "gǔ"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "所",
+     "zhuyin": "ㄙㄨㄛˇ",
+     "pinyin": "suǒ"
+    },
+    {
+     "c": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "br": "half",
+     "lo": [
+      [
+       "通假",
+       "謂"
+      ]
+     ]
+    },
+    {
+     "c": "曲",
+     "zhuyin": "ㄑㄩ",
+     "pinyin": "qū"
+    },
+    {
+     "c": "全",
+     "zhuyin": "ㄑㄩㄢˊ",
+     "pinyin": "quán"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "幾",
+     "zhuyin": "ㄑㄧˇ",
+     "pinyin": "qǐ",
+     "lo": [
+      [
+       "或通假",
+       "豈"
+      ]
+     ]
+    },
+    {
+     "c": "語",
+     "zhuyin": "ㄩˇ",
+     "pinyin": "yǔ"
+    },
+    {
+     "c": "才",
+     "zhuyin": "ㄗㄞ",
+     "pinyin": "zāi",
+     "lo": [
+      [
+       "通假",
+       "哉"
+      ]
+     ]
+    },
+    {
+     "c": "？",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "誠",
+     "zhuyin": "ㄔㄥˊ",
+     "pinyin": "chéng"
+    },
+    {
+     "c": "全",
+     "zhuyin": "ㄑㄩㄢˊ",
+     "pinyin": "quán"
+    },
+    {
+     "c": "歸",
+     "zhuyin": "ㄍㄨㄟ",
+     "pinyin": "guī"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "古時候所說的「曲全」，難道只是說說的話嗎？確實保全，歸於它。",
+   "english": "What they of old called \"curved and whole\": can it be only talk? Whole in truth, and the return is to that.",
+   "notes": [
+    {
+     "term": "所胃",
+     "zhuyin": "ㄙㄨㄛˇ ㄨㄟˋ",
+     "pinyin": "suǒ wèi",
+     "gloss": "通假：胃 → 謂。所說的。王弼、河上公、傅奕本作「所謂」。",
+     "gloss_en": "Loan character: 胃 → 謂. What is called. Usage: the Wang Bi, Heshang Gong and Fu Yi texts have 所謂."
+    },
+    {
+     "term": "曲全",
+     "zhuyin": "ㄑㄩ ㄑㄩㄢˊ",
+     "pinyin": "qū quán",
+     "gloss": "本章開頭「曲則全」的縮寫。甲本這裡也沒有「則」；王弼、河上公、傅奕本作「曲則全」。《莊子．天下》說老聃「己獨曲全」。",
+     "gloss_en": "Short for 曲則全 \"curved, then whole\" at the head of the chapter. Usage: the Wang Bi, Heshang Gong and Fu Yi texts have the full 曲則全. The Zhuangzi, \"All under Heaven\", uses 曲全 of Lao Dan."
+    },
+    {
+     "term": "幾",
+     "zhuyin": "ㄑㄧˇ",
+     "pinyin": "qǐ",
+     "gloss": "或通假：幾 → 豈。難道，表示反問。讀ㄑㄧˇ，不讀ㄐㄧ。2014年的整理者說一般這樣讀；王弼、河上公、傅奕、想爾注本作「豈」。教育部「幾」也有「豈」一義，讀ㄐㄧ。1980年的整理者照本字講，見爭議說明。",
+     "gloss_en": "Possible loan: 幾 → 豈. Can it be that …?, in a rhetorical question; read ㄑㄧˇ, not ㄐㄧ. Usage: so it is generally read, according to the 2014 edition, and the received texts have 豈. The dictionary lists this sense of 幾 too, with the reading ㄐㄧ. The 1980 edition takes the character as written; see the dispute note."
+    },
+    {
+     "term": "語",
+     "zhuyin": "ㄩˇ",
+     "pinyin": "yǔ",
+     "gloss": "話。王弼、河上公本作「虛言」，想爾注本作「虛語」，都有「虛」，是空話；帛書沒有。",
+     "gloss_en": "Words, talk. Usage: the Wang Bi and Heshang Gong texts have 虛言 and the Xiang'er text 虛語, \"empty words\"; the silk has no 虛 \"empty\"."
+    },
+    {
+     "term": "才",
+     "zhuyin": "ㄗㄞ",
+     "pinyin": "zāi",
+     "gloss": "通假：才 → 哉。句末語氣詞，「嗎」。讀ㄗㄞ，不讀ㄘㄞˊ。王弼、河上公、傅奕本作「哉」。",
+     "gloss_en": "Loan character: 才 → 哉. A final particle, here in a question; read ㄗㄞ, not ㄘㄞˊ. Usage: the Wang Bi, Heshang Gong and Fu Yi texts have 哉."
+    },
+    {
+     "term": "誠",
+     "zhuyin": "ㄔㄥˊ",
+     "pinyin": "chéng",
+     "gloss": "確實、真正。河上公：「誠，實也。」",
+     "gloss_en": "Truly, in fact."
+    },
+    {
+     "term": "歸之",
+     "zhuyin": "ㄍㄨㄟ ㄓ",
+     "pinyin": "guī zhī",
+     "gloss": "歸於它。誰歸、歸到哪裡，原文沒有說，見爭議說明。傅奕本也作「誠全歸之」；王弼、河上公本多一個「而」。",
+     "gloss_en": "To return to it. Usage: who returns, and to what, is not said; see the dispute note. Fu Yi's text also has 誠全歸之; the Wang Bi and Heshang Gong texts add 而."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這裡有兩個問題：「幾語才」是反問，還是「重要的話」？「歸之」是誰歸到哪裡？\n先說「幾語才」。當作反問「豈語哉」：難道只是話嗎？王弼、河上公本作「豈虛言哉」，河上公說「此言非虛妄也」。難處是帛書沒有「虛」字，要靠讀者補上「只是」。\n當作「幾語」：1980年的整理者照本字講，「幾」讀ㄐㄧ，是緊要、精微，這樣就是「重要的話啊」，不必補「虛」；但是本書查過的注家都沒有這樣講。\n再說「歸之」。河上公說「實其肌體，歸之於父母，無有傷害也」，是把完整的身體還給父母。林希逸說「天地之與我無所欠闕，我但當全而歸之耳」，天地給我的沒有欠缺，我也完整地還回去。蘇轍說「物我兼全而歸復於性」，回到本性。李榮說「誠全歸身」，是保全真的歸到自己身上。王弼沒有解釋。\n本書的「幾」依通行的讀法讀「豈」；「歸之」照字面，不指明。",
+   "disputed_note_en": "There are two questions. Is 幾語才 a rhetorical question, or \"words that matter\"? And who returns, and to what, in 歸之?\nFirst, 幾語才. As a question, 豈語哉: can it be only talk? The Wang Bi and Heshang Gong texts have 豈虛言哉, and Heshang Gong says \"these words are not empty or false\". The difficulty is that the silk has no 虛 \"empty\", and the reader has to supply \"only\".\nAs 幾語: the editors of 1980 take the character as written, read ㄐㄧ, \"crucial, subtle\"; it is then \"words that matter!\", and no \"empty\" needs to be supplied. But none of the commentators we have looked at take it so.\nNext, 歸之. Heshang Gong: \"they keep the body sound and return it to father and mother without any harm\". Lin Xiyi (Song): \"heaven and earth gave me nothing short of whole, and I have only to return it whole\". Su Che (Song): \"things and self are both whole and go back to their nature\". Li Rong (Tang): \"wholeness truly comes home to oneself\". Wang Bi gives no comment.\nThis book follows the usual reading, 豈, for 幾. It translates 歸之 as it stands and does not say who returns, or to what."
+  }
+ ],
+ "paragraph_count": 2
+}

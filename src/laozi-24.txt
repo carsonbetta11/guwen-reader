@@ -1,0 +1,92 @@
+# 老子・德道經 第二十四章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 炊者不立。
+Z: ㄔㄨㄟ ㄓㄜˇ ㄅㄨˋ ㄌㄧˋ
+B: 用力吹氣的人，站不住。
+E: Those who strain to blow out their breath do not stay standing.
+N: 炊|ㄔㄨㄟ|或通假：炊 → 吹。呼氣，這裡可能指一種呼吸的鍛鍊。「炊」平常是燒火煮飯，跟「吹」同音。1980年的整理者這樣推測，但是不能確定。甲本也寫「炊」。最多人知道的文字是「企者不立」，「企」是踮起腳跟，見爭議說明。|Possible loan: 炊 → 吹. To blow out breath, perhaps as an exercise. Usage: 炊 "to cook" has the same sound as 吹. This is a guess of the 1980 edition and is not certain. Copy A also has 炊. The wording most people know is 企者不立, where 企 is "to stand on tiptoe"; see the dispute note.
+N: 者|ㄓㄜˇ|……的人。|One who.
+N: 立|ㄌㄧˋ|站住。河上公講成在世上「立身」。|To stand, keep standing. Usage: Heshang Gong takes it as making one's stand in life.
+D: 第一個字是什麼意思？
+D: 帛書兩本都作「炊」。1980年的整理者懷疑它就是「吹」，是古人鍛鍊呼吸的一種方法。想爾注本雖然不是「炊」，也講呼吸：「喘者不久」，注說「用氣喘息，不合清靜，不可久也」。
+D: 王弼、傅奕本作「企」，河上公、司馬光、蘇轍、林希逸本作「跂」。《說文》：「企：舉踵也」，是抬起腳跟。林希逸說「跂而立則不能久」；蘇轍說人本來能站，嫌站得不夠，加上踮腳，反而站不住。王弼說「物尚進則失安」，河上公說「跂，進也」，是貪求往上爬。這些本子都接著「跨者不行」，跨大步的人走不了，一個說站，一個說走，正好成對。也有人把帛書的「炊」讀作「企」或「跂」。
+D: 帛書兩本都沒有「跨者不行」。1980年的整理者認為是漏掉了，2014年的整理者認為是後來加上的。
+D: 2014年的整理者提到前面兩種讀法，覺得都不能使人信服；也提到有人猜是煮飯的「炊」：守著灶火的人是不站的。
+D: 本書讀作「吹」，因為它跟「炊」同音，1980年的整理者這樣推測，想爾注也講呼吸；但是這一點不能確定。「跨者不行」帛書沒有，所以不補。
+DE: What does the first word mean?
+DE: Both silk copies have 炊. The editors of 1980 suspect that it is 吹, a way of exercising the breath in ancient times. The Xiang'er text does not have 炊, but it speaks of breath too: 喘者不久 "one who pants does not last", with the comment "to use the breath in panting does not agree with being clear and still, and cannot last".
+DE: The Wang Bi and Fu Yi texts have 企, the Heshang Gong, Sima Guang, Su Che and Lin Xiyi texts 跂. The Shuowen explains 企 as "to raise the heels". Lin Xiyi (Song): "standing on tiptoe, one cannot last long". Su Che (Song) says that people can stand by nature; finding this not enough they add tiptoe to it, and then can no longer stand. Wang Bi: "when things set store by pressing forward, they lose their rest"; Heshang Gong: "跂 is to press forward", out of greed to climb. All these texts go on with 跨者不行, "one who straddles does not walk": one line on standing and one on walking, a neat pair. Some also read the silk's 炊 as 企 or 跂.
+DE: Neither silk copy has 跨者不行. The editors of 1980 think that it fell out, those of 2014 that it was added later.
+DE: The editors of 2014 mention the first two readings and find neither convincing. They also mention a guess that it is the 炊 of cooking: one who tends the stove does not stand.
+DE: This book reads 吹, because it has the same sound as 炊, the editors of 1980 suspect it, and the Xiang'er commentary also speaks of breath; but this is not certain. 跨者不行 is not on the silk and is not supplied.
+
+---
+T: 自視者不章，=自見者不明；/自伐者无功，=自矜者不長。
+Z: ㄗˋ ㄕˋ ㄓㄜˇ ㄅㄨˋ ㄓㄤ ㄗˋ ㄐㄧㄢˋ ㄓㄜˇ ㄅㄨˋ ㄇㄧㄥˊ ㄗˋ ㄈㄚ ㄓㄜˇ ㄨˊ ㄍㄨㄥ ㄗˋ ㄐㄧㄣ ㄓㄜˇ ㄅㄨˋ ㄔㄤˊ
+B: 自己顯示自己的人，不會彰顯；自己看自己的人，看不明白；自己誇耀自己的人，沒有功勞；自己抬高自己的人，不能長久。
+E: Those who put themselves on show do not shine out; those who look at themselves do not see clearly; those who praise themselves have no merit; those who make themselves great do not last.
+N: 自|ㄗˋ|自己對自己。放在動詞前面，又是主語、又是賓語；四個都是。|Oneself. Usage: before a verb it is subject and object at once: "oneself … oneself"; all four.
+N: 視|ㄕˋ|或通假：視 → 示。給人看、顯示。兩種整理本都讀作「示」；教育部「視」也有「顯示」一義，說通「示」。照本字講是「看自己」，就跟下一行的「見」差不多。王弼、河上公、傅奕、想爾注本作「自是」，自以為對。|Possible loan: 視 → 示. To show. Usage: both modern editions read 示, and the dictionary lists this use of 視. As written it would be "to look at oneself", much like 見 in the next line. The received texts have 自是 "to think oneself right".
+N: 章|ㄓㄤ|古今字：章 → 彰。明顯、顯揚。「章」有花紋、標記的意思，引申為顯明，後來寫作「彰」。2014年的整理者讀作「彰」；王弼、河上公、傅奕本作「彰」。甲本也作「章」。|Older form: 章 → 彰. To stand out, be evident. Usage: 章 "pattern, mark" came to mean "plain to see", later written 彰. The 2014 edition reads 彰, which the Wang Bi, Heshang Gong and Fu Yi texts have. Copy A also has 章.
+N: 見|ㄐㄧㄢˋ|看。讀ㄐㄧㄢˋ；也有人讀ㄒㄧㄢˋ，顯露，見爭議說明。|To see; read ㄐㄧㄢˋ. Usage: some read ㄒㄧㄢˋ "to show"; see the dispute note.
+N: 伐|ㄈㄚ|誇耀自己的功勞，不是攻打。教育部有「自誇」一義。河上公說是「自伐取其功美」，把功勞拿來算自己的。|To boast of one's merit; not "to attack". Usage: Heshang Gong: to take the credit for oneself.
+N: 无|ㄨˊ|異體字：无 → 無。沒有。《莊子．山木》也說「自伐者无功，功成者墮，名成者虧」。|Variant form: 无 → 無. To have no. Usage: the Zhuangzi, "The Mountain Tree", has the same words: "Those who praise themselves have no merit."
+N: 矜|ㄐㄧㄣ|驕傲、自以為了不起。河上公在第二十二章說「矜，大也」。|To be proud, think oneself great. Usage: Heshang Gong, on chapter 22: 矜 is "great".
+N: 長|ㄔㄤˊ|長久。讀ㄔㄤˊ，不讀ㄓㄤˇ。河上公：「不可以長久。」|Long, lasting; read ㄔㄤˊ, not ㄓㄤˇ. Usage: so Heshang Gong.
+D: 這裡有兩個問題：第一行是「自示」還是「自是」？「自見」是看自己，還是顯露自己？第二十二章第三句有同樣的問題。
+D: 先說第一行。帛書兩本都作「自視」；兩種整理本讀作「示」，是把自己顯示給人看，正好跟「彰顯」相對。王弼、河上公、傅奕、想爾注本作「自是」，河上公說「自以為是而非人，眾共蔽之」，自以為對，大家就遮掩他，使他不能顯揚。
+D: 再說「見」。說是看：河上公說「人自見其形容以為好，自見其所行以為應道」，不知道自己又醜又鄙陋，所以不明白。第二十二章蘇轍說「目不自見，故能見物」，眼睛看不見自己，才能看見東西。
+D: 說是顯露：陸德明在第二十二章的「自見」注「賢遍反」，讀ㄒㄧㄢˋ；想爾注在第二十二章說「不見德能也」，是不顯露自己的德和才能。這樣講，第一行讀「示」的話，兩行意思就很接近。
+D: 《韓非子．喻老》說「自見之謂明」，看得見自己才叫明，跟這裡的話好像相反；但那是解釋第三十三章的，可以證明「自見」能當「看自己」講，不能決定這一句。
+D: 本書取「示」和「看」，因為這樣兩行各說一件事：顯示和彰顯，看和看得明白。
+DE: There are two questions. Is the first line "show oneself" or "think oneself right"? And is 自見 to look at oneself, or to display oneself? The third sentence of chapter 22 has the same questions.
+DE: Take the first line. Both silk copies have 自視; both modern editions read 示, to put oneself on show, which answers to "shine out". The Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts have 自是. Heshang Gong: "They think themselves right and others wrong, and all together cover them over", so that they cannot shine out.
+DE: Next, 見. As "to see": Heshang Gong says "people look at their own looks and think them fine, look at what they themselves do and think that it answers to the Way", and do not know how ugly and low they are, and so they are not clear. On chapter 22 Su Che (Song) says "the eye does not see itself, and so it can see things".
+DE: As "to show": on 自見 in chapter 22 Lu Deming gives the reading ㄒㄧㄢˋ, and the Xiang'er commentary there has "not displaying virtue and ability". On this view, if 示 is read in the first line, the two lines come close to each other in sense.
+DE: The Han Feizi, "Illustrating Laozi", has "to see oneself is what is called clear", which seems to say the opposite. But that explains chapter 33. It shows that 自見 can mean "to see oneself", and does not decide this line.
+DE: This book takes "show" in the first line and "look" in the second, because each line then has its own matter: showing and shining out, looking and seeing clearly.
+
+@p2
+T: 亓在道也，~曰𥺌食贅行。
+Z: ㄑㄧˊ ㄗㄞˋ ㄉㄠˋ ㄧㄝˇ ㄩㄝ ㄩˊ ㄕˊ ㄓㄨㄟˋ ㄒㄧㄥˋ
+B: 這些從道來看，叫做吃剩的食物、多餘的行為。
+E: By the measure of the Way, these are called leftover food and conduct like a growth on the skin.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。這些，指上面幾種做法。|Variant form: 亓 → 其. These, the ways of acting named above.
+N: 在道|ㄗㄞˋ ㄉㄠˋ|對道來說、從道來看。王弼：「其唯於道而論之。」河上公說是「在治國之道」，用來治國。|From the side of the Way. Usage: so Wang Bi; for Heshang Gong it is "in the way of governing a state".
+N: 𥺌|ㄩˊ|異體字：𥺌 → 餘。剩下的。「餘」的「食」旁換成了「米」旁。教育部辭典沒有這個字形。甲本和王弼、河上公、傅奕本作「餘」。|Variant form: 𥺌 → 餘. Left over. Usage: 餘 with 米 "grain" in place of 食 "food"; this form is not in the dictionary. Copy A and the Wang Bi, Heshang Gong and Fu Yi texts have 餘.
+N: 贅|ㄓㄨㄟˋ|皮膚上多長出來的肉，引申為多餘。河上公卻說「贅，貪也」。|A growth on the skin, and so "superfluous". Usage: Heshang Gong takes it as "greedy".
+N: 行|ㄒㄧㄥˋ|或通假：行 → 形。本書照本字講：行為。讀ㄒㄧㄥˋ，不讀ㄒㄧㄥˊ；陸德明音「下孟反」。林希逸用「形」（身體）來解釋，見爭議說明。|Possible loan: 行 → 形. This book takes it as written: conduct; read ㄒㄧㄥˋ, not ㄒㄧㄥˊ. Usage: Lin Xiyi (Song) explains it as 形 "the body"; see the dispute note.
+D: 「贅行」是什麼？
+D: 說是行為：王弼說「若郤至之行，盛饌之餘也」，郤至是晉國誇耀自己功勞的大夫；本來有功，自己誇耀，就變成多餘的贅肉。陸德明的注音也是「行為」的「行」。河上公也說是行為，但是「贅」講成貪：這種人治國，每天多收俸祿和食物，是「貪行」。
+D: 說是身體：林希逸說「食之餘棄，形之贅疣」，是身體上的贅肉。蘇轍也拿身體作比喻：「譬如四體適完則已，有贅則累」。這樣「餘食」和「贅形」都是具體的東西，對得很整齊；但是要把「行」當作「形」。
+D: 想爾注本是「餟行」，講成祭祀：天的正法「不在祭餟禱祠也」。
+D: 本書的「行」依王弼，取行為。
+DE: What is 贅行?
+DE: As conduct: Wang Bi says "like the conduct of Xi Zhi, the leavings of a rich feast". Xi Zhi was a great officer of Jin who bragged of his deeds; there was merit in them, but by his boasting they turned into a superfluous growth. Lu Deming's reading is also that of 行 "conduct". Heshang Gong too takes it as conduct, but 贅 as greed: when such people govern a state, they daily levy more pay and food, and this is "greedy conduct".
+DE: As the body: Lin Xiyi (Song) has "the discarded leavings of food, the warts and growths of the body". Su Che (Song) also uses the body as a comparison: "as with the four limbs: once they are whole, that is enough, and any growth on them is a burden". "Leftover food" and "a body with growths" are then both concrete things and match neatly; but 行 has to stand for 形.
+DE: The Xiang'er text has 餟行 and takes it of sacrifices: heaven's right law is "not in offerings and prayers".
+DE: This book follows Wang Bi in taking 行 as conduct.
+K: 𥺌。維基文庫作「餘」；1980年和2014年整理本都作「𥺌」（「米」和「余」）。帛書照片上清楚。
+KE: Reading: 𥺌. Wikisource has 餘; the 1980 and 2014 editions both have 𥺌, 米 "rice" with 余. It is clear on the silk photograph.
+
+---
+T: 物或亞之，/故有欲者弗居。
+Z: ㄨˋ ㄏㄨㄛˋ ㄨˋ ㄓ ㄍㄨˋ ㄧㄡˇ ㄩˋ ㄓㄜˇ ㄈㄨˊ ㄐㄩ
+B: 萬物當中有的厭惡它，所以有欲望的人不停留在那裡。
+E: Among all beings there are some who hate it, and so one who has desires does not stay there.
+N: 物|ㄨˋ|萬物，也包括人。|Things, all beings, people included.
+N: 或|ㄏㄨㄛˋ|有的、有些。河上公說「無有不畏惡之者」，沒有不害怕、不厭惡的，說得更重。|Some. Usage: Heshang Gong puts it more strongly: there are none who do not dread and hate them.
+N: 亞|ㄨˋ|通假：亞 → 惡。厭惡。讀ㄨˋ，不讀ㄧㄚˋ，跟第四十二章一樣。兩種整理本這樣讀；甲本和王弼、河上公本作「惡」，陸德明音「烏路反」。|Loan character: 亞 → 惡. To hate; read ㄨˋ, not ㄧㄚˋ, as in chapter 42. Usage: so both modern editions; copy A and the Wang Bi and Heshang Gong texts have 惡.
+N: 欲|ㄩˋ|欲望。王弼、河上公、傅奕、想爾注本作「道」，意思很不同，見爭議說明。|Desire. Usage: the received texts have 道 "the Way", a very different sense; see the dispute note.
+N: 弗居|ㄈㄨˊ ㄐㄩ|不停留、不處在那裡。「弗」是不，後面省去的賓語是上面那些做法。王弼、河上公、傅奕本作「不處」。|Not to stay there. Usage: 弗 is "not"; what is left out is the ways of acting named above. The Wang Bi, Heshang Gong and Fu Yi texts have 不處.
+D: 是「有欲者」還是「有道者」不停留？
+D: 作「有欲者」：帛書兩本。照字面，是有欲望的人也不停留在那裡。1980年的整理者把「居」講成積存：剩飯和贅肉，連貪心的人也不會留著。帛書第三十一章也有同樣的話。難處是，《老子》別的地方說到欲望，多半是要人減少，這裡卻拿有欲望的人來作例子。
+D: 作「有道者」：王弼、河上公、傅奕、想爾注本，注家解釋的都是這種文字。河上公說「有道之人不居其國也」，不住在那樣的國家；李榮說通達道理的人討厭這種做法，「故不處也」；林希逸說「有道者無迹」，剩的、贅的都是痕跡。這樣跟前面的「在道」接得很順。
+D: 本書照帛書的「有欲者」譯。
+DE: Is it "one who has desires" or "one who has the Way" who does not stay there?
+DE: "One who has desires" (有欲者): both silk copies. By the words, even those with desires do not stay with such things. The editors of 1980 take 居 as "to store up": leftover food and growths are what not even the greedy would keep. The silk has the same words in chapter 31. The difficulty is that elsewhere the Laozi mostly wants desires to be made fewer, while here someone with desires is the example.
+DE: "One who has the Way" (有道者): the Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts, and this is the wording that the commentators explain. Heshang Gong: "people who have the Way do not live in such a state". Li Rong (Tang) says that those who understand hate this kind of conduct "and so do not stay with it". Lin Xiyi (Song): "one who has the Way leaves no traces", and what is left over or superfluous is a trace. This follows smoothly on "by the measure of the Way".
+DE: This book translates the silk's 有欲者.

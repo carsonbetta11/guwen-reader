@@ -1,0 +1,238 @@
+# 老子・德道經 第二十章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 絕學无憂。
+Z: ㄐㄩㄝˊ ㄒㄩㄝˊ ㄨˊ ㄧㄡ
+B: 斷絕學習，就沒有憂慮。
+E: Be done with learning, and there is no worry.
+N: 絕|ㄐㄩㄝˊ|斷絕，跟第十九章的三個「絕」一樣。|To cut off, be done with, like the three 絕 of chapter 19.
+N: 學|ㄒㄩㄝˊ|學習。哪一種學，見爭議說明。|Learning. Usage: what kind is disputed; see the dispute note.
+N: 无|ㄨˊ|異體字：无 → 無。沒有。|Variant form: 无 → 無. To have no.
+D: 這裡有兩個問題：這一句屬於第十九章，還是第二十章？要斷絕的是哪一種學？
+D: 先說位置。王弼、河上公、想爾注和傅奕本都把它放在第二十章開頭；王弼和想爾注把它跟「唯之與阿」等句合在一起解釋。據2011年《郭店楚墓竹書》整理本，郭店竹簡裡這一章的開頭跟第十九章不在同一組，所以在那裡它不接著第十九章。另一種可能是把它當作第十九章的結尾，因為它跟那裡的三行一樣以「絕」開頭；不過本書查過的各本和注家都沒有這樣分。帛書乙本連續書寫，沒有分開的記號，兩種讀法都容得下。
+D: 再說「學」。說是所有求增加的學：王弼引第四十八章「為學者日益」，說學是「求益所能，而進其智者也」，沒有欲望就滿足了，何必求增加。林希逸說「學則離道矣」。
+D: 說是某一種學：河上公說是「不真，不合道文」的學；想爾注說「絕耶學，獨守道」。司馬光說學本來是「為求道」，丟了根本去追末節，「不若不學之無憂也」。蘇轍說「若夫聖人未嘗不學，而以道爲主」，憂慮來自學得多而沒有「一」來貫通。李榮說的是為了名利而學的人。
+D: 本書照帛書的字，只說「學」，不加限制；位置依通行的分章。
+DE: There are two questions. Does this line belong to chapter 19 or to chapter 20? And what kind of learning is to be cut off?
+DE: First, its place. The Wang Bi, Heshang Gong, Xiang'er and Fu Yi texts all have it at the head of chapter 20, and Wang Bi and the Xiang'er commentary explain it together with the lines on "yes" that follow. By the 2011 edition the opening of this chapter stands in another group of the Guodian slips than chapter 19, so that there it does not follow on chapter 19. It could also be taken as the close of chapter 19, because it opens with 絕 "cut off" like the three lines there; but none of the texts and commentators we have looked at divide it so. Copy B of the silk is written without a break or mark, and has room for either.
+DE: Next, 學. As all learning that seeks to add: Wang Bi cites chapter 48, "those who work at learning have more by the day", and says that learning is "seeking to add to what one can do and pushing forward one's cleverness"; if one were content without desires, why seek to add? Lin Xiyi (Song): "to learn is to leave the Way".
+DE: As one kind of learning: for Heshang Gong it is learning that is "not genuine and does not agree with the writings of the Way"; the Xiang'er commentary has "cut off crooked learning and keep only to the Way". Sima Guang (Song) says that learning is "for the sake of seeking the Way", and that if one drops the root and runs after the twigs, "it is better not to learn and be without worry". Su Che (Song): "As for the sage, he never fails to learn, but he takes the Way as the main thing"; worry comes from much learning with no One to run through it. Li Rong (Tang) speaks of those who learn for fame and profit.
+DE: This book keeps to the silk's word and says "learning" without narrowing it. For the place, it follows the usual division into chapters.
+
+---
+T: 唯與呵，=亓相去幾何？/美與亞，=亓相去何若？
+Z: ㄨㄟˇ ㄩˇ ㄏㄜ ㄑㄧˊ ㄒㄧㄤ ㄑㄩˋ ㄐㄧˇ ㄏㄜˊ ㄇㄟˇ ㄩˇ ㄜˋ ㄑㄧˊ ㄒㄧㄤ ㄑㄩˋ ㄏㄜˊ ㄖㄨㄛˋ
+B: 恭敬地答應一聲和大聲呵斥，它們相差多少？美和醜，它們相差又怎麼樣？
+E: From a respectful "yes" to an angry shout, how far is it? From the beautiful to the ugly, what would you say is the distance?
+N: 唯|ㄨㄟˇ|恭敬地答應的聲音，「是」。讀ㄨㄟˇ，不讀ㄨㄟˊ；陸德明音「遺癸反」。《說文》：「唯：諾也。」|A respectful "yes"; read ㄨㄟˇ, not ㄨㄟˊ.
+N: 呵|ㄏㄜ|或通假：呵 → 阿。本書照本字講：大聲呵斥。這裡不是語氣詞「啊」。甲本作「訶」，《說文》：「訶：大言而怒也。」1980年的整理者也這樣講。王弼、河上公、傅奕本作「阿」（ㄜ），是答應的聲音；想爾注本作「何」。見爭議說明。|Possible loan: 呵 → 阿. This book takes it as written: to shout angrily; not the exclamation 呵. Usage: copy A has 訶, which the Shuowen explains as loud, angry words, and the 1980 edition takes it so. The Wang Bi, Heshang Gong and Fu Yi texts have 阿 (ㄜ), a sound of answering, the Xiang'er text 何. See the dispute note.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。它們，指前面的一對；兩個都是。|Variant form: 亓 → 其. They, the pair just named; both times.
+N: 相去|ㄒㄧㄤ ㄑㄩˋ|相差、相隔。「去」是距離。|To be apart from each other. Usage: 去 is "to be distant".
+N: 亞|ㄜˋ|通假：亞 → 惡。醜，跟「美」相反。讀ㄜˋ，不讀ㄧㄚˋ，跟第二章一樣。傅奕、想爾注本作「美之與惡」；王弼、河上公本作「善之與惡」，是善和惡。|Loan character: 亞 → 惡. Ugly, the opposite of 美; read ㄜˋ, not ㄧㄚˋ, as in chapter 2. Usage: the Fu Yi and Xiang'er texts have 美之與惡; the Wang Bi and Heshang Gong texts 善之與惡, "good and bad".
+N: 何若|ㄏㄜˊ ㄖㄨㄛˋ|怎麼樣、到什麼程度。王弼、河上公本作「若何」。|Like what, how much. Usage: the Wang Bi and Heshang Gong texts have 若何.
+D: 這裡有兩個問題：「呵」是呵斥，還是答應的「阿」？這兩問的意思是相差很近，還是很遠？
+D: 先說「呵」。當作呵斥：1980年的整理者說「訶」是發怒的聲音，跟恭敬的「唯」相反，這樣跟下一行的美和醜一樣，是相反的一對。據2011年《郭店楚墓竹書》整理本，郭店竹簡的字，最早的整理者也讀作「呵」。
+D: 當作「阿」：河上公說「同為應對」，兩樣都是回答；林希逸說「唯阿皆諾也」。司馬光說「唯則為恭，阿則為慢」；李榮說有禮貌的回答是「唯」，粗野的是「阿」：都是答應，只差在恭敬和隨便。
+D: 再說遠近。說很近：王弼把唯和阿、美和惡並列，反問「相去何若」；司馬光說在有道的人看來「相去無幾」；蘇轍說聖人知道萬物「同出於性」，分別都不是真的。說很遠：想爾注把它當成正道和邪學的距離，「道生耶死，死屬地，生屬天，故極遠」。
+D: 本書照帛書的「呵」，兩問都保留問句，不替它回答。
+DE: There are two questions. Is 呵 an angry shout, or 阿, a way of answering? And do the two lines mean that the distance is small, or great?
+DE: First, 呵. As a shout: the editors of 1980 say that 訶 is the sound of anger, the opposite of the respectful 唯, so that the two are a pair of opposites like the beautiful and the ugly in the next line. By the 2011 edition the first editors of the Guodian slips also read the character there as 呵.
+DE: As 阿: Heshang Gong says "both are ways of answering", and Lin Xiyi (Song) "唯 and 阿 are both assent". Sima Guang (Song): "唯 is respectful, 阿 is offhand"; Li Rong (Tang) says that the polite answer is 唯 and the rustic one 阿. Both words are then answers, and differ only in how respectful they are.
+DE: Next, near or far. Near: Wang Bi puts 唯 and 阿, beautiful and ugly side by side and asks "how far apart are they?"; Sima Guang says that for one who has the Way "they are hardly apart"; Su Che (Song), that the sage knows the ten thousand things "all come from the one nature", and that the distinctions are not real. Far: the Xiang'er commentary takes it as the distance between the Way and crooked learning: "the Way is life and the crooked is death; death belongs to earth and life to heaven, and so they are extremely far apart".
+DE: This book keeps to the silk's 呵, and leaves both lines as questions without answering them.
+
+---
+T: 人之所畏，/亦不可以不畏人。
+Z: ㄖㄣˊ ㄓ ㄙㄨㄛˇ ㄨㄟˋ ㄧˋ ㄅㄨˋ ㄎㄜˇ ㄧˇ ㄅㄨˋ ㄨㄟˋ ㄖㄣˊ
+B: 人們所畏懼的人，也不可以不畏懼人。
+E: The one people are afraid of must be afraid of people too.
+N: 人之所畏|ㄖㄣˊ ㄓ ㄙㄨㄛˇ ㄨㄟˋ|人們所害怕的，這裡理解為人們所害怕的那個人。它是整句的主語。|That which people fear; here we understand the person whom people fear. Usage: the subject of the whole sentence.
+N: 亦|ㄧˋ|也：人怕這個人，這個人也要怕人。王弼、河上公、傅奕本沒有這個字。|Too: people fear this person, and this person must also fear people. Usage: the Wang Bi, Heshang Gong and Fu Yi texts do not have the word.
+N: 人|ㄖㄣˊ|句末的「人」是「畏」的對象。王弼、河上公、傅奕、想爾注本沒有這個字，見爭議說明。|People; the last 人 is the object of 畏. Usage: the received texts do not have this 人; see the dispute note.
+D: 句末有沒有「人」字，意思大不相同。
+D: 有「人」：帛書乙本作「亦不可以不畏人」。甲本這裡殘破，2014年的整理者根據新拼上的碎片，認為原來也有「人」。據2011年《郭店楚墓竹書》整理本，郭店竹簡也有「人」，裘錫圭和許抗生都認為它屬於這一句；不過它在句末的位置也有人懷疑過。照這樣讀，「人之所畏」是讓人害怕的人，例如君主，這樣的人也要怕人。本書查過的古代注家都沒有解釋這種文字。
+D: 沒有「人」：王弼、河上公、傅奕、想爾注本作「人之所畏，不可不畏」，是別人怕的，自己也不可以不怕。王弼說「故人之所畏，吾亦畏焉」，前面拿怕名譽和怕刑罰作例子；河上公說怕的是「不絕學之君」；想爾注說「死是人之所畏也」。蘇轍說聖人雖然不分彼此，「人之所畏吾亦畏之」。1980年的整理者懷疑乙本的「人」是多出來的字。
+D: 《淮南子．道應》引的是「人之所畏，不可不畏也」，沒有「人」；但是前面的故事是尹佚勸周成王對待人民要「如臨深淵，如履薄冰」，該怕的正是君主。所以它兩邊都可以用，不能決定。
+D: 本書照帛書，連「人」一起譯。
+DE: Whether or not the sentence ends with 人 "people" makes a great difference to the sense.
+DE: With 人: copy B of the silk has 亦不可以不畏人. Copy A is broken here; from fragments newly joined to it, the editors of 2014 hold that it also had 人. By the 2011 edition the Guodian slips have 人 too, and Qiu Xigui and Xu Kangsheng both hold that it belongs to this sentence, though its place at the end has been doubted. Read so, 人之所畏 is a person who is feared, a ruler for example, and that person must also fear people. None of the early commentators we have looked at explain this wording.
+DE: Without 人: the Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts have 人之所畏，不可不畏, "what people fear, one cannot but fear". Wang Bi: "so what people fear, I fear too"; his examples just before are fear of praise and fear of punishment. For Heshang Gong it is "the ruler who does not cut off learning"; for the Xiang'er commentary, "death is what people fear". Su Che (Song) says that although the sage makes no difference between self and other, "what people fear, I fear too". The editors of 1980 suspect that the 人 in copy B is a stray word.
+DE: The Huainanzi, "Responses of the Way", quotes the line as 人之所畏，不可不畏也, without 人. But in the story before it Yin Yi urges King Cheng of Zhou to treat the people "as though on the brink of a deep gulf, as though treading on thin ice", and it is just the ruler who has to fear. So the passage can serve either side and does not decide.
+DE: This book keeps to the silk and translates the 人.
+
+---
+T: 望呵，~亓未央才！
+Z: ㄏㄨㄤˇ ㄏㄜ ㄑㄧˊ ㄨㄟˋ ㄧㄤ ㄗㄞ
+B: 恍恍惚惚啊，它還沒有盡頭呢！
+E: So vague, so wavering! It has not come to its end!
+N: 望|ㄏㄨㄤˇ|或通假：望 → 恍。模糊、看不清楚。讀ㄏㄨㄤˇ，不讀ㄨㄤˋ。兩種整理本都讀作「恍」，跟第十四章「沕望」一樣。王弼、河上公、傅奕本作「荒」，是廣大或荒亂；想爾注本作「莽」。甲本這裡殘缺。|Possible loan: 望 → 恍. Dim, not to be made out; read ㄏㄨㄤˇ, not ㄨㄤˋ. Usage: both modern editions read 恍, as in chapter 14. The Wang Bi, Heshang Gong and Fu Yi texts have 荒, "vast" or "wild and disordered", the Xiang'er text 莽. Copy A is lost here.
+N: 呵|ㄏㄜ|語氣詞，「啊」。王弼、河上公、傅奕本作「兮」。|An exclamation. Usage: the Wang Bi, Heshang Gong and Fu Yi texts have 兮.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。它。指什麼，見爭議說明。|Variant form: 亓 → 其. It. Usage: what it stands for is disputed; see the dispute note.
+N: 未央|ㄨㄟˋ ㄧㄤ|還沒有完。「央」是盡、完了。|Not yet at an end. Usage: 央 is "to be finished".
+N: 才|ㄗㄞ|通假：才 → 哉。感嘆的語氣詞，「啊、呢」。讀ㄗㄞ，不讀ㄘㄞˊ。王弼、河上公本作「哉」。|Loan character: 才 → 哉. An exclamation at the end of a sentence; read ㄗㄞ, not ㄘㄞˊ. Usage: the Wang Bi and Heshang Gong texts have 哉.
+D: 沒有盡頭的是什麼？注家解釋的都是「荒」或「莽」，本書查過的都沒有解釋「恍」。
+D: 說是跟世俗的距離：王弼說「歎與俗相返之遠也」。
+D: 說是世人的狀況：河上公說「或言世俗人荒亂，欲進學為文，未央止也」；想爾注說「俗人莽莽，未央脫死也」；李榮說世人沉溺太久，「欲出無期」。
+D: 說是道或聖人的廣大：司馬光說「大道廣遠，不可量」；蘇轍說聖人「無入而不可」，所以沒有邊際。
+D: 林希逸接著上一句講：如果什麼都不怕，「則其爲荒亂何所窮極」。
+D: 本書的譯文只說「它」，不指明是什麼。
+DE: What is it that has no end? The commentators all explain 荒 or 莽; none that we have looked at explain 恍.
+DE: The distance from the common world: Wang Bi has "he sighs at how far this is from the common way".
+DE: The state of the world: Heshang Gong says "some say that ordinary people are wild and disordered, want to press on with learning and make a show of culture, and there is no end or stop to it". The Xiang'er commentary: "ordinary people, lost in the wilds, are nowhere near escaping death". Li Rong (Tang) says that people have been sunk in it so long that "they want to get out and there is no telling when".
+DE: The vastness of the Way or of the sage: Sima Guang (Song) says "the great Way is broad and far and cannot be measured"; Su Che (Song), that for the sage "there is nowhere one may not enter", and so there is no edge.
+DE: Lin Xiyi (Song) goes on from the sentence before: if one feared nothing at all, "where would the wildness and disorder ever stop?"
+DE: This book says only "it" and does not settle what is meant.
+
+@p2
+T: 眾人巸巸，/若鄉於大牢，/而春登臺。
+Z: ㄓㄨㄥˋ ㄖㄣˊ ㄒㄧ ㄒㄧ ㄖㄨㄛˋ ㄒㄧㄤˇ ㄩˊ ㄊㄞˋ ㄌㄠˊ ㄦˊ ㄔㄨㄣ ㄉㄥ ㄊㄞˊ
+B: 眾人歡歡喜喜，好像在享用太牢的盛宴，又好像在春天登上高臺。
+E: The many glow with pleasure, as though sharing in the meats of the great sacrifice, as though climbing a terrace in spring.
+N: 巸巸|ㄒㄧ ㄒㄧ|通假：巸 → 熙。和樂的樣子。《說文》：「巸：廣𦣞也」，是下巴寬，跟快樂無關，所以是借用。兩種整理本都讀作「熙」；甲本和王弼、河上公、傅奕本作「熙熙」。帛書第二個字只寫重複號「﹦」，表示前面的字再讀一次。|Loan character: 巸 → 熙. Cheerful, glowing with pleasure. Usage: the Shuowen explains 巸 as "broad-chinned". Both modern editions read 熙; copy A and the Wang Bi, Heshang Gong and Fu Yi texts have 熙熙. The second character is written with the repeat mark ﹦: the character before it is read again.
+N: 若|ㄖㄨㄛˋ|好像。一直管到「春登臺」。|As though. Usage: it reaches to the end of the sentence.
+N: 鄉|ㄒㄧㄤˇ|通假：鄉 → 饗。享用酒食。讀ㄒㄧㄤˇ，不讀ㄒㄧㄤ。「鄉」是「饗」的聲旁。兩種整理本都讀作「饗」；陸德明說河上公本作「饗」。今傳王弼、河上公、傅奕本作「享」。甲本也寫「鄉」。|Loan character: 鄉 → 饗. To feast; read ㄒㄧㄤˇ, not ㄒㄧㄤ. Usage: 鄉 is the phonetic part of 饗, which both modern editions read, and which Lu Deming reports from a Heshang Gong text. The Wang Bi, Heshang Gong and Fu Yi texts as we have them read 享. Copy A also has 鄉.
+N: 大牢|ㄊㄞˋ ㄌㄠˊ|古今字：大 → 太。牛、羊、豬三牲齊備的祭祀，這裡是那樣豐盛的肉食。讀ㄊㄞˋ，不讀ㄉㄚˋ，跟第十七章「大上」一樣。甲本也寫「大」；王弼、河上公、傅奕本作「太牢」。|Older form: 大 → 太. The great sacrifice, with ox, sheep and pig; here its rich meats. Read ㄊㄞˋ, not ㄉㄚˋ, as in 大上 in chapter 17. Usage: copy A also has 大, the Wang Bi, Heshang Gong and Fu Yi texts 太.
+N: 春登臺|ㄔㄨㄣ ㄉㄥ ㄊㄞˊ|春天登上高臺看風景。帛書兩本前面都是「而」；王弼、河上公本作「如春登臺」；司馬光、林希逸本作「如登春臺」，是登上春天的臺。|To climb a terrace in spring and enjoy the view. Usage: both silk copies have 而 "and" before it; the Wang Bi and Heshang Gong texts have 如春登臺; Sima Guang and Lin Xiyi (both Song) have 如登春臺, "to climb the spring terrace".
+C: 這種快樂不是稱讚。王弼說「眾人迷於美進，惑於榮利」，心裡爭著向前。河上公說像餓了想吃太牢，「意無足時也」，永遠不滿足；春天「陰陽交通，萬物感動」，登臺看了，心就放蕩。
+CE: This pleasure is not praised. Wang Bi: "The many are led astray by fine advancement and bewildered by glory and profit", and their hearts race to get ahead. Heshang Gong says that they are like the hungry longing for the great sacrifice, "with never a time when they have enough"; in spring "Yin and Yang mingle and the ten thousand things are stirred", and at the view from the terrace the heart runs loose.
+K: 巸。維基文庫作「熙」；1980年和2014年整理本都作「巸」，沒有「灬」。帛書照片上左邊清楚，右邊磨損，下面有重複號。
+KE: Reading: 巸. Wikisource has 熙; the 1980 and 2014 editions both have 巸, without 灬. On the silk photograph the left side is clear and the right side is worn, with the repeat mark below it.
+
+---
+T: 我博焉未𠧞，/若嬰兒未咳；/纍呵，~佁无所歸。
+Z: ㄨㄛˇ ㄅㄛˊ ㄧㄢ ㄨㄟˋ ㄓㄠˋ ㄖㄨㄛˋ ㄧㄥ ㄦˊ ㄨㄟˋ ㄏㄞˊ ㄌㄟˊ ㄏㄜ ㄙˋ ㄨˊ ㄙㄨㄛˇ ㄍㄨㄟ
+B: 我淡淡泊泊的，還沒有露出一點跡象，好像嬰兒還不會笑；疲憊啊，好像沒有地方可以回去。
+E: I lie quiet, and not a sign has shown: like a newborn before its first smile. So worn! There seems to be nowhere to go back to.
+N: 博|ㄅㄛˊ|通假：博 → 泊。恬靜、淡泊。「博」本來是廣大通達（《說文》「大通也」），借來表示同音的「泊」。兩種整理本都讀作「泊」；甲本、王弼本作「泊」，河上公本作「怕」，傅奕、想爾注本作「魄」。|Loan character: 博 → 泊. Still, calm. Usage: 博 "wide" is borrowed for its sound. Both modern editions read 泊, which copy A and the Wang Bi text have; the Heshang Gong text has 怕, the Fu Yi and Xiang'er texts 魄.
+N: 焉|ㄧㄢ|放在形容詞後面，「……的樣子」。王弼、河上公、傅奕本作「兮」。|After an adjective: "in such a way". Usage: the Wang Bi, Heshang Gong and Fu Yi texts have 兮.
+N: 𠧞|ㄓㄠˋ|異體字：𠧞 → 兆。預兆、最初的跡象；這裡是動詞，露出跡象。《說文》：「𠧞：灼龜坼也」，燒龜甲占卜時出現的裂紋。王弼、河上公、傅奕本作「兆」。河上公說是「情慾之形兆」。|Variant form: 𠧞 → 兆. The first trace, a sign; a verb here, "to show a sign". Usage: first the cracks in a scorched tortoise shell, read in divination. The Wang Bi, Heshang Gong and Fu Yi texts have 兆. Heshang Gong thinks of the first sign of feelings and desires.
+N: 咳|ㄏㄞˊ|異體字：咳 → 孩。小孩笑。讀ㄏㄞˊ，不讀ㄎㄜˊ。《說文》：「咳：小兒笑也。」傅奕本也作「咳」；王弼、河上公本作「孩」。第四十九章是同一個字，在那裡是「當作小孩看待」。別的講法見爭議說明。|Variant form: 咳 → 孩. Of a small child, to laugh or smile; read ㄏㄞˊ, not ㄎㄜˊ. Usage: Fu Yi's text also has 咳, the Wang Bi and Heshang Gong texts 孩. In chapter 49 the same character is "to treat as a child". For other views see the dispute note.
+N: 纍|ㄌㄟˊ|或通假：纍 → 累。疲憊、失意的樣子。讀ㄌㄟˊ。2014年的整理者讀作「累」，甲本也作「累」；教育部「纍纍」有失意、疲憊的意思，所以本書照本字講。王弼本作「儽儽」，《說文》：「儽：垂皃」，垂下來的樣子。河上公本作「乘乘」。|Possible loan: 纍 → 累. Worn, downcast; read ㄌㄟˊ. Usage: the 2014 edition reads 累, and copy A has 累. But the dictionary gives 纍纍 itself as "downcast, weary", so this book takes the character as written. The Wang Bi text has 儽儽 "drooping", the Heshang Gong text 乘乘.
+N: 佁|ㄙˋ|通假：佁 → 似。好像。讀ㄙˋ，不讀ㄞˇ。說明見第四章。兩種整理本都讀作「似」；王弼、河上公本作「若」。|Loan character: 佁 → 似. To seem; read ㄙˋ, not ㄞˇ. Usage: see chapter 4. Both modern editions read 似; the Wang Bi and Heshang Gong texts have 若.
+N: 无|ㄨˊ|異體字：无 → 無。沒有。「无所歸」是沒有可以回去的地方。王弼：「若無所宅」，好像沒有住處。|Variant form: 无 → 無. To have no; 无所歸 is "nowhere to go back to". Usage: Wang Bi: "as though without a dwelling".
+D: 「未咳（孩）」是還不會笑，還是別的？
+D: 說是笑：《說文》「咳：小兒笑也」；司馬光也說「孩，小兒笑也」。嬰兒連笑都還不會，正是一點跡象也沒有。
+D: 說是跟人應對：河上公說「如小兒未能答偶人時也」，還不會回應別人。
+D: 說是長成稍大的孩子：林希逸說「嬰方生也，孩稍長也」，嬰兒還沒有長到「孩」。
+D: 想爾注說得更早，「如嬰兒未生時也」。王弼只說「如嬰兒之未能孩也」，沒有說「孩」是什麼。
+D: 本書取「笑」，因為帛書寫的是「咳」，《說文》這樣解釋它。
+DE: Is 未咳 (孩) "does not yet smile", or something else?
+DE: To laugh or smile: the Shuowen has "咳 is a small child's laugh", and Sima Guang (Song) also says "孩 is a small child's laugh". A newborn that cannot even smile shows no sign at all.
+DE: To respond to people: Heshang Gong says "like a small child at the time when it cannot yet answer to others".
+DE: To grow into an older child: Lin Xiyi (Song) says "嬰 is just born, 孩 is a little grown"; the newborn is not yet a 孩.
+DE: The Xiang'er commentary goes further back, "like the time when an infant is not yet born". Wang Bi says only "like an infant that cannot yet 孩", and does not say what 孩 is.
+DE: This book takes it as "to smile", because the silk has 咳, and the Shuowen explains that character so.
+K: 𠧞。維基文庫和1980年整理本作「垗」；2014年整理本根據裘錫圭的意見作「𠧞」。帛書照片太模糊，不能確定。今從2014年整理本，存疑。
+KE: Reading: 𠧞. Wikisource and the 1980 edition have 垗; the 2014 edition, following Qiu Xigui, has 𠧞. The silk photograph is too blurred to settle it. We follow the 2014 edition and mark it uncertain.
+
+---
+T: 眾人皆又余，/我〔獨遺〕。
+Z: ㄓㄨㄥˋ ㄖㄣˊ ㄐㄧㄝ ㄧㄡˇ ㄩˊ ㄨㄛˇ ㄉㄨˊ ㄧˊ
+B: 眾人都有多餘的，只有我丟失了。
+E: The many all have more than enough; I alone have lost it.
+N: 又|ㄧㄡˇ|通假：又 → 有。有。讀ㄧㄡˇ，不讀ㄧㄡˋ。甲本和王弼、河上公、傅奕本作「有」。|Loan character: 又 → 有. To have; read ㄧㄡˇ, not ㄧㄡˋ. Usage: copy A and the Wang Bi, Heshang Gong and Fu Yi texts have 有.
+N: 余|ㄩˊ|通假：余 → 餘。多餘、剩下。不是「我」。「余」是「餘」的聲旁，第七十七章也這樣寫。兩種整理本都讀作「餘」；甲本和王弼、河上公、傅奕本作「餘」。|Loan character: 余 → 餘. More than enough, left over; not "I". Usage: 余 is the phonetic part of 餘; chapter 77 has the same spelling. Both modern editions read 餘, as do copy A and the Wang Bi, Heshang Gong and Fu Yi texts.
+N: 獨遺|ㄉㄨˊ ㄧˊ|補字：據甲本。只有（我）丟失了。乙本這裡沒有破損：抄寫的人從這個「我」跳到下一句「我愚人之心」的「我」，漏了三個字；1980年和2014年的整理者都說有脫漏。甲本作「我獨遺我禺（愚）人之心也」。王弼、河上公本作「而我獨若遺」，多了「好像」。|Supplied from: silk copy A. Alone have lost. Usage: nothing is torn here. The scribe jumped from this 我 to the 我 of 我愚人之心 and left out three characters; the 1980 and 2014 editions both say that words are missing. The Wang Bi and Heshang Gong texts have 而我獨若遺, with 若 "as though" added.
+N: 遺|ㄧˊ|丟失。《說文》：「遺：亾也」，「亾」就是「亡」。別的講法見爭議說明。|To lose. Usage: for other views see the dispute note.
+D: 「遺」是丟失、被丟下，還是忘掉？
+D: 說是丟失：王弼說「我獨廓然無為無欲，若遺失之也」，眾人心裡裝得滿滿的，我好像把那些都丟了。
+D: 說是被丟下：河上公說「我獨如遺棄，似於不足也」，像被拋棄、不夠的人。這樣跟「有餘」正好相對。林希逸也用「遺棄」，但是方向相反：「我獨若遺棄之」，是我把多餘的丟開；李榮說「俗事都捐」，也是自己放下。
+D: 說是忘掉：想爾注說「仙士意中，都遺忘之，無所有也」。
+D: 蘇轍說聖人不守一樣，「超然其若遺也」，沒有說明「遺」是哪一種意思。
+D: 他們解釋的文字都有「若」（好像）；帛書甲本沒有「若」，是直接說。本書取王弼的「遺失」。
+DE: Is 遺 to lose, to be left behind, or to forget?
+DE: To lose: Wang Bi says "I alone am wide open, without doing or desire, as though I had lost it"; the many have hearts filled to overflowing, and I seem to have lost all that.
+DE: To be cast aside: Heshang Gong says "I alone am like one cast aside, as though I did not have enough". This stands exactly opposite "more than enough". Lin Xiyi (Song) also has 遺棄, but the other way round: "I alone seem to cast it aside"; it is I who drop the surplus. Li Rong (Tang) also has the sage let go: "the affairs of the world are all given up".
+DE: To forget: the Xiang'er commentary says "in the mind of the immortal it is all forgotten, and there is nothing there".
+DE: Su Che (Song) says that the sage does not hold to any one thing and is "far above it, as though 遺", and does not say in which sense he takes the word.
+DE: The wording they explain has 若 "as though"; copy A of the silk does not, and says it outright. This book takes Wang Bi's sense, "to lose".
+K: 「獨遺」（和下一句的「我」）帛書沒有，也沒有破損：抄寫的人從一個「我」跳到了下一個「我」。據甲本補。
+KE: 獨遺 (and the 我 that opens the next sentence) are not on the silk, though nothing is torn there: the scribe jumped from one 我 to the next. They are supplied from copy A.
+
+---
+T: 〔我〕愚人之心也，/湷湷呵。
+Z: ㄨㄛˇ ㄩˊ ㄖㄣˊ ㄓ ㄒㄧㄣ ㄧㄝˇ ㄉㄨㄣˋ ㄉㄨㄣˋ ㄏㄜ
+B: 我這是愚人的心啊，混混沌沌的。
+E: What I have is a simpleton's heart, all blended and unsorted!
+N: 我|ㄨㄛˇ|補字：據甲本。帛書這裡沒有破損，是抄寫時漏掉的，說明見上一句。|Supplied from: silk copy A. I. Usage: nothing is torn here; the scribe left it out. See the sentence above.
+N: 愚人|ㄩˊ ㄖㄣˊ|愚笨的人。王弼說這種人「心無所別析，意無所好欲」，心裡不分別，也沒有愛好和欲望。|A simple, foolish person. Usage: Wang Bi: one whose heart does not divide things up and whose mind has no likes or desires.
+N: 湷湷|ㄉㄨㄣˋ ㄉㄨㄣˋ|或通假：湷 → 沌。混沌、不分別的樣子。教育部辭典沒有「湷」；說明見第十五章。王弼、河上公本作「沌沌」，想爾注本作「純純」。河上公：「無所分別。」帛書第二個字只寫重複號「﹦」，表示前面的字再讀一次。|Possible loan: 湷 → 沌. Blended, making no distinctions. Usage: 湷 is not in the dictionary; see chapter 15. The Wang Bi and Heshang Gong texts have 沌沌, the Xiang'er text 純純. The second character is written with the repeat mark ﹦: the character before it is read again.
+D: 「我」真的說自己是愚人嗎？
+D: 照字面，是直接承認：王弼說這是「絕愚之人」，別人看不出他的心情；河上公說「不與俗人相隨，守一不移，如愚人之心也」；想爾注說仙士「不知俗事」，「若癡也」。他們說的「愚」都是好的。
+D: 說是表面像，或者是反問：蘇轍說「純純若愚而非愚也」；林希逸說「我豈愚而如此沌沌然乎」，我難道是愚笨才這樣嗎？他和王弼、河上公的本子句末都有「哉」，可以當作感嘆或反問；帛書只有「也」。李榮說真正愚的是俗人，聖人是「大智若愚」。
+D: 本書照帛書的「也」，當作直接的說明。
+DE: Does the speaker really call himself a fool?
+DE: By the words it is plainly admitted. Wang Bi says that this is "a person of utter foolishness", whose feelings others cannot make out. Heshang Gong: "not following ordinary people, keeping to the One without moving, like the heart of a fool". The Xiang'er commentary says that the immortal "does not know the affairs of the world" and is "as though dull-witted". For all three this foolishness is good.
+DE: As outward look only, or as a question: Su Che (Song) says "seemingly foolish and not foolish". Lin Xiyi (Song) asks "am I like this, so blended, because I am a fool?" His text, like the Wang Bi and Heshang Gong texts, has 哉 at the end, which can mark an exclamation or a rhetorical question; the silk has only 也. Li Rong (Tang) says that it is ordinary people who are fools, while the sage has "great wisdom that looks like foolishness".
+DE: This book follows the silk's 也 and takes it as a plain statement.
+K: 湷。維基文庫作「春」；1980年和2014年整理本都作「湷」（氵旁）。帛書照片上筆畫模糊，不能確定。今從兩種整理本。句首的「我」帛書漏抄，據甲本補，見上一句。
+KE: Reading: 湷. Wikisource has 春; the 1980 and 2014 editions both have 湷, written with 氵 "water". The strokes are blurred on the silk photograph and do not settle it. We follow the two editions. The 我 at the start was left out by the scribe and is supplied from copy A; see the sentence before.
+
+@p3
+T: 鬻人昭昭，=我獨若昏呵；/鬻人察察，=我獨閩閩呵。
+Z: ㄙㄨˊ ㄖㄣˊ ㄓㄠ ㄓㄠ ㄨㄛˇ ㄉㄨˊ ㄖㄨㄛˋ ㄏㄨㄣ ㄏㄜ ㄙㄨˊ ㄖㄣˊ ㄔㄚˊ ㄔㄚˊ ㄨㄛˇ ㄉㄨˊ ㄇㄧㄣˇ ㄇㄧㄣˇ ㄏㄜ
+B: 世俗的人明明白白，只有我好像昏暗啊；世俗的人明察細究，只有我昏昏悶悶啊。
+E: Ordinary people are bright and clear; I alone seem to be in the dark! Ordinary people are keen and prying; I alone am dim and blurred!
+N: 鬻人|ㄙㄨˊ ㄖㄣˊ|通假：鬻 → 俗。世俗的人；兩個都是。讀ㄙㄨˊ，不讀ㄩˋ。「鬻」平常是賣，跟「俗」無關，是借音。甲本也寫「鬻」；兩種整理本讀作「俗」，王弼、河上公、傅奕本作「俗」。|Loan character: 鬻 → 俗. Ordinary people, people of the common world; both times. Read ㄙㄨˊ, not ㄩˋ. Usage: 鬻 "to sell" is borrowed for its sound. Copy A also has 鬻; both modern editions read 俗, which the Wang Bi, Heshang Gong and Fu Yi texts have.
+N: 昭昭|ㄓㄠ ㄓㄠ|明亮、清楚的樣子。王弼：「耀其光也」，把光芒亮出來。「昭昭」、「察察」、「閩閩」，帛書都只寫一個字，後面加重複號「﹦」，表示前面的字再讀一次。|Bright and clear. Usage: Wang Bi: they let their light shine. In 昭昭, 察察 and 閩閩 the second character is written with the repeat mark ﹦: the character before it is read again.
+N: 昏|ㄏㄨㄣ|昏暗、不明白，跟「昭昭」相反。王弼本作「昏昏」，沒有「若」；河上公、傅奕本作「若昏」。|Dark, unclear, the opposite of 昭昭. Usage: the Wang Bi text has 昏昏, without 若 "seem"; the Heshang Gong and Fu Yi texts have 若昏.
+N: 察察|ㄔㄚˊ ㄔㄚˊ|樣樣分辨、細究的樣子，跟第五十八章一樣。王弼：「分別別析也。」河上公說是「急且疾也」，又急又快。|Prying into everything, sorting it all out, as in chapter 58. Usage: so Wang Bi; Heshang Gong takes it as hurried and hasty.
+N: 閩閩|ㄇㄧㄣˇ ㄇㄧㄣˇ|通假：閩 → 閔。昏昧、不去分辨的樣子，在這裡是好話，跟第五十八章「閔閔」一樣。「閩」平常是地名，跟「閔」聲音相近。兩種整理本都讀作「閔」；傅奕本作「閔閔」，王弼、河上公本作「悶悶」。河上公：「無所割截。」|Loan character: 閩 → 閔. Dim, not sorting things out; said in praise, as 閔閔 is in chapter 58. Usage: 閩, the name of a region, is borrowed for its sound. Both modern editions read 閔; Fu Yi's text has 閔閔, the Wang Bi and Heshang Gong texts 悶悶.
+K: 昏。帛書這個字的寫法是「問」下加「心」，和第十八章一樣，電腦上打不出來。維基文庫作「昏」，1980年和2014年整理本在這裡也都讀作「昏」。帛書照片上筆畫太密，不能確定。本書印「昏」。
+KE: Reading: 昏. As in chapter 18, the silk writes this character as 問 over 心, a form that cannot be typed. Wikisource has 昏, and here the 1980 and 2014 editions both read it as 昏. On the silk photograph the strokes are too dense to settle it. We print 昏.
+
+---
+T: 沕呵，~亓若海；/望呵，~若无所止。
+Z: ㄏㄨ ㄏㄜ ㄑㄧˊ ㄖㄨㄛˋ ㄏㄞˇ ㄏㄨㄤˇ ㄏㄜ ㄖㄨㄛˋ ㄨˊ ㄙㄨㄛˇ ㄓˇ
+B: 模糊啊，好像大海；恍惚啊，好像沒有可以停下的地方。
+E: So dim! as though it were the sea. So wavering! as though there were nowhere to stop.
+N: 沕|ㄏㄨ|通假：沕 → 惚。模糊不清。讀ㄏㄨ，不讀ㄨˋ。兩種整理本這樣讀，跟第十四章「沕望」一樣。王弼本作「澹」，河上公本作「忽」，傅奕本作「淡」。|Loan character: 沕 → 惚. Dim, indistinct; read ㄏㄨ, not ㄨˋ. Usage: so both modern editions, as in chapter 14. The Wang Bi text has 澹, the Heshang Gong text 忽, Fu Yi's 淡.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。那個樣子。沒有說是「我」還是別的；河上公理解為「我」。|Variant form: 亓 → 其. It, this state. Usage: the line does not say whether it is "I"; Heshang Gong takes it so.
+N: 望|ㄏㄨㄤˇ|通假：望 → 恍。看不清楚、搖晃不定。讀ㄏㄨㄤˇ，不讀ㄨㄤˋ。兩種整理本這樣讀。王弼本作「飂」，河上公本作「漂」，傅奕本作「飄」，都是隨風或隨水飄動。|Loan character: 望 → 恍. Not to be made out, wavering; read ㄏㄨㄤˇ, not ㄨㄤˋ. Usage: so both modern editions. The Wang Bi text has 飂, the Heshang Gong text 漂, Fu Yi's 飄, all of drifting on wind or water.
+N: 无|ㄨˊ|異體字：无 → 無。沒有。「无所止」是沒有可以停的地方。王弼：「無所繫縶」，沒有東西拴住。|Variant form: 无 → 無. To have no; 无所止 is "nowhere to stop". Usage: Wang Bi: nothing ties it down.
+D: 第一行是「海」還是「晦」（昏暗）？
+D: 作「海」：帛書乙本和王弼、河上公、傅奕本。河上公說「如江海之流，莫知其所窮極也」；李榮說「猶如大海風動波隨」；林希逸說「如乘舟大海之中」。這樣跟下一行「沒有停的地方」接得上。
+D: 作「晦」：陸德明說嚴遵本作「忽兮若晦」；想爾注本作「忽若晦」，說「仙士意志道如晦」；司馬光、蘇轍本也作「晦」，蘇轍說「忽焉若晦，不見其津涯也」。這樣跟前面的「昏」和這裡的「沕」接得上。
+D: 「海」和「晦」都有「每」，字形相近，容易相混；甲本這個字殘缺，不能幫忙決定。
+D: 本書照帛書作「海」。
+DE: Is the word in the first line 海 "sea" or 晦 "dark"?
+DE: 海: copy B of the silk and the Wang Bi, Heshang Gong and Fu Yi texts. Heshang Gong: "like the flow of rivers and seas, of which no one knows the end". Li Rong (Tang): "like the great sea, where the wind stirs and the waves follow". Lin Xiyi (Song): "like riding a boat in the middle of the great sea". This goes well with "nowhere to stop" in the next line.
+DE: 晦: Lu Deming reports that Yan Zun's text had 忽兮若晦. The Xiang'er text has 忽若晦, with the comment "the immortal sets his mind on the Way as though in the dark". The texts of Sima Guang and Su Che (both Song) also have 晦, and Su Che says "so blurred, as though dark: one sees no ford or shore". This goes well with "in the dark" before it and "dim" here.
+DE: 海 and 晦 both contain 每 and look alike, so that they are easily confused. The character is lost in copy A, which therefore does not help.
+DE: This book keeps to the silk's 海.
+K: 沕。維基文庫作「忽」；1980年和2014年整理本都作「沕」（氵旁）。帛書照片上可以看出「氵」旁。
+KE: Reading: 沕. Wikisource has 忽; the 1980 and 2014 editions both have 沕, written with 氵 "water", which can be made out on the silk photograph.
+
+---
+T: 眾人皆有以，/我獨門元以鄙。
+Z: ㄓㄨㄥˋ ㄖㄣˊ ㄐㄧㄝ ㄧㄡˇ ㄧˇ ㄨㄛˇ ㄉㄨˊ ㄇㄣˊ ㄨㄢˊ ㄧˇ ㄅㄧˇ
+B: 眾人都有用處可以施展，只有我愚頑又鄙陋。
+E: The many all have some use to put themselves to; I alone am thick-headed and countrified.
+N: 有以|ㄧㄡˇ ㄧˇ|有所用、有作為。「以」是「用」，在這裡當名詞用。王弼：「以，用也。皆欲有所施用也。」河上公：「以，有為也。」想爾注本作「有已」，說是自己有財寶功名。|To have something one is used for, something to do. Usage: 以 is "use", as a noun here; so Wang Bi, and Heshang Gong has "to have things to do". The Xiang'er text has 有已, taken as having wealth and fame of one's own.
+N: 門|ㄇㄣˊ|多出來的字，讀的時候可以跳過，只讀「我獨元（頑）以鄙」。抄寫的人又開始寫上面的「閩」，寫了「門」就停了，1980年和2014年的整理者都這樣看。帛書上這個字很清楚，也沒有塗掉，所以照印；譯文不譯。|A stray character: skip it, and read 我獨元（頑）以鄙. Usage: the scribe began to write the 閩 of the lines above once more and stopped after 門; so the 1980 and 2014 editions both hold. The character is clear on the silk and not crossed out, so it is printed, but it is not translated.
+N: 元|ㄨㄢˊ|通假：元 → 頑。愚鈍。讀ㄨㄢˊ，不讀ㄩㄢˊ。「元」是「頑」的聲旁。帛書這個字的左邊有破損。兩種整理本都讀作「頑」，王弼、河上公、傅奕本作「頑」。|Loan character: 元 → 頑. Dull, thick-headed; read ㄨㄢˊ, not ㄩㄢˊ. Usage: 元 is the phonetic part of 頑. The left side of the character is damaged on the silk. Both modern editions read 頑, which the Wang Bi, Heshang Gong and Fu Yi texts have.
+N: 以|ㄧˇ|第二個「以」是「而、又」，連接兩個形容詞，跟前一個不同。甲本、想爾注本也作「以」；傅奕本作「且」，王弼、河上公本作「似」，是「好像」。|The second 以 is "and", joining two adjectives; it is not the 以 of the first line. Usage: copy A and the Xiang'er text also have 以, Fu Yi's text 且 "and"; the Wang Bi and Heshang Gong texts have 似 "as though".
+N: 鄙|ㄅㄧˇ|鄙陋、粗野，像邊遠地方的人。甲本這個字寫「悝」，讀作「俚」，也是粗俗。|Rustic, rough, like someone from the back country. Usage: copy A writes 悝, read as 俚, which is also "rustic".
+K: 門、元。「門」在帛書照片上清楚，也沒有塗掉；兩種整理本都認為是多寫的字。「元」的左邊破損，旁邊有洞；兩種整理本都讀作「頑」。
+KE: Readings: 門 and 元. 門 is clear on the silk photograph and was not crossed out; both editions regard it as a stray character. The left side of 元 is damaged, with a hole beside it; both editions read it as 頑.
+
+---
+T: 吾欲獨異於人，/而貴食母。
+Z: ㄨˊ ㄩˋ ㄉㄨˊ ㄧˋ ㄩˊ ㄖㄣˊ ㄦˊ ㄍㄨㄟˋ ㄕˊ ㄇㄨˇ
+B: 我想要獨自跟別人不同，看重從母親那裡得到的食養。
+E: I want to be different from others, on my own, and to hold dear the food that comes from the mother.
+N: 欲|ㄩˋ|想要。甲本也有；傅奕本作「吾獨欲異於人」。王弼、河上公本作「我獨異於人」，沒有「欲」，但是王弼的注說「我獨欲異於人」。「欲」只管前一行，還是連「貴食母」也管，兩樣都通。|To want. Usage: copy A has it too, and Fu Yi's text has 吾獨欲異於人. The Wang Bi and Heshang Gong texts have 我獨異於人, without 欲, but Wang Bi's comment has "I alone want to be different from others". 欲 may govern the first line only, or 貴食母 as well.
+N: 貴|ㄍㄨㄟˋ|看重。動詞，賓語是「食母」。|To prize; a verb, with 食母 as its object.
+N: 食母|ㄕˊ ㄇㄨˇ|從母親那裡得到食物。「母」比喻萬物的根源，跟第五十二章一樣。讀ㄕˊ；別的講法見爭議說明。|To be fed by the mother. Usage: the mother is a figure for the source of the ten thousand things, as in chapter 52. 食 is read ㄕˊ; for other views see the dispute note.
+D: 「食母」是什麼？
+D: 說「母」是道或根本：王弼說「食母，生之本也」，人們都丟了生命的根本，看重末節的裝飾。河上公說「食，用也。母，道也」，就是看重用道；李榮也這樣說。林希逸本作「貴求食於母」，他把「食」講成「味」，是在道裡求滋味。蘇轍說「道者萬物之母」，「譬如嬰兒無所雜食，食於母而已」；司馬光說「受乳哺於元和」，從最初的和氣得到哺乳。
+D: 說是自己的身體：想爾注說「食母者，身也，于內為胃，主五藏氣」，俗人吃五穀，仙士沒有五穀就「食氣」。
+D: 從字面看，教育部有「食母」一詞，讀ㄙˋ ㄇㄨˇ，是乳母，引《禮記．內則》；照這樣講，就是看重乳母。陸德明只說「母」照平常的音讀，沒有注「食」的音。
+D: 本書的「母」依王弼和河上公，取根源的意思；「食」取得到食養，跟蘇轍、司馬光一樣，不用河上公的「用」。
+DE: What is 食母?
+DE: The mother as the Way, or the root: Wang Bi says "食母 is the root of life"; people all throw away the root of life and prize the ornament of the twigs. Heshang Gong: "食 is to use, the mother is the Way", so that it is to prize using the Way; Li Rong (Tang) says the same. Lin Xiyi's (Song) text has 貴求食於母, and he takes 食 as "savor": one looks for one's savor in the Way. Su Che (Song): "the Way is the mother of the ten thousand things"; "it is like an infant that eats nothing else, and is only fed by its mother". Sima Guang (Song): "to be suckled by the first harmony".
+DE: As one's own body: the Xiang'er commentary says "食母 is the body; within, it is the stomach, which governs the breath of the five organs". Ordinary people eat grain; the immortal, when there is none, "eats breath".
+DE: By the words alone: the dictionary has a word 食母, read ㄙˋ ㄇㄨˇ, "wet nurse", with a quotation from the Book of Rites; the line would then be "to prize the wet nurse". Lu Deming says only that 母 has its usual sound, and gives no reading for 食.
+DE: This book follows Wang Bi and Heshang Gong in taking the mother as the source. It takes 食 as being fed, like Su Che and Sima Guang, and not as Heshang Gong's "to use".

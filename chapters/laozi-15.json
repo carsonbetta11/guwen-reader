@@ -6,7 +6,7 @@
  "title_full": "古之善為道者（今本第十五章）",
  "title_en": "Seven Likenesses",
  "source": {
-  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）、1980年文物出版社《馬王堆漢墓帛書〔壹〕》和2014年中華書局《長沙馬王堆漢墓簡帛集成》逐字對校，有疑問時再看圖版照片。以甲本及想爾注本、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（眇、志、猷、嚴、沌、湷、𣼥、女、𧝬等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。淺色字是補的：「善」據傅奕本，乙本這裡有破洞，甲本也殘缺；「不」據甲本。「夫唯不欲盈」乙本沒有破損，是抄寫的人漏抄的，據甲本補，其中「盈」字甲本也殘缺，據王弼本。",
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）、1980年文物出版社《馬王堆漢墓帛書〔壹〕》和2014年中華書局《長沙馬王堆漢墓簡帛集成》逐字對校，有疑問時再看圖版照片。以甲本及想爾注本、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（眇、志、猷、嚴、沌、湷、𣼥、女、𧝬等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。帛書把「安」誤寫成「女」（女以重之），照原樣印出。淺色字是補的：「善」據傅奕本，乙本這裡有破洞，甲本也殘缺；「不」據甲本。「夫唯不欲盈」乙本沒有破損，是抄寫的人漏抄的，據甲本補，其中「盈」字甲本也殘缺，據王弼本。",
   "commentary": "河上公《老子章句》、王弼《老子注》、《老子想爾注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《淮南子》的〈道應〉和〈原道〉，司馬光《道德真經論》：維基文庫。李榮《道德真經註》、蘇轍《道德真經註》、林希逸《道德真經口義》：漢籍リポジトリ。郭店竹簡的文字據2011年文物出版社《楚地出土戰國簡冊合集（一）郭店楚墓竹書》，只作參考，不用來補字。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-31"
@@ -843,12 +843,14 @@
     },
     {
      "c": "女",
-     "zhuyin": "ㄖㄨˊ",
-     "pinyin": "rú",
+     "zhuyin": "ㄋㄩˇ",
+     "pinyin": "nǚ",
      "lo": [
       [
-       "或通假",
-       "如"
+       "疑為誤字",
+       "安",
+       "安",
+       "ㄢ"
       ]
      ]
     },
@@ -894,8 +896,8 @@
      "zhuyin": ""
     }
    ],
-   "baihua": "渾濁了，讓它靜下來，就慢慢變清；如果再使它動起來，就慢慢有了生機。",
-   "english": "It is clouded: let it be still, and slowly it comes clear. If then it is set moving, slowly it comes to life.",
+   "baihua": "渾濁了，讓它靜下來，就慢慢變清；安靜了，使它動起來，就慢慢有了生機。",
+   "english": "It is clouded: let it be still, and slowly it comes clear. It is at rest: set it moving, and slowly it comes to life.",
    "notes": [
     {
      "term": "靜之",
@@ -913,10 +915,10 @@
     },
     {
      "term": "女",
-     "zhuyin": "ㄖㄨˊ",
-     "pinyin": "rú",
-     "gloss": "或通假：女 → 如。如果。讀ㄖㄨˊ，不讀ㄋㄩˇ。這是本書自己的讀法，根據是帛書兩本都寫「女」，第十三章也用「女」寫「如」。1980年和2014年的整理者認為該是「安」（安靜），見爭議說明。",
-     "gloss_en": "Possible loan: 女 → 如. If; read ㄖㄨˊ, not ㄋㄩˇ. Usage: this is the book's own reading. Both silk copies write 女, and in chapter 13 女 also stands for 如. The 1980 and 2014 editions hold that it should be 安 \"at rest\"; see the dispute note."
+     "zhuyin": "ㄋㄩˇ",
+     "pinyin": "nǚ",
+     "gloss": "疑為誤字：女 → 安 ㄢ。帛書寫的是「女」，照字面「女以重之」講不通；原意很可能是「安」，安靜，跟上一行的「濁」相對。《說文》：「安：靜也。从女在宀下。」1980年和2014年兩種整理本都當作「安」的誤字；王弼、河上公、傅奕和想爾注本都作「安」。甲本也寫「女」，所以也有「如」的讀法，見爭議說明。正文和注音照帛書的「女」，白話和英文照「安」譯。",
+     "gloss_en": "Possible slip: 女 → 安 ㄢ. The silk has 女 \"woman\", and 女以重之 makes no sense as it stands; what was meant is very probably 安 \"at rest\", which answers 濁 \"clouded\" in the line above. Usage: the 1980 and 2014 editions both take 女 as a slip for 安, which the Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts all have. Copy A also writes 女, and so 如 is possible too; see the dispute note. The main text and its zhuyin keep the silk's 女; the translations follow 安."
     },
     {
      "term": "重",
@@ -926,11 +928,25 @@
      "gloss_en": "Loan character: 重 → 動. To set moving; read ㄉㄨㄥˋ, not ㄓㄨㄥˋ. Usage: 重 is the phonetic part of 動. Copy A also has 重; both modern editions read 動, which the received texts have."
     }
    ],
+   "slip": {
+    "baihua": [
+     [
+      16,
+      2
+     ]
+    ],
+    "english": [
+     [
+      65,
+      7
+     ]
+    ]
+   },
    "disputed": true,
-   "disputed_note": "這裡有兩個問題：「女」是「如」還是「安」？變清、有生機的是什麼？\n先說「女」。讀「安」：王弼、河上公、傅奕和想爾注本都是「安」，1980年和2014年的整理者把「女」當作「安」的誤寫。這樣前後相對：渾濁的，靜下來就清；安靜的，動起來就生。王弼說「濁以靜物則得清，安以動物則得生」。據2011年《郭店楚墓竹書》整理本，郭店竹簡也作「安」，但整理者標明不能確定。\n讀「如」：帛書兩本都是「女」，如果是誤寫，就是兩本都錯；第十三章的「女」也讀作「如」。這樣第二行接著第一行說：靜了以後，如果再動。難處是跟上一行的「濁」不相對，而且沒有注家這樣講。\n王弼、河上公、傅奕本和郭店竹簡前面有「孰能」，是問句：「誰能……？」王弼說「孰能者，言其難也」。帛書兩本和想爾注本沒有，是直接說明。\n再說清的是什麼。河上公說是水：「水之濁止而靜之，徐徐自清也」，後一行說人「安靜以久，徐徐以長生也」。想爾注說是「求生之人」，先像癡濁，然後清靜。蘇轍說是被外物攪濁的「性」。王弼只說「物」。《淮南子．原道》也有「濁而徐清」，說的是道像泉水湧出。\n本書照帛書兩本讀「如」；「之」照原文譯成「它」，不說是什麼。",
-   "disputed_note_en": "There are two questions. Is 女 to be read 如 \"if\" or 安 \"at rest\"? And what is it that comes clear and comes to life?\nFirst, 女. As 安: the Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts all have 安, and the editors of 1980 and 2014 take 女 as a miswriting of it. The two halves then answer each other: what is clouded, being stilled, comes clear; what is at rest, being moved, comes to life. Wang Bi: \"Clouded, and by it things are stilled: then they are clear. At rest, and by it things are moved: then they live.\" By the 2011 edition the Guodian slips also have 安, but the editors mark it as uncertain.\nAs 如: both silk copies have 女, and if it is a miswriting, both have it; and in chapter 13 too 女 is read 如. The second line then goes on from the first: after the stillness, if there is movement again. The difficulty is that it does not match 濁 in the line above, and that no commentator explains it so.\nThe Wang Bi, Heshang Gong and Fu Yi texts and the Guodian slips have 孰能 \"who can?\" in front, which makes these lines questions. Wang Bi: \"'Who can' says that it is hard.\" The two silk copies and the Xiang'er text do not have it, and simply state.\nNext, what comes clear. For Heshang Gong it is water: \"the cloudiness of water is stopped and stilled, and little by little it clears of itself\"; in the second line it is a person who is \"at rest for long, and little by little lives long\". For the Xiang'er commentary it is \"the person who seeks life\", who first seems dull and clouded and then is clear and still. For Su Che (Song) it is one's nature, clouded by outside things. Wang Bi says only \"things\". The Huainanzi, \"Tracing the Way to Its Source\", also has \"clouded, and slowly it comes clear\", of the Way welling up like a spring.\nThis book reads 如 with the characters of both silk copies. It translates 之 as \"it\" and does not say what it is.",
-   "textual_note": "女。維基文庫、1980年和2014年整理本都印「女」，帛書照片上也是「女」；兩種整理本認為應該是「安」。",
-   "textual_note_en": "Reading: 女. Wikisource and the 1980 and 2014 editions all print 女, and the silk photograph shows 女; both editions hold that 安 is meant."
+   "disputed_note": "這裡有兩個問題：「女」是「如」還是「安」？變清、有生機的是什麼？\n先說「女」。讀「安」：王弼、河上公、傅奕和想爾注本都是「安」，1980年和2014年的整理者把「女」當作「安」的誤寫。這樣前後相對：渾濁的，靜下來就清；安靜的，動起來就生。王弼說「濁以靜物則得清，安以動物則得生」。據2011年《郭店楚墓竹書》整理本，郭店竹簡也作「安」，但整理者標明不能確定。\n讀「如」：帛書兩本都是「女」，如果是誤寫，就是兩本都錯；帛書也用「女」寫「如」。這樣第二行接著第一行說：靜了以後，如果再動。第十三章的「女」也讀作「如」，但是那裡的意思是「就」，這裡要當「如果」講，所以只能算是旁證。這樣讀也跟上一行的「濁」不相對，而且沒有注家這樣講。\n王弼、河上公、傅奕本和郭店竹簡前面有「孰能」，是問句：「誰能……？」王弼說「孰能者，言其難也」。帛書兩本和想爾注本沒有，是直接說明。\n再說清的是什麼。河上公說是水：「水之濁止而靜之，徐徐自清也」，後一行說人「安靜以久，徐徐以長生也」。想爾注說是「求生之人」，先像癡濁，然後清靜。蘇轍說是被外物攪濁的「性」。王弼只說「物」。《淮南子．原道》也有「濁而徐清」，說的是道像泉水湧出。\n本書依「安」：兩種整理本都這樣看，王弼、河上公、傅奕和想爾注本也都是「安」。「之」照原文譯成「它」，不說是什麼。",
+   "disputed_note_en": "There are two questions. Is 女 to be read 如 \"if\" or 安 \"at rest\"? And what is it that comes clear and comes to life?\nFirst, 女. As 安: the Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts all have 安, and the editors of 1980 and 2014 take 女 as a miswriting of it. The two halves then answer each other: what is clouded, being stilled, comes clear; what is at rest, being moved, comes to life. Wang Bi: \"Clouded, and by it things are stilled: then they are clear. At rest, and by it things are moved: then they live.\" By the 2011 edition the Guodian slips also have 安, but the editors mark it as uncertain.\nAs 如: both silk copies have 女, and if it is a miswriting, both have it; and the silk does write 女 for 如. The second line then goes on from the first: after the stillness, if there is movement again. In chapter 13 too 女 is read 如, but there it means \"then\", while here it would have to mean \"if\", so that is only indirect support. This reading also does not match 濁 in the line above, and no commentator explains the line so.\nThe Wang Bi, Heshang Gong and Fu Yi texts and the Guodian slips have 孰能 \"who can?\" in front, which makes these lines questions. Wang Bi: \"'Who can' says that it is hard.\" The two silk copies and the Xiang'er text do not have it, and simply state.\nNext, what comes clear. For Heshang Gong it is water: \"the cloudiness of water is stopped and stilled, and little by little it clears of itself\"; in the second line it is a person who is \"at rest for long, and little by little lives long\". For the Xiang'er commentary it is \"the person who seeks life\", who first seems dull and clouded and then is clear and still. For Su Che (Song) it is one's nature, clouded by outside things. Wang Bi says only \"things\". The Huainanzi, \"Tracing the Way to Its Source\", also has \"clouded, and slowly it comes clear\", of the Way welling up like a spring.\nThis book follows 安: both modern editions take it so, and the Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts all have it. It translates 之 as \"it\" and does not say what it is.",
+   "textual_note": "女。維基文庫、1980年和2014年整理本都印「女」，帛書照片上也是「女」；兩種整理本都認為是「安」的誤字。",
+   "textual_note_en": "Reading: 女. Wikisource and the 1980 and 2014 editions all print 女, and the silk photograph shows 女; both editions hold that it is a slip for 安."
   },
   {
    "id": "laozi15-006",

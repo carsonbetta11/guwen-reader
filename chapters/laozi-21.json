@@ -1,0 +1,861 @@
+{
+ "id": "laozi21",
+ "order": 21,
+ "section": "道經",
+ "title": "孔德之容",
+ "title_full": "孔德之容（今本第二十一章）",
+ "title_en": "An Image, a Something, an Essence",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）、1980年文物出版社《馬王堆漢墓帛書〔壹〕》和2014年中華書局《長沙馬王堆漢墓簡帛集成》逐字對校，有疑問時再看圖版照片。以甲本及想爾注本、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（望、沕、幼、請、父等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。本章沒有補字。第三句開頭的「沕」，帛書是用前面「沕」字後的重複號表示的。",
+  "commentary": "河上公《老子章句》、王弼《老子注》、《老子想爾注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《莊子》的〈在宥〉、〈大宗師〉和〈天地〉，《淮南子．道應》：維基文庫。李榮《道德真經註》、蘇轍《道德真經註》、林希逸《道德真經口義》、彭耜《道德真經集註》（引王安石）：漢籍リポジトリ。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-31"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi21-001",
+   "paragraph": 1,
+   "text": "孔德之容，唯道是從。",
+   "chars": [
+    {
+     "c": "孔",
+     "zhuyin": "ㄎㄨㄥˇ",
+     "pinyin": "kǒng"
+    },
+    {
+     "c": "德",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "容",
+     "zhuyin": "ㄖㄨㄥˊ",
+     "pinyin": "róng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "唯",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "從",
+     "zhuyin": "ㄘㄨㄥˊ",
+     "pinyin": "cóng"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "大德的樣子，只跟從道。",
+   "english": "How great virtue bears itself: with the Way it goes, and with nothing else.",
+   "notes": [
+    {
+     "term": "孔",
+     "zhuyin": "ㄎㄨㄥˇ",
+     "pinyin": "kǒng",
+     "gloss": "大。教育部「孔」有「大」一義，引的就是這一句。王弼講成「空」，見爭議說明。",
+     "gloss_en": "Great. Usage: the dictionary quotes this very line for the sense. Wang Bi takes it as \"empty\"; see the dispute note."
+    },
+    {
+     "term": "容",
+     "zhuyin": "ㄖㄨㄥˊ",
+     "pinyin": "róng",
+     "gloss": "樣子、容貌。河上公講成「容納」，見爭議說明。",
+     "gloss_en": "Look, bearing. Usage: Heshang Gong takes it as \"to have room for\"; see the dispute note."
+    },
+    {
+     "term": "唯道是從",
+     "zhuyin": "ㄨㄟˊ ㄉㄠˋ ㄕˋ ㄘㄨㄥˊ",
+     "pinyin": "wéi dào shì cóng",
+     "gloss": "「唯從道」：只跟從道。「道」是「從」的賓語，提到前面，中間用「是」隔開；「唯」是只。「是」不是現代的「是」。成語「唯利是圖」也是這個句型。",
+     "gloss_en": "To follow only the Way. Usage: 道 is the object of 從, moved to the front and marked by 是, which is not \"to be\" here; 唯 is \"only\". The idiom 唯利是圖 has the same pattern."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這裡有兩個問題：「孔」是大還是空？「容」是樣子還是容納？\n先說「孔」。說是大：河上公說「孔，大也」，李榮也講成「甚」和「大」，林希逸講成「盛」；王安石說就是孟子所說的「盛德」。說是空：王弼說「孔，空也，惟以空為德，然後乃能動作從道」。《說文》「孔：通也」，跟洞穴、空處也有關係。想爾注很不同，說「道甚大，教孔丘為知」，「孔」是孔子。\n再說「容」。說是樣子：陸德明記簡文帝說「狀也」；蘇轍說道沒有形狀，「及其運而爲德，則有容矣」，德是道顯出來的樣子；林希逸說「自有盛德之容」。說是容納：河上公說「有大德之人，無所不容」，什麼都容得下；李榮也說德對萬物沒有不包容的。陸德明又記鍾會說「法也」，是法則。\n本書的「孔」依河上公；「容」依簡文帝和蘇轍，取樣子。",
+   "disputed_note_en": "There are two questions. Is 孔 \"great\" or \"empty\"? And is 容 \"look\" or \"to contain\"?\nFirst, 孔. As \"great\": so Heshang Gong; Li Rong (Tang) also has \"very\" and \"great\", Lin Xiyi (Song) \"abundant\", and Wang Anshi (Song) says that this is what Mencius calls \"abundant virtue\". As \"empty\": Wang Bi says \"孔 is empty: only by taking emptiness as virtue can one act and move and go along with the Way\". The Shuowen explains 孔 as \"to go through\", which also has to do with holes and open space. The Xiang'er commentary is quite different: \"the Way is very great and taught Kong Qiu to have knowledge\"; 孔 is Confucius.\nNext, 容. As \"look\": Lu Deming records from Emperor Jianwen \"appearance\". Su Che (Song) says that the Way has no shape, but \"when it moves and becomes virtue, then it has a look\"; virtue is how the Way shows. Lin Xiyi: \"there is of itself the look of abundant virtue\". As \"to contain\": Heshang Gong says \"people of great virtue have room for everything\", and Li Rong too says that virtue takes in all things without exception. Lu Deming also records from Zhong Hui \"model, law\".\nThis book follows Heshang Gong on 孔, and Emperor Jianwen and Su Che on 容: \"look, bearing\"."
+  },
+  {
+   "id": "laozi21-002",
+   "paragraph": 1,
+   "text": "道之物，唯望唯沕。",
+   "chars": [
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "物",
+     "zhuyin": "ㄨˋ",
+     "pinyin": "wù"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "唯",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "望",
+     "zhuyin": "ㄏㄨㄤˇ",
+     "pinyin": "huǎng",
+     "lo": [
+      [
+       "通假",
+       "恍"
+      ]
+     ]
+    },
+    {
+     "c": "唯",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "沕",
+     "zhuyin": "ㄏㄨ",
+     "pinyin": "hū",
+     "lo": [
+      [
+       "通假",
+       "惚"
+      ]
+     ]
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "道這樣東西，只是恍恍惚惚。",
+   "english": "The Way, as a thing, is all wavering, all dimness.",
+   "notes": [
+    {
+     "term": "道之物",
+     "zhuyin": "ㄉㄠˋ ㄓ ㄨˋ",
+     "pinyin": "dào zhī wù",
+     "gloss": "道這個東西。甲本也這樣寫；王弼、河上公、傅奕本作「道之為物」，多了「為」。",
+     "gloss_en": "The thing that the Way is. Usage: copy A has the same; the Wang Bi, Heshang Gong and Fu Yi texts have 道之為物, with 為 \"as\"."
+    },
+    {
+     "term": "唯",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi",
+     "gloss": "只是；兩個都是。也可以當作沒有意思的語氣詞。",
+     "gloss_en": "Only, nothing but; both times. Usage: it could also be a particle without a meaning of its own."
+    },
+    {
+     "term": "望",
+     "zhuyin": "ㄏㄨㄤˇ",
+     "pinyin": "huǎng",
+     "gloss": "通假：望 → 恍。看不清楚。讀ㄏㄨㄤˇ，不讀ㄨㄤˋ，跟第十四章一樣。兩種整理本都這樣讀；王弼本作「恍」，河上公本作「怳」，傅奕本作「芒」。",
+     "gloss_en": "Loan character: 望 → 恍. Wavering, not to be made out; read ㄏㄨㄤˇ, not ㄨㄤˋ, as in chapter 14. Usage: so both modern editions; the Wang Bi text has 恍, the Heshang Gong text 怳, Fu Yi's 芒."
+    },
+    {
+     "term": "沕",
+     "zhuyin": "ㄏㄨ",
+     "pinyin": "hū",
+     "gloss": "通假：沕 → 惚。模糊。讀ㄏㄨ，不讀ㄨˋ。王弼本作「惚」，河上公本作「忽」，傅奕本作「芴」。這個字後面有重複號「﹦」，要再讀一次，就是下一句開頭的「沕」。",
+     "gloss_en": "Loan character: 沕 → 惚. Dim, indistinct; read ㄏㄨ, not ㄨˋ. Usage: the Wang Bi text has 惚, the Heshang Gong text 忽, Fu Yi's 芴. The repeat mark ﹦ after this character means that it is read again: that is the 沕 which opens the next sentence."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「道之物」是說道本身，還是說道跟萬物的關係？\n說道本身：王弼說「恍惚，無形不繫之歎」，讚歎它沒有形狀、不受拘束。李榮問「未知道是何物」，說它不能說是有，也不能說是沒有。王安石說「道非物也，然謂之道則有物矣」。\n說道跟萬物：河上公說「道之於萬物，獨怳忽往來，於其無所定也」，道在萬物當中來來去去，沒有固定的地方。\n他們的本子都有「為」；帛書沒有，兩種講法都還可以成立。本書取道本身，因為第二十五章也用「有物」說道。",
+   "disputed_note_en": "Does 道之物 speak of the Way itself, or of the Way in relation to things?\nThe Way itself: Wang Bi says \"恍惚 is a sigh of wonder at what has no shape and is not tied down\". Li Rong (Tang) asks \"what thing is the Way?\", and answers that it can be said neither to be nor not to be. Wang Anshi (Song): \"the Way is not a thing; but once it is called the Way, there is a thing\".\nThe Way and things: Heshang Gong says \"in its relation to the ten thousand things the Way alone comes and goes, dim and wavering, and is nowhere fixed among them\".\nTheir texts all have 為; the silk does not, and both views remain possible. This book takes it as the Way itself, because chapter 25 also speaks of the Way with 有物 \"there is a thing\".",
+   "textual_note": "沕。維基文庫作「忽」；1980年和2014年整理本都作「沕」（氵旁）。帛書照片上「氵」旁和重複號都清楚。",
+   "textual_note_en": "Reading: 沕. Wikisource has 忽; the 1980 and 2014 editions both have 沕, written with 氵 \"water\". On the silk photograph the 氵 and the repeat mark are both clear."
+  },
+  {
+   "id": "laozi21-003",
+   "paragraph": 1,
+   "text": "沕呵望呵，中又象呵；望呵沕呵，中有物呵；幼呵冥呵，亓中有請呵。",
+   "chars": [
+    {
+     "c": "沕",
+     "zhuyin": "ㄏㄨ",
+     "pinyin": "hū",
+     "lo": [
+      [
+       "通假",
+       "惚"
+      ]
+     ]
+    },
+    {
+     "c": "呵",
+     "zhuyin": "ㄏㄜ",
+     "pinyin": "hē"
+    },
+    {
+     "c": "望",
+     "zhuyin": "ㄏㄨㄤˇ",
+     "pinyin": "huǎng",
+     "lo": [
+      [
+       "通假",
+       "恍"
+      ]
+     ]
+    },
+    {
+     "c": "呵",
+     "zhuyin": "ㄏㄜ",
+     "pinyin": "hē"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "中",
+     "zhuyin": "ㄓㄨㄥ",
+     "pinyin": "zhōng"
+    },
+    {
+     "c": "又",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu",
+     "lo": [
+      [
+       "通假",
+       "有"
+      ]
+     ]
+    },
+    {
+     "c": "象",
+     "zhuyin": "ㄒㄧㄤˋ",
+     "pinyin": "xiàng"
+    },
+    {
+     "c": "呵",
+     "zhuyin": "ㄏㄜ",
+     "pinyin": "hē"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "望",
+     "zhuyin": "ㄏㄨㄤˇ",
+     "pinyin": "huǎng",
+     "lo": [
+      [
+       "通假",
+       "恍"
+      ]
+     ]
+    },
+    {
+     "c": "呵",
+     "zhuyin": "ㄏㄜ",
+     "pinyin": "hē"
+    },
+    {
+     "c": "沕",
+     "zhuyin": "ㄏㄨ",
+     "pinyin": "hū",
+     "lo": [
+      [
+       "通假",
+       "惚"
+      ]
+     ]
+    },
+    {
+     "c": "呵",
+     "zhuyin": "ㄏㄜ",
+     "pinyin": "hē"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "中",
+     "zhuyin": "ㄓㄨㄥ",
+     "pinyin": "zhōng"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "物",
+     "zhuyin": "ㄨˋ",
+     "pinyin": "wù"
+    },
+    {
+     "c": "呵",
+     "zhuyin": "ㄏㄜ",
+     "pinyin": "hē"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "幼",
+     "zhuyin": "ㄧㄠˇ",
+     "pinyin": "yǎo",
+     "lo": [
+      [
+       "或通假",
+       "窈"
+      ]
+     ]
+    },
+    {
+     "c": "呵",
+     "zhuyin": "ㄏㄜ",
+     "pinyin": "hē"
+    },
+    {
+     "c": "冥",
+     "zhuyin": "ㄇㄧㄥˊ",
+     "pinyin": "míng"
+    },
+    {
+     "c": "呵",
+     "zhuyin": "ㄏㄜ",
+     "pinyin": "hē"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "中",
+     "zhuyin": "ㄓㄨㄥ",
+     "pinyin": "zhōng"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "請",
+     "zhuyin": "ㄐㄧㄥ",
+     "pinyin": "jīng",
+     "lo": [
+      [
+       "或通假",
+       "精"
+      ]
+     ]
+    },
+    {
+     "c": "呵",
+     "zhuyin": "ㄏㄜ",
+     "pinyin": "hē"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "惚惚恍恍啊，裡面有形象啊；恍恍惚惚啊，裡面有東西啊；深遠啊、幽暗啊，它裡面有精啊。",
+   "english": "So dim, so wavering! Inside there is an image. So wavering, so dim! Inside there is something. So deep, so dark! In its midst there is an essence.",
+   "notes": [
+    {
+     "term": "沕",
+     "zhuyin": "ㄏㄨ",
+     "pinyin": "hū",
+     "gloss": "通假：沕 → 惚。模糊；兩個都是。第一個「沕」帛書沒有另外寫：上一句末尾的「沕」後面有重複號「﹦」，表示那個字再讀一次，所以「唯沕﹦呵」讀成「唯沕。沕呵」。",
+     "gloss_en": "Loan character: 沕 → 惚. Dim, indistinct; both times. Usage: the first 沕 is not written out: the 沕 that ends the sentence above carries the repeat mark ﹦ and is read again, so that 唯沕﹦呵 is 唯沕。沕呵."
+    },
+    {
+     "term": "望",
+     "zhuyin": "ㄏㄨㄤˇ",
+     "pinyin": "huǎng",
+     "gloss": "通假：望 → 恍。看不清楚；兩個都是。說明見上一句。",
+     "gloss_en": "Loan character: 望 → 恍. Wavering; both times. Usage: see the sentence above."
+    },
+    {
+     "term": "呵",
+     "zhuyin": "ㄏㄜ",
+     "pinyin": "hē",
+     "gloss": "語氣詞，「啊」。句末的「呵」，王弼、河上公、傅奕本都沒有。",
+     "gloss_en": "An exclamation. Usage: the received texts do not have the 呵 at the end of the lines."
+    },
+    {
+     "term": "又",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu",
+     "gloss": "通假：又 → 有。有。讀ㄧㄡˇ，不讀ㄧㄡˋ。下面兩行都寫「有」。",
+     "gloss_en": "Loan character: 又 → 有. There is; read ㄧㄡˇ, not ㄧㄡˋ. Usage: the next two lines have 有."
+    },
+    {
+     "term": "象",
+     "zhuyin": "ㄒㄧㄤˋ",
+     "pinyin": "xiàng",
+     "gloss": "形象，還沒有成為具體的東西。",
+     "gloss_en": "An image, not yet a solid thing."
+    },
+    {
+     "term": "幼",
+     "zhuyin": "ㄧㄠˇ",
+     "pinyin": "yǎo",
+     "gloss": "或通假：幼 → 窈。深遠。讀ㄧㄠˇ，不讀ㄧㄡˋ。《說文》：「窈：深遠也。从穴幼聲」，「幼」是「窈」的聲旁。1980年的整理者讀作「窈」，王弼、河上公本和《淮南子．道應》作「窈」；2014年的整理者讀作「幽」，傅奕本也作「幽」。兩個字意思差不多。",
+     "gloss_en": "Possible loan: 幼 → 窈. Deep and far; read ㄧㄠˇ, not ㄧㄡˋ. Usage: 幼 is the phonetic part of 窈. The 1980 edition reads 窈, as do the Wang Bi and Heshang Gong texts and the Huainanzi; the 2014 edition reads 幽 \"dark, secluded\", as Fu Yi's text has. The sense is much the same."
+    },
+    {
+     "term": "冥",
+     "zhuyin": "ㄇㄧㄥˊ",
+     "pinyin": "míng",
+     "gloss": "幽暗。《說文》：「冥：幽也。」",
+     "gloss_en": "Dark."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。它，指道。前兩行的「中」前面沒有這個字；王弼、河上公本三行都有「其」。",
+     "gloss_en": "Variant form: 亓 → 其. Its, the Way's. Usage: the first two lines have 中 without it; the Wang Bi and Heshang Gong texts have 其 in all three."
+    },
+    {
+     "term": "請",
+     "zhuyin": "ㄐㄧㄥ",
+     "pinyin": "jīng",
+     "gloss": "或通假：請 → 精。精氣、精華，事物最純粹的部分。讀ㄐㄧㄥ，不讀ㄑㄧㄥˇ。兩字都以「青」為聲旁。1980年的整理者讀作「精」，王弼、河上公、傅奕本作「精」；2014年的整理者讀作「情」，見爭議說明。甲本也寫「請」。",
+     "gloss_en": "Possible loan: 請 → 精. Essence, the purest part of a thing; read ㄐㄧㄥ, not ㄑㄧㄥˇ. Usage: both have the phonetic part 青. The 1980 edition reads 精, which the Wang Bi, Heshang Gong and Fu Yi texts have; the 2014 edition reads 情; see the dispute note. Copy A also has 請."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「請」該讀「精」還是「情」？\n讀「精」：王弼說萬物由它「以定其真」，在下一句又說「真精」；河上公說「其中有精實，神明相薄，陰陽交會也」；想爾注說「有道精分之與萬物，萬物精共一本」。傅奕本也作「精」。《淮南子．道應》引作「窈兮冥兮，其中有精」。《莊子．在宥》說「至道之精，窈窈冥冥」，也把「精」跟「窈冥」連在一起。1980年的整理者讀「精」。\n讀「情」，就是真實的情況：2014年的整理者這樣讀。《莊子．大宗師》說「夫道，有情有信，无爲无形」，「情」和「信」相對，跟下一句「亓中有信」一樣。照這樣讀，這一行是「裡面有真實的東西」。難處是本書查過的古注，以及引用這一句的《淮南子》，都作「精」。\n本書讀「精」，因為古代的注家和引文都這樣讀。",
+   "disputed_note_en": "Is 請 to be read 精 \"essence\" or 情 \"what is real\"?\nAs 精: Wang Bi says that things \"by it settle what is genuine in them\", and on the next sentence speaks of \"the genuine essence\". Heshang Gong: \"within it there is the solid essence, where the spirits press upon each other and Yin and Yang meet\". The Xiang'er commentary: \"there is the essence of the Way, shared out to the ten thousand things; the essence of all of them has one root\". Fu Yi's text also has 精. The Huainanzi, \"Responses of the Way\", quotes the line with 精, and the Zhuangzi, \"Leaving Alone\", joins the same words: \"the essence of the utmost Way is deep and dark\". The editors of 1980 read 精.\nAs 情, how things really are: so the editors of 2014. The Zhuangzi, \"The Great Ancestral Teacher\", says \"The Way has what is real (情) and has what can be trusted (信); it does nothing and has no shape\": 情 is paired with 信, just as here with the 信 of the next sentence. This line is then \"in its midst there is something real\". The difficulty is that the old commentaries we have looked at, and the Huainanzi, which quotes the line, all have 精.\nThis book reads 精, because the early commentators and the quotation read it so.",
+   "commentary": "王弼說萬物靠它開始、靠它完成，「而不知其所以然」，所以說恍惚。蘇轍說道不能說是有，也不能說是無，但是「及其運而成象，著而成物，未有不出於惚恍者也」。",
+   "commentary_en": "Wang Bi says that by it the ten thousand things begin and by it they are completed, \"and do not know how it comes to be so\"; hence the dimness and wavering. Su Che (Song) says that the Way cannot be said to be or not to be, but \"when it moves and becomes images, when it shows and becomes things, none of them has ever come from anywhere but the dim and wavering\".",
+   "textual_note": "沕。維基文庫作「忽」；1980年和2014年整理本都作「沕」（氵旁）。第一個「沕」是上一句末尾的重複號，見上一句。",
+   "textual_note_en": "Reading: 沕. Wikisource has 忽; the 1980 and 2014 editions both have 沕, written with 氵 \"water\". The first 沕 is the repeat mark at the end of the sentence before; see there."
+  },
+  {
+   "id": "laozi21-004",
+   "paragraph": 1,
+   "text": "亓請甚真，亓中有信。",
+   "chars": [
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "請",
+     "zhuyin": "ㄐㄧㄥ",
+     "pinyin": "jīng",
+     "lo": [
+      [
+       "或通假",
+       "精"
+      ]
+     ]
+    },
+    {
+     "c": "甚",
+     "zhuyin": "ㄕㄣˋ",
+     "pinyin": "shèn"
+    },
+    {
+     "c": "真",
+     "zhuyin": "ㄓㄣ",
+     "pinyin": "zhēn"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "中",
+     "zhuyin": "ㄓㄨㄥ",
+     "pinyin": "zhōng"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "信",
+     "zhuyin": "ㄒㄧㄣˋ",
+     "pinyin": "xìn"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "它的精很真，它裡面有可以相信的驗證。",
+   "english": "Its essence is quite genuine, and in its midst there is proof to trust.",
+   "notes": [
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。它的；兩個都是。第二個指道，還是指「請（精）」，都可以。",
+     "gloss_en": "Variant form: 亓 → 其. Its; both times. Usage: the second may be the Way's or the essence's."
+    },
+    {
+     "term": "請",
+     "zhuyin": "ㄐㄧㄥ",
+     "pinyin": "jīng",
+     "gloss": "或通假：請 → 精。精氣、精華。說明見上一句。",
+     "gloss_en": "Possible loan: 請 → 精. Essence. Usage: see the sentence above."
+    },
+    {
+     "term": "真",
+     "zhuyin": "ㄓㄣ",
+     "pinyin": "zhēn",
+     "gloss": "真實，沒有虛假。河上公：「其妙甚真，非有飾也。」",
+     "gloss_en": "Genuine. Usage: Heshang Gong: it is not dressed up."
+    },
+    {
+     "term": "信",
+     "zhuyin": "ㄒㄧㄣˋ",
+     "pinyin": "xìn",
+     "gloss": "可以相信的憑據、驗證。王弼：「信，信驗也。」林希逸講成「實」，是真實。",
+     "gloss_en": "Proof, something that can be trusted. Usage: so Wang Bi; Lin Xiyi (Song) takes it as \"real, solid\"."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「請」讀「精」還是「情」，跟上一句是同一個問題，說明見上一句。讀「情」，這一句就是「它的實情很真」；《莊子．大宗師》的「有情有信」把「情」和「信」放在一起，是這個讀法的根據。讀「精」的根據是王弼說的「真精」和河上公說的「言存精氣」。本書讀「精」。",
+   "disputed_note_en": "Whether 請 is 精 \"essence\" or 情 \"what is real\" is the same question as in the sentence above; see the note there. With 情 this line is \"what is real in it is quite genuine\"; the support for it is 有情有信 in the Zhuangzi, \"The Great Ancestral Teacher\", where 情 and 信 stand together. The support for 精 is Wang Bi's \"genuine essence\" and Heshang Gong's \"this says that it keeps the essential breath\". This book reads 精.",
+   "commentary": "《淮南子．道應》引「窈兮冥兮」到這裡，用的是晉文公攻打原的故事：他跟大夫約定三天，三天到了，原還沒有投降，他寧可退兵，說「失信得原，吾弗爲也」。那裡的「信」是守信用。",
+   "commentary_en": "The Huainanzi, \"Responses of the Way\", quotes the words from \"so deep, so dark\" to here after a story about Duke Wen of Jin's attack on Yuan. He had set three days with his officers; when they were up and Yuan had not yet surrendered, he chose to withdraw: \"To win Yuan by breaking my word is something I will not do.\" There 信 is keeping one's word."
+  },
+  {
+   "id": "laozi21-005",
+   "paragraph": 2,
+   "text": "自今及古，亓名不去，以順眾父。",
+   "chars": [
+    {
+     "c": "自",
+     "zhuyin": "ㄗˋ",
+     "pinyin": "zì"
+    },
+    {
+     "c": "今",
+     "zhuyin": "ㄐㄧㄣ",
+     "pinyin": "jīn"
+    },
+    {
+     "c": "及",
+     "zhuyin": "ㄐㄧˊ",
+     "pinyin": "jí"
+    },
+    {
+     "c": "古",
+     "zhuyin": "ㄍㄨˇ",
+     "pinyin": "gǔ"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "名",
+     "zhuyin": "ㄇㄧㄥˊ",
+     "pinyin": "míng"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "去",
+     "zhuyin": "ㄑㄩˋ",
+     "pinyin": "qù"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "順",
+     "zhuyin": "ㄕㄨㄣˋ",
+     "pinyin": "shùn"
+    },
+    {
+     "c": "眾",
+     "zhuyin": "ㄓㄨㄥˋ",
+     "pinyin": "zhòng"
+    },
+    {
+     "c": "父",
+     "zhuyin": "ㄈㄨˋ",
+     "pinyin": "fù",
+     "lo": [
+      [
+       "或通假",
+       "甫"
+      ]
+     ]
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "從現在上溯到古代，它的名字沒有離開過，藉著它順著眾物的父。",
+   "english": "From now back to the old days its name has not gone away, and by it the father of the many is followed.",
+   "notes": [
+    {
+     "term": "自……及",
+     "zhuyin": "ㄗˋ ㄐㄧˊ",
+     "pinyin": "zì jí",
+     "gloss": "從……到。甲本、傅奕本和王弼本的正文都作「自今及古」；河上公、想爾注本作「自古及今」，王弼的注也說「自古及今」。2014年的整理者認為「自今及古」較早，因為「古」跟「去」、「父」押韻。",
+     "gloss_en": "From … to. Usage: copy A, Fu Yi's text and the text of Wang Bi also have 自今及古; the Heshang Gong and Xiang'er texts, and Wang Bi's comment, have 自古及今 \"from of old to now\". The 2014 edition holds 自今及古 to be the older, because 古 rhymes with 去 and 父."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。它的，本書理解為道的。",
+     "gloss_en": "Variant form: 亓 → 其. Its; here we understand the Way's."
+    },
+    {
+     "term": "去",
+     "zhuyin": "ㄑㄩˋ",
+     "pinyin": "qù",
+     "gloss": "離開、消失。",
+     "gloss_en": "To go away."
+    },
+    {
+     "term": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "gloss": "藉著、用。後面省去的是它（道或道的名），誰來「順」也沒有說。",
+     "gloss_en": "By it. Usage: what is left out after 以 is the Way or its name; who does the following is not said either."
+    },
+    {
+     "term": "順",
+     "zhuyin": "ㄕㄨㄣˋ",
+     "pinyin": "shùn",
+     "gloss": "順著、依從。甲本也作「順」；王弼、河上公、傅奕本作「閱」，見爭議說明。",
+     "gloss_en": "To follow, go along with. Usage: copy A also has 順; the Wang Bi, Heshang Gong and Fu Yi texts have 閱; see the dispute note."
+    },
+    {
+     "term": "眾父",
+     "zhuyin": "ㄓㄨㄥˋ ㄈㄨˋ",
+     "pinyin": "zhòng fù",
+     "gloss": "或通假：父 → 甫。本書照本字講：眾物的父親，比喻萬物從那裡開始。讀ㄈㄨˋ。王弼、河上公、傅奕本作「眾甫」（ㄈㄨˇ），王弼說「眾甫，物之始也」。見爭議說明。",
+     "gloss_en": "Possible loan: 父 → 甫. This book takes it as written: the father of the many, a figure for what the ten thousand things begin from. Read ㄈㄨˋ. Usage: the Wang Bi, Heshang Gong and Fu Yi texts have 眾甫 (ㄈㄨˇ), which Wang Bi explains as \"the beginning of things\". See the dispute note."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「眾父」是什麼，「順」（別本作「閱」）又是做什麼？\n說是萬物的開始：王弼說「眾甫，物之始也」，用沒有名稱的來說明萬物的開始。河上公說「閱，稟也。甫，始也」，道給予，萬物才開始生長。想爾注說「甫者，始也」，道「更閱終始」，經歷結束和開始。李榮也把「甫」講成「始」，「閱」是察看，從頭到尾察看人的善惡。\n說是眾美：蘇轍把「甫」講成「美」，道不離開，所以能經歷萬物的變化；林希逸也說「眾甫」是「眾美」，「閱」是經歷，各種好的都從道裡經過。\n照「父」字講：1980年的整理者拿《莊子．天地》來比較，那裡說「有族有祖，可以爲衆父，而不可以爲衆父父」，「眾父」是一族人的首領，上面還有首領的首領。他們說「順」有理順、順從的意思，跟「閱」接近。\n本書照帛書的「順」和「父」譯；「父」是眾物的來處，這一點跟王弼、河上公說的「始」相通。",
+   "disputed_note_en": "What is 眾父, and what is done to it by 順 (閱 in other texts)?\nAs the beginning of the ten thousand things: Wang Bi says \"眾甫 is the beginning of things\"; what has no name is used to speak of how they begin. Heshang Gong: \"閱 is to bestow, 甫 is beginning\"; the Way gives, and only then do things begin to live. The Xiang'er commentary: \"甫 is beginning\", and the Way \"passes in turn through endings and beginnings\". Li Rong (Tang) also takes 甫 as \"beginning\"; 閱 is to inspect, to look over what is good and bad in people from first to last.\nAs all that is fine: Su Che (Song) takes 甫 as \"fine\", and since the Way does not go away it can live through all the changes of things. Lin Xiyi (Song) too has \"all the fine things\" for 眾甫 and \"to pass through\" for 閱; all that is good comes and goes by way of the Way.\nAs written, \"father\": the editors of 1980 compare the Zhuangzi, \"Heaven and Earth\", \"where there is a clan there is a forebear; he can be the father of the many, but not the father of the fathers of the many\": the 眾父 there is the head of a kin, with a head of heads above. They say that 順 is \"to set in order, to go along with\", and close to 閱.\nThis book translates the silk's own 順 and 父. The father is where the many come from, and in this it agrees with the \"beginning\" of Wang Bi and Heshang Gong."
+  },
+  {
+   "id": "laozi21-006",
+   "paragraph": 2,
+   "text": "吾何以知眾父之然也？以此。",
+   "chars": [
+    {
+     "c": "吾",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "何",
+     "zhuyin": "ㄏㄜˊ",
+     "pinyin": "hé"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "br": "half"
+    },
+    {
+     "c": "眾",
+     "zhuyin": "ㄓㄨㄥˋ",
+     "pinyin": "zhòng"
+    },
+    {
+     "c": "父",
+     "zhuyin": "ㄈㄨˋ",
+     "pinyin": "fù",
+     "lo": [
+      [
+       "或通假",
+       "甫"
+      ]
+     ]
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "然",
+     "zhuyin": "ㄖㄢˊ",
+     "pinyin": "rán"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "？",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "此",
+     "zhuyin": "ㄘˇ",
+     "pinyin": "cǐ"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "我憑什麼知道眾物的父是這樣的呢？就憑這個。",
+   "english": "What tells me that it is so with the father of the many? This.",
+   "notes": [
+    {
+     "term": "何以",
+     "zhuyin": "ㄏㄜˊ ㄧˇ",
+     "pinyin": "hé yǐ",
+     "gloss": "「以何」：憑什麼。疑問詞放在「以」的前面。",
+     "gloss_en": "By what. Usage: a question word stands before 以."
+    },
+    {
+     "term": "眾父",
+     "zhuyin": "ㄓㄨㄥˋ ㄈㄨˋ",
+     "pinyin": "zhòng fù",
+     "gloss": "或通假：父 → 甫。眾物的父親。說明見上一句。",
+     "gloss_en": "Possible loan: 父 → 甫. The father of the many. Usage: see the sentence above."
+    },
+    {
+     "term": "之然",
+     "zhuyin": "ㄓ ㄖㄢˊ",
+     "pinyin": "zhī rán",
+     "gloss": "「然」是這樣。「之」放在主語和「然」中間，使它成為「知」的內容。王弼本作「之狀」，是樣子。",
+     "gloss_en": "Being so. Usage: 之 stands between the subject and 然 and makes the clause the object of 知. The Wang Bi text has 之狀 \"the look of\"."
+    },
+    {
+     "term": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě",
+     "gloss": "句末疑問語氣，「呢」。王弼、河上公、傅奕本作「哉」；甲本沒有。",
+     "gloss_en": "A question ending here. Usage: the Wang Bi, Heshang Gong and Fu Yi texts have 哉; copy A has nothing."
+    },
+    {
+     "term": "此",
+     "zhuyin": "ㄘˇ",
+     "pinyin": "cǐ",
+     "gloss": "這個。指什麼，見爭議說明。",
+     "gloss_en": "This. Usage: what it points to is disputed; see the dispute note."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「以此」的「此」指什麼？\n指上面說的話：王弼說「此上之所云也」，萬物從「無」開始，是從上面的話知道的。\n指現在：河上公說「此，今也」，現在的萬物都從道得到精氣才能活動，由此知道從前。李榮也說「觀之於見在，足知過去未來也」。\n指道：林希逸說「以此者，以道也」。蘇轍說聖人知道，是因為「能體道而不去」。\n本書照字面譯作「這個」，不指明。",
+   "disputed_note_en": "What does the 此 \"this\" of 以此 point to?\nTo what was said above: Wang Bi has \"this is what is said above\"; from it one knows that the ten thousand things begin in what is not there.\nTo the present: Heshang Gong says \"this is now\". Things now all have to get the essential breath of the Way before they can move, and by this the past is known. Li Rong (Tang) too: \"look at what is present, and it is enough to know the past and what is to come\".\nTo the Way: Lin Xiyi (Song) says \"by this means by the Way\". Su Che (Song) says that the sage knows because he \"can embody the Way and not go away from it\".\nThis book translates \"this\" as it stands and does not say what is meant."
+  }
+ ],
+ "paragraph_count": 2
+}

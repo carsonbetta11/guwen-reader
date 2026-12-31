@@ -1,0 +1,90 @@
+# 老子・德道經 第二十三章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 希言自然。
+Z: ㄒㄧ ㄧㄢˊ ㄗˋ ㄖㄢˊ
+B: 稀少的話，是自己就這樣的。
+E: Words that are sparse: so of themselves.
+N: 希|ㄒㄧ|古今字：希 → 稀。稀少，不是「希望」，跟第四十一章「希聲」一樣。第十四章說「聽之而弗聞，命之曰希」，聽不見的叫做希。傅奕本作「稀」。|Older form: 希 → 稀. Sparse, few, as in 希聲 in chapter 41. Usage: in chapter 14 希 is the name for what is listened to and not heard. Fu Yi's text has 稀.
+N: 自然|ㄗˋ ㄖㄢˊ|自己就這樣，不是現代說的「大自然」，跟第十七章一樣。|So of itself; not the modern "Nature". As in chapter 17.
+D: 「希言」是聽不見的話，還是少說話？它跟「自然」是什麼關係？
+D: 說是聽不見的話：王弼用第十四章的話解釋，「聽之不聞名曰希」，又說道講出來的話淡而無味，聽也聽不見；「然則無味不足聽之言，乃是自然之至言也」。照這樣講，是道在說話。
+D: 說是少說話：河上公說「希言者，謂愛言也。愛言者，自然之道」，愛惜言語，合乎自然的道。李榮說「少言合道，故曰自然」；司馬光說「知道者不言而諭」。蘇轍說，從自然說出來的話「則簡而中」；但是他又說這就是「聽之不足聞」的話，跟王弼也接近。想爾注說「自然，道也」，少說話就進入清靜，「合自然，可久也」。這樣講，跟下面狂風暴雨不能長久也接得上。
+D: 林希逸講法特別：「天地之間只自然兩字可以盡天地之理」，「希言」是說這兩個字不多。
+D: 帛書只有四個字，沒有說是誰的話；本書照字面譯，不決定。
+DE: Is 希言 words that are not heard, or speaking little? And how does it go with 自然?
+DE: Words not heard: Wang Bi explains it by chapter 14, "what is listened to and not heard is named 希", and says that when the Way is put into words they are flat and without taste and cannot be heard; "words without taste and not worth hearing are then just the utmost words of what is so of itself". On this view it is the Way that speaks.
+DE: Speaking little: Heshang Gong says "希言 is to be sparing of words. To be sparing of words is the way of what is so of itself". Li Rong (Tang): "few words agree with the Way, and so it says 自然". Sima Guang (Song): "one who knows the Way does not speak and is understood". Su Che (Song) says that words which come from what is so of itself "are simple and hit the mark"; but he adds that these are the words that are "not worth hearing when listened to", which is also near to Wang Bi. The Xiang'er commentary: "自然 is the Way"; by speaking little one enters into clearness and stillness, and "in agreement with what is so of itself, one can last long". This also leads on to the whirlwind and the violent rain below, which cannot last.
+DE: Lin Xiyi (Song) has a view of his own: "between heaven and earth the two characters 自然 alone are enough to exhaust the pattern of heaven and earth", and 希言 says that two characters are not many.
+DE: The silk has only these four characters and does not say whose words are meant. This book translates them as they stand and does not decide.
+
+---
+T: 𦾑風不冬朝，=暴雨不冬日。
+Z: ㄆㄧㄠ ㄈㄥ ㄅㄨˋ ㄓㄨㄥ ㄓㄠ ㄅㄠˋ ㄩˇ ㄅㄨˋ ㄓㄨㄥ ㄖˋ
+B: 狂風刮不了一整個早晨，暴雨下不了一整天。
+E: No whirlwind blows the morning through; no violent rain falls the whole day through.
+N: 𦾑風|ㄆㄧㄠ ㄈㄥ|通假：𦾑 → 飄。旋風、狂風。教育部辭典沒有「𦾑」；它跟「飄」裡面都有「票」，聲音相近。甲本和王弼、河上公、傅奕本作「飄」。《說文》：「飄：回風也。」河上公：「飄風，疾風也。」|Loan character: 𦾑 → 飄. A whirlwind, a gale. Usage: 𦾑 is not in the dictionary; it and 飄 both contain 票 and are near in sound. Copy A and the Wang Bi, Heshang Gong and Fu Yi texts have 飄.
+N: 冬|ㄓㄨㄥ|通假：冬 → 終。到底、整個；兩個都是。讀ㄓㄨㄥ，不讀ㄉㄨㄥ。「冬」是「終」的聲旁，第五十二章也這樣寫。甲本也寫「冬」；兩種整理本讀作「終」，王弼、河上公本作「終」。|Loan character: 冬 → 終. To the end, the whole of; both times. Read ㄓㄨㄥ, not ㄉㄨㄥ. Usage: 冬 is the phonetic part of 終; chapter 52 has the same spelling. Copy A also has 冬; both modern editions read 終, which the Wang Bi and Heshang Gong texts have.
+N: 朝|ㄓㄠ|早晨。讀ㄓㄠ，不讀ㄔㄠˊ。|Morning; read ㄓㄠ, not ㄔㄠˊ.
+N: 暴雨|ㄅㄠˋ ㄩˇ|又急又大的雨。甲本也作「暴雨」；王弼、河上公、傅奕本作「驟雨」，意思相近。|Violent rain. Usage: copy A has it too; the Wang Bi, Heshang Gong and Fu Yi texts have 驟雨 "sudden rain".
+C: 《呂氏春秋．慎大》、《列子．說符》和《淮南子．道應》都有趙襄子的故事：他一個早上得到兩座城，卻很擔心，因為狂風暴雨、正午的太陽都不能長久，自己又沒有積德。《列子》裡他說的就是「飄風暴雨不終朝」。孔子聽了說：「趙氏其昌乎！」
+CE: The Annals of Lü Buwei, "Being Careful of Greatness", the Liezi, "Explaining Conjunctions", and the Huainanzi, "Responses of the Way", all tell of Zhao Xiangzi, who won two cities in one morning and was worried: whirlwind and violent rain, and the sun at noon, do not last, and he had stored up no virtue. In the Liezi his words are "whirlwind and violent rain do not last the morning through". When Confucius heard of it he said: "The house of Zhao will surely flourish!"
+K: 𦾑。維基文庫作「剽」；1980年和2014年整理本都作「𦾑」（「艹」下加「剽」）。帛書照片模糊，不能確定有沒有「艹」。今從兩種整理本，存疑。
+KE: Reading: 𦾑. Wikisource has 剽; the 1980 and 2014 editions both have 𦾑, 剽 under 艹 "grass". The silk photograph is blurred and does not show whether 艹 is there. We follow the two editions and mark the form uncertain.
+
+---
+T: 孰為此？/天地，~而弗能久，/有兄於人乎？
+Z: ㄕㄨˊ ㄨㄟˊ ㄘˇ ㄊㄧㄢ ㄉㄧˋ ㄦˊ ㄈㄨˊ ㄋㄥˊ ㄐㄧㄡˇ ㄧㄡˋ ㄎㄨㄤˋ ㄩˊ ㄖㄣˊ ㄏㄨ
+B: 是誰做出這些的？是天地，卻不能長久，又何況是人呢？
+E: Who does this? Heaven and earth do, and yet they cannot do it for long. How much less, then, can people?
+N: 孰|ㄕㄨˊ|誰。河上公：「孰，誰也。」|Who.
+N: 而|ㄦˊ|卻。帛書這裡很短，是說連天地也不能長久這樣做。王弼、河上公、傅奕本作「天地尚不能久」，「尚」是「尚且」。|And yet. Usage: the silk is brief here: even heaven and earth cannot keep it up. The Wang Bi, Heshang Gong and Fu Yi texts have 天地尚不能久, with 尚 "even".
+N: 弗|ㄈㄨˊ|不。王弼、河上公、傅奕本作「不」。|Not. Usage: the Wang Bi, Heshang Gong and Fu Yi texts have 不.
+N: 有|ㄧㄡˋ|通假：有 → 又。又、更。讀ㄧㄡˋ，不讀ㄧㄡˇ，跟第四章一樣。王弼、河上公、傅奕本作「而」。|Loan character: 有 → 又. Again, further; read ㄧㄡˋ, not ㄧㄡˇ, as in chapter 4. Usage: the Wang Bi, Heshang Gong and Fu Yi texts have 而.
+N: 兄|ㄎㄨㄤˋ|通假：兄 → 況。何況。讀ㄎㄨㄤˋ，不讀ㄒㄩㄥ。「兄」是「況」的聲旁。兩種整理本都讀作「況」，王弼、河上公、傅奕本作「況」。|Loan character: 兄 → 況. How much less; read ㄎㄨㄤˋ, not ㄒㄩㄥ. Usage: 兄 is the phonetic part of 況, which both modern editions read and the Wang Bi, Heshang Gong and Fu Yi texts have.
+C: 河上公說，天地合起來做成狂風暴雨，尚且不能從早到晚，「何況人欲為暴卒乎」，何況人想做急暴的事。司馬光說的是說話：「躁人多辭，必不能安固於道」，接回第一句的「希言」。
+CE: Heshang Gong says that heaven and earth together make the whirlwind and the violent rain, and even they cannot keep it up from morning to evening: "how much less, then, people who want to do things violently and in haste". Sima Guang (Song) applies it to speaking, and so goes back to the "sparse words" of the first sentence: "restless people have many words, and surely cannot rest firmly in the Way".
+
+@p2
+T: 故從事而道者~同於道，/德者同於德，/失者同於失。
+Z: ㄍㄨˋ ㄘㄨㄥˊ ㄕˋ ㄦˊ ㄉㄠˋ ㄓㄜˇ ㄊㄨㄥˊ ㄩˊ ㄉㄠˋ ㄉㄜˊ ㄓㄜˇ ㄊㄨㄥˊ ㄩˊ ㄉㄜˊ ㄕ ㄓㄜˇ ㄊㄨㄥˊ ㄩˊ ㄕ
+B: 所以做事而依著道的人，就跟道合一；得的人，就跟得合一；失的人，就跟失合一。
+E: So one who goes about things and keeps to the Way is one with the Way; one who gains is one with gain; one who loses is one with loss.
+N: 從事|ㄘㄨㄥˊ ㄕˋ|做事、行動。王弼：「從事，謂舉動。」|To go about one's affairs, act.
+N: 而|ㄦˊ|連接「從事」和「道」：做事而依著道。甲本也作「而」；王弼、河上公、傅奕本作「於」，是「從事於道」。想爾注說「而，如也」，做事像道一樣。|Joins 從事 and 道: to act and keep to the Way. Usage: copy A also has 而; the Wang Bi, Heshang Gong and Fu Yi texts have 於, "to work at the Way". The Xiang'er commentary explains 而 as "like": to act as the Way does.
+N: 同於|ㄊㄨㄥˊ ㄩˊ|跟……相同，本書取合成一體。王弼：「與道同體。」|To be the same as; here, to be one with. Usage: Wang Bi: to be of one body with the Way.
+N: 德|ㄉㄜˊ|或通假：德 → 得。得到，跟「失」相對；兩個都是。兩字同音。兩種整理本都讀作「得」，傅奕本作「得」，王弼的注也說「得」。河上公照「道德」的「德」講，見爭議說明。|Possible loan: 德 → 得. To gain, the opposite of 失; both times. Usage: the two have the same sound. Both modern editions read 得, Fu Yi's text has 得, and so has Wang Bi's comment. Heshang Gong takes it as 德 "virtue"; see the dispute note.
+N: 失|ㄕ|失去。王弼：「失，累多也」，累贅太多就失去。河上公說是「任己而失人」，只靠自己而失去別人。|To lose. Usage: Wang Bi: too many burdens; Heshang Gong: relying on oneself and losing others.
+D: 這裡有兩個問題：「德」是「得」還是道德的「德」？第一行怎麼組成？
+D: 先說「德」。讀「得」：王弼說「得，少也，少則得，故曰得也」，接第二十二章「少則得」，又說「失，累多也」；傅奕本作「得」，兩種整理本也這樣讀。這樣「得」和「失」相對，下一句的「德之」、「失之」也接得上。林希逸也講成「得」，但是把「道」講成「行」：能行就行，能得就得，該失就失，「我亦無違焉」，都隨順。
+D: 讀道德的「德」：河上公說「德者，謂好德之人也」；想爾注說「人舉事與德合」；李榮在下一句說「德者畜養於物，潤益於人」。這樣道、德、失三層往下，像第三十八章「失道而后德」。
+D: 再說第一行。帛書只有一個「道者」，《淮南子．道應》引「從事於道者，同於道」和司馬光本也是。王弼、河上公、傅奕本作「從事於道者，道者同於道」，多一個「道者」；王弼、河上公本這樣就有「道者」、「德者」、「失者」三行並列。
+D: 本書「德」依王弼讀「得」，第一行照帛書。
+DE: There are two questions. Is 德 "gain" (得) or "virtue"? And how is the first line built?
+DE: First, 德. As 得: Wang Bi says "gain is having little; with little one gains, and so it is called gain", after "with little, one gains" in chapter 22, and "loss is having many burdens". Fu Yi's text has 得, and both modern editions read it so. Gain and loss are then opposites, and this leads on to 德之 and 失之 in the next sentence. Lin Xiyi (Song) also takes it as "gain", but takes 道 as "to go forward": go when one can go, gain when one can gain, lose when one has to lose, "and I do not go against it": one goes along with all of it.
+DE: As "virtue": Heshang Gong says "德者 means people who love virtue"; the Xiang'er commentary, "people whose undertakings agree with virtue"; Li Rong (Tang), on the next sentence, "virtue rears things and enriches people". The three lines then go down by steps, the Way, virtue, loss, like "the Way is lost, and then there is virtue" in chapter 38.
+DE: Next, the first line. The silk has 道者 only once, and so has the Huainanzi, "Responses of the Way", in quoting 從事於道者，同於道, and Sima Guang's (Song) text. The Wang Bi, Heshang Gong and Fu Yi texts have 從事於道者，道者同於道, with a second 道者; in the Wang Bi and Heshang Gong texts this gives three matching lines, on 道者, 德者 and 失者.
+DE: This book follows Wang Bi in reading 得, and keeps to the silk in the first line.
+
+---
+T: 同於德者，=道亦德之；/同於失者，=道亦失之。
+Z: ㄊㄨㄥˊ ㄩˊ ㄉㄜˊ ㄓㄜˇ ㄉㄠˋ ㄧˋ ㄉㄜˊ ㄓ ㄊㄨㄥˊ ㄩˊ ㄕ ㄓㄜˇ ㄉㄠˋ ㄧˋ ㄕ ㄓ
+B: 跟得合一的人，道也得到他；跟失合一的人，道也失去他。
+E: Those who are one with gain, the Way gains in turn; those who are one with loss, the Way loses in turn.
+N: 德|ㄉㄜˊ|或通假：德 → 得。第一個「德」是「得」還是「德」，跟上一句是同一個問題。第二個，「德之」，是動詞，跟「失之」相對，意思是「得到他」，這裡讀「得」沒有疑問：兩種整理本都這樣讀，王弼、河上公本作「樂得之」。|Possible loan: 德 → 得. For the first 德, "gain" or "virtue" is the same question as in the sentence above. The second, in 德之, is a verb, "to gain that person", the opposite of 失之, and here 得 is not in doubt: both modern editions read it, and the Wang Bi and Heshang Gong texts have 樂得之 "is glad to gain".
+N: 亦|ㄧˋ|也。|Too.
+N: 之|ㄓ|他，指前面說的那個人；是「德（得）」和「失」的賓語，主語是「道」。|That person, the one just named; the object of 德 (得) and 失, whose subject is the Way.
+C: 王弼、河上公、傅奕本最後還有「信不足」、「有不信」一類的話，跟第十七章相近；帛書兩本都沒有。1980年的整理者認為是從第十七章誤入的。
+CE: The Wang Bi, Heshang Gong and Fu Yi texts end the chapter with a line on "good faith not enough" and "lack of faith", much as in chapter 17. Neither silk copy has it, and the editors of 1980 think that it strayed in from chapter 17.
+D: 得到他、失去他的是誰？
+D: 是道：帛書兩本兩行都說「道」。人跟「得」合一，道就得到他；人跟「失」合一，道就失去他。想爾注本和李榮本第二行也作「道失之」；想爾注說「失道意，道即去之，自然如此」，李榮說這種人跟惡人一起做壞事，「同罪人之受罰也」。
+D: 是得和失本身：王弼、河上公本是三行，「道亦樂得之」、「德亦樂得之」、「失亦樂得之」；司馬光、蘇轍和傅奕本沒有「樂」。跟什麼合一，就被什麼得到。王弼說「言隨行其所，故同而應之」，河上公說「與失同者，失亦樂失之也」，司馬光說「自然相應」。這樣三行整齊，也接上一句的道、德、失。
+D: 帛書沒有「同於道者」一行，所以只有兩行。
+D: 本書照帛書，主語是道。
+DE: Who is it that gains or loses the person?
+DE: The Way: both silk copies have "the Way" in both lines. If people are one with gain, the Way gains them; if they are one with loss, the Way loses them. The Xiang'er text and Li Rong's (Tang) text also have 道失之 in the second line. The Xiang'er commentary: "when they lose the Way's intent, the Way leaves them; it is so of itself". Li Rong says that such people share in the wrongs of the wicked, "like criminals receiving their punishment".
+DE: Gain and loss themselves: the Wang Bi and Heshang Gong texts have three lines, in which the Way, virtue and loss each "is glad to gain" the person; the Sima Guang, Su Che and Fu Yi texts do not have 樂 "glad". One is gained by whatever one is one with. Wang Bi: "this says that it follows what they do, and so answers to them as the same". Heshang Gong: "those who are the same as loss, loss too is glad to lose". Sima Guang (Song): "they answer each other of themselves". The three lines are then even, and go on from the Way, virtue and loss of the sentence above.
+DE: The silk has no line for "those who are one with the Way", and so only two lines.
+DE: This book keeps to the silk, where the Way is the subject.

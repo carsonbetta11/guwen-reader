@@ -522,6 +522,16 @@ Everything above applies, with the same look and features. Only these things are
 - Repeat marks: 14 一, 尋; 16 𥘟, 靜, 復命, 芒, 容, 公, 王 (lost), 天, 道.
 - 郭店 covers 13, 15 to 18 here, not 14.
 
+**Chapters 19 to 24** (published 2026-12-31, in silk order 19, 20, 21, 24, 22, 23): 35 sentences, 28 disputed. Text settled from 維基文庫, 1980, 2014 and the photographs as above. No 疑為誤字.
+- Disputed: 19, 2 of 3 (what is to be given up, and the slips' different three lines; 文 and 令之有所屬). 20, 9 of 12 (whether 絕學无憂 belongs to 19; 呵 or 阿; 未咳; 遺; the "fool"; 海 or 晦; 食母). 21, 6 of 6 (孔 and 容; 道之物; 精 or 情; 眾父; 以此). 24, 4 of 4 (炊; 贅行; 有欲者 or 有道者). 22, 4 of 5 (a law of things or advice; 牧 or 式, and 一; 幾語才). 23, 3 of 5 (希言; 德 as 得 or virtue; who gains and loses).
+- 校字: 19 s3 (厶, 存疑); 20 s5 (巸), s6 (𠧞, 存疑), s7 and s8 (獨遺 and 我, left out by the scribe; 湷), s9 (昏, the form 問 over 心, as in 18), s10 (沕), s11 (門, a stray character that is printed, with a note to skip it; 元); 21 s2 and s3 (沕); 24 s3 (𥺌); 22 s1 (𧝬, 存疑); 23 s2 (𦾑, 存疑).
+- Words the book reads: 炊 as 吹 (或通假, uncertain, the note says so), 請 as 精 (或通假; 2014 reads 情), 幼 as 窈, 幾 as 豈, 德 in 23 as 得 (certain only in 德之). 20 門 is not a 疑為誤字: it is an extra character, not a wrong one.
+- 𠧞 (兆) and 𥺌 (餘) are 異體字, and their cards show those words (`VAR` in build_dict.py).
+- Fills: 20 獨遺 and 我 from 甲本. Nothing is torn there: the scribe jumped from one 我 to the next.
+- Zhuyin exceptions: 亞 ㄜˋ (20) and ㄨˋ (24), 佁 ㄙˋ, 元 ㄨㄢˊ, 兄 ㄎㄨㄤˋ, 冬 ㄓㄨㄥ, 又 ㄧㄡˇ, 咳 ㄏㄞˊ, 巸 ㄒㄧ, 幼 ㄧㄠˇ, 幾 ㄑㄧˇ, 才 ㄗㄞ, 望 ㄏㄨㄤˇ, 汪 ㄨㄤˇ, 沕 ㄏㄨ, 湷 ㄉㄨㄣˋ, 請 ㄐㄧㄥ, 鄉 ㄒㄧㄤˇ, 鬻 ㄙㄨˊ, 𠧞 ㄓㄠˋ, 𥺌 ㄩˊ, 𦾑 ㄆㄧㄠ, 𧝬 ㄅㄧˋ. No card: 巸, 湷, 𦾑.
+- Repeat marks: 20 巸, 湷, 昭 and the other doubled words; 21 沕, which ends one sentence and opens the next.
+- 郭店 covers 19 (its lines differ, given neutrally in 爭議) and only the opening of 20; not 21 to 24.
+
 ## 12. Making a 老子 batch
 
 What worked for the 德經, about six chapters at a time in silk order, one batch after another. Briefs and scripts: `src/laozi-batch/` (its README explains each file). In 維基文庫 page titles: 王弼 `道德經 (王弼本)`, 河上公 `老子河上公章句/上` (道經) and `/德經`, 想爾注 `老子想爾注`, 傅奕 `道德經古本篇`, 嚴遵 `老子指歸/卷N`, 韓非子 `韓非子/解老` and `/喻老`.

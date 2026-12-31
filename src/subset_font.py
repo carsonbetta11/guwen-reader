@@ -1,5 +1,5 @@
 """Rebuild fonts/tw-kai-subset.woff2 (TW-Kai 全字庫正楷體, subset to the characters the page uses).
-Run after EVERY chapter/dictionary change, simplified characters included (the 简 sidebar uses them in 宋 and 楷):
+Run after EVERY chapter/dictionary change, simplified characters included (the 简 sidebar uses them):
   node src/sc_chars.js <site-dir>      # writes src/sc-chars.txt (OpenCC tw->cn of everything shown)
   python3 -I src/subset_font.py <TW-Kai-98_1.ttf> <site-dir>
 Rare characters (U+20000 and up, e.g. 𦔻 in 老子 49) are in a second font of the same package, TW-Kai-Ext-B-98_1.ttf.

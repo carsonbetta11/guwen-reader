@@ -11,7 +11,7 @@ Start here after a long break, or if you are an AI tool that has never seen this
 | 老子 (Mawangdui silk copy B) | all of the 德經, chapters 38 to 81 | the 道經, chapters 1 to 37 |
 | 莊子, Inner Chapters | 逍遙遊, 齊物論, 養生主, 人間世 | 德充符, 大宗師, 應帝王 |
 
-The reader itself is complete: search, two fonts, light and dark, a first-visit guide, phone and tablet layouts.
+The reader itself is complete: search, light and dark, a first-visit guide, phone and tablet layouts.
 
 **The old address.** Until 2026-12-30 this repository was called `zhuangzi-reader`. A second, tiny repository now has that name and only sends visitors on to the same page and chapter here, so links people have already shared keep working. It must stay, with its GitHub Pages turned on. Never put the reader in it.
 

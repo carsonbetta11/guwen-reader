@@ -26,6 +26,7 @@ Which book comes first has not been decided. Ask Chris before starting.
 
 Chris's own list. None of these has been started or designed.
 
+- **The whole 莊子, at some point.** After the Inner Chapters, Chris also wants the 外篇 (15 chapters) and the 雜篇 (11), all 33 in the end.
 - **An English mode for readers who don't know Chinese.** Chris's reasoning: even with an English translation of everything, the amount of Chinese on the screen would overwhelm someone who doesn't read it. For now the site stays aimed at learners.
   - *A first sketch by the AI, a proposal and not a decision:* a mode chosen on the first visit and switchable at any time. Menus, buttons and guide in English only; the English translation as the main text, with the Chinese smaller beside it and pinyin instead of zhuyin; tapping a sentence shows only the English notes, with 爭議 as "Disputed" and 注疏 as "Commentary". The present version stays as it is.
   - *The catch:* the English was written to help people read the Chinese, so it is faithful but plain. It would need a pass for flow, and some notes only make sense if you know the characters. Mock up one 老子 chapter for Chris before changing the site.

@@ -40,7 +40,7 @@ Chris's own list. None of these has been started or designed.
 - Changes have been tested only in simulated browsers, never systematically on real phones or tablets, nor in Safari. One thing to look at on an iPhone: the notes panel's scroll bar used to flicker and is now hidden.
 - No human specialist has checked the annotations. They were written by AI, then checked by a separate AI review and by scripts.
 - Chris has not yet commented on the 老子 chapters after 38. Two choices there were made for them and can be changed: 51 之心 is marked as a possible slip for 志, and a few near-parallel lines (46, 57, 76) are not lined up.
-- 郭店 (the oldest 老子 text, partial) is being added as a check on the fills and notes, from a published edition. Chapters 44, 64 and 66 have 郭店 text that our notes do not mention yet.
+- 郭店 (the oldest 老子 text, partial) now serves as a check on the fills and notes of 40 to 66, from the 2011 edition (done 2026-12-31). It changed no printed character. Do the same from the start in the 道經 chapters it covers (list in guide §11).
 - 老子 52 不棘 is translated after the received 救 ("no rescue") for now.
 - Shrinking the text slightly so that a line that just misses fitting stays whole: Chris said not yet. Exact line breaks matter little to them; lined-up parallels do matter.
 

@@ -7,7 +7,7 @@
  "title_en": "River and Sea Below the Valleys",
  "source": {
   "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。維基文庫和1980年整理本留作缺文、而2014年整理本從反印墨跡、殘片或殘筆讀出的字，從2014年整理本，並在校字中說明。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（浴、亓、𦔻、誰、猒等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。淺色字是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章只補「者，以」兩個字，據甲本。",
-  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《淮南子．說山訓》：維基文庫。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《淮南子．說山訓》：維基文庫。郭店竹簡甲組有本章，文字和讀法據陳偉、彭浩主編《楚地出土戰國簡冊合集（一）郭店楚墓竹書》（文物出版社，2011，書中稱「2011年《郭店楚墓竹書》整理本」）；文中引到的整理者和學者意見，除另外註明的以外，也由這本書轉引。郭店竹簡只用來核對，不拿來補字。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-30"
  },
@@ -185,8 +185,8 @@
      "term": "者，以",
      "zhuyin": "ㄓㄜˇ ㄧˇ",
      "pinyin": "zhě yǐ",
-     "gloss": "補字：據甲本。……的原因，是因為。王弼、河上公、嚴遵、傅奕本也都有這兩個字。",
-     "gloss_en": "Supplied from: silk copy A. \"The reason is that\". Usage: all the received texts have these two characters."
+     "gloss": "補字：據甲本。……的原因，是因為。王弼、河上公、嚴遵、傅奕本也都有這兩個字。郭店竹簡這兩句作「江海所以為百谷王，以其能為百谷下」，有「以」，沒有「者」（據2011年《郭店楚墓竹書》整理本）。",
+     "gloss_en": "Supplied from: silk copy A. \"The reason is that\". Usage: all the received texts have these two characters. The Guodian bamboo text has 江海所以為百谷王，以其能為百谷下, with 以 but without 者 (see the 2011 edition of the Guodian bamboo slips)."
     },
     {
      "term": "善",
@@ -432,8 +432,8 @@
      "term": "𦔻人之欲上民也",
      "zhuyin": "ㄕㄥˋ ㄖㄣˊ ㄓ ㄩˋ ㄕㄤˋ ㄇㄧㄣˊ ㄧㄝˇ",
      "pinyin": "shèng rén zhī yù shàng mín yě",
-     "gloss": "聖人想要處在人民上面的時候。「之」放在主語「𦔻人」和「欲」中間，讓這半句不能獨立，等後面把話說完；「也」表示停頓。下面「亓欲先民也」句式相同，用「亓」代替「𦔻人之」。",
-     "gloss_en": "When the sage wishes to be above the people. Usage: 之 between subject and verb makes the clause depend on what follows, and 也 marks the pause. In 亓欲先民也 below, 亓 takes the place of 𦔻人之."
+     "gloss": "聖人想要處在人民上面的時候。「之」放在主語「𦔻人」和「欲」中間，讓這半句不能獨立，等後面把話說完；「也」表示停頓。下面「亓欲先民也」句式相同，用「亓」代替「𦔻人之」。郭店竹簡沒有「欲」字，說的是聖人「在民前」、「在民上」（據2011年《郭店楚墓竹書》整理本）：人已經在那個位置，不是想要去。",
+     "gloss_en": "When the sage wishes to be above the people. Usage: 之 between subject and verb makes the clause depend on what follows, and 也 marks the pause. In 亓欲先民也 below, 亓 takes the place of 𦔻人之. The Guodian bamboo text has no 欲 \"wish\": it speaks of the sage being \"in front of the people\" and \"above the people\" (see the 2011 edition of the Guodian bamboo slips), already there, not wishing to be."
     },
     {
      "term": "上、下、先、後",
@@ -663,8 +663,8 @@
      "term": "誰",
      "zhuyin": "ㄊㄨㄟ",
      "pinyin": "tuī",
-     "gloss": "通假：誰 → 推。推舉、擁戴，把他往前推。讀ㄊㄨㄟ，不讀ㄕㄟˊ。「誰」平常問「什麼人」，和推舉無關；《說文》「誰」是「从言隹聲」，「推」是「从手隹聲」，兩字聲旁相同，所以借用。甲本寫「隼」，字裡也有「隹」；王弼、河上公、嚴遵、傅奕本都作「推」。河上公：「天下樂推進以為主。」",
-     "gloss_en": "Loan character: 誰 → 推. To push forward, put at the head; read ㄊㄨㄟ, not ㄕㄟˊ. Usage: 誰 \"who\" and 推 have the same phonetic part, 隹. Copy A writes 隼, which also contains 隹; all the received texts have 推."
+     "gloss": "通假：誰 → 推。推舉、擁戴，把他往前推。讀ㄊㄨㄟ，不讀ㄕㄟˊ。「誰」平常問「什麼人」，和推舉無關；《說文》「誰」是「从言隹聲」，「推」是「从手隹聲」，兩字聲旁相同，所以借用。甲本寫「隼」，字裡也有「隹」；王弼、河上公、嚴遵、傅奕本都作「推」。郭店竹簡作「進」；現代學者彭浩引《禮記》舊注，說「推」就是「進」的意思（據2011年《郭店楚墓竹書》整理本）。河上公：「天下樂推進以為主。」",
+     "gloss_en": "Loan character: 誰 → 推. To push forward, put at the head; read ㄊㄨㄟ, not ㄕㄟˊ. Usage: 誰 \"who\" and 推 have the same phonetic part, 隹. Copy A writes 隼, which also contains 隹; all the received texts have 推. The Guodian bamboo text has 進 \"to advance\"; the modern scholar Peng Hao cites an old commentary on the Book of Rites that explains 推 by 進 (see the 2011 edition of the Guodian bamboo slips)."
     },
     {
      "term": "猒",

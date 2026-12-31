@@ -7,7 +7,7 @@
  "title_en": "There Was a Beginning",
  "source": {
   "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。維基文庫和1980年整理本留作缺文、而2014年整理本從反印墨跡或殘片讀出的字，從2014年整理本，並在校字中說明。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（佁、㙂、冬、堇、齊、央等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。淺色字是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章只補了「身」和「柔」兩個字，都據甲本。",
-  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《韓非子．喻老》、《淮南子．道應》：維基文庫。郭店竹簡〈老子乙〉有本章中段，據中研院史語所「簡帛金石資料庫」釋文，和雷燮仁〈郭店楚簡識小錄〉（復旦大學出土文獻與古文字研究中心網站）；白於藍的意見由這篇文章轉引。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《韓非子．喻老》、《淮南子．道應》：維基文庫。郭店竹簡乙組有本章中段，文字和讀法據陳偉、彭浩主編《楚地出土戰國簡冊合集（一）郭店楚墓竹書》（文物出版社，2011，書中稱「2011年《郭店楚墓竹書》整理本」）；文中引到的整理者和學者意見，除另外註明的以外，也由這本書轉引。郭店竹簡只用來核對，不拿來補字。「棘」字的討論另據雷燮仁〈郭店楚簡識小錄〉（復旦大學出土文獻與古文字研究中心網站）；白於藍的意見由這篇文章轉引。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-30"
  },
@@ -470,8 +470,8 @@
      "term": "堇",
      "zhuyin": "ㄑㄧㄣˊ",
      "pinyin": "qín",
-     "gloss": "通假：堇 → 勤。勞苦、疲累。讀ㄑㄧㄣˊ，不讀ㄐㄧㄣˇ。「堇」本來是黏土；「勤」以「堇」為聲旁。證據：甲本也寫「堇」，王弼、河上公、嚴遵、傅奕本都作「勤」，《淮南子．道應》也引作「終身不勤」；《說文》：「勤，勞也。」這裡不是「努力」的好意思。",
-     "gloss_en": "Loan character: 堇 → 勤. To toil, be worn out; read ㄑㄧㄣˊ. Usage: 堇 \"clay\" is the phonetic part of 勤. Copy A also writes 堇; all the received texts and the Huainanzi have 勤. Here not \"diligent\" in the good sense."
+     "gloss": "通假：堇 → 勤。勞苦、疲累。讀ㄑㄧㄣˊ，不讀ㄐㄧㄣˇ。「堇」本來是黏土；「勤」以「堇」為聲旁。證據：甲本也寫「堇」，王弼、河上公、嚴遵、傅奕本都作「勤」，《淮南子．道應》也引作「終身不勤」。郭店竹簡這裡是另一個字，有人讀作「勤」，也有人讀作「侮」、「務」等，沒有定論（據2011年《郭店楚墓竹書》整理本）。《說文》：「勤，勞也。」這裡不是「努力」的好意思。",
+     "gloss_en": "Loan character: 堇 → 勤. To toil, be worn out; read ㄑㄧㄣˊ. Usage: 堇 \"clay\" is the phonetic part of 勤. Copy A also writes 堇; all the received texts and the Huainanzi have 勤. The Guodian bamboo text has a different character here; some read it as 勤, others as 侮 or 務, and it is not settled (see the 2011 edition of the Guodian bamboo slips). Here not \"diligent\" in the good sense."
     }
    ],
    "disputed": true,
@@ -632,8 +632,8 @@
      "term": "齊",
      "zhuyin": "ㄐㄧˋ",
      "pinyin": "jì",
-     "gloss": "或通假：齊 → 濟。增加、助成。讀ㄐㄧˋ，不讀ㄑㄧˊ。「齊」平常是整齊，和助成無關；《說文》「濟」是「从水齊聲」，「齊」就是「濟」的聲旁。證據：甲本和王弼、河上公、嚴遵、傅奕本都作「濟」。河上公：「濟，益也。益情欲之事。」2014年的整理者則認為，也可能就照「齊」字講，是使事情齊同。本書照「濟」講。",
-     "gloss_en": "Possible loan: 齊 → 濟. To add to, help along; read ㄐㄧˋ, not ㄑㄧˊ. Usage: 齊 \"even\" is the phonetic part of 濟. Copy A and all the received texts have 濟. Heshang Gong: \"to increase\", that is, to increase the business of the desires. The 2014 editors think 齊 may also be meant as written, \"to make level, make equal\". This book follows 濟."
+     "gloss": "或通假：齊 → 濟。增加、助成。讀ㄐㄧˋ，不讀ㄑㄧˊ。「齊」平常是整齊，和助成無關；《說文》「濟」是「从水齊聲」，「齊」就是「濟」的聲旁。證據：甲本和王弼、河上公、嚴遵、傅奕本都作「濟」。河上公：「濟，益也。益情欲之事。」2014年的整理者則認為，也可能就照「齊」字講，是使事情齊同。郭店竹簡這裡是「賽」字，2011年《郭店楚墓竹書》整理本讀作「塞」；書中也引了現代學者白於藍的說法，讀作「思」，解作憂慮，並認為和「濟」同義。本書照「濟」講。",
+     "gloss_en": "Possible loan: 齊 → 濟. To add to, help along; read ㄐㄧˋ, not ㄑㄧˊ. Usage: 齊 \"even\" is the phonetic part of 濟. Copy A and all the received texts have 濟. Heshang Gong: \"to increase\", that is, to increase the business of the desires. The 2014 editors think 齊 may also be meant as written, \"to make level, make equal\". The Guodian bamboo text has 賽 here. Its 2011 edition reads 塞 \"to stop up\"; it also quotes the modern scholar Bai Yulan, who reads 思 \"to worry\" and holds that this means the same as 濟. This book follows 濟."
     },
     {
      "term": "棘",
@@ -644,8 +644,8 @@
     }
    ],
    "disputed": true,
-   "disputed_note": "最後一個字各本不同，甲本又剛好殘缺。一、王弼、河上公、嚴遵、傅奕本作「救」：一輩子沒有救。河上公：「禍亂成也。」王弼：「不閉其原而濟其事，故雖終身不救。」二、乙本作「棘」，這幾家都沒有解釋。2014年的整理者解作「急」，並根據押韻推測「棘」可能比「救」早。照這個意思，「不棘」字面上是「不急迫」，那就不是壞結果，和「沒有救」方向相反；上面的「齊」也就未必是助長。三、郭店竹簡〈老子乙〉也有這幾句，現代學者雷燮仁的文章把這個字釋作「逨」，並指出「來」、「棘」古音接近；他認為今本的「救」是「逨」的誤字，又推測「逨（棘）」該讀作「勑」，勤勞的意思，但自己說「只是一種推測」。同一篇文章也提到白於藍的看法：「救」、「棘」音義相通，有窮盡、終止的意思；雷燮仁不同意。「棘」是帛書原字，「急」的講法也有根據；不過全句怎麼講還沒有定論。所以白話和英文的「沒有救」，譯的是傳世本的「救」，不是帛書的「棘」；暫時這樣譯，因為早期注家只講解過「救」。",
-   "disputed_note_en": "The last character differs from text to text, and in copy A it happens to be lost. (1) The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have 救: all your life you are not saved. Heshang Gong: \"Disaster and disorder have come about.\" Wang Bi: \"One does not close the source but helps the business along, and so to the end of one's life one is not saved.\" (2) Copy B has 棘, which none of these commentators explains. The 2014 editors take it as \"urgent\", and from the rhyme they infer that 棘 may be older than 救. In that sense 不棘 is literally \"not hard pressed\", which is no bad outcome but the opposite of \"no rescue\"; and then 齊 above need not mean \"to help along\" either. (3) These lines are also in the Guodian bamboo slips, Laozi B. The modern scholar Lei Xieren reads the character there as 逨 and points out that 來 and 棘 were close in ancient sound. He thinks the received 救 is a miswriting of 逨, and guesses that 逨 or 棘 should be read as 勑, \"to toil\"; but he himself calls this \"only a conjecture\". The same article reports Bai Yulan's view that 救 and 棘 are linked in sound and sense and mean \"to come to an end\"; Lei does not accept it. 棘 is what the silk has, and \"urgent\" is well supported; but how the whole line should then be understood is not settled. So \"no rescue\" in our translation renders the received 救, not the 棘 of the silk; we keep it for now because 救 is the only word the early commentators explain.",
+   "disputed_note": "最後一個字各本不同，甲本又剛好殘缺。一、王弼、河上公、嚴遵、傅奕本作「救」：一輩子沒有救。河上公：「禍亂成也。」王弼：「不閉其原而濟其事，故雖終身不救。」二、乙本作「棘」，這幾家都沒有解釋。2014年的整理者解作「急」，並根據押韻推測「棘」可能比「救」早。照這個意思，「不棘」字面上是「不急迫」，那就不是壞結果，和「沒有救」方向相反；上面的「齊」也就未必是助長。三、郭店竹簡〈老子乙〉也有這幾句，現代學者雷燮仁的文章把這個字釋作「逨」，並指出「來」、「棘」古音接近；他認為今本的「救」是「逨」的誤字，又推測「逨（棘）」該讀作「勑」，勤勞的意思，但自己說「只是一種推測」。同一篇文章也提到白於藍的看法：「救」、「棘」音義相通，有窮盡、終止的意思；雷燮仁不同意。2011年《郭店楚墓竹書》整理本只列出幾家的讀法，沒有選定。「棘」是帛書原字，「急」的講法也有根據；不過全句怎麼講還沒有定論。所以白話和英文的「沒有救」，譯的是傳世本的「救」，不是帛書的「棘」；暫時這樣譯，因為早期注家只講解過「救」。",
+   "disputed_note_en": "The last character differs from text to text, and in copy A it happens to be lost. (1) The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have 救: all your life you are not saved. Heshang Gong: \"Disaster and disorder have come about.\" Wang Bi: \"One does not close the source but helps the business along, and so to the end of one's life one is not saved.\" (2) Copy B has 棘, which none of these commentators explains. The 2014 editors take it as \"urgent\", and from the rhyme they infer that 棘 may be older than 救. In that sense 不棘 is literally \"not hard pressed\", which is no bad outcome but the opposite of \"no rescue\"; and then 齊 above need not mean \"to help along\" either. (3) These lines are also in the Guodian bamboo slips, Laozi B. The modern scholar Lei Xieren reads the character there as 逨 and points out that 來 and 棘 were close in ancient sound. He thinks the received 救 is a miswriting of 逨, and guesses that 逨 or 棘 should be read as 勑, \"to toil\"; but he himself calls this \"only a conjecture\". The same article reports Bai Yulan's view that 救 and 棘 are linked in sound and sense and mean \"to come to an end\"; Lei does not accept it. The 2011 edition of the Guodian slips lists several readings and does not choose. 棘 is what the silk has, and \"urgent\" is well supported; but how the whole line should then be understood is not settled. So \"no rescue\" in our translation renders the received 救, not the 棘 of the silk; we keep it for now because 救 is the only word the early commentators explain.",
    "textual_note": "事、冬。維基文庫和1980年整理本這裡是缺文；2014年的整理者讀出這兩個字，「冬」是從反印墨跡或殘片讀出的。本書從之。",
    "textual_note_en": "Readings: 事, 冬. Wikisource and the 1980 edition have a gap here; the 2014 editors read both characters, 冬 from ink offset or a fragment. We follow them."
   },

@@ -202,3 +202,495 @@ The reviewer read all 16 fixes and the fill notes, and found five things to corr
     - After: 甲本這裡殘缺；除了北大漢簡，沒有別的早期本子
   - Before: Apart from the Peking University text no early text
     - After: Copy A is lost here, and apart from the Peking University text no early text
+
+## 2026-12-31: 郭店 readings taken from the 2011 edition
+
+The 郭店 slips had been cited from modern papers, and 44, 64 and 66 did not mention them. All 老子 pages of the 2011 edition (陳偉、彭浩主編) were read once and compared with our notes and fills. 16 chapters changed, 40, 41, 44 to 46, 48, 51, 52, 54 to 57, 59, 63, 64 and 66. No printed character, zhuyin, 白話 or translation changed: 郭店 is a check only. The clearest errors in what stood before: 46 quoted 罪莫厚 where the 2011 edition reads 重; 45 gave 定 as "settled" without saying that it is read 正; 41 used 郭店 天 as proof against a slip, although scholars dispute that 天 itself; 55 gave 和曰常 and 妖 without the doubt about them.
+
+A separate reviewer compared all 53 entries with the page images: 1 wrong, 7 misleading, the rest wording. Those corrections are in the second list.
+
+### First version
+
+- `laozi-40.txt`: 反: 郭店 writes 返.
+  - Before: 「反」既有相對相反的意思，也有返回開頭的意思。
+    - After: 「反」既有相對相反的意思，也有返回開頭的意思。郭店竹簡這個字寫作「返」，不過李零仍讀作「反」（據2011年《郭店楚墓竹書》整理本），所以也不能定論。
+  - Before: means both standing opposed and going back to the first state.
+    - After: means both standing opposed and going back to the first state. The Guodian bamboo text writes 返 here, but Li Ling still reads it as 反 (both in the 2011 edition of the Guodian bamboo slips), so that does not settle it.
+- `laozi-40.txt`: 有: reading now from the edition.
+  - Before: 據現代學者林建德、張祥龍的論文，郭店竹簡只有一個「有」字：天下之物生於有，生於無；有和無並列
+    - After: 據2011年《郭店楚墓竹書》整理本，郭店竹簡只有一個「有」字，可以讀成「天下之物生於有，生於無」：有和無並列
+  - Before: 張祥龍整理各家意見：李零等人認為
+    - After: 最早的整理者（1998年）認為抄漏了重複號，應當據帛書乙本補上。現代學者張祥龍整理各家意見：李零等人也認為
+  - Before: According to papers by the modern scholars Lin Jiande and Zhang Xianglong, the Guodian bamboo text has the word 有 only once: the things of the world are born from what is there, born from what is not there; the two stand
+    - After: According to the 2011 edition of the Guodian bamboo slips, that text has the word 有 only once, and can be read "the things of the world are born from what is there, born from what is not there": the two stand
+  - Before: Zhang surveys the opinions: Li Ling and others think
+    - After: Its first editors (1998) thought that the repeat mark had been left out and should be supplied from copy B. The modern scholar Zhang Xianglong surveys the opinions: Li Ling and others also think
+  - Before: 林建德則認為
+    - After: 現代學者林建德則認為
+  - Before: Lin holds that
+    - After: The modern scholar Lin Jiande holds that
+- `laozi-41.txt`: 堇: reading and 僅 from the edition.
+  - Before: 據現代學者尚賢的論文，郭店竹簡作「堇能行於其中」，北大漢簡（來歷不明）作「堇能行」
+    - After: 據2011年《郭店楚墓竹書》整理本，郭店竹簡作「堇能行於其中」；據現代學者尚賢的論文，北大漢簡（來歷不明）作「堇能行」
+  - Before: 認為這樣不是貶低上士，而是顯出道的崇高。
+    - After: 認為這樣不是貶低上士，而是顯出道的崇高。裘錫圭從郭店竹簡這一句的語氣看，也認為似乎應讀「僅」，2011年整理本照這樣讀；1998年的整理者則讀「勤」。
+  - Before: According to a paper by the modern scholar Shang Xian, the Guodian bamboo text has 堇能行於其中 and the Peking University bamboo text (origin unknown) 堇能行
+    - After: According to the 2011 edition of the Guodian bamboo slips, that text has 堇能行於其中; according to a paper by the modern scholar Shang Xian, the Peking University bamboo text (origin unknown) has 堇能行
+  - Before: and hold that it does not belittle the best men but shows how lofty the Way is.
+    - After: and hold that it does not belittle the best men but shows how lofty the Way is. From the tone of the Guodian line Qiu Xigui too thinks 僅 likely, and the 2011 edition reads it so; the first editors (1998) read 勤.
+- `laozi-41.txt`: 真若渝: 郭店 bears on 真 and 若.
+  - Before: 各本都作「真」，本書不改。
+    - After: 各本都作「真」；郭店竹簡寫「貞」，1998年的整理者也讀作「真」，而且那裡的「若」正作「如」（寫作「女」，據2011年《郭店楚墓竹書》整理本）。本書不改。
+  - Before: all our texts have 真, and we keep it.
+    - After: all our texts have 真. The Guodian bamboo text writes 貞, which its first editors (1998) also read as 真, and it has 如 in place of 若 (written 女; see the 2011 edition of the Guodian bamboo slips). We keep 真.
+- `laozi-41.txt`: 免成: reading from the edition.
+  - Before: 據現代學者汪韶軍的論文，郭店竹簡作「曼成」，北大漢簡（來歷不明）作「勉成」
+    - After: 據2011年《郭店楚墓竹書》整理本，郭店竹簡作「曼成」；據現代學者汪韶軍的論文，北大漢簡（來歷不明）作「勉成」
+  - Before: 裘錫圭推測郭店的「曼」讀作「慢」，
+    - After: 裘錫圭推測郭店的「曼」讀作「慢」，2011年整理本照這樣讀，
+  - Before: 汪韶軍認為「曼」也有「無」的意思，
+    - After: 蔣瑞（2011年整理本所引）和汪韶軍都認為「曼」也有「無」的意思，汪韶軍說
+  - Before: According to a paper by the modern scholar Wang Shaojun, the Guodian bamboo text has 曼成 and the Peking University bamboo text (origin unknown) 勉成
+    - After: According to the 2011 edition of the Guodian bamboo slips, that text has 曼成; according to a paper by the modern scholar Wang Shaojun, the Peking University bamboo text (origin unknown) has 勉成
+  - Before: Qiu Xigui suggests that the Guodian 曼 stands for 慢 "slow",
+    - After: Qiu Xigui suggests that the Guodian 曼 stands for 慢 "slow", and the 2011 edition reads it so;
+  - Before: and Han Wei, the editor
+    - After: Han Wei, the editor
+  - Before: Wang Shaojun holds that 曼 too can mean 無 "without", and that the great vessel
+    - After: Jiang Rui (quoted in the 2011 edition) and Wang Shaojun hold that 曼 too can mean 無 "without", and Wang adds that the great vessel
+- `laozi-41.txt`: 天象: overclaim, since the 郭店 天 is itself disputed; 段: 郭店 is broken.
+  - Before: 王博則指出郭店竹簡和北大漢簡也作「天象」，可見乙本不是把「大」誤寫成「天」。
+    - After: 但是郭店竹簡也作「天象」，王博說北大漢簡也是，所以大概不是乙本自己抄錯。郭店竹簡的「天」是不是錯字，學者看法也不同（據2011年《郭店楚墓竹書》整理本）：李零、彭浩認為是「大」的誤字，彭浩的理由是郭店竹簡裡相當於第三十五章的那一句正作「大象」；劉信芳認為不誤。
+  - Before: 甲本這裡殘缺；除了北大漢簡
+    - After: 甲本這裡殘缺，郭店竹簡也在「道」字下面斷掉了；除了北大漢簡
+  - Before: Wang Bo, however, points out that the Guodian and Peking University bamboo texts also have 天象, so copy B's 天 is not a slip for 大.
+    - After: But the Guodian bamboo text also has 天象, and so, says Wang Bo, does the Peking University one, so the scribe of copy B probably did not make a slip of his own. Whether the Guodian 天 is itself a slip is disputed too (see the 2011 edition of the Guodian bamboo slips): Li Ling and Peng Hao take it as a slip for 大, Peng because the Guodian line that matches chapter 35 has 大象; Liu Xinfang thinks it is correct.
+  - Before: Copy A is lost here, and apart from
+    - After: Copy A is lost here, the Guodian slip breaks off right after 道, and apart from
+- `laozi-44.txt`: fill 甚愛…: 郭店 has 厚 and 多 the other way round.
+  - Before: 乙本的空位也容不下，所以不補。
+    - After: 乙本的空位也容不下，所以不補。郭店竹簡後一句作「厚藏必多亡」，「厚」和「多」對調，意思差不多；它也沒有「是故」（據2011年《郭店楚墓竹書》整理本）。
+  - Before: copy B has no room for it, so we leave it out.
+    - After: copy B has no room for it, so we leave it out. The Guodian bamboo text has 厚藏必多亡, with 厚 and 多 the other way round and much the same meaning; it has no 是故 either (see the 2011 edition of the Guodian bamboo slips).
+- `laozi-44.txt`: 得: 郭店 may have 持.
+  - Before: 本書白話照字面翻，不補出是什麼。
+    - After: 本書白話照字面翻，不補出是什麼。郭店竹簡「得」的位置上是另一種寫法，1998年的整理者讀作「得」，2011年《郭店楚墓竹書》整理本依陳偉讀作「持」，拿著、保有，也跟「亡」相對。
+  - Before: translates just that, without adding what.
+    - After: translates just that, without adding what. In the place of 得 the Guodian bamboo text has a different form: its first editors (1998) read it as 得, and the 2011 edition, after Chen Wei, as 持 "to hold", which is also the opposite of losing.
+- `laozi-44.txt`: 故: 郭店 agrees.
+  - Before: 王弼、河上公本沒有開頭的「故」，嚴遵本有。
+    - After: 王弼、河上公本沒有開頭的「故」，嚴遵本和郭店竹簡（據2011年《郭店楚墓竹書》整理本）有。
+  - Before: Yan Zun's text has it.
+    - After: Yan Zun's text has it, and so does the Guodian bamboo text (2011 edition).
+- `laozi-45.txt`: 大直如屈: order in 郭店.
+  - Before: 次序不同，意思沒有差別。
+    - After: 郭店竹簡也先說「巧」、後說「直」，中間隔著另一句（據2011年《郭店楚墓竹書》整理本）。次序不同，意思沒有差別。
+  - Before: straightness first. The meaning is the same.
+    - After: straightness first. The Guodian bamboo text, like copy B, has skill before straightness, with another line between them (see the 2011 edition of the Guodian bamboo slips). The meaning is the same.
+- `laozi-45.txt`: 大𦀚如絀: 郭店 大成若詘.
+  - Before: 可見漢代兩種文字都有。
+    - After: 可見漢代兩種文字都有。更早的郭店竹簡作「大成若詘」，裘錫圭認為就是帛書的這一句，「成」和「贏」古音很近（據2011年《郭店楚墓竹書》整理本），那麼帛書這種文字來源更早。
+  - Before: So both wordings were known in the Han.
+    - After: So both wordings were known in the Han. The older Guodian bamboo text has 大成若詘. Qiu Xigui takes this to be the same line as in the silk, since 成 and 贏 were close in ancient sound (see the 2011 edition of the Guodian bamboo slips); if so, the silk's wording goes back further.
+- `laozi-45.txt`: 勝: 燥 is also what the edition reads.
+  - Before: 他認為原意保存在郭店竹簡，第一個字應讀「燥」，
+    - After: 他認為原意保存在郭店竹簡，第一個字應讀「燥」（2011年《郭店楚墓竹書》整理本也這樣讀，但劉信芳讀作「躁」），
+  - Before: whose first word is to be read 燥 "dry":
+    - After: whose first word is to be read 燥 "dry" (the 2011 edition reads it so too, though Liu Xinfang reads 躁):
+- `laozi-45.txt`: fill 請靚可以: 郭店 lacks 可以.
+  - Before: 王弼本作「清靜為天下正」，沒有「可以」兩字。
+    - After: 王弼本作「清靜為天下正」，沒有「可以」兩字；郭店竹簡也沒有（據2011年《郭店楚墓竹書》整理本）。
+  - Before: without 可以 "can".
+    - After: without 可以 "can"; the Guodian bamboo text lacks it too (see the 2011 edition of the Guodian bamboo slips).
+- `laozi-45.txt`: 正: 郭店 定 was given as "settled"; its editors read it as 正.
+  - Before: 據現代學者白奚所引，郭店竹簡「正」作「定」，是使天下安定。
+    - After: 郭店竹簡「正」寫作「定」，裘錫圭說「定」以「正」為聲旁，應當依今本讀作「正」，2011年《郭店楚墓竹書》整理本照這樣讀；劉信芳則照「定」字講，是天下自然安定。
+  - Before: As quoted by the modern scholar Bai Xi, the Guodian bamboo text has 定 "settled" in place of 正: it brings peace to all under heaven.
+    - After: The Guodian bamboo text writes 定 in place of 正. Qiu Xigui points out that 正 is the phonetic part of 定 and reads it as 正, and the 2011 edition follows him; Liu Xinfang takes 定 as written: all under heaven settles of itself.
+- `laozi-46.txt`: 罪 line: reading from the edition (重, not 厚).
+  - Before: 據現代學者金琪然的論文，郭店竹簡和北大漢簡（來歷不明）也有
+    - After: 郭店竹簡也有，據現代學者金琪然的論文，北大漢簡（來歷不明）也有
+  - Before: 郭店竹簡據金琪然作「罪莫厚乎甚欲」
+    - After: 郭店竹簡據2011年《郭店楚墓竹書》整理本作「罪莫重乎甚欲」（「重」字1998年的整理者釋作「厚」）
+  - Before: According to a paper by the modern scholar Jin Qiran, the Guodian bamboo text and the Peking University one (origin unknown) have it too
+    - After: The Guodian bamboo text has it too, and so, according to a paper by the modern scholar Jin Qiran, does the Peking University one (origin unknown)
+  - Before: The Guodian text, according to Jin Qiran, has "no guilt is weightier than extreme desire"
+    - After: The Guodian text, as read in the 2011 edition, has "no guilt is weightier than extreme desire" (its first editors, in 1998, read 厚 where the 2011 edition has 重)
+- `laozi-46.txt`: 欲利: 郭店 has 欲得.
+  - Before: 甲本、〈喻老〉、王弼、河上公、嚴遵、傅奕本作「欲得」
+    - After: 甲本、郭店竹簡（據2011年《郭店楚墓竹書》整理本）、〈喻老〉、王弼、河上公、嚴遵、傅奕本作「欲得」
+  - Before: copy A, "Illustrating Laozi" and the received texts have 欲得
+    - After: copy A, the Guodian bamboo text (2011 edition), "Illustrating Laozi" and the received texts have 欲得
+- `laozi-46.txt`: 知足之足: 郭店 wording.
+  - Before: 韓非子〈喻老〉引作「知足之爲足矣」。
+    - After: 韓非子〈喻老〉引作「知足之爲足矣」；郭店竹簡也作「知足之為足」（據2011年《郭店楚墓竹書》整理本）。
+  - Before: "knowing what is enough is itself enough".
+    - After: "knowing what is enough is itself enough"; the Guodian bamboo text also has 知足之為足 (see the 2011 edition of the Guodian bamboo slips).
+- `laozi-48.txt`: 聞道者: reading from the edition.
+  - Before: 據現代學者蕭振聲的論文，郭店竹簡這兩句是「學者日益，為道者日員」，
+    - After: 據2011年《郭店楚墓竹書》整理本，郭店竹簡這兩句是「學者日益，為道者日員（損）」，
+  - Before: According to a paper by the modern scholar Xiao Zhensheng, the Guodian bamboo text has 學者日益，為道者日員
+    - After: According to the 2011 edition of the Guodian bamboo slips, that text has 學者日益，為道者日員 (員 read as 損)
+- `laozi-48.txt`: 无不為: reading from the edition.
+  - Before: 據蕭振聲的論文，郭店竹簡（約公元前三百年）作
+    - After: 據2011年《郭店楚墓竹書》整理本，郭店竹簡（約公元前三百年）作
+  - Before: According to Xiao Zhensheng's paper, the Guodian bamboo text (about 300 BC) has
+    - After: According to the 2011 edition of the Guodian bamboo slips, that text (about 300 BC) has
+- `laozi-51.txt`: 之心 → 志（恃）: 郭店 writes 志 for 恃 in chapter 2.
+  - Before: 「志」和「恃」的聲旁都來自「之」，所以能借用。
+    - After: 「志」和「恃」的聲旁都來自「之」，所以能借用。郭店竹簡沒有本章，但是相當於第二章的地方也有「為而弗志」，整理者正讀作「恃」（據2011年《郭店楚墓竹書》整理本）。
+  - Before: so one could be written for the other.
+    - After: so one could be written for the other. The Guodian bamboo text does not have this chapter, but in the part that matches chapter 2 it has 為而弗志, and the editors read 志 there as 恃 (see the 2011 edition of the Guodian bamboo slips).
+- `laozi-52.txt`: 堇: 郭店 has another character.
+  - Before: 《淮南子．道應》也引作「終身不勤」；
+    - After: 《淮南子．道應》也引作「終身不勤」。郭店竹簡這裡是另一個字，有人讀作「勤」，也有人讀作「侮」、「務」等，沒有定論（據2011年《郭店楚墓竹書》整理本）。
+  - Before: all the received texts and the Huainanzi have 勤.
+    - After: all the received texts and the Huainanzi have 勤. The Guodian bamboo text has a different character here; some read it as 勤, others as 侮 or 務, and it is not settled (see the 2011 edition of the Guodian bamboo slips).
+- `laozi-52.txt`: 齊: 郭店 has 賽.
+  - Before: 本書照「濟」講。
+    - After: 郭店竹簡這裡是「賽」字，有人讀作「塞」，也有人讀作「思」，解作憂慮，沒有定論（據2011年《郭店楚墓竹書》整理本）。本書照「濟」講。
+  - Before: This book follows 濟.
+    - After: The Guodian bamboo text has 賽 here, read by some as 塞 "to stop up" and by others as 思 "to worry"; it is not settled (see the 2011 edition of the Guodian bamboo slips). This book follows 濟.
+- `laozi-52.txt`: 棘: the edition leaves it open.
+  - Before: 雷燮仁不同意。
+    - After: 雷燮仁不同意。2011年《郭店楚墓竹書》整理本只列出幾家的讀法，沒有選定。
+  - Before: Lei does not accept it.
+    - After: Lei does not accept it. The 2011 edition of the Guodian slips lists several readings and does not choose.
+- `laozi-54.txt`: 抱: 保 is the first editors' guess.
+  - Before: 據現代學者池田知久引的釋文，郭店竹簡這裡是讀作「保」的字，保有的意思，和「抱」相近。
+    - After: 郭店竹簡這裡的字，1998年的整理者疑是「保」的簡寫，保有的意思，和「抱」音義都相近（據2011年《郭店楚墓竹書》整理本）。
+  - Before: according to the transcription given by the modern scholar Ikeda Tomohisa, the Guodian bamboo text has a character read as 保 "to keep", close in sense.
+    - After: the first editors of the Guodian bamboo text (1998) suspect that the character there is a short form of 保 "to keep", close to 抱 in sound and sense (see the 2011 edition of the Guodian bamboo slips).
+- `laozi-54.txt`: 有餘: reading from the edition.
+  - Before: 據現代學者金琪然的論文，郭店竹簡和北大漢簡（來歷不明）也是「有餘」
+    - After: 郭店竹簡也是「有餘」（據2011年《郭店楚墓竹書》整理本）；據現代學者金琪然的論文，北大漢簡（來歷不明）也是
+  - Before: According to a paper by the modern scholar Jin Qiran, the Guodian bamboo text and the Peking University one (origin unknown) have 有餘 too
+    - After: The Guodian bamboo text has 有餘 too (see the 2011 edition of the Guodian bamboo slips), and so, according to a paper by the modern scholar Jin Qiran, does the Peking University one (origin unknown)
+- `laozi-54.txt`: 以鄉觀鄉: 郭店 has the line.
+  - Before: 甲本和韓非子、王弼等本都有這一句
+    - After: 甲本、郭店竹簡（據2011年《郭店楚墓竹書》整理本）和韓非子、王弼等本都有這一句
+  - Before: Copy A, Han Feizi and the received texts have it
+    - After: Copy A, the Guodian bamboo text (2011 edition), Han Feizi and the received texts have it
+- `laozi-55.txt`: 朘怒: reading from the edition.
+  - Before: 據池田知久引的釋文，郭店竹簡這兩字讀作「脧怒」，「脧」和「朘」是同一個字。
+    - After: 郭店竹簡這兩個字，2011年《郭店楚墓竹書》整理本也讀作「朘怒」。
+  - Before: according to the transcription given by Ikeda Tomohisa, the Guodian bamboo text is read 脧怒, and 脧 is the same character as 朘.
+    - After: the 2011 edition of the Guodian bamboo slips also reads the two characters there as 朘怒.
+- `laozi-55.txt`: 嚘: 郭店 writes 憂.
+  - Before: 整理者讀作「嚘」。
+    - After: 整理者讀作「嚘」；郭店竹簡也寫「憂」，李零讀作「嗄」（據2011年《郭店楚墓竹書》整理本）。
+  - Before: which its editors read as 嚘.
+    - After: which its editors read as 嚘; the Guodian bamboo text also writes 憂, which Li Ling reads as 嗄 (see the 2011 edition of the Guodian bamboo slips).
+- `laozi-55.txt`: 和曰常; 祥, which the edition reads as 祥, not 妖.
+  - Before: 據池田知久引的釋文，郭店竹簡也這樣寫
+    - After: 據2011年《郭店楚墓竹書》整理本，郭店竹簡也是這樣
+  - Before: 郭店竹簡這個字，池田知久讀作「妖」，也是凶。
+    - After: 郭店竹簡這個字，2011年整理本讀作「祥」；池田知久讀作「妖」，那就是凶。
+  - Before: and so, according to the transcription given by Ikeda Tomohisa, has the Guodian bamboo text: harmony
+    - After: and so, according to its 2011 edition, has the Guodian bamboo text: harmony
+  - Before: In the Guodian text Ikeda reads the character in the place of 祥 as 妖, an evil sign.
+    - After: In the Guodian text the 2011 edition reads this character as 祥; Ikeda Tomohisa reads it as 妖, an evil sign.
+- `laozi-55.txt`: 不道蚤已: absent from 郭店.
+  - Before: 甲本也用重複號。
+    - After: 甲本也用重複號。郭店竹簡的這一章到「是謂不道」就結束，沒有「不道蚤已」（據2011年《郭店楚墓竹書》整理本）。
+  - Before: Copy A uses repeat marks here too.
+    - After: Copy A uses repeat marks here too. In the Guodian bamboo text the chapter ends with 是謂不道, without 不道蚤已 (see the 2011 edition of the Guodian bamboo slips).
+- `laozi-56.txt`: 知者: reading from the edition.
+  - Before: 據池田知久引的釋文，郭店竹簡作「知之者」，多一個「之」字，就是「知道它的人」。
+    - After: 據2011年《郭店楚墓竹書》整理本，郭店竹簡這兩句說「知之者」、「言之者」，各多一個「之」字，就是「知道它的人」、「談論它的人」。
+  - Before: According to the transcription given by Ikeda Tomohisa, the Guodian bamboo text has 知之者 "one who knows it".
+    - After: According to the 2011 edition of the Guodian bamboo slips, that text has 知之者 "one who knows it" and 言之者 "one who speaks of it".
+- `laozi-56.txt`: order: reading from the edition.
+  - Before: 據池田知久引的釋文，郭店竹簡也是這樣
+    - After: 據2011年《郭店楚墓竹書》整理本，郭店竹簡也是這樣
+  - Before: and so, according to the transcription given by Ikeda Tomohisa, does the Guodian bamboo text
+    - After: and so, according to its 2011 edition, does the Guodian bamboo text
+- `laozi-57.txt`: 之: the edition also takes 之 as 為.
+  - Before: 「之邦」就是「為邦」。
+    - After: 「之邦」就是「為邦」；2011年《郭店楚墓竹書》整理本也贊成這樣講。
+  - Before: "to do the work of the state".
+    - After: "to do the work of the state"; the editors of the 2011 edition of the Guodian slips agree.
+- `laozi-57.txt`: 家: 郭店 has only 邦.
+  - Before: 所以只補「家」。
+    - After: 所以只補「家」。郭店竹簡只有一個「邦」字，沒有「家」（據2011年《郭店楚墓竹書》整理本）。
+  - Before: so only 家 is supplied.
+    - After: so only 家 is supplied. The Guodian bamboo text has 邦 alone, without 家 (see the 2011 edition of the Guodian bamboo slips).
+- `laozi-57.txt`: 忌諱: reading from the edition.
+  - Before: 據張其賢的論文，郭店竹簡這兩句作「天多忌諱，而民彌叛」，不是越來越窮；張其賢把
+    - After: 據2011年《郭店楚墓竹書》整理本，郭店竹簡這兩句作「天多忌諱，而民彌叛」，不是越來越窮；現代學者張其賢把
+  - Before: According to a paper by the modern scholar Zhang Qixian, the Guodian bamboo text has 彌叛, not "poorer"; Zhang explains
+    - After: According to the 2011 edition of the Guodian bamboo slips, that text has 彌叛, not "poorer"; the modern scholar Zhang Qixian explains
+- `laozi-57.txt`: 法物: reading from the edition.
+  - Before: 乙本、河上公本作「法物」，據張其賢的論文，郭店竹簡也是；
+    - After: 乙本、河上公本作「法物」，郭店竹簡也是（據2011年《郭店楚墓竹書》整理本）；
+  - Before: and so, according to Zhang Qixian's paper, does the Guodian bamboo text. Heshang
+    - After: and so, according to its 2011 edition, does the Guodian bamboo text. Heshang
+- `laozi-57.txt`: 欲不欲: reading from the edition.
+  - Before: 據張其賢的論文，郭店竹簡也是「我欲不欲而民自樸」
+    - After: 據2011年《郭店楚墓竹書》整理本，郭店竹簡也是「我欲不欲而民自樸」
+  - Before: 張其賢就解作
+    - After: 現代學者張其賢就解作
+  - Before: and so, according to Zhang Qixian's paper, does the Guodian bamboo text: there
+    - After: and so, according to its 2011 edition, does the Guodian bamboo text: there
+  - Before: Zhang explains it as "making
+    - After: The modern scholar Zhang Qixian explains it as "making
+- `laozi-59.txt`: 服: reading from the edition.
+  - Before: 據金琪然的論文，郭店竹簡這個字寫作「備」，讀作「服」；如果就照「備」字講，就是及早準備。
+    - After: 據2011年《郭店楚墓竹書》整理本，郭店竹簡這個字寫作「備」，整理者讀作「服」；劉信芳主張就照「備」字講，是及早準備。
+  - Before: According to Jin Qiran's paper, the Guodian bamboo text writes 備 here, to be read as 服; taken as written, 備 would mean to prepare early.
+    - After: According to the 2011 edition of the Guodian bamboo slips, that text writes 備 here, which its editors read as 服; Liu Xinfang takes 備 as written, to prepare early.
+- `laozi-63.txt`: 報怨以德: how short 郭店 is, from the edition.
+  - Before: 馮國超又提到，郭店竹簡這裡只有「大小之多易必多難」，有學者認為「報怨以德」本來不在這一章，也有學者認為是竹簡漏抄；
+    - After: 郭店竹簡這一章短得多（據2011年《郭店楚墓竹書》整理本）：「味無味」後面只有「大小之多易必多難」，接著就是最後一句，中間各句都沒有。據馮國超的論文，有學者認為「報怨以德」本來不在這一章，也有學者認為是竹簡漏抄；彭浩則認為多出來的話很可能是注文混進了正文（2011年整理本所引）。
+  - Before: Feng also notes that the Guodian bamboo text has only 大小之多易必多難 here; some scholars think that 報怨以德 did not at first belong in this chapter, others that the bamboo copyist left something out.
+    - After: In the Guodian bamboo text this chapter is much shorter (see the 2011 edition of the Guodian bamboo slips): after "taste no taste" it has only 大小之多易必多難 and then the closing sentence, with nothing in between. According to Feng, some scholars think that 報怨以德 did not at first belong in this chapter, others that the bamboo copyist left something out; Peng Hao (quoted in the 2011 edition) thinks that the extra words are very probably a comment that slipped into the text.
+- `laozi-63.txt`: 終於无難: 郭店 also lacks 於.
+  - Before: 嚴遵本作「終無難」，都沒有「於」。
+    - After: 嚴遵本作「終無難」，郭店竹簡作「終亡難」（據2011年《郭店楚墓竹書》整理本），都沒有「於」。
+  - Before: and Yan Zun 終無難, without 於.
+    - After: Yan Zun 終無難 and the Guodian bamboo text 終亡難 (2011 edition), all without 於.
+- `laozi-64.txt`: fill, opening: 郭店 is whole here.
+  - Before: 「其」依乙本的習慣寫「亓」。
+    - After: 「其」依乙本的習慣寫「亓」。郭店竹簡這四句完整，每句兩半的末尾都有「也」，「微」作「幾」，也是細微的意思（據2011年《郭店楚墓竹書》整理本）。
+  - Before: with 亓 for 其 as copy B writes it.
+    - After: with 亓 for 其 as copy B writes it. The Guodian bamboo text has all four phrases whole, with 也 after each half, and 幾, also "faint, slight", in place of 微 (see the 2011 edition of the Guodian bamboo slips).
+- `laozi-64.txt`: fill 為之於未有: 郭店 has 其.
+  - Before: 傅奕本作「為之乎其未有，治之未亂」。
+    - After: 傅奕本作「為之乎其未有，治之未亂」。郭店竹簡作「為之於其亡有也，治之於其未亂」：跟王弼本一樣有兩個「於」，但是多了兩個「其」和一個「也」，「未有」作「亡有」（據2011年《郭店楚墓竹書》整理本）。
+  - Before: Fu Yi has 為之乎其未有，治之未亂.
+    - After: Fu Yi has 為之乎其未有，治之未亂. The Guodian bamboo text has 為之於其亡有也，治之於其未亂: 於 in both lines, like Wang Bi, but also 其 in both, 也 after the first, and 亡有 for 未有 (see the 2011 edition of the Guodian bamboo slips).
+- `laozi-64.txt`: fill 合抱之: 郭店 keeps only 合.
+  - Before: 傅奕本「抱」寫作「袌」。
+    - After: 傅奕本「抱」寫作「袌」。郭店竹簡這一句只剩開頭的「合」字（據2011年《郭店楚墓竹書》整理本）。
+  - Before: Fu Yi writes 袌 for 抱.
+    - After: Fu Yi writes 袌 for 抱. Of this line the Guodian bamboo text keeps only the first character, 合 (see the 2011 edition of the Guodian bamboo slips).
+- `laozi-64.txt`: 九成: 郭店 also 成.
+  - Before: 甲本和傅奕本也作「成」
+    - After: 甲本、傅奕本和郭店竹簡（據2011年《郭店楚墓竹書》整理本）也作「成」
+  - Before: Copy A and Fu Yi have 成
+    - After: Copy A, Fu Yi and the Guodian bamboo text (2011 edition) have 成
+- `laozi-64.txt`: 千: 郭店 is lost.
+  - Before: 乙本作「百千之高」，說的也是高。
+    - After: 乙本作「百千之高」，說的也是高。郭店竹簡這一句只剩末尾的「足下」，不能作證（據2011年《郭店楚墓竹書》整理本）。
+  - Before: Copy B has 百千之高, again a height.
+    - After: Copy B has 百千之高, again a height. Of this line the Guodian bamboo text keeps only 足下 at the end and cannot help (see the 2011 edition of the Guodian bamboo slips).
+- `laozi-64.txt`: 為之者, and the chapter as two in 郭店.
+  - Before: 帛書下句也只說「執者」。
+    - After: 帛書下句也只說「執者」。郭店竹簡甲、丙兩組都有這後半章，兩句都有「之」：「為之者」、「執之者」。甲組把前半章和後半章抄在不相連的兩處，裘錫圭認為當時是當作兩章的（據2011年《郭店楚墓竹書》整理本）。
+  - Before: in the next line the silk too has just 執者.
+    - After: in the next line the silk too has just 執者. The Guodian bamboo text has this second half of the chapter twice, in groups A and C, both with 為之者 and 執之者. Group A copies the two halves in separate places, so Qiu Xigui holds that they were treated as two chapters (see the 2011 edition of the Guodian bamboo slips).
+- `laozi-64.txt`: fill 故无敗: 郭店 on 也.
+  - Before: 可能是「也」，不能確定，所以不補。
+    - After: 可能是「也」，不能確定，所以不補。郭店竹簡丙組這裡有「也」，甲組沒有（據2011年《郭店楚墓竹書》整理本）。
+  - Before: since this is not certain, we do not supply it.
+    - After: since this is not certain, we do not supply it. The Guodian bamboo text has 也 here in group C but not in group A (see the 2011 edition of the Guodian bamboo slips).
+- `laozi-64.txt`: 成: 郭店 且成.
+  - Before: 帛書兩本都沒有「幾」。
+    - After: 帛書兩本都沒有「幾」。郭店竹簡丙組作「且成」，「且」是將要，跟「幾」意思相近（據2011年《郭店楚墓竹書》整理本）。
+  - Before: Neither silk copy has 幾.
+    - After: Neither silk copy has 幾. Group C of the Guodian bamboo text has 且成, "about to be completed" (see the 2011 edition of the Guodian bamboo slips).
+- `laozi-64.txt`: 學不學: 郭店 教不教 in group A.
+  - Before: 聖人學「自然」；聖人還是有所欲、有所學。
+    - After: 聖人學「自然」；聖人還是有所欲、有所學。郭店竹簡丙組也作「學不學」，甲組作「教不教」：崔仁義讀作「學」，魏啟鵬讀作「效」（據2011年《郭店楚墓竹書》整理本）。
+  - Before: So there is still something wanted and something learned.
+    - After: So there is still something wanted and something learned. Group C of the Guodian bamboo text also has 學不學; group A has 教不教, where Cui Renyi reads 教 as 學 and Wei Qipeng as 效 "to imitate" (see the 2011 edition of the Guodian bamboo slips).
+- `laozi-64.txt`: 能輔: 郭店 has 能.
+  - Before: 一、「能輔」（帛書兩本）：
+    - After: 一、「能輔」（帛書兩本，郭店竹簡甲、丙兩組也有「能」，據2011年《郭店楚墓竹書》整理本）：
+  - Before: (1) 能輔 (both silk copies):
+    - After: (1) 能輔 (both silk copies; both groups of the Guodian bamboo text also have 能, see the 2011 edition of the Guodian bamboo slips):
+  - Before: 「弗敢為」就是「不敢替它們做」。
+    - After: 「弗敢為」就是「不敢替它們做」。郭店竹簡丙組也作「弗敢為」，甲組作「弗能為」（據2011年《郭店楚墓竹書》整理本）。
+  - Before: "does not dare to do it".
+    - After: "does not dare to do it". Group C of the Guodian bamboo text also has 弗敢為, group A 弗能為 "is not able to do it" (see the 2011 edition of the Guodian bamboo slips).
+- `laozi-66.txt`: fill 者，以: 郭店 wording.
+  - Before: 王弼、河上公、嚴遵、傅奕本也都有這兩個字。
+    - After: 王弼、河上公、嚴遵、傅奕本也都有這兩個字。郭店竹簡這兩句作「江海所以為百谷王，以其能為百谷下」，有「以」，沒有「者」（據2011年《郭店楚墓竹書》整理本）。
+  - Before: all the received texts have these two characters.
+    - After: all the received texts have these two characters. The Guodian bamboo text has 江海所以為百谷王，以其能為百谷下, with 以 but without 者 (see the 2011 edition of the Guodian bamboo slips).
+- `laozi-66.txt`: 欲上民: 郭店 has no 欲.
+  - Before: 用「亓」代替「𦔻人之」。
+    - After: 用「亓」代替「𦔻人之」。郭店竹簡沒有「欲」字，說的是聖人「在民前」、「在民上」（據2011年《郭店楚墓竹書》整理本）：人已經在那個位置，不是想要去。
+  - Before: 亓 takes the place of 𦔻人之.
+    - After: 亓 takes the place of 𦔻人之. The Guodian bamboo text has no 欲 "wish": it speaks of the sage being "in front of the people" and "above the people" (see the 2011 edition of the Guodian bamboo slips), already there, not wishing to be.
+- `laozi-66.txt`: 誰: 郭店 has 進.
+  - Before: 王弼、河上公、嚴遵、傅奕本都作「推」。
+    - After: 王弼、河上公、嚴遵、傅奕本都作「推」。郭店竹簡作「進」；彭浩引《禮記》舊注，說「推」就是「進」的意思（據2011年《郭店楚墓竹書》整理本）。
+  - Before: all the received texts have 推.
+    - After: all the received texts have 推. The Guodian bamboo text has 進 "to advance"; Peng Hao cites an old commentary on the Book of Rites that explains 推 by 進 (see the 2011 edition of the Guodian bamboo slips).
+- `meta-laozi-40.json`: source of the 郭店 readings.
+  - Before: 郭店竹簡的異文和現代學者的說法據林建德〈《老子》有無觀之哲學新解〉、張祥龍討論郭店本「天下之物生於有／無」章的論文查證，其他學者的意見由後者轉引。
+    - After: 郭店竹簡甲組有本章，文字和讀法據陳偉、彭浩主編《楚地出土戰國簡冊合集（一）郭店楚墓竹書》（文物出版社，2011，書中稱「2011年《郭店楚墓竹書》整理本」）；文中引到的整理者和學者意見，除另外註明的以外，也由這本書轉引。郭店竹簡只用來核對，不拿來補字。「有」和「無」的現代討論據林建德〈《老子》有無觀之哲學新解〉、張祥龍討論郭店本「天下之物生於有／無」章的論文查證，張祥龍文中所舉的各家意見由該文轉引。
+- `meta-laozi-41.json`: source of the 郭店 readings.
+  - Before: 出土本子的異文和現代學者的說法據尚賢
+    - After: 郭店竹簡乙組有本章，末尾殘缺，文字和讀法據陳偉、彭浩主編《楚地出土戰國簡冊合集（一）郭店楚墓竹書》（文物出版社，2011，書中稱「2011年《郭店楚墓竹書》整理本」）；文中引到的整理者和學者意見，除另外註明的以外，也由這本書轉引。郭店竹簡只用來核對，不拿來補字。北大漢簡的異文和其他現代學者的說法據尚賢
+- `meta-laozi-44.json`: source of the 郭店 readings.
+  - Before: 郭店竹簡有本章（甲組），但本書沒有查到可靠的釋文，所以不引它的文字。
+    - After: 郭店竹簡甲組有本章，文字和讀法據陳偉、彭浩主編《楚地出土戰國簡冊合集（一）郭店楚墓竹書》（文物出版社，2011，書中稱「2011年《郭店楚墓竹書》整理本」）；文中引到的整理者和學者意見，除另外註明的以外，也由這本書轉引。郭店竹簡只用來核對，不拿來補字。
+- `meta-laozi-45.json`: source of the 郭店 readings.
+  - Before: 「躁勝寒，靜勝熱」的現代討論和郭店竹簡的文字，據白奚
+    - After: 郭店竹簡乙組有本章，文字和讀法據陳偉、彭浩主編《楚地出土戰國簡冊合集（一）郭店楚墓竹書》（文物出版社，2011，書中稱「2011年《郭店楚墓竹書》整理本」）；文中引到的整理者和學者意見，除另外註明的以外，也由這本書轉引。郭店竹簡只用來核對，不拿來補字。「躁勝寒，靜勝熱」的現代討論據白奚
+- `meta-laozi-46.json`: source of the 郭店 readings.
+  - Before: 郭店竹簡和北大漢簡的情況，據金琪然
+    - After: 郭店竹簡甲組有本章後半，文字和讀法據陳偉、彭浩主編《楚地出土戰國簡冊合集（一）郭店楚墓竹書》（文物出版社，2011，書中稱「2011年《郭店楚墓竹書》整理本」）；文中引到的整理者和學者意見，除另外註明的以外，也由這本書轉引。郭店竹簡只用來核對，不拿來補字。北大漢簡的情況據金琪然
+- `meta-laozi-48.json`: source of the 郭店 readings.
+  - Before: 郭店竹簡乙組有本章前半，釋文據蕭振聲〈今本《老子》第三十八章疑義試釋〉（《國立臺灣大學哲學論評》67，2024）所引；
+    - After: 郭店竹簡乙組有本章前半，文字和讀法據陳偉、彭浩主編《楚地出土戰國簡冊合集（一）郭店楚墓竹書》（文物出版社，2011，書中稱「2011年《郭店楚墓竹書》整理本」）；文中引到的整理者和學者意見，除另外註明的以外，也由這本書轉引。郭店竹簡只用來核對，不拿來補字。
+- `meta-laozi-51.json`: source of the 郭店 readings.
+  - Before: 郭店竹簡沒有本章。
+    - After: 郭店竹簡沒有本章；相當於第二章的地方（甲組）「志」讀作「恃」，據陳偉、彭浩主編《楚地出土戰國簡冊合集（一）郭店楚墓竹書》（文物出版社，2011，書中稱「2011年《郭店楚墓竹書》整理本」）。
+- `meta-laozi-52.json`: source of the 郭店 readings.
+  - Before: 郭店竹簡〈老子乙〉有本章中段，據中研院史語所「簡帛金石資料庫」釋文，和雷燮仁
+    - After: 郭店竹簡乙組有本章中段，文字和讀法據陳偉、彭浩主編《楚地出土戰國簡冊合集（一）郭店楚墓竹書》（文物出版社，2011，書中稱「2011年《郭店楚墓竹書》整理本」）；文中引到的整理者和學者意見，除另外註明的以外，也由這本書轉引。郭店竹簡只用來核對，不拿來補字。「棘」字的討論另據雷燮仁
+- `meta-laozi-54.json`: source of the 郭店 readings.
+  - Before: 郭店竹簡乙組有本章；郭店竹簡和北大漢簡「有餘」的異文據金琪然〈《韓非子》的《解老》《喻老》引《老子》考〉（《文獻語言學》7，2019），郭店竹簡「保」字據池田知久〈《老子》思想的基本構造〉（徐送迎譯，東吳大學哲學系網站）所引釋文。
+    - After: 郭店竹簡乙組有本章，末尾殘缺，文字和讀法據陳偉、彭浩主編《楚地出土戰國簡冊合集（一）郭店楚墓竹書》（文物出版社，2011，書中稱「2011年《郭店楚墓竹書》整理本」）；文中引到的整理者和學者意見，除另外註明的以外，也由這本書轉引。郭店竹簡只用來核對，不拿來補字。北大漢簡「有餘」的異文據金琪然〈《韓非子》的《解老》《喻老》引《老子》考〉（《文獻語言學》7，2019）。
+- `meta-laozi-55.json`: source of the 郭店 readings.
+  - Before: 郭店竹簡甲組有本章，異文據池田知久〈《老子》思想的基本構造〉（徐送迎譯，東吳大學哲學系網站）所引釋文。
+    - After: 郭店竹簡甲組有本章，沒有最後的「不道蚤已」，文字和讀法據陳偉、彭浩主編《楚地出土戰國簡冊合集（一）郭店楚墓竹書》（文物出版社，2011，書中稱「2011年《郭店楚墓竹書》整理本」）；文中引到的整理者和學者意見，除另外註明的以外，也由這本書轉引。郭店竹簡只用來核對，不拿來補字。池田知久的讀法據他的〈《老子》思想的基本構造〉（徐送迎譯，東吳大學哲學系網站）。
+- `meta-laozi-56.json`: source of the 郭店 readings.
+  - Before: 郭店竹簡甲組有本章，異文據池田知久〈《老子》思想的基本構造〉（徐送迎譯，東吳大學哲學系網站）所引釋文。
+    - After: 郭店竹簡甲組有本章，文字和讀法據陳偉、彭浩主編《楚地出土戰國簡冊合集（一）郭店楚墓竹書》（文物出版社，2011，書中稱「2011年《郭店楚墓竹書》整理本」）；文中引到的整理者和學者意見，除另外註明的以外，也由這本書轉引。郭店竹簡只用來核對，不拿來補字。
+- `meta-laozi-57.json`: source of the 郭店 readings.
+  - Before: 郭店竹簡甲組有本章，釋文和「之」、「欲不欲」的講法據張其賢
+    - After: 郭店竹簡甲組有本章，文字和讀法據陳偉、彭浩主編《楚地出土戰國簡冊合集（一）郭店楚墓竹書》（文物出版社，2011，書中稱「2011年《郭店楚墓竹書》整理本」）；文中引到的整理者和學者意見，除另外註明的以外，也由這本書轉引。郭店竹簡只用來核對，不拿來補字。「之」、「彌叛」、「欲不欲」的講法據張其賢
+- `meta-laozi-59.json`: source of the 郭店 readings.
+  - Before: 郭店竹簡乙組有本章，「備」字據金琪然〈《韓非子》的《解老》《喻老》引《老子》考〉（《文獻語言學》7，2019）。
+    - After: 郭店竹簡乙組有本章，文字和讀法據陳偉、彭浩主編《楚地出土戰國簡冊合集（一）郭店楚墓竹書》（文物出版社，2011，書中稱「2011年《郭店楚墓竹書》整理本」）；文中引到的整理者和學者意見，除另外註明的以外，也由這本書轉引。郭店竹簡只用來核對，不拿來補字。
+- `meta-laozi-63.json`: source of the 郭店 readings.
+  - Before: 郭店竹簡這一處的文字，以及李榮、司馬光的說法，據馮國超
+    - After: 郭店竹簡甲組有本章的簡短本子，文字和讀法據陳偉、彭浩主編《楚地出土戰國簡冊合集（一）郭店楚墓竹書》（文物出版社，2011，書中稱「2011年《郭店楚墓竹書》整理本」）；文中引到的整理者和學者意見，除另外註明的以外，也由這本書轉引。郭店竹簡只用來核對，不拿來補字。李榮、司馬光的說法，以及學者對「報怨以德」位置的看法，據馮國超
+- `meta-laozi-64.json`: source of the 郭店 readings.
+  - Before: 《爾雅》、《詩經》據教育部辭典所引。
+    - After: 《爾雅》、《詩經》據教育部辭典所引。郭店竹簡甲組有本章前後兩半，丙組又有後半，文字和讀法據陳偉、彭浩主編《楚地出土戰國簡冊合集（一）郭店楚墓竹書》（文物出版社，2011，書中稱「2011年《郭店楚墓竹書》整理本」）；文中引到的整理者和學者意見，除另外註明的以外，也由這本書轉引。郭店竹簡只用來核對，不拿來補字。
+- `meta-laozi-66.json`: source of the 郭店 readings.
+  - Before: 《淮南子．說山訓》：維基文庫。
+    - After: 《淮南子．說山訓》：維基文庫。郭店竹簡甲組有本章，文字和讀法據陳偉、彭浩主編《楚地出土戰國簡冊合集（一）郭店楚墓竹書》（文物出版社，2011，書中稱「2011年《郭店楚墓竹書》整理本」）；文中引到的整理者和學者意見，除另外註明的以外，也由這本書轉引。郭店竹簡只用來核對，不拿來補字。
+
+### Changes after the separate review
+
+Where an entry here replaces text from the first list, this one is what stands.
+
+- `laozi-55.txt`: 郭店 is not simply 和曰常.
+  - Before: 甲本作「和曰常」，據2011年《郭店楚墓竹書》整理本，郭店竹簡也是這樣：和本身就是常。乙本也是這樣：
+    - After: 甲本作「和曰常」：和本身就是常。郭店竹簡同樣沒有「知」，只是最後一個字寫法特別，1998年的整理者認為是「常」的訛字，也有學者讀作「同」（據2011年《郭店楚墓竹書》整理本）。乙本也是「和曰常」：
+  - Before: copy A has 和曰常, and so, according to its 2011 edition, has the Guodian bamboo text: harmony itself is the constant. Copy B goes with them.
+    - After: copy A has 和曰常: harmony itself is the constant. The Guodian bamboo text has no 知 either, but its last character has an unusual form, which the first editors (1998) take as a miswritten 常 and some scholars read as 同 "the same" (see the 2011 edition of the Guodian bamboo slips). Copy B goes with copy A.
+  - Before: 郭店竹簡這個字，2011年整理本讀作「祥」；池田知久讀作「妖」，那就是凶。
+    - After: 「祥」字，郭店竹簡寫作「羕」，2011年整理本讀作「祥」；日本學者池田知久讀作「妖」，那就是凶。
+  - Before: In the Guodian text the 2011 edition reads this character as 祥; Ikeda Tomohisa reads
+    - After: For 祥 the Guodian text writes 羕, which the 2011 edition reads as 祥; the Japanese scholar Ikeda Tomohisa reads
+  - Before: ，李零讀作「嗄」
+    - After: ，現代學者李零讀作「嗄」，魏啟鵬則認為是氣往上逆
+  - Before: which Li Ling reads as 嗄 (see
+    - After: which the modern scholar Li Ling reads as 嗄, while Wei Qipeng takes it as breath rising the wrong way (see
+- `laozi-52.txt`: 賽: the edition does read 塞.
+  - Before: 有人讀作「塞」，也有人讀作「思」，解作憂慮，沒有定論（據2011年《郭店楚墓竹書》整理本）。
+    - After: 2011年《郭店楚墓竹書》整理本讀作「塞」；書中也引了現代學者白於藍的說法，讀作「思」，解作憂慮，並認為和「濟」同義。
+  - Before: The Guodian bamboo text has 賽 here, read by some as 塞 "to stop up" and by others as 思 "to worry"; it is not settled (see the 2011 edition of the Guodian bamboo slips).
+    - After: The Guodian bamboo text has 賽 here. Its 2011 edition reads 塞 "to stop up"; it also quotes the modern scholar Bai Yulan, who reads 思 "to worry" and holds that this means the same as 濟.
+- `laozi-57.txt`: 之: who first said 為; 天 without 下.
+  - Before: ；2011年《郭店楚墓竹書》整理本也贊成這樣講。
+    - After: ；現代學者魏啟鵬已經這樣講過，2011年《郭店楚墓竹書》整理本也贊成。1998年的整理者則讀作「治」。
+  - Before: ; the editors of the 2011 edition of the Guodian slips agree.
+    - After: ; the modern scholar Wei Qipeng had explained it so before, and the 2011 edition of the Guodian slips sides with him. The first editors (1998) read 治.
+  - Before: 「天多忌諱，而民彌叛」，不是
+    - After: 「天多忌諱，而民彌叛」（1998年的整理者認為「天」下面漏了「下」字），不是
+  - Before: that text has 彌叛, not "poorer";
+    - After: that text has 天多忌諱，而民彌叛 (its first editors, in 1998, think that 下 was left out after 天), so the people are not "poorer";
+- `laozi-41.txt`: 曼 read 晚 by the 1998 editors; 貞女愉 in full; 劉信芳 on the silk's 天.
+  - Before: 裘錫圭推測郭店的「曼」讀作「慢」，2011年整理本照這樣讀，
+    - After: 郭店的「曼」，1998年的整理者就讀作「晚」；裘錫圭推測讀作「慢」，2011年整理本照這樣讀；
+  - Before: Qiu Xigui suggests that the Guodian 曼 stands for 慢 "slow", and the 2011 edition reads it so;
+    - After: The first editors of the Guodian text (1998) read its 曼 as 晚 "late"; Qiu Xigui suggests 慢 "slow", and the 2011 edition reads it so;
+  - Before: 各本都作「真」；郭店竹簡寫「貞」，1998年的整理者也讀作「真」，而且那裡的「若」正作「如」（寫作「女」，據2011年《郭店楚墓竹書》整理本）。
+    - After: 各本都作「真」。郭店竹簡這幾個字寫作「貞女愉」：「貞」，1998年的整理者讀作「真」，現代學者魏啟鵬則照「貞」字講；「女」就是「如」，不作「若」（據2011年《郭店楚墓竹書》整理本）。
+  - Before: The Guodian bamboo text writes 貞, which its first editors (1998) also read as 真, and it has 如 in place of 若 (written 女; see the 2011 edition of the Guodian bamboo slips).
+    - After: The Guodian bamboo text writes 貞女愉: its first editors (1998) read 貞 as 真, while the modern scholar Wei Qipeng keeps 貞; 女 is 如, not 若 (see the 2011 edition of the Guodian bamboo slips).
+  - Before: 劉信芳認為不誤。
+    - After: 劉信芳則根據郭店竹簡，認為帛書的「天」沒有錯。
+  - Before: Liu Xinfang thinks it is correct.
+    - After: Liu Xinfang argues from the Guodian text that the 天 of the silk is no mistake.
+  - Before: 裘錫圭從郭店竹簡
+    - After: 現代學者裘錫圭從郭店竹簡
+  - Before: Qiu Xigui too thinks
+    - After: the modern scholar Qiu Xigui too thinks
+  - Before: ：李零、彭浩認為
+    - After: ：現代學者李零、彭浩認為
+  - Before: : Li Ling and Peng Hao take
+    - After: : the modern scholars Li Ling and Peng Hao take
+- `laozi-45.txt`: 大成: another view; order; names introduced.
+  - Before: 那麼帛書這種文字來源更早。
+    - After: 那麼帛書這種文字來源更早；不過現代學者廖名春把這個「成」解作「辯」，那就接近傳世本了。
+  - Before: the silk's wording goes back further.
+    - After: the silk's wording goes back further. The modern scholar Liao Mingchun, however, explains this 成 as 辯 "eloquence", which would bring it close to the received texts.
+  - Before: 郭店竹簡也先說「巧」、後說「直」，中間隔著
+    - After: 郭店竹簡跟乙本一樣，先說「巧」、後說「直」，不過中間隔著
+  - Before: 五、白奚反對
+    - After: 五、現代學者白奚反對
+  - Before: 裘錫圭認為就是
+    - After: 現代學者裘錫圭認為就是
+  - Before: Qiu Xigui takes this
+    - After: The modern scholar Qiu Xigui takes this
+  - Before: 但劉信芳讀作
+    - After: 但現代學者劉信芳讀作
+  - Before: though Liu Xinfang reads
+    - After: though the modern scholar Liu Xinfang reads
+- `laozi-64.txt`: 合抱之: what is lost; the groups and names introduced.
+  - Before: 郭店竹簡這一句只剩開頭的「合」字（據2011年《郭店楚墓竹書》整理本）
+    - After: 郭店竹簡這裡只有「合」字，下面缺六個字，「抱之」看不到（據2011年《郭店楚墓竹書》整理本）
+  - Before: Of this line the Guodian bamboo text keeps only the first character, 合 (
+    - After: Here the Guodian bamboo text has only 合; the next six characters, 抱之 among them, are lost (
+  - Before: 郭店竹簡甲、丙兩組都有這後半章
+    - After: 郭店竹簡的《老子》分成甲、乙、丙三組，甲、丙兩組都有這後半章
+  - Before: The Guodian bamboo text has this second half of the chapter twice, in groups A and C
+    - After: The Guodian bamboo text of the Laozi is in three groups of slips, A, B and C (not to be confused with silk copies A and B); it has this second half of the chapter twice, in groups A and C
+  - Before: 裘錫圭認為當時
+    - After: 現代學者裘錫圭認為當時
+  - Before: so Qiu Xigui holds
+    - After: so the modern scholar Qiu Xigui holds
+  - Before: ：崔仁義讀作
+    - After: ：現代學者崔仁義讀作
+  - Before: where Cui Renyi reads
+    - After: where the modern scholars differ: Cui Renyi reads
+- `laozi-63.txt`: what 甲本 already has; name introduced.
+  - Before: 帛書甲本已經有了。
+    - After: 帛書甲本已經有「報怨以德」這一句。
+  - Before: Silk copy A already has it.
+    - After: Silk copy A already has 報怨以德.
+  - Before: 終無難矣 Yan Zun
+    - After: 終無難矣, Yan Zun
+  - Before: 彭浩則認為
+    - After: 現代學者彭浩則認為
+  - Before: Peng Hao (quoted
+    - After: the modern scholar Peng Hao (quoted
+- `laozi-51.txt`: which editors.
+  - Before: 整理者正讀作「恃」
+    - After: 郭店竹簡的整理者正讀作「恃」
+  - Before: and the editors read 志 there
+    - After: and the editors of the bamboo text read 志 there
+- `laozi-40.txt`: name introduced.
+  - Before: 不過李零仍讀作
+    - After: 不過現代學者李零仍讀作
+  - Before: but Li Ling still reads
+    - After: but the modern scholar Li Ling still reads
+- `laozi-44.txt`: name introduced.
+  - Before: 整理本依陳偉讀作
+    - After: 整理本依現代學者陳偉讀作
+  - Before: after Chen Wei,
+    - After: after the modern scholar Chen Wei,
+- `laozi-59.txt`: name introduced.
+  - Before: 劉信芳主張
+    - After: 現代學者劉信芳主張
+  - Before: Liu Xinfang takes 備
+    - After: the modern scholar Liu Xinfang takes 備
+- `laozi-66.txt`: name introduced.
+  - Before: 彭浩引《禮記》
+    - After: 現代學者彭浩引《禮記》
+  - Before: Peng Hao cites
+    - After: the modern scholar Peng Hao cites
+- `laozi-51.txt`: 甲本 writes 志 for 恃 in chapter 2 too (1980 and 2014 editions, looked up 2026-12-31).
+  - Before: 郭店竹簡沒有本章，但是相當於第二章的地方也有「為而弗志」，郭店竹簡的整理者正讀作「恃」（據2011年《郭店楚墓竹書》整理本）。
+    - After: 第二章有相同的一句，帛書甲本和郭店竹簡正寫作「為而弗志」，整理者都把「志」讀作「恃」（郭店竹簡據2011年《郭店楚墓竹書》整理本）。
+  - Before: The Guodian bamboo text does not have this chapter, but in the part that matches chapter 2 it has 為而弗志, and the editors of the bamboo text read 志 there as 恃 (see the 2011 edition of the Guodian bamboo slips).
+    - After: Chapter 2 has the same phrase, and there silk copy A and the Guodian bamboo text both write 為而弗志, with 志 read as 恃 by their editors (for the bamboo text, see the 2011 edition of the Guodian bamboo slips).

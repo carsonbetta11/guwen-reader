@@ -364,6 +364,48 @@
      "title": "浴神不死",
      "title_en": "No Dying for the Valley Spirit",
      "file": "chapters/laozi-06.json"
+    },
+    {
+     "id": "laozi07",
+     "order": 7,
+     "title": "天長地久",
+     "title_en": "Lasting and Staying",
+     "file": "chapters/laozi-07.json"
+    },
+    {
+     "id": "laozi08",
+     "order": 8,
+     "title": "上善如水",
+     "title_en": "Goodness and Water",
+     "file": "chapters/laozi-08.json"
+    },
+    {
+     "id": "laozi09",
+     "order": 9,
+     "title": "㨁而盈之",
+     "title_en": "When to Leave Off",
+     "file": "chapters/laozi-09.json"
+    },
+    {
+     "id": "laozi10",
+     "order": 10,
+     "title": "戴營𥙃抱一",
+     "title_en": "Six Questions",
+     "file": "chapters/laozi-10.json"
+    },
+    {
+     "id": "laozi11",
+     "order": 11,
+     "title": "卅楅同一轂",
+     "title_en": "Where There Is Nothing",
+     "file": "chapters/laozi-11.json"
+    },
+    {
+     "id": "laozi12",
+     "order": 12,
+     "title": "五色使人目盲",
+     "title_en": "For the Belly",
+     "file": "chapters/laozi-12.json"
     }
    ]
   },

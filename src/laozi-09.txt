@@ -1,0 +1,78 @@
+# 老子・德道經 第九章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 㨁而盈之，=不若亓已。
+Z: ㄔˊ ㄦˊ ㄧㄥˊ ㄓ ㄅㄨˋ ㄖㄨㄛˋ ㄑㄧˊ ㄧˇ
+B: 拿著它又把它裝滿，不如停下來。
+E: To hold it and go on filling it is not as good as leaving off.
+N: 㨁|ㄔˊ|通假：㨁 → 持。拿著、握著。這個字由「扌」和「直」組成，教育部辭典沒有；「直」和「持」讀音相近，兩種整理本都讀作「持」，王弼、河上公、傅奕本和《淮南子．道應》也作「持」。甲本也這樣寫。|Loan character: 㨁 → 持. To hold in the hand. Usage: the character is made of 扌 "hand" and 直, which is close in sound to 持; the dictionary does not list it. Both modern editions read 持, which the received texts and the Huainanzi have. Copy A writes it in the same way.
+N: 盈|ㄧㄥˊ|裝滿，這裡是動詞。《說文》：「盈：滿器也。」|To fill to the top; a verb here.
+N: 之|ㄓ|它。原文沒有說是什麼；很多注家想到的是裝水的器皿，見爭議說明。|It. Usage: the text does not say what; many commentators think of a vessel. See the dispute note.
+N: 不若|ㄅㄨˋ ㄖㄨㄛˋ|不如、比不上。王弼、河上公、傅奕本作「不如」。|Not as good as. Usage: the received texts have 不如.
+N: 亓已|ㄑㄧˊ ㄧˇ|異體字：亓 → 其。「已」是停止，讀ㄧˇ，不是「自己」的「己」。河上公：「已，止也。」「亓」指做這件事的人或這件事：不如就此停止。據2011年《郭店楚墓竹書》整理本，郭店竹簡這裡沒有「亓」。|Variant form: 亓 → 其. Its stopping, leaving off there. Usage: 已 "to stop" is read ㄧˇ and is not 己 "self". According to the 2011 edition, the Guodian bamboo slips do not have 亓 here.
+D: 拿著的是什麼？「已」是停下來，還是別的意思？
+D: 河上公照器皿的樣子講：「持滿必傾，不如止也」。林希逸說「器之盈者必溢，持之則難」；李榮也說「欹器滿而必傾」。欹器是一種容易翻倒的器皿，《荀子．宥坐》說它「虛則欹，中則正，滿則覆」，孔子由此談到「持滿」的方法；那一段沒有引老子。
+D: 王弼說「持，謂不失德也」，拿著的是德：不失去德，又去加滿它，一定會傾危，所以「不如無德無功者也」。照他的講法，這樣做還比不上根本沒有德和功的人。
+D: 司馬光的本子作「恃」，說的是「恃勢恃位，恃才恃德，而自滿者」。想爾注的正文作「持而滿之」，說的是養精：不要學偽道的房中術，「不如直自然如也」。
+D: 《淮南子．道應》用在財富上：白公勝奪得楚國，不肯把府庫的財物分給人，不久就被捉住，書中引這一句和下一句作結。
+D: 本書「已」依河上公，講成停止；拿著的是什麼，照原文只譯「它」。
+DE: What is being held? And is 已 "to stop", or something else?
+DE: Heshang Gong thinks of a vessel: "Hold what is full and it is bound to tip over; better to stop." Lin Xiyi (Song): "A vessel that is full is bound to spill, and holding it is hard." Li Rong (Tang) also has "the tilting vessel, once full, is bound to tip". This was a vessel that overturned easily; the Xunzi, "The Vessel to the Right of the Seat", says that "empty it tilts, half full it stands upright, full it turns over", and Confucius goes on from it to how one may "hold fullness". That passage does not quote Laozi.
+DE: Wang Bi: "To hold means not to lose virtue." What is held is virtue: not to lose it and then to fill it further is sure to end in a fall, and so it is "not as good as being without virtue and without merit". On his reading, what is better is to have had no virtue or merit at all.
+DE: Sima Guang's (Song) text has 恃 "to rely on", and he speaks of those who "rely on power and position, on talent and virtue, and are full of themselves". The Xiang'er text has 持而滿之 and speaks of nurturing the essence: one should not learn the bedroom arts of false teachers; it is "not as good as simply being natural".
+DE: The Huainanzi, "Responses of the Way", applies it to wealth: Sheng, Duke of Bai, seized the state of Chu and would not share out its stores, and was soon captured; the book closes with this sentence and the next.
+DE: This book follows Heshang Gong in taking 已 as "to stop"; what is held it leaves as "it", like the text.
+K: 㨁。維基文庫作「植」；1980年和2014年整理本都作「㨁」（扌旁），讀作「持」。帛書照片和「㨁」相合。
+KE: Reading: 㨁. Wikisource has 植; the 1980 and 2014 editions both have 㨁, written with 扌 "hand", and read it as 持. The silk photograph agrees with 㨁.
+
+---
+T: 𢵦而允之，=不可長葆也。
+Z: ㄔㄨㄞˇ ㄦˊ ㄖㄨㄟˋ ㄓ ㄅㄨˋ ㄎㄜˇ ㄔㄤˊ ㄅㄠˇ ㄧㄝˇ
+B: 捶打它，把它弄得尖銳，就不能長久保住。
+E: To beat it and make it keen: it cannot be kept so for long.
+N: 𢵦|ㄔㄨㄞˇ|通假：𢵦 → 揣。捶打。這個字由「扌」和「短」組成，教育部辭典沒有；兩種整理本都讀作「揣」，兩字讀音相近，王弼、河上公、傅奕本和《淮南子．道應》也作「揣」。「揣」平常是估量，《說文》另有一義：「一曰捶之」。照教育部讀ㄔㄨㄞˇ；陸德明有三個讀音：「初委反。又丁果反、志瑞反。」|Loan character: 𢵦 → 揣. To beat, hammer. Usage: the character is made of 扌 "hand" and 短, and the dictionary does not list it. Both modern editions read 揣, close in sound, which the received texts and the Huainanzi have. 揣 is usually "to gauge"; the Shuowen gives "to beat" as a second sense. We read it ㄔㄨㄞˇ, as the dictionary does; Lu Deming lists three older readings.
+N: 允|ㄖㄨㄟˋ|或通假：允 → 銳。弄得尖銳，這裡是動詞。讀ㄖㄨㄟˋ；照本字讀ㄩㄣˇ。2014年的整理者採用陳劍的意見：「允」和「兌」字形、讀音都相近，古書裡互相換用，「兌」就是「銳」的聲旁。河上公本和《淮南子．道應》作「銳」；王弼、傅奕本作「梲」，陸德明「音銳」。其他讀法見爭議說明。甲本這裡殘缺。|Possible loan: 允 → 銳. To make sharp; read ㄖㄨㄟˋ (as written it would be ㄩㄣˇ). Usage: the 2014 edition follows Chen Jian: 允 and 兌, the phonetic part of 銳, are close in shape and sound and were interchanged. The Heshang Gong text and the Huainanzi have 銳; the Wang Bi and Fu Yi texts have 梲, which Lu Deming reads like 銳. For other views see the dispute note. Copy A is damaged here.
+N: 葆|ㄅㄠˇ|通假：葆 → 保。保住、保持。「葆」本來是「艸盛皃」（《說文》），草茂盛的樣子，和「保」同音借用；教育部「葆」有「通『保』」的意思。王弼、河上公、傅奕本作「保」，甲本也作「葆」。|Loan character: 葆 → 保. To keep. Usage: 葆 "lush grass" has the same sound as 保, which the received texts have; the dictionary lists this use. Copy A also has 葆.
+D: 「允」是哪一個詞？
+D: 讀「銳」的，是說把東西打得尖利，就不能長久保住。王弼本作「梲」，他說「既揣末令尖，又銳之令利，勢必摧衂」：已經捶尖了，又磨得鋒利，一定會折損。河上公說「揣，治也。先揣之，後必棄捐」；林希逸說「治器而至於極銛極鋭，無有不折」。
+D: 也有人用在人身上。李榮說「鋭意出羣，爲人所辱」；司馬光把「揣」講成揣測：「揣知物情，銳求進入，必將失之」。
+D: 1980年的整理者照「允」字講，是順從；又根據王樹枏的意見，提出另一種可能，兩個字連起來是「搖動」的意思。照這兩種講法，都沒有「尖銳」。
+D: 傅奕本也作「梲」，但是本子裡的小注讀「士活切」，說「解也」，是解開；「揣」是「量也」，估量。
+D: 另外兩種本子的字又不同。郭店竹簡這裡是「群」字（據2011年《郭店楚墓竹書》整理本）；想爾注本作「揣而悅之，不可長寶」，指偽道的房中術。
+D: 本書讀「銳」，依2014年整理本，意思依王弼和河上公。
+DE: Which word does 允 stand for?
+DE: As 銳: beat a thing to a sharp point and it cannot be kept for long. Wang Bi's text has 梲, and he says: "The tip has been beaten to a point, and then it is made keen and sharp; it is bound to be broken and blunted." Heshang Gong: "揣 is to work on something. First one works on it, and later it is bound to be thrown away." Lin Xiyi (Song): "If a tool is worked until it is as sharp and keen as can be, it always breaks."
+DE: Some apply it to people. Li Rong (Tang): "with a keen will to rise above the crowd, one is humiliated by others". Sima Guang (Song) takes 揣 as "to guess": "to guess how things stand and push keenly forward is sure to end in loss".
+DE: The editors of 1980 explain 允 as it stands, "to go along with"; following Wang Shunan, they also suggest that the two words together may mean "to shake". On neither view is there anything about sharpness.
+DE: Fu Yi's text also has 梲, but the small note in it gives another reading, with the sense "to undo"; and 揣 there is "to measure".
+DE: Two other texts have different words. The Guodian bamboo slips have 群 here (according to the 2011 edition). The Xiang'er text has 揣而悅之，不可長寶, and speaks of the bedroom arts of false teachers.
+DE: This book reads 銳 with the 2014 edition, and takes the sense from Wang Bi and Heshang Gong.
+K: 𢵦。維基文庫作「鍛」；1980年和2014年整理本都作「𢵦」（扌旁加「短」），讀作「揣」。帛書照片和「𢵦」相合，不是「金」旁。
+KE: Reading: 𢵦. Wikisource has 鍛; the 1980 and 2014 editions both have 𢵦, 扌 "hand" with 短, and read it as 揣. The silk photograph agrees with 𢵦; the left side is not 金 "metal".
+
+---
+T: 金玉盈室，/莫之能守也；/貴富而驕，/自遺咎也。
+Z: ㄐㄧㄣ ㄩˋ ㄧㄥˊ ㄕˋ ㄇㄛˋ ㄓ ㄋㄥˊ ㄕㄡˇ ㄧㄝˇ ㄍㄨㄟˋ ㄈㄨˋ ㄦˊ ㄐㄧㄠ ㄗˋ ㄨㄟˋ ㄐㄧㄡˋ ㄧㄝˇ
+B: 黃金美玉堆滿屋子，沒有人能守得住；地位高、財富多，卻又驕傲，是自己給自己招來禍患。
+E: Fill a room with gold and jade, and there is no one who can guard them; be high-placed and rich and arrogant as well, and you hand yourself calamity.
+N: 盈室|ㄧㄥˊ ㄕˋ|裝滿屋子。甲本和郭店竹簡（據2011年《郭店楚墓竹書》整理本）也作「盈室」；傅奕本作「滿室」，王弼、河上公本作「滿堂」。|To fill the room. Usage: copy A and the Guodian slips (2011 edition) also have 盈室; Fu Yi's text has 滿室, the Wang Bi and Heshang Gong texts 滿堂 "fill the hall".
+N: 莫之能守|ㄇㄛˋ ㄓ ㄋㄥˊ ㄕㄡˇ|「莫能守之」的倒裝：沒有人能守住它們。否定句裡的代詞「之」提到動詞前面。甲本作「莫之守」，沒有「能」。|No one can guard them. Usage: in a negative sentence the pronoun 之 moves before the verb: 莫能守之. Copy A has 莫之守, without 能.
+N: 貴富|ㄍㄨㄟˋ ㄈㄨˋ|地位高而且有錢。甲本和郭店竹簡也作「貴富」；王弼、河上公、傅奕本作「富貴」。|High in rank and rich. Usage: copy A and the Guodian slips also have this order; the received texts have 富貴.
+N: 遺|ㄨㄟˋ|給、送給。讀ㄨㄟˋ，不讀ㄧˊ（遺失、留下）；教育部解作「贈送、給予」。陸德明先說「唯季反」（ㄨㄟˋ），也收「以之反」（ㄧˊ），那就是「留給自己」。|To give, hand to. Usage: read ㄨㄟˋ, not ㄧˊ "to lose, leave behind". Lu Deming gives this reading first, and also ㄧˊ, "to leave to oneself".
+N: 自|ㄗˋ|自己給自己：災禍不是別人送來的。李榮：「咎自内生，非自外得。」|To oneself: the calamity is not sent by others.
+N: 咎|ㄐㄧㄡˋ|災禍。《說文》：「咎：災也。」王弼、河上公、傅奕本「咎」前面有「其」，甲本、想爾注本沒有。|Calamity. Usage: the received texts have 其 before it; copy A and the Xiang'er text do not.
+C: 金玉為什麼守不住？李榮說它們沒有腳，卻「自爾流行」，水災、火災、盜賊都擋不住；「積而散者」才合乎道。想爾注說的是身體：金玉是「人之精氣滿藏中」，人不肯愛惜守護。
+CE: Why can gold and jade not be guarded? Li Rong (Tang) says that they have no feet and yet "travel about by themselves"; flood, fire and thieves cannot be kept off, and it is those who "store up and give away" who agree with the Way. The Xiang'er commentary speaks of the body: gold and jade are "the essence and breath of a person, filling the organs", which people do not care to treasure and guard.
+
+@p2
+T: 功遂身退，/天之道也。
+Z: ㄍㄨㄥ ㄙㄨㄟˋ ㄕㄣ ㄊㄨㄟˋ ㄊㄧㄢ ㄓ ㄉㄠˋ ㄧㄝˇ
+B: 功業完成，自己就退下，這是天的道。
+E: When the work is done, to step back oneself: that is the way of heaven.
+N: 遂|ㄙㄨㄟˋ|完成、成就。甲本作「述」。王弼本和郭店竹簡（據2011年《郭店楚墓竹書》整理本）也作「功遂身退」；河上公本作「功成、名遂、身退」，傅奕本作「成名功遂身退」。帛書兩本都沒有提到「名」。|To be accomplished. Usage: copy A has 述. The Wang Bi text and the Guodian slips (2011 edition) also have 功遂身退; the Heshang Gong and Fu Yi texts add 名 "fame", which neither silk copy mentions.
+N: 身退|ㄕㄣ ㄊㄨㄟˋ|自己退下來。「身」是主語，自己、本人，不是第七章「退亓身」那樣的賓語。河上公講成「退身避位」，離開職位；王弼只說「功成則移」。甲本作「身芮」。|Oneself steps back. Usage: 身 is the subject here, not the object as in 退亓身 (chapter 7). Heshang Gong understands giving up one's post; Wang Bi says only "when the work is complete, move on". Copy A has 身芮.
+N: 天之道|ㄊㄧㄢ ㄓ ㄉㄠˋ|天運行的方式。王弼說「四時更運」，四季輪流；河上公說「日中則移，月滿則虧」。|The way heaven works. Usage: Wang Bi thinks of the four seasons taking turns, Heshang Gong of the sun that moves on from noon and the moon that wanes once full.
+C: 不退會怎樣？《淮南子．道應》用吳國作例子：李克說吳國滅亡，是因為「數戰而數勝」，常常打仗，人民疲困；常常得勝，君主驕傲。書中最後引這一句。想爾注舉的是退下的人：「范蠡乘舟去」。
+CE: What if one does not step back? The Huainanzi, "Responses of the Way", takes the state of Wu: Li Ke says that it perished because it "fought often and won often"; the many wars wore out the people, and the many victories made the ruler proud. The book ends with this line. The Xiang'er commentary names one who did step back: "Fan Li went off in a boat."

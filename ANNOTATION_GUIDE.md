@@ -498,6 +498,18 @@ Everything above applies, with the same look and features. Only these things are
 - Repeat marks: 6 玄牝, 縣.
 - 郭店 covers only 2 and the 天地之間 lines of 5 here.
 
+**Chapters 7 to 12** (published 2026-12-31): 25 sentences, 19 disputed. Text settled from 維基文庫, 1980, 2014 and the photographs as above. No character is recovered by 2014 alone, and there is no 疑為誤字.
+- Disputed: 7, 1 of 4 (私). 8, 3 of 4 (上善; 有爭/有靜/不爭; whom the seven lines describe, 善, 予善天). 9, 2 of 4 (持, 盈; 允). 10, 7 of 7 (載營魄 and 一; 摶/專; 鑒/覽; 毋以知; 天門; 毋以知 or 為; who does it). 11, 4 of 4 (當无，有 or 當无有; 有 and 无). 12, 2 of 2 (blind, 行妨; whose belly).
+- 校字: 7 s2 (生), s3 (the extra clause); 9 s1 (㨁), s2 (𢵦); 10 s1 (𥙃), s2 (槫, 存疑); 11 s2 (𡑋, 存疑), s3 (鑿); 12 s1 (a blotted character after 貨, not printed).
+- 7 s3: the scribe wrote 外亓身而身先 by mistake (1980 and 2014). It is clear on the silk, so it is printed and translated, and 字詞 tells the reader how to skip it. Not a 疑為誤字, which is for single characters. (The stray 故 of 51 is not printed: only ink offset shows it, and only 2014 reads it.)
+- 8 s2: 爭 is read 靜 ㄐㄧㄥˋ with copy A and labelled 或通假; 夫唯不爭 at the end speaks for 不爭, and the note says so.
+- 9 允 is read 銳, and 揣 "hammer". 10 follows the silk in 玄監 (鑒, mirror), 槫 (摶) and the second 能毋以知乎.
+- 11 is divided 當亓无，有車之用也 with 2014; 1980 has 當其无有，車之用也. No early commentator says where to pause.
+- Fill, from 甲本: 12 聾.
+- Zhuyin exceptions: 㨁 ㄔˊ, 𢵦 ㄔㄨㄞˇ, 允 ㄖㄨㄟˋ, 亞 ㄨˋ, 爭 (8 s2) ㄐㄧㄥˋ, 戴 ㄗㄞˋ, 𥙃 ㄆㄛˋ, 槫 ㄊㄨㄢˊ, 栝 ㄏㄨㄛˊ, 𡑋 ㄕㄢ, 臘 ㄌㄧㄝˋ, 仿 ㄈㄤˊ, 𦔻 ㄕㄥˋ. No card: 㨁, 𢵦, 𥙃, 槫, 𡑋 (the card shows the word meant).
+- Repeat marks: 8 水.
+- 郭店 covers only 9 here.
+
 ## 12. Making a 老子 batch
 
 What worked for the 德經, about six chapters at a time in silk order, one batch after another. Briefs and scripts: `src/laozi-batch/` (its README explains each file). In 維基文庫 page titles: 王弼 `道德經 (王弼本)`, 河上公 `老子河上公章句/上` (道經) and `/德經`, 想爾注 `老子想爾注`, 傅奕 `道德經古本篇`, 嚴遵 `老子指歸/卷N`, 韓非子 `韓非子/解老` and `/喻老`.

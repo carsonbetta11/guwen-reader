@@ -1,0 +1,558 @@
+{
+ "id": "laozi08",
+ "order": 8,
+ "section": "道經",
+ "title": "上善如水",
+ "title_full": "上善如水（今本第八章）",
+ "title_en": "Goodness and Water",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）、1980年文物出版社《馬王堆漢墓帛書〔壹〕》和2014年中華書局《長沙馬王堆漢墓簡帛集成》逐字對校，有疑問時再看圖版照片。以甲本及想爾注本、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（亞、予、正、无等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。本章乙本沒有需要補的字。「水」字後面有重複號「﹦」，本書把字重寫出來。",
+  "commentary": "河上公《老子章句》、王弼《老子注》、《老子想爾注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《淮南子．原道》，司馬光《道德真經論》：維基文庫。李榮《道德真經註》、蘇轍《道德真經註》、林希逸《道德真經口義》、彭耜《道德真經集註》（引王安石）：漢籍リポジトリ。北大漢簡是北京大學2009年入藏的西漢竹書，從古董市場買回，不是考古發掘所得，來歷不明；本書只轉引別人的介紹作參考，不單獨拿它作根據。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-31"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi08-001",
+   "paragraph": 1,
+   "text": "上善如水。",
+   "chars": [
+    {
+     "c": "上",
+     "zhuyin": "ㄕㄤˋ",
+     "pinyin": "shàng"
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "如",
+     "zhuyin": "ㄖㄨˊ",
+     "pinyin": "rú"
+    },
+    {
+     "c": "水",
+     "zhuyin": "ㄕㄨㄟˇ",
+     "pinyin": "shuǐ"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "最上等的善就像水。",
+   "english": "Goodness at its height is like water.",
+   "notes": [
+    {
+     "term": "上",
+     "zhuyin": "ㄕㄤˋ",
+     "pinyin": "shàng",
+     "gloss": "最高的、上等的，不是「上面」。跟第三十八章「上德」的「上」一樣。",
+     "gloss_en": "Highest, of the top rank; not \"above\". Usage: as in 上德, chapter 38."
+    },
+    {
+     "term": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn",
+     "gloss": "善、好。說的是「善」本身還是善人，見爭議說明。",
+     "gloss_en": "Goodness, what is good. Usage: whether goodness itself or a good person is meant is disputed; see the dispute note."
+    },
+    {
+     "term": "如",
+     "zhuyin": "ㄖㄨˊ",
+     "pinyin": "rú",
+     "gloss": "像。王弼、河上公、傅奕本作「若」，意思一樣；甲本作「治」，兩種整理本都讀作「似」。",
+     "gloss_en": "To be like. Usage: the received texts have 若, with the same meaning; copy A has 治, which both modern editions read as 似."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「上善」是最善的人，還是「善」本身？\n河上公說是人：「上善之人，如水之性。」王安石也說「上善之人若水矣」，因為善「可以繼道而未足以盡道」。唐代李榮說這是「借於水以爲喻」，比喻善人修道。照這樣讀，後面的話也都拿水來說人。\n林希逸說是道理：「上善者至善也。謂世間至善之理，與水一同」。蘇轍也說善本身：道運行而成為善，就像氣運行而生出水，兩者「皆自無而始成形」；叫得出名字的善，沒有比得上這個的，「故曰上善」。\n本書譯作「善」，因為原文只有「上善」，沒有說是人。",
+   "disputed_note_en": "Is 上善 the best kind of person, or goodness itself?\nFor Heshang Gong it is a person: \"People of the highest goodness are like water in nature.\" Wang Anshi (Song) also has \"people of the highest goodness are like water\", because goodness \"can carry on the Way but is not enough to exhaust it\". Li Rong (Tang) says that the text \"borrows water as a comparison\" for good people who practice the Way. Read so, the lines that follow also use water to speak of people.\nFor Lin Xiyi (Song) it is a principle: \"上善 is utmost goodness. It means that the principle of utmost goodness in the world is one with water.\" Su Che (Song) too speaks of goodness itself: the Way moves and becomes goodness, as breath moves and gives birth to water, and both \"first take shape out of nothing\"; of the goodness that can be named none equals this, \"and so it is called the highest goodness\".\nThis book translates \"goodness\", because the text has only 上善 and does not say that it is a person."
+  },
+  {
+   "id": "laozi08-002",
+   "paragraph": 1,
+   "text": "水善利萬物而有爭，居眾人之所亞，故幾於道矣。",
+   "chars": [
+    {
+     "c": "水",
+     "zhuyin": "ㄕㄨㄟˇ",
+     "pinyin": "shuǐ"
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "利",
+     "zhuyin": "ㄌㄧˋ",
+     "pinyin": "lì"
+    },
+    {
+     "c": "萬",
+     "zhuyin": "ㄨㄢˋ",
+     "pinyin": "wàn"
+    },
+    {
+     "c": "物",
+     "zhuyin": "ㄨˋ",
+     "pinyin": "wù",
+     "br": "half"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "爭",
+     "zhuyin": "ㄐㄧㄥˋ",
+     "pinyin": "jìng",
+     "lo": [
+      [
+       "或通假",
+       "靜"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "居",
+     "zhuyin": "ㄐㄩ",
+     "pinyin": "jū"
+    },
+    {
+     "c": "眾",
+     "zhuyin": "ㄓㄨㄥˋ",
+     "pinyin": "zhòng"
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "所",
+     "zhuyin": "ㄙㄨㄛˇ",
+     "pinyin": "suǒ"
+    },
+    {
+     "c": "亞",
+     "zhuyin": "ㄨˋ",
+     "pinyin": "wù",
+     "lo": [
+      [
+       "通假",
+       "惡"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "幾",
+     "zhuyin": "ㄐㄧ",
+     "pinyin": "jī"
+    },
+    {
+     "c": "於",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú"
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "矣",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "水善於使萬物得到好處，而且有一份安靜；它停在眾人厭惡的地方，所以接近道了。",
+   "english": "Water is good at bringing benefit to the ten thousand things, and there is stillness in it; it settles where everyone hates to be, and so it is close to the Way.",
+   "notes": [
+    {
+     "term": "水",
+     "zhuyin": "ㄕㄨㄟˇ",
+     "pinyin": "shuǐ",
+     "gloss": "帛書在上一句的「水」後面加了重複號「﹦」，表示前面的字再讀一次：「上善如水﹦善利萬物」讀成「上善如水。水善利萬物」。甲本也這樣寫。",
+     "gloss_en": "Water. Usage: in the silk the 水 of the sentence before carries the repeat mark ﹦, meaning that the character before it is read again: 上善如水﹦善利萬物 is 上善如水。水善利萬物. Copy A has the mark too."
+    },
+    {
+     "term": "善利",
+     "zhuyin": "ㄕㄢˋ ㄌㄧˋ",
+     "pinyin": "shàn lì",
+     "gloss": "善於使……得到好處。「善」在動詞前面，是「善於」；「利」是動詞，對象是「萬物」。",
+     "gloss_en": "Good at benefiting. Usage: before a verb 善 is \"good at\"; 利 is a verb here, and 萬物 is its object."
+    },
+    {
+     "term": "爭",
+     "zhuyin": "ㄐㄧㄥˋ",
+     "pinyin": "jìng",
+     "gloss": "或通假：爭 → 靜。安靜。本書照甲本讀作「靜」，所以注ㄐㄧㄥˋ；照本字讀ㄓㄥ，是「爭奪」。「靜」以「爭」為聲旁（《說文》：「从青爭聲」），所以可以互相借用。王弼、河上公、傅奕本作「不爭」，想爾注本作「又不爭」，見爭議說明。",
+     "gloss_en": "Possible loan: 爭 → 靜. Stillness. Usage: this book reads 靜 ㄐㄧㄥˋ with copy A; as written it would be ㄓㄥ, \"to contend\". 爭 is the phonetic part of 靜. The Wang Bi, Heshang Gong and Fu Yi texts have 不爭, the Xiang'er text 又不爭; see the dispute note."
+    },
+    {
+     "term": "居",
+     "zhuyin": "ㄐㄩ",
+     "pinyin": "jū",
+     "gloss": "處在、停留在。傅奕本和甲本也作「居」；王弼、河上公本作「處」。",
+     "gloss_en": "To stay in, be at. Usage: Fu Yi's text and copy A also have 居; the Wang Bi and Heshang Gong texts have 處."
+    },
+    {
+     "term": "所亞",
+     "zhuyin": "ㄙㄨㄛˇ ㄨˋ",
+     "pinyin": "suǒ wù",
+     "gloss": "通假：亞 → 惡。厭惡的地方。「所」加動詞，指動作的對象。「惡」以「亞」為聲旁，讀ㄨˋ，不讀ㄧㄚˋ，也不是第二章「醜」的ㄜˋ；用法同第四十二章。甲本和王弼、河上公、傅奕本作「惡」。王弼：「人惡卑也」，人討厭的是低處。",
+     "gloss_en": "Loan character: 亞 → 惡. The place they hate; read ㄨˋ. Usage: 所 before a verb makes \"what one …s\". 亞 is the phonetic part of 惡, as in chapter 42; in chapter 2 it is 惡 ㄜˋ \"ugly\". Copy A and the received texts have 惡. Wang Bi: what people hate is to be low."
+    },
+    {
+     "term": "幾",
+     "zhuyin": "ㄐㄧ",
+     "pinyin": "jī",
+     "gloss": "接近、差不多。讀ㄐㄧ，不讀ㄐㄧˇ。陸德明：「音機。近也。」",
+     "gloss_en": "Close to, almost. Usage: read ㄐㄧ, not ㄐㄧˇ \"how many\"."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "乙本寫「有爭」，甲本寫「有靜」，傳世本寫「不爭」，該怎麼讀？\n第一種讀「有靜」，水有安靜的一面。甲本就這樣寫，乙本的「爭」可以是「靜」的借字。2014年的整理者介紹，北大漢簡（來歷不明）也作「有爭」，它的整理者讀作「有靜」，認為「不爭」是後來誤解而來的。河上公注下一行，也說「水獨靜流居之也」。不過甲本在本章最後一句把「不爭」也寫成「不靜」，可見它的「靜」也可以代表「爭」。\n第二種讀「不爭」，王弼、河上公、傅奕、想爾注本都這樣。想爾注說水「常潤利萬物，終不爭」；李榮說水「决壅任人」，放開或堵住都隨人，道也「大順平等，故言不爭」。本章最後說「夫唯不爭」，「夫唯」通常承接上文說過的話；1980年的整理者因此懷疑今本才對。不過兩本帛書都寫「有」，「有」和「不」的字形也不容易寫混。\n第三種照乙本字面讀「有爭」，「有爭奪」。這和最後一句的「不爭」正相反；本書所引的各家沒有人這樣解釋水。\n2014年的整理者認為現在還不能決定。本書取第一種，因為這樣兩本帛書的「有」都不必改，只把「爭」照甲本讀作「靜」。",
+   "disputed_note_en": "Copy B writes 有爭, copy A 有靜, and the received texts 不爭. How is it to be read?\nThe first reading is 有靜: water has stillness. This is what copy A writes, and the 爭 of copy B can be a loan for 靜. The 2014 edition reports that the Peking University bamboo text (origin unknown) also has 有爭, and that its editors read it as 有靜 and think that 不爭 came from a later misunderstanding. Heshang Gong, on the next line, also says that \"water alone flows there quietly and stays\". But in the last sentence of the chapter copy A writes 不靜 for 不爭 as well, so its 靜 can also stand for 爭.\nThe second reading is 不爭, \"does not contend\", as in the Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts. The Xiang'er commentary says that water \"always moistens and benefits the ten thousand things, and never contends\"; Li Rong (Tang), that water, \"opened or dammed, leaves it to people\", and that the Way too is \"greatly compliant and even, and so it says 'does not contend'\". The chapter ends with 夫唯不爭, and 夫唯 usually takes up something already said; for this reason the editors of 1980 suspected that the received texts are right. But both silk copies have 有, and 有 and 不 are not easily confused in shape.\nThe third takes 有爭 in copy B as written, \"there is contention\". This is the very opposite of 不爭 in the last sentence; none of those quoted in this book explains water in this way.\nThe editors of 2014 think that it cannot be decided yet. This book takes the first, because then the 有 of both silk copies can stay; 爭 is only read as copy A writes it.",
+   "commentary": "為什麼只是「接近」道？王弼說「道無水有，故曰，幾也」：道沒有形體，水有。《淮南子．原道》說有形象的東西「莫尊於水」，沒有比水更尊貴的，但是無形的才是「物之大祖」。",
+   "commentary_en": "Why only \"close to\" the Way? Wang Bi: \"The Way is not there to be seen and water is, and so it says 'close to'.\" The Huainanzi, \"Tracing the Way to Its Source\", says that of all that has a shape \"nothing is more honored than water\", but that it is the formless that is \"the great ancestor of things\"."
+  },
+  {
+   "id": "laozi08-003",
+   "paragraph": 2,
+   "text": "居善地，心善淵，予善天，言善信，正善治，事善能，動善時。",
+   "chars": [
+    {
+     "c": "居",
+     "zhuyin": "ㄐㄩ",
+     "pinyin": "jū"
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "地",
+     "zhuyin": "ㄉㄧˋ",
+     "pinyin": "dì"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "心",
+     "zhuyin": "ㄒㄧㄣ",
+     "pinyin": "xīn"
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "淵",
+     "zhuyin": "ㄩㄢ",
+     "pinyin": "yuān"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "予",
+     "zhuyin": "ㄩˇ",
+     "pinyin": "yǔ"
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "言",
+     "zhuyin": "ㄧㄢˊ",
+     "pinyin": "yán"
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "信",
+     "zhuyin": "ㄒㄧㄣˋ",
+     "pinyin": "xìn"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "正",
+     "zhuyin": "ㄓㄥˋ",
+     "pinyin": "zhèng",
+     "lo": [
+      [
+       "古今字",
+       "政"
+      ]
+     ]
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "治",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "事",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "能",
+     "zhuyin": "ㄋㄥˊ",
+     "pinyin": "néng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "動",
+     "zhuyin": "ㄉㄨㄥˋ",
+     "pinyin": "dòng"
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "時",
+     "zhuyin": "ㄕˊ",
+     "pinyin": "shí"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "居處，好在像地；心，好在像深淵；給予，好在像天；說話，好在誠信；為政，好在治理得有條理；做事，好在有才能；行動，好在合時機。",
+   "english": "In dwelling, what is good is to be like the ground; in the heart, like the deep pool; in giving, like heaven; in speech, what is good is to be true; in governing, order; in work, ability; in moving, the right time.",
+   "notes": [
+    {
+     "term": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn",
+     "gloss": "好。七行都是「某事，善在某處」；「善」怎麼講，見爭議說明。譯文前三行加了「像」，是本書的理解。",
+     "gloss_en": "Good. Usage: each of the seven lines names a thing and then where its goodness lies; for other ways to take 善 see the dispute note. \"Like\" in the first three lines is this book's understanding."
+    },
+    {
+     "term": "淵",
+     "zhuyin": "ㄩㄢ",
+     "pinyin": "yuān",
+     "gloss": "深水。河上公說「水深空虛，淵深清明」。",
+     "gloss_en": "A deep pool. Usage: Heshang Gong speaks of deep water as empty and clear."
+    },
+    {
+     "term": "予善天",
+     "zhuyin": "ㄩˇ ㄕㄢˋ ㄊㄧㄢ",
+     "pinyin": "yǔ shàn tiān",
+     "gloss": "給予像天那樣。「予」讀ㄩˇ，「給」，不是「我」（ㄩˊ）；《說文》：「予：推予也」。甲本作「予善信」，漏抄了「天言善」三個字。王弼、河上公、想爾注本作「與善仁」，傅奕本作「與善人」，見爭議說明。",
+     "gloss_en": "In giving, like heaven. Usage: 予 is read ㄩˇ, \"to give\", not ㄩˊ \"I\". Copy A has 予善信, with the three characters 天言善 dropped. The Wang Bi, Heshang Gong and Xiang'er texts have 與善仁, Fu Yi's 與善人; see the dispute note."
+    },
+    {
+     "term": "信",
+     "zhuyin": "ㄒㄧㄣˋ",
+     "pinyin": "xìn",
+     "gloss": "誠實、說話可靠。",
+     "gloss_en": "To be true to one's word."
+    },
+    {
+     "term": "正",
+     "zhuyin": "ㄓㄥˋ",
+     "pinyin": "zhèng",
+     "gloss": "古今字：正 → 政。為政、治理。治理就是使人端正，「政」是在「正」上加偏旁的字，跟第五十八章一樣。兩種整理本都讀作「政」。想爾注、傅奕本作「政」；王弼、河上公本作「正」。",
+     "gloss_en": "Older form: 正 → 政. To govern. Usage: to govern is to set right, and 政 is 正 with a part added, as in chapter 58. Both modern editions read 政. The Xiang'er and Fu Yi texts have 政, the Wang Bi and Heshang Gong texts 正."
+    },
+    {
+     "term": "治",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì",
+     "gloss": "治理得好、有條理，和「亂」相反。",
+     "gloss_en": "To be in good order, the opposite of 亂 \"disorder\"."
+    },
+    {
+     "term": "時",
+     "zhuyin": "ㄕˊ",
+     "pinyin": "shí",
+     "gloss": "合適的時候。河上公：「夏散冬凝，應期而動，不失天時。」",
+     "gloss_en": "The right time. Usage: Heshang Gong thinks of water, which melts in summer and freezes in winter, each in its season."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這一句有三個問題：說的是水還是人？「善」怎麼講？「予善天」是什麼意思？\n先說主語。河上公說的是水：「水性善喜於地」，「萬物得水以生」。司馬光、蘇轍也這樣，蘇轍說水「兼七善而無尤」。\n說是人的，王弼把七行和下一句合起來注：「言人皆應於治道也」。林希逸說「此七句皆言有道之士」，當作水的七種善「非老子之本㫖」。想爾注先說水停在低處成為淵，從「與善仁」起說「人當法水」；李榮大多先說水，再說人。\n再說「善」。河上公在第一行講成喜歡；蘇轍把它和後面的字連成一個詞：「善地也」、「善淵也」、「善仁也」，好的地、好的淵、好的仁；林希逸講成做得好：「居之而安也」。\n再說「予善天」。1980年的整理者照字面講，給予要像天那樣平均。2014年的整理者介紹，北大漢簡（來歷不明）和乙本相同。王弼、河上公、想爾注本是「與善仁」，給予要有仁愛；想爾注說「心常樂善仁」。傅奕本的「與善人」，可以講成給予善人。\n原文沒有主語，本書也不加；「善」講成「好在」，七行都通；「予善天」照帛書，依1980年整理本的講法。",
+   "disputed_note_en": "There are three questions. Is this about water or about people? How is 善 to be taken? And what does 予善天 mean?\nFirst, the subject. For Heshang Gong it is water: \"water by nature is fond of the ground\"; \"the ten thousand things get water and so live\". Sima Guang and Su Che (both Song) agree with him that it is water, and Su Che says that it \"has all seven kinds of goodness and is without blame\".\nFor others it is people. Wang Bi comments on the seven lines together with the next sentence: \"this says that people all answer to the way of good order\". Lin Xiyi (Song): \"These seven phrases all speak of one who has the Way\"; to take them as seven kinds of goodness in water is \"not Laozi's original meaning\". The Xiang'er commentary first speaks of water that stops in low places and becomes a pool, and from 與善仁 on says that \"people should take water as their model\". Li Rong (Tang) mostly speaks first of water, then of people.\nNext, 善. In the first line Heshang Gong takes it as \"to be fond of\". Su Che joins it to the word that follows: \"good ground\", \"a good pool\", \"good humaneness\". Lin Xiyi takes it as doing the thing well: \"to be at ease where one dwells\".\nNext, 予善天. The editors of 1980 take it as it stands: one should give evenly, as heaven does. The 2014 edition reports that the Peking University bamboo text (origin unknown) has the same as copy B. The Wang Bi, Heshang Gong and Xiang'er texts have 與善仁, \"in giving, humaneness\"; the Xiang'er commentary says that \"the heart should always delight in goodness and humaneness\". Fu Yi's 與善人 can be taken as \"giving to good people\".\nThe text has no subject, and this book adds none. It takes 善 as \"what is good is\", which works in all seven lines, and keeps the silk's 予善天 as the 1980 edition explains it."
+  },
+  {
+   "id": "laozi08-004",
+   "paragraph": 3,
+   "text": "夫唯不爭，故无尤。",
+   "chars": [
+    {
+     "c": "夫",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "唯",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "爭",
+     "zhuyin": "ㄓㄥ",
+     "pinyin": "zhēng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "lo": [
+      [
+       "異體字",
+       "無"
+      ]
+     ]
+    },
+    {
+     "c": "尤",
+     "zhuyin": "ㄧㄡˊ",
+     "pinyin": "yóu"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "正因為不爭奪，所以不會招來責怪。",
+   "english": "Just because there is no contending, there is no blame.",
+   "notes": [
+    {
+     "term": "夫唯",
+     "zhuyin": "ㄈㄨˊ ㄨㄟˊ",
+     "pinyin": "fú wéi",
+     "gloss": "正因為。跟後面的「故」（所以）配合。「夫」讀ㄈㄨˊ，不讀ㄈㄨ。想爾注把「唯」講成「獨」，只有。",
+     "gloss_en": "Just because. Usage: pairs with 故 \"so\". 夫 is read ㄈㄨˊ. The Xiang'er commentary takes 唯 as \"only\"."
+    },
+    {
+     "term": "爭",
+     "zhuyin": "ㄓㄥ",
+     "pinyin": "zhēng",
+     "gloss": "爭奪。甲本寫作「靜」，也讀作「爭」，跟第二句的「爭」讀作「靜」方向相反。",
+     "gloss_en": "To contend. Usage: copy A writes 靜 and means 爭, the reverse of what we read in sentence 2."
+    },
+    {
+     "term": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "gloss": "異體字：无 → 無。沒有。",
+     "gloss_en": "Variant form: 无 → 無. To have no."
+    },
+    {
+     "term": "尤",
+     "zhuyin": "ㄧㄡˊ",
+     "pinyin": "yóu",
+     "gloss": "責怪；也可以是過失。河上公說天下沒有「怨尤水者」，司馬光說「何過之有」。想爾注不同：「尤，大也」，不爭就不會遇到「大害」。",
+     "gloss_en": "Blame; it can also be \"fault\". Usage: Heshang Gong has \"no one resents or blames water\", Sima Guang (Song) \"what fault could there be?\". The Xiang'er commentary differs: 尤 is \"great\", and not contending one meets no great harm."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "不爭為什麼就不受責怪？蘇轍說，「有善而不免於人非者，以其爭也」：有好處還被人批評，是因為拿它去爭。",
+   "commentary_en": "Why does not contending keep blame away? Su Che (Song): \"When there is goodness and yet people still find fault, it is because of contending\": the goodness has been used to compete."
+  }
+ ],
+ "paragraph_count": 3
+}

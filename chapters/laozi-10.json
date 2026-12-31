@@ -1,0 +1,808 @@
+{
+ "id": "laozi10",
+ "order": 10,
+ "section": "道經",
+ "title": "戴營𥙃抱一",
+ "title_full": "戴營𥙃抱一（今本第十章）",
+ "title_en": "Six Questions",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）、1980年文物出版社《馬王堆漢墓帛書〔壹〕》和2014年中華書局《長沙馬王堆漢墓簡帛集成》逐字對校，有疑問時再看圖版照片。以甲本及想爾注本、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（戴、𥙃、槫、脩、監、栝、胃等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。本章乙本沒有需要補的字。",
+  "commentary": "河上公《老子章句》、王弼《老子注》、《老子想爾注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《莊子．庚桑楚》、《淮南子》的〈道應〉和〈脩務〉、《楚辭．遠遊》，司馬光《道德真經論》：維基文庫。李榮《道德真經註》、蘇轍《道德真經註》、林希逸《道德真經口義》、彭耜《道德真經集註》（引王安石）：漢籍リポジトリ。高亨、裘錫圭的意見由2014年整理本轉引。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-31"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi10-001",
+   "paragraph": 1,
+   "text": "戴營𥙃抱一，能毋離乎？",
+   "chars": [
+    {
+     "c": "戴",
+     "zhuyin": "ㄗㄞˋ",
+     "pinyin": "zài",
+     "lo": [
+      [
+       "通假",
+       "載"
+      ]
+     ]
+    },
+    {
+     "c": "營",
+     "zhuyin": "ㄧㄥˊ",
+     "pinyin": "yíng"
+    },
+    {
+     "c": "𥙃",
+     "zhuyin": "ㄆㄛˋ",
+     "pinyin": "pò",
+     "lo": [
+      [
+       "通假",
+       "魄"
+      ]
+     ]
+    },
+    {
+     "c": "抱",
+     "zhuyin": "ㄅㄠˋ",
+     "pinyin": "bào"
+    },
+    {
+     "c": "一",
+     "zhuyin": "ㄧ",
+     "pinyin": "yī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "能",
+     "zhuyin": "ㄋㄥˊ",
+     "pinyin": "néng"
+    },
+    {
+     "c": "毋",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "離",
+     "zhuyin": "ㄌㄧˊ",
+     "pinyin": "lí"
+    },
+    {
+     "c": "乎",
+     "zhuyin": "ㄏㄨ",
+     "pinyin": "hū"
+    },
+    {
+     "c": "？",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "載著魂魄，抱住「一」，能夠不分離嗎？",
+   "english": "Carrying the souls, the bright and the dark, and holding the One in the arms: is it possible never to part?",
+   "notes": [
+    {
+     "term": "戴",
+     "zhuyin": "ㄗㄞˋ",
+     "pinyin": "zài",
+     "gloss": "通假：戴 → 載。承載、裝著。讀ㄗㄞˋ，不讀ㄉㄞˋ。「戴」是頂在頭上；兩字聲旁相同，《說文》都說「𢦔聲」。兩種整理本都讀作「載」，王弼、河上公、傅奕本也作「載」。甲本這裡殘缺。也有別的講法，見爭議說明。",
+     "gloss_en": "Loan character: 戴 → 載. To carry; read ㄗㄞˋ, not ㄉㄞˋ. Usage: 戴 \"to wear on the head\" and 載 have the same phonetic part. Both modern editions read 載, which the received texts have. Copy A is lost here. For other explanations see the dispute note."
+    },
+    {
+     "term": "營𥙃",
+     "zhuyin": "ㄧㄥˊ ㄆㄛˋ",
+     "pinyin": "yíng pò",
+     "gloss": "通假：𥙃 → 魄。魂和魄，人身上的兩種精神。河上公：「營魄，魂魄也。」「𥙃」由「礻」和「白」組成，教育部辭典沒有；「魄」也以「白」為聲旁，讀ㄆㄛˋ。兩種整理本都讀作「魄」，王弼、河上公、傅奕本作「魄」。",
+     "gloss_en": "Loan character: 𥙃 → 魄. The hun and po, the two kinds of soul in a person. Usage: 𥙃 is made of 礻 and 白 and is not in the dictionary; 白 is also the phonetic part of 魄, which both modern editions read and the received texts have. \"Bright and dark\" in the translation stands for hun and po."
+    },
+    {
+     "term": "一",
+     "zhuyin": "ㄧ",
+     "pinyin": "yī",
+     "gloss": "「一」是什麼，見爭議說明。第三十九章有「得一」。",
+     "gloss_en": "The One. Usage: what it is, is disputed; see the dispute note. Chapter 39 speaks of \"getting the One\"."
+    },
+    {
+     "term": "毋",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "gloss": "不。王弼、河上公、傅奕本作「無」。「能毋……乎」是「能夠不……嗎」；這一段六句都用「能……乎」發問，沒有說問的是誰。",
+     "gloss_en": "Not. Usage: the received texts have 無. The six sentences of this stanza all ask 能 … 乎, \"can it be that …?\", and do not say who is asked."
+    },
+    {
+     "term": "離",
+     "zhuyin": "ㄌㄧˊ",
+     "pinyin": "lí",
+     "gloss": "分開、離開。照教育部讀ㄌㄧˊ；陸德明音「力智反」，就是ㄌㄧˋ。",
+     "gloss_en": "To part, leave. Usage: read ㄌㄧˊ, as in the dictionary; Lu Deming has ㄌㄧˋ."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這裡有三個問題：「載」是什麼意思？「營魄」和「一」是什麼？不分離的是什麼和什麼？\n河上公說營魄是魂魄，「人載魂魄之上得以生」，人乘載在魂魄上面，才能活著；「一者，道始所生，太和之精氣也」，不分離是使「一」「不離於身」。《楚辭．遠遊》有「載營魄而登霞兮」，說的是帶著魂魄升上高空。\n王弼說「載，猶處也」，住在那裡；「營魄」是「人之常居處」，像一所房子；「一」是「人之真」。人住在這裡，抱住「一」，常常不離開，萬物就自己歸服。\n想爾注把「魄」講成「白」，是精；「身為精車，精落故當載營之」。「一者，道也」，不在身上的某一處；遵守道誡，「即為守一矣」。李榮說「載運也，營護也」，兩個字都是動詞。\n蘇轍和林希逸說的是「魄」和「神」或「魂」的關係。蘇轍說聖人是神載魄，眾人是魄載神，抱一是「使兩者不相離」；林希逸說「營，魂也」，兩者合一，不分成兩個。\n《莊子．庚桑楚》裡，老子講養生，問「能抱一乎？能勿失乎？」照這段話看，不離就是不失去「一」。\n本書「營魄」依河上公，「載」照《楚辭》講成帶著；和什麼不分離，原文沒有說，譯文也不說。",
+   "disputed_note_en": "There are three questions. What does 載 mean? What are 營魄 and \"the One\"? And what is not to part from what?\nFor Heshang Gong 營魄 is the hun and po, and \"people ride upon the hun and po and so can live\". \"The One is what the Way first gave birth to, the essential breath of great harmony\", and not parting means that the One is \"not to leave the body\". The Songs of Chu, \"Far Roaming\", has \"carrying the 營魄 I climb the rosy clouds\", of one who rises to the heights with his souls.\nWang Bi: \"載 is like 'to stay in'\"; the 營魄 is \"the place where a person always lives\", like a house, and the One is \"what is genuine in a person\". If one lives there, embraces the One and never leaves, the ten thousand things come of themselves as guests.\nThe Xiang'er commentary explains 魄 as 白 \"white\", the essence. \"The body is the carriage of the essence; the essence falls away, and so one must carry it and tend it.\" \"The One is the Way\", and it is not at any one place in the body; to keep the Way's precepts \"is to keep the One\". Li Rong (Tang): \"載 is to transport, 營 is to protect\", so that both are verbs.\nSu Che and Lin Xiyi (both Song) speak of how the po stands to the spirit or the hun. Su Che says that in the sage the spirit carries the po, in ordinary people the po carries the spirit, and that embracing the One \"keeps the two from parting\". For Lin Xiyi \"營 is the hun\", and the two should be joined as one, not divided into two.\nIn the Zhuangzi, \"Gengsang Chu\", Laozi speaks of guarding life and asks: \"Can you embrace the One? Can you not lose it?\" By that passage, not to part is not to lose the One.\nThis book follows Heshang Gong on 營魄 and takes 載 as \"to carry\", as in the Songs of Chu. What is not to be parted from the text does not say, and neither do the translations.",
+   "textual_note": "𥙃。維基文庫漏了這個字；1980年和2014年整理本都作「𥙃」（礻旁加「白」），讀作「魄」。帛書照片上可以看出「𥙃」。",
+   "textual_note_en": "Reading: 𥙃. Wikisource leaves this character out; the 1980 and 2014 editions both have 𥙃, 礻 with 白, and read it as 魄. It can be made out on the silk photograph."
+  },
+  {
+   "id": "laozi10-002",
+   "paragraph": 1,
+   "text": "槫氣至柔，能嬰兒乎？",
+   "chars": [
+    {
+     "c": "槫",
+     "zhuyin": "ㄊㄨㄢˊ",
+     "pinyin": "tuán",
+     "lo": [
+      [
+       "或通假",
+       "摶"
+      ]
+     ]
+    },
+    {
+     "c": "氣",
+     "zhuyin": "ㄑㄧˋ",
+     "pinyin": "qì"
+    },
+    {
+     "c": "至",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì",
+     "lo": [
+      [
+       "通假",
+       "致"
+      ]
+     ]
+    },
+    {
+     "c": "柔",
+     "zhuyin": "ㄖㄡˊ",
+     "pinyin": "róu"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "能",
+     "zhuyin": "ㄋㄥˊ",
+     "pinyin": "néng"
+    },
+    {
+     "c": "嬰",
+     "zhuyin": "ㄧㄥ",
+     "pinyin": "yīng"
+    },
+    {
+     "c": "兒",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "乎",
+     "zhuyin": "ㄏㄨ",
+     "pinyin": "hū"
+    },
+    {
+     "c": "？",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "把氣聚攏起來，做到最柔軟，能夠像嬰兒那樣嗎？",
+   "english": "Gathering in the breath until it is utterly soft: is it possible to be a baby?",
+   "notes": [
+    {
+     "term": "槫",
+     "zhuyin": "ㄊㄨㄢˊ",
+     "pinyin": "tuán",
+     "gloss": "或通假：槫 → 摶。聚攏，像把東西捏成一團。讀ㄊㄨㄢˊ。《說文》：「摶：圜也。从手專聲。」兩種整理本都讀作「摶」。王弼、河上公、傅奕本和《淮南子．道應》作「專」（ㄓㄨㄢ），見爭議說明。教育部辭典沒有「槫」。甲本這裡殘缺。",
+     "gloss_en": "Possible loan: 槫 → 摶. To gather, as one presses something into a ball; read ㄊㄨㄢˊ. Usage: both modern editions read 摶, which shares the phonetic part 專. The received texts and the Huainanzi have 專 (ㄓㄨㄢ); see the dispute note. The dictionary does not list 槫. Copy A is lost here."
+    },
+    {
+     "term": "氣",
+     "zhuyin": "ㄑㄧˋ",
+     "pinyin": "qì",
+     "gloss": "氣息，人身上使人活著的氣。河上公說是「精氣」，王弼說是「自然之氣」。",
+     "gloss_en": "Breath, the vital breath in the body. Usage: \"essential breath\" for Heshang Gong, \"the breath that is so of itself\" for Wang Bi."
+    },
+    {
+     "term": "至",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì",
+     "gloss": "通假：至 → 致。使它達到、推到極點。王弼：「致，極也」。王弼、河上公、傅奕本作「致」；《淮南子．道應》也作「至」。照本字講成「最」，意思也接近。",
+     "gloss_en": "Loan character: 至 → 致. To bring to the utmost. Usage: the received texts have 致; the Huainanzi also has 至. Taken as written, \"most\", it comes to much the same."
+    },
+    {
+     "term": "嬰兒",
+     "zhuyin": "ㄧㄥ ㄦˊ",
+     "pinyin": "yīng ér",
+     "gloss": "這裡當動詞用：像嬰兒那樣。傅奕本和《淮南子．道應》作「能如嬰兒乎」，多一個「如」字。",
+     "gloss_en": "Baby; used here as a verb, \"to be a baby, be like one\". Usage: Fu Yi's text and the Huainanzi add 如 \"like\"."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "是「摶氣」還是「專氣」？\n讀「摶」，是把氣聚合在一起。帛書寫「槫」，1980年和2014年的整理者都這樣讀。\n讀「專」，傳世本和《淮南子．道應》都是這個字，但各家講法不同。王弼說「專，任也」，任由自然的氣，不加干涉，方向和「聚」不同。河上公說「專守精氣使不亂」，是專心守住。李榮說「一身心則純和不散，專氣也」，跟「聚」的意思相近。蘇轍說，精神安定，「氣不妄作」，就是專氣。\n本書依兩種整理本讀「摶」，因為帛書寫的是「槫」。",
+   "disputed_note_en": "Is it 摶氣 \"to gather the breath\", or 專氣?\nWith 摶 the breath is brought together. The silk writes 槫, and the editors of 1980 and of 2014 both read it so.\n專 is the word in the received texts and in the Huainanzi, \"Responses of the Way\", but it is explained in different ways. Wang Bi: \"專 is to give free rein\": one leaves the natural breath to itself and does not interfere, which is a different direction from \"gathering\". Heshang Gong: \"guard the essential breath with undivided care, so that it is not disordered\". Li Rong (Tang): \"with body and mind made one, it is pure and harmonious and does not scatter: this is 專氣\", which is close to \"gathering\". Su Che (Song) says that when the spirit is well ordered \"the breath does not act wildly\", and this is 專氣.\nThis book reads 摶 with the two modern editions, because the silk writes 槫.",
+   "commentary": "嬰兒好在哪裡？王弼說「無所欲」，河上公說「內無思慮，外無政事」。《莊子．庚桑楚》裡老子也問「能兒子乎」，嬰兒整天號哭，卻「不嚘，和之至也」，氣不堵塞，因為和到了極點。《淮南子．道應》引上一句和這一句，配的是顏回「坐忘」的故事：他忘了禮樂，忘了仁義，最後「離形去知，洞於化通」，忘了身體和知識，和變化相通。",
+   "commentary_en": "What is good about a baby? Wang Bi says that it \"desires nothing\", Heshang Gong that \"within it has no thoughts or worries, without it has no affairs of state\". In the Zhuangzi, \"Gengsang Chu\", Laozi also asks \"Can you be a baby?\": it cries all day and its breath does not catch, because its harmony is at the utmost. The Huainanzi, \"Responses of the Way\", quotes the sentence before and this one for the story of Yan Hui, who \"sat and forgot\": he forgot ritual and music, then humaneness and rightness, and in the end \"left the body and put away knowing, and passed through into change\".",
+   "textual_note": "槫。維基文庫作「專」；1980年和2014年整理本都作「槫」（木旁），讀作「摶」。帛書這裡磨損，照片上不能確定。今從兩種整理本，存疑。",
+   "textual_note_en": "Reading: 槫. Wikisource has 專; the 1980 and 2014 editions both have 槫, with 木 \"wood\", and read it as 摶. The silk is worn here and the photograph does not settle it. We follow the two editions and mark the form uncertain."
+  },
+  {
+   "id": "laozi10-003",
+   "paragraph": 1,
+   "text": "脩除玄監，能毋有疵乎？",
+   "chars": [
+    {
+     "c": "脩",
+     "zhuyin": "ㄒㄧㄡ",
+     "pinyin": "xiū",
+     "lo": [
+      [
+       "或通假",
+       "修"
+      ]
+     ]
+    },
+    {
+     "c": "除",
+     "zhuyin": "ㄔㄨˊ",
+     "pinyin": "chú"
+    },
+    {
+     "c": "玄",
+     "zhuyin": "ㄒㄩㄢˊ",
+     "pinyin": "xuán"
+    },
+    {
+     "c": "監",
+     "zhuyin": "ㄐㄧㄢˋ",
+     "pinyin": "jiàn",
+     "lo": [
+      [
+       "古今字",
+       "鑒"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "能",
+     "zhuyin": "ㄋㄥˊ",
+     "pinyin": "néng"
+    },
+    {
+     "c": "毋",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "疵",
+     "zhuyin": "ㄘ",
+     "pinyin": "cī"
+    },
+    {
+     "c": "乎",
+     "zhuyin": "ㄏㄨ",
+     "pinyin": "hū"
+    },
+    {
+     "c": "？",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "清掃幽深的鏡子，能夠沒有一點瑕疵嗎？",
+   "english": "Sweeping clean the dark mirror: is it possible for no flaw to be left?",
+   "notes": [
+    {
+     "term": "脩除",
+     "zhuyin": "ㄒㄧㄡ ㄔㄨˊ",
+     "pinyin": "xiū chú",
+     "gloss": "或通假：脩 → 修。打掃、清除乾淨。2014年的整理者依裘錫圭的意見讀作「修」，「修除」是古代表示清潔、整治的說法。教育部「脩」有「打掃、洗滌」一義。1980年的整理者讀作「滌」；王弼、河上公、傅奕本作「滌除」，大意相同。甲本也作「脩」。",
+     "gloss_en": "Possible loan: 脩 → 修. To sweep and clear away. Usage: the 2014 edition, following Qiu Xigui, reads 修除, an old expression for cleaning. The dictionary lists \"to sweep, wash\" under 脩. The 1980 edition reads 滌 \"to wash\", which the received texts have; the sense is much the same. Copy A also has 脩."
+    },
+    {
+     "term": "玄",
+     "zhuyin": "ㄒㄩㄢˊ",
+     "pinyin": "xuán",
+     "gloss": "幽深、看不清楚。《說文》：「玄：幽遠也。」",
+     "gloss_en": "Dark, deep. Usage: as in chapters 1 and 6."
+    },
+    {
+     "term": "監",
+     "zhuyin": "ㄐㄧㄢˋ",
+     "pinyin": "jiàn",
+     "gloss": "古今字：監 → 鑒。鏡子。讀ㄐㄧㄢˋ，不讀ㄐㄧㄢ。古人用盆裝水照臉；2014年的整理者認為「監」就是「鑒」最初的寫法。兩種整理本都讀作「鑒」。甲本作「藍」；王弼、河上公、傅奕本作「覽」，見爭議說明。",
+     "gloss_en": "Older form: 監 → 鑒. Mirror; read ㄐㄧㄢˋ, not ㄐㄧㄢ. Usage: people once looked at themselves in a basin of water, and the 2014 edition takes 監 as the first form of 鑒. Both modern editions read 鑒. Copy A has 藍; the received texts have 覽. See the dispute note."
+    },
+    {
+     "term": "疵",
+     "zhuyin": "ㄘ",
+     "pinyin": "cī",
+     "gloss": "毛病、斑點。《說文》：「疵：病也。」",
+     "gloss_en": "Flaw, blemish."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "是「玄鑒」（鏡子）還是「玄覽」（觀看）？\n讀「鑒」：鏡子比喻心，掃乾淨才照得清楚。《淮南子．脩務》說「執玄鑒於心，照物明白」，正好有「玄鑒」這個詞。據2014年整理本的介紹，高亨在帛書出土以前，就認為「覽」應該讀作「鑒」。唐代李榮的本子作「玄覽」，也用鏡子來比喻：「内外圓靜，同水鏡之清凝」。\n讀「覽」：王弼、河上公、傅奕和想爾注本都是這個字。王弼說「玄，物之極也」，清除邪飾，「至於極覽」，看到最深的地方。河上公說「心居玄冥之處，覽知萬事，故謂之玄覽也」。想爾注說「覽，廣也」。王安石說是「觀妙」，又比作「如月之明，如珠之瑩」。「覽」和「鑒」都以「監」為聲旁，所以單看帛書的「監」，兩個字都可以代表。\n本書依兩種整理本讀「鑒」，因為帛書寫的是「監」，《淮南子》又有同樣的詞。",
+   "disputed_note_en": "Is it 玄鑒 \"dark mirror\" or 玄覽 \"dark viewing\"?\nAs 鑒: the mirror is a figure for the heart, which reflects clearly only when it has been swept clean. The Huainanzi, \"On Striving\", has this very term: \"hold the dark mirror in the heart, and it lights up things bright and clear\". The 2014 edition reports that Gao Heng had already read 覽 as 鑒 before the silk was found. Li Rong (Tang), whose text has 玄覽, also uses the image of a mirror: \"within and without round and still, like the clear calm of a mirror of water\".\nAs 覽: this is the word in the Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts. Wang Bi: \"玄 is the ultimate of things\"; one clears away false ornament and \"reaches the ultimate view\". Heshang Gong: \"The heart dwells in the dark and hidden and views and knows the ten thousand affairs; so it is called dark viewing.\" The Xiang'er commentary: \"覽 is wide.\" Wang Anshi (Song) explains it as \"viewing the subtle\", and compares it to something \"bright as the moon, lustrous as a pearl\". Both 覽 and 鑒 have 監 as their phonetic part, so that 監 on the silk could by itself stand for either.\nThis book reads 鑒 with the two modern editions, because the silk writes 監 and the Huainanzi has the same term."
+  },
+  {
+   "id": "laozi10-004",
+   "paragraph": 1,
+   "text": "愛民栝國，能毋以知乎？",
+   "chars": [
+    {
+     "c": "愛",
+     "zhuyin": "ㄞˋ",
+     "pinyin": "ài"
+    },
+    {
+     "c": "民",
+     "zhuyin": "ㄇㄧㄣˊ",
+     "pinyin": "mín"
+    },
+    {
+     "c": "栝",
+     "zhuyin": "ㄏㄨㄛˊ",
+     "pinyin": "huó",
+     "lo": [
+      [
+       "通假",
+       "活"
+      ]
+     ]
+    },
+    {
+     "c": "國",
+     "zhuyin": "ㄍㄨㄛˊ",
+     "pinyin": "guó"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "能",
+     "zhuyin": "ㄋㄥˊ",
+     "pinyin": "néng"
+    },
+    {
+     "c": "毋",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì",
+     "lo": [
+      [
+       "古今字",
+       "智"
+      ]
+     ]
+    },
+    {
+     "c": "乎",
+     "zhuyin": "ㄏㄨ",
+     "pinyin": "hū"
+    },
+    {
+     "c": "？",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "愛護人民，使國家活下去，能夠不用智巧嗎？",
+   "english": "Loving the people and keeping the state alive: is it possible without the use of cleverness?",
+   "notes": [
+    {
+     "term": "栝",
+     "zhuyin": "ㄏㄨㄛˊ",
+     "pinyin": "huó",
+     "gloss": "通假：栝 → 活。使……活下去，這裡是動詞。讀ㄏㄨㄛˊ，不讀ㄍㄨㄚ。第七十三章也用「栝」寫「活」。兩種整理本都讀作「活」。陸德明在「民治」下說「河上本又作活」，可見古本有這個字；河上公、傅奕本作「愛民治國」，維基文庫的王弼本作「愛國治民」。2014年的整理者不贊成把「栝」看成「治」的誤字。",
+     "gloss_en": "Loan character: 栝 → 活. To keep alive; a verb with an object. Read ㄏㄨㄛˊ, not ㄍㄨㄚ. Usage: chapter 73 has the same spelling. Both modern editions read 活. Lu Deming notes a Heshang Gong text with 活, so that the word was known in old copies; the received texts have 治 \"to govern\" (愛民治國; in the Wang Bi text on Wikisource 愛國治民). The 2014 edition does not accept that 栝 is a slip for 治."
+    },
+    {
+     "term": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "gloss": "用。王弼、河上公本沒有「以」，見爭議說明。",
+     "gloss_en": "To use. Usage: the Wang Bi and Heshang Gong texts do not have it; see the dispute note."
+    },
+    {
+     "term": "知",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì",
+     "gloss": "古今字：知 → 智。智巧。讀ㄓˋ，不讀ㄓ。「智」是從「知」分出來的字。第六十五章「以不知知國」說的也是不用智巧。下面「明白四達」一句的「知」，本書讀ㄓ，是另一個意思。",
+     "gloss_en": "Older form: 知 → 智. Cleverness; read ㄓˋ, not ㄓ. Usage: chapter 65, \"to run a state by not being clever\", has the same thought. The 知 in \"clear and bright\" below we read ㄓ, \"to know\"."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "要做到的是哪一件事？是統治者不用智巧，是人民沒有知識，還是「無為」？\n說統治者不用智巧的：王弼解作「治國無以智，猶棄智也」，用心術求成、用手段查隱情，都是「智」；不用它，人民就不逃避，國家自然安定。他的正文是「能無知乎」，注裡卻說「能無以智乎」。傅奕本作「能無以知乎」。第六十五章也說用不智巧來治國。\n說人民的：想爾注的正文是「愛民治國而無知」，說要教人民知道真的道，「無令知偽道耶知也」。\n說「無為」的：河上公本作「能無為」，注裡說布施恩惠，「無令下知也」，不讓下面的人知道。司馬光的本子也作「無為」，說「任物以能，不勞而成」；蘇轍說「苟其有心，則愛民者適所以害之」。\n本書依王弼的注，因為帛書有「以」字，「不用智巧」最合字面；主語照原文不寫。",
+   "disputed_note_en": "What is it that should be achieved: that the ruler uses no cleverness, that the people have no knowledge, or 無為 \"doing nothing\"?\nThat the ruler uses no cleverness: Wang Bi explains, \"to govern the state without using cleverness is like discarding cleverness\"; to seek success by arts and to seek out what is hidden by calculation is cleverness. Where it is not used, the people do not evade, and the state is in order of itself. His text has 能無知乎, but his comment has 能無以智乎. Fu Yi's text has 能無以知乎. Chapter 65 also speaks of running a state by not being clever.\nOf the people: the Xiang'er text has 愛民治國而無知, and the commentary says that they should be taught to know the true Way, \"not letting them know false ways and crooked knowledge\".\n無為: the Heshang Gong text has 能無為, and his comment says that one spreads kindness \"without letting those below know of it\". Sima Guang's (Song) text has 無為 too: \"employ things by their abilities, and without toil it is done\". Su Che (Song): \"if there is an intent in it, loving the people is just what harms them\".\nThis book follows Wang Bi's comment, because the silk has 以 \"to use\", and \"not using cleverness\" is closest to its words. Like the text, it names no subject."
+  },
+  {
+   "id": "laozi10-005",
+   "paragraph": 1,
+   "text": "天門啟闔，能為雌乎？",
+   "chars": [
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "門",
+     "zhuyin": "ㄇㄣˊ",
+     "pinyin": "mén"
+    },
+    {
+     "c": "啟",
+     "zhuyin": "ㄑㄧˇ",
+     "pinyin": "qǐ"
+    },
+    {
+     "c": "闔",
+     "zhuyin": "ㄏㄜˊ",
+     "pinyin": "hé"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "能",
+     "zhuyin": "ㄋㄥˊ",
+     "pinyin": "néng"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "雌",
+     "zhuyin": "ㄘ",
+     "pinyin": "cī"
+    },
+    {
+     "c": "乎",
+     "zhuyin": "ㄏㄨ",
+     "pinyin": "hū"
+    },
+    {
+     "c": "？",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "天門打開又關上，能夠做雌的一方嗎？",
+   "english": "The gate of heaven opens and closes: is it possible to be the female?",
+   "notes": [
+    {
+     "term": "天門",
+     "zhuyin": "ㄊㄧㄢ ㄇㄣˊ",
+     "pinyin": "tiān mén",
+     "gloss": "天的門戶。指什麼，見爭議說明。",
+     "gloss_en": "The gate of heaven. Usage: what it stands for is disputed; see the dispute note."
+    },
+    {
+     "term": "啟闔",
+     "zhuyin": "ㄑㄧˇ ㄏㄜˊ",
+     "pinyin": "qǐ hé",
+     "gloss": "打開和關上。「闔」本來是門扇，《說文》：「門扇也。一曰閉也。」王弼、河上公本作「開闔」；一般認為漢代人避景帝劉啟的名字，才把「啟」改成「開」。",
+     "gloss_en": "To open and to shut. Usage: 闔 is a door leaf, and also \"to shut\". The Wang Bi and Heshang Gong texts have 開; the usual explanation is that Han copyists avoided 啟, the name of Emperor Jing, Liu Qi."
+    },
+    {
+     "term": "為雌",
+     "zhuyin": "ㄨㄟˊ ㄘ",
+     "pinyin": "wéi cī",
+     "gloss": "做雌性的一方：安靜、柔弱、不搶先。「為」讀ㄨㄟˊ，「做」。王弼：「雌應而不倡」，只回應，不帶頭。林希逸本作「能無雌乎」，意思不同：沒有分別雌雄的心。",
+     "gloss_en": "To be the female: quiet, soft, not taking the lead. Usage: 為 is read ㄨㄟˊ, \"to be, act as\". Wang Bi: the female answers and does not call the tune. Lin Xiyi's (Song) text has 無雌, which he takes differently: without a mind for female and male."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「天門」是什麼？開和關又是什麼？\n說天地和天下的變化：王弼說「天門，天下之所由從也。開闔，治亂之際也」，天下治和亂的關口；蘇轍也說是「治亂廢興所從出也」。王安石說「萬物由是而出，由是而入，故謂之天門」。李榮說「天有四時之門」，開哪一門，就是哪一季的天氣。\n說人的身體：河上公先說天上，「天門謂北極紫微宮」；再說「治身之天門謂鼻孔」，開和關是呼吸。想爾注的正文作「天地開闔」，說是「男女陰陽孔也」。\n早期的旁證是《莊子．庚桑楚》：「天門者，无有也，萬物出乎无有。」萬物由那裡出來，由那裡進去，卻看不見形狀。那一段沒有說到「雌」。\n本書只照字面譯，不指定是哪一種。",
+   "disputed_note_en": "What is the gate of heaven, and what are its opening and closing?\nAs the changes of heaven and of the world: Wang Bi says, \"The gate of heaven is what all under heaven goes by. Opening and closing are the turning points of order and disorder.\" Su Che (Song) too has \"what order and disorder, rise and fall come out of\". Wang Anshi (Song): \"The ten thousand things come out by it and go in by it; so it is called the gate of heaven.\" Li Rong (Tang): \"Heaven has the gates of the four seasons\"; whichever is open, it brings the weather of its season.\nAs the human body: Heshang Gong first speaks of the sky, \"the gate of heaven is the Purple Palace at the north pole\", and then says that \"in governing the body the gate of heaven is the nostrils\"; its opening and closing is breathing. The Xiang'er text has 天地開闔, \"heaven and earth open and close\", and explains it as \"the openings of man and woman, yin and yang\".\nAn early parallel is the Zhuangzi, \"Gengsang Chu\": \"The gate of heaven is what is not there; the ten thousand things come out of what is not there.\" Things come out there and go in there, and no shape is seen. That passage does not speak of the female.\nThis book translates the words as they stand and does not fix on one of these."
+  },
+  {
+   "id": "laozi10-006",
+   "paragraph": 1,
+   "text": "明白四達，能毋以知乎？",
+   "chars": [
+    {
+     "c": "明",
+     "zhuyin": "ㄇㄧㄥˊ",
+     "pinyin": "míng"
+    },
+    {
+     "c": "白",
+     "zhuyin": "ㄅㄞˊ",
+     "pinyin": "bái"
+    },
+    {
+     "c": "四",
+     "zhuyin": "ㄙˋ",
+     "pinyin": "sì"
+    },
+    {
+     "c": "達",
+     "zhuyin": "ㄉㄚˊ",
+     "pinyin": "dá"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "能",
+     "zhuyin": "ㄋㄥˊ",
+     "pinyin": "néng"
+    },
+    {
+     "c": "毋",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "乎",
+     "zhuyin": "ㄏㄨ",
+     "pinyin": "hū"
+    },
+    {
+     "c": "？",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "清楚明亮，通達四方，能夠不憑藉「知道」嗎？",
+   "english": "Clear and bright, reaching out on all four sides: is it possible without the use of knowing?",
+   "notes": [
+    {
+     "term": "明白",
+     "zhuyin": "ㄇㄧㄥˊ ㄅㄞˊ",
+     "pinyin": "míng bái",
+     "gloss": "明亮、清楚，像光照著一樣。河上公：「言達明白，如日月四通」。不是現代的動詞「明白」（懂得）。",
+     "gloss_en": "Clear and bright, like light. Usage: not the modern verb \"to understand\"."
+    },
+    {
+     "term": "四達",
+     "zhuyin": "ㄙˋ ㄉㄚˊ",
+     "pinyin": "sì dá",
+     "gloss": "通到四面八方。王弼說「至明四達，無迷無惑」。",
+     "gloss_en": "To reach in every direction."
+    },
+    {
+     "term": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "gloss": "知道、認識，讀ㄓ。跟上面「愛民栝國」一句的字完全相同，但是2014年的整理者認為那裡是「智巧」，這裡是「知道」。別的讀法見爭議說明。",
+     "gloss_en": "To know; read ㄓ. Usage: the words are the same as in \"loving the people\" above, but the 2014 edition takes 知 there as \"cleverness\" and here as \"knowing\". For other views see the dispute note."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這一句是「以知」、「以為」還是別的？帛書有沒有抄錯？\n照帛書，是不靠「知道」。《淮南子．道應》引作「明白四達。能以無知乎」，也是「知」；用來說明被衣教齧缺：「攝女知，正女度」，收起你的知覺，最後讚他「直實不知」。2014年的整理者根據這個引文，認為「知」不錯。河上公本作「能無知」，但他說的是沒有人能知道它；司馬光說「聰明睿智，守之以愚」；蘇轍說心什麼都知道，「然而未嘗有能知之心也」。\n另一種是「為」。王弼本作「能無為乎」，注說「能無以為乎，則物化矣」；傅奕本作「能無以為乎」；想爾注本作「明白四達而無為」，說「勿敢為惡事也」。1980年的整理者因為前面已經有同樣的「能毋以知乎」，懷疑這裡抄錯，讀成傅奕本的「能無以為」。照這樣讀，六句就沒有重複。甲本這裡殘缺，不能幫助決定。\n本書照帛書，因為「知」有《淮南子》的引文支持。",
+   "disputed_note_en": "Is it 以知 \"use knowing\", 以為 \"act for some end\", or something else? And did the scribe of the silk make a mistake?\nAs the silk has it: not to rely on knowing. The Huainanzi, \"Responses of the Way\", quotes the line as 明白四達。能以無知乎, also with 知. It uses it for the story of how Piyi taught Nie Que: \"Gather in your knowing, straighten your bearing\"; at the end he praises him as \"truly and really not knowing\". On the strength of this quotation the editors of 2014 hold that 知 is right. The Heshang Gong text has 能無知, but he explains that no one is able to know it. Sima Guang (Song): \"keen of ear and eye and wise, and guarding it by being simple\". Su Che (Song) says that the heart knows everything, \"and yet there has never been a heart that is able to know\".\nThe other wording has 為. The Wang Bi text has 能無為乎, with the comment \"if one can do without acting for some end, things will transform\"; Fu Yi's has 能無以為乎; the Xiang'er text has 明白四達而無為, explained as \"not daring to do evil\". Because the same 能毋以知乎 has already come above, the editors of 1980 suspect a copying mistake here and read 能無以為 with Fu Yi. Read so, no two of the six sentences repeat each other. Copy A is lost here and cannot help to decide.\nThis book keeps to the silk, because the quotation in the Huainanzi supports 知."
+  },
+  {
+   "id": "laozi10-007",
+   "paragraph": 2,
+   "text": "生之，畜之；生而弗有，長而弗宰也，是胃玄德。",
+   "chars": [
+    {
+     "c": "生",
+     "zhuyin": "ㄕㄥ",
+     "pinyin": "shēng"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "畜",
+     "zhuyin": "ㄒㄩˋ",
+     "pinyin": "xù"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "生",
+     "zhuyin": "ㄕㄥ",
+     "pinyin": "shēng"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "弗",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "長",
+     "zhuyin": "ㄓㄤˇ",
+     "pinyin": "zhǎng"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "弗",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "宰",
+     "zhuyin": "ㄗㄞˇ",
+     "pinyin": "zǎi"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "lo": [
+      [
+       "通假",
+       "謂"
+      ]
+     ]
+    },
+    {
+     "c": "玄",
+     "zhuyin": "ㄒㄩㄢˊ",
+     "pinyin": "xuán"
+    },
+    {
+     "c": "德",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "使它們生，養育它們；使它們生，卻不占有；把它們養大，卻不當主宰：這叫做玄德，幽深而看不見的德。",
+   "english": "To let them live, to tend them; to let them live and lay no claim to them, to raise them and not be their master: this is what is meant by virtue in the dark.",
+   "notes": [
+    {
+     "term": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "gloss": "它們。前面沒有說指什麼；第五十一章說的是「萬物」，本書也這樣理解。",
+     "gloss_en": "Them. Usage: the text has not said what; in chapter 51 it is the ten thousand things, and we understand the same here."
+    },
+    {
+     "term": "畜",
+     "zhuyin": "ㄒㄩˋ",
+     "pinyin": "xù",
+     "gloss": "養育。讀ㄒㄩˋ，不讀ㄔㄨˋ（牲畜）。",
+     "gloss_en": "To feed and tend. Usage: read ㄒㄩˋ, not ㄔㄨˋ \"livestock\"."
+    },
+    {
+     "term": "弗",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú",
+     "gloss": "不。後面的動詞常省去對象：不占有它們，不主宰它們。王弼、河上公、傅奕本作「不」。",
+     "gloss_en": "Not. Usage: often before a verb whose object is left out. The received texts have 不."
+    },
+    {
+     "term": "長",
+     "zhuyin": "ㄓㄤˇ",
+     "pinyin": "zhǎng",
+     "gloss": "養大、使它長大。讀ㄓㄤˇ，不讀ㄔㄤˊ。司馬光另有講法：「長謂下知有之」，是在上做首領。",
+     "gloss_en": "To raise, make grow; read ㄓㄤˇ, not ㄔㄤˊ. Usage: Sima Guang (Song) takes it as being a leader whom those below know to be there."
+    },
+    {
+     "term": "宰",
+     "zhuyin": "ㄗㄞˇ",
+     "pinyin": "zǎi",
+     "gloss": "主宰、管制。王弼、河上公、傅奕本在這一行前面還有「為而不恃」。乙本沒有；甲本殘缺，2014年的整理者認為空隙也放不下。",
+     "gloss_en": "To be master of, rule. Usage: before this line the received texts also have 為而不恃 \"to act and not lean on it\". Copy B does not have it; copy A is broken here, and the 2014 edition finds the gap too small for it."
+    },
+    {
+     "term": "是胃",
+     "zhuyin": "ㄕˋ ㄨㄟˋ",
+     "pinyin": "shì wèi",
+     "gloss": "通假：胃 → 謂。這叫做。「是」是「這」；「謂」以「胃」為聲旁，同音借用。王弼、河上公、傅奕本作「是謂」。",
+     "gloss_en": "Loan character: 胃 → 謂. This is called. Usage: 是 is \"this\"; 胃 \"stomach\" is the phonetic part of 謂, which the received texts have."
+    },
+    {
+     "term": "玄德",
+     "zhuyin": "ㄒㄩㄢˊ ㄉㄜˊ",
+     "pinyin": "xuán dé",
+     "gloss": "幽深而看不見的德。第五十一章有幾乎一樣的話，第六十五章也有「玄德」。",
+     "gloss_en": "Virtue in the dark, deep and hidden from sight. Usage: chapter 51 has almost the same lines, and the term comes again in chapter 65."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這些事是誰做的？「玄德」是誰的德？\n河上公說是道：「道生萬物而畜養之」，「道長養萬物，不宰割以為器用」；玄德是「道行德，玄冥不可得見」，希望人像道一樣。林希逸說是「造化之間生養萬物」。\n李榮說是聖人：「聖人同道德之生畜」。蘇轍也接著上文的「治身」、「治國」講：「其道既足以生畜萬物」，卻不占有，「雖有大德而物莫之知也」。\n王弼不說是誰。不堵住萬物的源頭，不禁止它們的本性，「物自長足，不吾宰成，有德無主，非玄而何」：有德，卻找不到主人，所以叫「玄」。\n原文沒有主語，本書的譯文也不加。",
+   "disputed_note_en": "Who does these things, and whose is the \"virtue in the dark\"?\nFor Heshang Gong it is the Way: \"The Way gives birth to the ten thousand things and feeds and tends them\"; \"the Way raises the ten thousand things and does not carve them up to make vessels for use\". The virtue is dark because \"the Way practices virtue, dark and hidden, and it cannot be seen\", and people should be like the Way. Lin Xiyi (Song) speaks of \"the ten thousand things being born and nurtured in the course of creation\".\nFor Li Rong (Tang) it is the sage: \"The sage gives life and tends as the Way and virtue do.\" Su Che (Song) also goes on from the governing of self and state above: \"Their Way is enough to give life to the ten thousand things and tend them\", yet they do not possess them, and \"though they have great virtue, things do not know of it\".\nWang Bi names no one. Where the source of things is not blocked and their nature not hindered, \"things grow and suffice of themselves, and it is not I who rule and complete them. There is virtue and no master: what is this, if not dark?\"\nThe text has no subject, and the translations add none."
+  }
+ ],
+ "paragraph_count": 2
+}

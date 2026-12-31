@@ -1,0 +1,575 @@
+{
+ "id": "laozi07",
+ "order": 7,
+ "section": "道經",
+ "title": "天長地久",
+ "title_full": "天長地久（今本第七章）",
+ "title_en": "Lasting and Staying",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）、1980年文物出版社《馬王堆漢墓帛書〔壹〕》和2014年中華書局《長沙馬王堆漢墓簡帛集成》逐字對校，有疑問時再看圖版照片。以甲本及想爾注本、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（亓、无、𦔻、輿等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。本章乙本沒有需要補的字。「外亓身而身先」一行，一般認為是抄寫時重複多出來的，甲本和通行各本都沒有；帛書上字跡清楚，所以照印，並在字詞中說明。",
+  "commentary": "河上公《老子章句》、王弼《老子注》、《老子想爾注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《淮南子．道應》，司馬光《道德真經論》：維基文庫。蘇轍《道德真經註》、林希逸《道德真經口義》：漢籍リポジトリ。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-31"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi07-001",
+   "paragraph": 1,
+   "text": "天長地久。",
+   "chars": [
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "長",
+     "zhuyin": "ㄔㄤˊ",
+     "pinyin": "cháng"
+    },
+    {
+     "c": "地",
+     "zhuyin": "ㄉㄧˋ",
+     "pinyin": "dì"
+    },
+    {
+     "c": "久",
+     "zhuyin": "ㄐㄧㄡˇ",
+     "pinyin": "jiǔ"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "天長存，地久在。",
+   "english": "Heaven lasts; earth stays.",
+   "notes": [
+    {
+     "term": "長、久",
+     "zhuyin": "ㄔㄤˊ ㄐㄧㄡˇ",
+     "pinyin": "cháng jiǔ",
+     "gloss": "兩個字都說時間長遠。《說文》：「長：久遠也」。「長」讀ㄔㄤˊ，不讀ㄓㄤˇ。",
+     "gloss_en": "Both words speak of time: lasting long, staying long. Usage: 長 is read ㄔㄤˊ, not ㄓㄤˇ \"to grow\"."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "天地真的沒有盡頭嗎？蘇轍說，天地再大也「未離於形數」，還是有形體、有數量的東西，所以它們的長久「蓋有量矣」；老子只是舉人看得到的最長久的東西來說。",
+   "commentary_en": "Are heaven and earth really without end? Su Che (Song) says that however great, they \"have not left shape and number behind\", and so their lasting \"has, after all, its measure\"; Laozi only takes the longest-lasting things that people can see."
+  },
+  {
+   "id": "laozi07-002",
+   "paragraph": 1,
+   "text": "天地之所以能長且久者，以亓不自生也，故能長生。",
+   "chars": [
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "地",
+     "zhuyin": "ㄉㄧˋ",
+     "pinyin": "dì"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "所",
+     "zhuyin": "ㄙㄨㄛˇ",
+     "pinyin": "suǒ"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "br": "half"
+    },
+    {
+     "c": "能",
+     "zhuyin": "ㄋㄥˊ",
+     "pinyin": "néng"
+    },
+    {
+     "c": "長",
+     "zhuyin": "ㄔㄤˊ",
+     "pinyin": "cháng"
+    },
+    {
+     "c": "且",
+     "zhuyin": "ㄑㄧㄝˇ",
+     "pinyin": "qiě"
+    },
+    {
+     "c": "久",
+     "zhuyin": "ㄐㄧㄡˇ",
+     "pinyin": "jiǔ"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "自",
+     "zhuyin": "ㄗˋ",
+     "pinyin": "zì"
+    },
+    {
+     "c": "生",
+     "zhuyin": "ㄕㄥ",
+     "pinyin": "shēng"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "能",
+     "zhuyin": "ㄋㄥˊ",
+     "pinyin": "néng"
+    },
+    {
+     "c": "長",
+     "zhuyin": "ㄔㄤˊ",
+     "pinyin": "cháng"
+    },
+    {
+     "c": "生",
+     "zhuyin": "ㄕㄥ",
+     "pinyin": "shēng"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "天地能夠長存又久在的原因，是它們不為自己求生，所以能夠長久生存。",
+   "english": "The reason that heaven and earth can both last and stay is that they do not live for themselves; and so they can live long.",
+   "notes": [
+    {
+     "term": "之所以……者，以……也",
+     "zhuyin": "ㄓ ㄙㄨㄛˇ ㄧˇ ㄓㄜˇ ㄧˇ ㄧㄝˇ",
+     "pinyin": "zhī suǒ yǐ zhě yǐ yě",
+     "gloss": "說明原因的句式：「……的原因，是因為……」。前一個「以」連著「所」，後一個「以」是「因為」。甲本也有「之」；王弼、河上公、傅奕本作「天地所以」。",
+     "gloss_en": "A pattern that gives a reason: \"the reason why … is that …\". Usage: the second 以 is \"because\". Copy A also has 之; the received texts have 天地所以."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。它們，指天地。甲本作「其」。",
+     "gloss_en": "Variant form: 亓 → 其. They, heaven and earth. Usage: copy A has 其."
+    },
+    {
+     "term": "不自生",
+     "zhuyin": "ㄅㄨˋ ㄗˋ ㄕㄥ",
+     "pinyin": "bù zì shēng",
+     "gloss": "不為自己求生。「自」放在動詞前面，意思卻是動詞的對象：生存只為了自己。抄寫的人漏了「生」字，後來補在兩行之間。",
+     "gloss_en": "Not to live for oneself. Usage: 自 \"self\" stands before the verb, but the living is aimed at it. The scribe left out 生 and added it later between the columns."
+    },
+    {
+     "term": "長生",
+     "zhuyin": "ㄔㄤˊ ㄕㄥ",
+     "pinyin": "cháng shēng",
+     "gloss": "長久生存。王弼、河上公、傅奕本也作「長生」；想爾注和司馬光的本子作「長久」。",
+     "gloss_en": "To live long. Usage: the received texts have 長生 too; the Xiang'er and Sima Guang texts have 長久."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "「不自生」是怎樣的？王弼說是不爭：「自生則與物爭，不自生則物歸也。」河上公說是不求：天地「施不求報」，不像人「汲汲求自饒之利，奪人以自與」。司馬光說有血氣的東西「皆營為以求生。惟天地無為而自生」，他說的「自生」是不用力、自然活著，和正文的「自生」意思不同。",
+   "commentary_en": "What is it not to live for oneself? For Wang Bi it is not contending: \"One who lives for self contends with things; one who does not live for self has things come home to him.\" For Heshang Gong it is not seeking: heaven and earth \"give and ask for no return\", unlike people, who are \"ever anxious to seek gain that enriches themselves, robbing others to give to themselves\". Sima Guang (Song) says that all creatures of blood and breath \"strive and act to seek life. Only heaven and earth do nothing and live of themselves\"; his 自生 means living without effort, and is not the 自生 of the text.",
+   "textual_note": "生（不自生）。帛書原來漏寫「生」字，抄寫的人後來補在兩行之間；1980年和2014年整理本都這樣說明。",
+   "textual_note_en": "Reading: 生 (in 不自生). The scribe first left 生 out and then added it between the columns, as the 1980 and 2014 editions both note."
+  },
+  {
+   "id": "laozi07-003",
+   "paragraph": 2,
+   "text": "是以𦔻人退亓身而身先，外亓身而身先，外亓身而身存。",
+   "chars": [
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "𦔻",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng",
+     "lo": [
+      [
+       "異體字",
+       "聖"
+      ]
+     ]
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén",
+     "br": "half"
+    },
+    {
+     "c": "退",
+     "zhuyin": "ㄊㄨㄟˋ",
+     "pinyin": "tuì"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "身",
+     "zhuyin": "ㄕㄣ",
+     "pinyin": "shēn"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "身",
+     "zhuyin": "ㄕㄣ",
+     "pinyin": "shēn"
+    },
+    {
+     "c": "先",
+     "zhuyin": "ㄒㄧㄢ",
+     "pinyin": "xiān"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "外",
+     "zhuyin": "ㄨㄞˋ",
+     "pinyin": "wài"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "身",
+     "zhuyin": "ㄕㄣ",
+     "pinyin": "shēn"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "身",
+     "zhuyin": "ㄕㄣ",
+     "pinyin": "shēn"
+    },
+    {
+     "c": "先",
+     "zhuyin": "ㄒㄧㄢ",
+     "pinyin": "xiān"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "外",
+     "zhuyin": "ㄨㄞˋ",
+     "pinyin": "wài"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "身",
+     "zhuyin": "ㄕㄣ",
+     "pinyin": "shēn"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "身",
+     "zhuyin": "ㄕㄣ",
+     "pinyin": "shēn"
+    },
+    {
+     "c": "存",
+     "zhuyin": "ㄘㄨㄣˊ",
+     "pinyin": "cún"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "因此聖人把自己退到後面，自己反而在前面；把自己放在外面，自己反而在前面；把自己放在外面，自己反而保存下來。",
+   "english": "And so the sage draws the self back, and yet the self is in front; sets the self outside, and yet the self is in front; sets the self outside, and yet the self is kept safe.",
+   "notes": [
+    {
+     "term": "外亓身而身先",
+     "zhuyin": "ㄨㄞˋ ㄑㄧˊ ㄕㄣ ㄦˊ ㄕㄣ ㄒㄧㄢ",
+     "pinyin": "wài qí shēn ér shēn xiān",
+     "gloss": "中間這一行一般認為是抄寫時多出來的，想看原來的意思，可以跳過它，只讀「退亓身而身先，外亓身而身存」。甲本和王弼、河上公、傅奕本都沒有這一行。兩種整理本都說是重複誤抄；2014年的整理者指出，多出來的究竟是哪六個字，不能確定。帛書上這些字很清楚，所以本書照印照譯。",
+     "gloss_en": "This middle line is generally held to be a copying slip. To get the sentence that was meant, skip it and read only 退亓身而身先，外亓身而身存: \"draws the self back, and yet the self is in front; sets the self outside, and yet the self is kept safe\". Usage: copy A and the received texts do not have the line. Both modern editions see a repetition; the 2014 edition adds that one cannot say exactly which six characters are the extra ones. The words are clear on the silk, so this book prints and translates them."
+    },
+    {
+     "term": "𦔻人",
+     "zhuyin": "ㄕㄥˋ ㄖㄣˊ",
+     "pinyin": "shèng rén",
+     "gloss": "異體字：𦔻 → 聖。懂得道的最高統治者。說明見第二章。甲本寫作「聲人」；王弼、河上公、傅奕本作「聖人」。",
+     "gloss_en": "Variant form: 𦔻 → 聖. The sage, one who rules by the Way. Usage: see chapter 2. Copy A writes 聲人; the received texts have 聖人."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。他自己的；三個都是。",
+     "gloss_en": "Variant form: 亓 → 其. The sage's own; all three."
+    },
+    {
+     "term": "退亓身",
+     "zhuyin": "ㄊㄨㄟˋ ㄑㄧˊ ㄕㄣ",
+     "pinyin": "tuì qí shēn",
+     "gloss": "讓自己退後。「退」在這裡帶賓語，「使……退」。甲本寫作「芮」，2014年的整理者也讀作「退」。王弼、河上公、傅奕本和《淮南子．道應》作「後其身」。河上公：「先人而後己也。」",
+     "gloss_en": "To make oneself step back. Usage: 退 takes an object here. Copy A writes 芮, which the 2014 edition also reads as 退. The received texts and the Huainanzi have 後其身 \"put oneself behind\"."
+    },
+    {
+     "term": "外亓身",
+     "zhuyin": "ㄨㄞˋ ㄑㄧˊ ㄕㄣ",
+     "pinyin": "wài qí shēn",
+     "gloss": "把自己放在外面，不先顧自己。「外」是動詞。河上公：「薄己而厚人也。」",
+     "gloss_en": "To set oneself outside, not to look to oneself first. Usage: 外 \"outside\" is a verb here."
+    },
+    {
+     "term": "身",
+     "zhuyin": "ㄕㄣ",
+     "pinyin": "shēn",
+     "gloss": "自己、自身。每一行的前一個「身」是動詞的對象，後一個是「先」、「存」的主語。",
+     "gloss_en": "One's own person, the self. Usage: in each line the first 身 is the object of the verb, the second the subject of 先 or 存."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "為什麼反而在前面、反而保存？河上公說是別人的回應：「天下敬之，先以為長」，「百姓愛之如父母」。想爾注說的是求長生的人：不費心求財養身，「不與俗爭，即為後其身也」，因此得到仙壽，就在世俗的人前面了。",
+   "commentary_en": "Why \"in front\" and \"safe\" after all? For Heshang Gong it is how others answer: \"all under heaven respect them and put them first as their leaders\"; \"the people love them like father and mother\". The Xiang'er commentary speaks of those who seek long life: they do not wear out their minds seeking wealth to feed the body; \"not to contend with the common world is to put oneself behind\". So they gain an immortal's years, and are ahead of the common people.",
+   "textual_note": "外亓身而身先。帛書照片上，這六個字和下面的「外亓身而身存」都很清楚；維基文庫、1980年和2014年整理本也都有。兩種整理本認為是抄寫時多出來的，甲本沒有。本書照帛書印出。",
+   "textual_note_en": "Reading: 外亓身而身先. On the silk photograph these six characters and the 外亓身而身存 after them are both clear, and Wikisource and the 1980 and 2014 editions all have them. Both editions hold that the scribe wrote them by mistake; copy A does not have them. We print them as they stand on the silk."
+  },
+  {
+   "id": "laozi07-004",
+   "paragraph": 2,
+   "text": "不以亓无私輿？故能成亓私。",
+   "chars": [
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "lo": [
+      [
+       "異體字",
+       "無"
+      ]
+     ]
+    },
+    {
+     "c": "私",
+     "zhuyin": "ㄙ",
+     "pinyin": "sī"
+    },
+    {
+     "c": "輿",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú",
+     "lo": [
+      [
+       "通假",
+       "歟"
+      ]
+     ]
+    },
+    {
+     "c": "？",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "能",
+     "zhuyin": "ㄋㄥˊ",
+     "pinyin": "néng"
+    },
+    {
+     "c": "成",
+     "zhuyin": "ㄔㄥˊ",
+     "pinyin": "chéng"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "私",
+     "zhuyin": "ㄙ",
+     "pinyin": "sī"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "這不是因為他沒有私心嗎？所以能成就他自己的「私」。",
+   "english": "Is it not because the sage holds nothing as private? And so what is the sage's own can come to completion.",
+   "notes": [
+    {
+     "term": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "gloss": "因為。「不以……輿」是反問，「不是因為……嗎」，等著人回答「是」。王弼、河上公本作「非以其無私邪」；陸德明見到的河上公本「直云：以其無私」，不是問句。",
+     "gloss_en": "Because. Usage: 不以 … 輿 is a question that expects \"yes\". The Wang Bi and Heshang Gong texts have 非以其無私邪; the Heshang Gong text that Lu Deming saw had a plain statement, \"because of having no 私\"."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。他（的），指聖人；兩個都是。",
+     "gloss_en": "Variant form: 亓 → 其. The sage, and the sage's; both."
+    },
+    {
+     "term": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "gloss": "異體字：无 → 無。沒有。",
+     "gloss_en": "Variant form: 无 → 無. To have no."
+    },
+    {
+     "term": "私",
+     "zhuyin": "ㄙ",
+     "pinyin": "sī",
+     "gloss": "屬於自己的、為自己的。前一個是為自己打算的心，後一個是自己得到的，見爭議說明。",
+     "gloss_en": "What is one's own, private. Usage: first the thought of one's own interest, then what comes to oneself; see the dispute note."
+    },
+    {
+     "term": "輿",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú",
+     "gloss": "通假：輿 → 歟。句末疑問語氣詞，「嗎」。「輿」平常是車，這裡是借音，跟第五章「橐籥輿」一樣。甲本也寫「輿」。1980年整理本讀作「與」，是同一個語氣詞。",
+     "gloss_en": "Loan character: 輿 → 歟. A final question particle. Usage: 輿 \"carriage\" is borrowed for its sound, as in chapter 5. Copy A also has 輿. The 1980 edition reads 與, the same particle."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這裡有三個問題：是「私」還是別的字？成就的「私」是什麼？沒有私心，是不是為了得到私利？\n先說文字。乙本、王弼、河上公、傅奕本都是「私」。想爾注本作「以其無屍，故能成其屍」（「屍」就是「尸」）：不照道做的人「身皆屍行耳」，像行走的屍體；得道的人「不行屍行」，所以能成仙。\n再說成就了什麼。王弼說是上一句的結果：「無私者，無為於身也。身先身存，故曰，能成其私也。」河上公說「聖人無私而己自厚」，自己自然豐厚。司馬光分大小：「衆人之私小，聖人之私大」，大到「享祚百世」。\n最後說是不是手段。《淮南子．道應》引這幾句來總結公儀休的故事：他愛吃魚，卻不收人送的魚，因為收了會丟掉相位，不收才能長久有魚吃；書中說他「明於爲人爲己」。這樣看，不求私利正好對自己有利。蘇轍說「彼其無私，非以求成私也」，結果只是自然如此。林希逸說這個「私」是「就身上說來，非公私之私也」，否則就不是「無容心」了。\n本書照帛書的「私」；成就了什麼，依王弼，因為他接著上一句的「身先」、「身存」講。是不是手段，原文沒有說，譯文也不說。",
+   "disputed_note_en": "There are three questions. Is the word 私 \"private\", or another? What is the 私 that is completed? And is having no 私 a means of getting it?\nFirst, the word. Copy B and the Wang Bi, Heshang Gong and Fu Yi texts have 私. The Xiang'er text is different: \"because they have no corpse, they can complete their corpse\". People who do not live by the Way \"are in body all walking corpses\"; those who have the Way \"do not walk the corpse's walk\", and so can become immortals.\nNext, what is completed. For Wang Bi it is the result named in the sentence before: \"To have no 私 is to do nothing for one's own person. The person is in front, the person is preserved; so it is said that they can complete their 私.\" Heshang Gong: \"The sage has no 私, and is amply provided for all the same.\" Sima Guang (Song) distinguishes sizes: \"The 私 of ordinary people is small, the 私 of the sage is great\", so great as to \"enjoy the throne for a hundred generations\".\nLast, whether it is a means. The Huainanzi, \"Responses of the Way\", quotes these lines to sum up a story: Gongyi Xiu loved fish and refused all gifts of fish, because taking them could cost him his post as minister, and only by refusing could he go on having fish to eat. The book says that he \"understood how to act for others and for himself\". Seen so, not seeking one's own interest serves it. Su Che (Song): \"Their having no 私 is not in order to complete their 私\"; it only turns out so. Lin Xiyi (Song) says that this 私 is \"said of one's own person, not the 私 that is opposed to 公 'public'\"; otherwise the sage would not be free of intent.\nThis book keeps the silk's 私. On what is completed it follows Wang Bi, because he explains it by \"in front\" and \"preserved\" in the sentence before. Whether it is a means the text does not say, and neither do the translations."
+  }
+ ],
+ "paragraph_count": 2
+}

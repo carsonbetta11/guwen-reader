@@ -249,6 +249,8 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
 .bkpick button small span+span{margin-left:-.2em}
 /* enlarged text: the subtitle drops under the title rather than run out of the menu */
 :root[data-big] .bkpick :is(h2,li) button{flex-wrap:wrap;position:relative}
+/* the chevron sits outside the flow here, so keep its space clear of the text */
+:root[data-big] .bkpick h2 button{padding-right:36px}
 :root[data-big] .bkpick h2 button svg{position:absolute;right:8px;top:18px}
 /* the narrowest phones: tighten so the subtitle and chevron stay inside the menu */
 @media(max-width:360px){.bkpick h2 button{column-gap:6px}.bkpick small{letter-spacing:0}}

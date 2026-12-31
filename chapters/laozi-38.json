@@ -352,8 +352,8 @@
      "term": "為之",
      "zhuyin": "ㄨㄟˊ ㄓ",
      "pinyin": "wéi zhī",
-     "gloss": "去做、有所作為，和上一句的「无為」相對。「之」不指特定的事。",
-     "gloss_en": "To act, to do something, in contrast to 无為. Usage: 之 is a general object, \"it\"."
+     "gloss": "去做、有所作為，和上一句的「无為」相對。「之」不指特定的事。後面的「而」是「卻」：有所作為，卻不為了什麼；下一句的「而」是「而且」。",
+     "gloss_en": "To act, to do something, in contrast to 无為. Usage: 之 is a general object, \"it\". The 而 that follows is \"yet\" here, but \"and\" in the next sentence."
     },
     {
      "term": "无以為",
@@ -464,8 +464,8 @@
     }
    ],
    "disputed": true,
-   "disputed_note": "各本文字相同，但「為了什麼」講法不同。韓非子說是為了合宜：君臣、父子、朋友各有該盡的本分，「宜而為之」，這是好的理由。王弼說是有了偏向：愛不能普遍，於是「忿枉祐直，助彼攻此」，幫一邊、打一邊。河上公說得最重，是為了自己：「動作以為己，殺人以成威，賊下以自奉也」。嚴遵則稱讚上義之君「威而不暴，和而不淫」，並沒有河上公那種貶意。白話只說「為了什麼」，不替讀者決定是哪一種；從上下文看，義因為有所為，所以比仁低一層。",
-   "disputed_note_en": "The texts agree in wording, but the commentators differ on what the \"something\" is. For Han Feizi it is what is fitting: ruler and minister, father and son, friend and friend each have their proper duties, and one \"acts because it is fitting\", which is a good reason. For Wang Bi it is taking sides: when love cannot reach everyone, people \"are angry at the crooked and protect the straight, help that one and attack this one\". Heshang Gong is the harshest and makes it self-interest: \"he acts for himself, kills people to build up his awe, and harms those below to provide for himself\". Yan Zun, by contrast, praises the ruler of highest rightness as \"awesome but not violent, gentle but not lax\", with none of Heshang Gong's blame. Our 白話 says only \"for something\" and does not decide between them. In context, rightness stands one step below humaneness because it acts for a reason.",
+   "disputed_note": "各本文字相同，但「為了什麼」講法不同。韓非子說是為了合宜：君臣、父子、朋友各有該盡的本分，「宜而為之」，這是好的理由。王弼說是有了偏向：愛不能普遍，於是「忿枉祐直，助彼攻此」，幫一邊、打一邊。河上公說得最重，是為了自己：「動作以為己，殺人以成威，賊下以自奉也」。嚴遵說上義之君「好舉大功，以建鴻號」，要立大功、成大名，又稱讚他「威而不暴，和而不淫」，並沒有河上公那種貶意。白話只說「為了什麼」，不替讀者決定是哪一種；從上下文看，義因為有所為，所以比仁低一層。",
+   "disputed_note_en": "The texts agree in wording, but the commentators differ on what the \"something\" is. For Han Feizi it is what is fitting: ruler and minister, father and son, friend and friend each have their proper duties, and one \"acts because it is fitting\", which is a good reason. For Wang Bi it is taking sides: when love cannot reach everyone, people \"are angry at the crooked and protect the straight, help that one and attack this one\". Heshang Gong is the harshest and makes it self-interest: \"he acts for himself, kills people to build up his awe, and harms those below to provide for himself\". Yan Zun says that the ruler of highest rightness \"loves to undertake great works, so as to build a great name\", and praises that ruler as \"awesome but not violent, gentle but not lax\", with none of Heshang Gong's blame. Our 白話 says only \"for something\" and does not decide between them. In context, rightness stands one step below humaneness because it acts for a reason.",
    "textual_note": "義。維基文庫作「○」（塗去的字），1980年釋文作「德」，注明是「義」的錯字。帛書照片上是「德」字，上面塗了紅色；今據甲本補「義」。",
    "textual_note_en": "Reading: 義. Wikisource has ○ (a cancelled character); the 1980 edition has 德, marked as a slip for 義. The silk photograph shows 德 smeared with red. 義 is supplied from copy A."
   },

@@ -435,8 +435,8 @@
      "term": "塞",
      "zhuyin": "ㄙㄜˋ",
      "pinyin": "sè",
-     "gloss": "堵住。讀ㄙㄜˋ。",
-     "gloss_en": "To stop up, plug. Usage: read ㄙㄜˋ."
+     "gloss": "堵住。讀ㄙㄜˋ。這一句沒有主語，也沒有「如果……就……」：前面兩件事是條件，「冬身不堇」是結果。",
+     "gloss_en": "To stop up, plug. Usage: read ㄙㄜˋ. The sentence has no subject and no word for \"if\": the first two phrases are the condition, 冬身不堇 the result."
     },
     {
      "term": "亓",
@@ -910,8 +910,8 @@
      "term": "毋",
      "zhuyin": "ㄨˊ",
      "pinyin": "wú",
-     "gloss": "不要。甲本也作「毋」；王弼、河上公、嚴遵、傅奕本作「無」。帛書「毋」後面有一個寫壞了又塗去的字，不影響文句。",
-     "gloss_en": "Do not. Usage: copy A also has 毋; the received texts have 無. After 毋 the scribe wrote a malformed character and cancelled it; nothing is missing."
+     "gloss": "不要。也可以理解成結果：這樣做，就不會給自己帶來災禍。甲本也作「毋」；王弼、河上公、嚴遵、傅奕本作「無」。帛書「毋」後面有一個寫壞了又塗去的字，不影響文句。",
+     "gloss_en": "Do not. Usage: it can also be read as the result: and so one brings no calamity on oneself. Copy A also has 毋; the received texts have 無. After 毋 the scribe wrote a malformed character and cancelled it; nothing is missing."
     },
     {
      "term": "遺",
@@ -950,8 +950,8 @@
     }
    ],
    "disputed": true,
-   "disputed_note": "一、「光」和「明」。河上公照修養講：「用其目光於外，視時世之利害。」然後「復當返其光明於內，無使精神洩也」，光是自己的眼光，看完要收回來養神。王弼照治理講：「顯道以去民迷」，用道的光照亮百姓；「復歸其明」他只注「不明察也」，不要過分精明苛察。一個把「明」收回來保住，一個說不要太「明」，方向相反。《淮南子．道應》引這兩句，前面講的是「重生」，看重生命，接近河上公。二、「襲常」和「習常」。帛書兩本、嚴遵、傅奕本作「襲」，因循、承接：跟著常道走。王弼、河上公本作「習」，河上公說「修習常道」，要靠練習。兩字同音，不能斷定是同一個詞的兩種寫法。本書作「襲」；「光」和「明」照字面譯，理解上接近河上公。",
-   "disputed_note_en": "(1) Light and clearness. Heshang Gong explains them by self-care: \"Use the light of the eyes outside, to see what is good and harmful in the times\", and then \"one should turn that light back inside and not let the spirit leak away\". The light is one's own sight, which is to be drawn in again to feed the spirit. Wang Bi explains them by government. On the light: \"Make the Way plain so as to clear away the people's confusion.\" On \"go back to its clearness\" he says only \"it is not sharp scrutiny\": do not be over-sharp and prying. The one draws 明 in and keeps it, the other warns against too much of it, so they pull in opposite directions. The Huainanzi quotes these lines after a story about \"giving weight to life\", which is closer to Heshang Gong. (2) 襲常 and 習常. Both silk copies, Yan Zun and Fu Yi have 襲, \"to follow, carry on\": to go along with the constant. Wang Bi and Heshang Gong have 習; Heshang Gong says \"to cultivate and practice the constant Way\", which takes training. The two characters sound the same today, but it cannot be shown that they are two spellings of one word. This book has 襲; it translates \"light\" and \"clearness\" literally and understands them much as Heshang Gong does.",
+   "disputed_note": "一、「光」和「明」。河上公照修養講：「用其目光於外，視時世之利害。」然後「復當返其光明於內，無使精神洩也」，光是自己的眼光，看完要收回來養神。王弼照治理講：「顯道以去民迷」，用道的光照亮百姓；「復歸其明」他只注「不明察也」，不要過分精明苛察。一個把「明」收回來保住，一個說不要太「明」，方向相反。《淮南子．道應》引這兩句，前面講的是「重生」，看重生命，接近河上公。嚴遵說「復歸其內，神明不耗」，也接近河上公。二、「襲常」和「習常」。帛書兩本、嚴遵、傅奕本作「襲」，因循、承接：跟著常道走。王弼、河上公本作「習」，河上公說「修習常道」，要靠練習。兩字同音，不能斷定是同一個詞的兩種寫法。本書作「襲」；「光」和「明」照字面譯，理解上接近河上公。",
+   "disputed_note_en": "(1) Light and clearness. Heshang Gong explains them by self-care: \"Use the light of the eyes outside, to see what is good and harmful in the times\", and then \"one should turn that light back inside and not let the spirit leak away\". The light is one's own sight, which is to be drawn in again to feed the spirit. Wang Bi explains them by government. On the light: \"Make the Way plain so as to clear away the people's confusion.\" On \"go back to its clearness\" he says only \"it is not sharp scrutiny\": do not be over-sharp and prying. The one draws 明 in and keeps it, the other warns against too much of it, so they pull in opposite directions. The Huainanzi quotes these lines after a story about \"giving weight to life\", which is closer to Heshang Gong. Yan Zun's \"it goes back to what is within, and the spirit-like brightness is not used up\" is also close to Heshang Gong. (2) 襲常 and 習常. Both silk copies, Yan Zun and Fu Yi have 襲, \"to follow, carry on\": to go along with the constant. Wang Bi and Heshang Gong have 習; Heshang Gong says \"to cultivate and practice the constant Way\", which takes training. The two characters sound the same today, but it cannot be shown that they are two spellings of one word. This book has 襲; it translates \"light\" and \"clearness\" literally and understands them much as Heshang Gong does.",
    "textual_note": "「亓光，復歸亓明，毋」、襲。維基文庫和1980年整理本這裡是缺文；2014年的整理者從反印墨跡或殘片讀出，本書從之。",
    "textual_note_en": "Readings: 亓光，復歸亓明，毋 and 襲. Wikisource and the 1980 edition leave gaps here; the 2014 editors read these characters from ink offset or fragments, and we follow them."
   }

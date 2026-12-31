@@ -24,7 +24,7 @@ Wrong = false, or would mislead. Incomplete = nothing false, but something neede
 **Wrong**
 1. 65-001, 爭議 (English): 嚴遵 「非以生知起事」 was rendered "inborn knowledge"; 生知 is verb and object, "give rise to knowing", like 起事, 開世, 導俗 beside it.
 2. 79-003, 爭議: 「早期三家相同：有德的人只看契約合不合」. Only 河上公 says that. 王弼 says something else about 司契. The three agree on 徹 only.
-3. 64-009, 字詞 弗: 「不敢替它們做」, "do it for them". The object left out is the things themselves: act upon them.
+3. 64-009, 字詞 弗: 「不敢替它們做」, "do it for them". The object left out is the things themselves: act upon them. The English translation had the same mistake; the comparison missed that, and the review of the fixes caught it. Counted once, here.
 
 **Incomplete**
 4. 45-005, 爭議: the 呂氏春秋 passage was quoted for "ruler", without the words just before it (有准不以平，有繩不以正), which favor "standard".

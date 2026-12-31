@@ -40,7 +40,7 @@ Chris's own list. None of these has been started or designed.
 ## Small open points
 
 - Changes have been tested only in simulated browsers, never systematically on real phones or tablets, nor in Safari. One thing to look at on an iPhone: the notes panel's scroll bar used to flicker and is now hidden.
-- No human specialist has checked the annotations. They were written by AI, then checked by a separate AI review and by scripts.
+- No human specialist has checked the annotations. They were written by AI, then checked by a separate AI review and by scripts. A blind recheck of 30 random sentences from 老子 38 to 81 (2026-12-31) found 3 with something wrong, all fixed; that rate suggests more in the sentences not checked. Counts, method and limits: `src/laozi-batch/blind-recheck/RESULTS.md`. A full recheck of all 213 sentences has not been done.
 - 郭店 (the oldest 老子 text, partial) now serves as a check on the fills and notes of 40 to 66, from the 2011 edition (done 2026-12-31). It changed no printed character. Do the same from the start in the 道經 chapters it covers (list in guide §11).
 - Shrinking the text slightly so that a line that just misses fitting stays whole: Chris said not yet. Exact line breaks matter little to them; lined-up parallels do matter.
 

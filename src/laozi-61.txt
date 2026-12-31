@@ -70,6 +70,7 @@ N: 者|ㄓㄜˇ|放在主語後面，表示停頓。甲本大國、小國後面�
 N: 并|ㄅㄧㄥˋ|合在一起、全部收進來，讀ㄅㄧㄥˋ。甲本和王弼、河上公、嚴遵、傅奕本都作「兼」，意思相近；《說文》：「兼，并也。」|To bring together, take in all at once; read ㄅㄧㄥˋ. Usage: copy A and the received texts have 兼, which the Shuowen explains by this very word 并.
 N: 畜|ㄒㄩˋ|養育、養護，讀ㄒㄩˋ，不讀ㄔㄨˋ（牲畜）。河上公說「牧畜之」，像放牧一樣養著，語氣比較不客氣。|To feed, rear, look after; read ㄒㄩˋ, not ㄔㄨˋ "livestock". Usage: Heshang Gong says "to herd and rear them", which sounds less gentle.
 N: 人|ㄖㄣˊ|別人、別國的人。兩個「人」都是跟自己相對的別人。|Others, the people of other states; both times.
+N: 不過欲|ㄅㄨˋ ㄍㄨㄛˋ ㄩˋ|只是想要。「不過」是「不超過、只是」，不是「但是」；「欲」管到後面兩個動詞：并、畜／入、事，「人」是「并、畜」和「事」的賓語；「入」是「進去」，不帶賓語。|Want no more than. Usage: 不過 is "no more than", not the modern "but"; 欲 governs both verbs that follow, and 人 is the object of 并, 畜 and 事, but not of 入 "go in".
 N: 事|ㄕˋ|侍奉，是動詞，不是「事情」。「入事」是進到大國裡面去侍奉。河上公：「使為臣僕。」|To serve; a verb, not "affair". Usage: 入事 is to enter the great state's circle and serve it.
 C: 嚴遵設想雙方各要什麼。大國想要的是「不戰而壞人之邑，不攻而降人之城」，不打仗就得到別人的城邑。小國想要的是有靠山：遇到災害，「則大國憂之」；鄰國來犯，「則大國救之」。雙方的願望可以同時實現，下一句就接著這樣說。
 CE: Yan Zun imagines what each side is after. The great state would like to "break others' towns without war and bring down their cities without attack". The small state wants someone to lean on: when disaster strikes, "the great state worries for it"; when a neighbor threatens, "the great state rescues it". The two wishes can come true together, and that is how the next sentence goes on.

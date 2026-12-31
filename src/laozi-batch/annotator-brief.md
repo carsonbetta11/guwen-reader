@@ -20,3 +20,9 @@ A fill's term is the bracket's content exactly as in `T:`, without `/`, `~`, `=`
 
 ## Before you finish
 Build each chapter (no errors), compare its `.han.txt` with the settled characters, and run `check_quotes.py`, `check_loans.py` (0 problems) and `check_zhuyin.py` (deliberate exceptions only). Return a summary under 250 words: sentences and disputed per chapter, zhuyin exceptions, addresses used, open questions.
+
+## Added after the blind recheck of 2026-12-31
+
+- **What the text leaves out (blind recheck, 2026-12-31).** 13 of 66 grammar points a novice needs were visible only in the 白話. For every sentence ask, and say in a 字詞 note when the answer is not obvious: who is the subject; what object is left out after 以, 弗 or a verb; is there an unmarked "if", "yet" or "so"; how far does a word like 欲, 使 or 相 reach; is 可以 "can be used to". Say that something is left out only when it is; otherwise "here we understand …".
+- **Arguing for the chosen reading.** Give the best evidence against it as well, above all in the words next to the quotation. If it cuts both ways, say that it does not decide.
+- **Several commentators.** "They agree" only on the exact point on which each says it. "Follows X" only if the book also has X's grammar; otherwise say which part is taken.

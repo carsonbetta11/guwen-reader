@@ -34,6 +34,7 @@ Chris's own list. None of these has been started or designed.
 - **Perhaps the 論語.**
 - **An introduction to the 老子** (its arrangement, order and title). Chris wants to write this themselves: do not draft it.
 - **A better homepage and an introduction to the whole project.** Chris will add these later. Until then a first-time visitor whose link names no chapter lands on 老子 38 (上德不德), as a stopgap. Chris writes the introductions: do not draft them.
+- **Maybe, low priority** (Chris does not much care about it for now): compare the quoted 王弼, 河上公 and other commentary passages with a second copy, such as an old printing in the 四部叢刊, because our files come from 維基文庫 and may have typing mistakes (perhaps 喻 in 王弼 on 64).
 
 ## Small open points
 

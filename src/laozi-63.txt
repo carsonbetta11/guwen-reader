@@ -43,8 +43,8 @@ N: 乎|ㄏㄨ|在、從，等於「於」，不是句末的疑問詞。甲本和
 N: 亓|ㄑㄧˊ|異體字：亓 → 其。它的。前一個指難事，後一個指大事。|Variant form: 亓 → 其. Its. Usage: the first is of the hard thing, the second of the great one.
 N: 易|ㄧˋ|容易，跟「難」相對。讀ㄧˋ，陸德明音「以豉反」。這裡當名詞，指容易的階段。|Easy; here a noun, the stage at which a thing is still easy. Usage: the opposite of 難.
 N: 細|ㄒㄧˋ|細小，跟「大」相對；這裡指事情剛開始、還很小的時候。|Fine, slight; here the stage at which a thing is still small. Usage: the opposite of 大.
-C: 韓非子說：「有形之類，大必起於小；行久之物，族必起於少。」大的從小的來，多的從少的來，所以要趁細小的時候控制。他舉的例子很有名：「千丈之堤，以螻蟻之穴潰」，千丈長的堤防會因為螻蛄和螞蟻的洞而崩潰。又說扁鵲四次見蔡桓公，病一開始在皮膚，桓公不信；等到病進了骨髓，扁鵲就逃走了，桓公終於病死。〈難三〉則拿這兩句講政治：「明君見小姦於微，故民無大謀」。
-CE: Han Feizi: "Among things that have shape, the great must arise from the small; among things that last, the many must arise from the few." So they are to be mastered while still slight. His example is famous: "A dyke of a thousand fathoms gives way through the holes of mole crickets and ants." He also tells how the physician Bian Que warned Lord Huan of Cai, when the illness was still in the skin; the lord would not believe him, and when it had reached the marrow Bian Que fled and the lord died. The chapter "Objections, Three" applies the lines to politics: "The clear-sighted ruler sees small wickedness while it is faint, and so the people have no great plots."
+C: 韓非子先講下一句「天下之難作於易」的道理：「有形之類，大必起於小；行久之物，族必起於少。」大的從小的來，多的從少的來。由此才推出這一句：「是以欲制物者於其細也」，想控制事物，就要趁它還細小的時候。他舉的例子很有名：「千丈之堤，以螻蟻之穴潰」，千丈長的堤防會因為螻蛄和螞蟻的洞而崩潰。又說扁鵲四次見蔡桓公，病一開始在皮膚，桓公不信；等到病進了骨髓，扁鵲就逃走了，桓公終於病死。〈難三〉則拿這兩句講政治：「明君見小姦於微，故民無大謀」。
+CE: Han Feizi first gives the reason behind the next sentence, "the hard things of the world arise from the easy": "Among things that have shape, the great must arise from the small; among things that last, the many must arise from the few." From this he draws the present one: "And so whoever wants to master things does it while they are slight." His example is famous: "A dyke of a thousand fathoms gives way through the holes of mole crickets and ants." He also tells how the physician Bian Que warned Lord Huan of Cai, when the illness was still in the skin; the lord would not believe him, and when it had reached the marrow Bian Que fled and the lord died. The chapter "Objections, Three" applies the lines to politics: "The clear-sighted ruler sees small wickedness while it is faint, and so the people have no great plots."
 
 ---
 T: 天下之難=作〔於〕易，/天下之大=作〔於細〕。
@@ -77,7 +77,7 @@ T: 夫輕若=〔必寡〕信，/多易=必多難。
 Z: ㄈㄨˊ ㄑㄧㄥ ㄋㄨㄛˋ ㄅㄧˋ ㄍㄨㄚˇ ㄒㄧㄣˋ ㄉㄨㄛ ㄧˋ ㄅㄧˋ ㄉㄨㄛ ㄋㄢˊ
 B: 輕易答應人，一定很少守信用；把很多事看得容易，一定會碰到很多困難。
 E: A yes that comes lightly is sure to be poorly kept; whoever takes much to be easy is sure to meet much that is hard.
-N: 必寡|ㄅㄧˋ ㄍㄨㄚˇ|補字：據王弼本。一定很少。「寡」是少。甲本這裡也殘缺；河上公、嚴遵、傅奕本也有這兩個字。|Supplied from: the Wang Bi text. Sure to be little. Usage: 寡 is "few, little". Copy A is lost here too; the other received texts also have the two characters.
+N: 必寡|ㄅㄧˋ ㄍㄨㄚˇ|補字：據王弼本。一定很少。「寡」是少。甲本這裡也殘缺；河上公、嚴遵、傅奕本也有這兩個字，不過嚴遵、傅奕本前面多一個「者」，乙本的空位放不下。|Supplied from: the Wang Bi text. Sure to be little. Usage: 寡 is "few, little". Copy A is lost here too; the other received texts also have the two characters, but Yan Zun and Fu Yi put 者 before them, for which copy B has no room.
 N: 夫|ㄈㄨˊ|放在句首，引起下文，沒有實在的意思，讀ㄈㄨˊ。|Opening particle, "now". Usage: read ㄈㄨˊ.
 N: 輕|ㄑㄧㄥ|輕易、不慎重，修飾後面的動詞。河上公：「不重言也」，不把說話當一回事。|Lightly, without care. Usage: it modifies the verb that follows.
 N: 若|ㄋㄨㄛˋ|通假：若 → 諾。答應。讀ㄋㄨㄛˋ，不讀ㄖㄨㄛˋ。「若」平常是「好像」、「如果」；「諾」以「若」為聲旁，《說文》：「从言若聲」，所以可以只寫「若」。王弼、河上公、嚴遵、傅奕本都作「諾」；甲本這裡殘缺。|Loan character: 若 → 諾. To say yes, promise. Read ㄋㄨㄛˋ, not ㄖㄨㄛˋ. Usage: 若 "like, if" is the phonetic part of 諾. All the received texts have 諾; copy A is lost here.

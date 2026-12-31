@@ -6,8 +6,8 @@
  "title_full": "天下莫柔弱於水（今本第七十八章）",
  "title_en": "What Water Can Do",
  "source": {
-  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。維基文庫和1980年整理本留作缺文、而2014年整理本從反印墨跡、殘片或殘筆讀出的字，從2014年整理本，並在校字中說明。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（朕、弗、𦔻、訽、胃、亓等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。淺色字是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章「堅強者莫之能」、「也」和「行」據甲本，「而攻」、「先」和「之能」據傅奕本。",
-  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《淮南子．道應》、《莊子．天下》，蘇轍注（焦竑《老子翼》所引）：維基文庫。",
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。維基文庫和1980年整理本留作缺文、而2014年整理本從反印墨跡、殘片或殘筆讀出的字，從2014年整理本，並在校字中說明。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（朕、弗、𦔻、訽、胃、亓等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。淺色字是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章「堅強者莫之能」、「也」和「行」據甲本，「而攻」據王弼本，「先」和「之能」據傅奕本。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《淮南子．道應》、《莊子．天下》，蘇轍注（焦竑《老子翼》所引）：維基文庫。北大漢簡是北京大學2009年入藏的西漢竹書，從古董市場買回，不是考古發掘所得，來歷不明；本書只轉引別人的介紹作參考，不單獨拿它作根據。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-30"
  },
@@ -193,8 +193,8 @@
      "term": "而攻堅強者莫之能先也",
      "zhuyin": "ㄦˊ ㄍㄨㄥ ㄐㄧㄢ ㄑㄧㄤˊ ㄓㄜˇ ㄇㄛˋ ㄓ ㄋㄥˊ ㄒㄧㄢ ㄧㄝˇ",
      "pinyin": "ér gōng jiān qiáng zhě mò zhī néng xiān yě",
-     "gloss": "補字：據甲本。甲本只剩「堅強者莫之能」和「也」，「而攻」、「先」據傅奕本。王弼、河上公、嚴遵、傅奕本句末都沒有「也」；補上「也」以後，比乙本的空隙多一個字，乙本可能沒有這個字，本書仍照規則補。",
-     "gloss_en": "Supplied from: silk copy A. \"Yet for attacking the hard and strong nothing can go ahead of it.\" Usage: copy A keeps only 堅強者莫之能 and 也; 而攻 and 先 come from the Fu Yi text. With 也, which the received texts lack, the fill is one character longer than the gap, so copy B may not have had it; we still supply it by our rule."
+     "gloss": "補字：據甲本。甲本只剩「堅強者莫之能」和「也」，「而攻」據王弼本，「先」據傅奕本。王弼本「先」作「勝」，字數一樣；但是乙本下面說「以亓无以易之也」，和傅奕本的「以其無以易之也」相合，王弼本只作「其無以易之」，所以用傅奕本。王弼、河上公、嚴遵、傅奕本句末都沒有「也」；補上「也」以後，比乙本的空隙多一個字，乙本可能沒有這個字，本書仍照規則補。",
+     "gloss_en": "Supplied from: silk copy A. \"Yet for attacking the hard and strong nothing can go ahead of it.\" Usage: copy A keeps only 堅強者莫之能 and 也; 而攻 comes from the Wang Bi text and 先 from the Fu Yi text. Wang Bi has 勝 \"overcome\" for 先, which would fit the gap as well, but the words that follow in copy B, 以亓无以易之也, agree with Fu Yi (以其無以易之也) and not with Wang Bi (其無以易之). With 也, which the received texts lack, the fill is one character longer than the gap, so copy B may not have had it; we still supply it by our rule."
     },
     {
      "term": "攻",
@@ -450,13 +450,13 @@
      "term": "之能行",
      "zhuyin": "ㄓ ㄋㄥˊ ㄒㄧㄥˊ",
      "pinyin": "zhī néng xíng",
-     "gloss": "補字：據甲本。能做到它。甲本只剩「行」，「之能」據傅奕本。「之」是「它」，因為前面有「莫」，移到動詞前面。嚴遵本也作「莫之能行」；王弼、河上公本作「莫能行」。",
-     "gloss_en": "Supplied from: silk copy A. Able to do it. Usage: copy A keeps only 行; 之能 comes from the Fu Yi text. 之 \"it\" stands before the verb because of the negative 莫. Yan Zun's text also has 之; the Wang Bi and Heshang Gong texts do not."
+     "gloss": "補字：據甲本。能做到它。甲本只剩「行」，「之能」據傅奕本。「之」是「它」，因為前面有「莫」，移到動詞前面。嚴遵本也作「莫之能行」；王弼、河上公本作「莫能行」，比乙本的空位少一個字。",
+     "gloss_en": "Supplied from: silk copy A. Able to do it. Usage: copy A keeps only 行; 之能 comes from the Fu Yi text. 之 \"it\" stands before the verb because of the negative 莫. Yan Zun's text also has 之; the Wang Bi and Heshang Gong texts do not, and are one character too short for the gap."
     }
    ],
    "disputed": true,
-   "disputed_note": "勝過剛硬的是「水」還是「柔」？一、王弼、河上公、傅奕本作「柔之勝剛」，跟「弱之勝強」成一對，說的是普遍的道理。河上公舉牙齒和舌頭為例：「舌柔齒剛，齒先舌亡。」二、乙本作「水之朕剛也」，接著上一句說水。1980年的整理者認為「水」是「柔」的誤字。2014年的整理者指出北大漢簡也作「水」；嚴遵本沒有「弱之勝強」，作「水之勝強，柔之勝剛」，也有「水」，所以「水」大概不是寫錯。甲本這裡殘缺。本書照乙本：先說水，再說一切弱的東西。",
-   "disputed_note_en": "Is it \"water\" or \"the soft\" that overcomes the hard? (1) The Wang Bi, Heshang Gong and Fu Yi texts have 柔之勝剛, \"the soft overcomes the hard\", which pairs with \"the weak overcomes the strong\" as a general truth. Heshang Gong's example is the mouth: \"The tongue is soft and the teeth are hard, and the teeth are gone before the tongue.\" (2) Copy B has 水之朕剛也, \"that water overcomes the hard\", which carries on from the sentence before. The editors of 1980 take 水 as a slip for 柔. Those of 2014 point out that the Peking University bamboo text also has 水. Yan Zun's text does not have \"the weak overcomes the strong\" but \"water overcomes the strong, the soft overcomes the hard\", so it too has 水, and 水 is probably no slip. Copy A is lost here. This book follows copy B: first water, then everything that is weak.",
+   "disputed_note": "勝過剛硬的是「水」還是「柔」？一、王弼、河上公、傅奕本作「柔之勝剛」，跟「弱之勝強」成一對，說的是普遍的道理。河上公舉牙齒和舌頭為例：「舌柔齒剛，齒先舌亡。」二、乙本作「水之朕剛也」，接著上一句說水。1980年的整理者認為「水」是「柔」的誤字。2014年的整理者指出北大漢簡（來歷不明）也作「水」；嚴遵本沒有「弱之勝強」，作「水之勝強，柔之勝剛」，也有「水」，所以「水」大概不是寫錯。甲本這裡殘缺。本書照乙本：先說水，再說一切弱的東西。",
+   "disputed_note_en": "Is it \"water\" or \"the soft\" that overcomes the hard? (1) The Wang Bi, Heshang Gong and Fu Yi texts have 柔之勝剛, \"the soft overcomes the hard\", which pairs with \"the weak overcomes the strong\" as a general truth. Heshang Gong's example is the mouth: \"The tongue is soft and the teeth are hard, and the teeth are gone before the tongue.\" (2) Copy B has 水之朕剛也, \"that water overcomes the hard\", which carries on from the sentence before. The editors of 1980 take 水 as a slip for 柔. Those of 2014 point out that the Peking University bamboo text (origin unknown) also has 水. Yan Zun's text does not have \"the weak overcomes the strong\" but \"water overcomes the strong, the soft overcomes the hard\", so it too has 水, and 水 is probably no slip. Copy A is lost here. This book follows copy B: first water, then everything that is weak.",
    "commentary": "為什麼人人知道，卻沒有人做得到？河上公說因為人「恥謙卑，好強梁」，覺得謙卑丟臉，喜歡逞強。《淮南子．道應》用越王勾踐來說明：他戰敗以後向吳王「請身爲臣，妻爲妾」，最後反而擒住了對方，稱霸中原；書中接著就引這幾句。",
    "commentary_en": "Why does everyone know it, and no one live by it? Heshang Gong: because people \"are ashamed of being humble and are fond of throwing their strength about\". The Huainanzi, \"Responses of the Way\", tells of King Goujian of Yue: defeated, he \"asked to become a servant himself, with his wife as a bondmaid\" to Wu, and in the end it was he who captured his enemy and led the states. The book then quotes these lines.",
    "textual_note": "莫（「而」後面）。維基文庫和1980年整理本留作缺文；2014年整理本據圖版上的殘筆讀出「莫」。今從2014年整理本。",

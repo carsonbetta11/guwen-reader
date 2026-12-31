@@ -73,7 +73,7 @@ T: 是以方而不割，/兼而不劌，/直而不紲，/光而不眺。
 Z: ㄕˋ ㄧˇ ㄈㄤ ㄦˊ ㄅㄨˋ ㄍㄜ ㄌㄧㄢˊ ㄦˊ ㄅㄨˋ ㄍㄨㄟˋ ㄓˊ ㄦˊ ㄅㄨˋ ㄙˋ ㄍㄨㄤ ㄦˊ ㄅㄨˋ ㄧㄠˋ
 B: 所以要方正而不割人，有稜角而不刺傷人，正直而不放肆，明亮而不耀眼。
 E: And so there is squareness that slices nothing, an edge that wounds no one, straightness that does not push its way, light that dazzles no one.
-N: 是以|ㄕˋ ㄧˇ|因此。王弼、河上公、傅奕本下面有「聖人」兩字，帛書沒有；韓非子的引文和嚴遵本也沒有；據金琪然的論文，北大漢簡同樣沒有。乙本沒有說是誰。|For this reason. Usage: the Wang Bi, Heshang Gong and Fu Yi texts go on with 聖人 "the sage"; the silk does not, nor do Han Feizi and Yan Zun, nor, according to a paper by the modern scholar Jin Qiran, the Peking University bamboo text. Copy B does not say who is meant.
+N: 是以|ㄕˋ ㄧˇ|因此。王弼、河上公、傅奕本下面有「聖人」兩字，帛書沒有；韓非子的引文和嚴遵本也沒有；據金琪然的論文，北大漢簡（來歷不明）同樣沒有。乙本沒有說是誰。|For this reason. Usage: the Wang Bi, Heshang Gong and Fu Yi texts go on with 聖人 "the sage"; the silk does not, nor do Han Feizi and Yan Zun, nor, according to a paper by the modern scholar Jin Qiran, the Peking University bamboo text (origin unknown). Copy B does not say who is meant.
 N: 方|ㄈㄤ|方正。本來說形狀：有直的邊；用在人身上是品行端正。韓非子說是「内外相應也，言行相稱也」。|Square; of a person, upright and correct. Usage: Han Feizi: inside and outside agree, words and deeds match.
 N: 割|ㄍㄜ|切開、割傷。方的東西有角，會割人；下面三句都是這樣，前面是好的品質，「而不」後面是它容易帶來的害處。|To cut. Usage: square things have corners that cut. Each of the four lines names a good quality and then, after 而不 "yet not", the harm it easily does.
 N: 兼|ㄌㄧㄢˊ|通假：兼 → 廉。稜角、邊；用在人身上是清廉，有操守。讀ㄌㄧㄢˊ，不讀ㄐㄧㄢ。「兼」是合併，跟這裡無關；《說文》說「廉」是「从广兼聲」。韓非子和王弼、河上公、嚴遵、傅奕本都作「廉」。教育部「廉」有「旁邊、側邊」一義。|Loan character: 兼 → 廉. An edge, a corner; of a person, clean-handed. Read ㄌㄧㄢˊ, not ㄐㄧㄢ. Usage: 兼 "to combine" is the phonetic part of 廉. Han Feizi and all the received texts have 廉.

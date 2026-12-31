@@ -422,8 +422,8 @@
    ],
    "disputed": false,
    "disputed_note": "",
-   "commentary": "韓非子說：「有形之類，大必起於小；行久之物，族必起於少。」大的從小的來，多的從少的來，所以要趁細小的時候控制。他舉的例子很有名：「千丈之堤，以螻蟻之穴潰」，千丈長的堤防會因為螻蛄和螞蟻的洞而崩潰。又說扁鵲四次見蔡桓公，病一開始在皮膚，桓公不信；等到病進了骨髓，扁鵲就逃走了，桓公終於病死。〈難三〉則拿這兩句講政治：「明君見小姦於微，故民無大謀」。",
-   "commentary_en": "Han Feizi: \"Among things that have shape, the great must arise from the small; among things that last, the many must arise from the few.\" So they are to be mastered while still slight. His example is famous: \"A dyke of a thousand fathoms gives way through the holes of mole crickets and ants.\" He also tells how the physician Bian Que warned Lord Huan of Cai, when the illness was still in the skin; the lord would not believe him, and when it had reached the marrow Bian Que fled and the lord died. The chapter \"Objections, Three\" applies the lines to politics: \"The clear-sighted ruler sees small wickedness while it is faint, and so the people have no great plots.\""
+   "commentary": "韓非子先講下一句「天下之難作於易」的道理：「有形之類，大必起於小；行久之物，族必起於少。」大的從小的來，多的從少的來。由此才推出這一句：「是以欲制物者於其細也」，想控制事物，就要趁它還細小的時候。他舉的例子很有名：「千丈之堤，以螻蟻之穴潰」，千丈長的堤防會因為螻蛄和螞蟻的洞而崩潰。又說扁鵲四次見蔡桓公，病一開始在皮膚，桓公不信；等到病進了骨髓，扁鵲就逃走了，桓公終於病死。〈難三〉則拿這兩句講政治：「明君見小姦於微，故民無大謀」。",
+   "commentary_en": "Han Feizi first gives the reason behind the next sentence, \"the hard things of the world arise from the easy\": \"Among things that have shape, the great must arise from the small; among things that last, the many must arise from the few.\" From this he draws the present one: \"And so whoever wants to master things does it while they are slight.\" His example is famous: \"A dyke of a thousand fathoms gives way through the holes of mole crickets and ants.\" He also tells how the physician Bian Que warned Lord Huan of Cai, when the illness was still in the skin; the lord would not believe him, and when it had reached the marrow Bian Que fled and the lord died. The chapter \"Objections, Three\" applies the lines to politics: \"The clear-sighted ruler sees small wickedness while it is faint, and so the people have no great plots.\""
   },
   {
    "id": "laozi63-004",
@@ -819,8 +819,8 @@
      "term": "必寡",
      "zhuyin": "ㄅㄧˋ ㄍㄨㄚˇ",
      "pinyin": "bì guǎ",
-     "gloss": "補字：據王弼本。一定很少。「寡」是少。甲本這裡也殘缺；河上公、嚴遵、傅奕本也有這兩個字。",
-     "gloss_en": "Supplied from: the Wang Bi text. Sure to be little. Usage: 寡 is \"few, little\". Copy A is lost here too; the other received texts also have the two characters."
+     "gloss": "補字：據王弼本。一定很少。「寡」是少。甲本這裡也殘缺；河上公、嚴遵、傅奕本也有這兩個字，不過嚴遵、傅奕本前面多一個「者」，乙本的空位放不下。",
+     "gloss_en": "Supplied from: the Wang Bi text. Sure to be little. Usage: 寡 is \"few, little\". Copy A is lost here too; the other received texts also have the two characters, but Yan Zun and Fu Yi put 者 before them, for which copy B has no room."
     },
     {
      "term": "夫",

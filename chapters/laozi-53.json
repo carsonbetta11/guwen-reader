@@ -6,8 +6,8 @@
  "title_full": "使我介有知（今本第五十三章）",
  "title_en": "Some Grain of Understanding",
  "source": {
-  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。維基文庫和1980年整理本留作缺文、而2014年整理本從反印墨跡或殘片讀出的字，從2014年整理本，並在校字中說明。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（佗、𠎿、芜、采、猒、齎等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。淺色字是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章甲本這幾處都殘缺，「餘」據王弼本，「是胃」和「道」據傅奕本，其中「胃」照乙本別處的寫法。",
-  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《韓非子．解老》、王念孫《讀書雜志》：維基文庫。郭店竹簡沒有本章；北大漢簡「盜竽」和乙本殘存「木」旁，據金琪然〈《韓非子》的《解老》《喻老》引《老子》考〉（《文獻語言學》7，2019）。",
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。維基文庫和1980年整理本留作缺文、而2014年整理本從反印墨跡或殘片讀出的字，從2014年整理本，並在校字中說明。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（佗、𠎿、芜、采、猒、齎等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。淺色字是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章甲本這幾處都殘缺，「餘」和「道」據王弼本，「是胃」據傅奕本，其中「胃」照乙本別處的寫法。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《韓非子．解老》、王念孫《讀書雜志》：維基文庫。郭店竹簡沒有本章；北大漢簡「盜竽」和乙本殘存「木」旁，據金琪然〈《韓非子》的《解老》《喻老》引《老子》考〉（《文獻語言學》7，2019）。北大漢簡是北京大學2009年入藏的西漢竹書，從古董市場買回，不是考古發掘所得，來歷不明；本書只轉引別人的介紹作參考，不單獨拿它作根據。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-30"
  },
@@ -257,8 +257,8 @@
     }
    ],
    "disputed": true,
-   "disputed_note": "人們喜歡的是哪一種路？傳世本作「徑」（嚴遵本作「逕」），河上公、王弼都說是「邪徑」。帛書甲本作「解」，乙本作「𠎿」，寫的是哪個詞，有三種看法。一、就是「徑」：高明等學者認為「解」、「徑」古音相近，可以借用，那麼帛書和傳世本說的是同一種小路。二、「嶰」：1980年的整理者另外提出這個可能，是山澗，人們放著大路不走，偏走山溝。三、另一個表示「歪斜、岔出去」的詞：韓非子解釋這裡時說「佳麗也者，邪道之分也」，近代學者高亨認為「佳麗」在這裡要讀成「奊」，意思是歪斜；2014年的整理者把「解」、北大漢簡的「街」和它連起來看，認為說的是從大路斜分出去的岔路，並懷疑「徑」是後來換上的字。三種看法都是拿歪斜或難走的路和平坦的大路對比。本書照傳世本讀「徑」，譯作「岔路」。",
-   "disputed_note_en": "What kind of road are people so fond of? The received texts have 徑 (逕 in Yan Zun's text), and Heshang Gong and Wang Bi both speak of \"crooked tracks\". Copy A has 解 and copy B 𠎿, and there are three views of the word meant. (1) It is 徑 itself. Gao Ming and other scholars hold that 解 and 徑 were close enough in ancient sound for a loan, so that the silk and the received texts mean the same small road. (2) 嶰, a mountain gully, a possibility the editors of 1980 also raise: people leave the great road and go by the ravines. (3) Another word, meaning \"crooked, slanting off\". Han Feizi says here \"the fine and lovely is a branch of the crooked road\", and the modern scholar Gao Heng holds that 佳麗 \"fine and lovely\" is here to be read as 奊 \"crooked\". The 2014 editors connect this with 解 and with 街 in the Peking University bamboo text: roads that branch off at a slant from the main one. They suspect that 徑 was put in later. All three set crooked or difficult ways against the level great road. This book reads 徑, with the received texts, and translates \"side roads\".",
+   "disputed_note": "人們喜歡的是哪一種路？傳世本作「徑」（嚴遵本作「逕」），河上公、王弼都說是「邪徑」。帛書甲本作「解」，乙本作「𠎿」，寫的是哪個詞，有三種看法。一、就是「徑」：高明等學者認為「解」、「徑」古音相近，可以借用，那麼帛書和傳世本說的是同一種小路。二、「嶰」：1980年的整理者另外提出這個可能，是山澗，人們放著大路不走，偏走山溝。三、另一個表示「歪斜、岔出去」的詞：韓非子解釋這裡時說「佳麗也者，邪道之分也」，近代學者高亨認為「佳麗」在這裡要讀成「奊」，意思是歪斜；2014年的整理者把「解」、北大漢簡（來歷不明）的「街」和它連起來看，認為說的是從大路斜分出去的岔路，並懷疑「徑」是後來換上的字。三種看法都是拿歪斜或難走的路和平坦的大路對比。本書照傳世本讀「徑」，譯作「岔路」。",
+   "disputed_note_en": "What kind of road are people so fond of? The received texts have 徑 (逕 in Yan Zun's text), and Heshang Gong and Wang Bi both speak of \"crooked tracks\". Copy A has 解 and copy B 𠎿, and there are three views of the word meant. (1) It is 徑 itself. Gao Ming and other scholars hold that 解 and 徑 were close enough in ancient sound for a loan, so that the silk and the received texts mean the same small road. (2) 嶰, a mountain gully, a possibility the editors of 1980 also raise: people leave the great road and go by the ravines. (3) Another word, meaning \"crooked, slanting off\". Han Feizi says here \"the fine and lovely is a branch of the crooked road\", and the modern scholar Gao Heng holds that 佳麗 \"fine and lovely\" is here to be read as 奊 \"crooked\". The 2014 editors connect this with 解 and with 街 in the Peking University bamboo text (origin unknown): roads that branch off at a slant from the main one. They suspect that 徑 was put in later. All three set crooked or difficult ways against the level great road. This book reads 徑, with the received texts, and translates \"side roads\".",
    "commentary": "為什麼有平坦的大路不走？照韓非子的字面，這種路「佳麗」，好看、吸引人，是「邪道之分也」，邪路的分支。王弼：「大道蕩然正平，而民猶尚舍之而不由，好從邪徑。」路不是難走，是人自己不要走。",
    "commentary_en": "Why leave a level road? As Han Feizi's words stand, such a road is \"fine and lovely\", so that it draws people, and is \"a branch of the crooked road\". Wang Bi: \"The great Way is broad, straight and level, and yet people abandon it and do not go by it, and are fond of following crooked tracks.\" The road is not hard; people simply do not want it.",
    "textual_note": "𠎿。維基文庫作「徑」；1980年和2014年兩種整理本都印作「亻」加「解」的字。帛書照片上不是「徑」，合於「亻」加「解」。今作「𠎿」。",
@@ -621,15 +621,15 @@
      "term": "是胃",
      "zhuyin": "ㄕˋ ㄨㄟˋ",
      "pinyin": "shì wèi",
-     "gloss": "補字：據傅奕本。這叫做。甲本這裡全缺。傅奕本寫「是謂」，本書照乙本別處的習慣寫「胃」；王弼本作「是為」。",
-     "gloss_en": "Supplied from: the Fu Yi text. This is called. Usage: copy A is lost here. Fu Yi's text writes 謂; we write 胃, as copy B does elsewhere. The Wang Bi text has 是為 \"this is\"."
+     "gloss": "補字：據傅奕本。這叫做。甲本這裡全缺。傅奕本寫「是謂」，本書照乙本別處的習慣寫「胃」；王弼本作「是為」，和乙本的用字不合，所以用傅奕本。",
+     "gloss_en": "Supplied from: the Fu Yi text. This is called. Usage: copy A is lost here. Fu Yi's text writes 謂; we write 胃, as copy B does elsewhere. The Wang Bi text has 是為 \"this is\", which does not match copy B's usual 是胃, so we follow Fu Yi."
     },
     {
      "term": "道",
      "zhuyin": "ㄉㄠˋ",
      "pinyin": "dào",
-     "gloss": "補字：據傅奕本。各本都有這個字。傅奕、王弼本句末作「也哉」，河上公、嚴遵本作「哉」；乙本只有「也」。",
-     "gloss_en": "Supplied from: the Fu Yi text. The Way. Usage: all the received texts have it. They end the sentence with 也哉 or 哉, an exclamation; copy B has only 也."
+     "gloss": "補字：據王弼本。各本都有這個字。王弼、傅奕本句末作「也哉」，河上公、嚴遵本作「哉」；乙本只有「也」。",
+     "gloss_en": "Supplied from: the Wang Bi text. The Way. Usage: all the received texts have it. They end the sentence with 也哉 or 哉, an exclamation; copy B has only 也."
     },
     {
      "term": "胃",
@@ -654,8 +654,8 @@
     }
    ],
    "disputed": true,
-   "disputed_note": "「盜」後面是哪個字，古書就有兩種。一、「竽」：韓非子引作「是之謂盜竽矣」，並解釋：「竽也者，五聲之長者也，故竽先則鍾瑟皆隨，竽唱則諸樂皆和。」竽是領頭的樂器，盜竽就是強盜頭子，「大姦作則小盜隨」：在上的大盜一帶頭，小盜就跟著來。據現代學者金琪然的論文，北大漢簡也作「盜竽」；他認為「夸」是字形相近寫錯的。乙本這個字只剩左邊的「木」旁，2014年的整理者讀作「竽」。二、「夸」、「誇」（傳世各本）：河上公說「是由劫盜以為服飾，持行誇人」，君主自己有餘，就像靠搶劫置辦衣飾，再拿去向人炫耀；王弼說「夸而不以其道得之，竊位也」。此外，傅奕本作「是謂盜誇，盜誇非道也哉」，把「盜誇」說了兩次；1980年整理本也補成重複的句子，2014年整理本沒有重複。本書從2014年整理本作「盜竽」，不重複；白話照韓非子的講法。",
-   "disputed_note_en": "Already in ancient books there are two different words after 盜. (1) 竽, a mouth organ. Han Feizi quotes \"this is called 盜竽\", and explains: \"The yu is the leader of the five tones. So when the yu goes first, bells and zithers all follow; when the yu leads off, all the music joins in.\" The robber yu is then the chief of robbers: \"when great villainy arises, petty thieves follow\". Once the great robber at the top begins, the small ones come after. According to a paper by the modern scholar Jin Qiran, the Peking University bamboo text also has 盜竽; he holds that 夸 is a miswriting of a similar shape. In copy B only the left side of the character, 木, is left, and the 2014 editors read it as 竽. (2) 夸 or 誇 \"show\", in the received texts. Heshang Gong says of a ruler who has more than enough: \"It is like getting one's dress and ornaments by robbery and going about showing them off to people.\" Wang Bi: \"To make a show and not to have come by it in the right way is to steal one's position.\" Besides this, Fu Yi's text says the words 盜誇 twice, \"this is called stolen show; stolen show is not the Way\"; the 1980 edition also fills the gap with a repetition, the 2014 edition does not. This book follows the 2014 edition, 盜竽 without repetition, and translates in Han Feizi's sense.",
+   "disputed_note": "「盜」後面是哪個字，古書就有兩種。一、「竽」：韓非子引作「是之謂盜竽矣」，並解釋：「竽也者，五聲之長者也，故竽先則鍾瑟皆隨，竽唱則諸樂皆和。」竽是領頭的樂器，盜竽就是強盜頭子，「大姦作則小盜隨」：在上的大盜一帶頭，小盜就跟著來。據現代學者金琪然的論文，北大漢簡（來歷不明）也作「盜竽」；他認為「夸」是字形相近寫錯的。乙本這個字只剩左邊的「木」旁，2014年的整理者讀作「竽」。二、「夸」、「誇」（傳世各本）：河上公說「是由劫盜以為服飾，持行誇人」，君主自己有餘，就像靠搶劫置辦衣飾，再拿去向人炫耀；王弼說「夸而不以其道得之，竊位也」。此外，傅奕本作「是謂盜誇，盜誇非道也哉」，把「盜誇」說了兩次；1980年整理本也補成重複的句子，2014年整理本沒有重複。本書從2014年整理本作「盜竽」，不重複；白話照韓非子的講法。",
+   "disputed_note_en": "Already in ancient books there are two different words after 盜. (1) 竽, a mouth organ. Han Feizi quotes \"this is called 盜竽\", and explains: \"The yu is the leader of the five tones. So when the yu goes first, bells and zithers all follow; when the yu leads off, all the music joins in.\" The robber yu is then the chief of robbers: \"when great villainy arises, petty thieves follow\". Once the great robber at the top begins, the small ones come after. According to a paper by the modern scholar Jin Qiran, the Peking University bamboo text (origin unknown) also has 盜竽; he holds that 夸 is a miswriting of a similar shape. In copy B only the left side of the character, 木, is left, and the 2014 editors read it as 竽. (2) 夸 or 誇 \"show\", in the received texts. Heshang Gong says of a ruler who has more than enough: \"It is like getting one's dress and ornaments by robbery and going about showing them off to people.\" Wang Bi: \"To make a show and not to have come by it in the right way is to steal one's position.\" Besides this, Fu Yi's text says the words 盜誇 twice, \"this is called stolen show; stolen show is not the Way\"; the 1980 edition also fills the gap with a repetition, the 2014 edition does not. This book follows the 2014 edition, 盜竽 without repetition, and translates in Han Feizi's sense.",
    "commentary": "韓非子和河上公畫的是兩幅圖。河上公看的是君主一個人：自己有餘，就像穿戴著搶來的東西到處炫耀，還「不知身死家破」。韓非子看的是一整個國家：上面有大盜帶頭，下面的小盜就跟著唱和。",
    "commentary_en": "Han Feizi and Heshang Gong paint two pictures. Heshang Gong looks at one man, the ruler, who has more than enough, as if he went about showing off plunder, \"not knowing that he will die and his house be ruined\". Han Feizi looks at a whole state: when a great robber gives the tune at the top, the petty thieves below join in.",
    "textual_note": "竽。維基文庫只有「盜」，後面是缺文；1980年整理本也留作缺文，並把整句補成重複的句子；2014年整理本印的字左邊是「木」，右邊殘缺，讀作「竽」，沒有重複。帛書照片上，一條鬆脫的殘片有個「木」旁的字，右半已經撕去。今印讀出的「竽」，原來的字形不能確定。",

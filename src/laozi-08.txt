@@ -16,7 +16,7 @@ D: 林希逸說是道理：「上善者至善也。謂世間至善之理，與�
 D: 本書譯作「善」，因為原文只有「上善」，沒有說是人。
 DE: Is 上善 the best kind of person, or goodness itself?
 DE: For Heshang Gong it is a person: "People of the highest goodness are like water in nature." Wang Anshi (Song) also has "people of the highest goodness are like water", because goodness "can carry on the Way but is not enough to exhaust it". Li Rong (Tang) says that the text "borrows water as a comparison" for good people who practice the Way. Read so, the lines that follow also use water to speak of people.
-DE: For Lin Xiyi (Song) it is a principle: "上善 is utmost goodness. It means that the principle of utmost goodness in the world is one with water." Su Che (Song) too speaks of goodness itself: the Way moves and becomes goodness, as breath moves and gives birth to water, and both "first take shape out of nothing"; of the goodness that can be named none equals this, "and so it is called the highest goodness".
+DE: For Lin Xiyi (Song) it is a principle: "上善 is utmost goodness. It means that the principle of utmost goodness in the world is one with water." Su Che (Song) too speaks of goodness itself: the Way moves and becomes goodness, as breath moves and gives birth to water, and both "first take shape out of nothing"; of the goodness that can be named none equal this, "and so it is called the highest goodness".
 DE: This book translates "goodness", because the text has only 上善 and does not say that it is a person.
 
 ---
@@ -40,7 +40,7 @@ D: 2014年的整理者認為現在還不能決定。本書取第一種，因為�
 DE: Copy B writes 有爭, copy A 有靜, and the received texts 不爭. How is it to be read?
 DE: The first reading is 有靜: water has stillness. This is what copy A writes, and the 爭 of copy B can be a loan for 靜. The 2014 edition reports that the Peking University bamboo text (origin unknown) also has 有爭, and that its editors read it as 有靜 and think that 不爭 came from a later misunderstanding. Heshang Gong, on the next line, also says that "water alone flows there quietly and stays". But in the last sentence of the chapter copy A writes 不靜 for 不爭 as well, so its 靜 can also stand for 爭.
 DE: The second reading is 不爭, "does not contend", as in the Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts. The Xiang'er commentary says that water "always moistens and benefits the ten thousand things, and never contends"; Li Rong (Tang), that water, "opened or dammed, leaves it to people", and that the Way too is "greatly compliant and even, and so it says 'does not contend'". The chapter ends with 夫唯不爭, and 夫唯 usually takes up something already said; for this reason the editors of 1980 suspected that the received texts are right. But both silk copies have 有, and 有 and 不 are not easily confused in shape.
-DE: The third takes 有爭 in copy B as written, "there is contention". This is the very opposite of 不爭 in the last sentence; none of those quoted in this book explains water in this way.
+DE: The third takes 有爭 in copy B as written, "there is contention". This is the very opposite of 不爭 in the last sentence; none of those quoted in this book explain water in this way.
 DE: The editors of 2014 think that it cannot be decided yet. This book takes the first, because then the 有 of both silk copies can stay; 爭 is only read as copy A writes it.
 
 @p2

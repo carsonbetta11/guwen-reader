@@ -1,0 +1,51 @@
+# 老子・德道經 第十八章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 故大道廢，=安有仁義；/知慧出，=安有大〔偽〕；
+Z: ㄍㄨˋ ㄉㄚˋ ㄉㄠˋ ㄈㄟˋ ㄢ ㄧㄡˇ ㄖㄣˊ ㄧˋ ㄓˋ ㄏㄨㄟˋ ㄔㄨ ㄢ ㄧㄡˇ ㄉㄚˋ ㄨㄟˋ
+B: 所以大道荒廢了，於是有仁義；智慧出現了，於是有大的虛偽；
+E: So the great Way is laid aside, and then there are humaneness and rightness; cleverness and wit come out, and then there is great falseness;
+N: 故|ㄍㄨˋ|所以。這個字把本章接在第十七章後面。甲本也有；王弼、河上公、傅奕本沒有。據2011年《郭店楚墓竹書》整理本，郭店竹簡也有；2014年的整理者說，郭店竹簡裡第十七、十八章是同一章。|So. Usage: it ties this chapter to chapter 17. Copy A has it, and so, by the 2011 edition, do the Guodian slips, where 17 and 18 are one chapter according to the 2014 edition. The received texts do not have it.
+N: 安|ㄢ|於是、就，跟第十七章「安有不信」一樣，不是「安定」；兩個都是。甲本寫「案」。王弼、河上公、想爾注本沒有這個字；維基文庫的傅奕本在前半句末有「焉」。也有「怎麼」的讀法，見爭議說明。|Then, thereupon, as in chapter 17; both times. Not "peace". Usage: copy A writes 案. The Wang Bi, Heshang Gong and Xiang'er texts have nothing here; Fu Yi's text on Wikisource has 焉 at the end of the first half. For the reading "how?" see the dispute note.
+N: 仁義|ㄖㄣˊ ㄧˋ|仁愛和正義，儒家推崇的德行。第三十八章說「失德而句（後）仁，失仁而句（後）義」。|Humaneness and rightness, virtues the Confucians hold high. Usage: compare chapter 38, where each comes only after something higher is lost.
+N: 知慧|ㄓˋ ㄏㄨㄟˋ|古今字：知 → 智。智巧、聰明，這裡不是好話。讀ㄓˋ，不讀ㄓ。「智」是從「知」分出來的字。陸德明音「智」。甲本作「知快」；王弼、河上公、傅奕本作「智慧」。|Older form: 知 → 智. Cleverness and wit, not meant as praise here; read ㄓˋ, not ㄓ. Usage: 智 split off from 知. Copy A has 知快, the received texts 智慧.
+N: 偽|ㄨㄟˋ|補字：據甲本。虛假、欺詐。河上公說「大偽姦詐」。|Supplied from: silk copy A. Falseness, deceit.
+D: 這裡有兩個問題：「安」是「於是」還是「怎麼」？「智慧」這一行是不是原來就有？
+D: 先說「安」。當作「於是」：大道廢了，才有仁義。王弼、河上公、想爾注本沒有「安」，注家都照這個方向講，但是理由不同。河上公說大道的時代「家有孝子，戶有忠信，仁義不見也」；蘇轍說那時「仁義行於其中而民不知」；司馬光說「道之行，則仁義隱；道之廢，則仁義彰」，仁義本來在道裡面，只是顯出來了。王弼說是失去了無為，「更以施慧立善道」，仁義比道低。《淮南子．齊俗》也說「道失然後貴義」。這些本子和注都沒有「安」字，所以不能直接證明帛書的「安」是「於是」。
+D: 當作「怎麼」：大道廢了，怎麼會有仁義？意思相反，仁義要靠大道。教育部「安」有「豈、怎麼」一義；2011年《郭店楚墓竹書》整理本把「於是」和「怎麼」兩種可能都列出來。《淮南子．說山》說「仁義在道德之包」，想法可以相通，但那不是解釋這一句。照這樣讀，「智慧出，怎麼會有大偽」就成了說智慧的好處，跟第十章、第六十五章不用智巧的話不合；不過郭店竹簡沒有這一行。
+D: 再說「智慧」一行。帛書兩本和王弼、河上公、傅奕、想爾注本都有，郭店竹簡沒有。據2014年整理本的介紹，裘錫圭認為是反對仁義的後學加進去的。
+D: 本書跟第十七章一樣取「於是」。
+DE: There are two questions. Is 安 "then" or "how"? And was the line on cleverness there from the start?
+DE: First, 安. As "then": only when the great Way is laid aside are there humaneness and rightness. The Wang Bi, Heshang Gong and Xiang'er texts do not have 安, and the commentators all explain in this direction, but for different reasons. Heshang Gong says that in the time of the great Way "every family had filial sons, every household loyalty and good faith, and humaneness and rightness were not seen". Su Che (Song) says that then "humaneness and rightness went on within it and the people did not know". Sima Guang (Song): "When the Way is practiced, humaneness and rightness are hidden; when the Way is laid aside, they stand out": they were within the Way, and only come to show. Wang Bi says that doing nothing was lost, and "instead, by handing out cleverness, a way of goodness was set up": humaneness and rightness are lower than the Way. The Huainanzi, "Making Customs Equal", also says "when the Way is lost, only then is rightness prized". None of these texts or comments has the word 安, so they cannot prove directly that 安 on the silk is "then".
+DE: As "how": the great Way is laid aside, and how could there be humaneness and rightness? The sense is turned round: these depend on the Way. The dictionary lists 安 as a question word, and the 2011 edition of the Guodian slips lists both possibilities, "then" and "how". The Huainanzi, "A Mountain of Persuasions", has "humaneness and rightness are held within the Way and virtue", a related thought, though it does not explain this line. On this reading "cleverness and wit come out, and how could there be great falseness?" speaks well of cleverness, against chapters 10 and 65, which want to do without it; but the Guodian slips do not have that line.
+DE: Next, the line on cleverness. Both silk copies and the Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts have it; the Guodian slips do not. As the 2014 edition reports, Qiu Xigui thinks that it was added by later followers who were against humaneness and rightness.
+DE: This book takes 安 as "then", as in chapter 17.
+K: 大（「大偽」的「大」）。維基文庫和1980年整理本都當作缺字；2014年整理本根據剩下的筆畫認出「大」。帛書照片上，「有」字下面只看得到一筆，和「大」相合。今從2014年整理本。
+KE: Reading: 大 (in 大偽). Wikisource and the 1980 edition treat it as lost; the 2014 edition reads 大 from what is left of the strokes. On the silk photograph one stroke can be seen below 有, and it fits 大. We follow the 2014 edition.
+
+---
+T: 六親不和，=安又孝茲；/國家昏亂，=安有貞臣。
+Z: ㄌㄧㄡˋ ㄑㄧㄣ ㄅㄨˋ ㄏㄜˊ ㄢ ㄧㄡˇ ㄒㄧㄠˋ ㄘˊ ㄍㄨㄛˊ ㄐㄧㄚ ㄏㄨㄣ ㄌㄨㄢˋ ㄢ ㄧㄡˇ ㄓㄣ ㄔㄣˊ
+B: 六親不和睦，於是有孝順和慈愛；國家昏暗混亂，於是有忠貞的臣子。
+E: the six kinds of kin are not at peace, and then there are filial duty and tender love; the state is darkened and in disorder, and then there are steadfast ministers.
+N: 六親|ㄌㄧㄡˋ ㄑㄧㄣ|最近的親屬。王弼：「六親，父子兄弟夫婦也。」|The closest kin. Usage: by Wang Bi, father and son, elder and younger brother, husband and wife.
+N: 安|ㄢ|於是、就；兩個都是。說明見上一句。|Then, thereupon; both times. Usage: see the sentence above.
+N: 又|ㄧㄡˇ|通假：又 → 有。有。讀ㄧㄡˇ，不讀ㄧㄡˋ。同一章另外三行都寫「有」。|Loan character: 又 → 有. There is; read ㄧㄡˇ, not ㄧㄡˋ. Usage: the other three lines of the chapter have 有.
+N: 茲|ㄘˊ|通假：茲 → 慈。慈愛，長輩對晚輩的愛。讀ㄘˊ，不讀ㄗ。「慈」以「茲」為聲旁；第六十七章也這樣寫。甲本也寫「茲」；王弼、河上公、傅奕本作「慈」。|Loan character: 茲 → 慈. Tender love, of the old for the young; read ㄘˊ, not ㄗ. Usage: 茲 is the phonetic part of 慈; chapter 67 has the same spelling. Copy A also has 茲, the received texts 慈.
+N: 國家|ㄍㄨㄛˊ ㄐㄧㄚ|國家。甲本作「邦家」；一般認為乙本改用「國」，是避漢高祖劉邦的名字。|The state. Usage: copy A has 邦家; the usual explanation is that copy B avoids the name of the first Han emperor, Liu Bang.
+N: 昏|ㄏㄨㄣ|昏暗、政治不清明。帛書這個字的寫法不同，上面是「問」，下面是「心」，不能打出來，所以印「昏」。1980年的整理者讀作「昏」；2014年的整理者說它是「悶」的另一種寫法，在這裡也許讀作「昏」，沒有決定。王弼、河上公、傅奕本作「昏」。|Dark, badly governed. Usage: the silk has another form, 問 over 心, which cannot be typed, so 昏 is printed. The 1980 edition reads 昏. The 2014 edition calls it a form of 悶, perhaps to be read 昏 here, and leaves it open. The received texts have 昏.
+N: 貞臣|ㄓㄣ ㄔㄣˊ|堅定忠誠的臣子。教育部「貞」有「守正道的、效忠的」一義。甲本、傅奕本也作「貞臣」；王弼、河上公本作「忠臣」。據2011年《郭店楚墓竹書》整理本，郭店竹簡作「正臣」。|Steadfast, loyal ministers. Usage: copy A and Fu Yi's text also have 貞臣; the Wang Bi and Heshang Gong texts have 忠臣 "loyal ministers". The Guodian slips, by the 2011 edition, have 正臣 "upright ministers".
+C: 為什麼亂了才「有」？王弼說「甚美之名，生於大惡」，如果六親自然和睦、國家自然安定，「則孝慈忠臣不知其所在矣」。蘇轍舉例說：「堯非不孝也，而獨稱舜，無瞽叟也」，堯也孝，人們只稱讚舜，因為舜有瞽叟那樣的壞父親。《淮南子．道應》講魏文侯歎息自己沒有豫讓那樣的忠臣，蹇重卻說「有道之君，不知忠臣」，最後引「國家昏亂有忠臣」。
+CE: Why are they "there" only when things go wrong? Wang Bi: "Names of the greatest beauty are born from great evil"; if the six kin were at peace of themselves and the state in order of itself, "no one would know where filial duty, tender love and loyal ministers were". Su Che (Song) gives an example: "Yao was not unfilial, and yet only Shun is praised for it: Yao had no Gusou", that is, no father as bad as Shun's. In the Huainanzi, "Responses of the Way", Marquis Wen of Wei sighs that he has no loyal minister like Yu Rang, and Jian Chong answers that "a ruler who has the Way does not know of loyal ministers"; the story ends with this line.
+D: 這兩行的「安」跟上一句一樣，有「於是」和「怎麼」兩種讀法。
+D: 當作「於是」：六親不和，才看得出誰孝誰慈；國家混亂，才看得出誰是忠臣。河上公說太平的時候，「猶日中盛明，眾星失光」，中午太陽明亮，星星就看不見。王弼、司馬光、蘇轍都這樣講，《淮南子．道應》的故事也是這個方向。
+D: 當作「怎麼」：六親不和，怎麼會有孝慈？國家混亂，怎麼會有忠貞的臣子？2011年《郭店楚墓竹書》整理本列出這種可能。
+D: 本書取「於是」，跟上一句一致。
+DE: As in the sentence above, 安 in these two lines can be read as "then" or as "how".
+DE: As "then": only when the six kin are not at peace does it show who is filial and who loving; only when the state is in disorder does it show who is loyal. Heshang Gong says of times of peace that "it is like the full brightness of noon, when the stars lose their light". Wang Bi, Sima Guang and Su Che (both Song) all explain it so, and the story in the Huainanzi goes the same way.
+DE: As "how": the six kin are not at peace, and how could there be filial duty and tender love? The state is in disorder, and how could there be steadfast ministers? The 2011 edition of the Guodian slips lists this possibility.
+DE: This book takes 安 as "then", in line with the sentence above.
+K: 昏。帛書這個字的寫法是「問」下加「心」，電腦上打不出來。維基文庫作「昏」，1980年整理本也讀作「昏」；2014年整理本認為它是「悶」的一種寫法，在這裡讀什麼沒有定論，也許是「昏」。帛書照片上筆畫太密，不能確定。本書印「昏」，存疑。
+KE: Reading: 昏. On the silk this character is written as 問 over 心, a form that cannot be typed. Wikisource has 昏, and the 1980 edition also reads 昏; the 2014 edition calls it a form of 悶 and leaves the word meant here open, perhaps 昏. On the silk photograph the strokes are too dense to settle it. We print 昏 and mark it uncertain.

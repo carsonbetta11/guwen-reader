@@ -1,0 +1,128 @@
+# 老子・德道經 第十五章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 古之〔善〕為道者，/微眇玄達，/深不可志。
+Z: ㄍㄨˇ ㄓ ㄕㄢˋ ㄨㄟˊ ㄉㄠˋ ㄓㄜˇ ㄨㄟˊ ㄇㄧㄠˋ ㄒㄩㄢˊ ㄉㄚˊ ㄕㄣ ㄅㄨˋ ㄎㄜˇ ㄕˋ
+B: 古時候善於行道的人，細微、奧妙、幽深、通達，深得沒有辦法認識。
+E: Those in times of old who were good at the work of the Way were faint and fine, dark and far-reaching: so deep that there was no knowing them.
+N: 善|ㄕㄢˋ|補字：據傅奕本。善於、擅長。傅奕本作「古之善為道者」，「為道」跟帛書相同，所以用它；王弼、河上公本作「善為士者」。乙本這裡有破洞，只剩一點筆畫：1980年的整理者看作「人」下面加「山」，就是「仙」字，懷疑是「善」的錯字；2014年的整理者認為不可靠，沒有決定是什麼字。甲本這裡全部殘缺。據2011年《郭店楚墓竹書》整理本，郭店竹簡也有「善」。|Supplied from: Fu Yi's text. To be good at. Usage: Fu Yi has 古之善為道者, with 為道 as in the silk; the Wang Bi and Heshang Gong texts have 善為士者. Copy B has a hole here with traces of strokes: the 1980 edition sees 人 over 山, that is 仙 "immortal", and suspects a slip for 善; the 2014 edition doubts this and leaves the character open. Copy A is lost. The Guodian slips, by the 2011 edition, also have 善.
+N: 為道|ㄨㄟˊ ㄉㄠˋ|行道、修道。「為」讀ㄨㄟˊ，「做」。第四十八章也有「為道者」。|To work at the Way. Usage: 為 is read ㄨㄟˊ, "to do". Chapter 48 has 為道者 too.
+N: 微眇|ㄨㄟˊ ㄇㄧㄠˋ|古今字：眇 → 妙。細微、奧妙。讀ㄇㄧㄠˋ，不讀ㄇㄧㄠˇ。「眇」本來是一隻眼睛小，引申為微小；「微妙」的意思後來寫作「妙」。說明見第一章。王弼、河上公、傅奕本作「妙」。|Older form: 眇 → 妙. Faint and fine. Read ㄇㄧㄠˋ, not ㄇㄧㄠˇ. Usage: 眇, "one eye small", came to mean "minute", later written 妙; see chapter 1. The received texts have 妙.
+N: 玄達|ㄒㄩㄢˊ ㄉㄚˊ|幽深而通達。王弼、河上公、傅奕本作「玄通」，《說文》：「通：達也」，意思一樣。河上公講成「精與天通」，「玄」是天。|Dark and reaching through. Usage: the received texts have 玄通, the same in sense. For Heshang Gong 玄 is heaven, and the person's essence reaches through to heaven.
+N: 志|ㄕˋ|通假：志 → 識。認識、了解。讀ㄕˋ，不讀ㄓˋ。「志」本來是心意，跟「識」音近，所以借用。甲本也寫「志」；兩種整理本都讀作「識」，王弼、河上公、傅奕本作「識」。|Loan character: 志 → 識. To know, make out; read ㄕˋ, not ㄓˋ. Usage: 志 "what the heart is set on" is near 識 in sound. Copy A also has 志; both modern editions read 識, which the received texts have.
+D: 是「善為道者」還是「善為士者」？
+D: 帛書乙本作「為道者」，傅奕本也是「善為道者」。這樣讀，說的是行道的人。第六十五章開頭也說「古之為道者」。乙本破洞裡的字，1980年的整理者看作「仙」，懷疑是「善」的錯字；2014年的整理者不同意，沒有決定是什麼字。
+D: 王弼、河上公、想爾注本作「善為士者」；據2011年《郭店楚墓竹書》整理本，郭店竹簡也是「士」。這樣讀，說的是「士」。士是怎樣的人，各家不同：河上公說「謂得道之君也」，想爾注說「古之仙士」，林希逸說「有道之士」。第六十八章也有「善為士者」。
+D: 照注家的解釋，這個「士」也是得道的人，所以兩種文字說的人很接近。
+D: 本書照帛書的「為道」。
+DE: Is it 善為道者 "those good at working at the Way" or 善為士者 "those good at being men of standing (士)"?
+DE: Copy B of the silk has 為道者, and Fu Yi's text too has 善為道者. This speaks of those who practice the Way. Chapter 65 also opens with 古之為道者. In the hole of copy B the editors of 1980 see 仙 "immortal" and suspect that it is a slip for 善; the editors of 2014 doubt this and leave the character open.
+DE: The Wang Bi, Heshang Gong and Xiang'er texts have 善為士者, and by the 2011 edition the Guodian slips also have 士. This speaks of the 士, and what sort of person that is differs: Heshang Gong says "a ruler who has gained the Way", the Xiang'er commentary "the immortals of old", Lin Xiyi (Song) "one who has the Way". Chapter 68 has 善為士者 too.
+DE: As the commentators explain him, this 士 is also someone who has gained the Way, so that the two wordings speak of much the same person.
+DE: This book keeps to the silk's 為道.
+K: 善。帛書這裡破損，照片上只剩下邊一點筆畫。維基文庫作「屳」；1980年整理本留空，懷疑原來寫的是「仙」，是「善」的錯字；2014年整理本認為這個說法可疑，也留空。本書據傅奕本補「善」，存疑。
+KE: Reading: 善. The silk is damaged here, and on the photograph only a few strokes are left at the lower edge. Wikisource has 屳; the 1980 edition leaves a gap and suspects that 仙 was written, by mistake for 善; the 2014 edition finds this doubtful and also leaves a gap. We supply 善 from the Fu Yi text and mark it uncertain.
+
+---
+T: 夫唯不可志，/故強為之容，曰：
+Z: ㄈㄨˊ ㄨㄟˊ ㄅㄨˋ ㄎㄜˇ ㄕˋ ㄍㄨˋ ㄑㄧㄤˇ ㄨㄟˊ ㄓ ㄖㄨㄥˊ ㄩㄝ
+B: 正因為沒有辦法認識他們，所以勉強描畫他們的樣子，說：
+E: Just because there is no knowing them, a likeness of them has to be forced; it goes:
+N: 夫唯|ㄈㄨˊ ㄨㄟˊ|正因為，跟後面的「故」配合。「夫」讀ㄈㄨˊ。想爾注把「唯」講成「獨」。|Just because. Usage: pairs with 故 "so"; 夫 is read ㄈㄨˊ. The Xiang'er commentary takes 唯 as "only".
+N: 志|ㄕˋ|通假：志 → 識。認識。說明見上一句。|Loan character: 志 → 識. To know, make out. Usage: see the sentence above.
+N: 強|ㄑㄧㄤˇ|勉強。讀ㄑㄧㄤˇ，不讀ㄑㄧㄤˊ；陸德明音「其丈反」。|Forcedly, for want of anything better; read ㄑㄧㄤˇ, not ㄑㄧㄤˊ.
+N: 為之容|ㄨㄟˊ ㄓ ㄖㄨㄥˊ|替他們描出一個樣子。「容」是容貌、樣子；想爾注說「形狀也」，李榮說「相貌也」。「之」指行道的人。林希逸的講法不同：他們的樣子顯露在外，「皆出於無心」。|To make a picture of them. Usage: 容 is outward look; 之 is those who work at the Way. Lin Xiyi (Song) takes it differently: their look shows outwardly without any intent of theirs.
+N: 曰|ㄩㄝ|說。引出下面七個比喻，到「亓若浴」為止。甲本、傅奕本也有；王弼、河上公本沒有。|It says. Usage: introduces the seven likenesses that follow, as far as 亓若浴. Copy A and Fu Yi's text have it too; the Wang Bi and Heshang Gong texts do not.
+
+@p2
+T: 與呵，~亓若冬涉水；/猷呵，~亓若畏四鄰；/嚴呵，~亓若客；/渙呵，~亓若淩澤；
+Z: ㄩˋ ㄏㄜ ㄑㄧˊ ㄖㄨㄛˋ ㄉㄨㄥ ㄕㄜˋ ㄕㄨㄟˇ ㄧㄡˊ ㄏㄜ ㄑㄧˊ ㄖㄨㄛˋ ㄨㄟˋ ㄙˋ ㄌㄧㄣˊ ㄧㄢˇ ㄏㄜ ㄑㄧˊ ㄖㄨㄛˋ ㄎㄜˋ ㄏㄨㄢˋ ㄏㄜ ㄑㄧˊ ㄖㄨㄛˋ ㄌㄧㄥˊ ㄕˋ
+B: 遲疑啊，他們好像在冬天涉水；猶豫啊，他們好像害怕四周的鄰居；莊重啊，他們好像在別人家做客；渙散啊，他們好像冰在融化；
+E: So slow to step! as though wading in winter. So wavering! as though in fear of the neighbors on all four sides. So grave! as though a guest. So loosened! as though ice were letting go.
+N: 與|ㄩˋ|或通假：與 → 豫。遲疑，不敢馬上動。讀ㄩˋ，不讀ㄩˇ。王弼、傅奕本作「豫」；甲本、河上公本也作「與」，兩種整理本都沒有另外注出別的字。河上公講成「重慎」，做事小心。「與」和下一行的「猷」合起來就是「猶豫」。|Possible loan: 與 → 豫. Slow to move, wary; read ㄩˋ, not ㄩˇ. Usage: the Wang Bi and Fu Yi texts have 豫. Copy A and the Heshang Gong text also have 與, and the two modern editions give no other word for it. Together with 猷 in the next line it makes 猶豫 "to hesitate".
+N: 呵|ㄏㄜ|語氣詞，「啊」；四個都是。|An exclamation; all four.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。他（們），指行道的人；四個都是。|Variant form: 亓 → 其. They, those who work at the Way; all four.
+N: 猷|ㄧㄡˊ|異體字：猷 → 猶。遲疑不決。兩個字組成的部分相同，只是位置換了。第五章的「猷」是「好像」。王弼、河上公、傅奕本作「猶」。|Variant form: 猷 → 猶. Undecided, wavering. Usage: the same parts, placed differently. In chapter 5 it is "to be like". The received texts have 猶.
+N: 嚴|ㄧㄢˇ|通假：嚴 → 儼。莊重、恭敬。讀ㄧㄢˇ，不讀ㄧㄢˊ。《說文》：「嚴：教命急也」；「儼：……一曰好皃」，以「嚴」為聲旁。兩種整理本讀作「儼」，王弼、河上公、傅奕本作「儼」。|Loan character: 嚴 → 儼. Grave, respectful; read ㄧㄢˇ, not ㄧㄢˊ. Usage: 嚴 "stern" is the phonetic part of 儼, which both modern editions read and the received texts have.
+N: 客|ㄎㄜˋ|客人。王弼、河上公本作「容」，見爭議說明。|A guest. Usage: the Wang Bi and Heshang Gong texts have 容; see the dispute note.
+N: 渙|ㄏㄨㄢˋ|散開、鬆散。河上公：「渙者，解散。」|To scatter, loosen.
+N: 淩澤|ㄌㄧㄥˊ ㄕˋ|通假：淩 → 凌。通假：澤 → 釋。冰融化。「凌」是積冰；「釋」是解散，讀ㄕˋ，不讀ㄗㄜˊ。「澤」和「釋」聲旁相同；《說文》：「釋：解也。」兩種整理本都這樣讀。甲本也寫「淩澤」；王弼、河上公本作「冰之將釋」，傅奕本作「冰將釋」，多了「將」，是快要融化。|Loan character: 淩 → 凌. Loan character: 澤 → 釋. Ice melting. Usage: 凌 is ice; 澤 "marsh" has the same phonetic part as 釋 "to come loose" and is read ㄕˋ, not ㄗㄜˊ. So both modern editions. Copy A also has 淩澤. The received texts have 冰(之)將釋, "ice about to melt".
+C: 河上公一行一行解釋：冬天過河是「心難之也」，心裡覺得難；怕鄰居是「若人犯法，畏四鄰知之也」；冰融化是「除情去欲，日以空虛」。王弼對第一行說，想過又不想過，心情看不出來；第二行說上德的人「德趣不可見，亦猶此也」。河上公看到的是謹慎，王弼看到的是別人看不透他；他說的「四鄰」，是一起攻打中央君主的四方鄰國。
+CE: Heshang Gong goes line by line: crossing in winter is "finding it hard in one's heart"; fearing the neighbors is "like a man who has broken the law and is afraid that the neighbors on all four sides know it"; the melting ice is "getting rid of feelings and desires, and day by day becoming emptier". Wang Bi says on the first line that one would cross and would not cross, and what one feels cannot be seen; on the second, that with a person of highest virtue "the bent of the virtue cannot be seen: it is just like this". Heshang Gong sees caution here, Wang Bi someone whom others cannot see through; and his "four neighbors" are states that attack the ruler in the middle from all sides.
+D: 第三行是「客」還是「容」？其他三行大家的文字相近。
+D: 作「客」：帛書兩本、傅奕本、想爾注本；據2011年《郭店楚墓竹書》整理本，郭店竹簡也是「客」。想爾注說「謙不敢犯惡，若客坐主人堂也」，林希逸說「客者，不自由之意」。冬天涉水、鄰居、客、冰，都是具體的比喻。
+D: 作「容」：王弼、河上公和蘇轍本。蘇轍說「無所不敬，未嘗惰也」，說的是莊重的容貌；李榮說「為容唯事安然」。河上公的正文雖然作「容」，注裡卻說「如客畏主人，儼然無所造作也」，講的是「客」。
+D: 本書照帛書作「客」。
+DE: Is the third line 客 "guest" or 容 "look, bearing"? In the other three lines the texts are close to each other.
+DE: 客: both silk copies, Fu Yi's text and the Xiang'er text; and by the 2011 edition the Guodian slips have 客 too. The Xiang'er commentary: "Humble, not daring to do wrong, like a guest sitting in the host's hall." Lin Xiyi (Song): "a guest means one who is not free to do as he likes". Wading in winter, neighbors, a guest, ice: each is a concrete likeness.
+DE: 容: the Wang Bi, Heshang Gong and Su Che texts. Su Che (Song) says "there is nothing toward which one is not respectful, and one is never careless", that is, a grave bearing; Li Rong (Tang), "in bearing, one aims only at calm". The Heshang Gong text has 容, but his comment says "like a guest in awe of the host, grave and doing nothing of his own accord", which explains 客.
+DE: This book keeps to the silk's 客.
+K: 渙。維基文庫作「浼」；1980年和2014年整理本都作「渙」。「鄰」在帛書上是另一種寫法，下面是「文」，上面兩小塊在照片上看不清：1980年整理本印作「吅」，2014年整理本印作「厸」。本書印通行的「鄰」。
+KE: Reading: 渙. Wikisource has 浼; the 1980 and 2014 editions both have 渙. 鄰 has another form on the silk, with 文 below; the two small shapes above it are unclear on the photograph, and the 1980 edition prints them as 吅, the 2014 edition as 厸. We print the usual 鄰.
+
+---
+T: 沌呵，~亓若樸；/湷呵，~亓若濁；/𣼥呵，~亓若浴。
+Z: ㄉㄨㄣ ㄏㄜ ㄑㄧˊ ㄖㄨㄛˋ ㄆㄨˊ ㄉㄨㄣˋ ㄏㄜ ㄑㄧˊ ㄖㄨㄛˋ ㄓㄨㄛˊ ㄎㄨㄤˋ ㄏㄜ ㄑㄧˊ ㄖㄨㄛˋ ㄍㄨˇ
+B: 敦厚啊，他們好像沒有加工的木頭；混沌啊，他們好像渾濁的水；空曠啊，他們好像山谷。
+E: So solid! as though unworked wood. So blended! as though clouded water. So open! as though a valley.
+N: 沌|ㄉㄨㄣ|或通假：沌 → 敦。厚實。讀ㄉㄨㄣ，不讀ㄉㄨㄣˋ。王弼、河上公、傅奕本作「敦」；1980年的整理者拿它來比較，2014年的整理者說可能該讀「敦」。照本字講，是混沌、沒有分開，想爾注本正作「混若樸」。甲本這個字殘缺。|Possible loan: 沌 → 敦. Thick, solid; read ㄉㄨㄣ, not ㄉㄨㄣˋ. Usage: the received texts have 敦; the 1980 edition compares it, and the 2014 edition thinks 沌 is possibly to be read so. As written it would be "undivided, unformed", and the Xiang'er text has 混 here. The character is lost in copy A.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。他（們），指行道的人；三個都是。|Variant form: 亓 → 其. They; all three.
+N: 樸|ㄆㄨˊ|沒有加工過的木材。河上公說「形未分」，還沒有做成什麼。|Wood that has not been worked. Usage: Heshang Gong: its shape is not yet divided up.
+N: 湷|ㄉㄨㄣˋ|或通假：湷 → 沌。混沌、渾濁不分。教育部辭典沒有「湷」。2014年的整理者讀作「沌」，說它跟「渾」音義都相近。王弼、傅奕本作「混」，河上公本作「渾」，想爾注本作「肫」。|Possible loan: 湷 → 沌. Blended, not clear. Usage: 湷 is not in the dictionary. The 2014 edition reads 沌 and finds it near to 渾 in sound and sense. The Wang Bi and Fu Yi texts have 混, the Heshang Gong text 渾, the Xiang'er text 肫.
+N: 濁|ㄓㄨㄛˊ|渾濁的水。河上公說「與眾合同，不自專也」，不顯出自己跟別人不同。|Clouded water. Usage: Heshang Gong explains it as being one with the many and not insisting on oneself.
+N: 𣼥|ㄎㄨㄤˋ|或通假：𣼥 → 曠。空闊。教育部辭典沒有「𣼥」。兩種整理本都沒有說它代表哪個詞；「曠」只見於王弼、河上公、傅奕、想爾注本，本書據此理解。甲本這個字殘缺。|Possible loan: 𣼥 → 曠. Wide and empty. Usage: 𣼥 is not in the dictionary, and neither modern edition says what word it stands for. 曠 comes only from the received texts, which this book follows here. The character is lost in copy A.
+N: 浴|ㄍㄨˇ|通假：浴 → 谷。山谷。讀ㄍㄨˇ，不讀ㄩˋ。「浴」以「谷」為聲旁，第三十九章也這樣寫。甲本也寫「浴」；王弼、河上公、傅奕本作「谷」。河上公：「谷者，空虛。」這三行的次序，王弼、河上公、傅奕本是樸、谷、濁。|Loan character: 浴 → 谷. Valley; read ㄍㄨˇ, not ㄩˋ. Usage: 谷 is the phonetic part of 浴; chapter 39 has the same spelling. Copy A also has 浴; the received texts have 谷, and put the three lines in the order wood, valley, clouded water.
+C: 王弼把七個比喻合起來說：「凡此諸若，皆言其容象不可得而形名也。」這些「好像」都是說，他們的樣子沒有辦法用形狀和名稱說定。
+CE: Wang Bi sums up the seven likenesses: "All these 'as though' say that their look and semblance cannot be pinned down by shape or name."
+K: 湷、𣼥。維基文庫作「春」、「莊」；1980年和2014年整理本都作「湷」、「𣼥」（氵旁）。帛書照片上「湷」的「氵」旁清楚；「𣼥」的「氵」旁可以看出，右邊筆畫模糊。
+KE: Readings: 湷 and 𣼥. Wikisource has 春 and 莊; the 1980 and 2014 editions both have 湷 and 𣼥, written with 氵 "water". On the silk photograph the 氵 of 湷 is clear; that of 𣼥 can be made out, but its right side is blurred.
+
+@p3
+T: 濁而靜之，=徐清；/女以重之，=徐生。
+Z: ㄓㄨㄛˊ ㄦˊ ㄐㄧㄥˋ ㄓ ㄒㄩˊ ㄑㄧㄥ ㄖㄨˊ ㄧˇ ㄉㄨㄥˋ ㄓ ㄒㄩˊ ㄕㄥ
+B: 渾濁了，讓它靜下來，就慢慢變清；如果再使它動起來，就慢慢有了生機。
+E: It is clouded: let it be still, and slowly it comes clear. If then it is set moving, slowly it comes to life.
+N: 靜之|ㄐㄧㄥˋ ㄓ|使它安靜。「靜」後面有「之」，是「使……靜」。「之」是什麼，見爭議說明。甲本寫「情」。|To make it still. Usage: 靜 has an object and means "to make still". What "it" is, is disputed; see the dispute note. Copy A writes 情.
+N: 徐|ㄒㄩˊ|慢慢地；兩個都是。《說文》：「徐：安行也。」王弼說「詳慎也」。|Slowly, without haste; both times.
+N: 女|ㄖㄨˊ|或通假：女 → 如。如果。讀ㄖㄨˊ，不讀ㄋㄩˇ。這是本書自己的讀法，根據是帛書兩本都寫「女」，第十三章也用「女」寫「如」。1980年和2014年的整理者認為該是「安」（安靜），見爭議說明。|Possible loan: 女 → 如. If; read ㄖㄨˊ, not ㄋㄩˇ. Usage: this is the book's own reading. Both silk copies write 女, and in chapter 13 女 also stands for 如. The 1980 and 2014 editions hold that it should be 安 "at rest"; see the dispute note.
+N: 重|ㄉㄨㄥˋ|通假：重 → 動。使它動。讀ㄉㄨㄥˋ，不讀ㄓㄨㄥˋ。「重」是「動」的聲旁，《說文》：「動：作也。从力重聲。」甲本也寫「重」；兩種整理本讀作「動」，王弼、河上公、傅奕本作「動」。「以」是「用」：用動來對待它。|Loan character: 重 → 動. To set moving; read ㄉㄨㄥˋ, not ㄓㄨㄥˋ. Usage: 重 is the phonetic part of 動. Copy A also has 重; both modern editions read 動, which the received texts have.
+D: 這裡有兩個問題：「女」是「如」還是「安」？變清、有生機的是什麼？
+D: 先說「女」。讀「安」：王弼、河上公、傅奕和想爾注本都是「安」，1980年和2014年的整理者把「女」當作「安」的誤寫。這樣前後相對：渾濁的，靜下來就清；安靜的，動起來就生。王弼說「濁以靜物則得清，安以動物則得生」。據2011年《郭店楚墓竹書》整理本，郭店竹簡也作「安」，但整理者標明不能確定。
+D: 讀「如」：帛書兩本都是「女」，如果是誤寫，就是兩本都錯；第十三章的「女」也讀作「如」。這樣第二行接著第一行說：靜了以後，如果再動。難處是跟上一行的「濁」不相對，而且沒有注家這樣講。
+D: 王弼、河上公、傅奕本和郭店竹簡前面有「孰能」，是問句：「誰能……？」王弼說「孰能者，言其難也」。帛書兩本和想爾注本沒有，是直接說明。
+D: 再說清的是什麼。河上公說是水：「水之濁止而靜之，徐徐自清也」，後一行說人「安靜以久，徐徐以長生也」。想爾注說是「求生之人」，先像癡濁，然後清靜。蘇轍說是被外物攪濁的「性」。王弼只說「物」。《淮南子．原道》也有「濁而徐清」，說的是道像泉水湧出。
+D: 本書照帛書兩本讀「如」；「之」照原文譯成「它」，不說是什麼。
+DE: There are two questions. Is 女 to be read 如 "if" or 安 "at rest"? And what is it that comes clear and comes to life?
+DE: First, 女. As 安: the Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts all have 安, and the editors of 1980 and 2014 take 女 as a miswriting of it. The two halves then answer each other: what is clouded, being stilled, comes clear; what is at rest, being moved, comes to life. Wang Bi: "Clouded, and by it things are stilled: then they are clear. At rest, and by it things are moved: then they live." By the 2011 edition the Guodian slips also have 安, but the editors mark it as uncertain.
+DE: As 如: both silk copies have 女, and if it is a miswriting, both have it; and in chapter 13 too 女 is read 如. The second line then goes on from the first: after the stillness, if there is movement again. The difficulty is that it does not match 濁 in the line above, and that no commentator explains it so.
+DE: The Wang Bi, Heshang Gong and Fu Yi texts and the Guodian slips have 孰能 "who can?" in front, which makes these lines questions. Wang Bi: "'Who can' says that it is hard." The two silk copies and the Xiang'er text do not have it, and simply state.
+DE: Next, what comes clear. For Heshang Gong it is water: "the cloudiness of water is stopped and stilled, and little by little it clears of itself"; in the second line it is a person who is "at rest for long, and little by little lives long". For the Xiang'er commentary it is "the person who seeks life", who first seems dull and clouded and then is clear and still. For Su Che (Song) it is one's nature, clouded by outside things. Wang Bi says only "things". The Huainanzi, "Tracing the Way to Its Source", also has "clouded, and slowly it comes clear", of the Way welling up like a spring.
+DE: This book reads 如 with the characters of both silk copies. It translates 之 as "it" and does not say what it is.
+K: 女。維基文庫、1980年和2014年整理本都印「女」，帛書照片上也是「女」；兩種整理本認為應該是「安」。
+KE: Reading: 女. Wikisource and the 1980 and 2014 editions all print 女, and the silk photograph shows 女; both editions hold that 安 is meant.
+
+---
+T: 葆此道~〔不〕欲盈。/〔夫唯~不欲盈〕，/是以能𧝬~而不成。
+Z: ㄅㄠˇ ㄘˇ ㄉㄠˋ ㄅㄨˋ ㄩˋ ㄧㄥˊ ㄈㄨˊ ㄨㄟˊ ㄅㄨˋ ㄩˋ ㄧㄥˊ ㄕˋ ㄧˇ ㄋㄥˊ ㄅㄧˋ ㄦˊ ㄅㄨˋ ㄔㄥˊ
+B: 保住這個道，就不想要滿。正因為不想要滿，所以能夠破舊，而不完成。
+E: To keep this Way is not to want to be full. Just because one does not want to be full, one can be worn and not completed.
+N: 葆|ㄅㄠˇ|通假：葆 → 保。保住、守住。第九章也這樣寫。甲本也作「葆」；王弼、河上公、傅奕本作「保」。|Loan character: 葆 → 保. To keep, hold on to. Usage: as in chapter 9. Copy A also has 葆, the received texts 保.
+N: 不|ㄅㄨˋ|補字：據甲本。甲本作「葆此道不欲盈」。乙本缺口大約有兩個字，1980年和2014年的整理者都照傳世本補成「者不」；甲本沒有「者」，本書照規則只補「不」。|Supplied from: silk copy A. Usage: the gap in copy B is about two characters wide, and the 1980 and 2014 editions fill it with 者不, as in the received texts. Copy A has no 者, and by our rule only 不 is supplied.
+N: 夫唯不欲盈|ㄈㄨˊ ㄨㄟˊ ㄅㄨˋ ㄩˋ ㄧㄥˊ|補字：據甲本。正因為不想要滿。乙本這裡沒有破損：抄寫的人從前一個「欲盈」跳到後一個，漏了這一句，1980年和2014年的整理者都這樣說。甲本有「夫唯不欲」，下面殘缺，「盈」據王弼本；王弼本作「夫唯不盈」，沒有「欲」。|Supplied from: silk copy A. Just because one does not want to be full. Usage: nothing is torn here. The scribe skipped from one 欲盈 to the next and left the sentence out, as the 1980 and 2014 editions both say. Copy A has 夫唯不欲 and then breaks off; 盈 is from the Wang Bi text, which has 夫唯不盈, without 欲.
+N: 盈|ㄧㄥˊ|滿、過度。河上公說是「奢泰盈溢」，王弼說「盈必溢也」。|Full, too full. Usage: what is full runs over.
+N: 𧝬|ㄅㄧˋ|異體字：𧝬 → 敝。破舊。「敝」下面加「衣」；《說文》「敝」有「敗衣」一義，本來就跟衣服有關。教育部辭典沒有「𧝬」；兩種整理本都讀作「敝」。傅奕本作「敝」，王弼、河上公本作「蔽」。|Variant form: 𧝬 → 敝. Worn, shabby. Usage: 敝 with 衣 "clothes" below; the Shuowen gives "worn-out clothes" as one sense of 敝. 𧝬 is not in the dictionary, and both modern editions read 敝. Fu Yi's text has 敝, the Wang Bi and Heshang Gong texts 蔽.
+N: 成|ㄔㄥˊ|完成、成就。甲本「成」前面殘缺。別的本子多一個「新」，或者作「復成」，見爭議說明。|To be completed. Usage: copy A is lost just before 成. Other texts have 新成 or 復成; see the dispute note.
+D: 最後一句是「破舊而不完成」，還是破舊之後又變新？
+D: 帛書乙本作「能敝而不成」，傅奕本也是。《淮南子．道應》引作「故能弊而不新成」，前面說「月盈而虧」，先王用愚、陋、畏、儉、讓來守住天下，才不會失去；沒有另外解釋「弊」和「新成」。河上公本作「蔽不新成」，他說「蔽者，匿光榮也。新成者，貴功名」，不貴功名，也是不求「成」。林希逸說只見舊、不見新，「則千載如一日矣」；但他把「成」單獨斷成一句，說是道的「大成」。
+D: 說會更新的：想爾注說「能改弊為成耳」；司馬光的本子作「能弊復成」，他說是「謙受益」；李榮說「雖老而還少，在弊如更新」。蘇轍說物沒有不破舊的，不滿的人，「其弊不待新成而自去」。這樣講，跟上文慢慢變清、慢慢有生機的方向一致；但是正文要作「復成」或「新成」。
+D: 王弼把「蔽」講成「覆蓋也」，沒有解釋「不新成」。
+D: 本書照帛書譯：能夠破舊，而不完成。
+DE: Does the last sentence say "worn and not completed", or that what is worn becomes new again?
+DE: Copy B of the silk has 能敝而不成, and so has Fu Yi's text. The Huainanzi, "Responses of the Way", quotes the line as 故能弊而不新成, after saying that "the moon is full and then wanes", and that the former kings kept all under heaven, and did not lose it, by simplicity, narrowness, fear, thrift and yielding; it does not explain 弊 and 新成 separately. The Heshang Gong text has 蔽不新成, and he says "蔽 is to hide one's glory; 新成 is to prize merit and fame"; not prizing fame is also not seeking to be 成. Lin Xiyi (Song) says that where only the old is seen and nothing new, "a thousand years are like one day"; but he cuts off 成 as a sentence by itself, the "great completion" of the Way.
+DE: That it is renewed: the Xiang'er commentary says "one can change what is worn into what is complete". Sima Guang's (Song) text has 能弊復成, and he explains "the humble receive increase". Li Rong (Tang): "though old, one becomes young again; in what is worn, one is as if renewed". Su Che (Song) says that nothing escapes wear, but for one who is not full "the wear goes away of itself and does not wait for a new completion". This goes the same way as the lines above, where things slowly clear and come to life; but the text then has to have 復成 or 新成.
+DE: Wang Bi explains 蔽 as "to cover" and says nothing on 不新成.
+DE: This book translates the silk as it stands: one can be worn, and is not completed.
+K: 𧝬。維基文庫作「敝」；1980年和2014年整理本都作「𧝬」（「敝」下加「衣」）。帛書照片太模糊，不能確定。今從兩種整理本，存疑。「夫唯不欲盈」帛書沒有，也沒有破損，是抄寫時漏掉的；據甲本補，「盈」字據王弼本。
+KE: Reading: 𧝬. Wikisource has 敝; the 1980 and 2014 editions both have 𧝬, 敝 over 衣 "clothes". The silk photograph is too faint to settle it. We follow the two editions and mark the form uncertain. 夫唯不欲盈 is not on the silk, though nothing is torn there: the scribe left it out. It is supplied from copy A, and its 盈 from the Wang Bi text.

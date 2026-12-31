@@ -1,0 +1,91 @@
+# 老子・德道經 第十三章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 弄辱若驚，/貴大患若身。
+Z: ㄔㄨㄥˇ ㄖㄨˋ ㄖㄨㄛˋ ㄐㄧㄥ ㄍㄨㄟˋ ㄉㄚˋ ㄏㄨㄢˋ ㄖㄨㄛˋ ㄕㄣ
+B: 得寵和受辱，都像受到驚嚇；看重大禍患，像看重自己的身體一樣。
+E: Favor and disgrace: each is like a sudden fright. Great trouble is given as much weight as one's own body.
+N: 弄|ㄔㄨㄥˇ|通假：弄 → 寵。得寵、受到寵愛。讀ㄔㄨㄥˇ，不讀ㄋㄨㄥˋ。「弄」本來是把玩，《說文》：「弄：玩也」；「寵：尊居也」，是尊貴的地位。1980年的整理者說是借用，2014年的整理者也讀作「寵」。甲本寫「龍」；王弼、河上公、傅奕本作「寵」。|Loan character: 弄 → 寵. Favor; to be favored. Read ㄔㄨㄥˇ, not ㄋㄨㄥˋ. Usage: 弄 is "to play with" and 寵 "an honored place". The 1980 edition calls it a borrowing, and the 2014 edition also reads 寵. Copy A writes 龍; the received texts have 寵.
+N: 若驚|ㄖㄨㄛˋ ㄐㄧㄥ|像受到驚嚇。「若」是「像」。陸德明記顧氏說「若，而也」，那就是「得寵受辱，因而吃驚」。|Like being startled. Usage: 若 is "like". Lu Deming records a commentator, Gu, who takes it as 而: "and so is startled".
+N: 貴|ㄍㄨㄟˋ|看重，動詞。陸德明說「重也」；河上公說「畏也」，是害怕，見爭議說明。|To give weight to, set store by; a verb. Usage: Lu Deming has "to hold weighty", Heshang Gong "to fear"; see the dispute note.
+N: 患|ㄏㄨㄢˋ|禍害、災難。|Trouble, calamity.
+D: 這裡有兩個問題：「弄（寵）辱」是並列的兩樣，還是「寵愛恥辱」？「貴大患若身」又怎麼講？
+D: 先說「寵辱」。當作兩樣的，河上公說「身寵亦驚，身辱亦驚」，王弼說「寵必有辱，榮必有患」。這種驚是好是壞，說法不同：河上公說得寵的人「如臨深危」，不敢驕傲奢侈；想爾注說得寵「當如驚不熹也」，不該高興；蘇轍說「古之達人驚寵如驚辱」：這三家都認為該驚。李榮說「唯虛澹之人不駭其慮」，林希逸說「寵辱不足驚而人驚之」，這兩家認為不該驚。
+D: 當作「寵愛恥辱」的，據2014年整理本的介紹，是裘錫圭：郭店竹簡裡一般讀作「驚」的那個字，他認為該讀「榮」，意思是寵愛恥辱，好像它是光榮。這樣就跟「貴大患若身」句法相同，而後來各本的「驚」都是誤讀。但是2011年《郭店楚墓竹書》整理本讀作「驚」，帛書兩本寫的也是「驚」。
+D: 再說「貴大患若身」。河上公說「貴，畏也。若，至也」，是害怕大禍臨到自己身上。王弼說大患是「榮寵之屬」，人迷戀它，「返之於身，故曰大患若身也」。想爾注說違背道去求榮耀，「患歸若身矣」，「若」指那個人。李榮說「貴身即有大患」。林希逸說「身為大患而人貴之」，「若」是「而」。蘇轍說「貴之為言難也」：要把有身體看成難事，就像把大患看成難事。司馬光說聲色財物是身體的大患，一般人卻看得比身體還重。
+D: 本書照帛書的字，把「寵辱」當並列的兩樣；「貴大患若身」照句子的結構直譯，把「若」講成「像」。這是本書自己的讀法，沒有注家正好這樣講；司馬光的話最接近。這兩句是勸告還是批評，原文沒有說，譯文也不說。
+DE: There are two questions. Is 弄辱 (寵辱) two things side by side, "favor and disgrace", or "to favor disgrace"? And how is 貴大患若身 to be taken?
+DE: First, 寵辱. As two things: Heshang Gong says, "Favored, one is startled too; disgraced, one is startled too." Wang Bi: "Favor is sure to have its disgrace, glory its trouble." Whether it is good to be startled is seen differently. For Heshang Gong the favored one is "as if at the edge of a deep drop" and does not dare to be proud or lavish; the Xiang'er commentary says that on getting favor "one should be as if startled, and not be pleased"; Su Che (Song) says that "the people of insight in old times were startled by favor just as by disgrace". For these three, one should be startled. Li Rong (Tang) says "only the empty and tranquil do not have their thoughts alarmed", and Lin Xiyi (Song) "favor and disgrace are not worth being startled at, and yet people are startled": for these two one should not be.
+DE: As "to favor disgrace": this is the view of Qiu Xigui, as reported in the 2014 edition. The character in the Guodian slips that is usually read 驚 should in his view be read 榮 "honor": one favors disgrace as if it were an honor. The phrase is then built like 貴大患若身, and the 驚 of all the later copies is a misreading. But the 2011 edition of the Guodian bamboo slips reads 驚, and 驚 is what both silk copies write.
+DE: Next, 貴大患若身. Heshang Gong: "貴 is to fear; 若 is to reach": one fears that great trouble will reach one's body. Wang Bi says that great trouble is "the sort of thing that glory and favor are"; people are bewitched by it, and "it turns back upon the body; hence 'great trouble is like the body'". The Xiang'er commentary says that when one goes against the Way in search of glory, "the trouble comes home to that body", with 若 as "that person". Li Rong: "to prize the body is to have great trouble". Lin Xiyi: "the body is a great trouble, and yet people prize it", with 若 as "and yet". Su Che: "貴 here means to find hard": one should find it as hard to have a body as to have great trouble. Sima Guang (Song) says that sights, sounds, tastes and goods are the great trouble of the body, and yet most people give them more weight than the body itself.
+DE: This book keeps to the characters of the silk and takes "favor" and "disgrace" as two things side by side. It translates 貴大患若身 by the build of the phrase, with 若 as "like". This is the book's own reading, and no commentator explains it in just this way; what Sima Guang says comes closest. Whether the two lines advise or criticize the text does not say, and neither do the translations.
+
+---
+T: 何胃~弄辱若驚？/弄之為下也，/得之若驚，~失之若驚，/是胃~弄辱若驚。
+Z: ㄏㄜˊ ㄨㄟˋ ㄔㄨㄥˇ ㄖㄨˋ ㄖㄨㄛˋ ㄐㄧㄥ ㄔㄨㄥˇ ㄓ ㄨㄟˊ ㄒㄧㄚˋ ㄧㄝˇ ㄉㄜˊ ㄓ ㄖㄨㄛˋ ㄐㄧㄥ ㄕ ㄓ ㄖㄨㄛˋ ㄐㄧㄥ ㄕˋ ㄨㄟˋ ㄔㄨㄥˇ ㄖㄨˋ ㄖㄨㄛˋ ㄐㄧㄥ
+B: 什麼叫做得寵和受辱都像受到驚嚇？得寵是低下的事：得到它，像受到驚嚇；失去它，也像受到驚嚇。這就叫做得寵和受辱都像受到驚嚇。
+E: What is meant by "favor and disgrace: each is like a sudden fright"? Being favored is the low thing: to get it is like a sudden fright, and to lose it is like a sudden fright. This is what is meant by "favor and disgrace: each is like a sudden fright".
+N: 胃|ㄨㄟˋ|通假：胃 → 謂。說、叫做；兩個都是。「何胃」是「什麼叫做」，「是胃」是「這叫做」。「謂」以「胃」為聲旁，同音借用。王弼、河上公、傅奕本作「謂」。|Loan character: 胃 → 謂. To mean, to call; both times. 何胃 is "what is meant by", 是胃 "this is what is meant by". Usage: 胃 "stomach" is the phonetic part of 謂, which the received texts have.
+N: 弄|ㄔㄨㄥˇ|通假：弄 → 寵。得寵；三個都是。說明見上一句。|Loan character: 弄 → 寵. Favor; all three. Usage: see the sentence above.
+N: 弄之為下也|ㄔㄨㄥˇ ㄓ ㄨㄟˊ ㄒㄧㄚˋ ㄧㄝˇ|得寵這件事，是在下的。「之」放在主語和謂語中間，把整句連成一個話題，下面兩行再說明。甲本作「龍之為下」；王弼、傅奕本作「寵為下」，河上公本作「辱為下」。據2011年《郭店楚墓竹書》整理本，郭店竹簡也說「寵」為下。|As for favor's being the low thing. Usage: 之 between subject and predicate makes the clause a topic, which the next two lines explain. Copy A has 龍之為下; the Wang Bi and Fu Yi texts have 寵為下, the Heshang Gong text 辱為下. The Guodian slips, by the 2011 edition, also say this of 寵.
+N: 得之、失之|ㄉㄜˊ ㄓ ㄕ ㄓ|「之」是「它」，本書理解為寵。河上公也說得到的是「寵榮」，失去是「失寵處辱也」。|To get it, to lose it. Usage: we take 之 as favor. Heshang Gong too speaks of getting favor and glory, and of losing favor and being in disgrace.
+D: 「為下」的是什麼？
+D: 說是寵：蘇轍說「辱生於寵而世不悟，以寵為上，而以辱為下」，如果知道恥辱是從得寵來的，「則寵顧為下矣」。李榮的第二種解釋也這樣說：得寵的人在上面，接近危險，「榮來辱及，寵乃為下」。
+D: 說是辱：河上公本的正文就是「辱為下」，他說「辱為下賤」。李榮的第一種解釋說，寵尊貴，應該說「上」，辱卑賤，應該說「下」，這裡只是省略了一半。
+D: 說是人：想爾注說「為下者，貪寵之人，計之下者耳」，是貪求寵的人。王弼說「為下得寵辱榮患若驚，則不足以亂天下也」，「為下」像是指在下位的人。
+D: 說是被寵愛的東西：司馬光說士人「以道德為上，爵祿為下」，一般人卻「乃寵其辱」，把低下的東西當成寶貝。據2014年整理本的介紹，裘錫圭也把「為下」看成被寵愛的對象：寵愛「在人之下」這件事。
+D: 本書依蘇轍，因為帛書兩本說「為下」的都是寵。
+DE: What is it that is "low"?
+DE: Favor. Su Che (Song): "Disgrace is born of favor, and the world does not see it; it takes favor as high and disgrace as low." Once one knows that disgrace comes out of favor, "then it is favor that is low". This is also the second of Li Rong's (Tang) explanations: the favored one is high up and near to danger; "glory comes and disgrace arrives, and so favor is low".
+DE: Disgrace. The Heshang Gong text itself has 辱為下, and he says "disgrace is low and mean". Li Rong's first explanation is that favor is noble and should be called "high", disgrace is mean and should be called "low", and that the line is shortened and leaves out one half.
+DE: A person. The Xiang'er commentary: "Those who are low: people greedy for favor, whose reckoning is of the lowest." Wang Bi says: "If those below take favor and disgrace, glory and trouble as if startled, they are not such as could throw all under heaven into disorder"; here 為下 seems to be those in a lower place.
+DE: The thing that is favored. Sima Guang (Song) says that men of standing "take the Way and virtue as high, rank and pay as low", but that the crowd "even favors what is its disgrace": it treasures the low thing. As the 2014 edition reports, Qiu Xigui also takes 為下 as what is favored: one favors being below others.
+DE: This book follows Su Che, because in both silk copies it is favor that is called low.
+
+@p2
+T: 何胃~貴大患若身？/吾所以有大患者，~為吾有身也；/及吾無身，~有何患？
+Z: ㄏㄜˊ ㄨㄟˋ ㄍㄨㄟˋ ㄉㄚˋ ㄏㄨㄢˋ ㄖㄨㄛˋ ㄕㄣ ㄨˊ ㄙㄨㄛˇ ㄧˇ ㄧㄡˇ ㄉㄚˋ ㄏㄨㄢˋ ㄓㄜˇ ㄨㄟˋ ㄨˊ ㄧㄡˇ ㄕㄣ ㄧㄝˇ ㄐㄧˊ ㄨˊ ㄨˊ ㄕㄣ ㄧㄡˇ ㄏㄜˊ ㄏㄨㄢˋ
+B: 什麼叫做看重大禍患，像看重自己的身體一樣？我所以有大禍患，是因為我有這個身體；等到我沒有了身體，還有什麼禍患？
+E: What is meant by "great trouble is given as much weight as one's own body"? What brings me great trouble is my having a body; come to the point where I have none, and what trouble is there?
+N: 何胃|ㄏㄜˊ ㄨㄟˋ|通假：胃 → 謂。什麼叫做。|Loan character: 胃 → 謂. What is meant by.
+N: 所以……者|ㄙㄨㄛˇ ㄧˇ ㄓㄜˇ|……的原因。後面用「為……也」回答。跟現代連接句子的「所以」不同。|The reason why. Usage: answered by 為 … 也, "is because …". Not the modern "therefore".
+N: 為|ㄨㄟˋ|因為。讀ㄨㄟˋ，不讀ㄨㄟˊ；陸德明音「于偽反」。|Because; read ㄨㄟˋ, not ㄨㄟˊ, as Lu Deming notes.
+N: 及|ㄐㄧˊ|等到、到了……的時候。傅奕本作「苟」，是「如果」。|When it comes to the point that. Usage: Fu Yi's text has 苟 "if".
+N: 無身|ㄨˊ ㄕㄣ|沒有身體，或者不把身體放在心上，見爭議說明。乙本在這裡寫的是「無」，不是通常的「无」。|To have no body, or to give it no thought; see the dispute note. Usage: copy B writes 無 in full here, not its usual 无.
+D: 「無身」是什麼意思？
+D: 真的沒有身體的牽累：河上公說「使吾無有身體，得道自然，輕舉昇雲」，那是得道飛升；有身體的時候，要操心飢寒，放任欲望，所以「遇禍患也」。2014年的整理者把「無身」講成死亡。
+D: 心裡沒有它：李榮說「虛己忘心，無身也」；蘇轍說通達的人「忽然忘身而天下之患盡去」，身體還在，只是忘了它。王弼只說「歸之自然也」。
+D: 想爾注說「吾」是道，道「志欲無身，但欲養神耳」，不是要丟掉生命，而是不去供養身體的欲望。
+D: 這幾種講法，原文的「無身」都容得下。本書照字面譯，不決定是哪一種。
+DE: What does 無身 "to have no body" mean?
+DE: Really being without the burden of a body. Heshang Gong: "Suppose I had no body: I would gain the Way that is so of itself and rise lightly into the clouds." This is ascent by gaining the Way; as long as there is a body, one worries over hunger and cold, gives way to desires, and so "meets with calamity". The editors of 2014 explain 無身 as death.
+DE: Having it out of mind. Li Rong (Tang): "To empty oneself and forget the mind is to have no body." Su Che (Song): the one who sees through things "all at once forgets the body, and the troubles of all under heaven are gone"; the body is still there, only forgotten. Wang Bi says no more than "this is to give it back to what is so of itself".
+DE: In the Xiang'er commentary "I" is the Way, which "is set on having no body and wishes only to nourish the spirit". This is not giving up life but not serving the body's desires.
+DE: The words 無身 leave room for all of these. This book translates them as they stand and does not decide.
+
+@p3
+T: 故貴為身~於為天下，/若可以橐天下〔矣〕；/愛以身~為天下，/女可以寄天下矣。
+Z: ㄍㄨˋ ㄍㄨㄟˋ ㄨㄟˊ ㄕㄣ ㄩˊ ㄨㄟˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄖㄨㄛˋ ㄎㄜˇ ㄧˇ ㄊㄨㄛ ㄊㄧㄢ ㄒㄧㄚˋ ㄧˇ ㄞˋ ㄧˇ ㄕㄣ ㄨㄟˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄖㄨˊ ㄎㄜˇ ㄧˇ ㄐㄧˋ ㄊㄧㄢ ㄒㄧㄚˋ ㄧˇ
+B: 所以，把照顧自身看得比治理天下更重，這樣就可以把天下託付給他；愛惜自身，用這樣的態度治理天下，這樣就可以把天下寄託給他。
+E: So: to those who set looking after the self above running all under heaven, all under heaven can then be given in trust; to those who run all under heaven while cherishing the self, all under heaven can then be handed over.
+N: 貴為身於為天下|ㄍㄨㄟˋ ㄨㄟˊ ㄕㄣ ㄩˊ ㄨㄟˊ ㄊㄧㄢ ㄒㄧㄚˋ|看重「為身」，超過「為天下」。「於」是「比」。兩個「為」都讀ㄨㄟˊ：「為身」是照顧自身，「為天下」是治理天下。2014年的整理者也這樣講。王弼、河上公、傅奕本作「貴以身為天下」，見爭議說明。|To prize "looking after the self" more than "running all under heaven". Usage: 於 is "than". Both 為 are ㄨㄟˊ, "to do, see to". The 2014 edition explains it so. The received texts have 貴以身為天下; see the dispute note.
+N: 若|ㄖㄨㄛˋ|就、這樣才，不是「像」。《莊子．在宥》和傅奕本這裡用「則」。|Then, only then; not "like". Usage: the Zhuangzi and Fu Yi's text have 則 here.
+N: 橐|ㄊㄨㄛ|通假：橐 → 託。託付、交給人照管。讀ㄊㄨㄛ，不讀ㄊㄨㄛˊ。「橐」是口袋，《說文》：「橐：囊也」；「託：寄也」。兩字音近。甲本和王弼、傅奕、河上公本都有「託」（傅奕作「托」）；兩種整理本也讀作「託」。王弼、河上公本先說「寄」，後說「託」，次序跟帛書相反。|Loan character: 橐 → 託. To entrust; read ㄊㄨㄛ, not ㄊㄨㄛˊ. Usage: 橐 "sack" is near to it in sound. Copy A and the received texts have 託 (Fu Yi 托), and both modern editions read it so. The Wang Bi and Heshang Gong texts have the two verbs the other way round, 寄 first and then 託.
+N: 可以|ㄎㄜˇ ㄧˇ|可以把……。託付的是「天下」，託付給前面說的那個人；原文沒有寫出「他」。|Can be given: what is given is 天下, and it is given to the person just described, whom the text does not name again.
+N: 矣|ㄧˇ|補字：據甲本。語氣詞，表示「這樣就可以了」。下一行的「矣」乙本自己有。|Supplied from: silk copy A. A final particle, "then it is so". Usage: in the last line copy B has its own 矣.
+N: 愛以身為天下|ㄞˋ ㄧˇ ㄕㄣ ㄨㄟˊ ㄊㄧㄢ ㄒㄧㄚˋ|愛惜自身，這樣去治理天下。「以」字以下怎麼連，見爭議說明。|To cherish the self and in that way run all under heaven. Usage: for how the words from 以 on hang together see the dispute note.
+N: 女|ㄖㄨˊ|或通假：女 → 如。就、那麼，跟上面的「若」一樣。讀ㄖㄨˊ，不讀ㄋㄩˇ。2014年的整理者這樣讀；「如」以「女」為聲旁。1980年的整理者懷疑該是「安」（於是），因為《淮南子．道應》引作「焉可以」。甲本也寫「女」，下面作「何以」，2014年的整理者把那一句看成問句。王弼、河上公本作「若」。|Possible loan: 女 → 如. Then, like 若 above; read ㄖㄨˊ, not ㄋㄩˇ. Usage: so the 2014 edition; 女 is the phonetic part of 如. The 1980 edition suspects 安 "thereupon", because the Huainanzi quotes the line with 焉可以. Copy A also writes 女 but goes on with 何以, which the 2014 edition takes as a question. The Wang Bi and Heshang Gong texts have 若.
+D: 這裡有兩個問題：第一行是不是比較？「愛以身為天下」怎麼連？
+D: 先說第一行。帛書兩本都作「貴為身於為天下」，《莊子．在宥》也有「故貴為身於為天下，則可以託天下」，前面說的是君子不得已才治理天下，「莫若无為」。照這個字面，是把自身放在治理天下之前。《莊子．讓王》說「唯无以天下為者，可以託天下也」，想法相近。
+D: 王弼、河上公、傅奕本和《淮南子．道應》作「貴以身為天下」，字面上沒有比較。《淮南子》引這兩句，說的是大王亶父離開國土，「可謂能保生矣」。王弼說「無以易其身，故曰貴也」，沒有東西能換走他的自身。蘇轍說「祿之以天下而重以身任之」，是不輕易拿自己去承擔天下，這樣的人忘了自身。河上公說這是「貴其身而賤人」的君主，只能暫時寄託，不能長久。想爾注的正文是「貴以身於天下」，也說貪寵的人「不可託天下」。
+D: 再說「愛以身為天下」。王弼說「無物可以損其身，故曰愛也」，愛的是自身。河上公也說「能愛其身」，但是接著說「非為己也，乃欲為萬民之父母」，是為了人民。照蘇轍的句法，「愛」和「貴」一樣管到句末：捨不得拿自身去治理天下。想爾注說愛身是「貪榮寵」，不合於道。
+D: 司馬光說愛的是天下：「愛利天下者，天下亦愛利之」。
+D: 本書第一行照帛書；第二行依王弼、河上公，因為兩人都說愛的是自身，但是不說是為了誰。
+DE: There are two questions. Is the first line a comparison? And how do the words 愛以身為天下 hang together?
+DE: First, the first line. Both silk copies have 貴為身於為天下, and so has the Zhuangzi, "Leaving Alone": "So prize looking after the self above looking after all under heaven, and then you can be entrusted with all under heaven." Just before, it says that when a gentleman has no choice but to rule, "nothing is as good as doing nothing". By these words the self comes before ruling. The Zhuangzi, "Yielding the Throne", has a similar thought: "Only one who has no use for all under heaven can be entrusted with all under heaven."
+DE: The Wang Bi, Heshang Gong and Fu Yi texts and the Huainanzi, "Responses of the Way", have 貴以身為天下, which in its wording is no comparison. The Huainanzi quotes the two lines of the old king Danfu, who left his land and "can be said to have known how to preserve life". Wang Bi: "There is nothing for which one would exchange the self; hence 'prize'." Su Che (Song): "He is paid with all under heaven, and yet is loath to take it on with his own person"; such a one has forgotten the self. Heshang Gong sees here the ruler who "prizes his own person and holds others cheap": all under heaven can be lodged with him for a while, but not for long. The Xiang'er text has 貴以身於天下, and the commentary also says that people greedy for favor "cannot be entrusted with all under heaven".
+DE: Next, 愛以身為天下. Wang Bi: "There is nothing by which one would let the self be harmed; hence 'cherish'": what is cherished is the self. Heshang Gong too has "able to cherish his person", but goes on: "not for himself: he wants to be father and mother of the ten thousand people", so that it is for the people's sake. On Su Che's grammar 愛, like 貴, reaches to the end of the clause: to be loath to spend one's own person on running all under heaven. For the Xiang'er commentary, to cherish the body is to be "greedy for glory and favor" and does not accord with the Way.
+DE: For Sima Guang (Song) what is cherished is all under heaven: "One who cherishes and benefits all under heaven is cherished and benefited by all under heaven in turn."
+DE: In the first line this book keeps to the silk. In the second it follows Wang Bi and Heshang Gong, because both say that what is cherished is the self; it does not say for whose sake.

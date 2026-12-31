@@ -1,0 +1,110 @@
+# 老子・德道經 第十四章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 視之而弗見，=〔名〕之曰微；/聽之而弗聞，=命之曰希；/捪之而弗得，=命之曰夷。
+Z: ㄕˋ ㄓ ㄦˊ ㄈㄨˊ ㄐㄧㄢˋ ㄇㄧㄥˊ ㄓ ㄩㄝ ㄨㄟˊ ㄊㄧㄥ ㄓ ㄦˊ ㄈㄨˊ ㄨㄣˊ ㄇㄧㄥˋ ㄓ ㄩㄝ ㄒㄧ ㄇㄧㄣˊ ㄓ ㄦˊ ㄈㄨˊ ㄉㄜˊ ㄇㄧㄥˋ ㄓ ㄩㄝ ㄧˊ
+B: 去看它，卻看不見，給它取名叫「微」；去聽它，卻聽不到，給它取名叫「希」；去撫摸它，卻摸不著，給它取名叫「夷」。
+E: Eyes are turned to it and do not see it: its name is "the faint". Ears are turned to it and do not hear it: it is named "the sparse". Hands feel for it and do not get hold of it: it is named "the level".
+N: 弗|ㄈㄨˊ|不。王弼、河上公、傅奕本作「不」。|Not. Usage: the received texts have 不.
+N: 名|ㄇㄧㄥˊ|補字：據甲本。取名，動詞。甲本三行都寫「名」；乙本後兩行自己寫「命」，2014年的整理者認為這裡原來可能也是「命」。本書照規則用甲本的字。|Supplied from: silk copy A. To name; a verb. Usage: copy A has 名 in all three lines. Copy B itself writes 命 in the next two, and the 2014 edition thinks that it probably had 命 here too; by our rule copy A's word is used.
+N: 微|ㄨㄟˊ|細小、隱約，看不清楚。陸德明：「細也。」|Faint, minute, hard to make out.
+N: 命|ㄇㄧㄥˋ|取名，跟「名」意思一樣；兩個都是。|To name, the same in sense as 名; both times.
+N: 希|ㄒㄧ|稀疏、少有。這裡說聲音稀少到聽不見。陸德明：「疏也，靜也。」第四十一章有「大音希聲」。|Sparse, rare; here of sound so thin that it is not heard. Usage: compare 大音希聲 in chapter 41.
+N: 捪|ㄇㄧㄣˊ|撫摸。《說文》：「捪：撫也。从手昏聲。一曰摹也。」教育部辭典沒有這個字，這裡讀ㄇㄧㄣˊ。王弼、河上公、傅奕本作「搏」，想爾注本作「摶」。|To stroke, feel with the hand. Usage: the dictionary does not list it; we read it ㄇㄧㄣˊ. The received texts have 搏, the Xiang'er text 摶.
+N: 夷|ㄧˊ|平、平坦。陸德明記顧氏說「平也」。這裡是平得摸不出什麼。|Level, smooth; here so level that the hand finds nothing.
+D: 三個名稱怎麼分配？各是什麼意思？
+D: 帛書兩本是看不見叫「微」，聽不到叫「希」，摸不著叫「夷」。1980年的整理者認為，「捪」是撫摸，「夷」是平滑，正好相配；後來「捪」錯成「搏」或「摶」，「微」和「夷」才換了位置。《淮南子．原道》說「視之不見其形，聽之不聞其聲，循之不得其身」，第三個動詞也不是「搏」，但是沒有說到三個名稱。
+D: 王弼、河上公、傅奕和想爾注本都是看不見叫「夷」，抓不到叫「微」。河上公解釋「無色曰夷」、「無聲曰希」、「無形曰微」，說的是「不可摶持而得之」，不能握在手裡。李榮說「夷，平也」，又說「大象無形，難可搏觸」。《莊子．知北遊》有「搏之而不得」，可見「搏」也是很早的說法。
+D: 林希逸認為三個字「初無分別」，都是形容道看不見、聽不到、拿不到，不必一個一個去分。
+D: 本書照帛書的次序。
+DE: How are the three names shared out, and what does each mean?
+DE: In both silk copies what is not seen is 微, what is not heard is 希, and what the hand does not get is 夷. The editors of 1980 hold that 捪 "to stroke" and 夷 "level, smooth" belong together, and that 微 and 夷 changed places only after 捪 had been miswritten as 搏 or 摶. The Huainanzi, "Tracing the Way to Its Source", has "look at it and its shape is not seen, listen to it and its sound is not heard, 循 it and its body is not got hold of": there too the third verb is not 搏, but the passage says nothing of the three names.
+DE: In the Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts what is not seen is 夷 and what the hand does not get is 微. Heshang Gong explains: "without color is called 夷", "without sound is called 希", "without form is called 微", and this last means that it "cannot be grasped and got hold of". Li Rong (Tang), who has "夷 is level", says of 微: "the great image has no form and can hardly be grasped or touched". The Zhuangzi, "Knowledge Wandered North", has "grasp at it (搏) and one does not get it", so that 搏 is early too.
+DE: Lin Xiyi (Song) thinks that the three words "were never meant to be told apart": they all describe the Way as not to be seen, heard or got hold of, and need not be divided one by one.
+DE: This book keeps the order of the silk.
+K: 捪。維基文庫作「昏」；1980年和2014年整理本都作「捪」（扌旁）。帛書照片上可以看清「扌」旁。這個字前面，帛書還有一個塗掉的「聽」字，本書不印。
+KE: Reading: 捪. Wikisource has 昏; the 1980 and 2014 editions both have 捪, written with 扌 "hand", which is clear on the silk photograph. Before it the silk has a blotted-out 聽, which we do not print.
+
+---
+T: 三者~不可至計，/故𦀲而為一。
+Z: ㄙㄢ ㄓㄜˇ ㄅㄨˋ ㄎㄜˇ ㄓˋ ㄐㄧㄝˊ ㄍㄨˋ ㄏㄨㄣˋ ㄦˊ ㄨㄟˊ ㄧ
+B: 這三樣不能追問到底，所以混合起來，成為「一」。
+E: With these three, no questioning gets to the bottom; and so they run together and are one.
+N: 三者|ㄙㄢ ㄓㄜˇ|三樣，指微、希、夷。王弼、河上公、傅奕本作「此三者」。|The three: the faint, the sparse, the level. Usage: the received texts have 此三者 "these three".
+N: 至|ㄓˋ|通假：至 → 致。推到底。跟第十章「槫氣至柔」的「至」一樣。甲本也寫「至」；兩種整理本讀作「致」，王弼、河上公、傅奕本作「致」。|Loan character: 至 → 致. To carry to the end. Usage: as in chapter 10. Copy A also has 至; both modern editions read 致, which the received texts have.
+N: 計|ㄐㄧㄝˊ|通假：計 → 詰。追問。讀ㄐㄧㄝˊ，不讀ㄐㄧˋ。《說文》：「詰：問也」；「計」是計算，借它的音。甲本也寫「計」；兩種整理本都讀作「詰」，王弼、河上公本作「詰」，傅奕本作「贅」。河上公：「不可問詰而得之也。」|Loan character: 計 → 詰. To question closely; read ㄐㄧㄝˊ, not ㄐㄧˋ. Usage: 計 "to reckon" is borrowed for its sound. Copy A also has 計. Both modern editions read 詰, which the Wang Bi and Heshang Gong texts have; Fu Yi's has 贅.
+N: 𦀲|ㄏㄨㄣˋ|通假：𦀲 → 混。混合。這個字由「糸」和「君」組成，教育部辭典沒有。2014年的整理者讀作「混」；1980年的整理者說它跟「緄」（ㄍㄨㄣˇ）、「掍」有關，意思同「混」。《說文》：「掍：同也。」王弼、河上公、傅奕本作「混」。|Loan character: 𦀲 → 混. To blend, run together. Usage: the character, made of 糸 and 君, is not in the dictionary. The 2014 edition reads 混; the 1980 edition connects it with 緄 and 掍 and gives the sense as "same as 混". The received texts have 混.
+K: 𦀲。維基文庫作「混」；1980年和2014年整理本都作「𦀲」。帛書照片上「糸」和「君」都清楚。
+KE: Reading: 𦀲. Wikisource has 混; the 1980 and 2014 editions both have 𦀲. On the silk photograph 糸 and 君 are both clear.
+
+@p2
+T: 一者，/亓上不謬，=亓下不忽，/尋尋呵~不可命也，/復歸於无物。
+Z: ㄧ ㄓㄜˇ ㄑㄧˊ ㄕㄤˋ ㄅㄨˋ ㄇㄧㄡˋ ㄑㄧˊ ㄒㄧㄚˋ ㄅㄨˋ ㄏㄨ ㄕㄥˊ ㄕㄥˊ ㄏㄜ ㄅㄨˋ ㄎㄜˇ ㄇㄧㄥˋ ㄧㄝˇ ㄈㄨˋ ㄍㄨㄟ ㄩˊ ㄨˊ ㄨˋ
+B: 「一」這個東西，它的上面不錯亂，它的下面不模糊，連綿不斷啊，沒有辦法給它取名，又回到沒有物的地方。
+E: The One: above, there is no tangle in it; below, there is no blur. On and on it runs! It cannot be named, and it goes back again to where there are no things.
+N: 一者|ㄧ ㄓㄜˇ|「一」這個東西。「者」提出話題。帛書在上一句「為一」的「一」後面加重複號「﹦」，表示這個字再讀一次：「為一。一者」。甲本也有。王弼、河上公、想爾注本沒有「一者」，傅奕本有。|As for the One. Usage: 者 sets up the topic. In the silk the 一 at the end of the sentence before carries the repeat mark ﹦: the character before it is read again, 為一。一者. Copy A has it too, and so has Fu Yi's text; the Wang Bi, Heshang Gong and Xiang'er texts do not have 一者.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。它的，指「一」；兩個都是。|Variant form: 亓 → 其. Its, the One's; both.
+N: 謬|ㄇㄧㄡˋ|錯亂。教育部「謬」有「亂」、「錯誤」的意思。這個字在這裡該怎麼講，兩種整理本都沒有說明；照字面譯，是本書的處理。王弼、河上公、傅奕、想爾注本作「皦」，見爭議說明。|Wrong, tangled. Usage: neither modern edition explains the word here; taking it as written is this book's own choice. The received texts have 皦 "bright"; see the dispute note.
+N: 忽|ㄏㄨ|模糊、看不分明，跟下面「沕望」（惚恍）的「惚」同音，意思也相近。這是本書的理解。王弼、河上公、傅奕本作「昧」，暗。|Blurred, indistinct. Usage: this is how we take it, close to 惚 in 沕望 (惚恍) below. The received texts have 昧 "dark".
+N: 尋尋|ㄕㄥˊ ㄕㄥˊ|或通假：尋 → 繩。連綿不斷的樣子。讀ㄕㄥˊ，不讀ㄒㄩㄣˊ。1980年的整理者認為兩字音近；王弼、河上公、傅奕本作「繩繩」。甲本也寫「尋」。陸德明記梁帝說「無涯際之貌」；司馬光說「延長之貌」，蘇轍說「運而不絕也」。林希逸卻說「繩繩，多也」。第二個字帛書只寫重複號「﹦」，表示前面的字再讀一次。|Possible loan: 尋 → 繩. Running on without a break; read ㄕㄥˊ, not ㄒㄩㄣˊ. Usage: the 1980 edition finds the two near in sound, and the received texts have 繩繩. Copy A also writes 尋. Lu Deming records "without shore or limit" for it; Lin Xiyi (Song) takes it as "many". The second character is written with the repeat mark ﹦: the character before it is read again.
+N: 呵|ㄏㄜ|語氣詞，「啊」。傅奕本作「兮」；王弼、河上公本沒有。|An exclamation. Usage: Fu Yi's text has 兮; the Wang Bi and Heshang Gong texts have nothing here.
+N: 命|ㄇㄧㄥˋ|取名。甲本作「名」。|To name. Usage: copy A has 名.
+N: 无物|ㄨˊ ㄨˋ|異體字：无 → 無。沒有物的狀態。河上公說「物，質也」，回到沒有實體。|Variant form: 无 → 無. Where there are no things. Usage: for Heshang Gong 物 is "substance".
+D: 是「不謬、不忽」，還是「不皦、不昧」？
+D: 帛書乙本寫「謬」和「忽」。「謬」是錯亂，這樣讀，兩行說的是「一」從上到下都不亂、不模糊。甲本第一個字是另一個字，也還不能確定；1980年和2014年的整理者都沒有說明「謬」代表哪個詞。這種讀法還有一個難處：下文就說它是「惚恍」。
+D: 王弼、河上公、傅奕本作「不皦」、「不昧」，一亮一暗，正好相對。河上公說「皦，光明」，「昧，有所闇冥」：「一」在天上不發亮，在天下不昏暗。蘇轍說，有形的東西上面亮、下面暗，道卻不是這樣。林希逸說「不明不暗」（「不皦，不明也；不昧，不暗也」），上下都找不到它。
+D: 想爾注本作「不皦」、「不忽」，一半像傳世本，一半像帛書；他說道的氣清微，所以看不見，「忽，有聲也」。
+D: 本書照帛書的字面譯，因為沒有證據能說「謬」一定代表「皦」。
+DE: Is it 不謬 and 不忽, or 不皦 and 不昧?
+DE: Copy B of the silk writes 謬 and 忽. 謬 is "wrong, tangled", and the two lines then say that the One, from top to bottom, is neither tangled nor blurred. Copy A has another character in the first place, which is not settled either, and the editors of 1980 and 2014 do not say what word 謬 stands for. This reading has a further difficulty: just below, the same thing is called "dim and wavering".
+DE: The Wang Bi, Heshang Gong and Fu Yi texts have 不皦 "not bright" and 不昧 "not dark", an exact pair. Heshang Gong: "皦 is bright", "昧 is to be somewhat dark": in heaven the One does not shine, under heaven it is not dim. Su Che (Song) says that things with shape are bright above and dark below, and that the Way is not so. Lin Xiyi (Song): "不皦 is not bright, 不昧 is not dark"; one looks for it above and below and does not find it.
+DE: The Xiang'er text has 不皦 and 不忽, half like the received texts and half like the silk. It says that the breath of the Way is clear and fine, and so is not seen, and that "忽 is to have sound".
+DE: This book translates the silk's characters as they stand, because there is no evidence that 謬 must stand for 皦.
+
+---
+T: 是胃~无狀之狀，/无物之象，/是胃沕望。
+Z: ㄕˋ ㄨㄟˋ ㄨˊ ㄓㄨㄤˋ ㄓ ㄓㄨㄤˋ ㄨˊ ㄨˋ ㄓ ㄒㄧㄤˋ ㄕˋ ㄨㄟˋ ㄏㄨ ㄏㄨㄤˇ
+B: 這叫做沒有形狀的形狀，沒有物體的形象；這叫做惚恍，若有若無。
+E: This is what is meant by a form where no form is, an image where no thing is; this is what is meant by the dim and wavering.
+N: 是胃|ㄕˋ ㄨㄟˋ|通假：胃 → 謂。這叫做；兩個都是。第一個「是胃」管到「狀」和「象」兩行。王弼、河上公、傅奕本作「是謂」。|Loan character: 胃 → 謂. This is what is meant by; both times. Usage: the first one governs both 狀 and 象. The received texts have 是謂.
+N: 无|ㄨˊ|異體字：无 → 無。沒有；兩個都是。|Variant form: 无 → 無. To have no; both times.
+N: 象|ㄒㄧㄤˋ|形象、樣子。《韓非子》對這個字的解釋見注疏。|Image. Usage: for Han Feizi's explanation of the word see the commentary.
+N: 沕望|ㄏㄨ ㄏㄨㄤˇ|通假：沕 → 惚。通假：望 → 恍。模糊不清，好像有，又好像沒有。讀ㄏㄨ ㄏㄨㄤˇ；「沕」本來讀ㄨˋ，是潛藏，「望」本來是遠望。都是借音，兩種整理本也這樣讀；2014年的整理者說「望」也可以讀作「芒」。王弼、河上公本作「惚恍」，傅奕本作「芴芒」。|Loan character: 沕 → 惚. Loan character: 望 → 恍. Dim and wavering, as if there and as if not; read ㄏㄨ ㄏㄨㄤˇ. Usage: 沕, by itself ㄨˋ "to lie hidden", and 望 "to gaze" are borrowed for their sound. Both modern editions read 惚恍; the 2014 edition allows 芒 for 望. The Wang Bi and Heshang Gong texts have 惚恍, Fu Yi's 芴芒.
+C: 《韓非子．解老》用「象」字來解釋：人很少見到活的象，得到死象的骨頭，就照著它想像活象的樣子，「故諸人之所以意想者皆謂之『象』也」。道雖然看不見，聖人從它做成的事推想它的樣子，所以說「無狀之狀，無物之象」。王弼說：「欲言無邪，而物由以成。欲言有邪，而不見其形。」說它沒有，萬物卻靠它成形；說它有，又看不見它的形狀。河上公的講法不同：「一」自己沒有形狀，「而能為萬物作形狀也」。
+CE: Han Feizi, "Explaining Laozi", explains this through the character 象, which is also "elephant". People seldom see a live elephant; they get the bones of a dead one and from them picture it alive, "and so whatever people picture to themselves is called 象". The Way cannot be seen, but the sage infers how it looks from what it has done: hence "the form without form, the image without a thing". Wang Bi: "One would like to say it is not there, and yet things are completed by it. One would like to say it is there, and yet its shape is not seen." Heshang Gong takes it differently: the One has no form itself, "and yet can make forms for the ten thousand things".
+K: 沕。維基文庫作「忽」；1980年和2014年整理本都作「沕」（氵旁）。帛書照片上可以看出「氵」旁，右邊磨損。
+KE: Reading: 沕. Wikisource has 忽; the 1980 and 2014 editions both have 沕, written with 氵 "water". The silk photograph shows the 氵; the right side is worn.
+
+---
+T: 隋而不見亓後，/迎而不見亓首。
+Z: ㄙㄨㄟˊ ㄦˊ ㄅㄨˋ ㄐㄧㄢˋ ㄑㄧˊ ㄏㄡˋ ㄧㄥˊ ㄦˊ ㄅㄨˋ ㄐㄧㄢˋ ㄑㄧˊ ㄕㄡˇ
+B: 跟在它後面，卻看不見它的背後；迎著它走去，卻看不見它的頭。
+E: Going after it, one sees no back to it; coming to meet it, one sees no head.
+N: 隋|ㄙㄨㄟˊ|通假：隋 → 隨。跟隨。第二章也這樣寫。《說文》：「隨：从也。」王弼、河上公、傅奕本作「隨」。|Loan character: 隋 → 隨. To follow. Usage: as in chapter 2; the received texts have 隨.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。它的，指上面說的「一」；兩個都是。|Variant form: 亓 → 其. Its, the One's of the sentences above; both.
+N: 迎|ㄧㄥˊ|面對面走過去。《說文》：「迎：逢也。」|To go to meet face to face. Usage: the received texts put this line first and the line with 隨 second.
+C: 為什麼看不見頭，也看不見背後？司馬光說頭是「無始」，後面是「無終」；蘇轍說「道無所不在，故無前後可見」。
+CE: Why no head and no back? Sima Guang (Song) says of the head "it has no beginning", and of the back "it has no end". Su Che (Song): "There is nowhere the Way is not; so there is no front and no back to be seen."
+
+@p3
+T: 執今之道，/以御今之有，/以知古始，/是胃道紀。
+Z: ㄓˊ ㄐㄧㄣ ㄓ ㄉㄠˋ ㄧˇ ㄩˋ ㄐㄧㄣ ㄓ ㄧㄡˇ ㄧˇ ㄓ ㄍㄨˇ ㄕˇ ㄕˋ ㄨㄟˋ ㄉㄠˋ ㄐㄧˋ
+B: 掌握今天的道，用來駕馭今天所有的事物，用來知道古時候的開端：這叫做道的頭緒。
+E: Take hold of the Way that is here today, to steer by it what there is today and to know by it how things began of old: this is what is meant by the leading thread of the Way.
+N: 御|ㄩˋ|駕馭、治理。本來是駕車。|To steer, to govern. Usage: first "to drive a chariot".
+N: 有|ㄧㄡˇ|這裡是名詞：存在的事物。王弼說「有，有其事」。|What there is; a noun here. Usage: Wang Bi explains it as the affairs that there are.
+N: 以|ㄧˇ|用來；兩個都是，用的是「執今之道」。第二個「以」，王弼、河上公、傅奕本作「能」，想爾注本也作「以」（「以故古始」）。|In order to, by this; both times, and "this" is the Way one holds. Usage: for the second 以 the received texts have 能 "can"; the Xiang'er text also has 以.
+N: 是胃|ㄕˋ ㄨㄟˋ|通假：胃 → 謂。這叫做。|Loan character: 胃 → 謂. This is what is meant by.
+N: 紀|ㄐㄧˋ|頭緒、條理；綱紀。《說文》：「紀：絲別也。」本來說的是絲。河上公說「知道綱紀」。|Leading thread, guiding order. Usage: the word is first about threads of silk.
+D: 是「今之道」還是「古之道」？
+D: 帛書兩本都作「執今之道」。1980年和2014年的整理者都認為「今」是比較早的文字，並且拿帛書第二十一章的「自今及古」來比較，認為後來的人才把它改成「古」。這樣讀，是由今天的道推到古代的開端。
+D: 王弼、河上公、傅奕、想爾注本都作「執古之道」。王弼說古今雖然不同，治理都要靠它，所以能用古代的道駕馭今天的事；「上古雖遠，其道存焉，故雖在今，可以知古始也」。河上公說「聖人執守古道，生一以御物，知今當有一也」。李榮說古道無為，今道有為，要用古道去糾正今天。這樣讀，古和今前後相對；帛書重複說「今」，就沒有這個對比。
+D: 下一行「以知古始」兩邊都能用：可以說知道古代，所以守的是古道；也可以說人在今天，才需要去「知」古代。
+D: 本書照帛書。
+DE: Is it "the Way of today" or "the Way of old"?
+DE: Both silk copies have 執今之道. The editors of 1980 and of 2014 both hold 今 to be the older wording; they compare 自今及古 "from today back to old times" in chapter 21 of the silk, and think that later hands changed it to 古. On this reading one goes from the Way of today back to the beginnings of old.
+DE: The Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts all have 執古之道. Wang Bi says that old times and today differ, but that all governing goes by the Way, and so the old Way can steer the affairs of today; "high antiquity is far off, but its Way is still there; so though one is in the present, one can know the beginnings of old". Heshang Gong: "The sage holds to the old Way and brings forth the One to steer things, and knows that today too the One must be there." Li Rong (Tang) says that the old Way does nothing and today's Way does things, and that the old one is to set today right. On this reading old and today stand against each other; the silk, which says "today" twice, does not have that contrast.
+DE: The next line, "to know how things began of old", can be used on both sides: one knows the old, and so it is the old Way that one holds; or one stands in today, and only so is there an old time to be known.
+DE: This book keeps to the silk.

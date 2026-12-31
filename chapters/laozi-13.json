@@ -1,0 +1,798 @@
+{
+ "id": "laozi13",
+ "order": 13,
+ "section": "道經",
+ "title": "弄辱若驚",
+ "title_full": "弄辱若驚（今本第十三章）",
+ "title_en": "Favor, Disgrace, and Having a Body",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）、1980年文物出版社《馬王堆漢墓帛書〔壹〕》和2014年中華書局《長沙馬王堆漢墓簡帛集成》逐字對校，有疑問時再看圖版照片。以甲本及想爾注本、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（弄、橐、女、胃等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。淺色的「矣」是據甲本補的，乙本這裡殘缺。",
+  "commentary": "河上公《老子章句》、王弼《老子注》、《老子想爾注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《莊子》的〈在宥〉和〈讓王〉、《淮南子．道應》，司馬光《道德真經論》：維基文庫。李榮《道德真經註》、蘇轍《道德真經註》、林希逸《道德真經口義》：漢籍リポジトリ。裘錫圭的意見由2014年整理本轉引。郭店竹簡的文字據2011年文物出版社《楚地出土戰國簡冊合集（一）郭店楚墓竹書》，只作參考，不用來補字。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-31"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi13-001",
+   "paragraph": 1,
+   "text": "弄辱若驚，貴大患若身。",
+   "chars": [
+    {
+     "c": "弄",
+     "zhuyin": "ㄔㄨㄥˇ",
+     "pinyin": "chǒng",
+     "lo": [
+      [
+       "通假",
+       "寵"
+      ]
+     ]
+    },
+    {
+     "c": "辱",
+     "zhuyin": "ㄖㄨˋ",
+     "pinyin": "rù"
+    },
+    {
+     "c": "若",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "驚",
+     "zhuyin": "ㄐㄧㄥ",
+     "pinyin": "jīng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "貴",
+     "zhuyin": "ㄍㄨㄟˋ",
+     "pinyin": "guì"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "患",
+     "zhuyin": "ㄏㄨㄢˋ",
+     "pinyin": "huàn"
+    },
+    {
+     "c": "若",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "身",
+     "zhuyin": "ㄕㄣ",
+     "pinyin": "shēn"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "得寵和受辱，都像受到驚嚇；看重大禍患，像看重自己的身體一樣。",
+   "english": "Favor and disgrace: each is like a sudden fright. Great trouble is given as much weight as one's own body.",
+   "notes": [
+    {
+     "term": "弄",
+     "zhuyin": "ㄔㄨㄥˇ",
+     "pinyin": "chǒng",
+     "gloss": "通假：弄 → 寵。得寵、受到寵愛。讀ㄔㄨㄥˇ，不讀ㄋㄨㄥˋ。「弄」本來是把玩，《說文》：「弄：玩也」；「寵：尊居也」，是尊貴的地位。1980年的整理者說是借用，2014年的整理者也讀作「寵」。甲本寫「龍」；王弼、河上公、傅奕本作「寵」。",
+     "gloss_en": "Loan character: 弄 → 寵. Favor; to be favored. Read ㄔㄨㄥˇ, not ㄋㄨㄥˋ. Usage: 弄 is \"to play with\" and 寵 \"an honored place\". The 1980 edition calls it a borrowing, and the 2014 edition also reads 寵. Copy A writes 龍; the received texts have 寵."
+    },
+    {
+     "term": "若驚",
+     "zhuyin": "ㄖㄨㄛˋ ㄐㄧㄥ",
+     "pinyin": "ruò jīng",
+     "gloss": "像受到驚嚇。「若」是「像」。陸德明記顧氏說「若，而也」，那就是「得寵受辱，因而吃驚」。",
+     "gloss_en": "Like being startled. Usage: 若 is \"like\". Lu Deming records a commentator, Gu, who takes it as 而: \"and so is startled\"."
+    },
+    {
+     "term": "貴",
+     "zhuyin": "ㄍㄨㄟˋ",
+     "pinyin": "guì",
+     "gloss": "看重，動詞。陸德明說「重也」；河上公說「畏也」，是害怕，見爭議說明。",
+     "gloss_en": "To give weight to, set store by; a verb. Usage: Lu Deming has \"to hold weighty\", Heshang Gong \"to fear\"; see the dispute note."
+    },
+    {
+     "term": "患",
+     "zhuyin": "ㄏㄨㄢˋ",
+     "pinyin": "huàn",
+     "gloss": "禍害、災難。",
+     "gloss_en": "Trouble, calamity."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這裡有兩個問題：「弄（寵）辱」是並列的兩樣，還是「寵愛恥辱」？「貴大患若身」又怎麼講？\n先說「寵辱」。當作兩樣的，河上公說「身寵亦驚，身辱亦驚」，王弼說「寵必有辱，榮必有患」。這種驚是好是壞，說法不同：河上公說得寵的人「如臨深危」，不敢驕傲奢侈；想爾注說得寵「當如驚不熹也」，不該高興；蘇轍說「古之達人驚寵如驚辱」：這三家都認為該驚。李榮說「唯虛澹之人不駭其慮」，林希逸說「寵辱不足驚而人驚之」，這兩家認為不該驚。\n當作「寵愛恥辱」的，據2014年整理本的介紹，是裘錫圭：郭店竹簡裡一般讀作「驚」的那個字，他認為該讀「榮」，意思是寵愛恥辱，好像它是光榮。這樣就跟「貴大患若身」句法相同，而後來各本的「驚」都是誤讀。但是2011年《郭店楚墓竹書》整理本讀作「驚」，帛書兩本寫的也是「驚」。\n再說「貴大患若身」。河上公說「貴，畏也。若，至也」，是害怕大禍臨到自己身上。王弼說大患是「榮寵之屬」，人迷戀它，「返之於身，故曰大患若身也」。想爾注說違背道去求榮耀，「患歸若身矣」，「若」指那個人。李榮說「貴身即有大患」。林希逸說「身為大患而人貴之」，「若」是「而」。蘇轍說「貴之為言難也」：要把有身體看成難事，就像把大患看成難事。司馬光說聲色財物是身體的大患，一般人卻看得比身體還重。\n本書照帛書的字，把「寵辱」當並列的兩樣；「貴大患若身」照句子的結構直譯，把「若」講成「像」。這是本書自己的讀法，沒有注家正好這樣講；司馬光的話最接近。這兩句是勸告還是批評，原文沒有說，譯文也不說。",
+   "disputed_note_en": "There are two questions. Is 弄辱 (寵辱) two things side by side, \"favor and disgrace\", or \"to favor disgrace\"? And how is 貴大患若身 to be taken?\nFirst, 寵辱. As two things: Heshang Gong says, \"Favored, one is startled too; disgraced, one is startled too.\" Wang Bi: \"Favor is sure to have its disgrace, glory its trouble.\" Whether it is good to be startled is seen differently. For Heshang Gong the favored one is \"as if at the edge of a deep drop\" and does not dare to be proud or lavish; the Xiang'er commentary says that on getting favor \"one should be as if startled, and not be pleased\"; Su Che (Song) says that \"the people of insight in old times were startled by favor just as by disgrace\". For these three, one should be startled. Li Rong (Tang) says \"only the empty and tranquil do not have their thoughts alarmed\", and Lin Xiyi (Song) \"favor and disgrace are not worth being startled at, and yet people are startled\": for these two one should not be.\nAs \"to favor disgrace\": this is the view of Qiu Xigui, as reported in the 2014 edition. The character in the Guodian slips that is usually read 驚 should in his view be read 榮 \"honor\": one favors disgrace as if it were an honor. The phrase is then built like 貴大患若身, and the 驚 of all the later copies is a misreading. But the 2011 edition of the Guodian bamboo slips reads 驚, and 驚 is what both silk copies write.\nNext, 貴大患若身. Heshang Gong: \"貴 is to fear; 若 is to reach\": one fears that great trouble will reach one's body. Wang Bi says that great trouble is \"the sort of thing that glory and favor are\"; people are bewitched by it, and \"it turns back upon the body; hence 'great trouble is like the body'\". The Xiang'er commentary says that when one goes against the Way in search of glory, \"the trouble comes home to that body\", with 若 as \"that person\". Li Rong: \"to prize the body is to have great trouble\". Lin Xiyi: \"the body is a great trouble, and yet people prize it\", with 若 as \"and yet\". Su Che: \"貴 here means to find hard\": one should find it as hard to have a body as to have great trouble. Sima Guang (Song) says that sights, sounds, tastes and goods are the great trouble of the body, and yet most people give them more weight than the body itself.\nThis book keeps to the characters of the silk and takes \"favor\" and \"disgrace\" as two things side by side. It translates 貴大患若身 by the build of the phrase, with 若 as \"like\". This is the book's own reading, and no commentator explains it in just this way; what Sima Guang says comes closest. Whether the two lines advise or criticize the text does not say, and neither do the translations."
+  },
+  {
+   "id": "laozi13-002",
+   "paragraph": 1,
+   "text": "何胃弄辱若驚？弄之為下也，得之若驚，失之若驚，是胃弄辱若驚。",
+   "chars": [
+    {
+     "c": "何",
+     "zhuyin": "ㄏㄜˊ",
+     "pinyin": "hé"
+    },
+    {
+     "c": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "br": "half",
+     "lo": [
+      [
+       "通假",
+       "謂"
+      ]
+     ]
+    },
+    {
+     "c": "弄",
+     "zhuyin": "ㄔㄨㄥˇ",
+     "pinyin": "chǒng",
+     "lo": [
+      [
+       "通假",
+       "寵"
+      ]
+     ]
+    },
+    {
+     "c": "辱",
+     "zhuyin": "ㄖㄨˋ",
+     "pinyin": "rù"
+    },
+    {
+     "c": "若",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "驚",
+     "zhuyin": "ㄐㄧㄥ",
+     "pinyin": "jīng"
+    },
+    {
+     "c": "？",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "弄",
+     "zhuyin": "ㄔㄨㄥˇ",
+     "pinyin": "chǒng",
+     "lo": [
+      [
+       "通假",
+       "寵"
+      ]
+     ]
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "得",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "若",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "驚",
+     "zhuyin": "ㄐㄧㄥ",
+     "pinyin": "jīng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "失",
+     "zhuyin": "ㄕ",
+     "pinyin": "shī"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "若",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "驚",
+     "zhuyin": "ㄐㄧㄥ",
+     "pinyin": "jīng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "br": "half",
+     "lo": [
+      [
+       "通假",
+       "謂"
+      ]
+     ]
+    },
+    {
+     "c": "弄",
+     "zhuyin": "ㄔㄨㄥˇ",
+     "pinyin": "chǒng",
+     "lo": [
+      [
+       "通假",
+       "寵"
+      ]
+     ]
+    },
+    {
+     "c": "辱",
+     "zhuyin": "ㄖㄨˋ",
+     "pinyin": "rù"
+    },
+    {
+     "c": "若",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "驚",
+     "zhuyin": "ㄐㄧㄥ",
+     "pinyin": "jīng"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "什麼叫做得寵和受辱都像受到驚嚇？得寵是低下的事：得到它，像受到驚嚇；失去它，也像受到驚嚇。這就叫做得寵和受辱都像受到驚嚇。",
+   "english": "What is meant by \"favor and disgrace: each is like a sudden fright\"? Being favored is the low thing: to get it is like a sudden fright, and to lose it is like a sudden fright. This is what is meant by \"favor and disgrace: each is like a sudden fright\".",
+   "notes": [
+    {
+     "term": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "gloss": "通假：胃 → 謂。說、叫做；兩個都是。「何胃」是「什麼叫做」，「是胃」是「這叫做」。「謂」以「胃」為聲旁，同音借用。王弼、河上公、傅奕本作「謂」。",
+     "gloss_en": "Loan character: 胃 → 謂. To mean, to call; both times. 何胃 is \"what is meant by\", 是胃 \"this is what is meant by\". Usage: 胃 \"stomach\" is the phonetic part of 謂, which the received texts have."
+    },
+    {
+     "term": "弄",
+     "zhuyin": "ㄔㄨㄥˇ",
+     "pinyin": "chǒng",
+     "gloss": "通假：弄 → 寵。得寵；三個都是。說明見上一句。",
+     "gloss_en": "Loan character: 弄 → 寵. Favor; all three. Usage: see the sentence above."
+    },
+    {
+     "term": "弄之為下也",
+     "zhuyin": "ㄔㄨㄥˇ ㄓ ㄨㄟˊ ㄒㄧㄚˋ ㄧㄝˇ",
+     "pinyin": "chǒng zhī wéi xià yě",
+     "gloss": "得寵這件事，是在下的。「之」放在主語和謂語中間，把整句連成一個話題，下面兩行再說明。甲本作「龍之為下」；王弼、傅奕本作「寵為下」，河上公本作「辱為下」。據2011年《郭店楚墓竹書》整理本，郭店竹簡也說「寵」為下。",
+     "gloss_en": "As for favor's being the low thing. Usage: 之 between subject and predicate makes the clause a topic, which the next two lines explain. Copy A has 龍之為下; the Wang Bi and Fu Yi texts have 寵為下, the Heshang Gong text 辱為下. The Guodian slips, by the 2011 edition, also say this of 寵."
+    },
+    {
+     "term": "得之、失之",
+     "zhuyin": "ㄉㄜˊ ㄓ ㄕ ㄓ",
+     "pinyin": "dé zhī shī zhī",
+     "gloss": "「之」是「它」，本書理解為寵。河上公也說得到的是「寵榮」，失去是「失寵處辱也」。",
+     "gloss_en": "To get it, to lose it. Usage: we take 之 as favor. Heshang Gong too speaks of getting favor and glory, and of losing favor and being in disgrace."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「為下」的是什麼？\n說是寵：蘇轍說「辱生於寵而世不悟，以寵為上，而以辱為下」，如果知道恥辱是從得寵來的，「則寵顧為下矣」。李榮的第二種解釋也這樣說：得寵的人在上面，接近危險，「榮來辱及，寵乃為下」。\n說是辱：河上公本的正文就是「辱為下」，他說「辱為下賤」。李榮的第一種解釋說，寵尊貴，應該說「上」，辱卑賤，應該說「下」，這裡只是省略了一半。\n說是人：想爾注說「為下者，貪寵之人，計之下者耳」，是貪求寵的人。王弼說「為下得寵辱榮患若驚，則不足以亂天下也」，「為下」像是指在下位的人。\n說是被寵愛的東西：司馬光說士人「以道德為上，爵祿為下」，一般人卻「乃寵其辱」，把低下的東西當成寶貝。據2014年整理本的介紹，裘錫圭也把「為下」看成被寵愛的對象：寵愛「在人之下」這件事。\n本書依蘇轍，因為帛書兩本說「為下」的都是寵。",
+   "disputed_note_en": "What is it that is \"low\"?\nFavor. Su Che (Song): \"Disgrace is born of favor, and the world does not see it; it takes favor as high and disgrace as low.\" Once one knows that disgrace comes out of favor, \"then it is favor that is low\". This is also the second of Li Rong's (Tang) explanations: the favored one is high up and near to danger; \"glory comes and disgrace arrives, and so favor is low\".\nDisgrace. The Heshang Gong text itself has 辱為下, and he says \"disgrace is low and mean\". Li Rong's first explanation is that favor is noble and should be called \"high\", disgrace is mean and should be called \"low\", and that the line is shortened and leaves out one half.\nA person. The Xiang'er commentary: \"Those who are low: people greedy for favor, whose reckoning is of the lowest.\" Wang Bi says: \"If those below take favor and disgrace, glory and trouble as if startled, they are not such as could throw all under heaven into disorder\"; here 為下 seems to be those in a lower place.\nThe thing that is favored. Sima Guang (Song) says that men of standing \"take the Way and virtue as high, rank and pay as low\", but that the crowd \"even favors what is its disgrace\": it treasures the low thing. As the 2014 edition reports, Qiu Xigui also takes 為下 as what is favored: one favors being below others.\nThis book follows Su Che, because in both silk copies it is favor that is called low."
+  },
+  {
+   "id": "laozi13-003",
+   "paragraph": 2,
+   "text": "何胃貴大患若身？吾所以有大患者，為吾有身也；及吾無身，有何患？",
+   "chars": [
+    {
+     "c": "何",
+     "zhuyin": "ㄏㄜˊ",
+     "pinyin": "hé"
+    },
+    {
+     "c": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "br": "half",
+     "lo": [
+      [
+       "通假",
+       "謂"
+      ]
+     ]
+    },
+    {
+     "c": "貴",
+     "zhuyin": "ㄍㄨㄟˋ",
+     "pinyin": "guì"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "患",
+     "zhuyin": "ㄏㄨㄢˋ",
+     "pinyin": "huàn"
+    },
+    {
+     "c": "若",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "身",
+     "zhuyin": "ㄕㄣ",
+     "pinyin": "shēn"
+    },
+    {
+     "c": "？",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "吾",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "所",
+     "zhuyin": "ㄙㄨㄛˇ",
+     "pinyin": "suǒ"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "患",
+     "zhuyin": "ㄏㄨㄢˋ",
+     "pinyin": "huàn"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi"
+    },
+    {
+     "c": "吾",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "身",
+     "zhuyin": "ㄕㄣ",
+     "pinyin": "shēn"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "及",
+     "zhuyin": "ㄐㄧˊ",
+     "pinyin": "jí"
+    },
+    {
+     "c": "吾",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "無",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "身",
+     "zhuyin": "ㄕㄣ",
+     "pinyin": "shēn"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "何",
+     "zhuyin": "ㄏㄜˊ",
+     "pinyin": "hé"
+    },
+    {
+     "c": "患",
+     "zhuyin": "ㄏㄨㄢˋ",
+     "pinyin": "huàn"
+    },
+    {
+     "c": "？",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "什麼叫做看重大禍患，像看重自己的身體一樣？我所以有大禍患，是因為我有這個身體；等到我沒有了身體，還有什麼禍患？",
+   "english": "What is meant by \"great trouble is given as much weight as one's own body\"? What brings me great trouble is my having a body; come to the point where I have none, and what trouble is there?",
+   "notes": [
+    {
+     "term": "何胃",
+     "zhuyin": "ㄏㄜˊ ㄨㄟˋ",
+     "pinyin": "hé wèi",
+     "gloss": "通假：胃 → 謂。什麼叫做。",
+     "gloss_en": "Loan character: 胃 → 謂. What is meant by."
+    },
+    {
+     "term": "所以……者",
+     "zhuyin": "ㄙㄨㄛˇ ㄧˇ ㄓㄜˇ",
+     "pinyin": "suǒ yǐ zhě",
+     "gloss": "……的原因。後面用「為……也」回答。跟現代連接句子的「所以」不同。",
+     "gloss_en": "The reason why. Usage: answered by 為 … 也, \"is because …\". Not the modern \"therefore\"."
+    },
+    {
+     "term": "為",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "gloss": "因為。讀ㄨㄟˋ，不讀ㄨㄟˊ；陸德明音「于偽反」。",
+     "gloss_en": "Because; read ㄨㄟˋ, not ㄨㄟˊ, as Lu Deming notes."
+    },
+    {
+     "term": "及",
+     "zhuyin": "ㄐㄧˊ",
+     "pinyin": "jí",
+     "gloss": "等到、到了……的時候。傅奕本作「苟」，是「如果」。",
+     "gloss_en": "When it comes to the point that. Usage: Fu Yi's text has 苟 \"if\"."
+    },
+    {
+     "term": "無身",
+     "zhuyin": "ㄨˊ ㄕㄣ",
+     "pinyin": "wú shēn",
+     "gloss": "沒有身體，或者不把身體放在心上，見爭議說明。乙本在這裡寫的是「無」，不是通常的「无」。",
+     "gloss_en": "To have no body, or to give it no thought; see the dispute note. Usage: copy B writes 無 in full here, not its usual 无."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「無身」是什麼意思？\n真的沒有身體的牽累：河上公說「使吾無有身體，得道自然，輕舉昇雲」，那是得道飛升；有身體的時候，要操心飢寒，放任欲望，所以「遇禍患也」。2014年的整理者把「無身」講成死亡。\n心裡沒有它：李榮說「虛己忘心，無身也」；蘇轍說通達的人「忽然忘身而天下之患盡去」，身體還在，只是忘了它。王弼只說「歸之自然也」。\n想爾注說「吾」是道，道「志欲無身，但欲養神耳」，不是要丟掉生命，而是不去供養身體的欲望。\n這幾種講法，原文的「無身」都容得下。本書照字面譯，不決定是哪一種。",
+   "disputed_note_en": "What does 無身 \"to have no body\" mean?\nReally being without the burden of a body. Heshang Gong: \"Suppose I had no body: I would gain the Way that is so of itself and rise lightly into the clouds.\" This is ascent by gaining the Way; as long as there is a body, one worries over hunger and cold, gives way to desires, and so \"meets with calamity\". The editors of 2014 explain 無身 as death.\nHaving it out of mind. Li Rong (Tang): \"To empty oneself and forget the mind is to have no body.\" Su Che (Song): the one who sees through things \"all at once forgets the body, and the troubles of all under heaven are gone\"; the body is still there, only forgotten. Wang Bi says no more than \"this is to give it back to what is so of itself\".\nIn the Xiang'er commentary \"I\" is the Way, which \"is set on having no body and wishes only to nourish the spirit\". This is not giving up life but not serving the body's desires.\nThe words 無身 leave room for all of these. This book translates them as they stand and does not decide."
+  },
+  {
+   "id": "laozi13-004",
+   "paragraph": 3,
+   "text": "故貴為身於為天下，若可以橐天下〔矣〕；愛以身為天下，女可以寄天下矣。",
+   "chars": [
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "貴",
+     "zhuyin": "ㄍㄨㄟˋ",
+     "pinyin": "guì"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "身",
+     "zhuyin": "ㄕㄣ",
+     "pinyin": "shēn",
+     "br": "half"
+    },
+    {
+     "c": "於",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "若",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "橐",
+     "zhuyin": "ㄊㄨㄛ",
+     "pinyin": "tuō",
+     "lo": [
+      [
+       "通假",
+       "託"
+      ]
+     ]
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "矣",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "愛",
+     "zhuyin": "ㄞˋ",
+     "pinyin": "ài"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "身",
+     "zhuyin": "ㄕㄣ",
+     "pinyin": "shēn",
+     "br": "half"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "女",
+     "zhuyin": "ㄖㄨˊ",
+     "pinyin": "rú",
+     "lo": [
+      [
+       "或通假",
+       "如"
+      ]
+     ]
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "寄",
+     "zhuyin": "ㄐㄧˋ",
+     "pinyin": "jì"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "矣",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "所以，把照顧自身看得比治理天下更重，這樣就可以把天下託付給他；愛惜自身，用這樣的態度治理天下，這樣就可以把天下寄託給他。",
+   "english": "So: to those who set looking after the self above running all under heaven, all under heaven can then be given in trust; to those who run all under heaven while cherishing the self, all under heaven can then be handed over.",
+   "notes": [
+    {
+     "term": "貴為身於為天下",
+     "zhuyin": "ㄍㄨㄟˋ ㄨㄟˊ ㄕㄣ ㄩˊ ㄨㄟˊ ㄊㄧㄢ ㄒㄧㄚˋ",
+     "pinyin": "guì wéi shēn yú wéi tiān xià",
+     "gloss": "看重「為身」，超過「為天下」。「於」是「比」。兩個「為」都讀ㄨㄟˊ：「為身」是照顧自身，「為天下」是治理天下。2014年的整理者也這樣講。王弼、河上公、傅奕本作「貴以身為天下」，見爭議說明。",
+     "gloss_en": "To prize \"looking after the self\" more than \"running all under heaven\". Usage: 於 is \"than\". Both 為 are ㄨㄟˊ, \"to do, see to\". The 2014 edition explains it so. The received texts have 貴以身為天下; see the dispute note."
+    },
+    {
+     "term": "若",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò",
+     "gloss": "就、這樣才，不是「像」。《莊子．在宥》和傅奕本這裡用「則」。",
+     "gloss_en": "Then, only then; not \"like\". Usage: the Zhuangzi and Fu Yi's text have 則 here."
+    },
+    {
+     "term": "橐",
+     "zhuyin": "ㄊㄨㄛ",
+     "pinyin": "tuō",
+     "gloss": "通假：橐 → 託。託付、交給人照管。讀ㄊㄨㄛ，不讀ㄊㄨㄛˊ。「橐」是口袋，《說文》：「橐：囊也」；「託：寄也」。兩字音近。甲本和王弼、傅奕、河上公本都有「託」（傅奕作「托」）；兩種整理本也讀作「託」。王弼、河上公本先說「寄」，後說「託」，次序跟帛書相反。",
+     "gloss_en": "Loan character: 橐 → 託. To entrust; read ㄊㄨㄛ, not ㄊㄨㄛˊ. Usage: 橐 \"sack\" is near to it in sound. Copy A and the received texts have 託 (Fu Yi 托), and both modern editions read it so. The Wang Bi and Heshang Gong texts have the two verbs the other way round, 寄 first and then 託."
+    },
+    {
+     "term": "可以",
+     "zhuyin": "ㄎㄜˇ ㄧˇ",
+     "pinyin": "kě yǐ",
+     "gloss": "可以把……。託付的是「天下」，託付給前面說的那個人；原文沒有寫出「他」。",
+     "gloss_en": "Can be given: what is given is 天下, and it is given to the person just described, whom the text does not name again."
+    },
+    {
+     "term": "矣",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "gloss": "補字：據甲本。語氣詞，表示「這樣就可以了」。下一行的「矣」乙本自己有。",
+     "gloss_en": "Supplied from: silk copy A. A final particle, \"then it is so\". Usage: in the last line copy B has its own 矣."
+    },
+    {
+     "term": "愛以身為天下",
+     "zhuyin": "ㄞˋ ㄧˇ ㄕㄣ ㄨㄟˊ ㄊㄧㄢ ㄒㄧㄚˋ",
+     "pinyin": "ài yǐ shēn wéi tiān xià",
+     "gloss": "愛惜自身，這樣去治理天下。「以」字以下怎麼連，見爭議說明。",
+     "gloss_en": "To cherish the self and in that way run all under heaven. Usage: for how the words from 以 on hang together see the dispute note."
+    },
+    {
+     "term": "女",
+     "zhuyin": "ㄖㄨˊ",
+     "pinyin": "rú",
+     "gloss": "或通假：女 → 如。就、那麼，跟上面的「若」一樣。讀ㄖㄨˊ，不讀ㄋㄩˇ。2014年的整理者這樣讀；「如」以「女」為聲旁。1980年的整理者懷疑該是「安」（於是），因為《淮南子．道應》引作「焉可以」。甲本也寫「女」，下面作「何以」，2014年的整理者把那一句看成問句。王弼、河上公本作「若」。",
+     "gloss_en": "Possible loan: 女 → 如. Then, like 若 above; read ㄖㄨˊ, not ㄋㄩˇ. Usage: so the 2014 edition; 女 is the phonetic part of 如. The 1980 edition suspects 安 \"thereupon\", because the Huainanzi quotes the line with 焉可以. Copy A also writes 女 but goes on with 何以, which the 2014 edition takes as a question. The Wang Bi and Heshang Gong texts have 若."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這裡有兩個問題：第一行是不是比較？「愛以身為天下」怎麼連？\n先說第一行。帛書兩本都作「貴為身於為天下」，《莊子．在宥》也有「故貴為身於為天下，則可以託天下」，前面說的是君子不得已才治理天下，「莫若无為」。照這個字面，是把自身放在治理天下之前。《莊子．讓王》說「唯无以天下為者，可以託天下也」，想法相近。\n王弼、河上公、傅奕本和《淮南子．道應》作「貴以身為天下」，字面上沒有比較。《淮南子》引這兩句，說的是大王亶父離開國土，「可謂能保生矣」。王弼說「無以易其身，故曰貴也」，沒有東西能換走他的自身。蘇轍說「祿之以天下而重以身任之」，是不輕易拿自己去承擔天下，這樣的人忘了自身。河上公說這是「貴其身而賤人」的君主，只能暫時寄託，不能長久。想爾注的正文是「貴以身於天下」，也說貪寵的人「不可託天下」。\n再說「愛以身為天下」。王弼說「無物可以損其身，故曰愛也」，愛的是自身。河上公也說「能愛其身」，但是接著說「非為己也，乃欲為萬民之父母」，是為了人民。照蘇轍的句法，「愛」和「貴」一樣管到句末：捨不得拿自身去治理天下。想爾注說愛身是「貪榮寵」，不合於道。\n司馬光說愛的是天下：「愛利天下者，天下亦愛利之」。\n本書第一行照帛書；第二行依王弼、河上公，因為兩人都說愛的是自身，但是不說是為了誰。",
+   "disputed_note_en": "There are two questions. Is the first line a comparison? And how do the words 愛以身為天下 hang together?\nFirst, the first line. Both silk copies have 貴為身於為天下, and so has the Zhuangzi, \"Leaving Alone\": \"So prize looking after the self above looking after all under heaven, and then you can be entrusted with all under heaven.\" Just before, it says that when a gentleman has no choice but to rule, \"nothing is as good as doing nothing\". By these words the self comes before ruling. The Zhuangzi, \"Yielding the Throne\", has a similar thought: \"Only one who has no use for all under heaven can be entrusted with all under heaven.\"\nThe Wang Bi, Heshang Gong and Fu Yi texts and the Huainanzi, \"Responses of the Way\", have 貴以身為天下, which in its wording is no comparison. The Huainanzi quotes the two lines of the old king Danfu, who left his land and \"can be said to have known how to preserve life\". Wang Bi: \"There is nothing for which one would exchange the self; hence 'prize'.\" Su Che (Song): \"He is paid with all under heaven, and yet is loath to take it on with his own person\"; such a one has forgotten the self. Heshang Gong sees here the ruler who \"prizes his own person and holds others cheap\": all under heaven can be lodged with him for a while, but not for long. The Xiang'er text has 貴以身於天下, and the commentary also says that people greedy for favor \"cannot be entrusted with all under heaven\".\nNext, 愛以身為天下. Wang Bi: \"There is nothing by which one would let the self be harmed; hence 'cherish'\": what is cherished is the self. Heshang Gong too has \"able to cherish his person\", but goes on: \"not for himself: he wants to be father and mother of the ten thousand people\", so that it is for the people's sake. On Su Che's grammar 愛, like 貴, reaches to the end of the clause: to be loath to spend one's own person on running all under heaven. For the Xiang'er commentary, to cherish the body is to be \"greedy for glory and favor\" and does not accord with the Way.\nFor Sima Guang (Song) what is cherished is all under heaven: \"One who cherishes and benefits all under heaven is cherished and benefited by all under heaven in turn.\"\nIn the first line this book keeps to the silk. In the second it follows Wang Bi and Heshang Gong, because both say that what is cherished is the self; it does not say for whose sake."
+  }
+ ],
+ "paragraph_count": 3
+}

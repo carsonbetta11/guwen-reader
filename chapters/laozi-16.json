@@ -1,0 +1,805 @@
+{
+ "id": "laozi16",
+ "order": 16,
+ "section": "道經",
+ "title": "至虛極也",
+ "title_full": "至虛極也（今本第十六章）",
+ "title_en": "Each Goes Home to Its Root",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）、1980年文物出版社《馬王堆漢墓帛書〔壹〕》和2014年中華書局《長沙馬王堆漢墓簡帛集成》逐字對校，有疑問時再看圖版照片。以甲本及想爾注本、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（督、旁、𥘟、芒、胃等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。淺色字是補的：「王乃」據甲本；「久」據王弼本，乙本這裡沒有破損，是抄寫的人漏寫的，甲本殘缺。",
+  "commentary": "河上公《老子章句》、王弼《老子注》、《老子想爾注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《莊子．在宥》、《淮南子．道應》，司馬光《道德真經論》：維基文庫。李榮《道德真經註》、蘇轍《道德真經註》、彭耜《道德真經集註》（引王安石）：漢籍リポジトリ。許多郭店竹簡研究者的意見由2014年整理本轉引。郭店竹簡的文字據2011年文物出版社《楚地出土戰國簡冊合集（一）郭店楚墓竹書》，只作參考，不用來補字。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2026-12-31"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi16-001",
+   "paragraph": 1,
+   "text": "至虛極也，守靜督也，萬物旁作，吾以觀亓復也。",
+   "chars": [
+    {
+     "c": "至",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì",
+     "lo": [
+      [
+       "或通假",
+       "致"
+      ]
+     ]
+    },
+    {
+     "c": "虛",
+     "zhuyin": "ㄒㄩ",
+     "pinyin": "xū"
+    },
+    {
+     "c": "極",
+     "zhuyin": "ㄐㄧˊ",
+     "pinyin": "jí"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "守",
+     "zhuyin": "ㄕㄡˇ",
+     "pinyin": "shǒu"
+    },
+    {
+     "c": "靜",
+     "zhuyin": "ㄐㄧㄥˋ",
+     "pinyin": "jìng"
+    },
+    {
+     "c": "督",
+     "zhuyin": "ㄉㄨˇ",
+     "pinyin": "dǔ",
+     "lo": [
+      [
+       "通假",
+       "篤"
+      ]
+     ]
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "萬",
+     "zhuyin": "ㄨㄢˋ",
+     "pinyin": "wàn"
+    },
+    {
+     "c": "物",
+     "zhuyin": "ㄨˋ",
+     "pinyin": "wù"
+    },
+    {
+     "c": "旁",
+     "zhuyin": "ㄅㄧㄥˋ",
+     "pinyin": "bìng",
+     "lo": [
+      [
+       "或通假",
+       "並"
+      ]
+     ]
+    },
+    {
+     "c": "作",
+     "zhuyin": "ㄗㄨㄛˋ",
+     "pinyin": "zuò"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "吾",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "觀",
+     "zhuyin": "ㄍㄨㄢ",
+     "pinyin": "guān"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "復",
+     "zhuyin": "ㄈㄨˋ",
+     "pinyin": "fù"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "達到虛，那是極點；守住靜，那是篤實。萬物一起興起，我就這樣觀看它們返回。",
+   "english": "To arrive at emptiness: that is the utmost. To keep to stillness: that is steadfastness. The ten thousand things rise side by side, and in this way I look upon their going back.",
+   "notes": [
+    {
+     "term": "至",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì",
+     "gloss": "或通假：至 → 致。達到，本書照本字講。王弼、河上公、傅奕本作「致」，是使它達到；意思相近。甲本也寫「至」。兩種整理本都沒有在這裡注出「致」。",
+     "gloss_en": "Possible loan: 至 → 致. To arrive at; this book reads it as written. Usage: the received texts have 致 \"to bring about\", close in sense. Copy A also has 至, and neither modern edition gives 致 here."
+    },
+    {
+     "term": "極",
+     "zhuyin": "ㄐㄧˊ",
+     "pinyin": "jí",
+     "gloss": "極點、最高的地方。《說文》：「極：棟也」，本來是屋頂的正梁。兩句都用「也」結尾，是下判斷：「……是極點」、「……是篤實」。王弼、河上公、傅奕本沒有這兩個「也」。",
+     "gloss_en": "The utmost point, first the ridge of a roof. Usage: both phrases end in 也, which makes each a judgment: \"this is the utmost\". The received texts do not have these two 也."
+    },
+    {
+     "term": "督",
+     "zhuyin": "ㄉㄨˇ",
+     "pinyin": "dǔ",
+     "gloss": "通假：督 → 篤。篤實、堅定。讀ㄉㄨˇ，不讀ㄉㄨ。「督」本來是監察，跟「篤」音近。2014年的整理者讀作「篤」，1980年的整理者也拿「篤」來比較；王弼、河上公、傅奕本作「篤」。甲本作「守情表也」，用字不同。",
+     "gloss_en": "Loan character: 督 → 篤. Steadfast, solid; read ㄉㄨˇ, not ㄉㄨ. Usage: 督 \"to oversee\" is near it in sound. The 2014 edition reads 篤, and the 1980 edition compares it; the received texts have 篤. Copy A has other characters, 守情表也."
+    },
+    {
+     "term": "旁",
+     "zhuyin": "ㄅㄧㄥˋ",
+     "pinyin": "bìng",
+     "gloss": "或通假：旁 → 並。一起。讀ㄅㄧㄥˋ，不讀ㄆㄤˊ。兩種整理本都讀作「並」，王弼、河上公、傅奕本作「並」。甲本也寫「旁」。教育部「旁」有「廣泛、普遍的」一義，照本字講成「到處」也通。",
+     "gloss_en": "Possible loan: 旁 → 並. Together, side by side; read ㄅㄧㄥˋ, not ㄆㄤˊ. Usage: both modern editions read 並, which the received texts have. Copy A also has 旁. Taken as written, it could be \"on every side\", a sense the dictionary lists."
+    },
+    {
+     "term": "作",
+     "zhuyin": "ㄗㄨㄛˋ",
+     "pinyin": "zuò",
+     "gloss": "興起、生長。河上公：「作，生也。」",
+     "gloss_en": "To rise, come up, grow."
+    },
+    {
+     "term": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "gloss": "用這個。指上面的虛和靜；王弼說「以虛靜觀其反復」。",
+     "gloss_en": "By this. Usage: that is, by emptiness and stillness, as Wang Bi explains."
+    },
+    {
+     "term": "亓復",
+     "zhuyin": "ㄑㄧˊ ㄈㄨˋ",
+     "pinyin": "qí fù",
+     "gloss": "異體字：亓 → 其。它們的返回；「它們」是萬物。",
+     "gloss_en": "Variant form: 亓 → 其. Their going back: that of the ten thousand things."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這兩句說的是什麼？是誰的虛和靜？\n王弼說是萬物的：「言致虛物之極，篤守靜物之真正也」；萬物從虛和靜裡興起，「卒復歸於虛靜」。司馬光也說「萬物之動，必復歸於靜」。\n河上公說是人的修養：得道的人「捐情去欲，五內清靜，至於虛極」，然後「守清靜，行篤厚」。蘇轍說要做到徹底：虛沒有到極點，「有」就沒有消失；靜守得不篤，「動」就沒有消失。《淮南子．道應》引這幾句，講的是尹需苦學駕車三年，夜裡夢見老師教他，也是說人。\n想爾注把兩句分開：第一句是壞事，有人教人想像道的形狀，「強欲令虛詐為真，甚極，不如守靜自篤也」。它又說「吾」是道，不是說話的人。\n據2011年《郭店楚墓竹書》整理本，郭店竹簡是「至虛，恆也；守中，篤也」，文字不同：虛是恆常，守的是「中」。它跟帛書一樣有兩個「也」，可見早期是兩個判斷句。\n本書照帛書譯成兩個判斷，不說是誰的虛和靜；「吾」照字面譯成「我」。",
+   "disputed_note_en": "What do the first two phrases speak of, and whose are the emptiness and the stillness?\nFor Wang Bi they are those of things: \"this speaks of reaching the utmost of the emptiness of things and firmly keeping what is genuine in the stillness of things\"; the ten thousand things rise out of emptiness and stillness and \"in the end go back to emptiness and stillness\". Sima Guang (Song) too: \"The movement of the ten thousand things is sure to go back to stillness.\"\nFor Heshang Gong they are a person's cultivation: one who has gained the Way \"casts off feelings and desires, is clear and still within, and arrives at the utmost of emptiness\", and then \"keeps clear stillness and acts with solid sincerity\". Su Che (Song) says that it must be thorough: where emptiness is not utmost, \"being\" is not yet gone, and where stillness is not firmly kept, \"movement\" is not yet gone. The Huainanzi, \"Responses of the Way\", quotes these lines after the story of Yin Xu, who worked hard at chariot driving for three years and then was taught by his teacher in a dream; this too is about a person.\nThe Xiang'er commentary sets the two phrases against each other. The first is something bad: there are people who teach others to picture the Way in some shape; \"to want by force to make an empty fraud true is going to a great extreme; it is not so good as to keep still and be firm in oneself\". It also says that \"I\" is the Way, not the speaker.\nBy the 2011 edition the Guodian slips have other words, 至虛，恆也；守中，篤也: emptiness is what is constant, and what one keeps is the center. Like the silk they have 也 twice, so that early on these were two judgments.\nThis book translates two judgments, as in the silk, and does not say whose emptiness and stillness are meant. 吾 is translated as it stands, \"I\"."
+  },
+  {
+   "id": "laozi16-002",
+   "paragraph": 1,
+   "text": "天物𥘟𥘟，各復歸於亓根，曰靜。",
+   "chars": [
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "物",
+     "zhuyin": "ㄨˋ",
+     "pinyin": "wù"
+    },
+    {
+     "c": "𥘟",
+     "zhuyin": "ㄏㄨㄣˊ",
+     "pinyin": "hún",
+     "lo": [
+      [
+       "異體字",
+       "魂"
+      ]
+     ]
+    },
+    {
+     "c": "𥘟",
+     "zhuyin": "ㄏㄨㄣˊ",
+     "pinyin": "hún",
+     "lo": [
+      [
+       "異體字",
+       "魂"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "各",
+     "zhuyin": "ㄍㄜˋ",
+     "pinyin": "gè"
+    },
+    {
+     "c": "復",
+     "zhuyin": "ㄈㄨˋ",
+     "pinyin": "fù"
+    },
+    {
+     "c": "歸",
+     "zhuyin": "ㄍㄨㄟ",
+     "pinyin": "guī"
+    },
+    {
+     "c": "於",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "根",
+     "zhuyin": "ㄍㄣ",
+     "pinyin": "gēn"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "曰",
+     "zhuyin": "ㄩㄝ",
+     "pinyin": "yuē"
+    },
+    {
+     "c": "靜",
+     "zhuyin": "ㄐㄧㄥˋ",
+     "pinyin": "jìng"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "天的萬物紛紛擾擾，各自又回到自己的根，這叫做靜。",
+   "english": "Heaven's things stir and swarm, and each of them goes home again to its own root; that is called stillness.",
+   "notes": [
+    {
+     "term": "天物",
+     "zhuyin": "ㄊㄧㄢ ㄨˋ",
+     "pinyin": "tiān wù",
+     "gloss": "天的萬物。甲本也作「天物」；王弼、河上公、想爾注本作「夫物」，傅奕本作「凡物」，見爭議說明。",
+     "gloss_en": "Heaven's things, all that lives under it. Usage: copy A also has 天物; the Wang Bi, Heshang Gong and Xiang'er texts have 夫物, Fu Yi's 凡物. See the dispute note."
+    },
+    {
+     "term": "𥘟𥘟",
+     "zhuyin": "ㄏㄨㄣˊ ㄏㄨㄣˊ",
+     "pinyin": "hún hún",
+     "gloss": "異體字：𥘟 → 魂。眾多而活動的樣子。「𥘟」由「礻」和「云」組成，教育部辭典沒有；兩種整理本都讀作「魂魂」，2014年的整理者說它是「魂」的另一種寫法。這裡說的不是靈魂：1980年的整理者講成「動」，教育部「魂魂」是「眾多的樣子」。甲本寫「雲雲」；王弼、河上公本作「芸芸」，河上公說「華葉盛也」；《莊子．在宥》作「萬物云云」。第二個字帛書寫重複號「﹦」，表示前面的字再讀一次。",
+     "gloss_en": "Variant form: 𥘟 → 魂. Many and astir. Usage: 𥘟, made of 礻 and 云, is not in the dictionary. Both modern editions read 魂魂, and the 2014 edition calls it another form of 魂. Souls are not meant: the 1980 edition explains \"moving\", the dictionary \"numerous\". Copy A has 雲雲, the Wang Bi and Heshang Gong texts 芸芸, the Zhuangzi 云云. The second character is written with the repeat mark ﹦: the character before it is read again."
+    },
+    {
+     "term": "復歸",
+     "zhuyin": "ㄈㄨˋ ㄍㄨㄟ",
+     "pinyin": "fù guī",
+     "gloss": "又回去。「歸」是回家、回到該去的地方。",
+     "gloss_en": "To go home again."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。它（們）自己的。",
+     "gloss_en": "Variant form: 亓 → 其. Its own."
+    },
+    {
+     "term": "曰",
+     "zhuyin": "ㄩㄝ",
+     "pinyin": "yuē",
+     "gloss": "叫做。叫做「靜」的，是前面說的回到根這件事。王弼、河上公、傅奕本前面多「歸根」兩個字，作「歸根曰靜」（傅奕本「靜」作「靖」）。1980年的整理者認為乙本漏抄了這兩個字；2014年的整理者照甲本缺口的大小推算，甲本也沒有，所以本書不補。",
+     "gloss_en": "Is called. Usage: what is called stillness is the going back to the root just spoken of. The received texts have 歸根 \"going back to the root\" again before 曰. The 1980 edition thinks that copy B dropped the two characters; the 2014 edition reckons from the size of the gap in copy A that it did not have them either, so nothing is supplied here."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "是「天物」、「夫物」，還是「天道」？\n作「天物」：帛書兩本都是，說的是天的萬物。\n作「夫物」：王弼、河上公、想爾注本。「夫」只是開頭的語氣，說的是一般的萬物。陸德明所見的王弼本作「凡物」，注「本作夫」；傅奕本也作「凡物」。《莊子．在宥》說「萬物云云，各復其根」。這些都沒有「天」。\n作「天道」：據2011年《郭店楚墓竹書》整理本，郭店竹簡是「天道員員」。據2014年整理本的介紹，許多研究郭店竹簡的學者認為這才是原來的文字，說的是天道循環旋轉；「天物」是後來改的，「夫物」又再改了一次。2014年的整理者認為這個說法有道理。這樣講，下文「各復歸於亓根」的「各」就不是直接接著萬物說的。\n本書照帛書兩本作「天物」。",
+   "disputed_note_en": "Is it 天物 \"heaven's things\", 夫物 \"now, things\", or 天道 \"Heaven's Way\"?\n天物: both silk copies have it, and it speaks of the ten thousand things of heaven.\n夫物: the Wang Bi, Heshang Gong and Xiang'er texts. 夫 only opens the sentence, and things in general are meant. The Wang Bi text that Lu Deming saw had 凡物 \"all things\", with the note that another copy had 夫; Fu Yi's text also has 凡物. The Zhuangzi, \"Leaving Alone\", has \"the ten thousand things swarm, and each goes back to its root\". None of these has \"heaven\".\n天道: by the 2011 edition the Guodian slips have 天道員員. As the 2014 edition reports, many scholars who work on the Guodian slips hold this to be the original wording: Heaven's Way goes round and round; 天物 would be a later change, and 夫物 a further one. The editors of 2014 find this plausible. On this view the \"each\" of the next phrase does not follow directly upon the ten thousand things.\nThis book keeps to 天物, as in both silk copies.",
+   "textual_note": "𥘟。維基文庫作「雲」；1980年和2014年整理本都作「𥘟」（「示」和「云」）。帛書照片上清楚，下面有重複號。",
+   "textual_note_en": "Reading: 𥘟. Wikisource has 雲; the 1980 and 2014 editions both have 𥘟, 示 with 云. It is clear on the silk photograph, with the repeat mark below it."
+  },
+  {
+   "id": "laozi16-003",
+   "paragraph": 1,
+   "text": "靜，是胃復命；復命，常也；知常，明也。不知常，芒；芒作，凶。",
+   "chars": [
+    {
+     "c": "靜",
+     "zhuyin": "ㄐㄧㄥˋ",
+     "pinyin": "jìng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "lo": [
+      [
+       "通假",
+       "謂"
+      ]
+     ]
+    },
+    {
+     "c": "復",
+     "zhuyin": "ㄈㄨˋ",
+     "pinyin": "fù"
+    },
+    {
+     "c": "命",
+     "zhuyin": "ㄇㄧㄥˋ",
+     "pinyin": "mìng"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "復",
+     "zhuyin": "ㄈㄨˋ",
+     "pinyin": "fù"
+    },
+    {
+     "c": "命",
+     "zhuyin": "ㄇㄧㄥˋ",
+     "pinyin": "mìng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "常",
+     "zhuyin": "ㄔㄤˊ",
+     "pinyin": "cháng"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "常",
+     "zhuyin": "ㄔㄤˊ",
+     "pinyin": "cháng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "明",
+     "zhuyin": "ㄇㄧㄥˊ",
+     "pinyin": "míng"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "常",
+     "zhuyin": "ㄔㄤˊ",
+     "pinyin": "cháng"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "芒",
+     "zhuyin": "ㄨㄤˋ",
+     "pinyin": "wàng",
+     "lo": [
+      [
+       "通假",
+       "妄"
+      ]
+     ]
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "芒",
+     "zhuyin": "ㄨㄤˋ",
+     "pinyin": "wàng",
+     "lo": [
+      [
+       "通假",
+       "妄"
+      ]
+     ]
+    },
+    {
+     "c": "作",
+     "zhuyin": "ㄗㄨㄛˋ",
+     "pinyin": "zuò"
+    },
+    {
+     "c": "，",
+     "zhuyin": ""
+    },
+    {
+     "c": "凶",
+     "zhuyin": "ㄒㄩㄥ",
+     "pinyin": "xiōng"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "靜，這叫做回到本來的生命；回到本來的生命，就是恆常；知道恆常，就是明白。不知道恆常，就會胡亂；胡亂行動，就有凶險。",
+   "english": "Stillness: this is what is meant by going back to the life one was given. To go back to the life one was given is the constant; to know the constant is to see clearly. Not to know the constant is to be wild; act wildly, and the outcome is ill.",
+   "notes": [
+    {
+     "term": "靜……復命……芒",
+     "zhuyin": "ㄐㄧㄥˋ ㄈㄨˋ ㄇㄧㄥˋ ㄨㄤˋ",
+     "pinyin": "jìng fù mìng wàng",
+     "gloss": "帛書在「靜」、「復」、「命」、「芒」後面各加一個重複號「﹦」，表示前面的字再讀一次：上一句末尾的「靜」，再作這一句的開頭；「復﹦命﹦」讀成「復命。復命」；「芒﹦」讀成「芒，芒」。",
+     "gloss_en": "In the silk 靜, 復, 命 and 芒 each carry the repeat mark ﹦: the character before the mark is read again. The 靜 that ends the sentence before also opens this one; 復﹦命﹦ is 復命。復命; 芒﹦ is 芒，芒."
+    },
+    {
+     "term": "是胃",
+     "zhuyin": "ㄕˋ ㄨㄟˋ",
+     "pinyin": "shì wèi",
+     "gloss": "通假：胃 → 謂。這叫做。王弼本作「是謂復命」，河上公本作「是謂覆命」，傅奕本作「靖曰復命」。",
+     "gloss_en": "Loan character: 胃 → 謂. This is what is meant by. Usage: the Wang Bi text has 是謂復命, the Heshang Gong text 是謂覆命, Fu Yi's 靖曰復命."
+    },
+    {
+     "term": "命",
+     "zhuyin": "ㄇㄧㄥˋ",
+     "pinyin": "mìng",
+     "gloss": "天所給的生命，也可以指天所定的分限，見爭議說明。",
+     "gloss_en": "The life one is given; also what is allotted by heaven. See the dispute note."
+    },
+    {
+     "term": "常",
+     "zhuyin": "ㄔㄤˊ",
+     "pinyin": "cháng",
+     "gloss": "恆常不變的，這裡是名詞。帛書別處常用「恆」，這裡兩本寫的就是「常」。第五十五章也有「知常曰明」。",
+     "gloss_en": "The constant; a noun here. Usage: the silk elsewhere often uses 恆, but both copies write 常 here. Chapter 55 also says that to know the constant is to see clearly."
+    },
+    {
+     "term": "芒",
+     "zhuyin": "ㄨㄤˋ",
+     "pinyin": "wàng",
+     "gloss": "通假：芒 → 妄。胡亂、沒有根據；兩個都是。讀ㄨㄤˋ，不讀ㄇㄤˊ。《說文》：「妄：亂也。」兩字都以「亡」為聲旁，兩種整理本都讀作「妄」，王弼、河上公、傅奕本作「妄」。",
+     "gloss_en": "Loan character: 芒 → 妄. Wild, without ground; both times. Read ㄨㄤˋ, not ㄇㄤˊ. Usage: both characters have 亡 as their phonetic part. Both modern editions read 妄, which the received texts have."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這裡有兩個問題：「復命」的「命」是什麼？最後一行怎麼斷？\n先說「命」。當作生命：河上公說「復還性命，使不死也」；王弼說「復命則得性命之常」。李榮說，近的說是「保其天年」，遠的說是「不死不生」。王安石說「命者，自無始以來未嘗生、未嘗死者也」。\n當作天命：司馬光說「物靜則從天命」。蘇轍說「命者，性之妙也」，拿君主的命令和天的命令作比方，並引《易》「窮理盡性以至於命」。\n再說最後一行。帛書兩本「妄」後面有重複號：「不知常，妄；妄作，凶」，先說不知常本身就是妄，再說結果。王弼、河上公、傅奕本沒有重複，作「不知常，妄作凶」；王弼解釋說「不知常，則妄作凶也」，河上公說「妄作巧詐，則失神明，故凶也」，中間不分開。兩種斷法結果相同，帛書多了一步。\n本書依河上公和王弼，把「命」看成人的性命；斷句照帛書的重複號。",
+   "disputed_note_en": "There are two questions. What is 命 in 復命? And how is the last line divided?\nFirst, 命. As life: Heshang Gong says \"to return to one's nature and life, and so not die\"; Wang Bi, \"going back to 命, one gains what is constant in nature and life\". Li Rong (Tang) says that in the near sense it is \"keeping the years that heaven gives\", in the far sense \"neither dying nor being born\". Wang Anshi (Song): \"命 is what from the beginningless on was never born and never died.\"\nAs heaven's decree: Sima Guang (Song) says \"when things are still, they follow heaven's decree\". Su Che (Song): \"命 is the subtle part of our nature\"; he compares the command of a ruler with the command of heaven, and quotes the Changes, \"fathom principle and fulfil one's nature, and so arrive at 命\".\nNext, the last line. In both silk copies 妄 is followed by a repeat mark: \"not to know the constant is to be wild; act wildly, and the outcome is ill\". First it says that not knowing is itself wildness, then what comes of it. The Wang Bi, Heshang Gong and Fu Yi texts do not repeat it: 不知常，妄作凶. Wang Bi explains, \"not knowing the constant, one acts wildly and it is ill\", and Heshang Gong, \"one wildly does crafty and deceitful things, and so loses one's spirit and clearness; hence it is ill\", without a break in the middle. Both divisions come to the same end; the silk has one step more.\nThis book follows Heshang Gong and Wang Bi in taking 命 as a person's life, and divides by the repeat marks of the silk."
+  },
+  {
+   "id": "laozi16-004",
+   "paragraph": 2,
+   "text": "知常容，容乃公，公乃王，〔王乃〕天，天乃道，道乃〔久〕，沒身不殆。",
+   "chars": [
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "常",
+     "zhuyin": "ㄔㄤˊ",
+     "pinyin": "cháng"
+    },
+    {
+     "c": "容",
+     "zhuyin": "ㄖㄨㄥˊ",
+     "pinyin": "róng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "容",
+     "zhuyin": "ㄖㄨㄥˊ",
+     "pinyin": "róng"
+    },
+    {
+     "c": "乃",
+     "zhuyin": "ㄋㄞˇ",
+     "pinyin": "nǎi"
+    },
+    {
+     "c": "公",
+     "zhuyin": "ㄍㄨㄥ",
+     "pinyin": "gōng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "公",
+     "zhuyin": "ㄍㄨㄥ",
+     "pinyin": "gōng"
+    },
+    {
+     "c": "乃",
+     "zhuyin": "ㄋㄞˇ",
+     "pinyin": "nǎi"
+    },
+    {
+     "c": "王",
+     "zhuyin": "ㄨㄤˊ",
+     "pinyin": "wáng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "王",
+     "zhuyin": "ㄨㄤˊ",
+     "pinyin": "wáng",
+     "fill": true
+    },
+    {
+     "c": "乃",
+     "zhuyin": "ㄋㄞˇ",
+     "pinyin": "nǎi",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "乃",
+     "zhuyin": "ㄋㄞˇ",
+     "pinyin": "nǎi"
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "乃",
+     "zhuyin": "ㄋㄞˇ",
+     "pinyin": "nǎi"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "久",
+     "zhuyin": "ㄐㄧㄡˇ",
+     "pinyin": "jiǔ",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "沒",
+     "zhuyin": "ㄇㄛˋ",
+     "pinyin": "mò"
+    },
+    {
+     "c": "身",
+     "zhuyin": "ㄕㄣ",
+     "pinyin": "shēn"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "殆",
+     "zhuyin": "ㄉㄞˋ",
+     "pinyin": "dài"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "知道恆常，就能包容；能包容，就公正；公正，就能做王；能做王，就跟天相合；跟天相合，就跟道相合；跟道相合，就長久，到死都沒有危險。",
+   "english": "Know the constant, and there is room for all; where there is room for all, there is fairness; where there is fairness, there is a king; where there is a king, there is accord with heaven; where there is accord with heaven, there is accord with the Way; where there is accord with the Way, it lasts, and to the end of one's life there is no danger.",
+   "notes": [
+    {
+     "term": "容",
+     "zhuyin": "ㄖㄨㄥˊ",
+     "pinyin": "róng",
+     "gloss": "包容。王弼說「無所不包通也」，河上公說「無所不包容也」。帛書「容」、「公」、「天」、「道」後面各有重複號「﹦」，表示前面的字再讀一次，所以每一步的最後一個字，又是下一步的第一個字。",
+     "gloss_en": "To have room for, take in all. Usage: in the silk 容, 公, 天 and 道 each carry the repeat mark ﹦: the character before the mark is read again, so that the last word of each step is the first word of the next."
+    },
+    {
+     "term": "乃",
+     "zhuyin": "ㄋㄞˇ",
+     "pinyin": "nǎi",
+     "gloss": "就、於是；每一步都是。後面的「公、王、天、道、久」都當作謂語：「變得公正」、「做王」、「合於天」、「合於道」、「長久」。",
+     "gloss_en": "Then, and so; at every step. Usage: the word after it is a predicate each time: to be fair, be a king, be in accord with heaven, with the Way, be lasting."
+    },
+    {
+     "term": "公",
+     "zhuyin": "ㄍㄨㄥ",
+     "pinyin": "gōng",
+     "gloss": "公正、不偏私。河上公：「公正無私。」司馬光：「無偏無黨。」",
+     "gloss_en": "Fair, open to all, without private leanings."
+    },
+    {
+     "term": "王乃",
+     "zhuyin": "ㄨㄤˊ ㄋㄞˇ",
+     "pinyin": "wáng nǎi",
+     "gloss": "補字：據甲本。甲本「王」後面也有重複號，讀成「公乃王，王乃天」。乙本「王」以下殘缺，缺的是重複號和「乃」。王弼本作「全」，見爭議說明。",
+     "gloss_en": "Supplied from: silk copy A. Usage: copy A too has a repeat mark after 王, so that it reads 公乃王，王乃天. What copy B has lost after 王 is that mark and 乃. The Wang Bi text has 全; see the dispute note."
+    },
+    {
+     "term": "久",
+     "zhuyin": "ㄐㄧㄡˇ",
+     "pinyin": "jiǔ",
+     "gloss": "補字：據王弼本。長久。乙本這裡沒有破損，是抄寫的人漏了，1980年和2014年的整理者都這樣看；甲本這裡殘缺。河上公、傅奕本也作「道乃久」。",
+     "gloss_en": "Supplied from: the Wang Bi text. Lasting. Usage: nothing is torn here; the scribe left the word out, as both the 1980 and the 2014 editions hold. Copy A is lost at this point. The Heshang Gong and Fu Yi texts have 道乃久 too."
+    },
+    {
+     "term": "沒身",
+     "zhuyin": "ㄇㄛˋ ㄕㄣ",
+     "pinyin": "mò shēn",
+     "gloss": "到死、終身。「沒」讀ㄇㄛˋ，不讀ㄇㄟˊ。第五十二章也有「沒身不殆」。",
+     "gloss_en": "To the end of one's life. Usage: 沒 is read ㄇㄛˋ, not ㄇㄟˊ. Chapter 52 has the same phrase."
+    },
+    {
+     "term": "殆",
+     "zhuyin": "ㄉㄞˋ",
+     "pinyin": "dài",
+     "gloss": "危險。",
+     "gloss_en": "In danger."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這裡有兩個問題：「公」以後是「王」、「全」還是「生」？「容」是包容還是容貌？\n先說「王」。帛書兩本、河上公本、傅奕本都作「王」。河上公說「公正無私，可以為天下王」；蘇轍說「無所不公，則天下將往而歸之矣」。王安石說「王者，人道之極也」。\n維基文庫的王弼本作「公乃全，全乃天」。王弼的注說「蕩然公平，則乃至於無所不周普也」，講的是「周普」，處處都到，沒有提到君王。\n想爾注本作「公能生，生能天」：「能行道公政，故常生也」，說的是長生。\n再說「容」。王弼、河上公、司馬光、蘇轍、李榮都講成包容。想爾注說「知常法意，常保形容」，「容」是身體容貌，跟後面的長生相連。\n本書照帛書作「王」；「容」依王弼和河上公。",
+   "disputed_note_en": "There are two questions. After 公, is it 王 \"king\", 全 \"whole\" or 生 \"life\"? And is 容 \"to take in all\", or a person's look?\nFirst, 王. Both silk copies and the Heshang Gong and Fu Yi texts have 王. Heshang Gong: \"fair and without private leanings, one can be king of all under heaven\". Su Che (Song): \"where one is fair in everything, all under heaven will go and give itself to one\". Wang Anshi (Song): \"the king is the utmost of the way of man\".\nThe Wang Bi text on Wikisource has 公乃全，全乃天. His comment says \"vast and fair, one then comes to reaching everywhere without exception\": it speaks of reaching everywhere, and does not mention a king.\nThe Xiang'er text has 公能生，生能天: \"one can practice the Way and govern fairly, and so always lives\". This is about long life.\nNext, 容. Wang Bi, Heshang Gong, Sima Guang (Song), Su Che and Li Rong (Tang) all take it as taking in all. The Xiang'er commentary says \"knowing the meaning of the constant rule, one always keeps one's form and look\": 容 is bodily appearance, and this leads on to long life.\nThis book keeps to the silk's 王, and follows Wang Bi and Heshang Gong on 容.",
+   "textual_note": "「久」字帛書沒有，也沒有破損，是抄寫時漏掉的；據王弼本補。",
+   "textual_note_en": "久 is not on the silk, though nothing is torn there: the scribe left it out. It is supplied from the Wang Bi text."
+  }
+ ],
+ "paragraph_count": 2
+}

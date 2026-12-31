@@ -203,6 +203,15 @@ The reviewer read all 16 fixes and the fill notes, and found five things to corr
   - Before: Apart from the Peking University text no early text
     - After: Copy A is lost here, and apart from the Peking University text no early text
 
+## 2026-12-31: 又 in chapter 77
+
+Kind: both sides given. Reason: Chris decided that 又 stays unmarked and that 北大 can negate a slip but never create one (guide §11). The old note also said that the 2014 editors think it is "probably no slip"; what they do is read 有, cite the 1980 note and add that 北大 has 弗有. Chapter 2 was looked up in the 1980, 2014 and 2011 (郭店) books.
+
+- Before: 乙本寫「弗又」，讀作「弗有」，是不占有。1980年的整理者懷疑「又」是「恃」的誤字；2014年的整理者因為北大漢簡（來歷不明）也作「有」，認為大概不是寫錯。甲本這裡殘缺，王弼等傳世各本都作「恃」。本書照乙本讀「有」，因為乙本常用「又」寫「有」，上一句的「又余」、「又道」就是，而且「弗有」也講得通。
+  - After: 乙本寫「弗又」，讀作「弗有」，是不占有。甲本這裡殘缺。說「又」是寫錯的理由：傳世各本都作「恃」；第二章也有「為而弗恃」這一句，乙本寫「侍」，甲本和郭店楚簡（據2011年整理本）寫「志」，整理者都讀作「恃」；1980年的整理者也懷疑這裡有誤。說「又」沒有寫錯的理由：乙本常用「又」寫「有」，上一句的「又余」、「又道」就是；第二章的「侍」和「恃」同音，字形也相近，「又」卻不像「恃」，不容易誤寫；1980年和2014年兩種整理本的釋文都讀作「有」；2014年的整理者又指出北大漢簡（來歷不明）也作「弗有」。兩邊都有根據，所以本書只算爭議，不標作誤字，照乙本讀「有」。
+- Before: Copy B has 弗又, read 弗有, "does not possess it". The editors of 1980 suspect that 又 is a slip for 恃. Those of 2014 think it is probably no slip, because the Peking University bamboo text (origin unknown) also has 有. The received texts all have 恃. This book keeps "have", because copy B often writes 又 for 有, as in 又余 and 又道 in the last sentence, and 弗有 makes good sense. Copy A is lost here. 
+  - After: Copy B has 弗又, read 弗有, "does not possess it"; copy A is lost here. For a slip: the received texts all have 恃; the same line stands in chapter 2, where copy B writes 侍 and copy A and the Guodian slips (2011 edition) write 志, and the editors read each of them as 恃; and the editors of 1980 suspect a mistake here. Against a slip: copy B often writes 又 for 有, as in 又余 and 又道 in the last sentence; 侍 in chapter 2 sounds like 恃 and looks like it, but 又 does not look like 恃 and is not easily written for it by mistake; the 1980 and 2014 editions both read 有 in their text; and the 2014 editors add that the Peking University bamboo text (origin unknown) also has 弗有. There are grounds on both sides, so this book treats it as disputed, does not mark it as a slip, and keeps "have".
+
 ## 2026-12-31: 郭店 readings taken from the 2011 edition
 
 The 郭店 slips had been cited from modern papers, and 44, 64 and 66 did not mention them. All 老子 pages of the 2011 edition (陳偉、彭浩主編) were read once and compared with our notes and fills. 16 chapters changed, 40, 41, 44 to 46, 48, 51, 52, 54 to 57, 59, 63, 64 and 66. No printed character, zhuyin, 白話 or translation changed: 郭店 is a check only. The clearest errors in what stood before: 46 quoted 罪莫厚 where the 2011 edition reads 重; 45 gave 定 as "settled" without saying that it is read 正; 41 used 郭店 天 as proof against a slip, although scholars dispute that 天 itself; 55 gave 和曰常 and 妖 without the doubt about them.

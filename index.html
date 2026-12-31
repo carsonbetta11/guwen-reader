@@ -20,7 +20,8 @@
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.6 "TW-Kai ExtB","PingFang TC","Heiti TC","Noto Sans TC",system-ui,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
 :root{--song:"TW-Kai ExtB","Songti TC","LiSong Pro","STSong","PMingLiU","Noto Serif TC","Songti SC","Noto Serif SC",serif;--kai:"TW-Kai","TW-Kai ExtB","BiauKai","Kaiti TC","STKaiti","Kaiti SC","DFKai-SB",serif;--zyf:"TW-Kai ExtB","PingFang TC","Heiti TC","Noto Sans TC",sans-serif;--fs:28px;--text:var(--song);--th:max(var(--fs)*1.25,clamp(30px,4.8vw,40px)*var(--us,1));--bk:calc((var(--fs) + var(--th))/2)}
-/* --bk, the book name in the top bar, sits halfway between the main text and the chapter title at every size; the title is never under 1.25 of the text */
+/* text (--fs) < book name in the top bar (--bk) < chapter title (--th), at every text size and width. The line above is the phone's; wider screens: */
+@media(min-width:601px){:root{--th:max(var(--fs)*7/6,clamp(28px,4.4vw,36px)*var(--us,1));--bk:max(var(--fs)*1.08,var(--th) - 6px)}}
 :root[data-font=kai]{--text:var(--kai)}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
 button:focus-visible,.s:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:4px}

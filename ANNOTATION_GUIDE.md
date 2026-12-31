@@ -395,7 +395,7 @@ Everything above applies, with the same look and features. Only these things are
 - **Text and zhuyin:** the printed character with its own reading (千 ㄑㄧㄢ, 敢 ㄍㄢˇ), unlike a loan, which is read as the word meant.
 - **字詞:** the gloss opens with `疑為誤字：千 → 仁（仞）ㄖㄣˋ。`, gloss_en with `Possible slip: 千 → 仁 (仞) ㄖㄣˋ.` （仞） is the word meant when the corrected character is itself a loan; otherwise leave it out: `疑為誤字：敢 → 故 ㄍㄨˋ。` / `Possible slip: 敢 → 故 ㄍㄨˋ.` Then: what the silk literally has, what was meant, who calls it a slip, which early text supports it. Say "suspect" where the edition only suspects. Never together with a 通假 label. The term's zhuyin is the printed character's. `LN: 敢=1` picks the occurrence, as for loans. When one character was written as two, the label gives both, `疑為誤字：之心 → 志（恃）ㄕˋ。`; `build.py` puts it on each of the two, and the card of either is headed 之心 → 志（恃）.
 - **白話 and English** follow the word meant. Put that phrase in {…} in `B:` and `E:`, one pair for each slip; the page marks it (§9). `build.py` fails if labels and marks do not match, and `check_loans.py` checks the label.
-- **Slips so far (38 to 81):** 51 之心 → 志（恃） (2014, after 陳劍; 甲本 寺, all received texts 恃; 郭店 writes 志 for 恃 in the same phrase in chapter 2; label confirmed 2026-12-31). 62 鄉 → 卿 (1980 and 2014; 甲本). 64 千 → 仁（仞） (1980; 2014 suspects 人, also for 仞; 甲本, 嚴遵). 67 敢 → 故 (1980 and 2014; 甲本, 韓非子, all received texts).
+- **Slips so far:** 15 女 → 安 (1980 and 2014; 王弼, 河上公, 傅奕, 想爾注; 郭店 too, marked uncertain by its editors. 甲本 also has 女: Chris decided on 2026-12-31 that this does not keep the label off, since both editions and all the received texts have 安). 51 之心 → 志（恃） (2014, after 陳劍; 甲本 寺, all received texts 恃; 郭店 writes 志 for 恃 in the same phrase in chapter 2; label confirmed 2026-12-31). 62 鄉 → 卿 (1980 and 2014; 甲本). 64 千 → 仁（仞） (1980; 2014 suspects 人, also for 仞; 甲本, 嚴遵). 67 敢 → 故 (1980 and 2014; 甲本, 韓非子, all received texts).
 - **Looked at and left out:** 41 段 for 殷 (label taken off on 2026-12-31: only 北大 has 殷; the translation keeps "vast", the sense that 1980's 褒 and 2014's 殷 share), 41 天 for 大 (郭店 also has 天, though 李零 and 彭浩 call that a slip too and 劉信芳 does not: split), 77 又 for 恃 (1980 suspects a slip and all received texts have 恃, which could just meet the safeguard; but 北大 has 弗有, which keeps the label off, and copy B often writes 又 for 有. Settled by Chris, 2026-12-31), 78 水 for 柔 (split without any help from 北大: 嚴遵 has 水 too), 79 左 for 右 (only 甲本 has 右), 68 故 for 古之 (one character for two; 甲本 has neither). Not one character for one: 38 德 (cancelled by the scribe, 義 supplied), 51 a stray 故, 39 the missing 以, 42 the order of 損 and 益, 54 the village line, 58 the skipped words, 70 the missing 我, 78 the extra 曰 (甲本 has it too).
 
 **Lines and stanzas (Chris, 2026-12-30).** 老子 is set in lines like a poem, not in blocks. The silk runs on without breaks, so this is our own arrangement and the chapter `source` note says so. Rule:
@@ -510,15 +510,15 @@ Everything above applies, with the same look and features. Only these things are
 - Repeat marks: 8 水.
 - 郭店 covers only 9 here.
 
-**Chapters 13 to 18** (published 2026-12-31): 25 sentences, 20 disputed. Text settled from 維基文庫, 1980, 2014 and the photographs as above. No 疑為誤字.
+**Chapters 13 to 18** (published 2026-12-31): 25 sentences, 20 disputed. Text settled from 維基文庫, 1980, 2014 and the photographs as above. One 疑為誤字: 15 女 → 安.
 - Disputed: 13, 4 of 4 (寵辱 and 貴大患若身; what 為下 is; 無身; 貴為身於為天下). 14, 3 of 6 (which name goes with which sense; 謬 and 忽; 今 or 古). 15, 4 of 6 (為道 or 為士; 客 or 容; 女 as 如 or 安; 𧝬而不成). 16, 4 of 4 (極 and 篤; 天物, 夫物 or 天道; 命; 容 and 王). 17, 3 of 3 (大上; 安; 猷, and who says 我自然). 18, 2 of 2 (安; the same).
 - 校字: 14 s1 (捪; a blotted 聽 before it, not printed), s2 (𦀲), s4 (沕); 15 s1 (善, 存疑), s3 (渙, 鄰), s4 (湷, 𣼥), s5 (女), s6 (𧝬, 存疑; a clause the scribe left out); 16 s2 (𥘟), s4 (久, left out by the scribe); 18 s1 (大, read by 2014 alone), s2 (昏, 存疑: the silk's form, 問 over 心, cannot be typed).
-- 女 in 15 s5: 1980 and 2014 both correct it to 安, but copy A also has 女, so there is no 疑為誤字. It is read 如 "if", as in 13 (或通假), and 爭議 gives both sides.
+- 女 in 15 s5 is a possible slip for 安 (Chris, 2026-12-31): printed and read ㄋㄩˇ, translated "at rest"; 爭議 keeps 如 "if" as the other view. 女 in 13 s4 stays a loan for 如 "then" (或通假).
 - 安 in 17 and 18 is "then", with no label (the dictionary lists 安 itself in this sense); "how" is the other view. Keep both chapters the same.
 - 14 s3: 謬 and 忽 are taken as written, because no edition says what word 謬 stands for.
 - 𥘟 (魂) and 𧝬 (敝) are 異體字, and their cards show those words (`VAR` in build_dict.py).
 - Fills. From 甲本: 13 矣, 14 名, 15 不 and 夫唯不欲, 16 王乃, 17 之 and 次, 18 偽. From 王弼: 15 盈, 16 久. From 傅奕: 15 善. In 15 夫唯不欲盈 and 16 久 nothing is torn: the scribe left them out.
-- Zhuyin exceptions: 弄 ㄔㄨㄥˇ, 橐 ㄊㄨㄛ, 女 ㄖㄨˊ, 捪 ㄇㄧㄣˊ, 計 ㄐㄧㄝˊ, 𦀲 ㄏㄨㄣˋ, 尋 ㄕㄥˊ, 沕 ㄏㄨ, 望 ㄏㄨㄤˇ, 眇 ㄇㄧㄠˋ, 志 ㄕˋ, 嚴 ㄧㄢˇ, 澤 ㄕˋ, 沌 ㄉㄨㄣ, 湷 ㄉㄨㄣˋ, 𣼥 ㄎㄨㄤˋ, 浴 ㄍㄨˇ, 重 ㄉㄨㄥˋ, 𧝬 ㄅㄧˋ, 督 ㄉㄨˇ, 旁 ㄅㄧㄥˋ, 𥘟 ㄏㄨㄣˊ, 芒 ㄨㄤˋ, 又 ㄧㄡˇ, 母 ㄨˇ. No card: 捪, 𦀲, 湷, 𣼥.
+- Zhuyin exceptions: 弄 ㄔㄨㄥˇ, 橐 ㄊㄨㄛ, 女 (13) ㄖㄨˊ, 捪 ㄇㄧㄣˊ, 計 ㄐㄧㄝˊ, 𦀲 ㄏㄨㄣˋ, 尋 ㄕㄥˊ, 沕 ㄏㄨ, 望 ㄏㄨㄤˇ, 眇 ㄇㄧㄠˋ, 志 ㄕˋ, 嚴 ㄧㄢˇ, 澤 ㄕˋ, 沌 ㄉㄨㄣ, 湷 ㄉㄨㄣˋ, 𣼥 ㄎㄨㄤˋ, 浴 ㄍㄨˇ, 重 ㄉㄨㄥˋ, 𧝬 ㄅㄧˋ, 督 ㄉㄨˇ, 旁 ㄅㄧㄥˋ, 𥘟 ㄏㄨㄣˊ, 芒 ㄨㄤˋ, 又 ㄧㄡˇ, 母 ㄨˇ. No card: 捪, 𦀲, 湷, 𣼥.
 - Repeat marks: 14 一, 尋; 16 𥘟, 靜, 復命, 芒, 容, 公, 王 (lost), 天, 道.
 - 郭店 covers 13, 15 to 18 here, not 14.
 

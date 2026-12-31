@@ -360,10 +360,12 @@ const layoutVerse=box=>{
  const stanzas=box.classList.contains('vb')?all('.verse'):[box];
  for(const p of stanzas){
   level([...p.querySelectorAll('.lead')]);
-  // only the halves marked as parallel (data-col) are padded to a common width; the rest follow with no gap
+  // only the halves marked as parallel (data-col) are padded to a common width, and only when they differ by at most
+  // one character (〔 〕 around supplied characters can widen that a little). Holds at any width or text size
+  const len=e=>e.querySelectorAll('.ch').length-e.querySelectorAll('.lead .ch').length;
   const sets={};
   p.querySelectorAll('.sg[data-col]').forEach(e=>(sets[e.dataset.col]||=[]).push(e));
-  Object.values(sets).forEach(level);
+  Object.values(sets).forEach(set=>{const n=set.map(len);if(Math.max(...n)-Math.min(...n)<=1)level(set);});
  }
  const room=box.getBoundingClientRect().width;
  if(all('.ln').some(l=>[...l.children].reduce((n,e)=>n+e.getBoundingClientRect().width,0)>room)){

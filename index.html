@@ -19,7 +19,8 @@
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.6 "TW-Kai ExtB","PingFang TC","Heiti TC","Noto Sans TC",system-ui,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
-:root{--song:"TW-Kai ExtB","Songti TC","LiSong Pro","STSong","PMingLiU","Noto Serif TC","Songti SC","Noto Serif SC",serif;--kai:"TW-Kai","TW-Kai ExtB","BiauKai","Kaiti TC","STKaiti","Kaiti SC","DFKai-SB",serif;--zyf:"TW-Kai ExtB","PingFang TC","Heiti TC","Noto Sans TC",sans-serif;--fs:28px;--text:var(--song)}
+:root{--song:"TW-Kai ExtB","Songti TC","LiSong Pro","STSong","PMingLiU","Noto Serif TC","Songti SC","Noto Serif SC",serif;--kai:"TW-Kai","TW-Kai ExtB","BiauKai","Kaiti TC","STKaiti","Kaiti SC","DFKai-SB",serif;--zyf:"TW-Kai ExtB","PingFang TC","Heiti TC","Noto Sans TC",sans-serif;--fs:28px;--text:var(--song);--th:max(var(--fs)*1.25,clamp(30px,4.8vw,40px)*var(--us,1));--bk:calc((var(--fs) + var(--th))/2)}
+/* --bk, the book name in the top bar, sits halfway between the main text and the chapter title at every size; the title is never under 1.25 of the text */
 :root[data-font=kai]{--text:var(--kai)}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
 button:focus-visible,.s:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:4px}
@@ -29,8 +30,8 @@ button:focus-visible,.s:focus-visible{outline:2px solid var(--red);outline-offse
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
 body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:21}
 .bar{display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap;padding-block:10px;max-width:1240px;margin:0 auto}
-.book{display:flex;align-items:baseline;gap:10px;font-family:var(--kai);font-size:calc(20px*var(--ub,1));letter-spacing:.08em;padding:6px 4px;border-radius:6px}
-.book small{font-family:var(--zyf);font-size:calc(13px*var(--ub,1));letter-spacing:0;color:var(--soft)}
+.book{display:flex;align-items:baseline;gap:10px;font-family:var(--kai);font-size:var(--bk);line-height:1.2;white-space:nowrap;letter-spacing:.08em;padding:4px;border-radius:6px}
+.book small{font-family:var(--zyf);font-size:.62em;letter-spacing:0;color:var(--soft)}
 .book:hover{background:var(--hl)}
 .tools{margin-left:auto;display:flex;gap:10px 18px;flex-wrap:wrap;align-items:center}
 .grp{display:flex;align-items:center;gap:6px;font-size:calc(13px*var(--ub,1));color:var(--soft)}
@@ -65,7 +66,7 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 :root[data-bw=on][data-py=on] .text.vb{line-height:2.9}
 :root[data-bw=on] .vb :is(.verse,.s,.ln,.sg,.lead){display:inline;white-space:normal}
 :root[data-bw=on] .vb :is(.p,.dm){display:none}
-.title h1{font-family:var(--kai);font-weight:400;font-size:calc(clamp(32px,5.5vw,46px)*var(--us,1));line-height:1.05;letter-spacing:.12em;margin:0}
+.title h1{font-family:var(--kai);font-weight:400;font-size:var(--th);line-height:1.05;letter-spacing:.12em;margin:0}
 
 /* the text */
 .text{font-family:var(--text);font-size:var(--fs);color:var(--ink)}
@@ -100,11 +101,15 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 :root[data-py=on] .pyc{display:inline}
 .colophon{margin-top:56px;padding-top:20px;border-top:1px solid var(--rule);font-size:calc(14px*var(--us,1));color:var(--soft);display:grid;gap:6px;max-width:68ch}
 .colophon a{color:inherit}
-.chnav{display:flex;justify-content:space-between;margin-top:20px;font-size:calc(16px*var(--us,1))}
-.chnav a{display:flex;align-items:center;gap:.4em;min-width:56px;min-height:44px;color:var(--soft);text-decoration:none;font-variant-numeric:tabular-nums}
+/* previous and next chapter, above and below the text: in the colophon's column (same font size, so the same 68ch), pulled in from its edges */
+.chnav{display:flex;justify-content:space-between;max-width:68ch;padding-inline:clamp(28px,11vw,80px);font-size:calc(14px*var(--us,1))}
+.chnav a{display:flex;align-items:center;justify-content:center;gap:.4em;min-width:56px;min-height:44px;font-size:calc(16px*var(--us,1));color:var(--soft);text-decoration:none;font-variant-numeric:tabular-nums}
 .chnav a:hover{color:var(--ink)}
-.chnav .nx{margin-left:auto;justify-content:flex-end}
-.chnav+.colophon{margin-top:12px}
+.chnav .nx{margin-left:auto}
+.title:has(+.chnav){margin-bottom:0;padding-bottom:16px}
+.chnav.top{margin-bottom:6px}
+.chnav.end{margin-top:20px}
+.chnav.end+.colophon{margin-top:12px}
 .colophon b{color:var(--ink);font-weight:500}
 
 /* study panel */
@@ -274,7 +279,8 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
 #theme .sun{display:none}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) #theme .sun{display:block}:root:not([data-theme=light]) #theme .moon{display:none}}
 :root[data-theme=dark] #theme .sun{display:block}:root[data-theme=dark] #theme .moon{display:none}
-@media(max-width:600px){.bar{position:relative}.hbtn{position:absolute;top:14px;right:max(5vw,16px,env(safe-area-inset-right,0px))}
+@media(max-width:360px){.book{letter-spacing:0;gap:6px}}
+@media(max-width:600px){.bar{position:relative}.hbtn{position:absolute;top:calc(14px + var(--bk)*.6 - 16px*var(--ub,1));right:max(5vw,16px,env(safe-area-inset-right,0px))}
  #theme{right:calc(max(5vw,16px,env(safe-area-inset-right,0px)) + 32px*var(--ub,1) + 8px)}
  .tools{flex-basis:100%;column-gap:12px}.seg button{padding:0 8px}
  #tour{padding-bottom:8px}#tour .box{gap:8px;padding:5px 8px 5px 10px}#tour .t{font-size:calc(16px*var(--us,1))}#tour .t span{font-size:calc(13px*var(--us,1));line-height:1.3}}
@@ -562,15 +568,15 @@ const chapNav=bk=>{
  const all=list.filter(c=>c&&c.file), i=all.findIndex(c=>c.id===chap.id);
  const link=(c,cls,word)=>{if(!c)return '';const n=esc(bk.parts?c.order:c.title), a='<span aria-hidden="true">'+(cls==='pv'?'‹':'›')+'</span>';
   return '<a class="'+cls+'" href="#'+esc(c.id)+'" aria-label="'+word+'：'+(bk.parts?'第'+cn(c.order)+'章':n)+'">'+(cls==='pv'?a+' '+n:n+' '+a)+'</a>';};
- return '<nav class="chnav" aria-label="前後章">'+link(all[i-1],'pv','上一章')+link(all[i+1],'nx','下一章')+'</nav>';
+ return at=>'<nav class="chnav '+at+'" aria-label="前後章">'+link(all[i-1],'pv','上一章')+link(all[i+1],'nx','下一章')+'</nav>';
 };
 const renderChapter=()=>{
  const S=chap.sentences, paras=[], bk=curBook();
  $('#openMenu').innerHTML=esc(bk.title)+' <small>'+esc(bk.parts?chap.section:bk.section)+' ▾</small>';
  S.forEach((s,i)=>{(paras[s.paragraph]=paras[s.paragraph]||[]).push('<span class="s" tabindex="0" role="button" data-i="'+i+'" aria-label="'+esc(s.text)+(s.disputed?'（釋義有爭議）':'')+'">'+charsHTML(s.chars,s.disputed?'<span class="dm" title="釋義有爭議" aria-hidden="true"></span>':'')+'</span>');});
- const src=chap.source||{};
- $('#main').innerHTML='<div class="title"><h1>'+esc(chap.title)+'</h1>'+(bk.parts?'<span class="cn">今本第'+cn(chap.order)+'章</span>':'')+(chap.verse?'<button class="bw" id="bw" aria-pressed="'+!!st.bw+'" title="白文：不加標點，不分行">白文</button>':'')+'</div>'+
-  '<div class="text'+(chap.verse?' vb':'')+'">'+paras.filter(Boolean).map(p=>'<p class="para'+(chap.verse?' verse':'')+'">'+p.join('')+'</p>').join('')+'</div>'+chapNav(bk)+
+ const src=chap.source||{}, nav=chapNav(bk);
+ $('#main').innerHTML='<div class="title"><h1>'+esc(chap.title)+'</h1>'+(bk.parts?'<span class="cn">今本第'+cn(chap.order)+'章</span>':'')+(chap.verse?'<button class="bw" id="bw" aria-pressed="'+!!st.bw+'" title="白文：不加標點，不分行">白文</button>':'')+'</div>'+nav('top')+
+  '<div class="text'+(chap.verse?' vb':'')+'">'+paras.filter(Boolean).map(p=>'<p class="para'+(chap.verse?' verse':'')+'">'+p.join('')+'</p>').join('')+'</div>'+nav('end')+
   '<div class="colophon"><div><b>底本</b>　'+esc(src.text)+'</div><div><b>注疏</b>　'+esc(src.commentary)+'</div><div><b>注音</b>　'+esc(src.zhuyin)+'</div><div><b>拼音</b>　由上列已核對的注音逐音節轉成漢語拼音（不從漢字另行推斷），再與教育部辭典所列拼音逐一比對。</div><div><b>繁簡</b>　側欄的簡體由 OpenCC（opencc-js）自臺灣繁體轉換；正文、字卡與所引教育部釋義一律繁體。</div><div><b>字卡</b>　教育部《重編國語辭典修訂本》，CC BY-ND 3.0 TW；中文釋義原文照錄，英文為本書所加。</div><div><b>字型</b>　全字庫正楷體（TW-Kai），國家發展委員會，政府資料開放授權條款第1版。</div><div>白話與英文為本書自譯。</div><div><a href="credits.html">來源與授權・Sources and licences</a></div></div>';
  if(chap.verse)$('#bw').onclick=()=>{st.bw=!st.bw;save();$('#bw').setAttribute('aria-pressed',st.bw);keepPlace(apply);};
  document.title=chap.title+'・'+bk.title+' Reader';

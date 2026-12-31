@@ -129,7 +129,7 @@ T: 故至數輿无輿。
 Z: ㄍㄨˋ ㄓˋ ㄕㄨˇ ㄩˊ ㄨˊ ㄩˊ
 B: 所以把車子的零件一件一件數到底，就沒有車子了。
 E: So count a carriage through, piece by piece, and there is no carriage.
-N: 至|ㄓˋ|通假：至 → 致。去做、推到底。河上公本作「致」，解作「致，就也」。「至」和「致」的關係見上文「亓至也」。甲本和王弼、河上公、傅奕本這裡都作「致」。|Loan character: 至 → 致. To go and do, to carry through. Usage: the other copies all have 致 here.
+N: 至|ㄓˋ|通假：至 → 致。推到底。河上公本作「致」，解作「就」，是走到車子跟前去數。「至」和「致」的關係見上文「亓至也」。甲本和王弼、河上公、傅奕本這裡都作「致」。|Loan character: 至 → 致. To carry through to the end. Usage: the other copies all have 致 here; Heshang Gong explains it as "to go up to" the cart.
 N: 數|ㄕㄨˇ|計算、一個一個數。讀ㄕㄨˇ，不讀ㄕㄨˋ。「數」又讀ㄕㄨㄛˋ，是「屢次」；如果後面讀作「譽」，這個意思也講得通，見爭議說明。|To count one by one; read ㄕㄨˇ, not ㄕㄨˋ. Usage: 數 is also read ㄕㄨㄛˋ, "again and again", which would suit the reading 譽 "praise".
 N: 輿|ㄩˊ|或通假：輿 → 譽。車子。本書照本字講；另一種講法認為是「譽」（ㄩˋ），稱譽、名聲，見爭議說明。甲本只寫「與」，「與」正是「譽」的聲旁，和「輿」的字形、讀音也相近，所以兩種讀法都說得通。王弼、嚴遵本作「輿」，河上公本作「車」，傅奕本作「譽」。|Possible loan: 輿 → 譽. Carriage. Usage: this book takes it as written. The other reading is 譽 ㄩˋ "praise, fame"; copy A writes only 與, which is the phonetic part of 譽 and also close to 輿 in shape and sound.
 N: 无|ㄨˊ|異體字：无 → 無。沒有。|Variant form: 无 → 無. To not have, there is not.

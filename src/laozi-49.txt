@@ -35,7 +35,7 @@ E: Those who are good are met with good; those who are not good are met with goo
 N: 者善之，不善者亦善之|ㄓㄜˇ ㄕㄢˋ ㄓ ㄅㄨˋ ㄕㄢˋ ㄓㄜˇ ㄧˋ ㄕㄢˋ ㄓ|補字：據甲本。甲本作「善者善之，不善者亦善」，到這裡就斷了，最後的「之」據王弼本補。九個字，和乙本的空隙相合。|Supplied from: silk copy A. "Those who (are good), treat them well; those who are not, treat them well too". Usage: copy A breaks off before the last 之, which comes from the Wang Bi text. Nine characters fit the gap.
 N: 善者|ㄕㄢˋ ㄓㄜˇ|善良的人。「者」把前面的詞變成「……的人」。|Those who are good. Usage: 者 turns the word before it into "one who is …".
 N: 善之|ㄕㄢˋ ㄓ|對他好、好好待他。「善」在這裡是動詞，「之」是「他」。王弼、河上公、嚴遵、傅奕本前面多一個「吾」字，作「吾善之」；帛書沒有，主語承上一句，還是聖人。|To treat them well. Usage: 善 is a verb here, 之 its object. The received texts have 吾 "I" before it; the silk does not, and the subject is still the sage.
-N: 德善|ㄉㄜˊ ㄕㄢˋ|德的善，德本身就是善的。王弼、河上公本也寫「德」；嚴遵、傅奕本寫「得善矣」，見爭議說明。|The goodness of virtue. Usage: Yan Zun's and Fu Yi's texts have 得 "to obtain" instead of 德; see the dispute note.
+N: 德善|ㄉㄜˊ ㄕㄢˋ|德的善。這是照字面講，早期注家沒有這樣說明。王弼、河上公本也寫「德」；嚴遵、傅奕本寫「得善矣」，見爭議說明。|The goodness of virtue. Usage: this takes the words as they stand; no early commentator spells it out. Yan Zun's and Fu Yi's texts have 得 "to obtain" instead of 德; see the dispute note.
 D: 有兩個問題：「善之」是好好待他，還是使他變善；「德善」的「德」是德，還是「得到」？
 D: 先說「善之」。王弼說「各因其用則善不失也」，又說「無棄人也」：各人有各人的用處，沒有一個人要丟掉，重點在接納。
 D: 河上公把兩種人分開講：對善的人，是「因而善之」，順著他、好好待他；對不善的人，是感化：「百姓雖有不善者，聖人化之使善也」。嚴遵也說「善者至於大善，日深以明」，惡人則本性改變。

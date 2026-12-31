@@ -25,9 +25,9 @@ DE: This book follows the early commentators and reads 勤.
 ---
 T: 中士聞道，=若存若亡。
 Z: ㄓㄨㄥ ㄕˋ ㄨㄣˊ ㄉㄠˋ ㄖㄨㄛˋ ㄘㄨㄣˊ ㄖㄨㄛˋ ㄨㄤˊ
-B: 中等的士聽到道，好像存在，又好像失去了。
+B: 中等的士聽到道，好像留住了它，又好像失去了它。
 E: When middling men hear of the Way, it is as if they had it, and as if they had lost it.
-N: 若存若亡|ㄖㄨㄛˋ ㄘㄨㄣˊ ㄖㄨㄛˋ ㄨㄤˊ|好像在，又好像不在，教育部解作「似有若無」。「亡」是失去、不在，不是死亡。教育部注音ㄨㄤˊ，本書照用。|As if there, as if gone. Usage: 亡 is "lost, not there", not "to die"; the dictionary reads it ㄨㄤˊ in this phrase.
+N: 若存若亡|ㄖㄨㄛˋ ㄘㄨㄣˊ ㄖㄨㄛˋ ㄨㄤˊ|好像在，又好像不在，教育部解作「似有若無」。「亡」是失去、不在，不是死亡。教育部注音ㄨㄤˊ，本書照用。原文沒有寫出是誰存、誰亡：依河上公，是這個士把道留住，又丟失了，白話和英文照這樣講；也可以說是道好像在，又好像不在。|As if there, as if gone. Usage: 亡 is "lost, not there", not "to die"; the dictionary reads it ㄨㄤˊ in this phrase. The subject is left out: with Heshang Gong it is the man who keeps the Way and loses it again, and so our translations; it can also be the Way that seems there and not there.
 C: 河上公說中士聽了道「欣然而存之」，可是「退見財色榮譽，惑於情欲，而覆亡之也」：當下很歡喜，回頭看見錢財和名聲，又把它丟了。
 CE: Heshang Gong says that the middling man on hearing the Way "gladly keeps it", but "when he goes back and sees wealth, beauty, glory and fame, he is confused by his desires and loses it again". He is delighted at the time; then money and reputation catch his eye and it is gone.
 
@@ -138,7 +138,7 @@ T: 大音希聲，/天象无刑，/道段无名。
 Z: ㄉㄚˋ ㄧㄣ ㄒㄧ ㄕㄥ ㄊㄧㄢ ㄒㄧㄤˋ ㄨˊ ㄒㄧㄥˊ ㄉㄠˋ ㄉㄨㄢˋ ㄨˊ ㄇㄧㄥˊ
 B: 最大的樂音幾乎聽不見聲音，天的形象沒有形狀，道盛大而沒有名稱。
 E: the great music gives scarcely a sound, the image of heaven is without shape, the Way is vast and without a name.
-N: 希聲|ㄒㄧ ㄕㄥ|古今字：希 → 稀。極細微的聲音，幾乎聽不見。「希」是稀少，不是「希望」；教育部說此義通「稀」，傅奕本就作「稀」。王弼：「聽之不聞名曰希」。教育部解「希聲」為「極細微的聲音」。|Older form: 希 → 稀. A sound so faint that it is hardly heard. Usage: 希 is "scarce" here, not "to hope".
+N: 希聲|ㄒㄧ ㄕㄥ|古今字：希 → 稀。聲音極少，幾乎聽不見。「希」是稀少，不是「希望」；教育部說此義通「稀」，傅奕本就作「稀」。王弼：「聽之不聞名曰希」。教育部解「希聲」為「極細微的聲音」。在這一行裡「希聲」是謂語，是「少有聲音」，跟下面的「无刑」、「无名」同一種句式。|Older form: 希 → 稀. Has scarcely any sound. Usage: 希 is "scarce" here, not "to hope"; the line is built like 无刑 and 无名 after it.
 N: 天象|ㄊㄧㄢ ㄒㄧㄤˋ|天的形象。王弼、河上公、嚴遵、傅奕本都作「大象」，見爭議說明。這裡不是「觀天象」（看星象）的意思。|The image of heaven. Usage: not the modern 天象 "signs in the sky". The received texts have 大象 "the great image".
 N: 无|ㄨˊ|異體字：无 → 無。沒有；這句兩個「无」都是。|Variant form: 无 → 無. To not have; both in this sentence.
 N: 刑|ㄒㄧㄥˊ|通假：刑 → 形。形狀。「刑」平常是刑罰，和形狀無關；兩字同音，所以借用。證據：王弼、河上公、嚴遵、傅奕本都作「形」。教育部辭典「刑」沒有列這個用法。|Loan character: 刑 → 形. Shape. Usage: 刑 "punishment" is borrowed for its sound. All the received texts have 形.

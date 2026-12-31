@@ -445,7 +445,7 @@
      "zhuyin": ""
     }
    ],
-   "baihua": "因此聖人不必遠行就知道，不必親眼看見就能說出名稱，不去做就能成功。",
+   "baihua": "因此聖人不必遠行就知道，不必親眼看見就能說出名稱，不去做，事情就能完成。",
    "english": "And so the sage does not travel, and knows; does not see, and gives the name; does not do it, and it is done.",
    "notes": [
     {
@@ -459,8 +459,8 @@
      "term": "是以聖人",
      "zhuyin": "ㄕˋ ㄧˇ ㄕㄥˋ ㄖㄣˊ",
      "pinyin": "shì yǐ shèng rén",
-     "gloss": "因此聖人。「聖人」只寫一次，卻是下面三句共同的主語：聖人不行而知，聖人不見而名，聖人弗為而成。三句都是「不（弗）怎樣而怎樣」，句式一直重複到章末，可以看出來都在說聖人。",
-     "gloss_en": "Therefore the sage. Usage: written once, but it is the subject of all three lines. The pattern \"not X, yet Y\" repeats to the end of the chapter and shows how far it reaches."
+     "gloss": "因此聖人。「聖人」只寫一次，卻是下面三句共同的主語：聖人不行而知，聖人不見而名，聖人弗為而成（「弗為」的是聖人，「成」的是事情）。三句都是「不（弗）怎樣而怎樣」，句式一直重複到章末，可以看出來都在說聖人。",
+     "gloss_en": "Therefore the sage. Usage: written once, but it is the subject of all three lines (in the last, of 弗為; what is completed is the affairs). The pattern \"not X, yet Y\" repeats to the end of the chapter and shows how far it reaches."
     },
     {
      "term": "行",
@@ -494,8 +494,8 @@
      "term": "成",
      "zhuyin": "ㄔㄥˊ",
      "pinyin": "chéng",
-     "gloss": "完成、成就。",
-     "gloss_en": "To be accomplished, completed."
+     "gloss": "完成。本書看作事情、萬物完成，依河上公：「萬物自化就也。」",
+     "gloss_en": "To be completed. Usage: we take it of things and affairs, with Heshang Gong."
     }
    ],
    "disputed": true,

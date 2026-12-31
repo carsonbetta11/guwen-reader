@@ -94,8 +94,8 @@
      "term": "赤子",
      "zhuyin": "ㄔˋ ㄗˇ",
      "pinyin": "chì zǐ",
-     "gloss": "初生的嬰兒，教育部引《書經》「若保赤子」。「赤子」只在這裡寫一次，下面四句（𧒒癘、骨筋、未知牝牡、冬日號）省去了主語，說的都是赤子；到「和曰常」改成下定義的句式，才不再描寫嬰兒。",
-     "gloss_en": "A newborn child. Usage: named only here, but it is the unstated subject of the next four sentences (the stinging creatures, bone and sinew, female and male, the crying). They end where the definitions \"… is called …\" begin."
+     "gloss": "初生的嬰兒，教育部引《書經》「若保赤子」。「赤子」只在這裡寫一次，下面四句（𧒒癘、骨筋、未知牝牡、冬日號）說的都是赤子，卻不再寫出來：「弗赫」、「弗捕」的對象是赤子，「骨筋」是赤子的骨筋，「未知」和「號」的主語也是赤子；到「和曰常」改成下定義的句式，才不再描寫嬰兒。",
+     "gloss_en": "A newborn child. Usage: named only here, but the next four sentences are all about it without naming it: it is what the creatures do not sting or seize, the owner of the bones and sinews, and the one who does not yet know and who cries. They end where the definitions \"… is called …\" begin."
     }
    ],
    "disputed": false,
@@ -741,7 +741,7 @@
      "zhuyin": ""
     }
    ],
-   "baihua": "和，叫做常；懂得常，叫做明；硬要給生命添加什麼，叫做凶兆；用心去驅使氣，叫做逞強。",
+   "baihua": "和，叫做常；懂得常，叫做明；硬要給生命添加什麼，叫做凶兆；心去驅使氣，叫做逞強。",
    "english": "Harmony is called the constant; knowing the constant is called seeing clearly; adding on to life is called a bad omen; the mind driving the breath is called forcing.",
    "notes": [
     {
@@ -790,7 +790,7 @@
      "term": "心使氣",
      "zhuyin": "ㄒㄧㄣ ㄕˇ ㄑㄧˋ",
      "pinyin": "xīn shǐ qì",
-     "gloss": "用心去指使、驅使氣。「使」是命令、使喚。嬰兒的氣自己調和，不用心去指揮。",
+     "gloss": "心去指使、驅使氣，「心」是主語。「使」是命令、使喚。嬰兒的氣自己調和，不用心去指揮。",
      "gloss_en": "The mind ordering the breath about. Usage: 使 is \"to order, send\". In the baby the breath is in harmony without being directed."
     },
     {
@@ -920,7 +920,7 @@
      "term": "胃",
      "zhuyin": "ㄨㄟˋ",
      "pinyin": "wèi",
-     "gloss": "通假：胃 → 謂。叫做。「胃」平常是腸胃，跟稱呼無關；「謂」以「胃」為聲旁，兩字同音借用。王弼等本作「謂」。「之」指上面的「物壯則老」，指追求強壯這件事。",
+     "gloss": "通假：胃 → 謂。叫做。「胃」平常是腸胃，跟稱呼無關；「謂」以「胃」為聲旁，兩字同音借用。王弼等本作「謂」。「之」指上面的「物壯則老」這件事。",
      "gloss_en": "Loan character: 胃 → 謂. To call. Usage: 胃 \"stomach\" is the phonetic part of 謂. 之 \"it\" points back to growing strong and then old."
     },
     {

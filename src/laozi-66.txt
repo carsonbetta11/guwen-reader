@@ -36,8 +36,8 @@ CE: Does the sage stoop in order to rule? On the face of it "wishes to be above 
 ---
 T: 故居上=而民弗重也，/居前=而民弗害。/天下皆樂誰~而弗猒也。
 Z: ㄍㄨˋ ㄐㄩ ㄕㄤˋ ㄦˊ ㄇㄧㄣˊ ㄈㄨˊ ㄓㄨㄥˋ ㄧㄝˇ ㄐㄩ ㄑㄧㄢˊ ㄦˊ ㄇㄧㄣˊ ㄈㄨˊ ㄏㄞˋ ㄊㄧㄢ ㄒㄧㄚˋ ㄐㄧㄝ ㄌㄜˋ ㄊㄨㄟ ㄦˊ ㄈㄨˊ ㄧㄢˋ ㄧㄝˇ
-B: 所以聖人處在上面，人民不覺得沉重；處在前面，人民不覺得有害。天下人都樂意推舉他，而不厭倦。
-E: So the sage dwells above, and the people do not feel a weight; dwells in front, and the people do not feel a harm. All under heaven are glad to push such a one forward, and they do not grow weary of it.
+B: 所以聖人處在上面，人民不覺得沉重；處在前面，人民不覺得有害。天下人都樂意推舉他，而不厭倦他。
+E: So the sage dwells above, and the people do not feel a weight; dwells in front, and the people do not feel a harm. All under heaven are glad to push such a one forward, and they do not grow weary of the sage.
 N: 居|ㄐㄩ|處在。主語還是上一句的聖人，這裡省去了。甲本先說「居前」，再說「居上」，次序和乙本相反。王弼、河上公、傅奕本作「處」，嚴遵本第一處作「在」。|To dwell, be placed. Usage: the subject, left out, is still the sage of the sentence before. Copy A has the two lines in the other order, "in front" first. The Wang Bi, Heshang Gong and Fu Yi texts have 處; Yan Zun's has 在 in the first line.
 N: 重|ㄓㄨㄥˋ|覺得沉重。形容詞當動詞用：「弗重」是不覺得他重，不覺得是負擔。讀ㄓㄨㄥˋ。嚴遵：「戴之而不以為重」，頂著他，卻不覺得重。|To feel as heavy. Usage: an adjective used as a verb, "to find someone heavy". Yan Zun: the people carry the sage on their heads and do not feel it as heavy.
 N: 弗|ㄈㄨˊ|不。「弗」後面的動詞常省去賓語，「弗重」、「弗害」、「弗猒」都可以補一個「之」（他）。王弼、河上公、嚴遵、傅奕本多作「不」；傅奕本「弗重」也作「弗」。|Not. Usage: 弗 often implies an object that is left out, here "him or her", after all three verbs. The received texts mostly have 不; Fu Yi's also has 弗 in 弗重.

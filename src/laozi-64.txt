@@ -20,7 +20,7 @@ CE: Han Feizi explains the first two lines from history. When Prince Chong'er of
 T: 〔為之於未有，/治之於未亂〕。
 Z: ㄨㄟˊ ㄓ ㄩˊ ㄨㄟˋ ㄧㄡˇ ㄓˋ ㄓ ㄩˊ ㄨㄟˋ ㄌㄨㄢˋ
 B: 要在事情還沒有出現的時候就去做，要在還沒有混亂的時候就去治理。
-E: Act on it where there is nothing yet; put it in order where there is no disorder yet.
+E: Act on it while there is nothing yet; put it in order while there is no disorder yet.
 N: 為之於未有，治之於未亂|ㄨㄟˊ ㄓ ㄩˊ ㄨㄟˋ ㄧㄡˇ ㄓˋ ㄓ ㄩˊ ㄨㄟˋ ㄌㄨㄢˋ|補字：據王弼本。甲本這裡也全部殘缺。河上公本文字相同；嚴遵本沒有兩個「於」，傅奕本作「為之乎其未有，治之未亂」。郭店竹簡作「為之於其亡有也，治之於其未亂」：跟王弼本一樣有兩個「於」，但是多了兩個「其」和一個「也」，「未有」作「亡有」（據2011年《郭店楚墓竹書》整理本）。|Supplied from: the Wang Bi text. Usage: copy A is lost here too. The Heshang Gong text is the same; Yan Zun has no 於 in either line, and Fu Yi has 為之乎其未有，治之未亂. The Guodian bamboo text has 為之於其亡有也，治之於其未亂: 於 in both lines, like Wang Bi, but also 其 in both, 也 after the first, and 亡有 for 未有 (see the 2011 edition of the Guodian bamboo slips).
 N: 為|ㄨㄟˊ|做、處理，讀ㄨㄟˊ。「之」指事情。|To act on, deal with. Usage: read ㄨㄟˊ; 之 "it" is the matter in hand.
 N: 於|ㄩˊ|在……的時候。|At the time when.

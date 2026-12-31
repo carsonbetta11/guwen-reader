@@ -18,8 +18,8 @@ CE: If it is easy, why can no one do it? Heshang Gong says that the words are "f
 ---
 T: 夫言又宗，~事又君。/夫唯无知也，/是以不我知。
 Z: ㄈㄨˊ ㄧㄢˊ ㄧㄡˇ ㄗㄨㄥ ㄕˋ ㄧㄡˇ ㄐㄩㄣ ㄈㄨˊ ㄨㄟˊ ㄨˊ ㄓ ㄧㄝˇ ㄕˋ ㄧˇ ㄅㄨˋ ㄨㄛˇ ㄓ
-B: 言論有它的根源，事情有它的主宰。正因為人們不懂這一點，所以才不了解我。
-E: Now words go back to a forebear, and work answers to a lord. It is just because people do not know this that they do not know me.
+B: 言論有它的根源，事情有它的主宰。正因為人們沒有認識，所以才不了解我。
+E: Now words go back to a forebear, and work answers to a lord. It is just because people have no understanding that they do not know me.
 N: 夫|ㄈㄨˊ|放在句首，引起議論，讀ㄈㄨˊ。王弼、河上公、嚴遵、傅奕本和甲本第一行都沒有這個字；《淮南子．道應訓》引用時也沒有。|Opening particle, "now", read ㄈㄨˊ. Usage: copy A and the received texts do not have it in the first line.
 N: 又|ㄧㄡˇ|通假：又 → 有。有；兩個「又」都是。讀ㄧㄡˇ，不讀ㄧㄡˋ。「又」是「有」的聲旁；甲本和王弼、河上公、嚴遵、傅奕本都作「有」。上一章「用兵又言」也這樣寫。|Loan character: 又 → 有. To have; both in this sentence. Read ㄧㄡˇ, not ㄧㄡˋ. Usage: 又 "again" is the phonetic part of 有, which copy A and all the received texts have. Chapter 69 has the same spelling.
 N: 宗|ㄗㄨㄥ|祖宗，引申為根源、根本。《說文》：「宗：尊祖廟也。」河上公說「我所言有宗祖根本」，指的是老子自己的話；王弼：「宗，萬物之宗也。」|Ancestor; from that, source, what a thing comes down from. Usage: the Shuowen explains it as the ancestral temple. Heshang Gong takes the words to be Laozi's own. Wang Bi: the ancestor of the ten thousand things.

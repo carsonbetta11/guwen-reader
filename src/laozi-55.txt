@@ -9,7 +9,7 @@ B: 懷藏的德深厚的人，可以比作初生的嬰兒。
 E: Those in whom virtue is held thick are to be likened to a newborn child.
 N: 含德之厚者|ㄏㄢˊ ㄉㄜˊ ㄓ ㄏㄡˋ ㄓㄜˇ|懷藏德而且懷藏得深厚的人。「之厚」說明「含德」的程度，「者」是「……的人」。「含」是含在裡面、不露出來；河上公：「謂含懷道德之厚也。」王弼、河上公、嚴遵本沒有「者」。|One whose holding of virtue is thick, deep. Usage: 之厚 tells how far the holding goes; 者 makes it "one who". 含 is to keep inside without showing it. Most received texts lack 者.
 N: 比於|ㄅㄧˇ ㄩˊ|跟……相比、比作。「比」讀ㄅㄧˇ，陸德明音「必履反」。|To be compared to. Usage: read ㄅㄧˇ.
-N: 赤子|ㄔˋ ㄗˇ|初生的嬰兒，教育部引《書經》「若保赤子」。「赤子」只在這裡寫一次，下面四句（𧒒癘、骨筋、未知牝牡、冬日號）省去了主語，說的都是赤子；到「和曰常」改成下定義的句式，才不再描寫嬰兒。|A newborn child. Usage: named only here, but it is the unstated subject of the next four sentences (the stinging creatures, bone and sinew, female and male, the crying). They end where the definitions "… is called …" begin.
+N: 赤子|ㄔˋ ㄗˇ|初生的嬰兒，教育部引《書經》「若保赤子」。「赤子」只在這裡寫一次，下面四句（𧒒癘、骨筋、未知牝牡、冬日號）說的都是赤子，卻不再寫出來：「弗赫」、「弗捕」的對象是赤子，「骨筋」是赤子的骨筋，「未知」和「號」的主語也是赤子；到「和曰常」改成下定義的句式，才不再描寫嬰兒。|A newborn child. Usage: named only here, but the next four sentences are all about it without naming it: it is what the creatures do not sting or seize, the owner of the bones and sinews, and the one who does not yet know and who cries. They end where the definitions "… is called …" begin.
 C: 河上公：「神明保佑含德之人，若父母之於赤子也。」他看到的是受保護的一面。嚴遵說赤子「知而未發，通而未達，能而未動，巧而居拙」：不是無能，而是能力都還收在裡面，沒有用出來，這正是「含」。
 CE: Heshang Gong: "The bright spirits protect the person who holds virtue within, as father and mother do a newborn child." He sees the side of being protected. Yan Zun says that the newborn "knows but has not let it out, is open but has not reached through, is able but has not moved, is skilled but stays with clumsiness": it is not without powers, but they are all still kept inside and unused. That is what "held" means.
 
@@ -80,7 +80,7 @@ KE: Readings: 嚘, 至也. 嚘: Wikisource and the 1980 edition have 嚘; for th
 @p2
 T: 〔和〕曰常，/知常曰明，/益生曰祥，/心使氣曰強。
 Z: ㄏㄜˊ ㄩㄝ ㄔㄤˊ ㄓ ㄔㄤˊ ㄩㄝ ㄇㄧㄥˊ ㄧˋ ㄕㄥ ㄩㄝ ㄒㄧㄤˊ ㄒㄧㄣ ㄕˇ ㄑㄧˋ ㄩㄝ ㄑㄧㄤˊ
-B: 和，叫做常；懂得常，叫做明；硬要給生命添加什麼，叫做凶兆；用心去驅使氣，叫做逞強。
+B: 和，叫做常；懂得常，叫做明；硬要給生命添加什麼，叫做凶兆；心去驅使氣，叫做逞強。
 E: Harmony is called the constant; knowing the constant is called seeing clearly; adding on to life is called a bad omen; the mind driving the breath is called forcing.
 N: 和|ㄏㄜˊ|補字：據甲本。和諧，就是上一句「和之至也」的「和」。王弼本作「知和曰」，多一個「知」；乙本這裡只有一個字的位置，見爭議說明。|Supplied from: silk copy A. Harmony. Usage: it takes up the harmony of the sentence before. Wang Bi's text has 知 "to know" in front; copy B has room for only one character here. See the dispute note.
 N: 曰|ㄩㄝ|叫做、就是。四句都是「A曰B」。河上公本這幾句印作「日」，一天天，他也照「日」解釋，例如「日以長大」；甲本和王弼、嚴遵本作「曰」；傅奕本也是，只有最後一句作「心使氣則強」。|Is called. Usage: all four lines have the pattern "A is called B". Heshang Gong's text prints 日 "daily" and explains it so.
@@ -88,7 +88,7 @@ N: 常|ㄔㄤˊ|常態、不變的常理。王弼：「物以和為常」，萬�
 N: 明|ㄇㄧㄥˊ|看得清楚、明白，不是「光明」。|Clear sight, insight. Usage: not "light" here.
 N: 益生|ㄧˋ ㄕㄥ|給生命添加東西，想讓它超過本來的樣子。「益」是增加。《莊子．德充符》：「常因自然，而不益生也」，順著自然，不去增添生命。|To add on to life, to try for more than one was given. Usage: 益 is "to increase". The Zhuangzi speaks of "always going along with what is so of itself and not adding on to life".
 N: 祥|ㄒㄧㄤˊ|徵兆，這裡指不好的徵兆，跟現代的「吉祥」相反。教育部說「祥」是「吉凶的徵兆。亦偏指吉兆或凶兆」，並引孔穎達：「祥是惡事先見之徵。」也有人往好處講，見爭議說明。|An omen, here a bad one. Usage: 祥 can mean a good or a bad sign, unlike modern 吉祥 "lucky". Some take it as good; see the dispute note.
-N: 心使氣|ㄒㄧㄣ ㄕˇ ㄑㄧˋ|用心去指使、驅使氣。「使」是命令、使喚。嬰兒的氣自己調和，不用心去指揮。|The mind ordering the breath about. Usage: 使 is "to order, send". In the baby the breath is in harmony without being directed.
+N: 心使氣|ㄒㄧㄣ ㄕˇ ㄑㄧˋ|心去指使、驅使氣，「心」是主語。「使」是命令、使喚。嬰兒的氣自己調和，不用心去指揮。|The mind ordering the breath about. Usage: 使 is "to order, send". In the baby the breath is in harmony without being directed.
 N: 強|ㄑㄧㄤˊ|逞強、硬撐，這裡是不好的。第五十二章「守柔曰強」的「強」是好的，兩處不同，要看前後文。陸德明音「其良反」，讀ㄑㄧㄤˊ。|Forcing, making a show of strength; bad here. Usage: in chapter 52, "keeping to the soft is called 強", the word is good. The context decides.
 D: 有三個問題：第一句有沒有「知」，第二句說的是「常」還是「和」，後兩句是褒還是貶？
 D: 先說第一句。王弼、嚴遵、傅奕本作「知和曰常」，懂得和才叫常，《淮南子．道應訓》引文也有「知」，河上公本作「知和日常」；甲本作「和曰常」：和本身就是常。郭店竹簡同樣沒有「知」，只是最後一個字寫法特別，1998年的整理者認為是「常」的訛字，也有學者讀作「同」（據2011年《郭店楚墓竹書》整理本）。乙本也是「和曰常」：2014年的整理者指出，「曰」字前面只剩一個字的殘筆，只能是「和」，容不下「知」；他們也贊成「和曰常」是原來的寫法，「知」是後來加上去的。
@@ -114,7 +114,7 @@ B: 事物強壯到了頂點就會衰老，這叫做不合於道；不合於道�
 E: Let a thing come to its full strength and it ages: this is called being off the Way, and what is off the Way is soon over.
 N: 壯|ㄓㄨㄤˋ|強壯、長到頂點。河上公：「萬物壯極則枯老也。」|In full strength, at the peak of growth.
 N: 則|ㄗㄜˊ|就。甲本作「即」，意思一樣。|Then. Usage: copy A has 即, with the same meaning.
-N: 胃|ㄨㄟˋ|通假：胃 → 謂。叫做。「胃」平常是腸胃，跟稱呼無關；「謂」以「胃」為聲旁，兩字同音借用。王弼等本作「謂」。「之」指上面的「物壯則老」，指追求強壯這件事。|Loan character: 胃 → 謂. To call. Usage: 胃 "stomach" is the phonetic part of 謂. 之 "it" points back to growing strong and then old.
+N: 胃|ㄨㄟˋ|通假：胃 → 謂。叫做。「胃」平常是腸胃，跟稱呼無關；「謂」以「胃」為聲旁，兩字同音借用。王弼等本作「謂」。「之」指上面的「物壯則老」這件事。|Loan character: 胃 → 謂. To call. Usage: 胃 "stomach" is the phonetic part of 謂. 之 "it" points back to growing strong and then old.
 N: 不道，不道|ㄅㄨˋ ㄉㄠˋ ㄅㄨˋ ㄉㄠˋ|不合於道。帛書只寫一次「不道」，兩個字後面各加重複號「﹦」（不﹦道﹦），表示整個詞再讀一次：「胃之不道，不道蚤已」，不是「不不道道」。甲本也用重複號。郭店竹簡的這一章到「是謂不道」就結束，沒有「不道蚤已」（據2011年《郭店楚墓竹書》整理本）。現代的「不道德」是另一個意思。|Not in keeping with the Way. Usage: the silk writes 不道 once, with the repeat mark ﹦ after each of the two characters, which means that the whole phrase is read again: 不道，不道. Copy A uses repeat marks here too. In the Guodian bamboo text the chapter ends with 是謂不道, without 不道蚤已 (see the 2011 edition of the Guodian bamboo slips).
 N: 蚤|ㄗㄠˇ|通假：蚤 → 早。很快、提前。「蚤」平常是跳蚤，跟時間無關，因為同音而借用；教育部說「蚤」通「早」，引《孟子》「蚤起」。王弼、河上公、嚴遵、傅奕本作「早」。第五十章的「蚤」卻是借作「爪」。|Loan character: 蚤 → 早. Early, soon. Usage: 蚤 "flea" is borrowed for its sound. The received texts have 早. In chapter 50 the same character stands for 爪 "claw".
 N: 已|ㄧˇ|停止、完結，是動詞，不是「已經」。河上公說得更重：「不得道者早死。」|To end, stop; a verb, not "already". Usage: Heshang Gong puts it more strongly: "dies early".

@@ -9,7 +9,7 @@ B: 天下有一個開始，把它當作天下的母親。
 E: Under heaven there was a beginning; take it as the mother of all under heaven.
 N: 天下|ㄊㄧㄢ ㄒㄧㄚˋ|天底下的一切，這裡等於萬物。河上公就說「天下萬物之母」。|All under heaven. Usage: here it means the things in it, not the realm to be ruled.
 N: 始|ㄕˇ|開始、起頭。河上公說這個開始就是道。|A beginning. Usage: Heshang Gong takes this beginning to be the Way.
-N: 以為|ㄧˇ ㄨㄟˊ|「以之為」的省略：把它當作。不是現代的「以為」（誤認）。傅奕本作「可以為」。|To take (it) as. Usage: short for 以之為, with 之 "it" left out; not the modern 以為 "to suppose wrongly". Fu Yi's text has 可以為 "can be taken as".
+N: 以為|ㄧˇ ㄨㄟˊ|「以之為」的省略：把它當作。不是現代的「以為」（誤認）。也可以把「始」看作主語，它自己就是天下的母親：王弼說「天下有始則可以為天下母矣」，傅奕本也作「可以為」。|To take (it) as. Usage: short for 以之為, with 之 "it" left out; not the modern 以為 "to suppose wrongly". It can also be read with the beginning as subject, so that it is itself the mother: Wang Bi says it "can be the mother of all under heaven", and Fu Yi's text has 可以為 "can be".
 N: 母|ㄇㄨˇ|母親，比喻生出萬物的本源。|Mother: a figure for the source all things come from.
 
 ---

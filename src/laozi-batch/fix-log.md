@@ -962,3 +962,109 @@ Kind: rule by Chris (guide §6). All 126 notes were put into paragraphs and thei
 - **63 不為大, 猷難之:** what 大 is said of, and 河上公's own 猶, are now explained.
 
 The points in 38, 39, 41, 43, 49, 56, 58, 59 and 63 came from the grammar recheck of 38 to 81.
+
+## 2026-12-31: grammar recheck of the other 183 sentences, chapters 38 to 81
+
+Counts and method: `blind-recheck/RESULTS-grammar.md`. The points inside 爭議 were put in with the entry above. A separate checker went through the edits and changed 12 of the first 62 and added one more place. Final wording (old → new):
+
+- **38-002**
+  - 「以」是「拿、憑」，後面省去了賓語； → 「以」是「拿、憑」，所憑的就是「无」說沒有的那個東西；
+- **39-007**
+  - 去做、推到底。河上公本作「致」，解作「致，就也」。 → 推到底。河上公本作「致」，解作「就」，是走到車子跟前去數。
+  - To go and do, to carry through. Usage: the other copies all have 致 here. → To carry through to the end. Usage: the other copies all have 致 here; Heshang Gong explains it as "to go up to" the cart.
+- **41-002**
+  - 好像存在，又好像失去了。 → 好像留住了它，又好像失去了它。
+  - 教育部注音ㄨㄤˊ，本書照用。 → 教育部注音ㄨㄤˊ，本書照用。原文沒有寫出是誰存、誰亡：依河上公，是這個士把道留住，又丟失了，白話和英文照這樣講；也可以說是道好像在，又好像不在。
+  - the dictionary reads it ㄨㄤˊ in this phrase. → the dictionary reads it ㄨㄤˊ in this phrase. The subject is left out: with Heshang Gong it is the man who keeps the Way and loses it again, and so our translations; it can also be the Way that seems there and not there.
+- **41-009**
+  - 教育部解「希聲」為「極細微的聲音」。 → 教育部解「希聲」為「極細微的聲音」。在這一行裡「希聲」是謂語，是「少有聲音」，跟下面的「无刑」、「无名」同一種句式。
+  - A sound so faint that it is hardly heard. Usage: 希 is "scarce" here, not "to hope". → Has scarcely any sound. Usage: 希 is "scarce" here, not "to hope"; the line is built like 无刑 and 无名 after it.
+  - 極細微的聲音，幾乎聽不見。 → 聲音極少，幾乎聽不見。
+- **42-004**
+  - and so made less, or lessened and so made more → and yet made less, or lessened and yet made more
+- **42-005**
+  - 我也斟酌過，再拿來教人。 → 我也斟酌過，然後教人。
+  - So the things people teach, I too think through before I teach anyone. → So what others teach, I too weigh, and then teach people.
+- **44-003**
+  - 就不會遇到危險，可以因此長久。 → 就不會遇到危險；這樣就可以長久。
+- **46-002**
+  - 戰馬就在城郊生下小馬 → 戰馬就在城郊出生
+- **47-003**
+  - 不去做就能成功。 → 不去做，事情就能完成。
+  - 完成、成就。 → 完成。本書看作事情、萬物完成，依河上公：「萬物自化就也。」
+  - To be accomplished, completed. → To be completed. Usage: we take it of things and affairs, with Heshang Gong.
+  - 聖人弗為而成 → 聖人弗為而成（「弗為」的是聖人，「成」的是事情）
+  - it is the subject of all three lines → it is the subject of all three lines (in the last, of 弗為; what is completed is the affairs)
+- **48-004**
+  - 等到他生起事來，就又不夠格治理天下了。 → 一旦治理的人開始生事，就又不足以治理天下了。
+- **49-002**
+  - 德的善，德本身就是善的。 → 德的善。這是照字面講，早期注家沒有這樣說明。
+  - The goodness of virtue. Usage: → The goodness of virtue. Usage: this takes the words as they stand; no early commentator spells it out.
+- **50-006**
+  - 也有「焉」，王弼、河上公本沒有。 → 也有「焉」，王弼、河上公本沒有。原文沒有說「焉」指哪裡：本書承上文角、爪、刃都無處可下，看作在他身上；河上公說「以其不犯十三之死地也」，死地就是他不走進去的地方。
+  - the Wang Bi and Heshang Gong texts do not. → the Wang Bi and Heshang Gong texts do not. The text does not say where 焉 points: following the lines on horn, claw and blade, we take it as "in them"; for Heshang Gong the ground of death is a place they do not enter.
+- **52-001**
+  - 傅奕本作「可以為」。 → 也可以把「始」看作主語，它自己就是天下的母親：王弼說「天下有始則可以為天下母矣」，傅奕本也作「可以為」。
+  - Fu Yi's text has 可以為 "can be taken as". → It can also be read with the beginning as subject, so that it is itself the mother: Wang Bi says it "can be the mother of all under heaven", and Fu Yi's text has 可以為 "can be".
+- **53-002**
+  - ever so level, and people are → ever so level, yet people are
+- **55-001**
+  - 下面四句（𧒒癘、骨筋、未知牝牡、冬日號）省去了主語，說的都是赤子； → 下面四句（𧒒癘、骨筋、未知牝牡、冬日號）說的都是赤子，卻不再寫出來：「弗赫」、「弗捕」的對象是赤子，「骨筋」是赤子的骨筋，「未知」和「號」的主語也是赤子；
+  - it is the unstated subject of the next four sentences (the stinging creatures, bone and sinew, female and male, the crying). → the next four sentences are all about it without naming it: it is what the creatures do not sting or seize, the owner of the bones and sinews, and the one who does not yet know and who cries.
+- **55-006**
+  - 用心去驅使氣，叫做逞強 → 心去驅使氣，叫做逞強
+  - 用心去指使、驅使氣。 → 心去指使、驅使氣，「心」是主語。
+- **55-007**
+  - 「之」指上面的「物壯則老」，指追求強壯這件事。 → 「之」指上面的「物壯則老」這件事。
+- **56-003**
+  - 省去的對象是達到玄同的人。 → 省去的主語是達到玄同的人，他是被親近、被疏遠的一方。
+  - The object left out is the person who has reached that sameness. → The subject left out is the person who has reached that sameness, the one whom others would draw close or keep away.
+- **56-006**
+  - 所以他是天下最尊貴的。 → 所以他為天下人所尊崇。
+- **58-001**
+  - 那個、它的；指治理的一方，也指他治下的國和人。 → 他的、它的；都指治理的一方：他的政治、他的人民、他的國家。
+  - Its, the. Usage: of the one who governs, and of the state and people governed. → His, its. Usage: each time of the one who governs, whose government, people and state they are.
+- **58-003**
+  - 難道就沒有一個端正不變的標準嗎？ → 恐怕沒有一個端正不變的標準吧？
+  - Is there nothing, then, that stays upright? → Perhaps, then, there is nothing that stays upright?
+  - 放在句首表示推測、反問，「難道、大概」； → 放在句首表示推測，「恐怕、大概」；
+  - Here it gives the sentence a questioning tone, "can it be that". → Here it makes the statement tentative, "perhaps, it may be that".
+- **58-005**
+  - 所以要方正而不割人，有稜角而不刺傷人，正直而不放肆，明亮而不耀眼。 → 所以有道的人方正卻不割人，有稜角卻不刺傷人，正直卻不放肆，明亮卻不耀眼。
+  - And so there is squareness that slices nothing, an edge that wounds no one, straightness that does not push its way, light that dazzles no one. → And so one who has the Way is square and yet slices no one, has an edge and yet wounds no one, is straight and yet does not push, is bright and yet dazzles no one.
+- **62-003**
+  - 人就算不善，又有什麼好拋棄的呢？ → 人就算不善，又哪有拋棄他的道理呢？
+  - Though a person is not good, what is there to throw away? → Though a person is not good, what casting off can there be?
+- **62-005**
+  - 所以它是天下最尊貴的。 → 所以它是天下人最看重的。
+- **63-005**
+  - can bring what is great to completion → can bring to completion a greatness of the sage's own
+- **64-002**
+  - Act on it where there is nothing yet; put it in order where there is no disorder yet. → Act on it while there is nothing yet; put it in order while there is no disorder yet.
+- **66-003**
+  - 推舉他，而不厭倦。 → 推舉他，而不厭倦他。
+  - they do not grow weary of it. → they do not grow weary of the sage.
+- **67-001**
+  - 大，卻什麼都不像。 → 大，而且什麼都不像。
+- **67-002**
+  - 它早就是渺小的了！ → 我早就是渺小的了！
+  - 它，指前面說的「大」的那個。 → 這裡指「我」，就是上一句說「大」的那個。
+  - It, the one called great. → Here "my": it points back to the "I" who is called great.
+  - 它渺小，已經很久了 → 我渺小，已經很久了
+  - Long since, its being small! → Long since, my being small!
+- **68-002**
+  - 「是」是「這」，指上一句的四件事，不是現代的「是」。 → 「是」是「這」，不是現代的「是」；本書看作指上一句的四件事，河上公解釋前兩個「是胃」時，只指最後一行「為之下」。
+  - 是 is "this" and points back to the four lines above; → 是 is "this"; we take it to point back to the four lines above, while Heshang Gong takes the first two 是胃 to point only to the last line, 為之下;
+- **70-002**
+  - 正因為人們不懂這一點，所以才不了解我。 → 正因為人們沒有認識，所以才不了解我。
+  - because people do not know this that they do not know me → because people have no understanding that they do not know me
+- **73-003**
+  - 四行都是「不做什麼，卻得到什麼」，前後意思相反，所以是轉折。 → 四行前後的意思都好像相反，所以是轉折：前三行是「不做什麼，卻得到什麼」；第四行沒有「不」，是「坦蕩寬平，卻善於謀劃」。
+  - 是下面四行共同的主語。 → 是下面四行共同的主語；不過「自來」的是萬物。
+  - as the subject of all four lines that follow. → as the subject of all four lines that follow, though in 自來 it is the things that come.
+- **78-001**
+  - 它，指水。王弼：「其，謂水也。」 → 它，指水；「易之」的「之」也是水。王弼：「其，謂水也。」河上公說「夫攻堅強者，無以易於水」，把「亓」當作攻擊堅強的那些東西：它們沒有什麼可以代替水。整句的意思差不多。
+  - It, that is, water, as Wang Bi says. → It, that is, water, as Wang Bi says. Usage: the 之 of 易之 is water too. Heshang Gong takes 亓 as those that attack the hard and strong: they have nothing to put in water's place. The sense of the whole is much the same.
+- **79-002**
+  - 這裡不是「責備」； → 這裡跟契約連用，不照「責備」講（嚴遵說「求過於我，不尤於民」，意思偏向責備）；
+  - not "to blame" here. → with the tally it is not "to blame" here, though Yan Zun's comment, "seek the fault in oneself and do not reproach the people", leans that way.

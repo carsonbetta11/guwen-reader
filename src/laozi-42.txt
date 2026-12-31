@@ -75,7 +75,7 @@ KE: Readings: 唯, 穀. 唯: in Wikisource and in the 1980 and 2014 editions; th
 T: 〔勿或〕〔益之而〕云，/云之而益。
 Z: ㄨˋ ㄏㄨㄛˋ ㄧˋ ㄓ ㄦˊ ㄙㄨㄣˇ ㄙㄨㄣˇ ㄓ ㄦˊ ㄧˋ
 B: 事物有時候增加它，它反而減少；減少它，它反而增加。
-E: Things are sometimes added to and so made less, or lessened and so made more.
+E: Things are sometimes added to and yet made less, or lessened and yet made more.
 N: 勿或|ㄨˋ ㄏㄨㄛˋ|補字：據甲本。事物有的時候。「或」是有時候、有的，不是現代的「或者」（二選一）。王弼本前面有「故」，後半句也再說一次「或」；帛書乙本的後半句沒有第二個「或」，甲本從缺字的數目推算也沒有。|Supplied from: silk copy A. Things sometimes. Usage: 或 means "sometimes, in some cases", not the modern "or". The received text repeats 或 in the second half; copy B does not, and by the count of missing characters neither did copy A.
 N: 勿|ㄨˋ|通假：勿 → 物。事物。「勿」平常是「不要」，在這裡講不通；兩字今音相同，「物」又以「勿」為聲旁，所以可以只寫「勿」。證據：王弼、河上公、傅奕本都作「故物」。教育部辭典「勿」沒有這個用法。|Loan character: 勿 → 物. Thing, things. Usage: 勿 "do not" is the phonetic part of 物; the received texts write 物.
 N: 益之而|ㄧˋ ㄓ ㄦˊ|補字：據王弼本。增加它，卻。乙本從「名也」到這裡一共缺七個字，後面留下「云﹦之而益」，也就是「云，云之而益」，可見這裡先說增加、後說減少。王弼本是「或損之而益，或益之而損」，甲本是「勿或損之……之而損」，次序相反；兩種次序意思相同。這三個字用王弼本的字句，放在乙本自己的次序裡。|Supplied from: the Wang Bi text. Add to it, and yet. Usage: what survives in copy B shows that it named adding first and lessening second. Copy A and the received texts have the opposite order; the meaning is the same.
@@ -89,8 +89,8 @@ CE: Heshang Gong explains gaining by lessening through pulling and pushing: "Pul
 @p3
 T: 是故人之所教，/〔夕〕義而〔教人〕。
 Z: ㄕˋ ㄍㄨˋ ㄖㄣˊ ㄓ ㄙㄨㄛˇ ㄐㄧㄠˋ ㄧˋ ㄧˋ ㄦˊ ㄐㄧㄠˋ ㄖㄣˊ
-B: 所以別人所教的，我也斟酌過，再拿來教人。
-E: So the things people teach, I too think through before I teach anyone.
+B: 所以別人所教的，我也斟酌過，然後教人。
+E: So what others teach, I too weigh, and then teach people.
 N: 夕|ㄧˋ|補字：據甲本。也。乙本這個字的墨跡太模糊，認不出來，2014年的整理者估計是「亦」。|Supplied from: silk copy A. Also. Usage: in copy B the ink of this character is too blurred to read; the editors of 2014 suppose 亦.
 N: 教人|ㄐㄧㄠˋ ㄖㄣˊ|補字：據甲本。教導別人。乙本「教」字的墨跡也很模糊，「人」字殘缺。|Supplied from: silk copy A. To teach others. Usage: in copy B 教 is only a blur and 人 is lost.
 N: 是故|ㄕˋ ㄍㄨˋ|所以。甲本只作「故」。後面的「人」不要跟「故」連成「故人」（老朋友），要讀成「是故／人之所教」。|Therefore. Usage: copy A has only 故. Divide it 是故 + 人之所教; not the word 故人 "old friend".

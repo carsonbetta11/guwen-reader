@@ -62,7 +62,7 @@ KE: Reading: 為也. Wikisource and the 1980 edition treat this as lost; the 201
 @p2
 T: 𦔻人之取天下，~恆无事；/及亓有事也，/有不足以取天下矣。
 Z: ㄕㄥˋ ㄖㄣˊ ㄓ ㄑㄩˇ ㄊㄧㄢ ㄒㄧㄚˋ ㄏㄥˊ ㄨˊ ㄕˋ ㄐㄧˊ ㄑㄧˊ ㄧㄡˇ ㄕˋ ㄧㄝˇ ㄧㄡˋ ㄅㄨˋ ㄗㄨˊ ㄧˇ ㄑㄩˇ ㄊㄧㄢ ㄒㄧㄚˋ ㄧˇ
-B: 聖人治理天下，永遠不生事；等到他生起事來，就又不夠格治理天下了。
+B: 聖人治理天下，永遠不生事；一旦治理的人開始生事，就又不足以治理天下了。
 E: When the sage takes all under heaven in hand, it is always without making work of it; once work is made of it, that is no longer enough to take all under heaven in hand.
 N: 𦔻|ㄕㄥˋ|異體字：𦔻 → 聖。聖人的「聖」，只寫「耳」和「口」，第四十九章也這樣寫。傳世各本都沒有「聖人之」三個字：王弼、河上公本直接從「取天下」說起，嚴遵、傅奕本作「將欲取天下」；甲本這裡殘缺。|Variant form: 𦔻 → 聖. The sage; written with only 耳 "ear" and 口 "mouth", as in chapter 49. Usage: none of the received texts has 聖人之 here. The Wang Bi and Heshang Gong texts begin with 取天下, the Yan Zun and Fu Yi texts with 將欲 "if you would"; copy A is lost at this point.
 N: 之|ㄓ|放在主語「𦔻人」和動詞「取」中間，把「聖人取天下」變成話題：說到聖人治理天下這件事。第四十九章「𦔻人之在天下也」是同一種句式。|Usage: placed between subject and verb, 之 turns "the sage takes all under heaven" into the topic of the sentence, as in 𦔻人之在天下也 in chapter 49.

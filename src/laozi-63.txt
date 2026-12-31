@@ -76,7 +76,7 @@ KE: Readings: 難作, 作 (after 大). Wikisource treats these as lost, and the 
 T: 〔是以聖人~冬不為大，/故能成亓大〕。
 Z: ㄕˋ ㄧˇ ㄕㄥˋ ㄖㄣˊ ㄓㄨㄥ ㄅㄨˋ ㄨㄟˊ ㄉㄚˋ ㄍㄨˋ ㄋㄥˊ ㄔㄥˊ ㄑㄧˊ ㄉㄚˋ
 B: 所以聖人始終不去做大的，因此能成就他的大。
-E: And so the sage to the very end does nothing great, and for that very reason can bring what is great to completion.
+E: And so the sage to the very end does nothing great, and for that very reason can bring to completion a greatness of the sage's own.
 N: 是以聖人冬不為大，故能成亓大|ㄕˋ ㄧˇ ㄕㄥˋ ㄖㄣˊ ㄓㄨㄥ ㄅㄨˋ ㄨㄟˊ ㄉㄚˋ ㄍㄨˋ ㄋㄥˊ ㄔㄥˊ ㄑㄧˊ ㄉㄚˋ|補字：據甲本。乙本這一句全部殘缺。甲本到「故能」為止，「聖」和「冬」是甲本的寫法；最後三個字據王弼本「成其大」補，「其」依乙本的習慣寫「亓」。|Supplied from: silk copy A. Usage: the whole sentence is lost in copy B. Copy A goes as far as 故能, and 聖 and 冬 are its spellings. The last three characters come from the Wang Bi text, 成其大, with 亓 for 其 as copy B writes it.
 N: 冬|ㄓㄨㄥ|通假：冬 → 終。始終、從頭到尾。讀ㄓㄨㄥ，不讀ㄉㄨㄥ。「終」以「冬」為聲旁，《說文》：「从糸冬聲」。王弼、河上公、嚴遵、傅奕本都作「終」。|Loan character: 冬 → 終. To the end, from first to last. Read ㄓㄨㄥ, not ㄉㄨㄥ. Usage: 冬 "winter" is the phonetic part of 終. All the received texts have 終.
 N: 為大|ㄨㄟˊ ㄉㄚˋ|做大的。跟上面「為大乎亓細也」的「為大」是同一個詞：大事要在細小的時候做，所以聖人始終沒有在「做大事」。「為」讀ㄨㄟˊ。河上公另有講法，見爭議說明。|To do what is great. Usage: the same words as in 為大乎亓細也 above: great work is done while it is slight, so the sage is never seen doing anything great. Heshang Gong reads it differently; see the dispute note.

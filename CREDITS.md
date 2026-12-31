@@ -1,5 +1,9 @@
 # Sources and their terms
 
+本站的白話、英譯與注釋借助 AI（Claude）撰寫，以歷代古注和已出版的整理本互相參照。各章寫成後另行覆核，引文與所據文本核對；說法不一的地方，注中說明。尚未經專家審訂。
+
+The translations and notes were written with AI (Claude), cross-referencing the classical commentaries and published scholarly editions. Each chapter then had a separate review, with quotations checked against the source texts. Where readings differ, the notes say so. They have not been reviewed by a specialist.
+
 | Material | Where | Source | Terms |
 |---|---|---|---|
 | Dictionary: 教育部《重編國語辭典修訂本》 | `chapters/dict.json`, `sources/dictionary/` | 中華民國教育部; JSON by g0v/moedict-data (@kcwu) | [CC BY-ND 3.0 TW](https://creativecommons.org/licenses/by-nd/3.0/tw/). Chinese definitions are quoted unaltered. The English renderings were added by this project and are not official. Definitions are never converted to simplified characters. The Ministry's usage statement, which must be kept with the data: `LICENSES/MOE-dictionary-usage.txt`. Version: 臺灣學術網路第六版 (November 2021). http://dict.revised.moe.edu.tw/ |

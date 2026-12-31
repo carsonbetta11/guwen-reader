@@ -18,9 +18,12 @@ The reader itself is complete: search, light and dark, a first-visit guide, phon
 ## Next, already agreed
 
 - **老子, the 道經**, by the same method as the 德經.
+- **A blind check of the four live 莊子 chapters, before 德充符**: about 40 random sentences, notes and grammar, by the method in `src/laozi-batch/blind-recheck/`. Recheck the rest only if it finds a real problem.
 - **莊子**: 德充符, then 大宗師, then 應帝王.
 
 Which book comes first has not been decided. Ask Chris before starting.
+
+Where rigor is concerned, the 老子 comes first (Chris, 2026-12-31): each word carries more weight there, the text draws more scrutiny, and printing silk copy B is a less usual choice.
 
 ## Ideas for later
 

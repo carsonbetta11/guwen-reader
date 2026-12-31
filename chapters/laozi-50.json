@@ -7,7 +7,7 @@
  "title_en": "Coming Out, Going In",
  "source": {
   "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（僮、辟、蚤、亓等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。前兩種釋文當作缺字，而2014年整理本據殘片、反印墨跡等讀出的字，照2014年整理本印，校字裡逐句說明。淺色字是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章「兵无所容亓刃」的「亓」據王弼本，其餘據甲本。帛上的重複號「﹦」，本書把字重寫出來。",
-  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《韓非子．解老》，《淮南子》〈原道訓〉、〈精神訓〉：維基文庫。郭店竹簡沒有本章；北大漢簡的異文和陳劍《老子譯注》對「生生」的解釋，據金琪然〈《韓非子》的《解老》《喻老》引《老子》考〉（《文獻語言學》7，2019）所引。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《韓非子．解老》，《淮南子》〈原道訓〉、〈精神訓〉：維基文庫。郭店竹簡沒有本章；北大漢簡的異文和陳劍《老子譯注》對「生生」的解釋，據金琪然〈《韓非子》的《解老》《喻老》引《老子》考〉（《文獻語言學》7，2019）所引。北大漢簡是北京大學2009年入藏的西漢竹書，從古董市場買回，不是考古發掘所得，來歷不明；本書只轉引別人的介紹作參考，不單獨拿它作根據。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-30"
  },
@@ -534,8 +534,8 @@
      "term": "陵",
      "zhuyin": "ㄌㄧㄥˊ",
      "pinyin": "líng",
-     "gloss": "大土山。「陵行」是在山陵間行走。帛書兩本都作「陵」，據現代學者金琪然的論文，北大漢簡也作「陵」；韓非子和王弼、嚴遵、傅奕本作「陸行」，在陸地上走。",
-     "gloss_en": "A large hill. Usage: 陵行 is \"to walk in the hills\". Both silk copies have it, and so, according to a paper by the modern scholar Jin Qiran, does the Peking University bamboo text; Han Feizi and most received texts have 陸行 \"to travel by land\"."
+     "gloss": "大土山。「陵行」是在山陵間行走。帛書兩本都作「陵」，據現代學者金琪然的論文，北大漢簡（來歷不明）也作「陵」；韓非子和王弼、嚴遵、傅奕本作「陸行」，在陸地上走。",
+     "gloss_en": "A large hill. Usage: 陵行 is \"to walk in the hills\". Both silk copies have it, and so, according to a paper by the modern scholar Jin Qiran, does the Peking University bamboo text (origin unknown); Han Feizi and most received texts have 陸行 \"to travel by land\"."
     },
     {
      "term": "辟",
@@ -567,8 +567,8 @@
     }
    ],
    "disputed": true,
-   "disputed_note": "帛書和傳世本有兩處不同。一、乙本「不辟（避）兕虎」：碰到了也不必躲。王弼、河上公、嚴遵、傅奕本和韓非子都作「不遇兕虎」：根本不會碰到。韓非子的解釋是「避其域，省其時，則免其兕虎之害矣」，懂得避開牠們的地方和時間，所以碰不到，和「不避」正好相反。甲本這個字殘缺；據金琪然的論文，北大漢簡作「避」，和乙本相合。照帛書，善執生的人就算面對猛獸，也沒有被傷害的地方，和下一句「兕无所椯亓角」接得更緊：角就在眼前，只是無處可用。二、「被」有兩種讀法。讀「披」：不穿鎧甲、不帶兵器。河上公本作「披」，說「不好戰以殺人」；韓非子引作「入軍不備甲兵」，也是不作準備。讀ㄅㄟˋ，遭受：不會被兵器所傷，嚴遵說「入軍則五兵不能害」，王弼說「雖入軍而不害」，大意都是這樣；陸德明音「皮彼反」，折合現代音也是ㄅㄟˋ。乙本寫的是「兵革」，「革」是鎧甲，只能穿，不能傷人，所以本書讀「披」。",
-   "disputed_note_en": "The silk differs from the received texts in two places. First, copy B says that such people \"do not avoid\" 辟（避） rhinoceros and tiger: even when they meet them they need not get out of the way. The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts and Han Feizi have 不遇, \"do not meet\" them at all. Han Feizi explains: \"avoid their territory and watch for their times, and one is spared the harm of rhinoceros and tiger\". One knows where and when to keep away, which is just the opposite of not avoiding them. The character is lost in copy A; according to Jin Qiran's paper the Peking University bamboo text has 避, in agreement with copy B. As the silk has it, those skilled at keeping hold of life offer no place to be hurt even when they face the beasts, and this joins more closely to the next sentence: the horn is right there, but finds no use. Second, 被 can be read in two ways. Read as 披 \"to wear\": they put on no armor and carry no weapon. Heshang Gong's text has 披, and he says \"they are not fond of war and of killing people\"; Han Feizi quotes \"enter the army without providing armor and weapons\", again no preparation. Read ㄅㄟˋ \"to suffer\": they are not struck by weapons; so, in effect, Yan Zun, \"when they go in among armies the five weapons cannot harm them\", and Wang Bi, \"though they go in among armies they are not harmed\"; and Lu Deming's sound gloss for 被 also comes out as modern ㄅㄟˋ. Copy B has 兵革, and 革 is leather armor, which one can wear but cannot be wounded by; so this book reads \"wear\"."
+   "disputed_note": "帛書和傳世本有兩處不同。一、乙本「不辟（避）兕虎」：碰到了也不必躲。王弼、河上公、嚴遵、傅奕本和韓非子都作「不遇兕虎」：根本不會碰到。韓非子的解釋是「避其域，省其時，則免其兕虎之害矣」，懂得避開牠們的地方和時間，所以碰不到，和「不避」正好相反。甲本這個字殘缺；據金琪然的論文，北大漢簡（來歷不明）作「避」，和乙本相合。照帛書，善執生的人就算面對猛獸，也沒有被傷害的地方，和下一句「兕无所椯亓角」接得更緊：角就在眼前，只是無處可用。二、「被」有兩種讀法。讀「披」：不穿鎧甲、不帶兵器。河上公本作「披」，說「不好戰以殺人」；韓非子引作「入軍不備甲兵」，也是不作準備。讀ㄅㄟˋ，遭受：不會被兵器所傷，嚴遵說「入軍則五兵不能害」，王弼說「雖入軍而不害」，大意都是這樣；陸德明音「皮彼反」，折合現代音也是ㄅㄟˋ。乙本寫的是「兵革」，「革」是鎧甲，只能穿，不能傷人，所以本書讀「披」。",
+   "disputed_note_en": "The silk differs from the received texts in two places. First, copy B says that such people \"do not avoid\" 辟（避） rhinoceros and tiger: even when they meet them they need not get out of the way. The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts and Han Feizi have 不遇, \"do not meet\" them at all. Han Feizi explains: \"avoid their territory and watch for their times, and one is spared the harm of rhinoceros and tiger\". One knows where and when to keep away, which is just the opposite of not avoiding them. The character is lost in copy A; according to Jin Qiran's paper the Peking University bamboo text (origin unknown) has 避, in agreement with copy B. As the silk has it, those skilled at keeping hold of life offer no place to be hurt even when they face the beasts, and this joins more closely to the next sentence: the horn is right there, but finds no use. Second, 被 can be read in two ways. Read as 披 \"to wear\": they put on no armor and carry no weapon. Heshang Gong's text has 披, and he says \"they are not fond of war and of killing people\"; Han Feizi quotes \"enter the army without providing armor and weapons\", again no preparation. Read ㄅㄟˋ \"to suffer\": they are not struck by weapons; so, in effect, Yan Zun, \"when they go in among armies the five weapons cannot harm them\", and Wang Bi, \"though they go in among armies they are not harmed\"; and Lu Deming's sound gloss for 被 also comes out as modern ㄅㄟˋ. Copy B has 兵革, and 革 is leather armor, which one can wear but cannot be wounded by; so this book reads \"wear\"."
   },
   {
    "id": "laozi50-005",
@@ -790,8 +790,8 @@
      "term": "椯",
      "zhuyin": "ㄔㄨㄞˇ",
      "pinyin": "chuǎi",
-     "gloss": "或通假：椯 → 揣。撞、刺。這是甲本的字，1980年的整理者讀作「揣」；據金琪然的論文，北大漢簡這裡也作「椯」；王弼、韓非子等都作「投」。《說文》「揣」下說「一曰捶之」，是捶打；「椯」是鞭子，又說「一曰剟也」，剟是刺，所以照「椯」本字講也通。兩字聲旁都是「耑」。",
-     "gloss_en": "Possible loan: 椯 → 揣. To ram, stab. Usage: this is copy A's character, read as 揣 by the editors of the 1980 edition; according to Jin Qiran's paper the Peking University bamboo text has 椯 too. Han Feizi and the received texts have 投 \"to throw at\". The Shuowen gives \"to beat\" as one sense of 揣 and \"to stab\" as one sense of 椯, so it also works as written."
+     "gloss": "或通假：椯 → 揣。撞、刺。這是甲本的字，1980年的整理者讀作「揣」；據金琪然的論文，北大漢簡（來歷不明）這裡也作「椯」；王弼、韓非子等都作「投」。《說文》「揣」下說「一曰捶之」，是捶打；「椯」是鞭子，又說「一曰剟也」，剟是刺，所以照「椯」本字講也通。兩字聲旁都是「耑」。",
+     "gloss_en": "Possible loan: 椯 → 揣. To ram, stab. Usage: this is copy A's character, read as 揣 by the editors of the 1980 edition; according to Jin Qiran's paper the Peking University bamboo text (origin unknown) has 椯 too. Han Feizi and the received texts have 投 \"to throw at\". The Shuowen gives \"to beat\" as one sense of 揣 and \"to stab\" as one sense of 椯, so it also works as written."
     },
     {
      "term": "昔",
@@ -824,8 +824,8 @@
    ],
    "disputed": false,
    "disputed_note": "",
-   "commentary": "韓非子說，爪和角不只野獸才有：「民獨知兕虎之有爪角也，而莫知萬物之盡有爪角也，不免於萬物之害。」風露、刑法、爭鬥、貪吃好色引起的病，都有它們的「爪角」。所以真正的保護不是鎧甲，而是不去招惹這些傷害。",
-   "commentary_en": "Han Feizi says that beasts are not the only things with claws and horns: \"People know only that rhinoceros and tiger have claws and horns. None of them knows that all the ten thousand things have claws and horns, and so they do not escape the harm of the ten thousand things.\" Wind and dew, the penal law, quarrels, the illnesses that come of indulgence all have their claws and horns. The real protection is not armor but giving such harm no occasion.",
+   "commentary": "韓非子說，爪和角不只野獸才有：「民獨知兕虎之有爪角也，而莫知萬物之盡有爪角也，不免於萬物之害。」風露、刑法、爭鬥、貪吃好色引起的病，都有它們的「爪角」。這段話他是用來解釋上一句「陸行不遇兕虎」的；懂得「遠諸害」，遠離種種傷害，才說到這一句。所以真正的保護不是鎧甲，而是不去招惹這些傷害。",
+   "commentary_en": "Han Feizi says that beasts are not the only things with claws and horns: \"People know only that rhinoceros and tiger have claws and horns. None of them knows that all the ten thousand things have claws and horns, and so they do not escape the harm of the ten thousand things.\" Wind and dew, the penal law, quarrels, the illnesses that come of indulgence all have their claws and horns. He says this to explain the sentence before, on not meeting rhinoceros or tiger; from there, by \"keeping far from all harm\", he comes to this one. The real protection is not armor but giving such harm no occasion.",
    "textual_note": "刃。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。又，椯（補字）。維基文庫作「投」；1980年和2014年兩種整理本都作「椯」，1980年整理本讀作「揣」。甲本照片也支持「椯」。",
    "textual_note_en": "Readings: 刃. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. We print it. Also: 椯 (supplied from copy A). Wikisource has 投; the 1980 and 2014 editions both have 椯, which the 1980 edition reads as 揣. The photograph of copy A supports 椯."
   },

@@ -599,7 +599,8 @@ const tourText=()=>{
   2:wide.matches?['把右邊的解說捲到最下面','Scroll to the bottom of the notes on the right']
     :m?['把下面的解說捲到底','Scroll to the bottom of the notes below']:['用手指把解說往上滑到底','Swipe up to the end of the notes'],
   3:m?['在任何一個字上點兩下','Double-click any character']:['再點一下這句裡的一個字','Now tap a character in that sentence'],
-  4:['學會了！','That’s it!']
+  // 老子 only: the one thing on the page that nothing else explains
+  4:chap&&chap.verse?['學會了！<i class="fl">淺色字</i>是帛書上缺的字，由本書補上。','That’s it! Faded characters are missing on the silk and were filled in from other copies.']:['學會了！','That’s it!']
  }[tour];
 };
 const tourNoScroll=()=>{const c=$('#card');return c.scrollHeight-c.clientHeight<24;};
@@ -678,7 +679,57 @@ const applySC=rootEl=>{
 };
 const ICO_COPY='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4.5A2.5 2.5 0 0 1 2 12.5v-8A2.5 2.5 0 0 1 4.5 2h8A2.5 2.5 0 0 1 15 4.5V5"/></svg>';
 const ICO_OK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11"/></svg>';
-const origText=()=>[...document.querySelectorAll('#card .orig .h,#card .orig .p')].map(e=>e.textContent).join('');
+/* copying the classical text gives the characters run on, without the layout's breaks. With 注音 or pinyin on, their
+   readings follow on lines of their own (Chris, 2026-12-30). COPY_BRACKETS: false to leave 〔 〕 out of copied text */
+const COPY_BRACKETS=true;
+const copyable=e=>COPY_BRACKETS||!e.matches('.p.fl');
+const LATIN={'，':',','、':',','。':'.','？':'?','！':'!','；':';','：':':','「':'“','」':'”','『':'‘','』':'’','（':'(','）':')','《':'“','》':'”','〈':'‘','〉':'’'};
+/* one block (a paragraph or stanza): parts are [element (.h or .p), the text taken from it] */
+const copyBlock=parts=>{
+ const zy=root.dataset.zy==='on', py=root.dataset.py==='on';
+ let t='',z='',p='',zGap=false,pGap=false;
+ for(const [e,s] of parts){
+  t+=s;
+  if(e.matches('.h')){
+   const ch=e.closest('.ch');
+   z+=(zGap?' ':'')+ch.dataset.zy; zGap=true;
+   p+=(pGap?' ':'')+(ch.querySelector('.py')?.textContent||''); pGap=true;
+  }else if(!e.matches('.fl')){
+   for(const c of s){
+    z+=c; zGap=false;
+    const l=LATIN[c]||c, opens='「『（《〈“‘'.includes(c);
+    p+=(opens&&pGap?' ':'')+l; pGap=!opens;
+   }
+  }
+ }
+ return [t,...(zy?[z]:[]),...(py?[p]:[])].join('\n');
+};
+const copyJoin=blocks=>blocks.map(copyBlock).join(root.dataset.zy==='on'||root.dataset.py==='on'?'\n\n':'\n');
+const origText=()=>{const parts=[...document.querySelectorAll('#card .orig .h,#card .orig .p')].filter(copyable).map(e=>[e,e.textContent]);return parts.length?copyJoin([parts]):'';};
+/* a selection (⌘C, long press) inside the main text or the panel's 原文; anything wider is left to the browser */
+document.addEventListener('copy',ev=>{
+ const sel=getSelection(); if(!sel.rangeCount||sel.isCollapsed||!ev.clipboardData)return;
+ const r=sel.getRangeAt(0);
+ const hit=[...document.querySelectorAll('.text,.orig')].filter(e=>e.getClientRects().length&&r.intersectsNode(e));
+ if(hit.length!==1)return;
+ const el=hit[0], all=document.createRange(); all.selectNodeContents(el);
+ // a triple click or select-all can end just outside: allow that only if no words come with it
+ const before=r.cloneRange(), after=r.cloneRange();
+ if(r.compareBoundaryPoints(Range.START_TO_START,all)<0){before.setEnd(all.startContainer,all.startOffset); if(before.toString().trim())return;}
+ if(r.compareBoundaryPoints(Range.END_TO_END,all)>0){after.setStart(all.endContainer,all.endOffset); if(after.toString().trim())return;}
+ const bare=el.matches('.text')&&root.dataset.bw==='on';
+ const blocks=[]; let para;
+ for(const e of el.querySelectorAll('.ch .h,.p')){
+  const n=e.firstChild;
+  if(!n||!r.intersectsNode(n)||(e.matches('.p')&&(bare||!copyable(e))))continue;
+  const s=n.data.slice(r.startContainer===n?r.startOffset:0,r.endContainer===n?r.endOffset:n.length);
+  if(!s)continue;
+  const q=e.closest('.para'); if(!blocks.length||q!==para)blocks.push([]); para=q;
+  blocks[blocks.length-1].push([e,s]);
+ }
+ if(!blocks.length)return;
+ ev.clipboardData.setData('text/plain',copyJoin(blocks)); ev.preventDefault();
+});
 const copyText=(t,btn)=>{
  const lab='複製這句原文',rest=()=>{btn.innerHTML=ICO_COPY;btn.classList.remove('done');btn.title=lab;btn.setAttribute('aria-label',lab);};
  const ok=()=>{btn.innerHTML=ICO_OK;btn.classList.add('done');btn.title='已複製';btn.setAttribute('aria-label','已複製');setTimeout(rest,1500);};

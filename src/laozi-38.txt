@@ -14,8 +14,18 @@ N: 不德|ㄅㄨˋ ㄉㄜˊ|不把德當作德。前面的「德」是名詞，�
 N: 是以|ㄕˋ ㄧˇ|因此、所以。就是「以是」（因為這個），代詞「是」放到「以」的前面。|Therefore. Usage: 以是 "because of this" with the pronoun moved to the front.
 N: 不失德|ㄅㄨˋ ㄕ ㄉㄜˊ|守著德不放，唯恐失去。字面上像是稱讚，在這裡卻是毛病。|Not to let go of virtue, to cling to it. Usage: it sounds like praise, but here it is the fault.
 N: 无|ㄨˊ|異體字：无 → 無。沒有。同一個詞的兩種寫法；教育部辭典也把「无」列為「無」的異體字。乙本本章都寫「无」，本書照原樣保留。|Variant form: 无 → 無. To not have. Usage: the silk copy writes 无 throughout this chapter, and this book keeps it.
-D: 「不德」有三種講法。韓非子〈解老〉從精神說：「言其神不淫於外也」，精神不向外流散，身就完整，這就是德。河上公從君主說：「言其不以德教民，因循自然」，而且「其德不見」，德不顯露在外；下德則是「其德可見，其功可稱也」。王弼從心態說：「不德其德，無執無用」，有德而不拿它當一回事；下德是「求而得之，為而成之」，而「求而得之必有失焉」。嚴遵接近河上公：上德之君是「天下王之，莫有見聞」，下德之君是「或見或聞」；不過他把下德也看得很高，只比上德低一等。另外，韓非子沒有引「下德不失德」這一句。本書白話依王弼。
-DE: 不德 is explained in three ways. Han Feizi ("Explaining Laozi") speaks of the spirit: "it means that his spirit does not spill over to outward things"; the person is then whole, and that is virtue. Heshang Gong speaks of the ruler: "it means that he does not teach the people by means of virtue, but goes along with what is so of itself", and "his virtue is not seen"; with lower virtue, "his virtue can be seen and his merit can be praised". Wang Bi speaks of the attitude: "he does not treat his virtue as virtue, holds on to nothing and uses nothing"; lower virtue "seeks and so gets it, acts and so completes it", and "what is got by seeking is sure to be lost". Yan Zun is close to Heshang Gong: under the ruler of highest virtue, "all under heaven take him as king, and none see or hear of it", while under the ruler of lower virtue "some see and some hear". But he rates lower virtue highly too, only one step below the highest. Han Feizi does not quote the line about lower virtue at all. Our 白話 follows Wang Bi.
+D: 「不把德當作德」（不德）是什麼意思，早期注家講法不同。
+D: 韓非子〈解老〉從精神說：「言其神不淫於外也」，精神不向外流散，身就完整，這就是德。韓非子沒有引「下德不失德」這一句。
+D: 河上公從君主說：「言其不以德教民，因循自然」，而且「其德不見」，德不顯露在外；下德則是「其德可見，其功可稱也」。
+D: 嚴遵接近河上公：上德之君是「天下王之，莫有見聞」，下德之君是「或見或聞」；不過他把下德也看得很高，只比上德低一等。
+D: 王弼從心態說：「不德其德，無執無用」，有德而不拿它當一回事；下德是「求而得之，為而成之」，而「求而得之必有失焉」。
+D: 本書白話依王弼。
+DE: What does it mean "not to treat virtue as virtue" (不德)? The early commentators explain it differently.
+DE: Han Feizi ("Explaining Laozi") speaks of the spirit: "it means that his spirit does not spill over to outward things"; the person is then whole, and that is virtue. Han Feizi does not quote the line about lower virtue at all.
+DE: Heshang Gong speaks of the ruler: "it means that he does not teach the people by means of virtue, but goes along with what is so of itself", and "his virtue is not seen"; with lower virtue, "his virtue can be seen and his merit can be praised".
+DE: Yan Zun is close to Heshang Gong: under the ruler of highest virtue, "all under heaven take him as king, and none see or hear of it", while under the ruler of lower virtue "some see and some hear". But he rates lower virtue highly too, only one step below the highest.
+DE: Wang Bi speaks of the attitude: "he does not treat his virtue as virtue, holds on to nothing and uses nothing"; lower virtue "seeks and so gets it, acts and so completes it", and "what is got by seeking is sure to be lost".
+DE: Our 白話 follows Wang Bi.
 
 ---
 @p2
@@ -25,8 +35,20 @@ B: 上等的德無所作為，而且不為了什麼。
 E: Highest virtue does nothing, and does it for the sake of nothing.
 N: 无為|ㄨˊ ㄨㄟˊ|異體字：无 → 無。不刻意作為。河上公：「謂法道安靜，無所施為也。」「為」讀ㄨㄟˊ，做。|Variant form: 无 → 無. Non-action: not doing things by deliberate effort. Usage: 為 is read ㄨㄟˊ, "to do".
 N: 无以為|ㄨˊ ㄧˇ ㄨㄟˊ|異體字：无 → 無。沒有什麼拿來作為「為」的理由，也就是不為了什麼。「以」是「拿、憑」，後面省去了賓語；跟現代的「以為」（認為）無關，要讀成「无以／為」。河上公：「言無以名號為也」，不為名號而做；王弼：「無以為者，無所偏為也」，沒有偏向哪一方的作為。|Variant form: 无 → 無. To have nothing for the sake of which one acts. Usage: divide it 无以 + 為; it is not the modern word 以為 "to think". Heshang Gong: not for name or title. Wang Bi: without leaning to any side.
-D: 這裡有兩個文字問題。一、帛書乙本、王弼、河上公都作「無以為」（甲本這裡殘缺，還看得到「无以為也」），韓非子和傅奕本卻作「無不為」：雖然無為，卻沒有一件事不成就。意思差別很大：前者講動機，後者講效果。據蕭振聲的論文，鄭良樹認為「無不為」是法家改的，帛書才近於原貌；蕭振聲自己則認為「無不為」更能呼應「是以有德」。二、王弼、河上公本下面多一句「下德為之而有以為」，傅奕本作「下德為之，而無以為」，北大漢簡（來歷不明）也作「無以為」；帛書兩本都沒有，韓非子也沒有引。有這一句，就是上德、下德、仁、義、禮五層，但「下德」會和下文「上義」（有以為）或「上仁」（無以為）說法重複；沒有這一句，就是德、仁、義、禮四層，一層比一層低。高明、劉笑敢認為是後人加的，何澤恆、蕭振聲也這樣看；白奚則認為帛書也可能漏抄。本書照帛書，不補這一句。
-DE: There are two questions of wording. First, silk copy B, Wang Bi and Heshang Gong read 無以為 "for the sake of nothing" (copy A is damaged here, but 无以為也 can still be read). Han Feizi and Fu Yi's text read 無不為: it does nothing, and yet nothing is left undone. The difference is large: the one is about motive, the other about results. According to a paper by the modern scholar Xiao Zhensheng, Zheng Liangshu holds that 無不為 is a Legalist alteration and that the silk wording is closer to the original; Xiao himself thinks 無不為 answers better to "and so it has virtue". Second, Wang Bi and Heshang Gong have one more sentence after this, "lower virtue acts, and has something for the sake of which it acts"; Fu Yi's text has "lower virtue acts, and has nothing for the sake of which it acts", and the Peking University bamboo text (Western Han, origin unknown) also has 無以為. Neither silk copy has the sentence, and Han Feizi does not quote it. With it there are five levels: highest virtue, lower virtue, humaneness, rightness, ritual; but lower virtue is then described in the same words as either rightness ("for something") or humaneness ("for nothing"). Without it there are four levels, virtue, humaneness, rightness and ritual, each lower than the last. The modern scholars Gao Ming and Liu Xiaogan hold that it was added later, and He Zeheng and Xiao Zhensheng agree; Bai Xi thinks the silk copies may have left it out by mistake. This book follows the silk text and does not supply it.
+D: 這裡有兩個文字問題：第一句該讀「無以為」還是「無不為」，後面是不是還有一句「下德」？
+D: 先看第一個問題。帛書乙本、王弼、河上公都作「無以為」（甲本這裡殘缺，還看得到「无以為也」），韓非子和傅奕本卻作「無不為」：雖然無為，卻沒有一件事不成就。
+D: 意思差別很大：前者講動機，後者講效果。據蕭振聲的論文，鄭良樹認為「無不為」是法家改的，帛書才近於原貌；蕭振聲自己則認為「無不為」更能呼應「是以有德」。
+D: 再看第二個問題。王弼、河上公本下面多一句「下德為之而有以為」，傅奕本作「下德為之，而無以為」，北大漢簡（來歷不明）也作「無以為」；帛書兩本都沒有，韓非子也沒有引。
+D: 有這一句，就是上德、下德、仁、義、禮五層，但「下德」會和下文「上義」（有以為）或「上仁」（無以為）說法重複；沒有這一句，就是德、仁、義、禮四層，一層比一層低。
+D: 高明、劉笑敢認為是後人加的，何澤恆、蕭振聲也這樣看；白奚則認為帛書也可能漏抄。
+D: 本書照帛書，讀「無以為」，不補這一句。
+DE: There are two questions of wording: whether the line reads 無以為 or 無不為, and whether a sentence on lower virtue follows it.
+DE: The first question. Silk copy B, Wang Bi and Heshang Gong read 無以為 "for the sake of nothing" (copy A is damaged here, but 无以為也 can still be read). Han Feizi and Fu Yi's text read 無不為: it does nothing, and yet nothing is left undone.
+DE: The difference is large: the one is about motive, the other about results. According to a paper by the modern scholar Xiao Zhensheng, Zheng Liangshu holds that 無不為 is a Legalist alteration and that the silk wording is closer to the original; Xiao himself thinks 無不為 answers better to "and so it has virtue".
+DE: The second question. Wang Bi and Heshang Gong have one more sentence after this, "lower virtue acts, and has something for the sake of which it acts"; Fu Yi's text has "lower virtue acts, and has nothing for the sake of which it acts", and the Peking University bamboo text (Western Han, origin unknown) also has 無以為. Neither silk copy has the sentence, and Han Feizi does not quote it.
+DE: With it there are five levels: highest virtue, lower virtue, humaneness, rightness, ritual; but lower virtue is then described in the same words as either rightness ("for something") or humaneness ("for nothing"). Without it there are four levels, virtue, humaneness, rightness and ritual, each lower than the last.
+DE: The modern scholars Gao Ming and Liu Xiaogan hold that it was added later, and He Zeheng and Xiao Zhensheng agree; Bai Xi thinks the silk copies may have left it out by mistake.
+DE: This book follows the silk text: it reads 無以為 and does not supply it.
 C: 韓非子：「虛者，謂其意無所制也。」一個人若時時想著要虛靜無為，心就被「虛」綁住了，反而不虛。真正的無為，連「我要無為」的念頭也不執著。
 CE: Han Feizi: "To be empty means that one's intent is not controlled by anything." Someone who is always thinking about being empty and doing nothing is tied up by "emptiness", and so is not empty. True non-action does not even hold on to the thought "I must not act".
 
@@ -49,8 +71,18 @@ E: Highest rightness does something, and for the sake of something.
 N: 義|ㄧˋ|補字：據甲本。乙本這個位置寫的是「德」字，照片上看得到字上塗了紅色，似乎是抄錯後塗掉，卻沒有補寫正確的字。甲本作「上義」，韓非子、王弼、河上公、傅奕各本也都是「義」。淺色字表示這個字不是乙本原有的。|Supplied from: silk copy A. Rightness, doing what is fitting. Usage: here copy B has 德 with red smeared over it, apparently a copying slip that was cancelled and never corrected. The faded color marks text that is not from copy B itself.
 N: 上義|ㄕㄤˋ ㄧˋ|上等的義。「義」是合宜，做該做的事。韓非子：「義者，謂其宜也，宜而為之。」|The highest rightness. Usage: Han Feizi explains 義 by 宜 "fitting": one acts because it is the fitting thing to do.
 N: 有以為|ㄧㄡˇ ㄧˇ ㄨㄟˊ|有拿來作為「為」的理由，也就是為了什麼而做，跟「无以為」相反。讀成「有以／為」。|To have something for the sake of which one acts, the opposite of 无以為. Usage: divide it 有以 + 為.
-D: 各本文字相同，但「為了什麼」講法不同。韓非子說是為了合宜：君臣、父子、朋友各有該盡的本分，「宜而為之」，這是好的理由。王弼說是有了偏向：愛不能普遍，於是「忿枉祐直，助彼攻此」，幫一邊、打一邊。河上公說得最重，是為了自己：「動作以為己，殺人以成威，賊下以自奉也」。嚴遵說上義之君「好舉大功，以建鴻號」，要立大功、成大名，又稱讚他「威而不暴，和而不淫」，並沒有河上公那種貶意。白話只說「為了什麼」，不替讀者決定是哪一種；從上下文看，義因為有所為，所以比仁低一層。
-DE: The texts agree in wording, but the commentators differ on what the "something" is. For Han Feizi it is what is fitting: ruler and minister, father and son, friend and friend each have their proper duties, and one "acts because it is fitting", which is a good reason. For Wang Bi it is taking sides: when love cannot reach everyone, people "are angry at the crooked and protect the straight, help that one and attack this one". Heshang Gong is the harshest and makes it self-interest: "he acts for himself, kills people to build up his awe, and harms those below to provide for himself". Yan Zun says that the ruler of highest rightness "loves to undertake great works, so as to build a great name", and praises that ruler as "awesome but not violent, gentle but not lax", with none of Heshang Gong's blame. Our 白話 says only "for something" and does not decide between them. In context, rightness stands one step below humaneness because it acts for a reason.
+D: 各本文字相同，但「為了什麼」講法不同。
+D: 韓非子說是為了合宜：君臣、父子、朋友各有該盡的本分，「宜而為之」，這是好的理由。
+D: 王弼說是有了偏向：愛不能普遍，於是「忿枉祐直，助彼攻此」，幫一邊、打一邊。
+D: 河上公說是為了自己：「動作以為己，殺人以成威，賊下以自奉也」。
+D: 嚴遵說上義之君「好舉大功，以建鴻號」，要立大功、成大名，又稱讚他「威而不暴，和而不淫」，沒有河上公那種貶意。
+D: 白話只說「為了什麼」，不替讀者決定是哪一種；從上下文看，義因為有所為，所以比仁低一層。
+DE: The texts agree in wording, but the commentators differ on what the "something" is.
+DE: For Han Feizi it is what is fitting: ruler and minister, father and son, friend and friend each have their proper duties, and one "acts because it is fitting", which is a good reason.
+DE: For Wang Bi it is taking sides: when love cannot reach everyone, people "are angry at the crooked and protect the straight, help that one and attack this one".
+DE: Heshang Gong makes it self-interest: "he acts for himself, kills people to build up his awe, and harms those below to provide for himself".
+DE: Yan Zun says that the ruler of highest rightness "loves to undertake great works, so as to build a great name", and praises that ruler as "awesome but not violent, gentle but not lax", with none of Heshang Gong's blame.
+DE: Our 白話 says only "for something" and does not decide between them. In context, rightness stands one step below humaneness because it acts for a reason.
 K: 義。維基文庫作「○」（塗去的字），1980年釋文作「德」，注明是「義」的錯字。帛書照片上是「德」字，上面塗了紅色；今據甲本補「義」。
 KE: Reading: 義. Wikisource has ○ (a cancelled character); the 1980 edition has 德, marked as a slip for 義. The silk photograph shows 德 smeared with red. 義 is supplied from copy A.
 
@@ -62,8 +94,16 @@ E: Highest ritual does something, and when no one responds, it bares its arms an
 N: 莫之應|ㄇㄛˋ ㄓ ㄧㄥˋ|「莫應之」的倒裝：沒有人回應它。否定句裡，代詞「之」提到動詞前面。「應」是回應，讀ㄧㄥˋ，不讀ㄧㄥ。|No one responds to it. Usage: in a negative sentence the pronoun 之 moves before the verb; 應 "to respond" is read ㄧㄥˋ.
 N: 攘臂|ㄖㄤˊ ㄅㄧˋ|捲起袖子，露出手臂。教育部釋為「捋起袖子、伸出胳膊。形容激動奮起的樣子」。|To push up one's sleeves and bare the arms. Usage: a sign of being worked up.
 N: 乃|ㄖㄥˊ|或通假：乃 → 扔。拉、牽引，不是現代的「丟掉」。讀ㄖㄥˊ，不讀ㄋㄞˇ。「乃」平常是「於是、就是」，放在這裡講不通；「扔」和「仍」都以「乃」為聲旁，所以可以只寫「乃」。甲本也寫「乃」。「乃」是借字沒有疑問，有疑問的是借作哪個字：王弼、河上公、嚴遵本作「扔」，韓非子、傅奕本作「仍」。本書依河上公的「相仍引」，取拉扯的意思，所以寫「扔」；韓非子讀作「仍舊」的「仍」，見爭議說明。教育部辭典「扔」讀ㄖㄥˊ時正引這一句，解作「因、就」，本書的音依此；「牽引」一義教育部列在ㄖㄥˋ音下。|Possible loan: 乃 → 扔. To pull, drag along; read ㄖㄥˊ, not ㄋㄞˇ. Usage: 乃 is the phonetic part of both 扔 and 仍. That it is a loan is clear; which of the two it stands for is not, since some texts have 扔 and others (Han Feizi, Fu Yi) have 仍. This book follows 扔. It does not have the modern sense of 扔, "to throw away". The dictionary quotes this line under ㄖㄥˊ, so that reading is used here, though it lists "to pull" under ㄖㄥˋ.
-D: 捲起袖子的是什麼樣的人，注家看法相反。韓非子引作「攘臂而仍之」，當作好事：一般人行禮時勤時懶，不能相應，「聖人之復恭敬盡手足之禮也不衰」，聖人仍舊恭敬地做下去，「仍」是照舊、繼續。河上公當作壞事：「言禮煩多不可應，上下忿爭，故攘臂相仍引」，禮太繁瑣，沒有人能回應，上下就爭吵拉扯起來。王弼也往這邊講：禮尚往來，一方不回應，「忿怒生焉」。嚴遵也說「攘臂直圭，君子不來」，毛病在「辭豐貌美而誠心不施故也」。後三家與下文「亂之首」接得上，本書白話依河上公，取「拉扯」的意思。
-DE: The commentators take opposite views of the one who bares his arms. Han Feizi, whose text has 仍, sees something good: ordinary people are sometimes keen and sometimes slack about ritual and cannot respond, yet "the sage goes back to being reverent, and the ritual he performs with hands and feet does not slacken"; for him 仍 means to carry on as before. Heshang Gong sees something bad: "it means that ritual is so fussy and manifold that no one can respond; those above and those below quarrel angrily, and so they bare their arms and pull at one another". Wang Bi goes the same way: ritual expects a return, and when one side does not answer, "anger arises there". Yan Zun too says "he bares his arms and holds the jade tablet straight, and the gentlemen do not come"; the trouble is "that the words are rich and the looks are fine, but a sincere heart is not given". These three fit the later phrase "where disorder starts". Our 白話 follows Heshang Gong and takes the word as "pull".
+D: 捲起袖子的是什麼樣的人，注家看法不同。
+D: 韓非子引作「攘臂而仍之」，當作好事：一般人行禮時勤時懶，不能相應，「聖人之復恭敬盡手足之禮也不衰」，聖人仍舊恭敬地做下去，「仍」是照舊、繼續。
+D: 河上公當作壞事：「言禮煩多不可應，上下忿爭，故攘臂相仍引」，禮太繁瑣，沒有人能回應，上下就爭吵拉扯起來。
+D: 王弼也往這邊講：禮尚往來，一方不回應，「忿怒生焉」。嚴遵也說「攘臂直圭，君子不來」，毛病在「辭豐貌美而誠心不施故也」。
+D: 本書「乃（扔）」取河上公「拉扯」這個字義，因為這樣和下文「亂之首」接得上。不過他說的是上下互相拉扯，本書白話則以「上禮」為主語。
+DE: The commentators disagree about the one who bares his arms.
+DE: Han Feizi, whose text has 仍, sees something good: ordinary people are sometimes keen and sometimes slack about ritual and cannot respond, yet "the sage goes back to being reverent, and the ritual he performs with hands and feet does not slacken"; for him 仍 means to carry on as before.
+DE: Heshang Gong sees something bad: "it means that ritual is so fussy and manifold that no one can respond; those above and those below quarrel angrily, and so they bare their arms and pull at one another".
+DE: Wang Bi goes the same way: ritual expects a return, and when one side does not answer, "anger arises there". Yan Zun too says "he bares his arms and holds the jade tablet straight, and the gentlemen do not come"; the trouble is "that the words are rich and the looks are fine, but a sincere heart is not given".
+DE: This book takes only the sense "pull" from Heshang Gong, because that fits the later phrase "where disorder starts". He has both sides pulling at each other, while in our translation highest ritual is the one that pulls.
 
 ---
 @p3
@@ -73,8 +113,16 @@ B: 所以失去了道，然後才有德；失去了德，然後才有仁；失�
 E: So lose the Way, and virtue comes after; lose virtue, and humaneness comes after; lose humaneness, and rightness comes after; lose rightness, and ritual comes after.
 N: 而后|ㄦˊ ㄏㄡˋ|通假：后 → 後。然後才。「后」本來是君王、王后，跟先後無關，因為同音而借用。教育部辭典「后」字此義說通「後」，引《禮記．大學》「知止而后有定」。甲本這裡也寫「后」，王弼、河上公等本作「後」。|Loan character: 后 → 後. And only then. Usage: 后 means "ruler, queen" and is borrowed for its sound. (Simplified script uses the same borrowing today.)
 N: 句|ㄏㄡˋ|通假：句 → 後。跟上面的「后」是同一個詞，只是換了一個借字；三個「句」都讀ㄏㄡˋ，不讀ㄐㄩˋ或ㄍㄡ。「句」平常是彎曲（ㄍㄡ）或語句（ㄐㄩˋ），意思與先後無關，是借音：「句」又讀ㄍㄡ，跟「後」韻母相同。證據：甲本前兩處寫「失德而后仁，失仁而后義」（第三處殘缺），王弼等本三處都作「後」。教育部辭典「句」沒有這個音義。|Loan character: 句 → 後. "After", the same word as 后 just before; all three are read ㄏㄡˋ, not ㄐㄩˋ or ㄍㄡ. Usage: borrowed for sound (句 is also read ㄍㄡ). Copy A writes 后 in the first two places (the third is lost). The dictionary does not list this use.
-D: 韓非子引的文字多了四個「失」字：「失道而後失德，失德而後失仁，失仁而後失義，失義而後失禮。」照他的說法，道是根本，「德者，道之功」，「仁者，德之光」，後面的都從前面的生出來，所以根本一失，後面也一個一個跟著失去。帛書兩本（甲本末句殘缺）、王弼、河上公、傅奕本都沒有後一個「失」字，意思就成了：前一個失去了，才由下一個來頂替。河上公：「言道衰而德化生也。」嚴遵也說：「道失而德次之，德失而仁次之」。甲本開頭多出「失道」兩字，作「失道失道矣而后德」，可能是抄寫時重複了。本書白話照帛書。
-DE: Han Feizi quotes the line with four more characters 失 "lose": "lose the Way, and after that virtue is lost; lose virtue, and after that humaneness is lost; lose humaneness, and after that rightness is lost; lose rightness, and after that ritual is lost." For him the Way is the root, "virtue is the achievement of the Way", "humaneness is the radiance of virtue", each growing out of the one before, so when the root is lost the rest are lost one by one. Both silk copies (the last clause is damaged in copy A), Wang Bi, Heshang Gong and Fu Yi's text lack the second 失, and the sense becomes: when one is lost, the next steps in to take its place. Heshang Gong: "it means that when the Way declines, the transforming work of virtue is born." Yan Zun also says "the Way is lost and virtue comes next; virtue is lost and humaneness comes next". Copy A has an extra 失道 at the start (失道失道矣而后德), perhaps repeated by mistake in copying. Our 白話 follows the silk text.
+D: 失去了道以後，是德也跟著失去，還是由德來頂替？這要看後半有沒有第二個「失」字。
+D: 韓非子引的文字多了四個「失」字：「失道而後失德，失德而後失仁，失仁而後失義，失義而後失禮。」照他的說法，道是根本，「德者，道之功」，「仁者，德之光」，後面的都從前面的生出來，所以根本一失，後面也一個一個跟著失去。
+D: 帛書兩本（甲本末句殘缺）、王弼、河上公、傅奕本都沒有後一個「失」字，意思就成了：前一個失去了，才由下一個來頂替。河上公：「言道衰而德化生也。」嚴遵也說：「道失而德次之，德失而仁次之」。
+D: 甲本開頭多出「失道」兩字，作「失道失道矣而后德」，可能是抄寫時重複了。
+D: 本書白話照帛書，不加第二個「失」字。
+DE: When the Way is lost, is virtue lost with it, or does virtue take its place? That depends on whether there is a second 失 "lose" in each clause.
+DE: Han Feizi quotes the line with four more characters 失: "lose the Way, and after that virtue is lost; lose virtue, and after that humaneness is lost; lose humaneness, and after that rightness is lost; lose rightness, and after that ritual is lost." For him the Way is the root, "virtue is the achievement of the Way", "humaneness is the radiance of virtue", each growing out of the one before, so when the root is lost the rest are lost one by one.
+DE: Both silk copies (the last clause is damaged in copy A), Wang Bi, Heshang Gong and Fu Yi's text lack the second 失, and the sense becomes: when one is lost, the next steps in to take its place. Heshang Gong: "it means that when the Way declines, the transforming work of virtue is born." Yan Zun also says "the Way is lost and virtue comes next; virtue is lost and humaneness comes next".
+DE: Copy A has an extra 失道 at the start (失道失道矣而后德), perhaps repeated by mistake in copying.
+DE: Our 白話 follows the silk text, without the second 失.
 C: 王弼：「不能無為而貴博施，不能博施而貴正直，不能正直而貴飾敬」。做不到上一層，就轉而看重下一層；一層一層，離根本越來越遠。
 CE: Wang Bi: "Unable to practice non-action, they prize giving widely; unable to give widely, they prize being upright and straight; unable to be upright and straight, they prize adorned respect." Whoever cannot manage one level turns to valuing the next one down, and each step is further from the root.
 
@@ -99,8 +147,20 @@ E: Presuming to know things before they come is the flower of the Way, and it is
 N: 前識|ㄑㄧㄢˊ ㄕˋ|在事情之前就先「知道」。韓非子：「先物行先理動之謂前識」，指沒有根據的臆測。見爭議說明。|Knowing ahead of things. Usage: Han Feizi takes it as guessing without grounds; see the dispute note.
 N: 華|ㄏㄨㄚ|古今字：華 → 花。花朵，讀ㄏㄨㄚ。「華」本來就有花的意思，後來才另外寫成「花」；教育部辭典「華」讀ㄏㄨㄚ時解作「植物的花朵」，同「花」。花好看，卻不是果實，所以引申為外表、虛華，下文就拿它跟「實」相對。成語「華而不實」用的也是這個比喻，教育部讀ㄏㄨㄚˊ。|Older form: 華 → 花. Flower. Usage: a flower is showy but is not yet fruit, so the word also suggests "mere show"; the next sentence sets it against 實 "fruit". In the idiom 華而不實 the dictionary reads it ㄏㄨㄚˊ.
 N: 愚之首|ㄩˊ ㄓ ㄕㄡˇ|或通假：愚 → 遇。愚昧的開端。本書照本字「愚」講，讀ㄩˊ；清代易順鼎、現代學者何澤恆認為借作「遇」（ㄩˋ），是邪偽的意思，兩字聲旁都是「禺」，見爭議說明。帛書兩本和韓非子作「首」，王弼、河上公、傅奕本的經文作「始」，兩字在這裡都是開端的意思。王弼的注文裡也說「識道之華，而愚之首」。|Possible loan: 愚 → 遇. The beginning of folly. Usage: this book takes 愚 as written; Yi Shunding (Qing) and the modern scholar He Zeheng take it as a loan for 遇, "crooked and false" (see the dispute note). The silk copies and Han Feizi have 首; the received texts have 始. Both mean "beginning" here.
-D: 「前識」有三種講法。韓非子說是搶在事物前面臆斷：「前識者，無緣而妄意度也。」他舉詹何為例：詹何坐在屋裡聽牛叫，就猜中牛的樣子；費盡心神，結果跟派一個小孩出去看一眼相同，所以是「愚之首」。嚴遵也往預知講：「先識來事，以明得失」，但事情變化無常，「事不可預設而變不可先圖」。河上公說是不懂裝懂：「不知而言知為前識」。王弼說是比別人先知道：「前人而識也」，指「竭其聰明以為前識」，靠聰明治理事情，越治越亂。「愚」字另有一說：現代學者何澤恆採用清代易順鼎的意見，認為「愚」借為「遇」，是邪偽的意思，整句就成了「邪偽的開端」。本書白話依韓非子，「愚」照本字講。
-DE: 前識 is explained in three ways. For Han Feizi it is jumping ahead of things with a guess: "foreknowledge is to speculate wildly without any basis." His example is Zhan He, who sat indoors, heard an ox low and guessed what it looked like. He wore out his mind, and got no more than a child sent outside to look would have got; hence "where folly starts". Yan Zun also takes it as foreseeing: "to know coming events in advance, so as to make gain and loss clear"; but things keep changing, and "affairs cannot be set up beforehand, nor changes planned in advance". For Heshang Gong it is pretending to know: "not to know and yet to say one knows is 前識." For Wang Bi it is knowing before other people do: "to know ahead of others", that is, "using up one's cleverness to be first in knowing"; the more one manages things by cleverness, the more tangled they get. There is another view of 愚: the modern scholar He Zeheng adopts the opinion of Yi Shunding (Qing) that 愚 "folly" is a loan for 遇, meaning "crooked and false", so that the line would say "where falsehood starts". Our 白話 follows Han Feizi, and takes 愚 as written.
+D: 「前識」指什麼，早期注家講法不同；「愚」字也有另一種讀法。
+D: 韓非子說是搶在事物前面臆斷：「前識者，無緣而妄意度也。」他舉詹何為例：詹何坐在屋裡聽牛叫，就猜中牛的樣子；費盡心神，結果跟派一個小孩出去看一眼相同，所以是「愚之首」。
+D: 嚴遵也往預知講：「先識來事，以明得失」，但事情變化無常，「事不可預設而變不可先圖」。
+D: 河上公說是不懂裝懂：「不知而言知為前識」。
+D: 王弼說是比別人先知道：「前人而識也」，指「竭其聰明以為前識」，靠聰明治理事情，越治越亂。
+D: 「愚」字，現代學者何澤恆採用清代易順鼎的意見，認為「愚」借為「遇」，是邪偽的意思，整句就成了「邪偽的開端」。
+D: 本書白話依韓非子，「愚」照本字講。
+DE: The early commentators explain 前識 differently, and there is another reading of 愚.
+DE: For Han Feizi it is jumping ahead of things with a guess: "foreknowledge is to speculate wildly without any basis." His example is Zhan He, who sat indoors, heard an ox low and guessed what it looked like. He wore out his mind, and got no more than a child sent outside to look would have got; hence "where folly starts".
+DE: Yan Zun also takes it as foreseeing: "to know coming events in advance, so as to make gain and loss clear"; but things keep changing, and "affairs cannot be set up beforehand, nor changes planned in advance".
+DE: For Heshang Gong it is pretending to know: "not to know and yet to say one knows is 前識."
+DE: For Wang Bi it is knowing before other people do: "to know ahead of others", that is, "using up one's cleverness to be first in knowing"; the more one manages things by cleverness, the more tangled they get.
+DE: On 愚, the modern scholar He Zeheng adopts the opinion of Yi Shunding (Qing) that 愚 "folly" is a loan for 遇, meaning "crooked and false", so that the line would say "where falsehood starts".
+DE: Our 白話 follows Han Feizi, and takes 愚 as written.
 
 ---
 @p5

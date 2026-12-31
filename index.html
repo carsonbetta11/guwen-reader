@@ -154,6 +154,8 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
 .disp{border-left:3px solid var(--red);padding:8px 0 8px 12px;margin-top:14px}
 .disp h3{margin:0 0 6px;font-size:calc(13px*var(--ns,1));font-weight:600;letter-spacing:.04em;color:var(--red)}
 .disp p,.cm p{margin:0;font-size:calc(15px*var(--ns,1));line-height:1.75}
+.disp p+p,.disp .en+.en{margin-top:.65em}
+.disp p:not(.en)+.en{margin-top:1.1em}
 .empty{color:var(--soft);font-size:calc(15px*var(--ns,1));line-height:1.8}
 .empty p{margin:0 0 10px}
 .empty .dm{font-size:calc(22px*var(--ns,1));vertical-align:-.3em;margin:0}
@@ -592,6 +594,8 @@ const sizeNotes=()=>{
  layoutVerse($('#card .orig'));
  const b=$('#nsSeg'); if(b){b.firstChild.disabled=noteSize()<=NS_MIN;b.lastChild.disabled=noteSize()>=NS_MAX;}
 };
+/* 爭議 notes: one paragraph per line of the note (guide §5) */
+const paraHTML=(t,tag)=>(t||'').split('\n').filter(Boolean).map(x=>tag+esc(x)+'</p>').join('');
 const renderPanel=()=>{
  const card=$('#card');
  if(cur<0||!chap){
@@ -609,7 +613,7 @@ const renderPanel=()=>{
  h+='<div class="sec"><h3>白話</h3><p class="bh">'+withSlips(s.baihua,s.slip&&s.slip.baihua)+'</p></div>';
  h+='<div class="sec"><h3>English</h3><p class="en" lang="en">'+withSlips(s.english,s.slip&&s.slip.english)+'</p></div>';
  if(s.notes&&s.notes.length) h+='<div class="sec"><h3>字詞</h3><dl class="notes">'+s.notes.map(n=>'<div><dt>'+(n.gloss.startsWith('疑為誤字：')?'<span class="sl">'+esc(n.term)+'</span>':esc(n.term))+'<span>'+esc(n.zhuyin)+'</span>'+(n.pinyin?'<span class="pyc" lang="zh-Latn-pinyin">'+esc(n.pinyin)+'</span>':'')+'</dt><dd>'+esc(n.gloss)+(n.gloss_en?'<span class="ge" lang="en">'+esc(n.gloss_en)+'</span>':'')+'</dd></div>').join('')+'</dl></div>';
- if(s.disputed) h+='<div class="disp"><h3>爭議</h3><p>'+esc(s.disputed_note)+'</p>'+(s.disputed_note_en?'<p class="en" lang="en">'+esc(s.disputed_note_en)+'</p>':'')+'</div>';
+ if(s.disputed) h+='<div class="disp"><h3>爭議</h3>'+paraHTML(s.disputed_note,'<p>')+paraHTML(s.disputed_note_en,'<p class="en" lang="en">')+'</div>';
  if(s.commentary) h+='<div class="sec cm"><h3>注疏</h3><p>'+esc(s.commentary)+'</p>'+(s.commentary_en?'<p class="en" lang="en">'+esc(s.commentary_en)+'</p>':'')+'</div>';
  if(s.textual_note) h+='<div class="tn"><p>校字：'+esc(s.textual_note)+'</p>'+(s.textual_note_en?'<p lang="en">'+esc(s.textual_note_en)+'</p>':'')+'</div>';
  card.innerHTML=h;

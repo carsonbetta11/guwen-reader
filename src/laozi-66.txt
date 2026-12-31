@@ -45,8 +45,16 @@ N: 害|ㄏㄞˋ|覺得有害、當成禍患。用法和上面的「重」一樣�
 N: 皆|ㄐㄧㄝ|都。只有乙本有這個字；甲本和王弼、河上公、嚴遵、傅奕本都沒有。|All. Usage: only copy B has this word; copy A and the received texts do not.
 N: 誰|ㄊㄨㄟ|通假：誰 → 推。推舉、擁戴，把他往前推。讀ㄊㄨㄟ，不讀ㄕㄟˊ。「誰」平常問「什麼人」，和推舉無關；《說文》「誰」是「从言隹聲」，「推」是「从手隹聲」，兩字聲旁相同，所以借用。甲本寫「隼」，字裡也有「隹」；王弼、河上公、嚴遵、傅奕本都作「推」。郭店竹簡作「進」；現代學者彭浩引《禮記》舊注，說「推」就是「進」的意思（據2011年《郭店楚墓竹書》整理本）。河上公：「天下樂推進以為主。」|Loan character: 誰 → 推. To push forward, put at the head; read ㄊㄨㄟ, not ㄕㄟˊ. Usage: 誰 "who" and 推 have the same phonetic part, 隹. Copy A writes 隼, which also contains 隹; all the received texts have 推. The Guodian bamboo text has 進 "to advance"; the modern scholar Peng Hao cites an old commentary on the Book of Rites that explains 推 by 進 (see the 2011 edition of the Guodian bamboo slips).
 N: 猒|ㄧㄢˋ|古今字：猒 → 厭。厭倦。「猒」本來是吃飽，《說文》：「猒：飽也。」吃得太飽就不想再吃，所以有厭倦的意思；後來這兩個意思多寫作「厭」。傅奕本也作「猒」，王弼、河上公、嚴遵本作「厭」。第五十三章「猒食」用的是「吃飽」的意思。|Older form: 猒 → 厭. To grow weary of. Usage: 猒 is "to have eaten one's fill", and from that "to have had enough of"; the word was later written 厭. In chapter 53, 猒食, it still means "to eat one's fill".
-D: 「民弗害」是誰害誰？原文「害」後面沒有賓語，所以有兩種講法。一、嚴遵：「民以安，故後之而不以為患。」人民安心跟在後面，不把他當成禍患。「害」是「覺得有害」，和上一行的「重」（覺得沉重）用法相同。二、河上公：聖人在前面，「不以光明蔽後，民親之若父母，無有欲害之心也。」人民不想傷害他，「害」是人民對聖人做的事。王弼對這一句沒有注。「弗」後面常省去「之」，所以兩種講法在文法上都通：不以之為害，或不害之。本書依嚴遵，因為「弗重」和「弗害」兩行平行，應該用同一種方式講。
-DE: Who would be harming whom in 民弗害? The verb has no object in the text, and there are two readings. (1) Yan Zun: "The people are at peace through this, and so they follow behind and do not think it a calamity." 害 is "to feel as a harm", used just like 重 "to feel as heavy" in the line before. (2) Heshang Gong: the sage in front "does not use brightness to put those behind in the shade; the people are as close to the sage as to father and mother, and have no thought of wishing to do harm". 害 is then something the people might do to the sage. Wang Bi has no note on this line. Since 弗 often implies an object left out, the grammar allows both: "do not find the sage harmful" or "do not harm the sage". This book follows Yan Zun, because the lines 弗重 and 弗害 are parallel and should be read in the same way.
+D: 「民弗害」是人民覺得有害，還是人民不想傷害他？原文「害」後面沒有賓語，所以有兩種講法。
+D: 嚴遵：「民以安，故後之而不以為患。」人民安心跟在後面，不把他當成禍患。「害」是「覺得有害」，和上一行的「重」（覺得沉重）用法相同。
+D: 河上公：聖人在前面，「不以光明蔽後，民親之若父母，無有欲害之心也。」人民不想傷害他，「害」是人民對聖人做的事。
+D: 王弼對這一句沒有注。「弗」後面常省去「之」，所以兩種講法在文法上都通：不以之為害，或不害之。
+D: 本書依嚴遵，因為「弗重」和「弗害」兩行平行，應該用同一種方式講。
+DE: In 民弗害, is it that the people do not feel harmed, or that they do not wish to harm the sage? The verb has no object in the text, and there are two readings.
+DE: Yan Zun: "The people are at peace through this, and so they follow behind and do not think it a calamity." 害 is "to feel as a harm", used just like 重 "to feel as heavy" in the line before.
+DE: Heshang Gong: the sage in front "does not use brightness to put those behind in the shade; the people are as close to the sage as to father and mother, and have no thought of wishing to do harm". 害 is then something the people might do to the sage.
+DE: Wang Bi has no note on this line. Since 弗 often implies an object left out, the grammar allows both: "do not find the sage harmful" or "do not harm the sage".
+DE: This book follows Yan Zun, because the lines 弗重 and 弗害 are parallel and should be read in the same way.
 
 @p3
 T: 不以亓无爭與？/故天下莫能與爭。

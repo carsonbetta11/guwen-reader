@@ -14,8 +14,14 @@ N: 殺|ㄕㄚ|被殺。沒有「被」字，要從上下文看出來。王弼：
 N: 栝|ㄏㄨㄛˊ|通假：栝 → 活。活命，和「殺」相反。讀ㄏㄨㄛˊ，不讀ㄍㄨㄚ。「栝」平常指箭末端扣弦的部分，《說文》說是「炊竈木」，都和活命無關；兩個字今天右邊都寫作「舌」，所以借用。甲本也寫「栝」；王弼、河上公、嚴遵、傅奕本都作「活」，《淮南子．道應》引作「勇於不敢則活」。教育部辭典「栝」沒有這個音義。|Loan character: 栝 → 活. To live, stay alive; read ㄏㄨㄛˊ, not ㄍㄨㄚ. Usage: 栝 is properly the notched end of an arrow, or a stick for the kitchen fire. The two characters share the right-hand part now written 舌. Copy A also has 栝; the received texts and the Huainanzi's quotation have 活.
 N: 此|ㄘˇ|補字：據王弼本。這。甲本這裡也殘缺，所以用王弼本補；河上公、傅奕本也作「此兩者」，嚴遵本作「常知此兩者」。|Supplied from: the Wang Bi text. These. Usage: copy A is broken here too. The Heshang Gong and Fu Yi texts also have 此兩者; Yan Zun's has 常知此兩者, "always know these two".
 N: 或……或……|ㄏㄨㄛˋ ㄏㄨㄛˋ|有的……有的……，把「兩者」分開來說；不是「也許」，也不是「或者」。|One … the other …; some … some …. Usage: divides up "the two". It is not the modern "perhaps" or "or".
-D: 「兩者」怎樣「或利或害」？一、兩種勇氣，一利一害。河上公說「活身為利，殺身為害」，兩者是「敢與不敢」。王弼說「俱勇而所施者異，利害不同」：同樣是勇，用的地方不同，結果就不同。二、嚴遵講的是生殺：剛強果決的人勇於殺，柔和謹慎的人勇於不殺，各「得善之半」；兩種都可能帶來福，也都可能帶來禍：「或殺之而為福，或殺之而為賊」，而且「二者深微，莫能窮測」。這樣，利害就不能一一對定，跟下一句「孰知亓故」接得很緊。本書依王弼、河上公，因為上文已經說了一個「殺」、一個「栝」。
-DE: In what way does each of "the two" do good or harm? (1) There are two kinds of courage, one good and one harmful. Heshang Gong: "To keep oneself alive is the good; to get oneself killed is the harm", and the two are "daring and not daring". Wang Bi: "Both are courage, but what it is spent on differs, and so the good and the harm are not the same." (2) Yan Zun speaks of sparing and killing. The hard and resolute are brave in killing, the soft and careful are brave in not killing, and each "has half of what is good". Either may bring good fortune, and either may bring ruin: "sometimes one kills and it turns out a blessing, sometimes one kills and it turns out a harm"; and "the two are deep and subtle, and no one can get to the bottom of them". Good and harm can then not be matched one to one, which leads closely into the next sentence, "who can tell the reason?" This book follows Wang Bi and Heshang Gong, because the lines before have just said that the one is killed and the other lives.
+D: 「兩者」怎樣「或利或害」：是一個有利、一個有害，還是兩個都可能有利、都可能有害？
+D: 兩種勇氣，一利一害。河上公說「活身為利，殺身為害」，兩者是「敢與不敢」。王弼說「俱勇而所施者異，利害不同」：同樣是勇，用的地方不同，結果就不同。
+D: 嚴遵講的是生殺：剛強果決的人勇於殺，柔和謹慎的人勇於不殺，各「得善之半」；兩種都可能帶來福，也都可能帶來禍：「或殺之而為福，或殺之而為賊」，而且「二者深微，莫能窮測」。這樣，利害就不能一一對定，跟下一句「孰知亓故」相接。
+D: 本書依王弼、河上公，因為上文已經說了一個「殺」、一個「栝」。
+DE: Is one of "the two" good and the other harmful, or can either turn out good or harmful?
+DE: There are two kinds of courage, one good and one harmful. Heshang Gong: "To keep oneself alive is the good; to get oneself killed is the harm", and the two are "daring and not daring". Wang Bi: "Both are courage, but what it is spent on differs, and so the good and the harm are not the same."
+DE: Yan Zun speaks of sparing and killing. The hard and resolute are brave in killing, the soft and careful are brave in not killing, and each "has half of what is good". Either may bring good fortune, and either may bring ruin: "sometimes one kills and it turns out a blessing, sometimes one kills and it turns out a harm"; and "the two are deep and subtle, and no one can get to the bottom of them". Good and harm can then not be matched one to one, which leads into the next sentence, "who can tell the reason?"
+DE: This book follows Wang Bi and Heshang Gong, because the lines before have just said that the one is killed and the other lives.
 C: 《淮南子．人間》用一個故事講這句話。秦牛缺在山中遇到強盜，車馬衣服都被搶走，他卻毫無懼色，還說出一番大道理。強盜怕這樣的人見了國君，會來對付他們，就回頭把他殺了。書中評論他「能勇於敢，而未能勇於不敢也」：他有不怕的勇氣，卻沒有收斂的勇氣。
 CE: The Huainanzi ("Among People") has a story for this line. In the mountains Niu Que of Qin met robbers, who took his carts, horses and clothes. He showed no fear at all, and even gave them a fine speech. The robbers were afraid that such a man, once he had the ear of a king, would come after them, so they turned back and killed him. The book's verdict: "He was able to be brave in daring, but not yet able to be brave in not daring." He had the courage to be unafraid, but not the courage to hold back.
 K: 男（兩處）。維基文庫和1980年整理本作「勇」；2014年整理本印作「男」，讀作「勇」。今印「男」，同第六十七章。
@@ -31,8 +37,18 @@ N: 亞|ㄨˋ|通假：亞 → 惡。厭惡、討厭。讀ㄨˋ，不讀ㄧㄚˋ�
 N: 孰|ㄕㄨˊ|誰。王弼：「孰，誰也。」用問句表示很少有人知道，或沒有人知道。|Who. Usage: the question implies that few know, or no one.
 N: 亓|ㄑㄧˊ|異體字：亓 → 其。它的，指天厭惡的事。教育部辭典說「亓」是「其的古字」。|Variant form: 亓 → 其. Its, of heaven's loathing. Usage: an old way of writing 其.
 N: 故|ㄍㄨˋ|緣故、原因，名詞；不是「所以」。|Reason, cause. Usage: a noun here, not "therefore".
-D: 一、有沒有下一句？王弼、河上公、傅奕本接著說「是以聖人猶難之」；乙本沒有，嚴遵本也沒有。第六十三章有幾乎一樣的「是以𦔻人猷難之」，所以1980年的整理者認為，這一句是從那裡重複過來的。二、到底有沒有人知道？王弼說「言誰能知天下之所惡意故邪？其唯聖人」：只有聖人知道，而連聖人都覺得勇敢這件事很難。河上公說「誰能知天意之故而不犯」，重點是人很難不觸犯。嚴遵說「天心所惡，莫之能辨」，沒有人能分辨。本書照乙本只留問句，不替它回答。
-DE: (1) Is there another sentence after this one? The Wang Bi, Heshang Gong and Fu Yi texts go on: "and so even the sage finds it hard". Copy B does not have it, nor does Yan Zun's text. Chapter 63 has almost the same line, and the editors of 1980 therefore think that it was repeated from there. (2) Does anyone know the reason? Wang Bi: "This says: who can know what it is that all under heaven loathes, and why? Only the sage"; and even the sage finds the matter of courage and daring hard. Heshang Gong: "Who can know the reason of heaven's intent and so not offend against it?" His point is how hard it is not to offend. Yan Zun: "What heaven's heart loathes, no one is able to make out." This book keeps to copy B: it leaves the question standing and does not answer it.
+D: 這裡有兩個問題：後面有沒有「是以聖人猶難之」這一句，到底有沒有人知道緣故。
+D: 先說下一句。王弼、河上公、傅奕本接著說「是以聖人猶難之」；乙本沒有，嚴遵本也沒有。第六十三章有幾乎一樣的「是以𦔻人猷難之」，所以1980年的整理者認為，這一句是從那裡重複過來的。
+D: 再說有沒有人知道。王弼說「言誰能知天下之所惡意故邪？其唯聖人」：只有聖人知道，而連聖人都覺得勇敢這件事很難。
+D: 河上公說「誰能知天意之故而不犯」，重點是人很難不觸犯。
+D: 嚴遵說「天心所惡，莫之能辨」，沒有人能分辨。
+D: 本書照乙本只留問句，不替它回答。
+DE: There are two questions: whether another sentence follows this one, and whether anyone knows the reason.
+DE: First, the next sentence. The Wang Bi, Heshang Gong and Fu Yi texts go on: "and so even the sage finds it hard". Copy B does not have it, nor does Yan Zun's text. Chapter 63 has almost the same line, and the editors of 1980 therefore think that it was repeated from there.
+DE: Next, whether anyone knows. Wang Bi: "This says: who can know what it is that all under heaven loathes, and why? Only the sage"; and even the sage finds the matter of courage and daring hard.
+DE: Heshang Gong: "Who can know the reason of heaven's intent and so not offend against it?" His point is how hard it is not to offend.
+DE: Yan Zun: "What heaven's heart loathes, no one is able to make out."
+DE: This book keeps to copy B: it leaves the question standing and does not answer it.
 
 @p2
 T: 天之道，/不單=2而善朕，/不言=2而善應，/弗召=2而自來，/單=2而善謀。
@@ -47,8 +63,18 @@ N: 應|ㄧㄥˋ|回應。讀ㄧㄥˋ，不讀ㄧㄥ。河上公：「天不言�
 N: 弗召|ㄈㄨˊ ㄓㄠˋ|不召喚它們。「弗」是「不」，後面的動詞常省去賓語。王弼、河上公、嚴遵、傅奕本作「不召」。王弼：「處下則物自歸」，處在低處，萬物自然歸向它。|Does not call them. Usage: 弗 is "not", often before a verb whose object is left out. The received texts have 不. Wang Bi: stay low, and things come home of themselves.
 N: 單|ㄊㄢˇ|通假：單 → 坦。寬平、坦蕩。這是第二個「單」，讀ㄊㄢˇ；同一句裡，同一個字代表兩個不同的詞，要看上下文分辨：前面說「不……而善朕」，是作戰；這裡形容怎樣謀劃，是坦蕩。「單」和「坦」讀音相近，嚴遵本正作「坦然」，1980年和2014年的整理者也讀作「坦」。甲本作「彈」，以「單」為聲旁。別的本子用字不同，見爭議說明。|Loan character: 單 → 坦. Level, open, at ease. Usage: this is the second 單, read ㄊㄢˇ. One character stands for two different words in a single sentence, and only the context tells them apart. 單 and 坦 are close in sound; Yan Zun's text has 坦, and the editors of 1980 and 2014 read it so. Copy A has 彈, which has 單 as its phonetic part. For the other readings see the dispute note.
 N: 謀|ㄇㄡˊ|謀劃。《說文》：「慮難曰謀」，考慮難事叫「謀」。這裡沒有「暗算」的壞意思。|To plan, think ahead. Usage: no sense of scheming against anyone here.
-D: 一、不戰還是不爭？乙本作「單」，讀「戰」，是不打仗；王弼、河上公、嚴遵、傅奕本都作「爭」，範圍更廣。王弼說「天唯不爭，故天下莫能與之爭」；河上公說「天不與人爭貴賤，而人自畏之」。二、第二個「單」是哪個詞？嚴遵本作「坦然」；陸德明說「梁王尚鍾會孫登張嗣本有此」，又說「坦，平大貌」，就是平坦寬大。王弼、河上公本作「繟然」，河上公說「繟，寬也」，寬緩不急；《說文》「繟」是「帶緩也」，衣帶寬鬆。傅奕本作「默然」，是沉默不說。「坦、繟」都是從容，「默」卻是不出聲。帛書的「單」跟「默」的字形、聲音都不接近，本書依嚴遵本和整理者讀「坦」。
-DE: (1) Not doing battle, or not contending? Copy B's 單 is read 戰 "to do battle". The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts all have 爭 "to contend", which is wider. Wang Bi: "Just because heaven does not contend, no one under heaven is able to contend with it." Heshang Gong: "Heaven does not contend with people over high and low, and people of themselves hold it in awe." (2) Which word is the second 單? Yan Zun's text has 坦然. Lu Deming says that the texts of Wang Shang, Zhong Hui, Sun Deng and Zhang Si have this word, and explains it as "level and large". The Wang Bi and Heshang Gong texts have 繟然; Heshang Gong says "繟 is wide", that is, unhurried, and the Shuowen explains the character as a sash worn loose. Fu Yi's text has 默然, "in silence". 坦 and 繟 both describe being at ease; 默 is making no sound. Copy B's 單 is close to 默 neither in shape nor in sound. This book follows Yan Zun's text and the editors in reading 坦.
+D: 這裡有兩個問題：是「不戰」還是「不爭」，第二個「單」又是哪個詞。
+D: 先說第一個。乙本作「單」，讀「戰」，是不打仗；王弼、河上公、嚴遵、傅奕本都作「爭」，範圍更廣。王弼說「天唯不爭，故天下莫能與之爭」；河上公說「天不與人爭貴賤，而人自畏之」。
+D: 再說第二個「單」。嚴遵本作「坦然」；陸德明說「梁王尚鍾會孫登張嗣本有此」，又說「坦，平大貌」，就是平坦寬大。
+D: 王弼、河上公本作「繟然」，河上公說「繟，寬也」，寬緩不急；《說文》「繟」是「帶緩也」，衣帶寬鬆。
+D: 傅奕本作「默然」，是沉默不說。
+D: 「坦、繟」都是從容，「默」卻是不出聲。帛書的「單」跟「默」的字形、聲音都不接近，本書第一個讀「戰」，第二個依嚴遵本和整理者讀「坦」。
+DE: There are two questions: whether heaven does "not do battle" or "not contend", and which word the second 單 is.
+DE: First, the opening words. Copy B's 單 is read 戰 "to do battle". The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts all have 爭 "to contend", which is wider. Wang Bi: "Just because heaven does not contend, no one under heaven is able to contend with it." Heshang Gong: "Heaven does not contend with people over high and low, and people of themselves hold it in awe."
+DE: Next, the second 單. Yan Zun's text has 坦然. Lu Deming says that the texts of Wang Shang, Zhong Hui, Sun Deng and Zhang Si have this word, and explains it as "level and large".
+DE: The Wang Bi and Heshang Gong texts have 繟然; Heshang Gong says "繟 is wide", that is, unhurried, and the Shuowen explains the character as a sash worn loose.
+DE: Fu Yi's text has 默然, "in silence".
+DE: 坦 and 繟 both describe being at ease; 默 is making no sound. Copy B's 單 is close to 默 neither in shape nor in sound. This book reads the first 單 as 戰, and for the second follows Yan Zun's text and the editors in reading 坦.
 C: 天從容寬平，怎麼會善於謀劃？王弼說天「先事而設誠，安而不忘危，未召而謀之」：事情還沒發生就先準備，平安時不忘記危險。別人看不見它忙，是因為它早就想在前面了。
 CE: How can heaven be so open and at ease and yet be skilled at planning? Wang Bi says that it "sets out its good faith before the event, does not forget danger while all is safe, and plans for things before they are called". No one sees it hurry, because it has thought ahead.
 

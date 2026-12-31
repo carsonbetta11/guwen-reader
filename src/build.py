@@ -60,7 +60,9 @@ for raw in open(SRC, encoding='utf-8'):
     elif k == 'LN':  # which occurrences a loan label covers, when not all with the same reading: LN: 以=1
         a, _, nums = v.partition('=')
         cur.setdefault('LN', {})[a] = [int(x) for x in nums.split(',')]
-    elif k in ('T','Z','B','E','D','DE','C','CE','K','KE'):
+    elif k in ('D','DE'):  # 爭議: every D: line is a paragraph, every DE: line its English (guide §5)
+        cur[k] = cur[k] + '\n' + v if k in cur else v
+    elif k in ('T','Z','B','E','C','CE','K','KE'):
         cur[k] = v
     else:
         errs.append(f'bad line: {line[:40]}')
@@ -111,6 +113,7 @@ for i, s in enumerate(sents, 1):
            'disputed': bool(s.get('D')), 'disputed_note': s.get('D', '')}
     if s.get('D'):
         if not s.get('DE'): errs.append(f'{sid} disputed note without DE (English)')
+        elif s['D'].count('\n') != s['DE'].count('\n'): errs.append(f'{sid} D and DE do not have the same number of paragraphs')
         rec['disputed_note_en'] = s.get('DE', '')
     elif s.get('DE'): errs.append(f'{sid} DE without D')
     if s.get('C'):

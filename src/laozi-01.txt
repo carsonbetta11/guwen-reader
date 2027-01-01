@@ -49,7 +49,7 @@ DE: This book reads the words together, with Wang Bi and Heshang Gong, and does 
 ---
 T: 故恆无欲也，=〔以觀亓眇〕；/恆又欲也，=以觀亓所噭。
 Z: ㄍㄨˋ ㄏㄥˊ ㄨˊ ㄩˋ ㄧㄝˇ ㄧˇ ㄍㄨㄢ ㄑㄧˊ ㄇㄧㄠˋ ㄏㄥˊ ㄧㄡˇ ㄩˋ ㄧㄝˇ ㄧˇ ㄍㄨㄢ ㄑㄧˊ ㄙㄨㄛˇ ㄐㄧㄠˋ
-B: 所以永遠沒有欲望，用這個來觀看它的微妙；永遠有欲望，用這個來觀看它所歸向的地方。
+B: 所以永遠沒有欲望，藉此觀看它的微妙；永遠有欲望，藉此觀看它所歸向的地方。
 E: And so: always without desire, and by this to look upon how faint and fine it is; always with desire, and by this to look upon where it goes back to.
 N: 以觀亓眇|ㄧˇ ㄍㄨㄢ ㄑㄧˊ ㄇㄧㄠˋ|補字：據甲本。甲本「亓」寫作「其」，這裡依乙本的習慣寫「亓」。|Supplied from: silk copy A. Usage: copy A writes 其, given here as 亓, as copy B writes it.
 N: 无|ㄨˊ|異體字：无 → 無。沒有。|Variant form: 无 → 無. To have no.

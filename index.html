@@ -182,6 +182,33 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
 @keyframes tourb{to{transform:translateY(-10px)}}
 /* a finger swipes up; a mouse wheel scrolls down */
 @media not all and (hover:hover) and (pointer:fine){.panel.tour-p .card::after{content:"⌃";line-height:50px}}
+/* 符號說明: the key to the marks, the last part of the first-visit guide */
+#key{position:fixed;inset:0;z-index:45;display:flex;align-items:center;justify-content:center;padding:calc(env(safe-area-inset-top,0px) + 12px) 12px calc(env(safe-area-inset-bottom,0px) + 12px)}
+#key[hidden]{display:none}
+#key .veil{position:absolute;inset:0;background:rgb(0 0 0 / .28)}
+#key .sheet{position:relative;display:flex;flex-direction:column;width:min(540px*var(--us,1),100%);max-height:100%;background:var(--paper);border:1px solid var(--rule);border-radius:12px;box-shadow:0 8px 28px rgb(0 0 0 / .16);font-size:calc(15px*var(--us,1));line-height:1.55}
+#key .body{overflow:auto;overscroll-behavior:contain;padding:14px 18px 6px}
+#key h2,#key h3{margin:0;font-weight:600;font-size:calc(17px*var(--us,1))}
+#key h2 span,#key h3 span{margin-left:.6em;font-weight:400;color:var(--soft)}
+#key h3{margin-top:14px;padding-top:12px;border-top:2px solid var(--rule)}
+#key .row{display:grid;grid-template-columns:6.8em 1fr;align-items:center;gap:4px 14px;padding:10px 0;border-top:1px solid var(--rule)}
+#key h2+.row{border-top:0}
+/* a sample sentence gets a line of its own, above what it shows */
+#key .row.line{grid-template-columns:1fr}
+#key .line .ex{text-align:left}
+#key .ex{white-space:nowrap;font-family:var(--text);font-size:calc(24px*var(--us,1));line-height:1.9;text-align:center}
+#key .d b{display:block;font-weight:600}
+#key .d span{display:block;color:var(--soft);font-size:calc(14px*var(--us,1))}
+#key .d .only{display:inline-block;margin-left:.5em;font-weight:400}
+/* in 老子, charsHTML sets a line of verse as a block: here it stays in the row */
+#key .ex .ln,#key .ex .sg{display:inline;margin:0;padding:0}
+#key .to{font-size:calc(20px*var(--us,1));color:var(--soft)}
+#key .to b{font-weight:400;color:var(--ink);margin-left:.2em}
+#key .small{font-size:calc(13px*var(--us,1));color:var(--soft)}
+#key .foot{display:flex;justify-content:flex-end;padding:10px 18px 12px;border-top:1px solid var(--rule)}
+#key .foot button{min-height:44px;padding:4px 22px;border-radius:8px;background:var(--ink);color:var(--paper)}
+#key .foot span{display:block;font-size:calc(12px*var(--us,1))}
+
 /* wide windows (guide §9): the page grows with the window, keeping the margins it has at about 1200px, and most of
    the extra width goes to the notes, in one column. Where the panel is a bottom sheet instead, nothing here applies. */
 @media(min-width:1000px){
@@ -357,6 +384,7 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
 </div>
 
 <div id="cc" hidden role="dialog" aria-label="字卡"></div>
+<div id="key" hidden role="dialog" aria-modal="true" aria-labelledby="keyTitle"><div class="veil"></div><div class="sheet"><div class="body" id="keyBody"></div><div class="foot"><button id="keyDone">完成<span lang="en">Done</span></button></div></div></div>
 <div class="numtip" id="numtip" hidden aria-hidden="true"></div>
 
 <div class="menu" id="menu" hidden role="dialog" aria-modal="true" aria-label="篇目">
@@ -663,8 +691,7 @@ const tourText=()=>{
   2:wide.matches?['把右邊的解說捲到最下面','Scroll to the bottom of the notes on the right']
     :m?['把下面的解說捲到底','Scroll to the bottom of the notes below']:['用手指把解說往上滑到底','Swipe up to the end of the notes'],
   3:m?['在任何一個字上點兩下','Double-click any character']:['再點一下這句裡的一個字','Now tap a character in that sentence'],
-  // 老子 only: the one thing on the page that nothing else explains
-  4:chap&&chap.verse?['學會了！<i class="fl">淺色字</i>是帛書上缺的字，由本書補上。','That’s it! Faded characters are missing on the silk and were filled in from other copies.']:['學會了！','That’s it!']
+  4:['學會了！最後看一下頁面上的符號。','That’s it! Last, the marks on the page.']
  }[tour];
 };
 const tourNoScroll=()=>{const c=$('#card');return c.scrollHeight-c.clientHeight<24;};
@@ -681,12 +708,34 @@ const tourRefresh=()=>{
  const [zh,en]=tourText(), was=tour>1&&box.firstChild?box.firstChild.offsetHeight:0;
  const btn=(id,a,b,cls)=>'<button id="'+id+'"'+(cls?' class="'+cls+'"':'')+'>'+a+'<span lang="en">'+b+'</span></button>';
  box.innerHTML='<div class="box">'+(tour<4?'<span class="n">'+tour+'/3</span>':'')+'<div class="t">'+zh+'<span lang="en">'+en+'</span></div>'+
-  (tour===2&&tourNoScroll()?btn('tourNext','下一步','Next','go'):'')+(tour<4?btn('tourSkip','略過','Skip'):btn('tourDone','完成','Done','go'))+'</div>';
+  (tour===2&&tourNoScroll()?btn('tourNext','下一步','Next','go'):'')+(tour===1?btn('tourKey','符號','Symbols'):'')+(tour===4?btn('tourKey','看符號','Symbols','go'):'')+btn('tourSkip','略過','Skip')+'</div>';
  if(was)box.firstChild.style.minHeight=was+'px';
  const set=(id,f)=>{const b=$('#'+id);if(b)b.onclick=e=>{e.stopPropagation();f();};};
- set('tourNext',()=>tourGo(3)); set('tourSkip',endTour); set('tourDone',endTour);
+ set('tourNext',()=>tourGo(3)); set('tourSkip',endTour); set('tourKey',openKey);
  tourMarks();
 };
+/* 符號說明: every mark shown as it looks on the page; the examples are copied from 老子 1, 31 and 64 */
+const KEY_EX={"d":[{"c":"眾","zhuyin":"ㄓㄨㄥˋ","pinyin":"zhòng"},{"c":"眇","zhuyin":"ㄇㄧㄠˋ","pinyin":"miào","lo":[["古今字","妙"]]},{"c":"之","zhuyin":"ㄓ","pinyin":"zhī"},{"c":"門","zhuyin":"ㄇㄣˊ","pinyin":"mén"},{"c":"。","zhuyin":""}],"f":[{"c":"〔","zhuyin":""},{"c":"君","zhuyin":"ㄐㄩㄣ","pinyin":"jūn","fill":true},{"c":"〕","zhuyin":""},{"c":"子","zhuyin":"ㄗˇ","pinyin":"zǐ"},{"c":"居","zhuyin":"ㄐㄩ","pinyin":"jū"},{"c":"則","zhuyin":"ㄗㄜˊ","pinyin":"zé"},{"c":"貴","zhuyin":"ㄍㄨㄟˋ","pinyin":"guì"},{"c":"左","zhuyin":"ㄗㄨㄛˇ","pinyin":"zuǒ"}],"s":[{"c":"百","zhuyin":"ㄅㄞˇ","pinyin":"bǎi"},{"c":"千","zhuyin":"ㄑㄧㄢ","pinyin":"qiān","lo":[["疑為誤字","仁","仞","ㄖㄣˋ"]]},{"c":"之","zhuyin":"ㄓ","pinyin":"zhī"},{"c":"高","zhuyin":"ㄍㄠ","pinyin":"gāo"}],"l1":[{"c":"胃","zhuyin":"ㄨㄟˋ","pinyin":"wèi","lo":[["通假","謂"]]}],"l2":[{"c":"眇","zhuyin":"ㄇㄧㄠˋ","pinyin":"miào","lo":[["古今字","妙"]]}],"l3":[{"c":"无","zhuyin":"ㄨˊ","pinyin":"wú","lo":[["異體字","無"]]}],"l4":[{"c":"𢤱","zhuyin":"ㄍㄨㄥ","pinyin":"gōng","lo":[["或通假","功"]]}]};
+const keyHTML=()=>{
+ const ex=(k,end)=>'<div class="ex" lang="zh-Hant">'+charsHTML(KEY_EX[k],end)+'</div>';
+ const row=(left,zh,en,only,line)=>'<div class="row'+(line?' line':'')+'">'+left+'<div class="d"><b>'+zh+(only?'<span class="only">老子</span>':'')+'</b><span lang="en">'+en+'</span></div></div>';
+ const loan=(k,to,zh,en,why,whyEn)=>row('<div class="ex" lang="zh-Hant">'+charsHTML(KEY_EX[k])+'<span class="to">→<b>'+to+'</b></span></div>',zh+'：'+why,en+': '+whyEn);
+ return '<h2 id="keyTitle">符號說明<span lang="en">Symbols</span></h2>'+
+  row(ex('d','<span class="dm" aria-hidden="true"></span>'),'紅星號：爭議。這句有不同的讀法，解說的「爭議」裡有說明。','Red asterisk: disputed. The sentence can be read in more than one way; see 爭議 in its notes.',false,true)+
+  row(ex('f'),'淺色字：帛書上缺的字，由本書補上。','Faded: missing on the silk and filled in from other sources.',true,true)+
+  row(ex('s'),'紅字：疑為誤字。照帛書原樣印，翻譯依應有的字；這裡的「千」應為「仞」。','Red character: possible slip. Printed as on the silk, translated as the word meant; here 千 stands for 仞.',true,true)+
+  '<h3>借字與異寫<span lang="en">Borrowed and variant characters</span></h3>'+
+  loan('l1','謂','通假','Loan character','借音近的字來寫另一個詞。','a character with a similar sound stands in for another word.')+
+  loan('l2','妙','古今字','Older form','較早的寫法，後來才另造新字。','the earlier character, before a new one was made for this sense.')+
+  loan('l3','無','異體字','Variant form','同一個字的不同寫法。','the same word, written differently.')+
+  loan('l4','功','或通假','Possible loan','可能是借字，注家看法不一。','perhaps a loan; commentators differ.')+
+  '<p class="small">點這類字，字卡會顯示本字。<span lang="en"> Open the card of such a character to see the word meant.</span></p>'+
+  '<div class="row"><div class="ex small" lang="zh-Hant">校字：…</div><div class="d"><b>解說最下面的小字：這一句的某個字是怎麼定的。<span class="only">老子</span></b><span lang="en">The small line at the end of the notes: how a doubtful character was settled.</span></div></div>';
+};
+const openKey=()=>{hideCC();$('#keyBody').innerHTML=keyHTML();$('#key').hidden=false;$('#keyBody').scrollTop=0;$('#keyDone').focus();};
+/* closing it ends the guide, except from step 1, where the guide carries on */
+const closeKey=()=>{$('#key').hidden=true;if(tour===4)endTour();};
+$('#keyDone').onclick=closeKey; $('#key .veil').onclick=closeKey;
 const tourGo=n=>{
  tour=n; tourPick=false; tourRefresh();
  // step 3 on touch needs the chosen sentence in sight, between the top bar and the sheet
@@ -706,6 +755,7 @@ $('#main').addEventListener('click',e=>{if((fine.matches&&e.detail>1)||Date.now(
 $('#main').addEventListener('keydown',e=>{const s=e.target.closest('.text .s');if(s&&(e.key==='Enter'||e.key===' ')){e.preventDefault();s.click();}});
 $('#main').addEventListener('focusin',e=>{const s=e.target.closest('.text .s');if(s&&!pinned&&wide.matches&&s.matches(':focus-visible'))show(+s.dataset.i);});
 document.addEventListener('keydown',e=>{
+ if(!$('#key').hidden){if(e.key==='Escape')closeKey();else if(e.key==='Tab'){e.preventDefault();$('#keyDone').focus();}return;}
  if(!$('#menu').hidden){if(e.key==='Escape')closeMenu();return;}
  if(e.target.closest&&e.target.closest('.srch'))return;
  if(e.key==='Escape'&&pinned){unpin();return;}
@@ -892,7 +942,7 @@ let firstCh=null, tapClosedCard=false;
 document.addEventListener('mousedown',e=>{if(fine.matches&&e.detail>1&&chAt(e.target))e.preventDefault();});
 cc.addEventListener('click',e=>{e.stopPropagation();if(e.target.closest('.x'))hideCC();});
 document.addEventListener('contextmenu',e=>{if(chAt(e.target)&&!fine.matches)e.preventDefault();});
-document.addEventListener('click',e=>{if(cc.contains(e.target)||e.target.closest('#tour'))return;tapClosedCard=!cc.hidden;if(tapClosedCard)hideCC();
+document.addEventListener('click',e=>{if(cc.contains(e.target)||e.target.closest('#tour,#key'))return;tapClosedCard=!cc.hidden;if(tapClosedCard)hideCC();
  if(!fine.matches){
   const ch=chAt(e.target);if(!ch)return;
   // this runs before the sentence's own handler, so "selected" means selected before this tap

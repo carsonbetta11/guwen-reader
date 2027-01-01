@@ -361,7 +361,7 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
 
 <div class="menu" id="menu" hidden role="dialog" aria-modal="true" aria-label="篇目">
  <div class="veil" id="veil"></div>
- <nav><div class="bkpick" id="bkpick"><h2><button id="bookBtn" aria-expanded="false" aria-controls="bookList"></button></h2><ul id="bookList" aria-label="選書" hidden></ul></div><p class="note">灰色的篇目尚未加入。</p><div id="chapList"></div></nav>
+ <nav><div class="bkpick" id="bkpick"><h2><button id="bookBtn" aria-expanded="false" aria-controls="bookList"></button></h2><ul id="bookList" aria-label="選書" hidden></ul></div><p class="note" id="soonNote" hidden>灰色的篇目尚未加入。</p><div id="chapList"></div></nav>
 </div>
 
 <script>
@@ -531,6 +531,8 @@ const renderMenu=()=>{
  const name=x=>'<span>'+esc(x.title)+'</span>'+(x.section?' <small>'+x.section.split(/(?=（)/).map(y=>'<span>'+esc(y)+'</span>').join('')+'</small>':'');
  $('#bookBtn').innerHTML=name(b)+'<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
  $('#bookList').innerHTML=manifest.books.map(x=>'<li><button data-b="'+esc(x.id)+'"'+(x===b?' aria-current="true"':'')+'>'+name(x)+'</button></li>').join('');
+ // the note about greyed chapters shows only while this book still has some
+ $('#soonNote').hidden=!(b.parts?b.parts.flatMap(p=>p.order).some(n=>!b.chapters.some(c=>c.order===n&&c.file)):b.chapters.some(c=>!c.file));
  $('#chapList').innerHTML=b.parts
   // 老子: chapters in the order of the manuscript, under their familiar numbers
   ?b.parts.map(p=>'<h3>'+esc(p.title)+'</h3><div class="grid">'+p.order.map(n=>{const c=b.chapters.find(x=>x.order===n);return '<button'+attr(c)+(c&&c.file?' data-tip="'+esc(c.title)+'"':'')+' aria-label="第'+cn(n)+'章'+(c?'　'+esc(c.title):'')+'">'+n+'</button>';}).join('')+'</div>').join('')

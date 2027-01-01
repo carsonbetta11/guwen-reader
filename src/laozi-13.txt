@@ -30,7 +30,7 @@ E: What is meant by "favor and disgrace: each is like a sudden fright"? Being fa
 N: 胃|ㄨㄟˋ|通假：胃 → 謂。說、叫做；兩個都是。「何胃」是「什麼叫做」，「是胃」是「這叫做」。「謂」以「胃」為聲旁，同音借用。王弼、河上公、傅奕本作「謂」。|Loan character: 胃 → 謂. To mean, to call; both times. 何胃 is "what is meant by", 是胃 "this is what is meant by". Usage: 胃 "stomach" is the phonetic part of 謂, which the received texts have.
 N: 弄|ㄔㄨㄥˇ|通假：弄 → 寵。得寵；三個都是。說明見上一句。|Loan character: 弄 → 寵. Favor; all three. Usage: see the sentence above.
 N: 弄之為下也|ㄔㄨㄥˇ ㄓ ㄨㄟˊ ㄒㄧㄚˋ ㄧㄝˇ|得寵這件事，是在下的。「之」放在主語和謂語中間，把整句連成一個話題，下面兩行再說明。甲本作「龍之為下」；王弼、傅奕本作「寵為下」，河上公本作「辱為下」。據2011年《郭店楚墓竹書》整理本，郭店竹簡也說「寵」為下。|As for favor's being the low thing. Usage: 之 between subject and predicate makes the clause a topic, which the next two lines explain. Copy A has 龍之為下; the Wang Bi and Fu Yi texts have 寵為下, the Heshang Gong text 辱為下. The Guodian slips, by the 2011 edition, also say this of 寵.
-N: 得之、失之|ㄉㄜˊ ㄓ ㄕ ㄓ|「之」是「它」，本書理解為寵。河上公也說得到的是「寵榮」，失去是「失寵處辱也」。|To get it, to lose it. Usage: we take 之 as favor. Heshang Gong too speaks of getting favor and glory, and of losing favor and being in disgrace.
+N: 得之、失之|ㄉㄜˊ ㄓ ㄕ ㄓ|「之」是「它」，本書理解為寵。河上公也說得到的是「寵榮」，失去是「失寵處辱也」。|To get it, to lose it. Usage: this book takes 之 as favor. Heshang Gong too speaks of getting favor and glory, and of losing favor and being in disgrace.
 D: 「為下」的是什麼？
 D: 說是寵：蘇轍說「辱生於寵而世不悟，以寵為上，而以辱為下」，如果知道恥辱是從得寵來的，「則寵顧為下矣」。李榮的第二種解釋也這樣說：得寵的人在上面，接近危險，「榮來辱及，寵乃為下」。
 D: 說是辱：河上公本的正文就是「辱為下」，他說「辱為下賤」。李榮的第一種解釋說，寵尊貴，應該說「上」，辱卑賤，應該說「下」，這裡只是省略了一半。

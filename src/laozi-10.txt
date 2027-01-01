@@ -49,7 +49,7 @@ DE: With 摶 the breath is brought together. The silk writes 槫, and the editor
 DE: 專 is the word in the received texts and in the Huainanzi, "Responses of the Way", but it is explained in different ways. Wang Bi: "專 is to give free rein": one leaves the natural breath to itself and does not interfere, which is a different direction from "gathering". Heshang Gong: "guard the essential breath with undivided care, so that it is not disordered". Li Rong (Tang): "with body and mind made one, it is pure and harmonious and does not scatter: this is 專氣", which is close to "gathering". Su Che (Song) says that when the spirit is well ordered "the breath does not act wildly", and this is 專氣.
 DE: This book reads 摶 with the two modern editions, because the silk writes 槫.
 K: 槫。維基文庫作「專」；1980年和2014年整理本都作「槫」（木旁），讀作「摶」。帛書這裡磨損，照片上不能確定。今從兩種整理本，存疑。
-KE: Reading: 槫. Wikisource has 專; the 1980 and 2014 editions both have 槫, with 木 "wood", and read it as 摶. The silk is worn here and the photograph does not settle it. We follow the two editions and mark the form uncertain.
+KE: Reading: 槫. Wikisource has 專; the 1980 and 2014 editions both have 槫, with 木 "wood", and read it as 摶. The silk is worn here and the photograph does not settle it. This book follows the two editions and marks the form uncertain.
 
 ---
 T: 脩除玄監，=能毋有疵乎？
@@ -76,7 +76,7 @@ B: 愛護人民，使國家活下去，能夠不用智巧嗎？
 E: Loving the people and keeping the state alive: is it possible without the use of cleverness?
 N: 栝|ㄏㄨㄛˊ|通假：栝 → 活。使……活下去，這裡是動詞。讀ㄏㄨㄛˊ，不讀ㄍㄨㄚ。第七十三章也用「栝」寫「活」。兩種整理本都讀作「活」。陸德明在「民治」下說「河上本又作活」，可見古本有這個字；河上公、傅奕本作「愛民治國」，維基文庫的王弼本作「愛國治民」。2014年的整理者不贊成把「栝」看成「治」的誤字。|Loan character: 栝 → 活. To keep alive; a verb with an object. Read ㄏㄨㄛˊ, not ㄍㄨㄚ. Usage: chapter 73 has the same spelling. Both modern editions read 活. Lu Deming notes a Heshang Gong text with 活, so that the word was known in old copies; the received texts have 治 "to govern" (愛民治國; in the Wang Bi text on Wikisource 愛國治民). The 2014 edition does not accept that 栝 is a slip for 治.
 N: 以|ㄧˇ|用。王弼、河上公本沒有「以」，見爭議說明。|To use. Usage: the Wang Bi and Heshang Gong texts do not have it; see the dispute note.
-N: 知|ㄓˋ|古今字：知 → 智。智巧。讀ㄓˋ，不讀ㄓ。「智」是從「知」分出來的字。第六十五章「以不知知國」說的也是不用智巧。下面「明白四達」一句的「知」，本書讀ㄓ，是另一個意思。|Older form: 知 → 智. Cleverness; read ㄓˋ, not ㄓ. Usage: chapter 65, "to run a state by not being clever", has the same thought. The 知 in "clear and bright" below we read ㄓ, "to know".
+N: 知|ㄓˋ|古今字：知 → 智。智巧。讀ㄓˋ，不讀ㄓ。「智」是從「知」分出來的字。第六十五章「以不知知國」說的也是不用智巧。下面「明白四達」一句的「知」，本書讀ㄓ，是另一個意思。|Older form: 知 → 智. Cleverness; read ㄓˋ, not ㄓ. Usage: chapter 65, "to run a state by not being clever", has the same thought. The 知 in "clear and bright" below is read ㄓ here, "to know".
 D: 要做到的是哪一件事？是統治者不用智巧，是人民沒有知識，還是「無為」？
 D: 說統治者不用智巧的：王弼解作「治國無以智，猶棄智也」，用心術求成、用手段查隱情，都是「智」；不用它，人民就不逃避，國家自然安定。他的正文是「能無知乎」，注裡卻說「能無以智乎」。傅奕本作「能無以知乎」。第六十五章也說用不智巧來治國。
 D: 說人民的：想爾注的正文是「愛民治國而無知」，說要教人民知道真的道，「無令知偽道耶知也」。
@@ -129,7 +129,7 @@ T: 生之，~畜之；/生而弗有，/長而弗宰也，/是胃玄德。
 Z: ㄕㄥ ㄓ ㄒㄩˋ ㄓ ㄕㄥ ㄦˊ ㄈㄨˊ ㄧㄡˇ ㄓㄤˇ ㄦˊ ㄈㄨˊ ㄗㄞˇ ㄧㄝˇ ㄕˋ ㄨㄟˋ ㄒㄩㄢˊ ㄉㄜˊ
 B: 使它們生，養育它們；使它們生，卻不占有；把它們養大，卻不當主宰：這叫做玄德，幽深而看不見的德。
 E: To let them live, to tend them; to let them live and lay no claim to them, to raise them and not be their master: this is what is meant by virtue in the dark.
-N: 之|ㄓ|它們。前面沒有說指什麼；第五十一章說的是「萬物」，本書也這樣理解。|Them. Usage: the text has not said what; in chapter 51 it is the ten thousand things, and we understand the same here.
+N: 之|ㄓ|它們。前面沒有說指什麼；第五十一章說的是「萬物」，本書也這樣理解。|Them. Usage: the text has not said what; in chapter 51 it is the ten thousand things, and the same is understood here.
 N: 畜|ㄒㄩˋ|養育。讀ㄒㄩˋ，不讀ㄔㄨˋ（牲畜）。|To feed and tend. Usage: read ㄒㄩˋ, not ㄔㄨˋ "livestock".
 N: 弗|ㄈㄨˊ|不。後面的動詞常省去對象：不占有它們，不主宰它們。王弼、河上公、傅奕本作「不」。|Not. Usage: often before a verb whose object is left out. The received texts have 不.
 N: 長|ㄓㄤˇ|養大、使它長大。讀ㄓㄤˇ，不讀ㄔㄤˊ。司馬光另有講法：「長謂下知有之」，是在上做首領。|To raise, make grow; read ㄓㄤˇ, not ㄔㄤˊ. Usage: Sima Guang (Song) takes it as being a leader whom those below know to be there.

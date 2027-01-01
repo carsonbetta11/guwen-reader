@@ -57,7 +57,7 @@ DE: Does 海運 ("the sea moves") mean that the sea churns, that the Peng travel
 DE: The Shiwen quotes Sima Biao: "運 means to turn", i.e. the sea heaves and churns (when the sea moves, great winds rise, and the Peng rides them away). Xiang Xiu says instead: "It cannot travel except over the sea, so it says 'sea-moving'", i.e. the Peng flies along over the sea. Emperor Jianwen of Liang offers a third reading: "運 means to migrate."
 DE: Later readers mostly follow one of the first two paths. Some take it as the sea stirring and raising wind: Lin Xiyi (Song) says "海運 means the sea stirs", cites a seaside folk song of his day about "the sea stirring in the sixth month", and adds "when the sea stirs there must be a great wind"; Luo Miandao (late Song to early Yuan) says "when a typhoon is about to rise the air over the sea stirs, so it moves away to avoid it"; for him the Peng is fleeing the storm; the modern scholar Wang Shumin also takes it as a great wind stirring the sea.
 DE: Others read 運 as "to travel": Wang Xianqian (Qing) says "it travels over the sea, so it says 海運", and Guo Qingfan (Qing) says the Peng "travels without rest over the sea".
-DE: Our 白話 takes the "sea turning over" reading, which fits Cheng Xuanying: "if there were no turning in the sea, it would have no way to rise high on its own."
+DE: The 白話 here takes the "sea turning over" reading, which fits Cheng Xuanying: "if there were no turning in the sea, it would have no way to rise high on its own."
 C: 郭象注：「非溟海不足以運其身，非九萬里不足以負其翼」，大物必生於大處，這是自然，不是鵬好奇求遠。
 CE: Guo Xiang: "Nothing but the dark sea is big enough to move its body; nothing but ninety thousand li is enough to bear its wings." A great creature is born in a great place; this is just how things are, not the Peng seeking the strange and the far.
 ---
@@ -95,7 +95,7 @@ D: 本書白話依郭、成。
 DE: Is 息 "to rest", or "breath, wind"?
 DE: Guo Xiang and Cheng Xuanying both take it as "to rest": "once the great bird sets off, it takes half a year, and it rests when it reaches the Pool of Heaven" (Guo); "its road runs ninety thousand li and half a year passes … only then does it stop to rest" (Cheng). So it flies for six months before it rests. The commentators up to the Tang show no disagreement, and Luo Miandao (late Song to early Yuan), Guo Qingfan (Qing) and Wang Xianqian (Qing) still explain it this way. Lin Xiyi (Song) also takes 息 as rest, but says "in its comings and goings this bird must rest for half a year before it can move": the rest comes before the journey.
 DE: The other reading takes 息 as "breath, wind" (the 息 a little further on, in 以息相吹 "blowing one another with their breath", does mean breath). Hanshan Deqing (Ming) says "息 is wind": the wind of heaven and earth is like the breath in a human body, and in the sixth month (of the Zhou calendar, he says, which is the fourth month of the Xia calendar) it is at its strongest and can lift the Peng's wings. Guo Songtao (Qing, quoted by Guo Qingfan) says "leaving on the sixth-month 息 is like saying it rides the long wind", and the modern scholar Zhang Mosheng also takes it as riding the wind of the sixth month. On this reading the Peng leaves on the great wind of the sixth month, which links with the passage below on wind that is not piled up deep enough.
-DE: Our 白話 follows Guo and Cheng.
+DE: The 白話 here follows Guo and Cheng.
 C: 郭象注：「大鳥一去半歲……小鳥一飛半朝……此比所能則有間矣，其於適性一也。」能力有差別，各自適性則相同。
 CE: Guo Xiang: "The great bird goes once for half a year … the small bird flies for half a morning … compare what each can do and there is a gap, but in fitting their natures they are one." Abilities differ; each fitting its own nature is the same.
 ---
@@ -214,7 +214,7 @@ DE: Are the "two creatures" the Peng and the cicada, or the cicada and the dove?
 DE: Guo Xiang and Cheng Xuanying say they are the Peng and the cicada: one great, one small, both simply follow their own nature without knowing why they are as they are (Guo: "neither knows why it is so; it is just so of itself"). On this reading "what do they know?" is neutral: neither of them has "knowledge" to speak of.
 DE: From the Song on, most of the main commentators take them as the cicada and the dove. Lin Xiyi (Song) says "the two creatures are the cicada and the dove; it means, how could they be fit to know this?"; Luo Miandao (late Song to early Yuan) and Hanshan Deqing (Ming) explain it the same way; Yu Yue (Qing, quoted by Guo Qingfan) criticizes Guo Xiang directly: "the cicada and the dove are tiny and cannot know how great the Peng is"; Wang Xianqian (Qing) and the modern scholar Wang Shumin also take them as the cicada and the dove. On this reading Zhuangzi is mocking two small animals for their narrow view.
 DE: The split matters for the whole chapter: is its point that small and great are equal, or that the small cannot reach the great?
-DE: Our 白話 keeps a literal meaning that either reading can accept.
+DE: The 白話 here keeps a literal meaning that either reading can accept.
 C: 郭象注：「二蟲，謂鵬蜩也。對大於小，所以均異趣也。……自然耳，不為也。此逍遙之大意。」
 CE: Guo Xiang: "The two creatures are the Peng and the cicada. Setting the great against the small is how their different paths are made equal. … It is so of itself, not done on purpose. This is the great idea of roaming at ease."
 ---
@@ -287,7 +287,7 @@ DE: First, Ji. Li Yi says he was a worthy man of King Tang's time (Cheng Xuanyin
 DE: Next, where the line belongs. Guo Xiang ("Zhuangzi takes what was asked as right") and Cheng Xuanying ("Zhuangzi approves of the question, so he says 是已") take it as approving the point just made, so it closes the passage above.
 DE: Lu Huiqing (Song, quoted by Chu Boxiu) joins it to what follows; Lin Xiyi (Song) says that the line "ought to close what comes below; he uses a closing phrase as an opening one", so what Tang asked about is the story that comes next; Chu Boxiu (Song) also starts the new passage here.
 DE: The modern scholar Wen Yiduo holds that the line does not connect with what follows, and that a long passage of Tang's questions to Ji has dropped out. The Tang monk Shenqing's Beishan lu quotes Tang asking "do up, down and the four directions have a limit?" and Ge (= Ji) answering "beyond the limitless there is again the limitless", and an old note there says the words are from the Zhuangzi, so some scholars today take it to be part of the lost text here.
-DE: We follow Li Yi, Guo Xiang and Cheng Xuanying.
+DE: This book follows Li Yi, Guo Xiang and Cheng Xuanying.
 C: 郭象注：「湯之問棘，亦云物各有極，任之則條暢。」
 CE: Guo Xiang: "Tang's question to Ji also says that each thing has its limit, and if let be, it runs freely."
 ---
@@ -401,7 +401,7 @@ D: 兩說都讀ㄕㄨㄛˋ ㄕㄨㄛˋ。本書白話依司馬彪、成玄英。
 DE: Does 未數數然 describe Song Rongzi's attitude, or how rare such a man is?
 DE: Sima Biao in the Shiwen says "like eagerly striving", Cui Zhuan says "the sense of being pressed", and Cheng Xuanying agrees: Song Rongzi does not chase after worldly things. Lin Xiyi (Song) and Luo Miandao (late Song to early Yuan) explain it the same way.
 DE: Another view, from the Qing, takes 數數 as "often", so that the line says such people are rare in the world. Wang Xianqian (Qing) says "it means one does not often see a man like this"; Guo Songtao (Qing, quoted by Guo Qingfan), on the same words about Liezi further on, says it is like the old phrase "the only one in the world", and that Guo Xiang was wrong to explain it as not striving.
-DE: Both readings keep the sound ㄕㄨㄛˋ ㄕㄨㄛˋ. Our 白話 follows Sima Biao and Cheng Xuanying.
+DE: Both readings keep the sound ㄕㄨㄛˋ ㄕㄨㄛˋ. The 白話 here follows Sima Biao and Cheng Xuanying.
 ---
 T: 雖然，猶有未樹也。
 Z: ㄙㄨㄟ ㄖㄢˊ ㄧㄡˊ ㄧㄡˇ ㄨㄟˋ ㄕㄨˋ ㄧㄝˇ
@@ -455,7 +455,7 @@ DE: The Shiwen quotes Sima Biao: "yin, yang, wind, rain, dark and light". Li Yi 
 DE: Later readers mostly choose "yin, yang, wind, rain, dark and light": Lin Xiyi (Song) does so, Guo Qingfan (Qing) points out that it comes from the Zuozhuan and is "the oldest explanation", and Wang Xianqian (Qing) adopts it too.
 DE: Luo Miandao (late Song to early Yuan) also counts in the physicians' six qi (wind-wood, sovereign fire, ministerial fire, damp earth, dry metal, cold water) and says the six breaths are "scattered between heaven and earth and present in the human body", so that driving them means mastering the qi within oneself, with nothing to seek outside.
 DE: There is also a textual variant: the Shiwen notes that Cui Zhuan's edition has 之和 instead of 之辯, which would make it "driving the harmony of the six breaths"; Guo Qingfan says Cui was mistaken.
-DE: We take 辯 = 變 "change", and the 白話 says "the changes of the six breaths".
+DE: This book takes 辯 = 變 "change", and the 白話 says "the changes of the six breaths".
 C: 郭象在此有一段長注，是他「有待／無待」學說的核心：「夫唯與物冥而循大變者，為能無待而常通……又順有待者，使不失其所待，所待不失，則同於大通矣。」
 CE: Guo Xiang's long note here is the heart of his teaching on dependence: "Only one who merges with things and follows the great transformation can depend on nothing and always get through … and he also goes along with those who depend, letting them not lose what they depend on; if they do not lose it, they too are one with the great openness."
 ---
@@ -474,7 +474,7 @@ D: 本書白話照字面翻譯，兩種讀法都能成立。
 DE: Are these three lines about three different kinds of people, or three sides of the same person?
 DE: Cheng Xuanying says plainly that it is one person: "'utmost' speaks of his substance, 'spirit' of his working, 'sage' of his name … in reality they are one." That is, all three are the one who "rides on what is right for heaven and earth" and depends on nothing. Hanshan Deqing (Ming) says they are "just one sage; there is no need to see them as three"; Wang Xianqian (Qing) quotes Cheng, and the modern scholar Zhang Mosheng also calls them three in one.
 DE: Luo Miandao (late Song to early Yuan), however, holds that the three "have their own shallower and deeper levels": the sage without a name, the spirit person without merit and the utmost person without self, each higher than the last. He adds that the lines do not sum up what came before but are "the opening of what follows", and that the stories bear them out one by one: Xu You is the sage (no name), the spirit person of Mount Guye is the spirit person (no merit), and the four masters whom Yao visits are the utmost persons (no self). Read this way, the three lines are the plan for the rest of the chapter.
-DE: Our 白話 translates the line literally, which fits either reading.
+DE: The 白話 here translates the line literally, which fits either reading.
 C: 成疏：「詣於靈極，故謂之至；陰陽不測，故謂之神；正名百物，故謂之聖也。」
 CE: Cheng: "Reaching the spiritual limit, he is called utmost; unfathomable by yin and yang, he is called spirit-like; setting right the names of all things, he is called sage."
 ---
@@ -555,7 +555,7 @@ DE: Is the 偃鼠 a tiny mouse, a mole, or a large beast?
 DE: Li Yi says it is the 鼷鼠, a very small mouse. The Shiwen quotes the Shuowen: "the 鼢鼠, also called 偃鼠", i.e. the mole that burrows underground. Cheng Xuanying, however, says the 偃鼠 is "as big as an ox", a large beast that comes to the river to drink.
 DE: On Li Yi's and the Shuowen's reading the point is "even a little mouse drinks only until full"; on Cheng's, "even the biggest beast drinks no more than a bellyful". The lesson is the same, but the picture is completely different.
 DE: Later readers mostly settle on the mole: Luo Miandao (late Song to early Yuan) says "偃鼠 is the 鼹鼠, a large rodent", and Li Zhen (Qing, quoted by Guo Qingfan) argues that 偃鼠 and 鼷鼠 are "clearly two different animals" and that Li Yi was wrong; Wang Xianqian (Qing) accepts this.
-DE: We follow the Shuowen and the 教育部 dictionary: the mole.
+DE: This book follows the Shuowen and the 教育部 dictionary: the mole.
 C: 郭象：「性各有極，苟足其極，則餘天下之財也。」
 CE: Guo Xiang: "Each nature has its limit; if its limit is satisfied, the riches of the world are surplus."
 ---
@@ -681,7 +681,7 @@ DE: Whose words are 其言? And is 時女 a maiden, or 是汝, "this is you"?
 DE: Guo Xiang and Cheng Xuanying take 其言 as Jieyu's words and 時女 as a maiden: Jieyu's words are like a lovely young girl, naturally sought after, though people whose minds are deaf and blind cannot see it. Xiang Xiu stresses that the "maiden" is empty and still, soft and yielding: she "never seeks others, yet is sought by them".
 DE: Another line of readers takes 時 as 是 ("this") and 女 as 汝 ("you"). Zhao Yifu (Song, quoted by Chu Boxiu) already glosses the words this way. Lin Xiyi (Song) says "時 is 是, and 女 is the same as 汝" and complains that earlier readers, all taking it as a maiden, "force the sense and miss the meaning"; for him the line says that words like Jieyu's are hardly what someone like you could utter. Hanshan Deqing (Ming) instead takes 其言 as the remark just made about deaf and blind minds: "the words about deafness and blindness are precisely you", that is, Jian Wu. Jiao Hong (Ming) also glosses 女 as 汝, and the modern scholar Wang Shumin agrees.
 DE: Others take a middle way: for Luo Miandao (late Song to early Yuan) and for Guo Qingfan and Wang Xianqian (Qing), 時 is "this", but 女 is still a maiden, that is, a maiden like the spirit person described above.
-DE: We follow Guo and Cheng and read 女 as ㄋㄩˇ; on the 汝 reading it would be read ㄖㄨˇ.
+DE: This book follows Guo and Cheng and reads 女 as ㄋㄩˇ; on the 汝 reading it would be read ㄖㄨˇ.
 C: 郭象：「謂此接輿之所言者，自然為物所求，但知之聾盲者謂無此理。」
 CE: Guo Xiang: "What Jieyu said is naturally sought after by things; only those whose minds are deaf and blind say there is no such principle."
 ---
@@ -760,7 +760,7 @@ DE: Sima Biao and Li Yi name four people: Wang Ni, Nie Que, Pi Yi and Xu You (al
 DE: Cheng Xuanying rejects naming people and takes the "four" as four kinds of virtue: the root, the trace, neither root nor trace, and not even "neither root nor trace", i.e. four levels of insight by which Yao saw into the source of his own mind; he also criticizes Sima Biao for taking the four as Nie Que and the others, saying he "had not grasped the deeper principle".
 DE: Guo Xiang says only that "the four masters are presumably 'lodged words'", that is, a figure in a parable, not real people. Later readers mostly side with Guo Xiang: Lin Xiyi (Song) says that such searching, whether for names or for "root" and "trace", "only turns out more far-fetched, not knowing that this is just Zhuangzi's joking"; Luo Miandao (late Song to early Yuan) says "there is no need to look into the names of the four masters"; Li Zhen (Qing, quoted by Wang Xianqian) says "there never were four such men, and to supply names for them is forced". Hanshan Deqing (Ming) still names Nie Que, Pi Yi, Wang Ni and the like.
 DE: There is also a different division: Luo Miandao says the north bank of the Fen was Yao's capital, so Yao saw the four on Mount Guye and then "returned to the north bank of the Fen, dazed, as if he had lost his world"; he did not meet them by the Fen.
-DE: Our 白話 keeps the literal "four people who had found the Way".
+DE: The 白話 here keeps the literal "four people who had found the Way".
 C: 郭象：「天下雖宗堯，而堯未嘗有天下也，故窅然喪之，而嘗遊心於絕冥之境，雖寄坐萬物之上而未始不逍遙也。」
 CE: Guo Xiang: "Though the world honoured Yao, Yao never had the world; so, dazed, he lost it, and let his mind roam in the realm of utter darkness. Though he sat above all things, he was never not at ease."
 ---
@@ -792,7 +792,7 @@ D: 前者嫌它太脆，後者嫌它太重，都歸結到「大而無用」。�
 DE: Does 堅 mean "firm", or "heavy"?
 DE: Cheng Xuanying says "it is hollow and brittle, not firm, so it cannot hold itself up": the shell is not strong enough and gives way when filled with water; Wang Xianqian (Qing) quotes his words.
 DE: But Lin Xiyi (Song) says "堅 means heavy", and Hanshan Deqing (Ming) likewise glosses it as "heavy", explaining that "one person cannot lift it": filled with five 石 of water, it is too heavy to pick up.
-DE: In the first reading the gourd is too fragile, in the second too heavy; both lead to "big but useless". Our 白話 follows Cheng Xuanying.
+DE: In the first reading the gourd is too fragile, in the second too heavy; both lead to "big but useless". The 白話 here follows Cheng Xuanying.
 ---
 T: 剖之以為瓢，則瓠落無所容。非不呺然大也，吾為其無用而掊之。」
 Z: ㄆㄡˇ ㄓ ㄧˇ ㄨㄟˊ ㄆㄧㄠˊ ㄗㄜˊ ㄏㄨˋ ㄌㄨㄛˋ ㄨˊ ㄙㄨㄛˇ ㄖㄨㄥˊ ㄈㄟ ㄅㄨˋ ㄒㄧㄠ ㄖㄢˊ ㄉㄚˋ ㄧㄝˇ ㄨˊ ㄨㄟˋ ㄑㄧˊ ㄨˊ ㄩㄥˋ ㄦˊ ㄆㄡˇ ㄓ
@@ -887,7 +887,7 @@ DE: Does 慮 mean "to tie", or "to think"?
 DE: Sima Biao says "慮 means to tie together", and Cheng Xuanying also says "慮 means to bind it with cords", i.e. tie the gourd up with rope; then the line means "why not lash it into a waist float?" Wang Xianqian (Qing) stays with Sima Biao and adds that this is "what is called a waist float".
 DE: Lin Xiyi (Song) keeps the ordinary meaning, "慮 means to think": Huizi is scolded with "why not think of making it into a gourd for floating on the river?" Luo Miandao (late Song to early Yuan) also glosses it "to think".
 DE: Both sides agree that the 大樽 is a float. There is also a textual difference: the scripture text of the 南華真經註疏 (Guo Xiang's commentary with Cheng Xuanying's subcommentary) on Wikisource has 據 here, while the base text has 慮.
-DE: Our 白話 follows Sima Biao and Cheng's "tie, bind".
+DE: The 白話 here follows Sima Biao and Cheng's "tie, bind".
 C: 郭象：「此章言物各有宜，苟得其宜，安往而不逍遙也。」
 CE: Guo Xiang: "This section says each thing has what suits it; if it finds what suits it, where would it go and not be at ease?"
 ---
@@ -948,7 +948,7 @@ D: 本書注音與白話都依成疏與《釋文》首音（「五到反」）�
 DE: Is 敖者 prey that grows careless, or a creature that roams about?
 DE: Zhi Dun reads it as "waiting for the other to grow careless", i.e. waiting until the prey lets its guard down. Cheng Xuanying says it is "an arrogant, heedless rat". Sima Biao reads 敖 as 遨 "to roam", meaning "roaming creatures", the chickens, rats and other small animals that wander about. The pronunciation changes with the meaning: the first two readings take ㄠˋ (as in 傲 "proud, careless"), Sima Biao's takes ㄠˊ (as in 遨 "to roam").
 DE: Later readers mostly follow Sima Biao: Lin Xiyi (Song) says "敖者 are creatures that roam about", Luo Miandao (late Song to early Yuan) says "敖 is in the level tone", meaning chickens and rats, Wang Xianqian (Qing) quotes only Sima Biao, and the modern scholar Wang Shumin, citing the Shuowen ("敖 means to go out roaming"), also reads 遨.
-DE: Our zhuyin and 白話 follow Cheng's commentary and the first reading given in the Shiwen (五到反, an old spelling: the initial of 五 with the final and tone of 到, giving ào), ㄠˋ, understood as "prey that is careless".
+DE: The zhuyin and 白話 here follow Cheng's commentary and the first reading given in the Shiwen (五到反, an old spelling: the initial of 五 with the final and tone of 到, giving ào), ㄠˋ, understood as "prey that is careless".
 C: 成疏把狸狌比作「執持聖跡，偽情矯性，以要時利」的人：一時得意，終必危亡。
 CE: Cheng compares the wildcat to people who "hold to the traces of the sages, falsify their feelings and twist their nature to seize the advantage of the moment": they do well for a time but end in ruin.
 ---

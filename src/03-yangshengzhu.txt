@@ -54,7 +54,7 @@ DE: Guo Xiang takes the line as describing one who nurtures life: he "forgets go
 DE: Cheng Xuanying takes it as a criticism of worldly learning: "those who do good never fail to come near to fame and praise, and those who do bad never fail to be neighbors to punishment and execution"; that is, whoever deliberately does good or bad always brings on fame or punishment. For Guo this is a state to attain; for Cheng it is a fault worldly people cannot escape.
 DE: Later readers explain "good" and "bad" in other ways. Lin Xiyi (Song) says that if you call his conduct good, "there is nothing near fame in it to name", and if you call it bad, there is nothing near punishment to point to: such a person falls on neither side. Hanshan Deqing (Ming) likewise says "good and bad are both forgotten". Wang Fuzhi (late Ming to early Qing, quoted by Wang Xianqian) narrows "bad" to "sounds, sights and the like, which cannot be called good", that is, sensual pleasures.
 DE: The modern scholar Wang Shumin holds that the two words are about nurturing life: "good" is nurturing it well and "bad" is nurturing it badly, so moral good and bad do not come into it.
-DE: All of these can avoid the misreading "do evil, but escape punishment". Our 白話 follows Guo Xiang. His point is to forget good and bad together, not to permit wrongdoing.
+DE: All of these can avoid the misreading "do evil, but escape punishment". The 白話 here follows Guo Xiang. His point is to forget good and bad together, not to permit wrongdoing.
 ---
 T: 緣督以為經，可以保身，可以全生，可以養親，可以盡年。
 Z: ㄩㄢˊ ㄉㄨ ㄧˇ ㄨㄟˊ ㄐㄧㄥ ㄎㄜˇ ㄧˇ ㄅㄠˇ ㄕㄣ ㄎㄜˇ ㄧˇ ㄑㄩㄢˊ ㄕㄥ ㄎㄜˇ ㄧˇ ㄧㄤˋ ㄑㄧㄣ ㄎㄜˇ ㄧˇ ㄐㄧㄣˋ ㄋㄧㄢˊ
@@ -75,7 +75,7 @@ DE: Is 督 "the middle", or the channel that runs up the back?
 DE: Li Yi, Guo Xiang, Cui Zhuan and Cheng Xuanying all gloss 督 simply as "the middle": the line means to follow the middle way and take it as one's constant rule.
 DE: A famous later reading is the 督 meridian (督脈), the channel that runs up the middle of the back. Zhao Yifu (Song, quoted by Chu Boxiu) still says that 督 means "middle", but already cites this channel in support; Chu Boxiu (Song) agrees, saying that the channel "follows the middle of the spine and runs through from top to bottom". Wang Fuzhi (late Ming to early Qing, quoted by Wang Xianqian) says "the middle channel at the back of the body is called 督", and Li Zhen (Qing) adds that 督 can mean "middle" precisely because the channel climbs the center of the spine; Zhuangzi uses it as an image. As Wang Fuzhi explains it, one lets the clear, subtle breath move along where it is empty.
 DE: Others do without the channel: Lin Xiyi (Song) says "督 means to be pressed", responding only when things force one to; Luo Miandao (late Song to early Yuan) keeps "middle", and Hanshan Deqing (Ming) says "督 means pattern (理)", following the pattern of Heaven. The modern scholar Wang Shumin holds that the channel is certainly not what Zhuangzi meant.
-DE: Our 白話 follows Guo and Cheng: "the middle".
+DE: The 白話 here follows Guo and Cheng: "the middle".
 C: 郭象：「養生非求過分，蓋全理盡年而已矣。」養生不是要求得超過本分的長壽，只是保全天理、把自己的年壽活完。
 CE: Guo Xiang: "Nurturing life is not seeking more than one's portion; it is only keeping the pattern whole and living out one's years." It does not mean striving for extra longevity, only living one's own span to the full.
 
@@ -99,7 +99,7 @@ D: 本書依《釋文》，把「丁」當作人名。
 DE: Is 丁 a name, or a status?
 DE: The Shiwen says "a kitchen man; Ding is his name."
 DE: Cheng Xuanying first says "it means a man on labor service in charge of the kitchen, like those who serve meals today," taking 丁 as a conscripted laborer, so that 庖丁 is simply a kitchen hand; he then adds "it is also said that Ding is a name," which keeps the other view open.
-DE: We follow the Shiwen and take Ding as a name.
+DE: This book follows the Shiwen and takes Ding as a name.
 ---
 T: 莫不中音，合於桑林之舞，乃中經首之會。
 Z: ㄇㄛˋ ㄅㄨˋ ㄓㄨㄥˋ ㄧㄣ ㄏㄜˊ ㄩˊ ㄙㄤ ㄌㄧㄣˊ ㄓ ㄨˇ ㄋㄞˇ ㄓㄨㄥˋ ㄐㄧㄥ ㄕㄡˇ ㄓ ㄏㄨㄟˋ
@@ -137,7 +137,7 @@ DE: Does 進 mean "to present", or "to go beyond"? Both are found in Cheng Xuany
 DE: One is "to present": "so, relying on his skill, he presents it to the lord"; that is, Ding uses his skill as a means to offer Lord Wenhui the way of nurturing life.
 DE: The other is "to go beyond": "another explanation: 進 means to surpass. What he loves is the way of nurturing life, which surpasses the skill of cutting up oxen." Guo Xiang does not gloss 進 directly; he says only "he merely lodges the pattern of the Way in the skill; what he loves is not the skill," which is closer to "going beyond." Wang Xianqian (Qing) keeps only "to surpass".
 DE: Lin Xiyi (Song) stresses the order instead: "his skill was gained from studying the Way, and only then did he arrive at the skill". Hanshan Deqing (Ming) likewise says that Ding first studied the Way and then applied it to the skill, and so glosses 進 as "to use".
-DE: Our 白話 follows "to go beyond."
+DE: The 白話 here follows "to go beyond."
 ---
 T: 始臣之解牛之時，所見無非牛者。三年之後，未嘗見全牛也。
 Z: ㄕˇ ㄔㄣˊ ㄓ ㄐㄧㄝˇ ㄋㄧㄡˊ ㄓ ㄕˊ ㄙㄨㄛˇ ㄐㄧㄢˋ ㄨˊ ㄈㄟ ㄋㄧㄡˊ ㄓㄜˇ ㄙㄢ ㄋㄧㄢˊ ㄓ ㄏㄡˋ ㄨㄟˋ ㄔㄤˊ ㄐㄧㄢˋ ㄑㄩㄢˊ ㄋㄧㄡˊ ㄧㄝˇ
@@ -190,7 +190,7 @@ D: 本書白話依郭、成。
 DE: Is 技經 the skill and what it passes through, or 枝經, the vessels and channels of the body?
 DE: Guo Xiang says: "such is the wonder of the skill: the blade always roams in empty space"; Cheng Xuanying says: "the wonder of the skill is that the blade roams in emptiness and has never passed through even a slight obstruction." Both take 技 as "skill" and 經 as "to pass through."
 DE: But the Shiwen notes on the 技 of 技經 that "some texts have 猗," so old copies did not agree on the character. Yu Yue (Qing, quoted by Guo Qingfan) holds that "技 is probably a mistake for 枝" and that "枝經 is like saying 經絡", the branch vessels and main channels of the body. Li Zhen (Qing) agrees and adds that 嘗 here means "to try". The line then says that the knife has never even been tried on the places where the vessels join or where sinew and bone knot together. Wang Xianqian (Qing) adopts this, and the modern scholar Wang Shumin accepts it too, pointing to an old (Yuan) edition that really has 枝.
-DE: Our 白話 follows Guo and Cheng.
+DE: The 白話 here follows Guo and Cheng.
 ---
 T: 良庖歲更刀，割也。族庖月更刀，折也。
 Z: ㄌㄧㄤˊ ㄆㄠˊ ㄙㄨㄟˋ ㄍㄥ ㄉㄠ ㄍㄜ ㄧㄝˇ ㄗㄨˊ ㄆㄠˊ ㄩㄝˋ ㄍㄥ ㄉㄠ ㄓㄜˊ ㄧㄝˇ
@@ -210,7 +210,7 @@ DE: There are two questions: whether 割也 "cuts" is the reason for the new kni
 DE: First, 割也. Guo Xiang says: "he does not hit the spaces in the grain"; the good cook still misses the natural openings, so his knife wears down. The Shiwen quotes Sima Biao: "he cuts flesh with the knife, so year after year it is made anew," likewise taking the cutting as the reason for the yearly change.
 DE: Cui Zhuan, however, says: "he changes knives once a year, and it can still cut": the old knife is still serviceable when he replaces it, so 割 becomes praise for the state of the knife.
 DE: Next, 折也. Guo Xiang says "he hits bone and breaks the knife": it is the knife that breaks. Luo Miandao (late Song to early Yuan) says "he breaks through the bone, and so damages the knife", and Yu Yue (Qing, quoted by Guo Qingfan) states plainly that "折 means breaking bone, not the knife breaking", because 割 in the line before describes a way of using the knife and 折 should do the same; Wang Xianqian (Qing) adopts this. On this reading the ordinary cook hacks through bone, and so needs a new knife every month.
-DE: Our 白話 follows Guo Xiang and Sima Biao.
+DE: The 白話 here follows Guo Xiang and Sima Biao.
 ---
 T: 今臣之刀，十九年矣，所解數千牛矣，而刀刃若新發於硎。
 Z: ㄐㄧㄣ ㄔㄣˊ ㄓ ㄉㄠ ㄕˊ ㄐㄧㄡˇ ㄋㄧㄢˊ ㄧˇ ㄙㄨㄛˇ ㄐㄧㄝˇ ㄕㄨˋ ㄑㄧㄢ ㄋㄧㄡˊ ㄧˇ ㄦˊ ㄉㄠ ㄖㄣˋ ㄖㄨㄛˋ ㄒㄧㄣ ㄈㄚ ㄩˊ ㄒㄧㄥˊ
@@ -226,7 +226,7 @@ D: 本書白話依郭、成。
 DE: Is the edge as if freshly sharpened, or as if freshly made? The character 硎 has a textual variant.
 DE: Guo Xiang says "硎 is a whetstone," and Cheng Xuanying says "硎 is a sharpening stone": the edge is as keen as if just ground.
 DE: But the Shiwen reports that "Cui's text has 形" (shape), which Cui Zhuan explains as "having newly received its shape": the knife is as if just cast and never used. In the first reading it is freshly sharpened; in the second, freshly made.
-DE: Our 白話 follows Guo and Cheng.
+DE: The 白話 here follows Guo and Cheng.
 C: 成玄英：「十，陰數也；九，陽數也；故十九年極陰陽之妙也。」他把「十九」看作陰數與陽數合起來的極致，不只是一個普通的年數。
 CE: Cheng Xuanying: "Ten is a yin number and nine a yang number; so nineteen years is the utmost subtlety of yin and yang." He takes nineteen as the full union of yin and yang, not just a count of years.
 ---
@@ -265,7 +265,7 @@ D: 本書白話依郭象。
 DE: Is 族 the place where sinew and bone tangle, or the "ordinary cook" (族庖) of the earlier line?
 DE: Of 族 in "each time I come to a 族", Guo Xiang says "where things cross and knot together is called 族": the place where sinew and bone tangle, where even Ding himself must take care. Lin Xiyi (Song) and Wang Xianqian (Qing) explain it this way.
 DE: Luo Miandao (late Song to early Yuan), however, takes 族 as the 族庖, the "ordinary cook" of the earlier line: "each time it comes to an ordinary cook using his knife, I see how very hard he finds it", and so Ding does not trust in his own skill but grows wary too. Chu Boxiu (Song) first explains it as the knot of bone and flesh too, but on second thoughts says that it "seems to refer to the ordinary cook". On this reading 其 in 吾見其難為 "I see its difficulty" means the other cook, not the knot of sinew and bone.
-DE: Our 白話 follows Guo Xiang.
+DE: The 白話 here follows Guo Xiang.
 C: 郭象注「視為止」：「不復屬目於他物也」；注「行為遲」：「徐其手也」。技藝到了最高處，遇到難處反而更加專注小心。
 CE: On "my gaze fixes on it" Guo Xiang says: "he no longer turns his eyes to anything else"; on "my movements slow for it": "he makes his hand go gently." Even at the height of his skill, he meets a difficult place with more care, not less.
 ---
@@ -331,7 +331,7 @@ DE: Was the Commander's foot cut off, or was he born with only one? Readings dif
 DE: Guo Xiang says "介 is the name for having one foot cut off," Cheng Xuanying says "介 means the foot was cut off," and Sima Biao, quoted in the Shiwen, says the same: all take the foot as lost to punishment. Why then "Heaven"? Guo Xiang holds that the Commander's knowing could not keep both feet, and "this then is something knowing can do nothing about." Cheng Xuanying says that people know only that "through man his body was maimed" and not that "through Heaven his wisdom was dim," so the maiming too is fate. Lin Xiyi (Song) and Luo Miandao (late Song to early Yuan) still read it as a punishment; Lin remarks that "the cutting of a foot is clearly man's doing, yet he says Heaven, not man", the point being to teach people to accept what comes in hardship.
 DE: Wang Xianqian (Qing) says instead that "the 介 man is so from birth; the 兀 man suffered it from men": the Commander differs from the men with amputated feet in the chapter 德充符, was born with one foot, and "Heaven, not man" is meant literally. The modern scholars Wang Shumin and Fan Gengyan also hold that he was born so.
 DE: Two other readings: Zhao Yifu (Song, quoted by Chu Boxiu) says that the Commander was blind and 介 is the man who led him; Jiao Hong (Ming) says "介 means alone", a spirit that stands by itself.
-DE: Neither Guo, Cheng, nor anyone quoted in the Shiwen says he was born with one foot, and our 白話 follows Guo and Cheng.
+DE: Neither Guo, Cheng, nor anyone quoted in the Shiwen says he was born with one foot, and the 白話 here follows Guo and Cheng.
 C: 成玄英：「假使犯於王憲，致此形殘，亦是天生頑愚，謀身不足」。就算右師是因為犯法被砍了腳，他不懂得保護自己，也還是稟受於天，所以說「非人也」。郭象同樣認為，右師的智識保不住兩隻腳，這就是「知之無所奈何」，屬於命。
 CE: Cheng Xuanying: "Even supposing he broke the king's law and so came to be maimed, that too is because Heaven gave him a dull nature, not equal to looking after himself." Even if the Commander lost his foot as a punishment, his inability to protect himself was itself given by Heaven, hence "not man." Guo Xiang likewise says that the Commander's knowing could not keep both feet, which is "what knowing can do nothing about," and so belongs to fate.
 ---
@@ -361,7 +361,7 @@ D: 本書白話依郭、成。
 DE: Is 樊 a cage for pheasants, or a fenced garden?
 DE: In the Shiwen Li Yi says it is "a fence, that with which one cages pheasants," and Xiang Xiu and Guo Xiang agree. Guo Xiang's note reads "樊 is what one cages pheasants with," and Cheng Xuanying too says "樊中 is a pheasant cage."
 DE: Cui Zhuan, also in the Shiwen, "takes it to mean inside a garden," a fenced park. A cage shuts the bird in completely, while a park keeps it within an enclosure, so the force of the image differs.
-DE: Our 白話 follows Guo and Cheng.
+DE: The 白話 here follows Guo and Cheng.
 C: 郭象：「夫俯仰乎天地之間，逍遙乎自得之場，固養生之妙處也。又何求於入籠而服養哉。」在天地之間自在來去，就是最好的養生，又何必求人把自己關進籠子裡餵養呢。
 CE: Guo Xiang: "To look up and down between heaven and earth, roaming at ease in the place where one is oneself: this surely is the finest spot for nurturing life. Why would one seek to go into a cage and be fed?" Moving freely in the open world is already the best way of nurturing life.
 ---
@@ -380,7 +380,7 @@ DE: Does this line speak of the pheasant in the wild, or in the cage?
 DE: Guo Xiang takes it as in the wild: "the pheasant's spirit grows full and vigorous and its mood brims with ease, and it lets itself go in a clear and open place; all at once it is unaware that the good is good." It is so completely at ease that it forgets even the thought "this is good." Cheng Xuanying agrees: "at this moment, all at once it is unaware that the good is good"; he goes on to say that only when "it has met with the cage and its nature is ill at ease" does it think back to how pleasant its former days were.
 DE: From the Song on, most of the main commentators instead read the line straight on from "in a cage", as about the caged bird. Lu Huiqing (Song, quoted by Chu Boxiu) says "being fed in a cage, even if its spirit becomes vigorous, is not what it holds good"; Lin Xiyi (Song) says that it eats its fill in the cage, and "though the pheasant's spirit seems full of life, in the end it is not happy"; Hanshan Deqing (Ming), Wang Xianqian (Qing: "不善 means not at ease with itself") and the modern scholar Wang Shumin agree. Chu Boxiu (Song) feels that a caged bird could not have a vigorous spirit at all, and would change 神 "spirit" to 形 "body": its body may be sleek, but it is not happy.
 DE: In the first reading 不善 means forgetting that it is good; in the second it means that it really is not good.
-DE: Guo and Cheng agree with each other, the Shiwen records no other view, and our 白話 follows Guo and Cheng.
+DE: Guo and Cheng agree with each other, the Shiwen records no other view, and the 白話 here follows Guo and Cheng.
 C: 郭象：「夫始乎適而未嘗不適者，忘適也。」一直都舒適、從來沒有不舒適，就會連舒適也忘掉。成玄英說這是「至適忘適，至善忘善」。
 CE: Guo Xiang: "One who begins in comfort and is never not comfortable forgets comfort." When ease has never been interrupted, one stops noticing it. Cheng Xuanying puts it: "in utmost comfort one forgets comfort; in utmost good one forgets the good."
 
@@ -434,7 +434,7 @@ DE: Does 其人 "his people / that person" mean the mourners present, or Laozi? 
 DE: Cheng Xuanying takes it as the mourners present: when he first went in, Qin Shi "supposed that those weeping were followers from beyond the bounds of convention; but when he saw that their grief went too far, he knew they were not disciples of Lord Lao." Guo Xiang leaves no note on this line, but further on he traces the excessive grief to Laozi himself. Luo Miandao (late Song to early Yuan) is close to Cheng: "I took the disciples to be true followers of Laozi, and now I see they are not."
 DE: Others take 其人 to be Laozi himself. Lin Xiyi (Song) says "at first I took Laozi for an extraordinary man; now, having come to mourn him, I know he was not one", and Hanshan Deqing (Ming) likewise says that Qin Shi had thought him a man of the Way. Wang Xianqian (Qing) says "it means that the true man does not die": he had thought Laozi was such a deathless true man, and now sees that he was not.
 DE: There is also a textual variant: Chen Jingyuan (Song) records that Wen Ruhai's copy has 至人 "the utmost person" for 其人, and the modern scholars Xi Tong, Wang Shumin, Zhang Mosheng and Chen Guying adopt it, which makes the line say outright that Laozi was not an utmost person.
-DE: Our 白話 follows Cheng Xuanying.
+DE: The 白話 here follows Cheng Xuanying.
 ---
 T: 向吾入而弔焉，有老者哭之，如哭其子，少者哭之，如哭其母。
 Z: ㄒㄧㄤˋ ㄨˊ ㄖㄨˋ ㄦˊ ㄉㄧㄠˋ ㄧㄢ ㄧㄡˇ ㄌㄠˇ ㄓㄜˇ ㄎㄨ ㄓ ㄖㄨˊ ㄎㄨ ㄑㄧˊ ㄗˇ ㄕㄠˋ ㄓㄜˇ ㄎㄨ ㄓ ㄖㄨˊ ㄎㄨ ㄑㄧˊ ㄇㄨˇ
@@ -462,7 +462,7 @@ DE: Guo Xiang faults Laozi: Qin Shi "dislikes that he bestowed kindness ahead of
 DE: Cheng Xuanying says instead: "彼 means the crowd." The sage merely "responds as things stir him" and "expounds for them without waiting to be earnestly begged": these are the words no one asked for. At his death the crowd came of itself to weep: these are the tears no one asked for. For Cheng the sage is not at fault; it is the crowd's "ordinary feeling, clinging and stuck, falsely seeing death and life," that cannot let go.
 DE: From the Song on, most take both the speaking and the weeping as the mourners'. Lin Xiyi (Song) says that Laozi "had something that moved the hearts of his disciples", so that their words and tears came "without their intending it"; Luo Miandao (late Song to early Yuan) also says "會 is like 感 (to move)"; and Hanshan Deqing (Ming) says "there was something in their hearts they could not hold back".
 DE: Wang Xianqian (Qing) explains it differently again: "會 means dealings with people; 言 means praise": in his dealings Laozi did not seek praise, yet people praised him, and did not seek tears, yet people wept.
-DE: Our 白話 follows Cheng Xuanying.
+DE: The 白話 here follows Cheng Xuanying.
 ---
 T: 是遁天倍情，忘其所受，古者謂之遁天之刑。
 Z: ㄕˋ ㄉㄨㄣˋ ㄊㄧㄢ ㄅㄟˋ ㄑㄧㄥˊ ㄨㄤˋ ㄑㄧˊ ㄙㄨㄛˇ ㄕㄡˋ ㄍㄨˇ ㄓㄜˇ ㄨㄟˋ ㄓ ㄉㄨㄣˋ ㄊㄧㄢ ㄓ ㄒㄧㄥˊ
@@ -484,7 +484,7 @@ DE: First, who is blamed. Guo Xiang says: "to move things too deeply and not sto
 DE: Cheng Xuanying openly rebuts this further on: "this note of Zixuan's misses by far" (Zixuan is Guo Xiang's courtesy name), and says that "the punishment of fleeing Heaven belongs to those who grieve and wail; it has nothing to do with Lord Lao." The ones blamed are those whose grief is excessive, not Laozi.
 DE: Later readers stay divided: Lin Xiyi (Song) and Hanshan Deqing (Ming) blame Laozi for not being able to forget feeling, while Luo Miandao (late Song to early Yuan) blames the weeping disciples. Wang Xianqian (Qing) even proposes the opposite: "'fleeing Heaven's punishment' is a phrase of praise; the old explanations are all wrong".
 DE: Next, 倍. Cheng Xuanying says "倍 means to add," to pile on worldly feeling. The Shiwen gives "to add" as well, but also records that "another text has 背," to turn one's back on, so that 倍情 would mean going against what is truly so. Lin Xiyi says "倍 is the same as 背", Luo Miandao says "to go against true feeling", and Hanshan Deqing says "the same as 悖" (to go against); this is what most of the main later commentators choose.
-DE: Our 白話 follows Cheng Xuanying on both points.
+DE: The 白話 here follows Cheng Xuanying on both points.
 C: 成玄英：「哀樂經懷，心靈困苦，有同捶楚，寧非刑戮。」哀樂壓在心上，痛苦得像受鞭打一樣，這就是刑罰，不必等官府來執行。
 CE: Cheng Xuanying: "When grief and joy pass through the breast, the spirit suffers as if beaten with rods; is this not a punishment?" Weighed down by grief and joy, the heart hurts as if whipped; that is already the penalty, with no court needed to carry it out.
 ---
@@ -517,7 +517,7 @@ DE: Is 縣解 "release from hanging" a state of mind reached in life, or is it d
 DE: Guo Xiang says: "if having ties is to be hung up, then having no ties is release from hanging": a heart that is tied to things is suspended, and one without ties is free. Cheng Xuanying says: "to be without death and without life is release from hanging": not being held by life and death, which can be attained while alive.
 DE: But the Shiwen quotes Cui Zhuan: "he takes life as the hanging and death as the release": to live is to be strung up, and only dying lets one down. In the first reading release is a state of mind; in Cui Zhuan's it is death itself.
 DE: Later readers mostly follow the first: Lin Xiyi (Song) says that not even the Lord of Heaven can "tie me down with death and life"; Hanshan Deqing (Ming) says that our nature, bound to the body, is "like a person hanging upside down", and going along with change sets it loose; Wang Xianqian (Qing) says "to still one's feelings and let things run their course is Heaven's release"; and the modern scholar Wang Shumin holds that it covers both living and dying.
-DE: Our 白話 follows Guo and Cheng.
+DE: The 白話 here follows Guo and Cheng.
 C: 郭象：「縣解而性命之情得矣。此養生之要也。」解開了牽繫，性命的真實就都得到了，這正是養生的要點。
 CE: Guo Xiang: "With the release from hanging, the true condition of one's nature and life is attained. This is the essence of nurturing life." Once the ties are undone one has life as it really is, and that is what nurturing life comes down to.
 ---
@@ -546,6 +546,6 @@ DE: The modern scholar Zhu Guiyao holds that 指 stands for 脂 (ㄓ) "fat", the
 DE: Next, 不知其盡. Lin Xiyi, Hanshan Deqing (Ming) and Wang Xianqian (Qing) read it as "the fire never comes to an end": in Wang's words, "the wood has an end, the fire has none", a figure for the body that dies and the spirit that lasts. Wang Shumin reads it this way too.
 DE: But Guo Xiang says "the earlier fire is not the later fire" and "how would the world know that it has ended and been born anew?", and Cheng Xuanying says "the I of yesterday has already ended today": the fire (and the self) of a moment ago has ended and arisen afresh, and people do not notice.
 DE: Luo Miandao and Jiao Hong also read it as a fire that does burn out, while people do not know that it may end at any moment: a figure for the fact that everyone dies.
-DE: Our 白話 follows Guo Xiang on 指, and Guo and Cheng on 不知其盡.
+DE: The 白話 here follows Guo Xiang on 指, and Guo and Cheng on 不知其盡.
 C: 郭象：「心得納養之中，故命續而不絕；明夫養生乃生之所以生也。」添柴使火延續，正如養生使生命延續。成玄英主張把這一句和上面老聃的一段合起來看，說「指窮合於老君」。
 CE: Guo Xiang: "The heart hits the right measure in taking in nourishment, and so life continues and is not cut off; this makes clear that nurturing life is that by which life lives." Feeding the wood keeps the fire going, just as nurturing life keeps life going. Cheng Xuanying holds that this line should be read together with the story of Laozi above: "the 'fingers' passage joins with Lord Lao."

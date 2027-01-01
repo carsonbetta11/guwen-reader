@@ -14,7 +14,7 @@ N: 為天下雞，為天下雞|ㄨㄟˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄒㄧ ㄨㄟˊ �
 N: 恆德|ㄏㄥˊ ㄉㄜˊ|恆久不變的德。王弼、河上公、傅奕、想爾注本作「常德」；「恆」改成「常」，一般認為是避漢文帝劉恆的名字。|The virtue that lasts. Usage: the received texts have 常德; the usual explanation is that 恆, the personal name of Emperor Wen of Han, was avoided.
 N: 离|ㄌㄧˊ|通假：离 → 離。離開；兩個都是。《說文》說「离」是「山神，獸也」，跟離開無關，是借音。兩種整理本都讀作「離」，王弼、河上公、傅奕、想爾注本作「離」。|Loan character: 离 → 離. To leave; both times. Usage: according to the Shuowen 离 is a mountain spirit or beast; it is borrowed for its sound. Both modern editions read 離, as the received texts have.
 N: 復歸|ㄈㄨˋ ㄍㄨㄟ|又回到。|To go back home again.
-N: 嬰|ㄧㄥ|補字：據甲本。甲本作「復歸嬰兒」。「嬰兒」是剛出生的孩子。乙本的缺口約有兩個字寬，下面兩段又都作「復歸於」，所以兩種整理本補「於嬰」兩個字；本書照規則先用甲本。|Supplied from: silk copy A, which has 復歸嬰兒. 嬰兒 is a newborn child. Usage: the gap in copy B has room for about two characters, and the two parallel stanzas have 復歸於, so both modern editions supply 於嬰; by our rule copy A comes first.
+N: 嬰|ㄧㄥ|補字：據甲本。甲本作「復歸嬰兒」。「嬰兒」是剛出生的孩子。乙本的缺口約有兩個字寬，下面兩段又都作「復歸於」，所以兩種整理本補「於嬰」兩個字；本書照規則先用甲本。|Supplied from: silk copy A, which has 復歸嬰兒. 嬰兒 is a newborn child. Usage: the gap in copy B has room for about two characters, and the two parallel stanzas have 復歸於, so both modern editions supply 於嬰; by this book's rule copy A comes first.
 D: 「為天下雞」說的是溪流嗎？
 D: 是溪流：河上公說人守住卑微，「則天下歸之，如水流入深谿也」。王弼說「谿不求物，而物自歸之」，溪流不去求，東西自己流向它。甲本寫「溪」，《莊子．天下》和《淮南子．道應》引作「谿」，下一段的「浴」（谷）也是低處。
 D: 是「什麼」：想爾注本作「奚」，說「奚，何也，亦近要也。知要安精神，即得天下之要」，懂得要點、安定精神，就得到天下的要領。「雞」、「溪」、「奚」都有「奚」這個部分，所以字形不能決定。
@@ -26,7 +26,7 @@ DE: This book follows Wang Bi and Heshang Gong and takes it as a brook.
 C: 王弼說「嬰兒不用智，而合自然之智」。《淮南子．道應》拿趙襄子的故事說明前三句：知伯在酒席上打他的頭，他忍住，後來才打敗知伯。想爾注說「專精無為，道德常不離之，更反為嬰兒」。
 CE: Wang Bi: "A baby does not use cleverness, and is in accord with the cleverness that is so of itself." The Huainanzi, "Responses of the Way", explains the first three lines by the story of Zhao Xiangzi: Zhibo struck him on the head at a feast, he put up with it, and only later defeated Zhibo. The Xiang'er commentary: "Gather the essence and do nothing, and the virtue of the Way never leaves one; one turns back into a baby."
 K: 离。維基文庫作「離」；1980年和2014年整理本都作「离」。帛書照片模糊，今從兩種整理本。「歸」和「兒」，維基文庫和1980年整理本當作缺字，2014年整理本根據圖版上的殘筆讀出。「嬰」據甲本補；帛書這裡的空位容得下兩個字，兩種整理本都補「於嬰」。
-KE: Readings: 离. Wikisource has 離; the 1980 and 2014 editions both have 离. The silk photograph is blurred, and we follow the two editions. 歸 and 兒: Wikisource and the 1980 edition treat them as lost; the 2014 edition reads them from traces on the plate. 嬰 is supplied from copy A; the gap on the silk has room for two characters, and both editions supply 於嬰.
+KE: Readings: 离. Wikisource has 離; the 1980 and 2014 editions both have 离. The silk photograph is blurred, and this book follows the two editions. 歸 and 兒: Wikisource and the 1980 edition treat them as lost; the 2014 edition reads them from traces on the plate. 嬰 is supplied from copy A; the gap on the silk has room for two characters, and both editions supply 於嬰.
 
 @p2
 T: 〔知〕亓白，=守亓辱，/為天下浴。/為天下浴，=恆德乃足。/恆德乃足，=復歸於樸。
@@ -78,7 +78,7 @@ E: When the unworked wood is broken up, it turns into vessels; when the sage is 
 N: 樸|ㄆㄨˊ|沒有加工過的木材，接上文的「復歸於樸」。|Unworked wood; it takes up 復歸於樸 above.
 N: 器|ㄑㄧˋ|器物，做成了、各有用途的東西。河上公：「器，用也。」司馬光拿來比喻人才，「各有所能」。|Vessels, things made for a use. Usage: Sima Guang (Song) takes them as a figure for people of ability.
 N: 𦔻|ㄕㄥˋ|異體字：𦔻 → 聖。「𦔻人」就是聖人。|Variant form: 𦔻 → 聖. 𦔻人 is the sage.
-N: 用|ㄩㄥˋ|任用，這裡理解為被任用。王弼、河上公、傅奕本作「用之」，見爭議說明。|To use; here we understand "to be used, employed". Usage: the Wang Bi, Heshang Gong and Fu Yi texts have 用之 "use it"; see the dispute note.
+N: 用|ㄩㄥˋ|任用，這裡理解為被任用。王弼、河上公、傅奕本作「用之」，見爭議說明。|To use; understood here as "to be used, employed". Usage: the Wang Bi, Heshang Gong and Fu Yi texts have 用之 "use it"; see the dispute note.
 N: 官長|ㄍㄨㄢ ㄓㄤˇ|百官的首長。「長」讀ㄓㄤˇ；陸德明音「丁丈反」。|Chief of the officers. Usage: 長 is read ㄓㄤˇ.
 N: 夫|ㄈㄨˊ|句首語氣詞，引出一段議論。甲本也作「夫」；王弼、河上公本作「故」，想爾注本作「是以」，傅奕本沒有。|A particle that opens a statement. Usage: copy A also has it; the Wang Bi and Heshang Gong texts have 故, the Xiang'er text 是以, Fu Yi's nothing.
 N: 制|ㄓˋ|裁製、切割木料，也有管理的意思，這裡兩面都說得通。|To cut to shape; also to control, govern. Usage: both senses fit here.

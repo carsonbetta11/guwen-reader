@@ -49,7 +49,7 @@ DE: Heshang Gong takes the second as a real denial too, and finds a cause in it:
 DE: Han Feizi speaks of harm in both directions. Ghosts haunt people and make them ill: that is ghosts hurting people. People drive the ghosts out: that is people hurting ghosts. When the people break the law they hurt those above, and when those above punish they hurt the people. If the people do not break the law, those above do not punish, and so "the sage does not hurt the people either".
 DE: This book follows Wang Bi, because 亦 "also" adds one more case of the same thing.
 K: 𦔻人。維基文庫和1980年整理本都當作缺字；2014年整理本據殘片讀出，是乙本自己的文字。今照印。
-KE: Reading: 𦔻人. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from a loose fragment. We print it.
+KE: Reading: 𦔻人. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from a loose fragment. This book prints it.
 
 ---
 T: 夫兩不相傷，~故德交歸焉。
@@ -73,6 +73,6 @@ DE: Han Feizi finds two pairs: "those above do no harm to the people and the peo
 DE: For Wang Bi the two are the spirits and the sage: "the spirits do not hurt people, and the sage does not hurt people either"; "and so it says that the two do no hurt". The virtue comes back to the Way: "Spirits and sage are at one with the Way, and together come home to it."
 DE: Heshang Gong says "ghosts and sage both alike do not hurt each other", and adds that people have their place in the light and the spirits theirs in the dark; people keep their lives whole and ghosts their spirit, "and so virtue comes home on both sides": both gain.
 DE: Yan Zun says "the spirits send down their bounty and the sage lets kindness flow", and it goes to the ten thousand things.
-DE: For "the two" this book follows Wang Bi, since the lines before have just named these two, the spirits and the sage. To whom the virtue comes the text leaves at 焉 "there", and so do our translations.
+DE: For "the two" this book follows Wang Bi, since the lines before have just named these two, the spirits and the sage. To whom the virtue comes the text leaves at 焉 "there", and so do this book's translations.
 K: 不。維基文庫和1980年整理本都當作缺字；2014年整理本據圖版上的殘筆讀出，是乙本自己的文字。今照印。
-KE: Reading: 不. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from traces of ink on the plate. We print it.
+KE: Reading: 不. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from traces of ink on the plate. This book prints it.

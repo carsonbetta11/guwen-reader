@@ -29,11 +29,11 @@ D: 後來的注家也沒有定論：明代憨山德清《莊子內篇註》仍�
 D: 清代姚鼐換了一個角度，認為衛君只是「託詞，以指時王糜爛其民者」（王先謙《莊子集解》引），借他來說當時殘害百姓的君主。
 D: 這是寓言，哪一說都不影響道理；白話只作「衛國的國君」。
 DE: Is the "lord of Wei" Duke Zhuang, Duke Chu, or only a pretext?
-DE: The Shiwen quotes Sima Biao: "Duke Zhuang of Wei, Kuaikui," and Cheng Xuanying also says "this is Kuaikui, the son of Duke Ling" (the name is miswritten in our copy of the commentary edition).
+DE: The Shiwen quotes Sima Biao: "Duke Zhuang of Wei, Kuaikui," and Cheng Xuanying also says "this is Kuaikui, the son of Duke Ling" (the name is miswritten in the copy of the commentary edition used here).
 DE: Lu Deming, the author of the Shiwen, objects: by the Zuozhuan, Duke Zhuang did not return to take the throne until the winter of the fifteenth year of Duke Ai of Lu, and "by that time Yan Hui was already dead, so it cannot be Duke Zhuang; it is probably Zhe, Duke Chu."
 DE: Later commentators did not settle it either: the Ming monk Hanshan Deqing still says Kuaikui, while Luo Miandao (late Song to early Yuan) takes him to be Duke Chu.
 DE: The Qing scholar Yao Nai (quoted by Wang Xianqian) sees it differently: the lord of Wei is "a pretext, pointing to the kings of the day who crushed their people."
-DE: The story is a parable and the point is the same whichever view one takes; our 白話 says only "the lord of Wei".
+DE: The story is a parable and the point is the same whichever view one takes; the 白話 here says only "the lord of Wei".
 ---
 T: 輕用民死，死者以國量乎澤，若蕉，民其無如矣。
 Z: ㄑㄧㄥ ㄩㄥˋ ㄇㄧㄣˊ ㄙˇ ㄙˇ ㄓㄜˇ ㄧˇ ㄍㄨㄛˊ ㄌㄧㄤˋ ㄏㄨ ㄗㄜˊ ㄖㄨㄛˋ ㄐㄧㄠ ㄇㄧㄣˊ ㄑㄧˊ ㄨˊ ㄖㄨˊ ㄧˇ
@@ -59,7 +59,7 @@ DE: Later readings diverge further. The Song scholar Lin Xiyi keeps the sense "h
 DE: The Song scholar Zhao Yifu (quoted by Chu Boxiu) says "corpses piled level with the marsh; the marsh is the measure": the dead are enough to fill the great marsh.
 DE: The Qing scholar Guo Songtao (quoted by Guo Qingfan) says Xiang Xiu and Cui Zhuan are both wrong and that "蕉 is interchangeable with 焦," scorched: like a marsh dried up and swept by fire; Wang Xianqian likewise explains "as cruel as setting it ablaze with a fierce fire."
 DE: The modern scholar Chen Guying pictures dried plantain leaves.
-DE: Our 白話 follows Guo Xiang and Cheng Xuanying.
+DE: The 白話 here follows Guo Xiang and Cheng Xuanying.
 ---
 T: 回嘗聞之夫子曰：『治國去之，亂國就之，醫門多疾。』願以所聞思其則，庶幾其國有瘳乎？」
 Z: ㄏㄨㄟˊ ㄔㄤˊ ㄨㄣˊ ㄓ ㄈㄨ ㄗˇ ㄩㄝ ㄓˋ ㄍㄨㄛˊ ㄑㄩˋ ㄓ ㄌㄨㄢˋ ㄍㄨㄛˊ ㄐㄧㄡˋ ㄓ ㄧ ㄇㄣˊ ㄉㄨㄛ ㄐㄧˊ ㄩㄢˋ ㄧˇ ㄙㄨㄛˇ ㄨㄣˊ ㄙ ㄑㄧˊ ㄗㄜˊ ㄕㄨˋ ㄐㄧ ㄑㄧˊ ㄍㄨㄛˊ ㄧㄡˇ ㄔㄡ ㄏㄨ
@@ -81,7 +81,7 @@ DE: There are two questions: where the phrase ends, and who is to do the thinkin
 DE: The Shiwen ends the phrase at 則 and quotes Cui Zhuan and Li Yi: "則 means method": Yan Hui will work out a method from what he has heard.
 DE: The Song Daoist Chen Jingyuan, in his list of variants (quoted in the collation notes to Guo Qingfan's edition), records that the Li family text of Jiangnan has two more characters, 所行 "what to do," after 其, with 則 going to the next phrase: "I wish to think over, from what I have heard, what should be done; then perhaps the state may be healed."
 DE: The Song scholar Lin Xiyi changes no characters but changes the subject: Yan Hui will tell the lord of Wei what he has heard and "make him think on its rules and know to repent."
-DE: Our text and 白話 follow the Shiwen's division.
+DE: The text and 白話 here follow the Shiwen's division.
 C: 成玄英：「譬彼醫門，多能救疾，方玆賢士，必能拯難」。顏回把自己比作醫生，要去醫治衛國；下文孔子說的正是這個醫生自己還沒有準備好。
 CE: Cheng Xuanying: "It is like the physician's gate, where many illnesses can be cured; so too the worthy man is sure to be able to rescue those in trouble." Yan Hui sees himself as the doctor going to heal Wei; what follows is Confucius's reply that this doctor is not yet ready.
 ---
@@ -150,7 +150,7 @@ DE: First, 盡行. Guo Xiang says: "Only after fame and cleverness are sent away
 DE: Later commentators fall into the same two camps: the Song scholar Lin Xiyi says "these things may not be fully put into practice, meaning that practising them is sure to bring disaster," close to Cheng Xuanying; the Qing scholar Wang Xianqian says they are "not the way to exhaust the art of moving through the world," close to Guo Xiang.
 DE: Next, 相軋. Cheng Xuanying has 軋 and explains it as "to injure"; the Shiwen's text has 札, for which it quotes Li Yi, "to break," and Cui Zhuan, "to cut off early." Cui also records: "some texts have 禮, to treat each other as guests with ceremony," and with that variant the phrase would mean dealing with each other politely.
 DE: As for the variants 札 and 禮, the Qing scholar Guo Qingfan argues that 禮 is only a copying error, since 札 and 礼 (a form of 禮) look alike; on his view the reading "treating each other with ceremony" is not reliable.
-DE: We follow Guo Xiang on 盡行 and Cheng Xuanying on 軋.
+DE: This book follows Guo Xiang on 盡行 and Cheng Xuanying on 軋.
 C: 郭象：「名起則相軋，知用則爭興」。名聲一出現，人就互相傾軋；智巧一使用，爭端就興起。
 CE: Guo Xiang: "When fame arises people crush one another; when cleverness is used contention begins." As soon as there is fame, people push one another down; as soon as cleverness is used, quarrels start.
 ---
@@ -182,7 +182,7 @@ D: 本書依郭象、成玄英和《釋文》的讀音。
 DE: Does 人惡有其美 say that people hate you for having fine qualities, or that you use another's badness to sell your own?
 DE: Guo Xiang's and Cheng Xuanying's text has 有 "to have", and the Shiwen reads 惡 as ㄨˋ, "to hate": people hate you for having fine qualities. Guo Xiang says the ruler "will think that Hui wants to run others down in order to make himself complete." Among those who keep the text, the Song scholar Lin Xiyi says "people will surely hate you, saying that you boast of having this fine quality yourself," and the Qing scholar Wang Xianqian reads it the same way.
 DE: But the Shiwen also records: "in Cui's text 有 is written 育, explained as 'to sell'." The sense then becomes showing off, "selling", one's own fine qualities. On this basis the Qing scholar Yu Yue (quoted by Guo Qingfan) argues that "有 is a mistake for 育" and that "beauty and ugliness are set against each other," so 惡 is read ㄜˋ, "bad": "using another's badness to sell one's own goodness."
-DE: We follow Guo Xiang, Cheng Xuanying and the Shiwen's reading.
+DE: This book follows Guo Xiang, Cheng Xuanying and the Shiwen's reading.
 C: 郭象：「夫投人夜光，鮮不按劍者，未達故也。」把夜明珠突然丟給人，很少有人不按住劍柄的，因為他不明白你的用意。
 CE: Guo Xiang: "Throw a night-shining pearl at someone, and few will not put their hand to their sword, because they do not understand." If a night-shining pearl is suddenly thrown at people, few will not grip their sword-hilt, because they do not know what you mean by it.
 ---
@@ -230,7 +230,7 @@ DE: Guo Xiang ends the phrase at 無詔 (as the Shiwen also marks), saying: "You
 DE: Cui Zhuan's text has 詻 instead of 詔 (the Shiwen quotes him: "to strike against is called 詻"), and he "ends the phrase after 若唯無詻王公": "unless you never clash with the lord, he is sure to ride over you…". He also writes 接 "to connect" for 捷 "quick", explaining it as drawing the talk on and on.
 DE: Two more readings came later. The Song scholar Lin Xiyi says "詔 means to summon": the lord of Wei has not summoned you, you go of your own accord, and so he is sure to use his position against you; the Ming monk Hanshan Deqing explains it the same way.
 DE: The Ming scholar Jiao Hong divides after 王公 as Cui Zhuan does, but keeps 詔 in the sense "to tell": "unless you tell the lord nothing at all…".
-DE: We follow Guo Xiang and Cheng Xuanying.
+DE: This book follows Guo Xiang and Cheng Xuanying.
 C: 成玄英：「汝若至衛，唯當默然爾不言，若有箴規，必遭戮辱。」
 CE: Cheng Xuanying: "If you go to Wei, you should only keep silent and not speak; if you offer any admonition, you are sure to meet with execution or disgrace."
 ---
@@ -297,7 +297,7 @@ D: 前文說「德蕩乎名」，孔子正在勸顏回不要求名，兩種讀�
 DE: Who is it that "loved fame": Jie and Zhou, or Guan Longfeng and Bigan?
 DE: Cheng Xuanying says the two tyrants, Jie and Zhou: they "still laid claim to a good name" and could not bear a minister's reputation; Guo Xiang also explains from the ruler's side, who "does not want his minister to have a name that surpasses his lord's."
 DE: The Song scholar Lin Xiyi, however, says "all this was the fault of loving fame," and the Ming monk Hanshan Deqing is more explicit: "these two men loved fame, and by cultivating themselves went against their rulers": it was Guan Longfeng and Bigan who loved fame and so brought death on themselves. The Qing scholar Wang Xianqian reads it this way too. Yet Su Yu, quoted in Wang's own book, says that Jie and Zhou "were also lovers of fame," returning to Cheng's side.
-DE: Confucius has just said that virtue is lost through fame and is warning Yan Hui against it, so both readings fit. We follow Guo Xiang and Cheng Xuanying.
+DE: Confucius has just said that virtue is lost through fame and is warning Yan Hui against it, so both readings fit. This book follows Guo Xiang and Cheng Xuanying.
 C: 成玄英說桀紂「不自揣量，猶責令譽，故因賢臣之修飾，肆其鴆毒」：暴君自己也想要美名，臣子的修養反而成了被害的理由。
 CE: Cheng Xuanying says that Jie and Zhou "did not take their own measure and still demanded a fine reputation; so they seized on their worthy ministers' self-cultivation and let loose their poison." The tyrants too wanted a good name, and so the ministers' virtue became the reason for their death.
 ---
@@ -318,7 +318,7 @@ B: 他們不停地用兵，無止境地貪求實利，這些都是追求名與�
 E: They never stopped using arms and never ceased grasping for gain: all of them were seekers of name and gain. Have you alone not heard of this?
 N: 實|ㄕˊ|實利，財物土地等實際的好處。成疏：「豈唯責求實利，亦乃規覓虛名」。|Substance, that is, material gain; paired with 名 "name, fame".
 N: 其|ㄑㄧˊ|指那三國的君主（成疏）。明代憨山德清認為是指堯和禹，見爭議說明。|Their. Usage: Cheng Xuanying refers it to the three rulers; Hanshan Deqing (Ming) refers it to Yao and Yu; see the dispute note.
-N: 而獨|ㄦˊ ㄉㄨˊ|通假：而 → 爾。「而」＝你，讀ㄦˊ；「獨」＝難道、偏偏。成疏：「汝獨不聞也」，用「汝」換掉「而」。這裡依成疏，把這句連上文讀。|Loan character: 而 → 爾. You alone; 而 = "you". Usage: Cheng Xuanying puts 汝 in its place; we follow him in joining this question to what comes before.
+N: 而獨|ㄦˊ ㄉㄨˊ|通假：而 → 爾。「而」＝你，讀ㄦˊ；「獨」＝難道、偏偏。成疏：「汝獨不聞也」，用「汝」換掉「而」。這裡依成疏，把這句連上文讀。|Loan character: 而 → 爾. You alone; 而 = "you". Usage: Cheng Xuanying puts 汝 in its place; this book follows him in joining this question to what comes before.
 D: 「其」是三國的君主，還是堯和禹？
 D: 成玄英說是叢支、胥敖、有扈三國的君主，他們不停用兵、貪求名利，所以被滅；宋代林希逸《莊子口義》、清代王先謙《莊子集解》都相同。
 D: 明代憨山德清《莊子內篇註》卻認為說的是堯和禹：「二聖自以為仁，將除暴救民，是皆求為仁之實無已，故用兵不止」，連聖王也不免為了求名求實而殺戮。
@@ -328,7 +328,7 @@ DE: Does "they" mean the rulers of the three states, or Yao and Yu?
 DE: Cheng Xuanying says the rulers of the three states, Congzhi, Xu'ao and Youhu, who made war without end out of greed for fame and gain and so were destroyed; the Song scholar Lin Xiyi and the Qing scholar Wang Xianqian agree.
 DE: The Ming monk Hanshan Deqing instead takes it as Yao and Yu: "the two sages thought themselves humane and set out to remove violence and save the people; both were seeking the reality of humaneness without end, and so they made war without cease": even sage kings could not avoid killing for the sake of name and substance.
 DE: The Qing scholar Su Yu (quoted by Wang Xianqian) stands between: the three states made war for gain, and when Yao and Yu destroyed them, that "was also not without a seeking of gain."
-DE: We follow Guo Xiang and Cheng Xuanying: the three rulers.
+DE: This book follows Guo Xiang and Cheng Xuanying: the three rulers.
 C: 郭象：「夫暴君非徒求恣其欲，乃復求名，但所求者非其道耳。」暴君不只要滿足欲望，也要名聲，只是求的方法不對。
 CE: Guo Xiang: "Tyrants do not only seek to indulge their desires; they seek fame as well. It is only that the way they seek it is not the right one." They want a good name as well as their pleasures; only their way of getting it is wrong.
 ---
@@ -351,7 +351,7 @@ DE: Are 名實者 people greedy for fame and gain, name and substance themselves
 DE: Guo Xiang and Cheng Xuanying take 名實者 as people greedy for fame and gain: even Yao and Yu could not transform them and had to use force. The Song scholar Lin Xiyi also says "people who seek fame and their own profit," but he reads 勝 as ㄕㄥ, "to bear": the sages could not put up with them.
 DE: The Ming monk Hanshan Deqing takes name and substance themselves: "even the two sages could not manage to have both name and substance whole," let alone Yan Hui.
 DE: The Qing scholar Wang Xianqian takes it as the ruler, who "holds the name of high position and the substance of power," so that even a sage serving as his minister cannot help giving way.
-DE: Our 白話 follows Guo Xiang and Cheng Xuanying, with 勝 read ㄕㄥˋ.
+DE: The 白話 here follows Guo Xiang and Cheng Xuanying, with 勝 read ㄕㄥˋ.
 C: 郭象：「而汝乃欲空手而往，化之以道哉？」堯、禹尚且要用兵，你卻想空著手去感化他嗎？
 CE: Guo Xiang: "And yet you want to go empty-handed and change him with the Way?" Even Yao and Yu had to use armies.
 ---
@@ -381,7 +381,7 @@ D: 本書依郭象、成玄英。
 DE: Do these lines describe the lord of Wei, or Yan Hui?
 DE: Guo Xiang says "the lord of Wei's overbearing yang nature swells within and is greatly displayed without," and Cheng Xuanying agrees; the Song scholar Lin Xiyi and the Qing scholar Wang Xianqian also refer it to the ruler, and this is how most commentators read it.
 DE: The Song scholars Lü Huiqing and Chen Xiangdao (quoted by Chu Boxiu) hold instead that Confucius is criticising the plan Yan Hui has just put forward, to be "upright and empty, striving and one." Chen says that this is precisely "to take yang as one's fullness": someone filled with forceful energy is not truly empty. Lü also says that such emptiness and oneness are not complete, but are "pride filling the inside and showing on the outside." On this reading it is also Yan Hui who, in what follows, presses others down and fails even in small virtue.
-DE: We follow Guo Xiang and Cheng Xuanying.
+DE: This book follows Guo Xiang and Cheng Xuanying.
 C: 郭象：「言衛君亢陽之性充張於內而甚揚於外，強禦之至也。」剛猛的氣性裡外都是，強橫到了極點，所以平常人都不敢違抗他。
 CE: Guo Xiang: "This says that the lord of Wei's overbearing yang nature swells within and is greatly displayed without; he is violent in the extreme." His forcefulness fills him inside and out, and so ordinary people dare not go against him.
 ---
@@ -410,7 +410,7 @@ D: 本書白話依郭象、成玄英。
 DE: Who "agrees outwardly and does not criticise inwardly", Yan Hui or the lord of Wei?
 DE: Guo Xiang says it is Yan Hui's own plan of being "upright and empty, striving and one": going along on the surface and not daring to criticise within. The Song scholar Lin Xiyi also refers it to Yan Hui, but explains the second half as "claiming that within I have nothing to be faulted for."
 DE: The Qing scholars Xuan Ying and Yao Nai (quoted by Wang Xianqian) refer it to the lord of Wei: Xuan Ying says "outwardly he agrees, but inwardly he has no mind to accuse himself"; Yao Nai says "訾 means to weigh": he hears a gentleman's words without open objection but does not weigh their meaning. On this reading all three phrases describe the ruler's stubbornness.
-DE: Our 白話 follows Guo Xiang and Cheng Xuanying.
+DE: The 白話 here follows Guo Xiang and Cheng Xuanying.
 C: 郭象：「外合而內不訾，即向之端虛而勉一耳，言此未足以化之。」依郭象、成玄英，「執而不化」說的是衛君，「外合而內不訾」說的是顏回那套「端虛勉一」的辦法。
 CE: Guo Xiang: "'Agreeing outwardly and inwardly finding no fault' is just the 'upright and empty, diligent and of one mind' of before; it says this is not enough to change him." In Guo Xiang's and Cheng Xuanying's reading, the one who holds fast is the lord of Wei, while the outward agreement is Yan Hui's plan.
 ---
@@ -482,7 +482,7 @@ D: 本書標點和白話依郭象、成玄英。
 DE: Does the phrase end at 其言雖教, or at 其言雖教謫之?
 DE: Guo Xiang's note, "although it is common teaching, it truly carries the intent of indirect reproof," and Cheng Xuanying's, "the words of remonstrance, although they have the form of teaching, in their intent truly have a mind to reproach," both read 其言雖教，謫之實也: teaching on the surface, reproof in substance. The Song scholar Lin Xiyi, Luo Miandao (late Song to early Yuan) and the Qing scholar Wang Xianqian also follow Guo Xiang; Wang says "though it is ancient teaching, it has the substance of reproof."
 DE: The Wikisource base text is punctuated 其言雖教謫之，實也古之有也, another division: "though the words teach and reproach, in truth they existed in antiquity." The characters are the same; the emphasis shifts a little. The Ming monk Hanshan Deqing also joins 教謫, saying "though the words reproach and state plainly right and wrong, all that is said is true, being the words of the ancients," so that 實 means "true."
-DE: Our punctuation and 白話 follow Guo Xiang and Cheng Xuanying.
+DE: The punctuation and 白話 here follow Guo Xiang and Cheng Xuanying.
 ---
 T: 若然者，雖直，不為病，是之謂與古為徒。若是，則可乎？」
 Z: ㄖㄨㄛˋ ㄖㄢˊ ㄓㄜˇ ㄙㄨㄟ ㄓˊ ㄅㄨˋ ㄨㄟˊ ㄅㄧㄥˋ ㄕˋ ㄓ ㄨㄟˋ ㄩˇ ㄍㄨˇ ㄨㄟˊ ㄊㄨˊ ㄖㄨㄛˋ ㄕˋ ㄗㄜˊ ㄎㄜˇ ㄏㄨ
@@ -515,7 +515,7 @@ DE: Next, 諜. Cheng Xuanying explains it as "ordered; fitting"; the Shiwen quot
 DE: Those who read 太多政法而不諜 without a pause include the Song scholar Lin Xiyi: "政 means affairs, 法 means methods"; there are too many methods, and in the end they are "not secure," which follows Li Yi on 諜; the Ming monk Hanshan Deqing reads the same way and says "諜 is like secure, sound."
 DE: The Qing scholar Yu Yue (quoted by Guo Qingfan) insists that "the phrase ends at 政" and that "法而不諜 is a phrase of four characters," and from a parallel in the Lie Yukou chapter explains 諜 as "fawning": your way is lawful and does not flatter.
 DE: Luo Miandao (late Song to early Yuan) keeps the sense "spy." Some current annotated editions also gloss 諜 as "sound, secure."
-DE: Our punctuation and 白話 follow Cheng Xuanying, which also agrees with Guo Xiang's "it does not merge with the matter."
+DE: The punctuation and 白話 here follow Cheng Xuanying, which also agrees with Guo Xiang's "it does not merge with the matter."
 C: 郭象：「雖未弘大，亦且不見咎責。」
 CE: Guo Xiang: "Although it is not broad and great, still it will not meet with blame."
 ---
@@ -560,7 +560,7 @@ DE: Cheng Xuanying cites the Erya, "in summer it is called 皓天," the bright s
 DE: The Shiwen quotes Xiang Xiu: "暤天 is what is so of itself," and the line would then mean that one who takes it lightly is out of accord with nature.
 DE: Guo Xiang says only, "to think that deliberate doing is easy: I have not seen it to be fitting," and does not explain the phrase.
 DE: Later readers mostly drop the summer sky and take 天 as Heaven or natural principle: the Song scholar Lin Xiyi says that once the thought of taking it lightly arises, "the intent of bright Heaven is not pleased"; the Qing scholar Wang Xianqian says "it does not agree with the natural principle of emptiness and whiteness," close to Xiang Xiu; and Su Yu (quoted by Wang) says "whoever takes it lightly is still taking his own mind as teacher; he loses the original mind, and this is called going against Heaven."
-DE: Our 白話 follows Cheng Xuanying.
+DE: The 白話 here follows Cheng Xuanying.
 C: 成玄英：「但能虛忘，吾當告汝，必其有心為作，便乖心齋之妙。」要先放下「想要做到」的心，才能談心齋。
 CE: Cheng Xuanying: "If only you can be empty and forget, I will tell you; but if you insist on doing it with a set mind, you go against the wonder of the fasting of the mind." The wish to achieve something must be put down first.
 ---
@@ -605,7 +605,7 @@ DE: Cheng Xuanying reads the text as it stands and hears an instruction in it: h
 DE: The Song scholars Chen Xiangdao (quoted in the same book) and Lin Xiyi take it as describing limits. Chen says that hearing only "reaches the end of what the ear hears" and the mind only "reaches the end of what the mind matches"; Lin says "if one listens with the ears, it stops at the ears and does not enter the mind," and if one listens with the mind, outer things "tally with me," so self and thing still stand opposed.
 DE: The Qing scholar Yu Yue (quoted by Guo Qingfan) would emend: the text "should be 耳止於聽; the order was reversed in copying." On his view it explains why one should not listen with the ear: the function of the ear stops at hearing, and that of the mind stops at matching things. He adds that Guo Xiang was wrong to read 符氣 together.
 DE: As for 符, Luo Miandao (late Song to early Yuan) explains it as "one's nature" and the Ming monk Hanshan Deqing as "the mind merging with principle," both different from "matching outer things."
-DE: We keep the transmitted text, and our 白話 takes the two phrases as stating the limits of ear and mind.
+DE: This book keeps the transmitted text, and the 白話 here takes the two phrases as stating the limits of ear and mind.
 C: 郭象：「遺耳目，去心意，而付氣性之自得，此虛以待物者也」。成玄英的讀法稍帶修養的意思：聽覺要止住，心也要「不復與境相符」。
 CE: Guo Xiang: "Leave the ears and eyes, put away the mind and its intentions, and hand things over to the self-attaining of one's qi and nature; this is being empty in order to wait upon things." Cheng Xuanying hears an instruction as well: hearing should come to rest, and the mind should "no longer match itself to its objects."
 ---
@@ -635,7 +635,7 @@ DE: Does the phrase end at 使, or at 實?
 DE: At 未始得使 the Shiwen notes: "The phrase ends here; Cui reads on to 實 and ends the phrase there." In the usual reading (Guo Xiang: "Before he used the fasting of the mind, he had his own self") it is 回之未始得使，實自回也: before I could use it, there truly was a Hui. Cheng Xuanying's "he still held that Yan Hui really existed" takes 實 with what follows.
 DE: Cui Zhuan pauses only after 實, giving 回之未始得使實，自回也, roughly "before I had really got to use it, I was Hui."
 DE: Later commentators mostly divide as Guo Xiang does but explain 使 differently: the Song scholar Lin Xiyi says "得使 means to receive instruction," as does the Qing scholar Wang Xianqian; the Ming scholar Jiao Hong links it with 為人使 and 為天使 below and says "what cannot move as one wishes is having a self," so that 使 means directing oneself.
-DE: We follow Guo Xiang and Cheng Xuanying.
+DE: This book follows Guo Xiang and Cheng Xuanying.
 C: 成玄英：「既得夫子之教，使其人以虛齋，遂能物我洞忘」。物與我都忘了，正可與〈齊物論〉的「吾喪我」對看。
 CE: Cheng Xuanying: "Having received the Master's teaching and practised the empty fast, he can then utterly forget both things and self." Compare "I lost myself" in chapter 2.
 ---
@@ -659,7 +659,7 @@ DE: Cheng Xuanying explains 樊 as the hedge around the lord of Wei and 無感�
 DE: Luo Miandao (late Song to early Yuan) says "the figure is a bird; Wei makes its state a cage," and one should not stir up the ruler's blazing reputation.
 DE: The Song scholar Lin Xiyi widens it to the whole human world: "life in the world is like being in a cage; if you can go in and roam there without being moved by empty fame," so the one who is not moved is Yan Hui himself.
 DE: The Ming monk Hanshan Deqing also explains 樊 as "the net of the world," but for him 無感其名 is still about moving others: do not use cleverness to move people and so win a name. As Lin and Hanshan read it, Confucius is teaching not only how to go to Wei but how to roam freely in the world.
-DE: Our 白話 follows Cheng Xuanying.
+DE: The 白話 here follows Cheng Xuanying.
 C: 郭象：「譬之宮商，應而無心，故曰鳴也。」（「宮」今本誤作「官」。）像樂器一樣，敲了就響，不敲就靜，不勉強對方。
 CE: Guo Xiang: "It is like the musical notes: they respond with no mind of their own, and so it is called sounding." Like an instrument, one sounds when struck and is silent when not, forcing nothing.
 ---
@@ -686,7 +686,7 @@ DE: The Shiwen notes: "毒 is read as written, 'to govern'; Cui's text has 每, 
 DE: Later readers offer more explanations of 毒. The Song scholar Lin Xiyi says "毒 is the taste of medicine": leaving no smell or taste, one leaves no trace. The Ming monk Hanshan Deqing and the Qing scholar Xuan Ying also think of medicine; Xuan Ying says "open no crack, give out no drug" (quoted by Wang Xianqian).
 DE: The Qing scholar Li Zhen (quoted by Guo Qingfan) argues that 門 and 毒 should be things of the same kind and says "毒 is borrowed for 壔" (read ㄉㄠˇ), an earthen lookout platform for defence; Wang Xianqian agrees: "no gate, no platform: it means giving others nothing to spy out or point at."
 DE: Some current annotated editions read 毒 as 竇 (ㄉㄡˋ, "opening"), a thing of the same kind as a gate; this book could not trace who first proposed that.
-DE: We follow Guo Xiang and Cheng Xuanying: set up no gate, impose no cure.
+DE: This book follows Guo Xiang and Cheng Xuanying: set up no gate, impose no cure.
 C: 郭象：「體至一之宅而會乎必然之符也。」成玄英：「不得止而應之，機感冥會，非預謀也。」事情來了自然回應，不是事先計畫好的。
 CE: Guo Xiang: "He embodies the dwelling of perfect oneness and meets with the tally of what must be so." Cheng Xuanying: "He responds because it cannot be stopped; stirring and response meet in the dark, not by planning beforehand." When something comes, one responds naturally; nothing is planned in advance.
 ---
@@ -705,7 +705,7 @@ DE: Is the line divided 絕迹易，無行地難, or 絕迹易無，行地難?
 DE: Guo Xiang reads 絕迹易，無行地難: "Not walking is easy; to want to walk and yet not tread the ground is impossible," and the Shiwen says that "Xiang Xiu and Cui Zhuan both join 無 to the following phrase," as he does.
 DE: Lu Deming himself, however, marks the end of the phrase after 絕迹易無, giving 絕迹易無，行地難: tracks are easy to do away with, but walking on the ground (and leaving none) is hard. In both, walking is an image for living in the world.
 DE: Later commentators mostly follow Guo Xiang; the Qing scholar Lu Wenchao even says of Lu Deming's division, "this reading is badly mistaken" (quoted by Guo Qingfan). But the point of the image shifts. The Song scholar Lin Xiyi says "if one did nothing at all, that would be easy"; the hard thing is to be without contrivance and yet leave nothing undone. The Ming monk Hanshan Deqing says: "to flee people and cut off the world is still easy; only to pass through the world without a set mind and leave no trace is hard."
-DE: We follow Guo Xiang, Xiang Xiu and Cui Zhuan.
+DE: This book follows Guo Xiang, Xiang Xiu and Cui Zhuan.
 C: 郭象：「無為則易，欲為而不傷性，不可得也。」離開人間、什麼都不做並不難；難的是在人間做事，卻不傷害本性。
 CE: Guo Xiang: "To do nothing is easy; to want to do and yet not harm one's nature cannot be had." To leave the world and do nothing is not hard; what is hard is to act within it without doing harm to what one is.
 ---
@@ -732,7 +732,7 @@ D: 本書白話照字面翻譯，注疏採郭象。
 DE: Do "you have not heard of flying without wings" and "knowing without wisdom" deny such a thing, or point to a real attainment?
 DE: Guo Xiang says "one must have the means before one can do the thing": without wings there is no flying, and without the perfectly empty mind there is no transforming others; both phrases say it cannot be done.
 DE: The Song scholar Lin Xiyi holds that wingless flight is a real attainment: "to fly without wings is to be swift without hurrying and to arrive without going; this is what is called spirit"; people have heard only of knowing by cleverness, not of "the knowing of not-knowing," which is "the wonder of reaching the Way." The Ming monk Hanshan Deqing also says "the sage knows by not knowing," and the Qing scholar Xuan Ying says "moving by spirit, illumining by stillness" (quoted by Wang Xianqian). Read this way, the lines point straight at the fasting of the mind.
-DE: Our 白話 translates literally, and the commentary note gives Guo Xiang.
+DE: The 白話 here translates literally, and the commentary note gives Guo Xiang.
 C: 郭象：「言必有其具，乃能其事，今無至虛之宅，無由有化物之實也。」飛要有翅膀，感化人也要有憑藉，那就是至虛的心。
 CE: Guo Xiang: "It says that one must have the means before one can do the thing; without the dwelling of perfect emptiness, there is no way to have the reality of transforming others." Flying needs wings; changing others needs the empty mind.
 ---
@@ -753,7 +753,7 @@ DE: There are two questions: whether the second 止 should be emended, and what 
 DE: First, 止. Cheng Xuanying explains the second 止 as the still mind; the Song scholar Lin Xiyi, also without changing the text, says "the second 止 is the empty place"; Luo Miandao (late Song to early Yuan) says "止止 means stopping and stopping again."
 DE: The Qing scholar Yu Yue (quoted by Guo Qingfan) says that "the doubled 止止 yields no sense," and from the Huainanzi's "in the empty room whiteness is born, and good fortune stops there" (虛室生白，吉祥止也) suspects that the second 止 is a mistake for the particle 也; Wang Xianqian guesses 之 instead. On their view the line simply says that good fortune comes to rest there.
 DE: Next, 闋. Sima Biao and Cheng Xuanying say "empty"; Luo Miandao takes it as a doorway: "look within that doorway, there is a room"; and the modern scholar Zhang Taiyan, in a lecture, following the Shuowen, explains it as closing the door when one's business is done: someone sits in stillness behind a closed door, and a person looking through the crack sees only a room full of white light.
-DE: Our 白話 follows Cheng Xuanying without emendation.
+DE: The 白話 here follows Cheng Xuanying without emendation.
 C: 郭象：「夫視有若無，虛室者也。室虛而純白獨生矣。」又說：「夫吉祥之所集者，至虛至靜也。」
 CE: Guo Xiang: "To look on what is there as if it were not: this is the empty room. When the room is empty, pure whiteness is born by itself." And: "Where good fortune gathers is where all is most empty and most still."
 ---
@@ -834,7 +834,7 @@ DE: Guo Xiang says "there are few who do not speak of success as joy": 道 means
 DE: The Song scholar Lin Xiyi also takes 道 as "to say," but explains: "few do not say that only with glad harmony can the matter be accomplished": people say that affairs succeed through good relations.
 DE: The Qing scholar Wang Xianqian takes 道 as the right way: "few reach a happy completion without going by the Way." On Wang's reading the line stresses acting by the Way; on Guo Xiang's it says that people by nature crave success.
 DE: The collation notes in Guo Qingfan's edition record an old Jiangnan copy with a different order, 寡有不道以成懽.
-DE: We follow Guo Xiang and Cheng Xuanying.
+DE: This book follows Guo Xiang and Cheng Xuanying.
 C: 郭象：「夫事無小大，少有不言以成為懽者耳。」人人都把成功當作快樂，下面兩種禍患就從這裡來。
 CE: Guo Xiang: "Whether affairs are small or great, there are few who do not speak of success as joy." Everyone counts success as happiness, and the two kinds of trouble that follow come from this.
 ---
@@ -865,7 +865,7 @@ DE: Where does the phrase end? And is he saying that his food is always plain, o
 DE: At 不臧 the Shiwen says: "'good'; the phrase ends here," that is, 執粗而不臧，爨無欲清之人, which agrees with Guo Xiang and Cheng Xuanying: the food is plain and the fire small, so those who tend it do not long for coolness.
 DE: The Shiwen also records another reading, "one pronunciation is that of 藏, with the phrase running to 爨": 執粗而不藏爨，無欲清之人, with 臧 read as 藏 (ㄘㄤˊ, "to hide, store"). In addition, "Emperor Jianwen's text has 熱 'hot'" for 執 "to take".
 DE: The Song scholar Lin Xiyi explains it differently again: it is not that he lives simply as a rule, but that since receiving the order he cannot taste his food, "not knowing the coarse for coarse nor the fine for fine"; the kitchen is usually hot, but now he eats so little that the stove is cool and nobody complains of heat.
-DE: We follow Guo Xiang and Cheng Xuanying.
+DE: This book follows Guo Xiang and Cheng Xuanying.
 C: 郭象：「對火而不思涼，明其所饌儉薄也。」（「涼」「饌」今本誤作「凍」「撰」。）他說這句，是要說明自己飲食清淡，下文的「內熱」不是吃出來的。
 CE: Guo Xiang: "Facing the fire and not thinking of coolness shows how frugal his meals are." He says this to make clear that the "heat inside" in the next line does not come from rich food.
 ---
@@ -950,7 +950,7 @@ DE: Does 施 mean "to apply", or "to shift"?
 DE: The Shiwen: "read as written; Cui reads it in the departing tone, meaning 'to shift'." As written it is ㄕ, "to apply": Guo Xiang says: "He darkly takes whatever he meets as fate and does not apply his mind within it," and Cheng Xuanying: "When he passes through scenes of sorrow and joy, he does not lightly apply (his feelings)."
 DE: Cui Zhuan's reading (today ㄧˋ) means "to move": sorrow and joy before him cannot change or shift him, and 易施 becomes "alter and move." Both describe a mind not carried off by sorrow and joy; but in the first the person does not apply the feelings, and in the second the feelings do not move the person.
 DE: Later commentators mostly side with Cui Zhuan. The Qing scholar Guo Qingfan, adopting Wang Niansun, declares that "施 is read as 移; 不易施 is like saying not shifting or changing," with examples from the Xunzi and the Hanshu; Wang Xianqian also quotes Wang Niansun on this, and Xuan Ying says that though sorrow and joy differ, one "is not shifted or changed before them." The Song scholar Lin Xiyi too says the scenes of sorrow and joy "cannot alter" him. Some current annotated editions also read it so.
-DE: We follow Guo Xiang and Cheng Xuanying.
+DE: This book follows Guo Xiang and Cheng Xuanying.
 C: 郭象：「知不可奈何者命也而安之，則無哀無樂，何易施之有哉。」又說：「雖事凡人，猶無往而不適，而況君親乎。」
 CE: Guo Xiang: "If one knows that what cannot be helped is fate and is at peace with it, there is neither sorrow nor joy; what would there be to apply lightly?" And: "Even in serving ordinary people one would be at ease wherever one went; how much more with ruler and parents!"
 ---
@@ -1048,7 +1048,7 @@ D: 本書依原文和成玄英。
 DE: Is 諒 the original character, or a mistake for 諸 (都)?
 DE: Cheng Xuanying reads the text as it is: "at first sincere and trusting, in the end mean and bad"; the Song scholar Lin Xiyi takes 鄙 as mean deceit and also changes nothing.
 DE: The Qing scholar Yu Yue (quoted by Guo Qingfan) notes that 陽/陰 and 治/亂 above are opposites, but "諒 and 鄙 are not a matching pair"; so 諒 must be a mistake for 諸, and "諸 is read as 都" (ㄉㄨ): the original was 始乎都，常卒乎鄙. He cites the Huainanzi: "what begins at the 都 always ends greater at the 鄙" (he thinks "greater" there is itself a slip for "ends"). 都 is the capital and 鄙 the border town, and by extension the refined and the coarse: things begin with polish and end in vulgarity. Wang Xianqian also quotes this view.
-DE: We follow the transmitted text and Cheng Xuanying.
+DE: This book follows the transmitted text and Cheng Xuanying.
 C: 郭象：「夫煩生於簡，事起於微，此必至之勢也。」
 CE: Guo Xiang: "Trouble is born from what is simple, and affairs arise from what is slight; this is how things must go."
 ---
@@ -1069,7 +1069,7 @@ DE: Is 實喪 "the loss of what is real", or "gain and loss"?
 DE: Guo Xiang says "so to act on them is to lose the reality," and Cheng Xuanying "to lose the true principle." The Song scholar Lin Xiyi likewise says "as soon as one speaks of acting there is name and there is trace, and with name the reality is lost."
 DE: The Qing scholar Guo Songtao (quoted by Guo Qingfan) disagrees with Guo Xiang: "實喪 is like saying gain and loss": 實 is to have, 喪 is to lose; action brings gain and loss, and because these are uncertain it easily leads to danger. Wang Xianqian adopts this.
 DE: Guo Qingfan also reads 波 as 播, "to spread": words spread as easily as the wind, and no waves are meant.
-DE: We follow Guo Xiang and Cheng Xuanying.
+DE: This book follows Guo Xiang and Cheng Xuanying.
 C: 郭象：「故遺風波而弗行，則實不喪矣。夫事得其實，則危可安而蕩可定也。」不照著激動的言語行事，就不會失去實情。
 CE: Guo Xiang: "So if one lets the wind and waves go and does not act on them, the real is not lost. When an affair keeps hold of the real, danger can be made safe and turmoil settled." If one does not act on heated words, one does not lose hold of the facts.
 ---
@@ -1141,11 +1141,11 @@ D: 清代郭嵩燾、王先謙也讀成好壞的「惡」，王先謙說「成�
 D: 本書「美成」依郭象，「惡成」依郭象、成玄英。
 DE: There are two questions: why 美成 takes long, and whether the 惡 of 惡成 is "to hate" or "bad".
 DE: First, 美成. Guo Xiang says that a good completion must be "left to change in its own time, like planting; it cannot be done in one morning": good results take long. Cheng Xuanying says instead: "What the heart finds good is completed as one feels, not through urging, and so it can last long": what is done gladly endures.
-DE: Next, 惡成. Guo Xiang explains it as "what the other hates, and one urges and forces to completion," and Cheng Xuanying as "what the heart hates, forced and urged to completion." Both take 惡 as "to hate" (the Shiwen gives that pronunciation for the word in Guo's note), so we read ㄨˋ.
+DE: Next, 惡成. Guo Xiang explains it as "what the other hates, and one urges and forces to completion," and Cheng Xuanying as "what the heart hates, forced and urged to completion." Both take 惡 as "to hate" (the Shiwen gives that pronunciation for the word in Guo's note), so this book reads ㄨˋ.
 DE: Among those who read 惡 with its ordinary sound ㄜˋ, "bad," is the Song scholar Chu Boxiu. Dissatisfied with those who read it in the falling tone, "to hate," he holds that good completion and bad completion are set against each other: good takes long to build up, while "the completion of wrong is very easy, and even if one wants to change it, it is too late."
 DE: The Song scholar Lin Xiyi applies it to human relations: "to fall out is very easy, to be on good terms is very hard": friendship takes time, and one wrong word makes an enemy.
 DE: The Qing scholars Guo Songtao and Wang Xianqian also take 惡 as "bad"; Wang says "if it is completed badly, there will surely be no time to change it." So a good number of commentators since the Song have read it this way.
-DE: We follow Guo Xiang on the first phrase, and Guo Xiang and Cheng Xuanying on the second.
+DE: This book follows Guo Xiang on the first phrase, and Guo Xiang and Cheng Xuanying on the second.
 C: 成玄英：「處涉人世，銜命使乎，先聖法言，深宜戒慎。」（「銜」今本誤作「街」。）
 CE: Cheng Xuanying: "Moving through the human world, carrying orders as an envoy, one should take the model sayings of the former sages as a deep warning."
 ---
@@ -1180,7 +1180,7 @@ DE: Guo Xiang: "Simply delivering the charge is the easiest thing; but people ap
 DE: Cheng Xuanying: "Go straight, follow your true state and trust to Heaven's decree; that is simple and easy in itself, how could it be hard? 'This is what is hard' means that it is not hard." He takes the sentence as a rhetorical question, "is this hard?", and 致命 for him is not only delivering the ruler's orders but trusting to Heaven's decree. The Song scholar Chu Boxiu is close to Cheng Xuanying: 致命 is to leave life and death, fortune and misfortune to themselves, and then "what difficulty is there?"
 DE: The Ming monk Hanshan Deqing joins the two senses: there is Heaven's decree and there is the ruler's order.
 DE: 何作為報 Lin Xiyi explains as: why must one contrive something before reporting back?
-DE: We follow Guo Xiang, and the dictionary's sense of 致命, "to convey orders."
+DE: This book follows Guo Xiang, and the dictionary's sense of 致命, "to convey orders."
 
 ---
 # 人間世 authoring source, part B (paragraphs 3–7)
@@ -1201,7 +1201,7 @@ D: 前一種說他凶殘，後一種說他德薄。本書依《釋文》和成�
 DE: Does 天殺 mean "by nature fond of killing", or "born poor in virtue"?
 DE: The Shiwen says "as Heaven kills things," Cheng Xuanying says the prince took pleasure in killing, the Qing scholar Wang Xianqian says "by nature fond of killing," and the modern scholar Chen Guying agrees.
 DE: Another explanation takes 殺 as "to reduce": the Song scholar Lin Xiyi says "殺 is like melting away," "meaning that his inborn virtue has been worn away by the maker of things"; the Ming monk Hanshan Deqing says "falling tone, to go down: a man born of low quality," read ㄕㄞˋ. Some current annotated editions gloss it as harsh and mean by nature.
-DE: The first makes him cruel, the second poor in virtue. We follow the Shiwen and Cheng Xuanying.
+DE: The first makes him cruel, the second poor in virtue. This book follows the Shiwen and Cheng Xuanying.
 ---
 T: 與之為無方，則危吾國；與之為有方，則危吾身；
 Z: ㄩˇ ㄓ ㄨㄟˊ ㄨˊ ㄈㄤ ㄗㄜˊ ㄨㄟˊ ㄨˊ ㄍㄨㄛˊ ㄩˇ ㄓ ㄨㄟˊ ㄧㄡˇ ㄈㄤ ㄗㄜˊ ㄨㄟˊ ㄨˊ ㄕㄣ
@@ -1228,7 +1228,7 @@ D: 本書白話依郭象、成玄英。
 DE: Whose fault is meant in 不知其所以過, the people's or the prince's own?
 DE: Guo Xiang and Cheng Xuanying say the people's: the prince sees only that others do wrong and does not know that his own misrule causes it.
 DE: From the Song on, most take it as the prince's own fault: the Song scholar Lin Xiyi says "he can know the faults of others, but when he himself does wrong he does not know to change"; the Ming monk Hanshan Deqing says "he does not know his own faults"; and the Qing scholar Wang Xianqian says "he knows only to blame others and does not see his own faults." This makes a more direct contrast with "the faults of others," though the text has no word for "his own."
-DE: Our 白話 follows Guo Xiang and Cheng Xuanying.
+DE: The 白話 here follows Guo Xiang and Cheng Xuanying.
 C: 成玄英：「唯見黔首之愆，不知過之由己。」他只看見百姓的過失，卻不知道這些過失其實是由他自己造成的。
 CE: Cheng Xuanying: "He sees only the offences of the common people and does not know that the faults come from himself." The reason he misses is his own misrule.
 ---
@@ -1294,7 +1294,7 @@ DE: There are two questions: what the "infant" and what the "field borders" stan
 DE: First, 嬰兒 "infant". The Shiwen quotes Li Yi: "a figure for having no intentions," that is, guileless; and Cui Zhuan: "a figure for spoiled idling," that is, wilful and pleasure-seeking. Cheng Xuanying has "the infant's dull simplicity, knowing nothing," that is, ignorance.
 DE: Next, 町畦 "field borders". Li Yi explains being without them as "having no boundary banks, no dignified manner"; Cui Zhuan says "a figure for keeping one's integrity," so that being without borders means lacking integrity; Cheng Xuanying says "with no boundaries at all."
 DE: Later readers mostly take these as ignorance and lack of restraint: the Song scholar Lin Xiyi says they "all describe a person who is ignorant and acts wildly"; the Ming monk Hanshan Deqing says "without field borders" is "having no restraint at all"; and the Qing scholar Wang Xianqian takes the infant as lack of understanding and the missing borders as small transgressions.
-DE: Our 白話 keeps the images of the infant and the field borders and understands them as Cheng does.
+DE: The 白話 here keeps the images of the infant and the field borders and understands them as Cheng does.
 ---
 T: 彼且為無崖，亦與之為無崖；達之，入於無疵。
 Z: ㄅㄧˇ ㄑㄧㄝˇ ㄨㄟˊ ㄨˊ ㄧㄞˊ ㄧˋ ㄩˇ ㄓ ㄨㄟˊ ㄨˊ ㄧㄞˊ ㄉㄚˊ ㄓ ㄖㄨˋ ㄩˊ ㄨˊ ㄘ
@@ -1310,7 +1310,7 @@ D: 本書白話依成玄英。
 DE: Is it the tutor who grasps the principle, or the prince who is brought to awaken?
 DE: Cheng Xuanying takes 達 as understanding the principle: the tutor who grasps it meets with the way that has no encumbrance.
 DE: The Song scholar Lin Xiyi refers it to the prince: go along with him first, and when some opening for insight appears, touch it: "達之 means to awaken him"; Luo Miandao (late Song to early Yuan) also speaks of bringing him to "a place without flaw or fault." The Ming monk Hanshan Deqing says: once he trusts you, "use each occasion to lead him through to a place without fault." The Qing scholar Wang Xianqian's "follow his intent and open it up" goes the same way. On this reading all the going along is only the means, and this line gives the purpose.
-DE: Our 白話 follows Cheng Xuanying.
+DE: The 白話 here follows Cheng Xuanying.
 C: 郭象：「不小立圭角以逆其鱗也。」不要露出一點稜角去觸犯他。成玄英補充說，順著他的同時還要「導之以德，齊之以禮」，並不是一味縱容。
 CE: Guo Xiang: "Do not raise even small sharp corners that rub his scales the wrong way." Cheng Xuanying adds that while going along with him you also "guide him with virtue and order him with ritual"; it is not mere indulgence.
 ---
@@ -1393,7 +1393,7 @@ DE: Guo Xiang says: "in swarms, they settle in a crowd on the horse"; Cheng Xuan
 DE: Cui Zhuan instead reads the word in its ordinary sense, "groom and driver," in which case it no longer describes the swarming insects.
 DE: The Qing scholar Wang Niansun says "the explanations of Xiang and Cui are both wrong" and holds that "僕 means to attach": 僕緣 is simply to cling to the horse, as in the old commentary on a line of the Book of Songs. Wang Xianqian adopts this, and some current annotated editions also read it so.
 DE: As for "a head is smashed, a chest is crushed," Cheng Xuanying says it is the man who is hurt; the Song scholar Lin Xiyi and the Ming monk Hanshan Deqing say the angry horse smashes the harness on its own head and breast.
-DE: Our 白話 follows Guo Xiang and Cheng Xuanying.
+DE: The 白話 here follows Guo Xiang and Cheng Xuanying.
 C: 郭象：「雖救其患，而掩馬之不意。」又：「掩其不備，故驚而至此。」主人是好意趕蟲，但出手突然，嚇到了馬。成玄英認為受傷的是人：「人遭蹄踏，碎胸毀首者也」。
 CE: Guo Xiang: "Though he is rescuing it from a torment, he takes the horse unawares," and "he catches it unprepared, so it is startled and comes to this." The owner means well, but his sudden slap frightens the horse. Cheng Xuanying takes the injured one to be the man: "the man is trampled by its hooves, his chest crushed and his head smashed."
 ---
@@ -1424,10 +1424,10 @@ D: 成玄英看到的另一種本子作「蔽數千牛」，他說：「江南�
 D: 宋代陳景元《闕誤》記載江南李氏本和張君房本也有「數千」二字（《莊子集釋》校記引）；清代王先謙《莊子集解》的正文採用「蔽數千牛」，宋代林希逸、明代憨山德清的本子則作「蔽牛」。
 D: 本書原文和白話依「蔽牛」。
 DE: Does the tree hide one ox, or shelter several thousand? The editions differ.
-DE: Our text reads 蔽牛 "hides an ox", and the Shiwen quotes Li Yi: "an ox standing beside it cannot be seen."
+DE: The text here reads 蔽牛 "hides an ox", and the Shiwen quotes Li Yi: "an ox standing beside it cannot be seen."
 DE: Cheng Xuanying knew another version, 蔽數千牛 "shelters several thousand oxen". He writes: "The Zhuangzi texts from south of the Yangtze mostly say its size hides an ox, without the words 'several thousand'; those texts must be wrong." His reason is that the great tree at Shangqiu, later in the chapter, shelters a thousand chariots, so "how could the tree at Quyuan shelter only one ox?" On his reading the shade covers thousands of oxen, and the 教育部 dictionary also quotes the line that way.
 DE: The Song Daoist Chen Jingyuan records that the Jiangnan Li family text and Zhang Junfang's text also have 數千 (collation notes to Guo Qingfan's edition). The Qing scholar Wang Xianqian prints 蔽數千牛, while the texts of the Song scholar Lin Xiyi and the Ming monk Hanshan Deqing have 蔽牛.
-DE: Our text and 白話 follow 蔽牛.
+DE: The text and 白話 here follow 蔽牛.
 ---
 T: 其高臨山十仞而後有枝，其可以為舟者旁十數。
 Z: ㄑㄧˊ ㄍㄠ ㄌㄧㄣˊ ㄕㄢ ㄕˊ ㄖㄣˋ ㄦˊ ㄏㄡˋ ㄧㄡˇ ㄓ ㄑㄧˊ ㄎㄜˇ ㄧˇ ㄨㄟˊ ㄓㄡ ㄓㄜˇ ㄆㄤˊ ㄕˊ ㄕㄨˋ
@@ -1574,7 +1574,7 @@ DE: Does the sentence break after 幾死之, or is 幾死之散人 one phrase?
 DE: The Shiwen records two ways. One stops after 幾死之 ("the sentence breaks here; Xiang Xiu is the same"): then "close to death" attaches to what comes before, and "how would a scrap person know about scrap wood?" stands by itself.
 DE: The other "reads it on with 散人 below as one sentence; Cui Zhuan is the same," so that 幾死之散人 is one phrase, "a scrap person close to death." Cheng Xuanying agrees with the second: "You are a scrap person near death; how would you know that I am scrap wood?" Later readers mostly use the second; Luo Miandao (late Song to early Yuan), for example, says "you too are only a scrap person close to death; how would you know a scrap tree close to death?"
 DE: The Song scholar Lin Xiyi takes "close to death" as abuse, like calling someone "a half-dead fellow."
-DE: Our punctuation and 白話 follow Cui Zhuan and Cheng.
+DE: The punctuation and 白話 here follow Cui Zhuan and Cheng.
 C: 郭象：「以戲匠石。」這是大樹在取笑匠石。成玄英說，匠石在世俗中炫耀才能，所以「鄰於夭枉」，離橫死不遠；大樹沒有用處，反而得以保全。
 CE: Guo Xiang: "This is to tease Carpenter Shi." Cheng Xuanying explains that Shi shows off his skill in the world and so is "next door to an untimely death," while the useless tree keeps its life whole.
 ---
@@ -1595,7 +1595,7 @@ DE: Does the carpenter divine his dream, or tell it?
 DE: Sima Biao and Xiang Xiu say "診 is to divine a dream," and Cheng Xuanying says "診 means to divine," though he adds that the carpenter "told it to his apprentice."
 DE: The Qing scholar Wang Niansun points out that what follows is a talk between carpenter and apprentice about the oak, with no divination in it; so "診 should be read as 畛" (also ㄓㄣˇ), which the Erya explains as "to tell": on waking he told his dream to the apprentice. The Ming monk Hanshan Deqing had already said "on waking he related the dream to his apprentice," and Wang Xianqian adopts the sense "to tell," as do some current annotated editions; the Song scholar Lin Xiyi and Luo Miandao (late Song to early Yuan) still say "to divine."
 DE: As for 趣 in 趣取無用, Cheng Xuanying explains "inclination"; Luo Miandao marks it level tone (ㄑㄩ, = 趨), "to hurry to choose"; Wang Xianqian says "it urgently chooses uselessness to keep itself whole."
-DE: Our 白話 follows Cheng Xuanying.
+DE: The 白話 here follows Cheng Xuanying.
 C: 郭象：「猶嫌其以為社自榮，不趣取於無用而已。」弟子懷疑：當社樹是一種榮耀，那就不算只求無用了。
 CE: Guo Xiang: "He still suspects that it prides itself on being the shrine, and does not simply aim at uselessness." To serve as a shrine looks like an honour, so the apprentice doubts the tree.
 ---
@@ -1615,7 +1615,7 @@ D: 本書白話依郭象、成玄英。
 DE: Does the shrine lodge in the tree, or the oak in the shrine?
 DE: Guo Xiang says "the shrine came of itself to lodge there; this tree did not ask to be the shrine," and Cheng Xuanying "彼 means the shrine": the shrine god lodges in the tree, which does not care for it; the Ming monk Hanshan Deqing also says "it is just that the shrine was lodged in this tree."
 DE: The Song scholar Lin Xiyi says instead "彼 refers to the oak; that it serves as a shrine is also only a lodging": the oak lodges itself in the shrine; Luo Miandao (late Song to early Yuan) also makes the oak the subject, but says it lodges itself at Quyuan. The Qing scholar Wang Xianqian says the oak "is merely lodging in the shrine, and lets those who do not know it find fault without objecting": it simply shelters under the name of shrine tree and lets the uncomprehending jeer. On this reading the oak uses the shrine to protect itself, which bears on the next sentence.
-DE: Our 白話 follows Guo Xiang and Cheng Xuanying.
+DE: The 白話 here follows Guo Xiang and Cheng Xuanying.
 C: 郭象：「社自來寄耳，非此木求之為社也。」又：「言此木乃以社為不知己而見辱病也，豈榮之哉。」是社神自己來寄託，不是樹求來的；樹反而把它看成不了解自己的羞辱，哪裡會以此為榮。
 CE: Guo Xiang: "The shrine came of itself to lodge there; this tree did not ask to be the shrine," and "this says that the tree regards the shrine as failing to know it, and feels shamed and ill-used by it; how could it glory in it?"
 ---
@@ -1632,7 +1632,7 @@ D: 本書依郭象、成玄英。
 DE: If it were not a shrine tree, would it be cut down?
 DE: Guo Xiang says "even if it were not a shrine it would never come near the harm of cutting," and Cheng Xuanying agrees: even without the shrine it would not be cut, because what it relies on is uselessness. The Song scholar Lin Xiyi also says "even supposing it were not a shrine, would anyone cut it down?", and the Ming monk Hanshan Deqing and Luo Miandao (late Song to early Yuan) read it so.
 DE: The Qing scholar Wang Xianqian turns it round: "if it were not a shrine tree, there would nearly be those who cut it down," adding "perhaps to split it for firewood": without the shrine it would probably have been cut for fuel long ago. For Wang, being a shrine tree is its protection; for Guo Xiang, its protection is uselessness itself.
-DE: We follow Guo Xiang and Cheng Xuanying.
+DE: This book follows Guo Xiang and Cheng Xuanying.
 C: 郭象：「本自以無用為用，則雖不為社，亦終不近於翦伐之害。」它靠的是無用，不是社神的保護。
 CE: Guo Xiang: "Since from the start it takes uselessness as its use, even if it were not a shrine it would never come near the harm of cutting." What protects it is its uselessness, not the shrine god.
 ---
@@ -1669,7 +1669,7 @@ DE: Guo Xiang says: "what its branches shade could hide and shelter a thousand c
 DE: The base text's punctuation instead places 隱 after 千乘, and the Shiwen quotes Cui Zhuan, who says that 隱 means "to be hurt by the heat": in that case a thousand chariots suffering from the heat would take shelter in its shade.
 DE: Later readers mostly follow Guo Xiang: the Song scholar Lin Xiyi has the thousand teams "hidden beneath this tree," and Luo Miandao (late Song to early Yuan) says "hiding beneath it"; the Song scholar Chu Boxiu mentions those who join 隱 to the phrase before and finds that it does not work.
 DE: Another text has a different order: Zhang Junfang's copy, cited by the Song Daoist Chen Jingyuan, has 將隱 for 隱將 (collation notes to Guo Qingfan's edition), which also reads smoothly, and some current annotated editions adopt it.
-DE: Our punctuation and 白話 follow Guo Xiang and Cheng Xuanying.
+DE: The punctuation and 白話 here follow Guo Xiang and Cheng Xuanying.
 ---
 T: 子綦曰：「此何木也哉？此必有異材夫！」
 Z: ㄗˇ ㄑㄧˊ ㄩㄝ ㄘˇ ㄏㄜˊ ㄇㄨˋ ㄧㄝˇ ㄗㄞ ㄘˇ ㄅㄧˋ ㄧㄡˇ ㄧˋ ㄘㄞˊ ㄈㄨˊ
@@ -1726,7 +1726,7 @@ D: 本書白話取「木樁」的意思（成疏「橛也」），不進一步�
 DE: Is the "monkey stake" a post for monkeys to perch on, or a thing for driving off, holding or catching them?
 DE: The Shiwen quotes Li Yi: "wanted for perching and playing with monkeys," a post for tame monkeys. Cheng Xuanying says it is "for striking and warding off macaques." Sima Biao's text has 朳 instead of 杙; Cui Zhuan's has 柭, which he explains as 枷, a yoke or collar to hold the monkey.
 DE: Later commentators did not settle it: Luo Miandao (late Song to early Yuan) says it is "for monkeys to perch on," as does the Song scholar Chu Boxiu; the Ming monk Hanshan Deqing says it is "a tool for catching monkeys"; the Song scholar Lin Xiyi and the Qing scholar Xuan Ying say only that it is a stake, Xuan Ying calling it "a tethering peg" (quoted by Wang Xianqian).
-DE: Our 白話 takes the plain sense "stake" (Cheng: "a peg") and does not decide whether it is for keeping monkeys or driving them away.
+DE: The 白話 here takes the plain sense "stake" (Cheng: "a peg") and does not decide whether it is for keeping monkeys or driving them away.
 ---
 T: 三圍四圍，求高名之麗者斬之；
 Z: ㄙㄢ ㄨㄟˊ ㄙˋ ㄨㄟˊ ㄑㄧㄡˊ ㄍㄠ ㄇㄧㄥˊ ㄓ ㄌㄧˋ ㄓㄜˇ ㄓㄢˇ ㄓ
@@ -1744,7 +1744,7 @@ DE: Is 麗 a ridgepole, or a small boat?
 DE: Cheng Xuanying says: "麗 is a ridgepole; it is also said to be a small boat," putting the ridgepole first, and sums up with "those who seek glorious high houses and fine famous boats." The Shiwen quotes Sima Biao, who puts "a small boat" first and then gives a roof timber as well. On the boat reading, the trees are felled to build handsome boats.
 DE: Later readers mostly choose the ridgepole: the Song scholar Lin Xiyi says "麗 is the ridgepole of a house," and Chu Boxiu and Luo Miandao (late Song to early Yuan) both take 麗 as 欐, a roof beam.
 DE: 高名 is explained in different ways: Lin Xiyi says it is the same as 高明, a great household; the Qing scholar Guo Qingfan says "名 means large," so the phrase is "those who seek tall, large ridgepoles," and has nothing to do with rank.
-DE: Our 白話 follows Cheng Xuanying's first meaning, the ridgepole.
+DE: The 白話 here follows Cheng Xuanying's first meaning, the ridgepole.
 ---
 T: 七圍八圍，貴人富商之家，求禪傍者斬之。
 Z: ㄑㄧ ㄨㄟˊ ㄅㄚ ㄨㄟˊ ㄍㄨㄟˋ ㄖㄣˊ ㄈㄨˋ ㄕㄤ ㄓ ㄐㄧㄚ ㄑㄧㄡˊ ㄕㄢˋ ㄆㄤˊ ㄓㄜˇ ㄓㄢˇ ㄓ
@@ -1808,7 +1808,7 @@ DE: Is 會撮 the topknot, the vertebrae of the neck, or the look of raised shou
 DE: Sima Biao: "會撮 is the topknot. In ancient times the topknot was at the nape; his spine was bent and his head hung low, so the topknot pointed at the sky." Cheng Xuanying first says "the look of standing up high," but goes on to say that "the organ points and the topknot all faced upward," which again brings in the topknot. Later readers mostly choose the topknot: the Song scholar Lin Xiyi says "會撮 is a mallet-shaped topknot," as do Luo Miandao (late Song to early Yuan) and the Ming monk Hanshan Deqing, and some current annotated editions also read it so.
 DE: Cui Zhuan: "會撮 is the vertebrae of the neck." The Qing scholar Li Zhen (quoted by Guo Qingfan), however, supports Cui Zhuan, citing a parallel in the Dazongshi chapter and medical texts to show that it is the neck vertebra; Wang Xianqian also records his view.
 DE: Xiang Xiu: "his two shoulders were hunched up, 會撮-like," so for him it describes raised shoulders.
-DE: Our 白話 follows Sima Biao and the 教育部 dictionary: the topknot.
+DE: The 白話 here follows Sima Biao and the 教育部 dictionary: the topknot.
 ---
 T: 挫鍼治繲，足以餬口，鼓筴播精，足以食十人。
 Z: ㄘㄨㄛˋ ㄓㄣ ㄓˋ ㄐㄧㄝˋ ㄗㄨˊ ㄧˇ ㄏㄨˊ ㄎㄡˇ ㄍㄨˇ ㄘㄜˋ ㄅㄛˋ ㄐㄧㄥ ㄗㄨˊ ㄧˇ ㄙˋ ㄕˊ ㄖㄣˊ
@@ -1833,7 +1833,7 @@ DE: Cheng Xuanying keeps both, first "筴 is a small basket; 精 is rice," then 
 DE: Both views have later supporters. The Song scholar Lin Xiyi says "to winnow rice with a basket," and the Ming monk Hanshan Deqing and the Qing scholar Wang Xianqian take this side, as do some current annotated editions.
 DE: Luo Miandao (late Song to early Yuan) chooses divination, "like those who draw lots today," with 精 as fine rice offered to the spirits.
 DE: The Qing scholar Guo Qingfan thinks that "精 must be a mistake for 糈" (ㄒㄩˇ), "grain."
-DE: Our 白話 follows Sima Biao and Cheng's first explanation, as the 教育部 dictionary also does.
+DE: The 白話 here follows Sima Biao and Cheng's first explanation, as the 教育部 dictionary also does.
 ---
 T: 上徵武士，則支離攘臂於其間；上有大役，則支離以有常疾，不受功；
 Z: ㄕㄤˋ ㄓㄥ ㄨˇ ㄕˋ ㄗㄜˊ ㄓ ㄌㄧˊ ㄖㄤˊ ㄅㄧˋ ㄩˊ ㄑㄧˊ ㄐㄧㄢ ㄕㄤˋ ㄧㄡˇ ㄉㄚˋ ㄧˋ ㄗㄜˊ ㄓ ㄌㄧˊ ㄧˇ ㄧㄡˇ ㄔㄤˊ ㄐㄧˊ ㄅㄨˋ ㄕㄡˋ ㄍㄨㄥ
@@ -1892,7 +1892,7 @@ DE: Cheng Xuanying says "何如 is like 'how'," and takes it as a reproach to Co
 DE: Guo Xiang says: "The decline and flourishing of the age are so slight as not to be worth noticing; hence he says 何如," so that 何如 amounts to "what of it?"
 DE: The Song scholar Lin Xiyi reads it literally and takes the declining virtue to be that of the phoenix (Confucius) himself: since the times are bad he should hide himself, "yet he insists on his wish to save the age; he is not one who knows the times. Hence 'virtue has declined'"; he adds that Zhuangzi "borrows this to mock the school of the sage."
 DE: Zhao Yifu, also of the Song (quoted by Chu Boxiu), objects that the song "grieves that Confucius did not meet his time; it does not mock him." The parallel line in the Analects (18.5), 何德之衰, leaves the same question open.
-DE: Our 白話 follows Cheng Xuanying.
+DE: The 白話 here follows Cheng Xuanying.
 ---
 T: 來世不可待，往世不可追也。
 Z: ㄌㄞˊ ㄕˋ ㄅㄨˋ ㄎㄜˇ ㄉㄞˋ ㄨㄤˇ ㄕˋ ㄅㄨˋ ㄎㄜˇ ㄓㄨㄟ ㄧㄝˇ
@@ -1920,7 +1920,7 @@ DE: Is 生 in 聖人生焉 keeping one's life, living as things are of themselve
 DE: Cheng Xuanying says it is "keeping life whole and staying far from harm": in a disordered age the sage seeks only to preserve his life; the Song scholar Lin Xiyi says "the sage only keeps his life whole," and Luo Miandao (late Song to early Yuan), the Ming monk Hanshan Deqing and the Qing scholar Xuan Ying agree. This is the commonest reading among later commentators. The Qing scholar Su Yu (quoted by Wang Xianqian) says that Zhuangzi, "had he been born when the Way prevailed, would gladly have served the world and not merely kept his own life whole"; he keeps the usual reading but stresses that it was forced on him.
 DE: Guo Xiang does not speak of seeking life: "leave it to what is so of itself, and the principle of itself lives and completes": both are left to nature, and the sage does not change himself for order or disorder.
 DE: The Song scholar Zhao Yifu (quoted by Chu Boxiu) takes 生 as "to be born, to appear," the phoenix coming out at the wrong time: the world is without the Way, yet that is when the sage appears; it laments that Confucius was born out of season.
-DE: Our 白話 follows Cheng Xuanying.
+DE: The 白話 here follows Cheng Xuanying.
 C: 郭象強調「成」和「生」都不是刻意求來的：「治自求成，故遺成而不敗，亂自求生，故忘生而不死。」不把成功放在心上，反而不會失敗；不把求生放在心上，反而不會死。
 CE: Guo Xiang stresses that neither completing nor living is deliberately sought: "Order of itself seeks completion, so he lets go of completion and does not fail; disorder of itself seeks life, so he forgets life and does not die." When success is not on his mind he does not fail; when survival is not on his mind he does not die.
 ---
@@ -1947,9 +1947,9 @@ D: 本文作「寘」，《釋文》說：「舊本作寘云置也」，是「�
 D: 《註疏》和《釋文》的正文作「避」，郭象注也說「禍至重而莫之知避，此世之大迷也」，是沒有人知道躲避它。後世通行的本子大多作「避」：宋代林希逸《莊子口義》說「汝亦不知避之」，清代王先謙《莊子集解》說「當避不避」，解釋都和郭象一致。
 D: 本書原文和白話依「寘」。
 DE: Is the last word 寘 "to set down", or 避 "to avoid"?
-DE: Our text reads 寘; the Shiwen notes: "Old copies have 寘 and say it means 置, 'to place'": misfortune is so heavy, yet no one knows how to set it down.
+DE: The text here reads 寘; the Shiwen notes: "Old copies have 寘 and say it means 置, 'to place'": misfortune is so heavy, yet no one knows how to set it down.
 DE: The commentary edition and the Shiwen's own lemma have 避 "to avoid", and Guo Xiang's note also says "misfortune is the heaviest thing, and yet no one knows how to avoid it; this is the great delusion of the age." Later current texts mostly have 避: the Song scholar Lin Xiyi says "nor do you know to avoid it," and the Qing scholar Wang Xianqian "he should avoid it and does not," both in line with Guo Xiang.
-DE: Our text and 白話 follow 寘.
+DE: The text and 白話 here follow 寘.
 C: 郭象認為「福」就是順著本性、保全性命：「率性而動，動不過分，天下之至易也」。成玄英說，「分內之福，輕於鴻毛」，追逐名利的人卻不知道福就在自己身上；分外的禍重得像大地，人卻不懂得避開。
 CE: Guo Xiang takes good fortune to be following one's nature and keeping one's life whole: "To move by following one's nature, never moving beyond one's portion, is the easiest thing in the world." Cheng Xuanying says "the good fortune within one's portion is lighter than a wild goose's down," yet those who chase rank do not know that it rests with themselves; the misfortune outside one's portion is as heavy as the earth, yet people do not know to avoid it.
 ---
@@ -1972,7 +1972,7 @@ DE: Cheng Xuanying takes 畫地而趨 as drawing tracks for others to run after,
 DE: The Song scholar Lin Xiyi says it is "restraining oneself and making oneself suffer, like walking inside lines drawn on the ground": one is trapped in one's own circle; the Qing scholar Xuan Ying (quoted by Wang Xianqian) also says "most in danger is the person who clings to restraint and torments himself." Today 畫地而趨 usually means tormenting oneself with rules, which is close to Lin and Xuan.
 DE: The Ming monk Hanshan Deqing sees a picture of the people of the day, who are "extremely lost and benighted."
 DE: 臨人以德 Lin Xiyi explains as "exalting oneself for one's virtue and looking down on others," and Xuan Ying as "showing people one's virtue": both tell Confucius to stop displaying it.
-DE: Our 白話 follows Guo Xiang and Cheng Xuanying.
+DE: The 白話 here follows Guo Xiang and Cheng Xuanying.
 C: 郭象：「有其己而臨物，與物不冥矣。」心裡存著一個「自己」去面對萬物，就不能和萬物融合。成玄英說，用自己的標準去帶領別人，就像「畫地作迹，使人走逐，徒費功勞」。
 CE: Guo Xiang: "If one has a self and with it comes down to things, one does not merge with things." Cheng Xuanying says that leading others by one's own standard is like "drawing tracks on the ground and making people run after them: a waste of effort."
 ---
@@ -1994,7 +1994,7 @@ DE: Guo Xiang says: "迷陽 is like 'losing the brightness' (亡陽). Lose the b
 DE: The Shiwen quotes Sima Biao: "迷陽 is hidden brightness; it means feigning madness."
 DE: The reading as a plant appears, among the sources used here, first in Luo Miandao (late Song to early Yuan): "迷陽 is the 迷 fern," which grows so thick that it hides the sunlit path; the Ming scholar Jiao Hong quotes this and calls it "a very strange explanation." The Qing scholar Wang Xianqian says "it means thorns; they grow in the hills and wilds, and stepping on them hurts the feet," and as proof reports that sedan-chair bearers in his home region of Hunan still used the name: the thorns are told not to hurt the walker, which fits "do no harm to my feet" in the next line. The modern writers Chen Guying and Nan Huaijin both explain it as thorns, as do many modern editions; it is a common reading today.
 DE: The Song scholar Lin Xiyi still takes 陽 as brightness: people lose the brightness of their nature and so are hurt as they go through the world.
-DE: Neither Guo Xiang, Cheng Xuanying nor the early readings in the Shiwen mention a plant. Our 白話 follows Guo Xiang and Cheng Xuanying.
+DE: Neither Guo Xiang, Cheng Xuanying nor the early readings in the Shiwen mention a plant. The 白話 here follows Guo Xiang and Cheng Xuanying.
 ---
 T: 吾行郤曲，無傷吾足。」
 Z: ㄨˊ ㄒㄧㄥˊ ㄒㄧˋ ㄑㄩ ㄨˊ ㄕㄤ ㄨˊ ㄗㄨˊ
@@ -2017,7 +2017,7 @@ DE: The Shiwen instead cites the Guangya, which explains the character behind �
 DE: The Song scholar Lin Xiyi takes it as criticism: dodging and yielding like this "will surely end in hurting my feet."
 DE: The wording is also questioned. The Song Daoist Chen Jingyuan cites Zhang Junfang's text, which has 郤曲郤曲 for 吾行郤曲 (collation notes to Guo Qingfan's edition), matching 迷陽迷陽 above; the Song scholar Chu Boxiu and the Ming scholar Jiao Hong approve, saying that 吾行 was repeated by a copyist's error, and the modern scholar Chen Guying also quotes the line as 郤曲郤曲.
 DE: Next, 足. On the surface it is "feet", matching 行 "walking" in the line before; but Guo Xiang says "one's walking is completed by bending, and each is sufficient in itself," and Cheng Xuanying "everyone who says 'I' is sufficient in himself," both turning to the other sense of 足, "enough".
-DE: Our 白話 follows Cheng Xuanying for 郤曲 and keeps the literal "feet" for 足.
+DE: The 白話 here follows Cheng Xuanying for 郤曲 and keeps the literal "feet" for 足.
 ---
 T: 山木，自寇也。膏火，自煎也。
 Z: ㄕㄢ ㄇㄨˋ ㄗˋ ㄎㄡˋ ㄧㄝˇ ㄍㄠ ㄏㄨㄛˇ ㄗˋ ㄐㄧㄢ ㄧㄝˇ

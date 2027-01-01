@@ -58,14 +58,14 @@ E: At all times there are three treasures with me, kept in hand and treasured. T
 N: 恆|ㄏㄥˊ|一直、永遠。甲本也有「恆」；王弼、河上公、嚴遵、傅奕本這裡都沒有這個字，也沒有「常」。|Always. Usage: copy A also has 恆. The received texts have neither 恆 nor 常 here.
 N: 𤥯|ㄅㄠˇ|異體字：𤥯 → 寶。珍寶、寶貝。字的左邊是「玉」（寫作「王」），右邊是「呆」，這個「呆」不是「呆板」的呆；教育部辭典沒有收這個字，照「寶」讀ㄅㄠˇ。甲本作「葆」，王弼、河上公、嚴遵、傅奕本都作「寶」。第六十二章「善人之𤨷」是同一個詞，寫法稍有不同。|Variant form: 𤥯 → 寶. A treasure. Usage: written with "jade" on the left; the dictionary does not list it. Copy A has 葆, the received texts 寶. Chapter 62 writes the same word 𤨷.
 N: 市|ㄔˊ|通假：市 → 持。拿著、守住不放。讀ㄔˊ，不讀ㄕˋ。「市」平常是買賣的地方，和握持無關，是借音：依《說文》，「持」从「寺」得聲，「寺」和「市」又都从「之」得聲。王弼、河上公、嚴遵、傅奕本都作「持」。教育部辭典「市」沒有這個音義。|Loan character: 市 → 持. To hold on to; read ㄔˊ, not ㄕˋ. Usage: 市 "market" is borrowed for its sound: according to the Shuowen both characters go back to 之 as phonetic. All the received texts have 持.
-N: 𤥯之|ㄅㄠˇ ㄓ|異體字：𤥯 → 寶。把它們當作寶。同一個字，上一行是名詞，這裡後面有賓語「之」，所以是動詞。韓非子、傅奕本作「持而寶之」，也是這個意思；王弼、河上公、嚴遵本作「持而保之」，是「守住它」，河上公說「抱持而保倚」，抱著它、依靠它。甲本作「葆之」，兩種都可以讀。乙本用了跟名詞一樣的字，所以本書讀作「寶」。|Variant form: 𤥯 → 寶. To treasure them. Usage: the same character is a noun in the line above and here, with the object 之, a verb. Han Feizi and Fu Yi also have 寶之; the Wang Bi, Heshang Gong and Yan Zun texts have 保之, "keep them safe". Copy A's 葆之 could be either. Copy B uses one character for noun and verb, and so we read 寶 both times.
+N: 𤥯之|ㄅㄠˇ ㄓ|異體字：𤥯 → 寶。把它們當作寶。同一個字，上一行是名詞，這裡後面有賓語「之」，所以是動詞。韓非子、傅奕本作「持而寶之」，也是這個意思；王弼、河上公、嚴遵本作「持而保之」，是「守住它」，河上公說「抱持而保倚」，抱著它、依靠它。甲本作「葆之」，兩種都可以讀。乙本用了跟名詞一樣的字，所以本書讀作「寶」。|Variant form: 𤥯 → 寶. To treasure them. Usage: the same character is a noun in the line above and here, with the object 之, a verb. Han Feizi and Fu Yi also have 寶之; the Wang Bi, Heshang Gong and Yan Zun texts have 保之, "keep them safe". Copy A's 葆之 could be either. Copy B uses one character for noun and verb, and so this book reads 寶 both times.
 N: 茲|ㄘˊ|通假：茲 → 慈。慈愛，像母親疼愛孩子。讀ㄘˊ，不讀ㄗ。「茲」平常是「此、這」，和慈愛無關；《說文》「慈」是「从心兹聲」，聲旁就是「茲」。甲本也寫「茲」；王弼、河上公、嚴遵、傅奕本都作「慈」。乙本的「茲」不只有一種讀法：第五十四章讀「哉」，第五十七章讀「滋」，要看上下文。|Loan character: 茲 → 慈. Tender love, as of a mother for a child; read ㄘˊ, not ㄗ. Usage: 茲 "this" is the phonetic part of 慈. Copy A also has 茲, the received texts 慈. In this silk copy 茲 stands for other words elsewhere: 哉 in chapter 54, 滋 in chapter 57.
 N: 檢|ㄐㄧㄢˇ|通假：檢 → 儉。節省、不浪費。「檢」平常是查驗，本來指書函上的題簽；兩字都以「僉」為聲旁，讀音相同，所以借用。甲本也寫「檢」；王弼、河上公、嚴遵、傅奕本都作「儉」。《說文》：「儉：約也」，有節制的意思。|Loan character: 檢 → 儉. Sparing, not wasteful. Usage: 檢 "to inspect" has the same phonetic part, 僉, and the same sound. Copy A also has 檢, the received texts 儉.
 N: 為天下先|ㄨㄟˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄒㄧㄢ|做天下的第一個，走在所有人前面。「為」讀ㄨㄟˊ，是「當、做」；「先」在這裡是名詞。河上公解釋「不敢為天下先」：「執謙退，不為倡始也」，保持謙讓，不帶頭發起。|To be the first of all under heaven. Usage: 為 is read ㄨㄟˊ, "to be"; 先 is a noun here. Heshang Gong explains the phrase as holding back and not being the one who starts things.
 C: 三件寶都是收斂的：慈是疼惜別人，儉是少用，不敢為天下先是讓到後面。河上公說慈是「愛百姓若赤子」，說的是在上位的人怎樣對待人民。韓非子在解釋下一句「慈，故能勇」時，不只說對人，還推到做事：「聖人之於萬事也，盡如慈母之爲弱子慮也」，對每一件事，都像慈母替幼小的孩子打算那樣細心。
 CE: All three treasures hold back: the first cares for others, the second uses little, the third gives way. Heshang Gong explains tender care as "loving the people like a newborn child", thinking of how those above treat the people. Han Feizi, explaining the next sentence ("tender care, and so one can be brave"), carries it over from people to undertakings: "The sage's way with the ten thousand affairs is in everything like a loving mother's planning for a small child."
 K: 𤥯（兩處）。維基文庫都作「保」；1980年和2014年兩種整理本都作「𤥯」，讀作「寶」。今從兩種整理本。
-KE: Reading: 𤥯 (twice). Wikisource has 保 both times; the 1980 and 2014 editions both have 𤥯, read as 寶. We follow the two editions.
+KE: Reading: 𤥯 (twice). Wikisource has 保 both times; the 1980 and 2014 editions both have 𤥯, read as 寶. This book follows the two editions.
 
 ---
 T: 夫茲，=故能男；/檢，=敢能廣；/不敢為天下先，/故能為成器長。
@@ -95,7 +95,7 @@ DE: Copy A and Han Feizi have 成事長, with 事 "affairs" for 器. Han Feizi s
 DE: The division is open too. The received 能成器長 can be read 能成／器長, "can become chief of the vessels", or 能／成器長. Copy B has 為, which already means "to be"; so 成器 is one term, and 長 is its chief.
 DE: This book translates "finished vessels" as copy B has it, and does not decide whether they are things or people.
 K: 男。維基文庫和1980年整理本作「勇」；2014年整理本印作「男」，讀作「勇」。帛書照片上，上面像「田」，下面是「力」，大致可以確定。今印「男」。
-KE: Reading: 男. Wikisource and the 1980 edition have 勇; the 2014 edition prints 男 and reads it as 勇. On the silk photograph the upper part looks like 田 and the lower part is 力; we are fairly sure. We print 男.
+KE: Reading: 男. Wikisource and the 1980 edition have 勇; the 2014 edition prints 男 and reads it as 勇. On the silk photograph the upper part looks like 田 and the lower part is 力; this reading is fairly secure but not certain. This book prints 男.
 
 @p3
 T: 今舍亓茲，=且男；/舍亓檢，=且廣；/舍亓後，=且先，/則死矣。
@@ -114,7 +114,7 @@ N: 則死矣|ㄗㄜˊ ㄙˇ ㄧˇ|那就死了。「矣」表示事情一定會�
 C: 「勇、廣、先」本身並沒有被否定，錯在丟了它們的來源。河上公說捨了慈就「但為勇武」，只剩下武力；捨了儉就「但為奢泰」，只剩下奢侈。沒有慈愛的勇敢只是逞強，這樣的人，河上公說是「動入死地」，一動就走進死地。
 CE: Bravery, wide reach and being ahead are not themselves condemned; the fault lies in throwing away where they come from. Heshang Gong says that without tender care there is "only martial daring", and without sparing use "only extravagance". Bravery without care is mere force, and people like that, he says, "with every move enter the ground of death".
 K: 男。維基文庫和1980年整理本作「勇」；2014年整理本印作「男」，讀作「勇」。今印「男」，同第四句。
-KE: Reading: 男. Wikisource and the 1980 edition have 勇; the 2014 edition prints 男 and reads it as 勇. We print 男, as in sentence 4.
+KE: Reading: 男. Wikisource and the 1980 edition have 勇; the 2014 edition prints 男 and reads it as 勇. This book prints 男, as in sentence 4.
 
 ---
 T: 夫茲，/以單則朕，/以守則固。/天將建之，/如以茲垣之。

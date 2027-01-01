@@ -344,7 +344,7 @@
      "zhuyin": "ㄨˊ ㄨㄟˊ ㄦˊ ㄨˊ ㄅㄨˋ",
      "pinyin": "wú wéi ér wú bù",
      "gloss": "補字：據王弼本。「无為」是不刻意作為；「无不為」是沒有什麼做不成。乙本這一句只剩句末「為也」兩個字，甲本全部殘缺；傅奕本「而」作「則」，字數相同，兩本都合得上，所以依王弼本。「無」依乙本的習慣寫作「无」。見爭議說明。",
-     "gloss_en": "Supplied from: the Wang Bi text. To do nothing on purpose, and yet leave nothing (undone). Usage: of this sentence copy B keeps only the last two characters, 為也, and copy A nothing. Fu Yi has 則 for 而; the two are equally long and fit equally well, so we follow Wang Bi. We write 无 for 無, as copy B does. See the dispute note."
+     "gloss_en": "Supplied from: the Wang Bi text. To do nothing on purpose, and yet leave nothing (undone). Usage: of this sentence copy B keeps only the last two characters, 為也, and copy A nothing. Fu Yi has 則 for 而; the two are equally long and fit equally well, so this book follows Wang Bi. This book writes 无 for 無, as copy B does. See the dispute note."
     },
     {
      "term": "也",
@@ -379,7 +379,7 @@
    "disputed_note": "缺掉的是「無不為」還是「無以為」？甲本這裡全部殘缺，乙本也只剩句末的「為也」，要緊的那個字正好不見了。\n「無不為」：沒有什麼做不成，講的是效果。王弼、河上公本作「無為而無不為」，傅奕本作「無為則無不為」；王弼說：「有為則有所失，故無為乃無所不為也。」《莊子．知北遊》已經引作「无爲而无不爲也」。據2011年《郭店楚墓竹書》整理本，郭店竹簡（約公元前三百年）作「亡為而亡不為」。\n「無以為」：沒有什麼目的，不為了什麼而做，講的是動機。嚴遵本作「至於無為而無以為」。帛書第三十八章「上德无為，而无以為也」也是這樣說，所以帛書在這裡也可能是「无以為」。\n兩種文字的字數一樣，句末的「為也」又兩種都接得上，所以分不出來。據日本學者池田知久的論文，北大漢簡（來歷不明）這一句也殘缺，他是據郭店本、王弼本等補的。\n本書依王弼本，因為支持它的證據較早、較多，所以補作「无不為」；但這不表示帛書原來一定如此。",
    "disputed_note_en": "Is the lost wording 無不為 or 無以為? Copy A is lost here and copy B keeps only 為也 at the end; the character that matters most is just the one missing.\n無不為, \"there is nothing that does not get done\", is about results. The Wang Bi and Heshang Gong texts have it, and Fu Yi's text too, with 則 \"then\" in place of 而; Wang Bi says: \"Where there is doing, something is lost; so it is doing nothing that leaves nothing undone.\" The \"Knowledge Wandered North\" chapter of the Zhuangzi already quotes the line in this form. According to the 2011 edition of the Guodian bamboo slips, that text (about 300 BC) has 亡為而亡不為, the same words.\n無以為, \"it has nothing for the sake of which it acts\", is about motive. Yan Zun's text reads \"until one comes to doing nothing, with nothing for the sake of which one acts\". Chapter 38 on the silk says the same of highest virtue, 无為，而无以為也, so the silk may have had 无以為 here as well.\nThe two readings have the same number of characters, and the 為也 at the end fits both, so the silk cannot decide between them. According to a paper by the Japanese scholar Ikeda Tomohisa, the Peking University bamboo text (origin unknown) is damaged in this line too, and he fills it in from the Guodian, Wang Bi and other texts.\nThis book follows the Wang Bi text, which has the earlier and the greater evidence behind it, and supplies 无不為; that does not prove that the silk read so.",
    "textual_note": "為也。維基文庫和1980年整理本都當作缺字；2014年整理本據殘片和襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。1980年整理本補作「為矣」。",
-   "textual_note_en": "Reading: 為也. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from a loose fragment and ink offset on a lining sheet. We print it. The 1980 edition had supplied 為矣."
+   "textual_note_en": "Reading: 為也. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from a loose fragment and ink offset on a lining sheet. This book prints it. The 1980 edition had supplied 為矣."
   },
   {
    "id": "laozi48-004",
@@ -619,7 +619,7 @@
    "commentary": "河上公：「及其好有事，則政教煩，民不安」。政令和教化太繁瑣，人民就不安寧。王弼說這是「失統本也」，丟掉了統領一切的根本。",
    "commentary_en": "Heshang Gong: \"Once one is fond of making business, government and teaching become troublesome and the people have no peace.\" Wang Bi says that this is \"to lose the root that holds everything together\".",
    "textual_note": "𦔻人之、有不、下矣。維基文庫和1980年整理本都當作缺字；2014年整理本據殘片和襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。1980年整理本補作「將欲」、「又不」、「下矣」。",
-   "textual_note_en": "Readings: 𦔻人之, 有不, 下矣. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from a loose fragment and ink offset on a lining sheet. We print them. The 1980 edition had supplied 將欲, 又不 and 下矣."
+   "textual_note_en": "Readings: 𦔻人之, 有不, 下矣. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from a loose fragment and ink offset on a lining sheet. This book prints them. The 1980 edition had supplied 將欲, 又不 and 下矣."
   }
  ],
  "paragraph_count": 2

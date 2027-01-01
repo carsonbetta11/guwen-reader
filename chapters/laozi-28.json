@@ -288,7 +288,7 @@
      "zhuyin": "ㄧㄥ",
      "pinyin": "yīng",
      "gloss": "補字：據甲本。甲本作「復歸嬰兒」。「嬰兒」是剛出生的孩子。乙本的缺口約有兩個字寬，下面兩段又都作「復歸於」，所以兩種整理本補「於嬰」兩個字；本書照規則先用甲本。",
-     "gloss_en": "Supplied from: silk copy A, which has 復歸嬰兒. 嬰兒 is a newborn child. Usage: the gap in copy B has room for about two characters, and the two parallel stanzas have 復歸於, so both modern editions supply 於嬰; by our rule copy A comes first."
+     "gloss_en": "Supplied from: silk copy A, which has 復歸嬰兒. 嬰兒 is a newborn child. Usage: the gap in copy B has room for about two characters, and the two parallel stanzas have 復歸於, so both modern editions supply 於嬰; by this book's rule copy A comes first."
     }
    ],
    "disputed": true,
@@ -297,7 +297,7 @@
    "commentary": "王弼說「嬰兒不用智，而合自然之智」。《淮南子．道應》拿趙襄子的故事說明前三句：知伯在酒席上打他的頭，他忍住，後來才打敗知伯。想爾注說「專精無為，道德常不離之，更反為嬰兒」。",
    "commentary_en": "Wang Bi: \"A baby does not use cleverness, and is in accord with the cleverness that is so of itself.\" The Huainanzi, \"Responses of the Way\", explains the first three lines by the story of Zhao Xiangzi: Zhibo struck him on the head at a feast, he put up with it, and only later defeated Zhibo. The Xiang'er commentary: \"Gather the essence and do nothing, and the virtue of the Way never leaves one; one turns back into a baby.\"",
    "textual_note": "离。維基文庫作「離」；1980年和2014年整理本都作「离」。帛書照片模糊，今從兩種整理本。「歸」和「兒」，維基文庫和1980年整理本當作缺字，2014年整理本根據圖版上的殘筆讀出。「嬰」據甲本補；帛書這裡的空位容得下兩個字，兩種整理本都補「於嬰」。",
-   "textual_note_en": "Readings: 离. Wikisource has 離; the 1980 and 2014 editions both have 离. The silk photograph is blurred, and we follow the two editions. 歸 and 兒: Wikisource and the 1980 edition treat them as lost; the 2014 edition reads them from traces on the plate. 嬰 is supplied from copy A; the gap on the silk has room for two characters, and both editions supply 於嬰."
+   "textual_note_en": "Readings: 离. Wikisource has 離; the 1980 and 2014 editions both have 离. The silk photograph is blurred, and this book follows the two editions. 歸 and 兒: Wikisource and the 1980 edition treat them as lost; the 2014 edition reads them from traces on the plate. 嬰 is supplied from copy A; the gap on the silk has room for two characters, and both editions supply 於嬰."
   },
   {
    "id": "laozi28-002",
@@ -973,7 +973,7 @@
      "zhuyin": "ㄩㄥˋ",
      "pinyin": "yòng",
      "gloss": "任用，這裡理解為被任用。王弼、河上公、傅奕本作「用之」，見爭議說明。",
-     "gloss_en": "To use; here we understand \"to be used, employed\". Usage: the Wang Bi, Heshang Gong and Fu Yi texts have 用之 \"use it\"; see the dispute note."
+     "gloss_en": "To use; understood here as \"to be used, employed\". Usage: the Wang Bi, Heshang Gong and Fu Yi texts have 用之 \"use it\"; see the dispute note."
     },
     {
      "term": "官長",

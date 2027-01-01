@@ -7,7 +7,7 @@ T: 大上，~下知又〔之〕；/亓〔次〕，~親譽之；/亓次，~畏之
 Z: ㄊㄞˋ ㄕㄤˋ ㄒㄧㄚˋ ㄓ ㄧㄡˇ ㄓ ㄑㄧˊ ㄘˋ ㄑㄧㄣ ㄩˋ ㄓ ㄑㄧˊ ㄘˋ ㄨㄟˋ ㄓ ㄑㄧˊ ㄒㄧㄚˋ ㄨˇ ㄓ
 B: 最上等的君主，下面的人知道有他；次一等的，下面的人親近他、稱讚他；再次一等的，下面的人害怕他；最下等的，下面的人輕慢他。
 E: With the highest, those below know that there is one; with the next, they feel close and give praise; with the next, they are afraid; with the lowest, they show contempt.
-N: 大上|ㄊㄞˋ ㄕㄤˋ|古今字：大 → 太。最上等。讀ㄊㄞˋ，不讀ㄉㄚˋ。「太」是從「大」分出來的字。這裡理解為最上等的君主，原文沒有寫出「君主」；別的講法見爭議說明。甲本也寫「大」；王弼、河上公、傅奕本作「太」。|Older form: 大 → 太. The highest; read ㄊㄞˋ, not ㄉㄚˋ. Usage: 太 split off from 大. Here we understand the highest kind of ruler, whom the text does not name; for another view see the dispute note. Copy A also has 大, the received texts 太.
+N: 大上|ㄊㄞˋ ㄕㄤˋ|古今字：大 → 太。最上等。讀ㄊㄞˋ，不讀ㄉㄚˋ。「太」是從「大」分出來的字。這裡理解為最上等的君主，原文沒有寫出「君主」；別的講法見爭議說明。甲本也寫「大」；王弼、河上公、傅奕本作「太」。|Older form: 大 → 太. The highest; read ㄊㄞˋ, not ㄉㄚˋ. Usage: 太 split off from 大. Understood here as the highest kind of ruler, whom the text does not name; for another view see the dispute note. Copy A also has 大, the received texts 太.
 N: 下|ㄒㄧㄚˋ|在下面的人、人民。四行的「知、親譽、畏、母」都是他們做的。最後一行的「亓下」不同，是「最下等的」。|Those below, the people. Usage: in all four lines it is they who know, praise, fear and despise. The 下 of the last line is another use: 亓下 is "the lowest of them".
 N: 又|ㄧㄡˇ|通假：又 → 有。有、存在。讀ㄧㄡˇ，不讀ㄧㄡˋ。「又」是「有」的聲旁，第一章也這樣寫。甲本和王弼、河上公、傅奕本作「有」。|Loan character: 又 → 有. There is; read ㄧㄡˇ, not ㄧㄡˋ. Usage: 又 is the phonetic part of 有, as in chapter 1. Copy A and the received texts have 有.
 N: 之|ㄓ|補字：據甲本。他，指上面的君主。後面三個「之」也是。|Supplied from: silk copy A. The ruler above. Usage: so are the other three 之.
@@ -51,7 +51,7 @@ B: 遲疑慎重啊，他把話看得很貴重。功業完成了，事情辦成�
 E: So slow about it! That is how dearly words are held. The work is completed, the task is carried through, and yet the people say: "We are so of ourselves."
 N: 猷|ㄧㄡˊ|異體字：猷 → 猶。遲疑、慎重，跟第十五章一樣。河上公、傅奕本作「猶」，王弼本作「悠」。陸德明說孫登等人的本子作「由」。別的講法見爭議說明。|Variant form: 猷 → 猶. Slow, holding back, as in chapter 15. Usage: the Heshang Gong and Fu Yi texts have 猶, the Wang Bi text 悠; Lu Deming notes copies with 由. For other views see the dispute note.
 N: 呵|ㄏㄜ|語氣詞，「啊」。王弼、河上公、傅奕本作「兮」。|An exclamation. Usage: the received texts have 兮.
-N: 亓|ㄑㄧˊ|異體字：亓 → 其。他，本書理解為上面說的君主。|Variant form: 亓 → 其. That one; here we understand the ruler.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。他，本書理解為上面說的君主。|Variant form: 亓 → 其. That one; understood here as the ruler.
 N: 貴言|ㄍㄨㄟˋ ㄧㄢˊ|把話看得貴重，不輕易說。「貴」是動詞。|To hold words dear and not speak lightly. Usage: 貴 is a verb.
 N: 遂|ㄙㄨㄟˋ|完成、做成。「成功遂事」是兩個動詞各帶賓語；王弼、河上公、傅奕本作「功成事遂」。|To carry through. Usage: 成 and 遂 are verbs with their objects; the received texts have 功成事遂.
 N: 胃|ㄨㄟˋ|通假：胃 → 謂。說。後面是百姓說的話。王弼、河上公本作「皆謂」，傅奕本作「皆曰」，都多一個「皆」。|Loan character: 胃 → 謂. To say; what follows is what the people say. Usage: the Wang Bi and Heshang Gong texts have 皆謂, Fu Yi's 皆曰, with 皆 "all" added.

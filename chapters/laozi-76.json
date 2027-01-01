@@ -248,7 +248,7 @@
      "zhuyin": "ㄏㄥˊ",
      "pinyin": "héng",
      "gloss": "僵硬、挺硬，這是照上下文推測的意思。帛書上這個字寫作「骨」加「恆」，字典裡沒有，也打不出來，所以本書印它的聲旁「恆」，也照「恆」注音；它在這裡不是「永遠」。甲本寫的是「艹」加「恆」。1980年的整理者認為意思跟「骾」（堅硬）相近。王弼、河上公、嚴遵、傅奕本都沒有「恆信」兩個字，只作「其死也堅強」。",
-     "gloss_en": "Stiff, rigid: a meaning guessed from the context. Usage: the silk has a character made of 骨 \"bone\" and 恆, found in no dictionary and not typable; we print and read its sound part, 恆, which does not mean \"always\" here. Copy A has 艹 with 恆. The editors of 1980 take the word as close to 骾 \"hard\". None of the received texts have 恆信."
+     "gloss_en": "Stiff, rigid: a meaning guessed from the context. Usage: the silk has a character made of 骨 \"bone\" and 恆, found in no dictionary and not typable; this book prints and reads its sound part, 恆, which does not mean \"always\" here. Copy A has 艹 with 恆. The editors of 1980 take the word as close to 骾 \"hard\". None of the received texts have 恆信."
     },
     {
      "term": "信",
@@ -291,7 +291,7 @@
    "commentary": "這個道理在漢代也很有名。《說苑．敬慎》裡，晉國的叔向已經八十歲，有人問他剛和柔哪一個堅固，他說「齒再墮而舌尚存」，牙齒掉了，舌頭還在；又引老聃的話，文字跟這裡很接近，說死後是「剛強」。嚴遵也舉人和草木：人剛生下來「骨弱筋柔」，老了就「舌縮體伸」，舌頭縮短、身體挺直。",
    "commentary_en": "The thought was well known in Han times. In the Shuoyuan (\"Garden of Sayings\"), Shuxiang of Jin, eighty years old, is asked whether the hard or the soft is the more lasting. He says: \"My teeth have fallen out a second time, and my tongue is still here\", and then quotes Lao Dan in words very close to these, with \"hard and strong\" for the dead. Yan Zun too compares people and plants: at birth \"the bones are weak and the sinews soft\"; in old age \"the tongue shrinks and the body stretches out straight\".",
    "textual_note": "恆、椊、𣒞。「恆」：1980年和2014年兩種整理本都作左「骨」右「恆」的一個字，字書沒有，電腦也打不出來；維基文庫作「恆」，今暫印「恆」，存疑。「椊」：維基文庫作「脆」；兩種整理本都作「椊」，讀作「脆」。「𣒞」：維基文庫作「桔」；兩種整理本都作「𣒞」，讀作「枯」。",
-   "textual_note_en": "Readings: 恆, 椊, 𣒞. 恆: the 1980 and 2014 editions both have a character with 骨 on the left and 恆 on the right, which is in no dictionary and cannot be typed; Wikisource has 恆, and we print that for now, as uncertain. 椊: Wikisource has 脆; both editions have 椊, read as 脆. 𣒞: Wikisource has 桔; both editions have 𣒞, read as 枯."
+   "textual_note_en": "Readings: 恆, 椊, 𣒞. 恆: the 1980 and 2014 editions both have a character with 骨 on the left and 恆 on the right, which is in no dictionary and cannot be typed; Wikisource has 恆, and this book prints that for now, as uncertain. 椊: Wikisource has 脆; both editions have 椊, read as 脆. 𣒞: Wikisource has 桔; both editions have 𣒞, read as 枯."
   },
   {
    "id": "laozi76-002",
@@ -561,7 +561,7 @@
      "zhuyin": "ㄍㄥˋ",
      "pinyin": "gèng",
      "gloss": "或通假：兢 → 㮓。到盡頭、完結。照「㮓」讀ㄍㄥˋ，不讀ㄐㄧㄥ。「兢」平常見於「戰戰兢兢」，是小心害怕，放在這裡講不通。1980年的整理者讀作「㮓」；《說文》：「㮓：竟也。从木恆聲。」「竟」就是終了。甲本這裡寫「恆」，正好是「㮓」的聲旁。2014年的整理者認為是哪一個詞還沒有定論。本書暫依1980年的讀法，教育部辭典「兢」沒有這個音義。其他講法見爭議說明。",
-     "gloss_en": "Possible loan: 兢 → 㮓. To come to an end; read ㄍㄥˋ, not ㄐㄧㄥ. Usage: 兢 \"wary, fearful\" makes no sense here. The editors of 1980 read it as 㮓, which the Shuowen explains as \"to end\"; copy A has 恆, the phonetic part of 㮓. The editors of 2014 regard the question as still open, and we follow the 1980 reading only for the time being. See the dispute note."
+     "gloss_en": "Possible loan: 兢 → 㮓. To come to an end; read ㄍㄥˋ, not ㄐㄧㄥ. Usage: 兢 \"wary, fearful\" makes no sense here. The editors of 1980 read it as 㮓, which the Shuowen explains as \"to end\"; copy A has 恆, the phonetic part of 㮓. The editors of 2014 regard the question as still open, and this book follows the 1980 reading only for the time being. See the dispute note."
     }
    ],
    "disputed": true,

@@ -59,7 +59,7 @@ DE: Do 吾 and 我, both "I", mean the same, or are they different?
 DE: Guo Xiang says "I lost me: I have forgotten myself," and Cheng Xuanying "to lose is like to forget"; both speak only of forgetting oneself and give the two words no separate roles.
 DE: Lin Xiyi (Song) says "吾 is simply 我": the words mean the same, but Zhuangzi avoids saying 我喪我 to show that as long as a trace of selfishness remains, a gap opens between 吾 and 我.
 DE: Luo Miandao (late Song to early Yuan) divides them: "吾 is the spirit, 我 is the body," so the spirit forgets the body; Hanshan Deqing (Ming) says "吾 refers to the true self," and what is lost is the body of flesh and blood. The modern scholar Chen Guying takes 吾 as the true self and 我 as the self stuck in its own views.
-DE: Our 白話 follows Guo and Cheng and keeps to the letter: "I lost myself."
+DE: The 白話 here follows Guo and Cheng and keeps to the letter: "I lost myself."
 C: 郭象：「吾喪我，我自忘矣，我自忘矣，天下有何物足識哉。故都忘外內，然後超然俱得。」忘了自己，天下就沒有什麼需要分辨的了；內外都忘，才能超然得到一切。成疏也說：「喪，由忘也。」
 CE: Guo Xiang: "'I lost me' means I forgot myself; and once I have forgotten myself, what in the world is there worth telling apart? So only after forgetting both outer and inner does one rise above it all and gain everything." Cheng Xuanying likewise says: "喪 means to forget."
 ---
@@ -94,7 +94,7 @@ D: 本書白話依成玄英，譯作「大自然」。
 DE: Is 大塊 "the great lump" no thing at all, nature, heaven and earth, or the earth?
 DE: Guo Xiang says: "the great lump is no thing": there is nothing that breathes out, only "breath that, lump-like, breathes out of itself." Cheng Xuanying says: "the great lump is a name for what makes things, and also a name for the self-so (nature)." The Shiwen quotes Sima Biao: "the look of the great unhewn," and reports that interpreters took it "as nothingness, as the primal breath, as the undivided whole, or as Heaven." So the great lump may be emptiness, primal breath, Heaven, or nature as a whole.
 DE: Later commentators are more concrete: Lin Xiyi (Song) says "the great lump is heaven and earth," and Chu Boxiu (Song) likewise leans toward the space between heaven and earth. Yu Yue (Qing, quoted by Guo Qingfan) rejects the early readings: "the great lump is the earth," since 塊 is a clod of soil and the passage is about the flutes of earth; Wang Xianqian (Qing) adopts this.
-DE: Our 白話 follows Cheng Xuanying and renders it 大自然 "nature".
+DE: The 白話 here follows Cheng Xuanying and renders it 大自然 "nature".
 ---
 T: 是唯無作，作則萬竅怒呺。
 Z: ㄕˋ ㄨㄟˊ ㄨˊ ㄗㄨㄛˋ ㄗㄨㄛˋ ㄗㄜˊ ㄨㄢˋ ㄑㄧㄠˋ ㄋㄨˋ ㄏㄠˊ
@@ -135,7 +135,7 @@ DE: Is 畏隹 the forest swaying in the wind, or the rise and fall of the hills?
 DE: Guo Xiang says it is "what a great wind is bound to fan into motion," and Cheng Xuanying says "畏佳 is the look of being fanned and shaken": both mean the mountain forest tossing and swaying in a great wind (their text has 佳).
 DE: The Shiwen quotes Li Yi: "畏隹 is the look of hills and mounds," the rise and fall of the wooded heights; Cui Zhuan's text writes 畏 as 㟪. The first reading describes motion in the wind, the second a landform.
 DE: Later readers also split. Lin Xiyi (Song) says "the look of trees swaying," and Hanshan Deqing (Ming) likewise takes it as swaying; Luo Miandao (late Song to early Yuan) takes it as the twisting of the mountains, and Wang Xianqian (Qing) says "it is 㟪崔, the same as 崔巍," high and craggy. The modern scholar Xi Tong (quoted in Qian Mu's Zhuangzi zuanjian) goes further: 林 "forest" is a miswriting of 陵 "hill" and 畏隹 is the same as 崔嵬 "towering," so the phrase describes high, steep hills.
-DE: Our 白話 follows Guo and Cheng.
+DE: The 白話 here follows Guo and Cheng.
 ---
 T: 激者，謞者，叱者，吸者，叫者，譹者，宎者，咬者，
 Z: ㄐㄧ ㄓㄜˇ ㄒㄩㄝˋ ㄓㄜˇ ㄔˋ ㄓㄜˇ ㄒㄧ ㄓㄜˇ ㄐㄧㄠˋ ㄓㄜˇ ㄏㄠˊ ㄓㄜˇ ㄧㄠˇ ㄓㄜˇ ㄐㄧㄠ ㄓㄜˇ
@@ -201,8 +201,8 @@ D: 本書白話依郭象。
 DE: Two things are at issue: whether the text reads 自己 "of itself" or 自已 "stops of itself," and whether there is anyone who "rouses" the sounds.
 DE: Guo Xiang reads 自己: "what is so of itself is called natural," and asks "who is in charge of rousing them and making them so?" For him the last question is rhetorical, and no one stands behind the sounds; the modern philosopher Mou Zongsan understands it the same way.
 DE: Sima Biao (from notes to the Wenxuan quoted by Guo Qingfan) reads 自已: "已 means to stop: each is made to stop as its nature allows," and Wang Xianqian (Qing) also explains that the wind lets each hollow stop by itself.
-DE: As for the one who rouses, many later commentators think someone is meant: Lin Xiyi (Song) says "what blows them is the maker of things"; Hanshan Deqing (Ming) says the question is asked so that "people will recognize the true ruler"; Wang Xianqian says the answer is "what is called the true lord below." The line then turns from denying a master to sending us in search of one.
-DE: Our 白話 follows Guo Xiang.
+DE: As for the one who rouses, many later commentators think someone is meant: Lin Xiyi (Song) says "what blows them is the maker of things"; Hanshan Deqing (Ming) says the question is asked so that "people will recognize the true ruler"; Wang Xianqian says the answer is "what is called the true lord below." The line then turns from denying a master to sending the reader in search of one.
+DE: The 白話 here follows Guo Xiang.
 C: 郭象：「夫天籟者，豈復別有一物哉？即眾竅比竹之屬，接乎有生之類，會而共成一天耳。」又說：「物皆自得之耳，誰主怒之使然哉。」天籟不是另一種聲音，而是萬物各自發聲、自然而然這件事本身，背後並沒有主使者。
 CE: Guo Xiang: "As for the flutes of Heaven, how could they be some other thing? They are simply the hollows, the bamboo pipes and the like, joined with all living kinds, which together make up one Heaven." And: "Things all attain it of themselves; who is there to rouse them and make them so?" The flutes of Heaven are not another sound but the very fact that each thing sounds of itself; no one stands behind it giving orders.
 
@@ -225,7 +225,7 @@ DE: Cheng Xuanying says great wisdom "follows its nature, empty and plain, with 
 DE: Guo Xiang says only that this is "how kinds of knowing differ," without ranking them.
 DE: Luo Miandao (late Song to early Yuan) takes 閑閑 as being on guard everywhere, "fencing off and fencing off again"; Hanshan Deqing (Ming) likewise explains 閑 as a railing that keeps people from overstepping, and says both kinds "are small knowing, merely the knowing of the world," so great wisdom is criticized too.
 DE: For 間間, Yu Yue (Qing, quoted by Guo Qingfan) proposes "to spy": "it means being fond of prying into others," and Wang Xianqian (Qing) follows him.
-DE: Our 白話 follows Cheng Xuanying.
+DE: The 白話 here follows Cheng Xuanying.
 C: 成玄英：「夫智惠寬大之人，率性虛淡，無是無非；小智狹劣之人，性靈褊促，有取有拾。」大智沒有是非要守，所以從容；小智忙著取捨，所以處處分別。
 CE: Cheng Xuanying: "People of broad, great wisdom follow their nature, empty and plain, without right or wrong; people of narrow, small wisdom are cramped in spirit, always taking this and discarding that." Great wisdom has no right and wrong to defend, so it is at ease; small wisdom is busy choosing, so it divides everything.
 ---
@@ -244,7 +244,7 @@ DE: Is 炎炎 fierce or radiant like fire, or is it "bland"?
 DE: Cheng Xuanying: "炎炎 means fierce," and great words are "like a fierce fire blazing across the plains, sweeping everything clean"; the Shiwen quotes Emperor Jianwen: "the look of splendor and abundance."
 DE: But Li Yi's text has 淡 "bland" instead, which he explains as "making right and wrong the same": great words are plain and do not take sides. On the first reading great words are forceful like fire; on Li Yi's they are flat and mild.
 DE: Later commentators mostly keep the sense of flame but judge it differently: for Lin Xiyi (Song) it is praise, "having radiance"; Luo Miandao (late Song to early Yuan) says "the look of scorching people," and Hanshan Deqing (Ming) says such talk smokes people out "so that they dare not offend," which is criticism; Wang Xianqian (Qing) also says "having a fiery air."
-DE: Our 白話 follows Cheng Xuanying.
+DE: The 白話 here follows Cheng Xuanying.
 ---
 T: 其寐也魂交，其覺也形開。
 Z: ㄑㄧˊ ㄇㄟˋ ㄧㄝˇ ㄏㄨㄣˊ ㄐㄧㄠ ㄑㄧˊ ㄐㄩㄝˊ ㄧㄝˇ ㄒㄧㄥˊ ㄎㄞ
@@ -280,7 +280,7 @@ Z: ㄑㄧˊ ㄈㄚ ㄖㄨㄛˋ ㄐㄧ ㄍㄨㄚ ㄑㄧˊ ㄙ ㄕˋ ㄈㄟ ㄓ �
 B: 他們發起言論，快得像弩機射箭，說的就是他們專門主管是非。
 E: They let fly like a crossbow trigger: that is, they take charge of right and wrong.
 N: 機栝|ㄐㄧ ㄍㄨㄚ|弩上發箭的機關和箭尾扣弦的地方，比喻出手極快。成疏：「機，弩牙也。栝，箭栝也。」教育部正引本句。|The crossbow trigger and the arrow's notch; an image of sudden release.
-N: 司|ㄙ|主管、掌管。讀ㄙ。成玄英：「司，主也」，宋代林希逸的解釋也一樣；本書白話「專門主管是非」依此。|To be in charge of. Usage: Cheng Xuanying and Lin Xiyi (Song) both gloss 司 as 主, "to be in charge"; our translation follows them.
+N: 司|ㄙ|主管、掌管。讀ㄙ。成玄英：「司，主也」，宋代林希逸的解釋也一樣；本書白話「專門主管是非」依此。|To be in charge of. Usage: Cheng Xuanying and Lin Xiyi (Song) both gloss 司 as 主, "to be in charge"; the translation here follows them.
 N: 之謂|ㄓ ㄨㄟˋ|「……之謂也」＝說的就是……。|"This is what is meant by…".
 ---
 T: 其留如詛盟，其守勝之謂也。
@@ -360,7 +360,7 @@ D: 本書白話依郭象。
 DE: Is 此 "this" in 旦暮得此 these moods, or the source they come from?
 DE: Guo Xiang notes only "this says they arise of themselves": these moods come morning and evening, produced by themselves, with no source behind them.
 DE: Later commentators mostly take "this" as the source itself. Lü Huiqing (Northern Song, quoted by Chu Boxiu) says one must "match it with the mind"; Lin Xiyi (Song) says "this is the maker of things; this word 'this' carries great weight"; Hanshan Deqing (Ming) says the word quietly points to the "true ruler"; Wang Xianqian (Qing) says "this is the root of life," which one may come to see between a morning and an evening. For Guo Xiang the line says there is nothing further to ask; for the later readers it says that what things live from can be grasped any day.
-DE: Our 白話 follows Guo Xiang.
+DE: The 白話 here follows Guo Xiang.
 ---
 T: 非彼無我，非我無所取，是亦近矣，而不知其所為使。
 Z: ㄈㄟ ㄅㄧˇ ㄨˊ ㄨㄛˇ ㄈㄟ ㄨㄛˇ ㄨˊ ㄙㄨㄛˇ ㄑㄩˇ ㄕˋ ㄧˋ ㄐㄧㄣˋ ㄧˇ ㄦˊ ㄅㄨˋ ㄓ ㄑㄧˊ ㄙㄨㄛˇ ㄨㄟˊ ㄕˇ
@@ -378,7 +378,7 @@ DE: Is 彼 "that" nature, a maker or true ruler, or the moods listed above?
 DE: Guo Xiang and Cheng Xuanying both say "彼 is the self-so (nature)": without nature there is no me.
 DE: Later commentators mostly lean toward a master: Lin Xiyi (Song) says "without the maker of things I could not be like this," and Luo Miandao (late Song to early Yuan) also names the maker; Hanshan Deqing (Ming) says it is the "true ruler"; Xuan Ying (Qing, quoted by Wang Xianqian) says "彼 is the 此 above," linking it to "morning and evening we come by this."
 DE: The modern scholar Zhu Guiyao instead holds that 彼 means the states of mind just listed, "joy and anger, sorrow and delight …." On this reading the line says that moods and self depend on each other: without them no me, without me nowhere for them to appear.
-DE: Our 白話 follows Guo and Cheng.
+DE: The 白話 here follows Guo and Cheng.
 C: 郭象：「凡物云云，皆自爾耳，非相為使也，故任之而理自至矣。」萬物都是自己如此，並非互相役使，所以放任它們，條理自然就到了。
 CE: Guo Xiang: "All the many things are simply so of themselves; they do not drive one another, so if we leave them be, order comes of itself." Things are as they are by themselves, not because something makes them so.
 ---
@@ -398,7 +398,7 @@ DE: Is there really a "true ruler"? This is one of the great questions of the ch
 DE: Guo Xiang says no: one looks for its traces "and in the end cannot find them, which makes clear that things are all so of themselves and nothing makes them so."
 DE: Most later commentators say yes, only it has no form: Wang Pang (Northern Song) says "the true ruler is the mystery of the utmost Way, which governs creation"; Lin Xiyi (Song) says "the true ruler is the maker of things," though Zhuangzi "does not dare to take it as really existing"; Hanshan Deqing (Ming) says "the true ruler is within the human body and has no form of its own," the real master each of us should recognize.
 DE: Among modern scholars, Chen Guying takes it as the real self, and Zhu Guiyao also thinks it truly exists, as the counterpart of what Western philosophy calls the soul.
-DE: Our 白話 keeps to the letter, "it seems there is"; the commentary note follows Guo Xiang.
+DE: The 白話 here keeps to the letter, "it seems there is"; the commentary note follows Guo Xiang.
 C: 郭象：「起索真宰之朕迹，而亦終不得，則明物皆自然，無使物然也。」去找主宰的痕跡始終找不到，正好說明萬物都是自然而然，沒有誰使它們如此。
 CE: Guo Xiang: "We set out to look for traces of a true ruler and never find any; this shows that all things are so of themselves, and nothing makes them so." The failure to find a ruler is itself the lesson.
 ---
@@ -417,7 +417,7 @@ DE: Does the line say 已信 "already certain", or 己信 "trusting oneself"?
 DE: The base text and the text in the Nanhua zhenjing zhushu differ here: the latter reads 可行己信, with 己 "oneself" instead of 已 "already." Guo Xiang explains: "whoever walks trusts that he himself can walk," and Cheng Xuanying: "trusting himself he puts it to use, and goes as he intends": one acts simply by trusting oneself, with no need of anything outside.
 DE: With the base text's 已, the line means "that it works is already certain." The two characters differ by one stroke, but the sense moves between "trusting oneself" and "already proven."
 DE: The main later commentators also read 已信 and take the subject to be the true ruler: Lin Xiyi (Song) says "已信 means quite real"; Hanshan Deqing (Ming) says "there truly is a real substance that can be trusted"; Wang Xianqian (Qing) says "that it can move me is already certain, yet I do not see the form of what moves me."
-DE: Our 白話 follows the base text.
+DE: The 白話 here follows the base text.
 ---
 T: 百骸九竅六藏，賅而存焉，吾誰與為親？
 Z: ㄅㄞˇ ㄏㄞˊ ㄐㄧㄡˇ ㄑㄧㄠˋ ㄌㄧㄡˋ ㄗㄤˋ ㄍㄞ ㄦˊ ㄘㄨㄣˊ ㄧㄢ ㄨˊ ㄕㄟˊ ㄩˇ ㄨㄟˊ ㄑㄧㄣ
@@ -461,7 +461,7 @@ DE: Does this line say that there is a true lord, or is it a rhetorical question
 DE: Cheng Xuanying first says: "Simply let it be and forget about it, without straining the mind: this is the true lord, the wondrous Way, present within." So there is a true lord. He then gives another view: "The true lord is the true ruler mentioned earlier … so the question is posed only to show that there is no true lord," taking the line as a rhetorical question.
 DE: Guo Xiang says only: "Let them be and they are so of themselves; then nothing is false," so the "true lord" is simply the genuineness of things left to themselves.
 DE: Later commentators mostly take the line as affirming a true lord: Lin Xiyi (Song) says "the maker of things is the true lord"; Hanshan Deqing (Ming) says "since there is a true lord in me, why do people not seek it themselves?"; Wang Xianqian (Qing) says "yet there is a true lord there: it is the 'true ruler' above." The modern scholar Chen Guying also treats true lord and true ruler as synonyms for the real self.
-DE: Our punctuation follows the base text (a statement), and our 白話 follows Cheng's first reading.
+DE: The punctuation here follows the base text (a statement), and the 白話 here follows Cheng's first reading.
 ---
 T: 如求得其情與不得，無益損乎其真。
 Z: ㄖㄨˊ ㄑㄧㄡˊ ㄉㄜˊ ㄑㄧˊ ㄑㄧㄥˊ ㄩˇ ㄅㄨˋ ㄉㄜˊ ㄨˊ ㄧˋ ㄙㄨㄣˇ ㄏㄨ ㄑㄧˊ ㄓㄣ
@@ -527,7 +527,7 @@ DE: Is 芒 "in the dark" a not-knowing that everyone shares, or a confusion one 
 DE: Guo Xiang says: "All the things above become so without knowing why they are so," and "though the ten thousand things differ, in that their living does not come from knowing, none is different; so everything in the world is in the dark." For him 芒 just means not knowing why one is as one is; everyone is like this, and it is no fault.
 DE: Cheng Xuanying says: "芒 means dim and dark," and "Zhuangzi, a true person who embodies the Way, clear and penetrating in wisdom, stoops to share the dust of the world, and so says 'am I alone blind'": Zhuangzi in fact sees clearly and only humbly counts himself among the confused. Cheng says outright: "Guo's note is a little off; I do not follow it here."
 DE: Later commentators mostly leave Guo Xiang and take 芒 as a confusion one should wake from: Chen Xiangdao (Northern Song, quoted by Chu Boxiu) says "being in the dark is man's part; not being in the dark is Heaven's," so the inborn mind is clear and people cloud it themselves; Lin Xiyi (Song) says "dim, dim, without insight," and hears the question as a wake-up call; Wang Xianqian (Qing) also quotes Cheng's gloss.
-DE: Our 白話 follows Guo Xiang, taking 芒 as the not-knowing-why that everyone shares.
+DE: The 白話 here follows Guo Xiang, taking 芒 as the not-knowing-why that everyone shares.
 ---
 T: 夫隨其成心而師之，誰獨且無師乎？
 Z: ㄈㄨˊ ㄙㄨㄟˊ ㄑㄧˊ ㄔㄥˊ ㄒㄧㄣ ㄦˊ ㄕ ㄓ ㄕㄟˊ ㄉㄨˊ ㄑㄧㄝˇ ㄨˊ ㄕ ㄏㄨ
@@ -547,7 +547,7 @@ DE: Guo Xiang: "The mind that is sufficient to govern the workings of one's whol
 DE: Cheng Xuanying: "Feeling fenced in and stuck, clinging to one school's partial view: this is called the formed mind." For him it is prejudice, which everyone takes as teacher, and the line becomes a criticism.
 DE: Later readers split even further. One side ranks the formed mind higher than Guo Xiang did: Lü Huiqing (Northern Song) calls it the mind "I received from Heaven"; Lin Xiyi (Song) "Heaven's pattern, whole and lacking nothing"; Hanshan Deqing (Ming) "the true mind, ready-made and originally ours."
 DE: The other side agrees with Cheng Xuanying: Chu Boxiu (Song) says it is exactly where distinctions of right and wrong sprout and "cannot be spoken of as good"; Guo Songtao (Qing, quoted by Guo Qingfan) says it is right and wrong that "entered first and became master"; and the modern scholars Feng Youlan and Chen Guying also read it as preconception, bias.
-DE: Our 白話 follows Guo Xiang and renders 成心 neutrally as "the mind already formed."
+DE: The 白話 here follows Guo Xiang and renders 成心 neutrally as "the mind already formed."
 ---
 T: 奚必知代而心自取者有之，愚者與有焉。
 Z: ㄒㄧ ㄅㄧˋ ㄓ ㄉㄞˋ ㄦˊ ㄒㄧㄣ ㄗˋ ㄑㄩˇ ㄓㄜˇ ㄧㄡˇ ㄓ ㄩˊ ㄓㄜˇ ㄩˋ ㄧㄡˇ ㄧㄢ
@@ -577,7 +577,7 @@ DE: The Shiwen also quotes Cui Zhuan: "昔 means evening," reading "leave today 
 DE: Next, the point of the sentence. Guo Xiang says: "If nothing is formed in the mind, where would right and wrong come from?" Right and wrong without a formed mind is simply impossible.
 DE: Those who later took the formed mind as something good read it differently: Hanshan Deqing (Ming) says it describes people who set up right and wrong before awakening to "the true mind they originally have"; Wang Xianqian (Qing) says "they have not yet formed a single, collected mind and recklessly raise opinions," like boasting of arrival before setting out.
 DE: Wang also points out that the Tianxia chapter lists "going to Yue today and arriving in the past" among the theses of Hui Shi and the debaters, which Zhuangzi borrows here as a comparison.
-DE: Our 白話 follows Xiang, Guo and Cheng.
+DE: The 白話 here follows Xiang, Guo and Cheng.
 ---
 T: 是以無有為有。無有為有，雖有神禹，且不能知，吾獨且奈何哉？
 Z: ㄕˋ ㄧˇ ㄨˊ ㄧㄡˇ ㄨㄟˊ ㄧㄡˇ ㄨˊ ㄧㄡˇ ㄨㄟˊ ㄧㄡˇ ㄙㄨㄟ ㄧㄡˇ ㄕㄣˊ ㄩˇ ㄑㄧㄝˇ ㄅㄨˋ ㄋㄥˊ ㄓ ㄨˊ ㄉㄨˊ ㄑㄧㄝˇ ㄋㄞˋ ㄏㄜˊ ㄗㄞ
@@ -668,7 +668,7 @@ DE: Does 以明 mean letting the two sides light each other up, or using an insi
 DE: Guo Xiang says: "To make clear that there is no right and no wrong, nothing is better than turning the Confucians and Mohists back on each other so that each makes the other clear." Cheng Xuanying likewise says "nothing beats turning that and this back on each other so that each makes the other clear": let the two sides light each other up, and their rights and wrongs cancel out. The commentators up to the Tang show no disagreement here.
 DE: From the Song on, most readers take 明 as an insight that stands above right and wrong: Lü Huiqing (Northern Song, quoted by Chu Boxiu) says "clarity means returning to one's destiny and knowing the constant"; Lin Xiyi (Song) says "clarity is Heaven's pattern"; Luo Miandao (late Song to early Yuan) says it is knowing where the true ruler is; Wang Xianqian (Qing) says "nothing is better than to illuminate it with one's original clarity." The modern scholars Lao Sze-kwang and Chen Guying go the same way: looking on with an empty, still, clear mind.
 DE: Guo Songtao (Qing, quoted by Guo Qingfan) keeps the idea of mutual light, but as checking what each side sees clearly against the other, and says "Guo Xiang's note is mistaken." The modern scholar Lou Yulie reads 以 as 已 "to stop," so that 以明 means giving up the use of cleverness.
-DE: Our 白話 follows Guo Xiang and Cheng Xuanying: "using clarity," that is, letting the two sides shed light on each other.
+DE: The 白話 here follows Guo Xiang and Cheng Xuanying: "using clarity," that is, letting the two sides shed light on each other.
 ---
 T: 物無非彼，物無非是，自彼則不見，自知則知之。
 Z: ㄨˋ ㄨˊ ㄈㄟ ㄅㄧˇ ㄨˋ ㄨˊ ㄈㄟ ㄕˋ ㄗˋ ㄅㄧˇ ㄗㄜˊ ㄅㄨˋ ㄐㄧㄢˋ ㄗˋ ㄓ ㄗㄜˊ ㄓ ㄓ
@@ -703,7 +703,7 @@ D: 本書白話照字面譯，兩種讀法都容得下；注疏依郭象。
 DE: Are "life" and "death" here meant literally, or as a comparison?
 DE: Guo Xiang says "the change between death and life is only like the passing of the four seasons," taking it directly as human life and death.
 DE: Lin Xiyi (Song) says that Zhuangzi coins the word 方生 "to serve as a comparison": life must bring death, just as "acceptable" must bring "unacceptable"; Hanshan Deqing (Ming) also says that right and wrong are being compared to life and death. Wang Xianqian (Qing) contradicts Guo outright: "These claims perish as soon as they arise and arise as soon as they perish, drifting and never settled. Guo takes this as speaking of the change of death and life; that is wrong." What arises and perishes are the claims of "that" and "this."
-DE: Our 白話 is literal and leaves room for both; the commentary note follows Guo Xiang.
+DE: The 白話 here is literal and leaves room for both; the commentary note follows Guo Xiang.
 C: 郭象：「夫死生之變，猶春秋冬夏四時行耳。故死生之狀雖異，其於各安所遇，一也。」生死像四季輪轉，形態不同，各自安於所遇卻是一樣的。
 CE: Guo Xiang: "The changes of death and life are like the four seasons, spring, autumn, winter and summer, going their round. So though death and life look different, in each resting in what it meets they are one."
 ---
@@ -723,7 +723,7 @@ DE: Is the 因是 in the closing 亦因是也 a doctrine of its own, or just an 
 DE: Guo Xiang says the sage "goes along with the world's rights and wrongs and has no right or wrong of his own": he follows things. Lin Xiyi (Song) says he "affirms them by what they affirm"; Jiao Hong (Ming) says "the one word 因, going along, is the essence of Laozi and Zhuangzi"; Lin Yunming (Qing) even holds that 因是 is the theme of the whole chapter.
 DE: Others read it plainly: Wang Xianqian (Qing) says "是 means this," and Su Yu (Qing) says "it is like saying: for this very reason," so the line only says why the sage does not take the road of right and wrong. The modern scholar Wang Shumin points out that this 因是 refers back to "lets Heaven shine on it" and differs in meaning from the 因是 of 因是因非 above.
 DE: The British sinologist A. C. Graham treats 因是 as a "this is it" that shifts with circumstances, opposed to 為是, a "this is it" fixed by decree.
-DE: Our 白話 follows Guo Xiang: "going along with things as they are."
+DE: The 白話 here follows Guo Xiang: "going along with things as they are."
 C: 郭象：「夫懷豁者，因天下之是非而自無是非也。」心胸開闊的人順著天下的是非，自己卻沒有是非。
 CE: Guo Xiang: "One whose heart is open goes along with the world's rights and wrongs and has no right and wrong of his own."
 ---
@@ -799,7 +799,7 @@ D: 本書白話照字面作手指和馬，與郭象、崔譔相合。
 DE: Are 指 and 馬 just handy examples, or an answer to Gongsun Long?
 DE: Guo Xiang and Cheng Xuanying both take 指 as a finger; Cheng says 馬 is a "game tally," a counter used for scoring in games. The Shiwen quotes Cui Zhuan: "a finger is one part of the hundred parts of the body; a horse is one thing among the ten thousand things," so both are just handy examples. Some later readers also explain it in this way: Lin Xiyi (Song) takes 馬 as a gaming counter, and Wang Xianqian (Qing) says one example is taken from the body and one from things outside.
 DE: Another view is that the passage answers the logician Gongsun Long's essays "On Pointing and Things" (指物論) and "On the White Horse" (白馬論). The earliest this book has found saying so is Chen Jingyuan (Northern Song, called Bixu, quoted by Chu Boxiu): from Sima Biao to the famous scholars of the Tang everyone had thought the image was Zhuangzi's own invention, but Gongsun Long's two essays already have the claims that "a white horse is not a horse and a pointer is not a pointer." Luo Miandao (late Song to early Yuan) also says that much of the chapter is questioning Gongsun Long, and the modern scholar Zhang Taiyan also says that the image is meant to refute Gongsun Long. On this reading 指 means "pointing, designation, concept" and 馬 is the horse of "a white horse is not a horse."
-DE: Our 白話 keeps the literal "finger" and "horse," in line with Guo Xiang and Cui Zhuan.
+DE: The 白話 here keeps the literal "finger" and "horse," in line with Guo Xiang and Cui Zhuan.
 ---
 T: 可乎可，不可乎不可。
 Z: ㄎㄜˇ ㄏㄨ ㄎㄜˇ ㄅㄨˋ ㄎㄜˇ ㄏㄨ ㄅㄨˋ ㄎㄜˇ
@@ -823,7 +823,7 @@ D: 本書白話依郭象，譯作在運行中成就的「道」；英文 "being 
 DE: Is 道 the Way, or simply a road?
 DE: Guo Xiang says "the Way completes everything," taking it as the great Way; Lin Xiyi (Song) also says "the Way knows no fine or coarse; practice it and it is complete," and Luo Miandao (late Song to early Yuan) says that the Way has no name in itself and gets the name 道 when people practice it.
 DE: Xuan Ying (Qing, quoted by Wang Xianqian) says "道 is a road"; Wang Xianqian adds that this is Mencius's remark that a path is made by use, "a comparison for the next clause, with nothing to do with the Way": roads are made by people walking them, and in the same way the names of things are made by people using them.
-DE: Our 白話 follows Guo Xiang and speaks of the Way completed in its working; the English "being walked" leaves room for both.
+DE: The 白話 here follows Guo Xiang and speaks of the Way completed in its working; the English "being walked" leaves room for both.
 ---
 T: 惡乎然？然於然。惡乎不然？不然於不然。
 Z: ㄨ ㄏㄨ ㄖㄢˊ ㄖㄢˊ ㄩˊ ㄖㄢˊ ㄨ ㄏㄨ ㄅㄨˋ ㄖㄢˊ ㄅㄨˋ ㄖㄢˊ ㄩˊ ㄅㄨˋ ㄖㄢˊ
@@ -861,7 +861,7 @@ D: 兩說都說得通，重點同樣是把相反的東西通而為一。本書�
 DE: Is 莛 a beam or a stalk? This decides what 莛 and 楹 are being compared for.
 DE: Guo Xiang says "the 莛 lies across and the pillar stands upright," and the Shiwen quotes Sima Biao: "a roof beam," so the contrast is of direction; Lin Xiyi (Song) also says "the beam is horizontal and the pillar vertical."
 DE: Yu Yue (Qing, quoted by Guo Qingfan) relies on the Shuowen dictionary, "莛 is a stalk," and on the Han History's phrase "striking a bell with a 莛," and argues that old books mention the 莛 for its smallness; so "stalk and pillar are named for small and large, the leper and Xi Shi for ugly and beautiful. The old explanation is wrong." A thin stalk against a thick pillar matches the ugly against the beautiful. Wang Xianqian (Qing) adopts this.
-DE: Both readings work, and the point is the same: opposites run together into one. Our 白話 follows Guo Xiang and Sima Biao: "roof beam."
+DE: Both readings work, and the point is the same: opposites run together into one. The 白話 here follows Guo Xiang and Sima Biao: "roof beam."
 C: 郭象：「所謂齊者，豈必齊形狀，同規矩哉。」又說：「理雖萬殊而性同得，故曰道通為一也。」所謂「齊物」，不是把形狀拉平，而是讓各物都得其本性。
 CE: Guo Xiang: "What we call equal: why must it mean making shapes equal or fitting them to one compass and square?" And: "Though their patterns differ in ten thousand ways, they are alike in attaining their natures; so it says the Way runs through them and makes them one." Seeing things as equal does not flatten differences; it lets each thing attain its own nature.
 ---
@@ -899,7 +899,7 @@ DE: What is it that is "not used", and what is 庸?
 DE: Cheng Xuanying says the sage "does not dwell on his achievement; he uses and forgets the use, and lodges the use in the many talents": what he does not use is his own usefulness, 庸 simply means "use," and he leaves the work to what things do themselves; Guo Xiang is close to this.
 DE: Later commentators mostly say that what is not used is one's own "right," one's own view: Lin Xiyi (Song) says "he removes his 'this is right' and does not use it"; Hanshan Deqing (Ming) says he does not cling to his own view, and takes 庸 as "the many," going along with people; Wang Xianqian (Qing) says "he does not use his own view but lodges in ordinary reason," with 庸 as "ordinary," as Zhao Yifu (Song, quoted by Chu Boxiu) also says: "庸 is the constant."
 DE: 為是 is generally taken as "therefore"; A. C. Graham saw in it a "this is it" fixed by decree, the opposite of 因是.
-DE: Our 白話 follows Cheng Xuanying; the words "his own views" supplied in our English are closer to Wang Xianqian.
+DE: The 白話 here follows Cheng Xuanying; the words "his own views" supplied in the English here are closer to Wang Xianqian.
 C: 成玄英：「為是義故，成功不處，用而忘用，寄用群才也。」
 CE: Cheng Xuanying: "For this reason he does not dwell in his achievements; he uses and forgets the using, and entrusts the use to all the talents around him."
 ---
@@ -920,7 +920,7 @@ DE: There are three questions: whether these words belong to the original text, 
 DE: First, the text. From "the ordinary is use" to "to come near the end" it looks like a gloss on the word 庸 in the line before, and another later reading holds that a commentary slipped into the text and should be cut (this book could not trace its source); but Guo Xiang and Cheng Xuanying already comment on this passage, so early copies had it.
 DE: Next, 幾. Guo Xiang says "幾 is to the utmost," so in attaining oneself one has arrived. Later readers mostly take it as "near": Wang Pang (Northern Song) says "幾 is near but not yet there," and Wang Xianqian (Qing) says "to attain oneself aptly is to be near the Way."
 DE: Last, 因是已. Wang Xianqian says "因 is to let be: it means letting Heaven be," which agrees with Guo Xiang; Zhao Yifu (Song, quoted by Chu Boxiu) takes 已 as "to stop," so that even "right" comes to rest; the modern scholar Wang Shumin holds that 因是 here only refers back to the clause before.
-DE: Our 白話 follows Guo Xiang.
+DE: The 白話 here follows Guo Xiang.
 C: 郭象：「幾，盡也。至理盡於自得也。」又說：「達者因而不作。」
 CE: Guo Xiang: "幾 means to come to the end. The highest principle comes to its end in attaining by oneself." And: "One who has understood goes along and does not contrive."
 ---
@@ -936,7 +936,7 @@ D: 本書白話依向、郭。
 DE: Does the sentence end at 謂之道, or at 謂之道勞?
 DE: The Shiwen notes that "Xiang Xiu and Guo Xiang end the sentence" after 謂之道, so the next sentence begins with 勞神明為一. Guo Xiang's note: "He goes along of himself without knowing why he goes along; so it is called the Way." The main later commentators, such as Lin Xiyi (Song) and Wang Xianqian (Qing), also end the sentence at 謂之道.
 DE: Cui Zhuan instead reads 謂之道勞, "this is called the merit of the Way," explaining: "going along with what is so of itself is the achievement of the Way." He takes 勞 as "merit" and attaches it to this sentence, so the next one would begin only at 神明為一.
-DE: Our 白話 follows Xiang and Guo.
+DE: The 白話 here follows Xiang and Guo.
 ---
 T: 勞神明為一，而不知其同也，謂之朝三。
 Z: ㄌㄠˊ ㄕㄣˊ ㄇㄧㄥˊ ㄨㄟˊ ㄧ ㄦˊ ㄅㄨˋ ㄓ ㄑㄧˊ ㄊㄨㄥˊ ㄧㄝˇ ㄨㄟˋ ㄓ ㄓㄠ ㄙㄢ
@@ -954,7 +954,7 @@ DE: Does 勞神明為一 criticize people who strain after oneness, or people wh
 DE: Guo Xiang says: "To wear out the spirit in making things one is nothing to rely on; it is no different from those who do not make them one," so the target is people who strain after oneness. Hanshan Deqing (Ming) and Wang Xianqian (Qing) read it this way too; Wang says "wearing out the spirit to seek oneness, without knowing that things are the same to begin with."
 DE: Lin Xiyi (Song), however, takes 一 as one side: "wearing out the mind on one's own one-sided theory, forcing right and wrong on each other without knowing that the principle is the same"; Luo Miandao (late Song to early Yuan) also says "a one-sided view," so the target becomes people like the Confucians and Mohists, each holding to one end.
 DE: As for the name "three in the morning," Guo Songtao (Qing, quoted by Guo Qingfan) puts the stress on "morning": the monkeys "see only the one corner before their eyes," just the meal in front of them.
-DE: Our 白話 follows Guo Xiang.
+DE: The 白話 here follows Guo Xiang.
 C: 郭象：「若勞神明於為一，不足賴也，與彼不一者無以異矣。」刻意去求齊一，和那些不求齊一的人並沒有兩樣。
 CE: Guo Xiang: "If one wears out the spirit trying to make things one, it cannot be relied on; it is no different from those who do not make them one."
 ---
@@ -988,7 +988,7 @@ D: 本書白話依郭象、成玄英。
 DE: Is 亦因是也 said of the monkeys or of their keeper? The first is criticism, the second approval.
 DE: Guo Xiang says: "It is the same as the monkeys' confusion, who go by what they like and think themselves right," and Cheng Xuanying likewise "going by what they like, they take themselves to be right": the monkeys are being criticized.
 DE: Later commentators mostly apply it to the keeper: Luo Miandao (late Song to early Yuan) says he "goes along with what they want without any loss in name or reality, and this too is the way of going along with what is so"; Jiao Hong (Ming) also uses the keeper to illustrate "going along"; Wang Xianqian (Qing) says "their joy and anger are put to use by him; he simply follows their nature, and this too is the sense of letting be." 因是 then becomes something to imitate, which leads into the next line, where the sage "harmonizes things with right and wrong," and 喜怒為用 means that the keeper makes good use of the monkeys' moods.
-DE: Our 白話 follows Guo Xiang and Cheng Xuanying.
+DE: The 白話 here follows Guo Xiang and Cheng Xuanying.
 C: 郭象：「亦同眾狙之惑，因所好而自是也。」
 CE: Guo Xiang: "It is the same as the monkeys' delusion: following what one likes and taking oneself to be right."
 ---
@@ -1009,7 +1009,7 @@ DE: Is 天均 a natural balance, or a potter's wheel?
 DE: Guo Xiang says: "He favors neither side, and so leaves them to even themselves out and stops there"; Cheng Xuanying says: "天均 is the principle of natural evenness and balance": both read 均 as "even, balanced," a natural equilibrium.
 DE: The Shiwen writes 天鈞, noting "another text has 均," and quotes Cui Zhuan: "鈞 is the potter's wheel": the wheel keeps turning while its center stays still, like the sage who stays at the center and responds to things.
 DE: The main later commentators keep the sense of evenness: Lin Xiyi (Song) says "even, with no that and this"; Wang Xianqian (Qing) cites the Yuyan chapter, "beginning and end are like a ring, no one can find its order: this is called Heaven's evenness," and holds that 鈞 is a loan character for 均.
-DE: Our 白話 follows Guo Xiang and Cheng Xuanying: "natural evenness," hence the English "Heaven's evenness."
+DE: The 白話 here follows Guo Xiang and Cheng Xuanying: "natural evenness," hence the English "Heaven's evenness."
 
 @p5
 T: 古之人，其知有所至矣。惡乎至？
@@ -1096,7 +1096,7 @@ DE: First, 枝策. The Shiwen quotes Sima Biao, "枝 means to prop," with 策 as
 DE: Next, 據梧. Sima Biao and Cui Zhuan take 梧 as a zither, and so does Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben); Cheng Xuanying writes "梧 is a zither; I now say it is not so," taking it as leaning on a wutong-wood table to debate, "like one who leans on an armrest," and Lin Xiyi and Wang Xianqian agree with him. Guo Xiang: "one propped on his staff, dozing; one leaning on the wutong, asleep," both pictures of weary rest.
 DE: Then 幾乎. Guo, Cheng and Lin Xiyi all say "幾 means to the full": the knowledge of the three had gone as far as it could. Others read "near": Lin Yidu (Northern Song, quoted in Chu Boxiu's Yihai zuanwei) says all three "came near the Way but did not reach it"; Luo Miandao says the three were near to one another in knowledge; Wang Xianqian says they were "surely almost there."
 DE: Last, 載之末年. Guo Xiang says "relying on their flourishing, they could last," that is, they carried on into their late years, and Lin Xiyi also takes it as a lifelong pursuit; Cui Zhuan says "written down to the present day," that is, recorded for later ages, and Wang Xianqian agrees.
-DE: Our 白話 follows Guo Xiang.
+DE: The 白話 here follows Guo Xiang.
 ---
 T: 唯其好之也，以異於彼；其好之也，欲以明之。
 Z: ㄨㄟˊ ㄑㄧˊ ㄏㄠˋ ㄓ ㄧㄝˇ ㄧˇ ㄧˋ ㄩˊ ㄅㄧˇ ㄑㄧˊ ㄏㄠˋ ㄓ ㄧㄝˇ ㄩˋ ㄧˇ ㄇㄧㄥˊ ㄓ
@@ -1113,7 +1113,7 @@ DE: Where do these sentences divide, and to which of them does 彼 belong?
 DE: The base text punctuates 唯其好之也，以異於彼其好之也，欲以明之, reading 彼其 together, so that their love of their arts differed from others' love of them.
 DE: Guo Xiang breaks after 彼: the three "took themselves to be different from the crowd," and he comments on 其好之也，欲以明之 as a separate sentence: "they showed it to the crowd, wanting others to share their own love." Cheng Xuanying divides it the same way. The Qing commentator Xuan Ying (quoted in Wang Xianqian's Zhuangzi jijie) understands it so too: "they simply thought themselves different from others, and also wanted to make others understand."
 DE: Hanshan Deqing (Ming, Zhuangzi neipian zhu) and Wang Xianqian (Qing) also move the 彼 that opens the next sentence to the end of this one: 欲以明之彼。非所明而明之, "they wanted to make it clear to others. It was not a thing to be made clear, yet they made it clear." The sense is close, but 彼 becomes the people it is explained to.
-DE: We follow Guo and Cheng's division, so our punctuation differs from the base text here.
+DE: This book follows Guo and Cheng's division, so the punctuation differs from the base text here.
 ---
 T: 彼非所明而明之，故以堅白之昧終；
 Z: ㄅㄧˇ ㄈㄟ ㄙㄨㄛˇ ㄇㄧㄥˊ ㄦˊ ㄇㄧㄥˊ ㄓ ㄍㄨˋ ㄧˇ ㄐㄧㄢ ㄅㄞˊ ㄓ ㄇㄟˋ ㄓㄨㄥ
@@ -1163,7 +1163,7 @@ DE: Guo Xiang says: "so with the dazzle of confusion and doubt, he maps it out a
 DE: Cheng Xuanying speaks of the sage himself: the sage "hides his light in meeting things and never dazzles the multitudes or confuses the people," dimming his own brilliance rather than misleading others with display.
 DE: One later group takes the dazzle as bad, something the sage gets rid of: Lü Huiqing (Northern Song, quoted in Chu Boxiu's Yihai zuanwei) says "he plans against it and removes it"; Wang Xianqian (Qing, Zhuangzi jijie) says "the sage must plan to remove it, because it harms the great Way"; the modern scholar Wang Shumin (Zhuangzi jiaoquan) takes 滑疑 as glib cleverness and 圖 as 鄙 "to disdain", so it is what the sage scorns.
 DE: Another group takes it as good, exactly what the sage seeks: Lin Xiyi (Song, Zhuangzi kouyi) calls it a light that seems bright yet is not, and says "圖 means to desire"; Hanshan Deqing (Ming, Zhuangzi neipian zhu) says it means "hiding one's brilliance and softening one's light", not showing off, and links it with 葆光, "the shaded light", further on.
-DE: Our 白話 follows Guo Xiang.
+DE: The 白話 here follows Guo Xiang.
 
 @p6
 T: 今且有言於此，不知其與是類乎？其與是不類乎？
@@ -1192,7 +1192,7 @@ DE: Is this line a criticism, or an affirmation?
 DE: Guo Xiang says that those who hold "there is no right and wrong" differ from those who hold that there is, but "although they differ over right and wrong, they still have not escaped having right and wrong, and so are of a kind with the others": once you state a position you fall into the same class as everyone else's arguments, which is why he goes on to say that right and wrong must be let go layer by layer. Wang Xianqian (Qing, Zhuangzi jijie) also reads it as criticism: someone set on winning, who drags in unlike things as if they were alike, is no different from his opponent.
 DE: Lin Xiyi (Song, Zhuangzi kouyi) reads it as affirmation: look at him as me and at me as him, and one will "see that I and he are the same", the same point as the earlier "using a finger to explain a finger".
 DE: Hanshan Deqing (Ming, Zhuangzi neipian zhu) takes 彼 as the sage: never mind whether you resemble him; if your mind matches his, you are "no different from that sage, with no right and wrong at all".
-DE: Our 白話 follows Guo Xiang.
+DE: The 白話 here follows Guo Xiang.
 C: 郭象：「然則將大不類，莫若無心，既遣是非，又遣其遣。遣之又遣之以至於無遣，然後無遣無不遣而是非自去矣。」要真正和是非之論不同，只有「無心」：放下是非，連「放下」也放下。成疏把這叫做「重玄」：「既而遣之又遣，方至重玄也。」
 CE: Guo Xiang: "So if you want to be truly unlike them, nothing is better than having no mind: send away right and wrong, and then send away the sending. Send it away and send it away again until there is nothing left to send away; then there is neither sending away nor not sending away, and right and wrong depart of themselves." To be really different from the arguers you can only let go of right and wrong, and then let go of the letting go. Cheng Xuanying calls this "the doubly dark": "Only when one sends away and sends away again does one reach the doubly dark."
 ---
@@ -1223,7 +1223,7 @@ DE: Guo Xiang and Cheng Xuanying take them as an exercise in letting go layer by
 DE: From the Song on, some read them as the origin of the cosmos: Lin Xiyi (Zhuangzi kouyi) says "the beginning is the Supreme Ultimate; 'not yet begun to have a beginning' is the Limitless", with one more layer above that; Hanshan Deqing (Ming, Zhuangzi neipian zhu) says it is the Laozi's "nameless, the beginning of heaven and earth".
 DE: Lü Huiqing (Northern Song, quoted in Chu Boxiu's Yihai zuanwei) says it asks where the mind that divides self from other and right from wrong begins.
 DE: Wang Xianqian (Qing, Zhuangzi jijie) reads them concretely: the first three phrases trace an affair back to when "no sign of it had yet appeared", and the next four trace speech back from saying something to saying nothing, to the point where even the thought of speaking has not sprouted.
-DE: Our 白話 keeps to the literal wording, and the commentary note follows Guo and Cheng.
+DE: The 白話 here keeps to the literal wording, and the commentary note follows Guo and Cheng.
 C: 郭象：「有始則有終。」再進一層的「未始有始」，郭象說是「謂無終始而一死生」。成玄英把這三句看作層層遣除：先遣「始終」，再遣「無始終」，最後連「無始無終」也遣去。
 CE: Guo Xiang: "If there is a beginning, there is an end." The next step, "not yet having had a beginning", he explains as "meaning no end and no beginning, and death and life as one." Cheng Xuanying reads the three phrases as a step-by-step clearing away: first of "beginning and end", then of "no beginning and end", and finally even of "neither beginning nor end".
 ---
@@ -1276,7 +1276,7 @@ DE: Guo Xiang: "if each keeps to its own nature and allotment and things rest in
 DE: Lin Xiyi (Song, Zhuangzi kouyi) argues from relativity and names: the autumn hair is already the limit of "autumn hair", and anything a bit larger could not be called that; beyond Mount Tai there are heaven and earth, larger still, so one may call it small.
 DE: Hanshan Deqing (Ming, Zhuangzi neipian zhu) looks from the Way: small as it is, the autumn hair "is one in body with the great void", while Mount Tai, having form, is only a stone in that void.
 DE: Wang Xianqian (Qing, Zhuangzi jijie) rejects the old explanations outright as "truly empty and reckless"; he thinks the point is only that Mount Tai and the hair are both single things in the world, and beside what is a thousand or ten thousand times larger than Mount Tai the two are much alike; Pengzu too dies in the end, and so is much like the dead child.
-DE: Our 白話 is literal, and the commentary note follows Guo Xiang.
+DE: The 白話 here is literal, and the commentary note follows Guo Xiang.
 C: 郭象：「若各據其性分，物冥其極，則形大未為有餘，形小不為不足。」如果從每樣東西都在本性上自足來看，秋毫並不嫌小，泰山也不算多餘，大小、壽夭都可以齊一。
 CE: Guo Xiang: "If each relies on its own nature and allotment, and each thing is at one with its limit, then a large form is not too much and a small form is not too little." Seen from each thing being complete in its own nature, the autumn hair lacks nothing and Mount Tai has nothing extra, so large and small, long life and short, are all equal.
 ---
@@ -1340,7 +1340,7 @@ D: 「為」在兩種讀法裡都讀ㄨㄟˋ。本書白話依郭象。
 DE: Does 為是 mean "because of this", or "for the sake of being right"?
 DE: Guo Xiang comments: "the Way has no boundaries, so the ten thousand things can each enjoy their own domain", reading 為是 as "because of this": precisely because the Way has no borders, each thing can have its own sphere, and the divisions are not bad in themselves. Wang Xianqian (Qing, Zhuangzi jijie) also reads "because of this", but puts the cause in speech: "because words have no constancy, there come to be boundaries."
 DE: Southern Song readers take 是 as the "right" of "right and wrong": Zhao Yifu (quoted in Chu Boxiu's Yihai zuanwei) says "because people want to show that they are right, there come to be borders and paths"; Lin Xiyi (Zhuangzi kouyi) says "because of the selfishness of the human mind there is this word 'right', and so many borders arise." Hanshan Deqing (Ming, Zhuangzi neipian zhu) agrees and calls clinging to the word "right" the root of the illness. On this reading the divisions are a fault produced by argument.
-DE: 為 is read ㄨㄟˋ either way. Our 白話 follows Guo Xiang.
+DE: 為 is read ㄨㄟˋ either way. The 白話 here follows Guo Xiang.
 C: 成疏：「道理虛通，既無限域，故言教隨物，亦無常定也。」
 CE: Cheng Xuanying: "The Way is empty and passes through everything; since it has no limits, teaching in words follows things and has no fixed form either."
 ---
@@ -1363,7 +1363,7 @@ DE: Should the text read 左右 and 倫義, as in the received text, or 在宥 a
 DE: The Shiwen notes that for 有左有右 "Cui's edition has 有在宥", i.e. Cui Zhuan's text has 在宥 ("letting be, being lenient") instead of 左右 "left and right"; and for 有倫有義 "Cui's edition has 有論有議" ("there is discussing, there is judging"). In Cui's text the eight would include 論 "discussing" and 議 "judging", which links to the following lines about the sage who "keeps it and does not discuss", "discusses but does not judge", and "judges but does not argue", so the Eight Virtues become stages of speech from shallow to deep. In the received text, left and right, order and propriety, dividing and distinguishing, vying and contending are eight ways in which things come to have their separate domains.
 DE: Guo Xiang ("every thing has its pattern, every affair its fitness") and Cheng Xuanying ("倫 means pattern, 義 means fitting") both follow the received text. Lin Xiyi (Song, Zhuangzi kouyi) keeps the received text and warns against splitting hairs over each word: "the names of the Eight Virtues only mean that things and self stand opposed."
 DE: In the Qing, Yu Yue (quoted in Guo Qingfan's Zhuangzi jishi) wants to change the text: "Cui's edition has 有論有議, and it should be followed", precisely because 論, 議, 分 and 辯 come up again below; Wang Xianqian (Zhuangzi jijie) agrees: "倫 and 義 are not boundaries."
-DE: Our 白話 follows the received text.
+DE: The 白話 here follows the received text.
 ---
 T: 六合之外，聖人存而不論。
 Z: ㄌㄧㄡˋ ㄏㄜˊ ㄓ ㄨㄞˋ ㄕㄥˋ ㄖㄣˊ ㄘㄨㄣˊ ㄦˊ ㄅㄨˋ ㄌㄨㄣˋ
@@ -1402,7 +1402,7 @@ DE: Cheng Xuanying says "春秋 means the eras; 經 means the canonical document
 DE: From the Song on it is often read as a title: Lin Xiyi (Zhuangzi kouyi) says "Chunqiu is the name of a history", and whatever is recorded in the histories "is all the former kings' intention in ordering the world"; Zhao Yifu (Southern Song, quoted in Chu Boxiu's Yihai zuanwei) and Hanshan Deqing (Ming, Zhuangzi neipian zhu) plainly take it as the Spring and Autumn Annals edited by Confucius: Zhao says it "lodges right and wrong in praise and blame", and Hanshan calls it the great law for ordering human relations.
 DE: Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben) takes the whole phrase as histories. Wang Xianqian (Qing, Zhuangzi jijie) rejects Confucius's book: "it means having years and seasons with which to set the world's affairs in order; it is not the Chunqiu that Confucius composed."
 DE: If it is Confucius's book, the line is Zhuangzi's comment on Confucius; if not, it speaks of historical records in general.
-DE: Our 白話 follows Cheng Xuanying.
+DE: The 白話 here follows Cheng Xuanying.
 C: 成疏：「而聖人議論，利益當時，終不執是辯非，滯於陳迹。」
 CE: Cheng Xuanying: "The sage discusses them to benefit his own time, but never holds on to his right in order to argue against others' wrong, nor gets stuck in old footprints."
 ---
@@ -1442,7 +1442,7 @@ DE: Is 嗛 lacking or having enough, yielding, or being self-satisfied?
 DE: The Shiwen: "Guo reads it 欺簟反 (close to ㄑㄧㄢˇ); Xu reads it as 謙." Guo Xiang takes it in the sense of "lacking / satisfied": "For one who is perfectly content, the coming and going of things is not himself", so "there is no room in him for lack or fullness": the person of true integrity is complete in himself and keeps no account of what he lacks or has.
 DE: Xu Miao reads it as 謙 "modest, yielding", and Cheng Xuanying also explains it as yielding: "things and self are both empty; what is there to give way over?", i.e. great integrity has no need for a show of modesty.
 DE: Later commentators mostly take it as self-satisfaction: Lin Xiyi (Song, Zhuangzi kouyi) says "嗛 means full; when a monkey stores food in its cheeks it is called 嗛", so counting one's integrity as integrity is already being full of oneself; Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben) says the word means "to hold something in the mouth", and one of great integrity "does not feel self-satisfied over it"; Hanshan Deqing (Ming, Zhuangzi neipian zhu) also glosses it as "full".
-DE: Our zhuyin follows Xu Miao (ㄑㄧㄢ) and the 白話 follows Cheng; on Guo Xiang's reading it would be read ㄑㄧㄢˇ and mean "great integrity feels no lack"; on Lin Xiyi's, "great integrity is not smug about its integrity".
+DE: The zhuyin here follows Xu Miao (ㄑㄧㄢ) and the 白話 follows Cheng; on Guo Xiang's reading it would be read ㄑㄧㄢˇ and mean "great integrity feels no lack"; on Lin Xiyi's, "great integrity is not smug about its integrity".
 ---
 T: 道昭而不道，言辯而不及，仁常而不成，廉清而不信，勇忮而不成，五者园而幾向方矣。
 Z: ㄉㄠˋ ㄓㄠ ㄦˊ ㄅㄨˋ ㄉㄠˋ ㄧㄢˊ ㄅㄧㄢˋ ㄦˊ ㄅㄨˋ ㄐㄧˊ ㄖㄣˊ ㄔㄤˊ ㄦˊ ㄅㄨˋ ㄔㄥˊ ㄌㄧㄢˊ ㄑㄧㄥ ㄦˊ ㄅㄨˋ ㄒㄧㄣˋ ㄩㄥˇ ㄓˋ ㄦˊ ㄅㄨˋ ㄔㄥˊ ㄨˇ ㄓㄜˇ ㄩㄢˊ ㄦˊ ㄐㄧ ㄒㄧㄤˋ ㄈㄤ ㄧˇ
@@ -1462,7 +1462,7 @@ D: 本書白話依郭、成。
 DE: Does 五者园而幾向方矣 say that things have gone wrong, or that they are close to the Way?
 DE: Guo Xiang says it is "like the round studying to be square": what was round imitates the square and loses its nature; Cheng Xuanying glosses "园 means round" and "幾 means near", also from round to square. Lin Xiyi (Song, Zhuangzi kouyi), Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben) and Xuan Ying (Qing, quoted in Wang Xianqian's Zhuangzi jijie) agree with Guo and Cheng; Xuan Ying says: "the five were originally seamlessly round and flowing; now they are stuck in their traces and are near to square, and cannot move."
 DE: A Northern Song group instead takes 园 as a verb and 方 as "the Way" (a direction, a path): Lü Huiqing (quoted in Chu Boxiu's Yihai zuanwei) says that when all five "are rounded and their sharp edges filed off, they tend toward the Way"; Lin Yidu and Chen Xiangdao also say that filing off the corners brings one near the Way; Zhao Yifu (Southern Song) says plainly "幾向方 means close to the Way". On this reading the line means: if these five can be rounded off, one is almost on the right path.
-DE: Our 白話 follows Guo and Cheng.
+DE: The 白話 here follows Guo and Cheng.
 C: 郭象：「夫外不可求而求之，譬猶以园學方，以魚慕鳥耳。」本來圓融的德行，一旦向外追求表現，就像圓的去學方的，失去了本性。
 CE: Guo Xiang: "To seek outside what cannot be sought outside is like the round learning to be square, or a fish longing to be a bird." Virtues that are by nature whole and round lose their nature once they are turned outward for display, like a circle trying to become a square.
 ---
@@ -1530,7 +1530,7 @@ D: 本書白話依郭、成。
 DE: Is "virtue that surpasses the sun" praise, or a warning?
 DE: "Virtue that surpasses the sun" is usually read as praise: virtue shines more widely than ten suns. Guo Xiang uses it to reproach Yao: since virtue lights everything, he should let the three lords rest among their weeds; "yet now he wants to take away their wish for weeds and mugwort and attack them to make them follow him: how could that be broad in the ultimate Way?" Cheng Xuanying agrees. Lin Xiyi (Song, Zhuangzi kouyi) also has "how much more when my virtue surpasses the sun; can it not make room for these three?", and says the ten suns are a figure for "nothing is better than using clarity"; Hanshan Deqing (Ming, Zhuangzi neipian zhu) says it points out that Yao's virtue is not yet complete.
 DE: Guo Songtao (Qing, quoted in Guo Qingfan's Zhuangzi jishi) reads it the opposite way, as a warning: one sun shines without intending to, and things can bear it; but when ten suns come out, "all seeking to get at the ten thousand things and light them up, the spirit of the ten thousand things must be worn out"; virtue that deliberately sorts right from wrong presses harder than the sun, and people have nowhere to put their hands and feet. On his view the last clause means "how much worse, then, a virtue fiercer than the sun!"
-DE: Our 白話 follows Guo Xiang and Cheng.
+DE: The 白話 here follows Guo Xiang and Cheng.
 C: 郭象：「而今欲奪蓬艾之願而伐使從己，於至道豈弘哉。」想奪走他們安居蓬艾的心願、用武力逼他們服從，離至道就太狹隘了。
 CE: Guo Xiang: "Now to want to take away their wish to live among the weeds, and to attack them to make them follow you: how is that broad, measured by the highest Way?" Wanting to rob them of the life they are content with and force them to submit falls far short of the great Way.
 @p9
@@ -1696,7 +1696,7 @@ D: 這個分歧和下文「丘」是誰連在一起（見下文爭議說明）�
 DE: Is "the master" (夫子) Changwuzi, or Confucius?
 DE: The Shiwen quotes Xiang Xiu: "Qu Que's teacher." Cheng Xuanying is more explicit: "Qu Que is Changwu's disciple, so he calls his teacher 'master'", which means Qu Quezi is repeating to Changwuzi words that Changwuzi himself once said. Zhao Yifu (Southern Song, quoted in Chu Boxiu's Yihai zuanwei) also says these are things Changwu used to tell Qu Que.
 DE: From the Song on, more readers take "the master" to be Confucius: Lin Xiyi (Zhuangzi kouyi) says "'the master' refers to Confucius", and thinks the passage criticizes the Confucian school; Chu Boxiu (late Song) and Hanshan Deqing (Ming, Zhuangzi neipian zhu) agree; Yu Yue (Qing, quoted in Guo Qingfan's Zhuangzi jishi) says "Qu Quezi must be a descendant of the seventy disciples, and what he says he heard from the master he heard from Confucius", because the Qiu in "how could Qiu understand it" below is Confucius's personal name. On this reading the one who finds the words wild and careless is Confucius.
-DE: This disagreement goes together with the question of who Qiu is (see the dispute note below). Our 白話 follows Xiang Xiu and Cheng Xuanying and takes "the master" to be Changwuzi himself.
+DE: This disagreement goes together with the question of who Qiu is (see the dispute note below). The 白話 here follows Xiang Xiu and Cheng Xuanying and takes "the master" to be Changwuzi himself.
 ---
 T: 無謂有謂，有謂無謂，而遊乎塵垢之外。』
 Z: ㄨˊ ㄨㄟˋ ㄧㄡˇ ㄨㄟˋ ㄧㄡˇ ㄨㄟˋ ㄨˊ ㄨㄟˋ ㄦˊ ㄧㄡˊ ㄏㄨ ㄔㄣˊ ㄍㄡˋ ㄓ ㄨㄞˋ
@@ -1734,7 +1734,7 @@ DE: First, Qiu. The Shiwen quotes Cui Zhuan saying that Changwuzi was "named Qiu
 DE: Lü Huiqing (Northern Song, quoted in Chu Boxiu's Yihai zuanwei) says "how could the master understand it", already identifying Qiu with "the master" above; Hanshan Deqing (Ming, Zhuangzi neipian zhu) plainly names Confucius. Yu Yue (Qing, quoted in Guo Qingfan's Zhuangzi jishi) offers an argument: in "Qiu and you are both dreaming, and when I say you are dreaming, that too is a dream" below, "I" is Changwuzi speaking of himself, so Qiu cannot also be him.
 DE: Next, 聽瑩. Xiang Xiu, Sima Biao and Cheng Xuanying all take it as being bewildered on hearing; but Chen Xiangdao (Northern Song, quoted by Chu Boxiu) and Lin Xiyi (Song, Zhuangzi kouyi) take it as hearing and understanding. Lin says "瑩 means clear; it takes the Yellow Emperor to hear this and understand it." The sense is then the reverse: only the Yellow Emperor could understand such words, so how could Confucius?
 DE: Last, the text. The Shiwen's lemma is 皇帝, with the note "another text has 黄帝 (the Yellow Emperor)"; Cheng writes "even the Three Sovereigns and Five Emperors, sages though they were", and adds "some texts have the character 黃, which would be Xuanyuan (the Yellow Emperor)", which shows that his text read 皇帝, the ancient sovereigns in general. Guo Xiang's note says "even the Yellow Emperor", so his text read 黃帝.
-DE: We keep 黃帝 as in the base text, take Qiu as Changwuzi speaking of himself with Cui and Cheng, and follow Cheng on 聽瑩.
+DE: This book keeps 黃帝 as in the base text, takes Qiu as Changwuzi speaking of himself with Cui and Cheng, and follows Cheng on 聽瑩.
 ---
 T: 且汝亦大早計，見卵而求時夜，見彈而求鴞炙。
 Z: ㄑㄧㄝˇ ㄖㄨˇ ㄧˋ ㄊㄞˋ ㄗㄠˇ ㄐㄧˋ ㄐㄧㄢˋ ㄌㄨㄢˇ ㄦˊ ㄑㄧㄡˊ ㄕˊ ㄧㄝˋ ㄐㄧㄢˋ ㄉㄢˋ ㄦˊ ㄑㄧㄡˊ ㄒㄧㄠ ㄓˋ
@@ -1762,7 +1762,7 @@ D: 本書依郭、成斷句。
 DE: Does the final 奚 belong to this sentence, or to the next?
 DE: Guo Xiang and Cheng Xuanying break after 奚; Cheng says "奚 is the sound of 'how'", so: "you listen recklessly too; how about it?" Lin Xiyi (Song, Zhuangzi kouyi) also says "奚 means 'how would that be?'; a striking use of a single word."
 DE: Jiao Hong (Ming, Zhuangzi yi) instead says "奚 means 'why not', and is read with the next sentence": "just listen recklessly. Why not lean on the sun and moon and tuck the universe under your arm?" Guo Songtao (Qing, quoted in Guo Qingfan's Zhuangzi jishi) also reads 奚旁日月，挾宇宙 as one sentence, but with 奚 as "how": by what means does one rise beyond heaven and earth? Read this way, what follows is no longer a description of the sage but an exhortation or a question.
-DE: We follow Guo Xiang and Cheng's division.
+DE: This book follows Guo Xiang and Cheng's division.
 ---
 T: 旁日月，挾宇宙，為其䐇合，置其滑涽，以隸相尊；
 Z: ㄅㄤˋ ㄖˋ ㄩㄝˋ ㄒㄧㄝˊ ㄩˇ ㄓㄡˋ ㄨㄟˊ ㄑㄧˊ ㄨㄣˇ ㄏㄜˊ ㄓˋ ㄑㄧˊ ㄍㄨˇ ㄏㄨㄣ ㄧˇ ㄌㄧˋ ㄒㄧㄤ ㄗㄨㄣ
@@ -1784,7 +1784,7 @@ DE: Does 置其滑涽，以隸相尊 describe what the sage does, or what is wro
 DE: Cheng Xuanying takes 置 as "to leave alone": let muddle and murk be, and "honoring each other with the menial means treating noble and base as one", so the lowly are honored alike; Wang Xianqian (Qing, Zhuangzi jijie) follows him: "this is seeing noble and base as the same."
 DE: Guo Xiang is already somewhat different: "because some are held base, high and low arise", the world falls into confusion over it, and it is best "to set it aside and say nothing". From the Song on, most readers go this way and take 以隸相尊 as something the sage sets aside: Lin Xiyi (Zhuangzi kouyi) says the clerk honors the grandee while the grandee treats the clerk as a menial, and so on all the way up; "those who honor one another as menials, all this he sets aside and does not speak of". Lü Huiqing (Northern Song, quoted in Chu Boxiu's Yihai zuanwei) and Hanshan Deqing (Ming, Zhuangzi neipian zhu) read it so too.
 DE: Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben) explains it by Taoist inner cultivation: sun and moon are the ingredients, the universe is the cauldron, and 以隸相尊 means making the bones, openings and organs obey the true lord within.
-DE: Our 白話 follows Cheng Xuanying.
+DE: The 白話 here follows Cheng Xuanying.
 C: 郭象：「以死生為晝夜，旁日月之喻也；以萬物為一體，挾宇宙之譬也。」
 CE: Guo Xiang: "Taking death and life as day and night is what 'leaning on sun and moon' stands for; taking all things as one body is what 'holding the universe' stands for."
 ---
@@ -1815,7 +1815,7 @@ DE: Is 以是相蘊 how the sage sees, or a fault of ordinary people?
 DE: Guo Xiang comments: "蘊 means to pile up. Pile up what is right over ten thousand years, and the ten thousand years are one right; pile up what is so over the ten thousand things, and the ten thousand things are all so": each age and each thing has its own rightness, and all of them heaped together do not clash; this is how the sage sees. Wang Xianqian (Qing, Zhuangzi jijie) is close to this: "they are simply stored up together in one rightness."
 DE: Lin Xiyi (Song, Zhuangzi kouyi) reads it as criticism: each thing thinks itself right; "everyone has a private view, so that between heaven and earth, from antiquity until now, countless 'rights' have piled up", one pressing on another. Cheng Xuanying also leans this way, saying that people are attached and in every age think themselves right.
 DE: Hanshan Deqing (Ming, Zhuangzi neipian zhu) takes a middle way: things are at root connected, hence "all are so"; but ordinary people "merely store up one word 'right' into a view of self", and so come the disputes over life and death, right and wrong.
-DE: Our 白話 follows Guo Xiang.
+DE: The 白話 here follows Guo Xiang.
 C: 郭象：「積是於萬歲，則萬歲一是也；積然於萬物，則萬物盡然也。」
 CE: Guo Xiang: "Gather 'right' over ten thousand years, and the ten thousand years are one 'right'; gather 'so' over all things, and all things are entirely so."
 ---
@@ -1905,7 +1905,7 @@ DE: Guo Xiang: "So, prying and sharp-eyed, they take what they like as lord and 
 DE: From the Song on, most take 君 and 牧 directly as the ranks people set up: Lin Xiyi (Zhuangzi kouyi) says "fools live in the world in the midst of a dream, anxiously sorting themselves into noble and base: is that not blind and narrow?"; Wang Xianqian (Qing, Zhuangzi jijie) asks "who is truly noble as a lord? who is truly base as a groom?"; Chen Jingyuan (Northern Song, quoted in Chu Boxiu's Yihai zuanwei) says it means honoring oneself as a lord and looking on others as grooms.
 DE: Hanshan Deqing (Ming, Zhuangzi neipian zhu) even divides the text differently, joining the next words 丘也 to this line: 固哉丘也, "how narrow, that Qiu!" On his view the lords are the kings from Yao and Shun on, the herdsmen are the ministers from Yi Yin and Lü Shang on, and the narrow one is Confucius; all of them are telling dreams within a dream.
 DE: There is also a textual variant: the Shiwen says that for 牧乎 "Cui's edition has 跂乎", which Cui explains as "the look of straining on tiptoe and stubborn as a goat", a different meaning again.
-DE: Our 白話 follows Guo Xiang and Cheng Xuanying.
+DE: The 白話 here follows Guo Xiang and Cheng Xuanying.
 ---
 T: 丘也與汝皆夢也，予謂汝夢，亦夢也。
 Z: ㄑㄧㄡ ㄧㄝˇ ㄩˇ ㄖㄨˇ ㄐㄧㄝ ㄇㄥˋ ㄧㄝˇ ㄩˊ ㄨㄟˋ ㄖㄨˇ ㄇㄥˋ ㄧˋ ㄇㄥˋ ㄧㄝˇ
@@ -2017,7 +2017,7 @@ DE: In "wait for 彼", is 彼 yet another person, nature, or a great sage to com
 DE: Cheng Xuanying takes it as looking for yet another person: "if we wait for one more person, how is that different from before?"; Guo Xiang also says "waiting for that one is not enough to set this right", so it is a rhetorical question: there is no need to wait. Lü Huiqing (Northern Song, quoted in Chu Boxiu's Yihai zuanwei) and Wang Xianqian (Qing, Zhuangzi jijie) agree; Wang says "what more is there to wait for?"
 DE: Lin Xiyi (Song, Zhuangzi kouyi) thinks it is not rhetorical but points to the answer: "this 彼 is the Creator of change, it is Heaven's boundaries"; since no person can judge for another, it can only be left to nature, which leads into "Heaven's boundaries" in the next line.
 DE: Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben) says 彼 is the great sage above who may be met only after ten thousand generations. Hanshan Deqing (Ming, Zhuangzi neipian zhu) keeps both: nearby it points to that greatly awakened sage, further off to the "true ruler" within each person.
-DE: Our 白話 follows Guo Xiang and Cheng.
+DE: The 白話 here follows Guo Xiang and Cheng.
 C: 郭象：「各自正耳。待彼不足以正此，則天下莫能相正也，故付之自正而至矣。」
 CE: Guo Xiang: "Each sets itself right. Waiting for another is not enough to set this one right, so no one in the world can set another right; leave each to set itself right, and that is the utmost."
 @p11
@@ -2054,9 +2054,9 @@ D: 郭象、成玄英所據本和底本一樣，把「化聲之相待，若其�
 D: 就本書所查，最早懷疑這是錯簡的是北宋呂惠卿：褚伯秀《義海纂微》轉述他的附說，認為這一段應在「何謂和之以天倪」之上，因「簡編脫略，因誤次於此」。清代宣穎的本子就把它移到前面，接在「而待彼也邪」之後，王先謙《莊子集解》照辦：「此二十五字，在後『亦無辯』下，今從宣本移正。」移動以後，「相待」正好承接「待彼」，先說「和之以天倪」，再問什麼叫「和之以天倪」，也比較順。
 D: 本書依底本和郭、成的順序；讀別的版本時，若看到這幾句在前面，就是用了呂、宣的說法。
 DE: Do these lines belong here, or should they stand earlier?
-DE: Guo Xiang's and Cheng Xuanying's texts, like our base text, put these twenty-five characters, "The shifting voices depend on one another, as if they did not depend on one another. Harmonize them with Heaven's boundaries, go along with their endless unfolding, and so live out your years", after the question "What is meant by harmonizing them with Heaven's boundaries?" Guo Xiang comments: "The shifting voices depend on one another, yet none of them can set another right, so it is as if they did not depend on one another." The editions of Lin Xiyi (Song), Luo Miandao (late Song to early Yuan) and Hanshan Deqing (Ming) all keep the old order, and Guo, Cheng and the Shiwen say nothing about such a move.
+DE: Guo Xiang's and Cheng Xuanying's texts, like the base text used here, put these twenty-five characters, "The shifting voices depend on one another, as if they did not depend on one another. Harmonize them with Heaven's boundaries, go along with their endless unfolding, and so live out your years", after the question "What is meant by harmonizing them with Heaven's boundaries?" Guo Xiang comments: "The shifting voices depend on one another, yet none of them can set another right, so it is as if they did not depend on one another." The editions of Lin Xiyi (Song), Luo Miandao (late Song to early Yuan) and Hanshan Deqing (Ming) all keep the old order, and Guo, Cheng and the Shiwen say nothing about such a move.
 DE: The earliest person this book found suspecting displaced bamboo slips is Lü Huiqing (Northern Song): Chu Boxiu's Yihai zuanwei reports his appended remark that the passage should stand before "What is meant by harmonizing them with Heaven's boundaries?", and that "the slips came apart and it was wrongly placed here". Xuan Ying's edition (Qing) moved it forward, right after "Shall we wait for someone else?", and Wang Xianqian (Zhuangzi jijie) did the same: "These twenty-five characters stood further on, after 'there is nothing to argue about'; I now follow Xuan's edition and move them to their right place." After the move, "depend on one another" picks up "wait for someone else", and the text first says "harmonize them with Heaven's boundaries" and then asks what that means, which reads more smoothly.
-DE: We keep the order of the base text and of Guo and Cheng; if you see these lines earlier in another edition, it is following Lü and Xuan.
+DE: This book keeps the order of the base text and of Guo and Cheng; if you see these lines earlier in another edition, it is following Lü and Xuan.
 ---
 T: 和之以天倪，因之以曼衍，所以窮年也。
 Z: ㄏㄜˊ ㄓ ㄧˇ ㄊㄧㄢ ㄋㄧˊ ㄧㄣ ㄓ ㄧˇ ㄇㄢˋ ㄧㄢˇ ㄙㄨㄛˇ ㄧˇ ㄑㄩㄥˊ ㄋㄧㄢˊ ㄧㄝˇ
@@ -2088,7 +2088,7 @@ DE: Does 振 mean to range freely, to stop, or to stir and rouse?
 DE: Cheng Xuanying: "振 means to range freely", so 振於無竟 means moving without hindrance through the boundless; Guo Xiang's note, "the highest principle ranges freely in the limitless", points the same way, and Wang Xianqian (Qing, Zhuangzi jijie) follows them.
 DE: The Shiwen says 振 is read in its ordinary way and quotes Cui Zhuan: "it means to stop", which gives "coming to rest in the boundless", settling down within the limitless.
 DE: From the Song on, most take the basic sense of 振, "to shake, to rouse": Lin Xiyi (Zhuangzi kouyi) has "stirring and dancing in the realm where there are no things; this 振 is the idea of roaming at ease"; Hanshan Deqing (Ming, Zhuangzi neipian zhu) says that whatever the true person "rouses himself to do" is one with the Way; Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben) takes 振 as setting out and 寓 as stopping: "set out from the limitless, and so stop in the limitless", one clause for movement and one for rest.
-DE: Our 白話 follows Guo and Cheng.
+DE: The 白話 here follows Guo and Cheng.
 @p12
 T: 罔兩問景曰：「曩子行，今子止，曩子坐，今子起，何其無特操與？」
 Z: ㄨㄤˇ ㄌㄧㄤˇ ㄨㄣˋ ㄧㄥˇ ㄩㄝ ㄋㄤˇ ㄗˇ ㄒㄧㄥˊ ㄐㄧㄣ ㄗˇ ㄓˇ ㄋㄤˇ ㄗˇ ㄗㄨㄛˋ ㄐㄧㄣ ㄗˇ ㄑㄧˇ ㄏㄜˊ ㄑㄧˊ ㄨˊ ㄊㄜˋ ㄘㄠ ㄩˊ
@@ -2117,7 +2117,7 @@ D: 本書依郭、成。
 DE: If one asks to the end what the shadow depends on, is it nothing at all, or a maker or true ruler?
 DE: Guo Xiang says that if you ask step by step what the shadow relies on, and what the body relies on in turn, "the search goes on without limit and ends at last in depending on nothing": no final support is found, so each thing is so of itself ("transforming on its own", 獨化). He explicitly rejects the view that "the body depends on a maker of things", asking "this maker of things: does it exist or not?" Cheng Xuanying follows him. Lü Huiqing (Northern Song, quoted in Chu Boxiu's Yihai zuanwei) also asks what the body could depend on, and concludes that there is really no dependence.
 DE: But from the Song on a good number adopt the very view Guo Xiang rejected: Lin Yidu (quoted by Chu Boxiu) says the body "depends on the Creator of change"; Lin Xiyi (Zhuangzi kouyi) says "though I depend on the body, the body too has something it depends on: it depends on the maker of things"; Wang Xianqian (Qing, Zhuangzi jijie) says "the shadow cannot stand by itself and needs the body; the body is not its own master and in turn depends on the true ruler." Read this way, the shadow's words point to an unseen master, answering to the "true ruler" earlier in the chapter, rather than denying one.
-DE: We follow Guo Xiang and Cheng.
+DE: This book follows Guo Xiang and Cheng.
 C: 郭象：「若責其所待，而尋其所由，則尋責無極，卒至於無待，而獨化之理明矣。」
 CE: Guo Xiang: "If you demand what it depends on and search for where it comes from, the search never ends and finally arrives at depending on nothing; and then the principle of each thing transforming on its own is clear."
 ---
@@ -2137,7 +2137,7 @@ DE: Is 蛇蚹蜩翼 the snake's belly scales and the cicada's wings, or the skin
 DE: The Shiwen quotes Sima Biao: 蛇蚹 is "the ridged scales under a snake's belly that it moves with". Cheng writes: "The lecturers of old and Master Guo all say in their notes that 蛇蚹 is the ridged scales under the belly and 蜩翼 is the cicada's wings", i.e. as a snake crawls with its belly scales and a cicada flies with its wings, so the shadow depends on the body. Guo Xiang comments: "If it depended the way a snake does on its scales or a cicada on its wings, then the reason it has no constancy of its own would not be hard to see": if the shadow simply relied on the body like that, it would be easy to understand; precisely because it does not, it "transforms on its own".
 DE: Cheng Xuanying disagrees and explains differently: "蚹 is the skin a snake sheds, and 蜩翼 is the cicada's cast shell": the shadow is like a snake's sloughed skin or a cicada's empty shell, which seem to come from the body but in fact "come into being by transforming on their own, depending on nothing".
 DE: Later readers are found on both sides: Lü Huiqing (Northern Song) and Chu Boxiu (late Song, Yihai zuanwei, which also quotes Lü) take them as scales and wings; Lin Xiyi (Song, Zhuangzi kouyi) and Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben) take them as cast-off shells, but to a different end from Cheng: the body itself is like an empty shell; "how could it move by itself?" Something else must move it.
-DE: Our 白話 follows the word meanings of Sima Biao and Guo Xiang.
+DE: The 白話 here follows the word meanings of Sima Biao and Guo Xiang.
 ---
 T: 惡識所以然？惡識所以不然？」
 Z: ㄨ ㄕˋ ㄙㄨㄛˇ ㄧˇ ㄖㄢˊ ㄨ ㄕˋ ㄙㄨㄛˇ ㄧˇ ㄅㄨˋ ㄖㄢˊ
@@ -2200,6 +2200,6 @@ DE: Guo Xiang stresses the division: dreaming and waking each have their settled
 DE: Lin Xiyi (Song, Zhuangzi kouyi) thinks Zhuangzi says only that there must be a distinction but "does not spell it out", so that readers will work on it themselves. Luo Miandao (late Song to early Yuan, Nanhua zhenjing xunben) says "there must be a distinction, but they cannot know it themselves", and so right and wrong cannot be judged either. Chu Boxiu (late Song, Yihai zuanwei) reads 分 as ㄈㄣˋ: "分 is the Heaven in each thing": each has its own nature, yet all natures share one source; he rejects the sense "distinction".
 DE: Another group stresses oneness: Hanshan Deqing (Ming, Zhuangzi neipian zhu) says "the transformation of things means that the ten thousand things transform and become one"; Wang Xianqian (Qing, Zhuangzi jijie) says "this is being one and transforming"; the modern scholar Chen Guying also takes it as the dissolving of the line between self and things.
 DE: Modern explanations tend to stress that Zhou and the butterfly cannot be told apart, though some researchers object that this overlooks the words "there must be a division".
-DE: Our 白話 follows Guo and Cheng: there is a division, and one turns into the other.
+DE: The 白話 here follows Guo and Cheng: there is a division, and one turns into the other.
 C: 郭象：「夫時不暫停，而今不遂存，故昨日之夢，於今化矣。死生之變，豈異於此，而勞心於其間哉。」
 CE: Guo Xiang: "Time never pauses for a moment, and the present does not last, so yesterday's dream has turned into today. How is the change between death and life any different from this, that we should wear out our hearts over it?"

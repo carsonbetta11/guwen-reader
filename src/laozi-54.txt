@@ -26,7 +26,7 @@ DE: Heshang Gong makes two things of it: "Those skilled at establishing self and
 DE: Wang Bi speaks of roots and of measure. Not being pulled out is to "make the root firm first and only then see to the branches"; not coming away is "not to be greedy for much, and to measure what one is able to do".
 DE: This book translates the words as they stand and names no object, so that all of these have room. Since the text goes on to "tend it in yourself" and from there to all under heaven, what is set up and what is held are probably one and the same.
 K: 「不拔，善抱者不脫」：維基文庫和1980年整理本這裡是缺文；2014年的整理者從帛書上讀出這幾個字，本書從之。最後一字只有右邊的「兌」清楚，左邊看不準，今依王弼等本印「脫」。
-KE: Readings: 不拔，善抱者不脫. A gap in Wikisource and in the 1980 edition; the 2014 editors read these characters on the silk, and we follow them. In the last one only the right-hand part 兌 is clear and the left is uncertain; we print 脫, as in the received texts.
+KE: Readings: 不拔，善抱者不脫. A gap in Wikisource and in the 1980 edition; the 2014 editors read these characters on the silk, and this book follows them. In the last one only the right-hand part 兌 is clear and the left is uncertain; this book prints 脫, as in the received texts.
 
 @p2
 T: 脩之身，=亓德乃真；/脩之家，=亓德有餘；/脩之鄉，=亓德乃長；/脩之國，=亓德乃夆；/脩之天下，=亓德乃溥。
@@ -44,14 +44,14 @@ N: 溥|ㄆㄨˇ|廣大、普遍，到處都有。《說文》：「溥，大也�
 C: 五句由近到遠，次序不能倒過來。王弼：「以身及人也，修之身則真，修之家則有餘，修之不廢，所施轉大。」先從自己開始，一直做下去，影響就越來越大。韓非子把「德」說得很具體：「身以積精爲德，家以資財爲德，鄉國天下皆以民爲德。」身體的德是積蓄精氣，家的德是錢財，鄉、國、天下的德都是人民。
 CE: The five lines go from near to far, and the order cannot be turned round. Wang Bi: "It goes from oneself to others. Tended in the self it is true, tended in the household there is some to spare; if one tends it and does not give up, what it reaches grows larger and larger." Han Feizi is very concrete about what "virtue" is at each step: "For the body, stored-up vital essence is its virtue; for the household, goods are its virtue; for village, state and all under heaven, the people are their virtue."
 K: 夆、溥。「夆」：維基文庫和1980年整理本作「夆」，2014年整理本印的字形下面還多一個「廾」；今作「夆」。「溥」：維基文庫作「博」；1980年和2014年兩種整理本都讀作「溥」，1980年印的是一個罕見字形，2014年印的字形左邊是「忄」。帛書照片上左邊像「忄」，右邊看不清楚。這個字形電腦打不出來，今印「溥」。
-KE: Readings: 夆, 溥. 夆: Wikisource and the 1980 edition have 夆; the 2014 edition prints a form with 廾 added below. We print 夆. 溥: Wikisource has 博; the 1980 and 2014 editions both read 溥, the first printing a rare form, the second a form with 忄 on the left. On the silk photograph the left side looks like 忄 and the right side is unclear. That form cannot be typed, so we print 溥.
+KE: Readings: 夆, 溥. 夆: Wikisource and the 1980 edition have 夆; the 2014 edition prints a form with 廾 added below. This book prints 夆. 溥: Wikisource has 博; the 1980 and 2014 editions both read 溥, the first printing a rare form, the second a form with 忄 on the left. On the silk photograph the left side looks like 忄 and the right side is unclear. That form cannot be typed, so this book prints 溥.
 
 @p3
 T: 以身觀身，/以家觀〔家，/以鄉觀鄉，/以國觀〕國，/以天下觀天下。
 Z: ㄧˇ ㄕㄣ ㄍㄨㄢ ㄕㄣ ㄧˇ ㄐㄧㄚ ㄍㄨㄢ ㄐㄧㄚ ㄧˇ ㄒㄧㄤ ㄍㄨㄢ ㄒㄧㄤ ㄧˇ ㄍㄨㄛˊ ㄍㄨㄢ ㄍㄨㄛˊ ㄧˇ ㄊㄧㄢ ㄒㄧㄚˋ ㄍㄨㄢ ㄊㄧㄢ ㄒㄧㄚˋ
 B: 從自身來看別人之身，從自家來看別的家，從本鄉來看別的鄉，從本國來看別的國，從天下來看天下。
 E: Through the self look at selves, through the household at households, through the village at villages, through the state at states, and through all under heaven at all under heaven.
-N: 家，以鄉觀鄉，以國觀|ㄐㄧㄚ ㄧˇ ㄒㄧㄤ ㄍㄨㄢ ㄒㄧㄤ ㄧˇ ㄍㄨㄛˊ ㄍㄨㄢ|補字：據甲本。甲本「國」作「邦」，乙本缺口後面還留著一個「國」字，所以補的也寫「國」。1980年和2014年的整理者都指出，缺口只容得下四個字左右，乙本大概漏抄了「以鄉觀鄉」一句。甲本、郭店竹簡（據2011年《郭店楚墓竹書》整理本）和韓非子、王弼等本都有這一句，本書仍照規則補上。|Supplied from: silk copy A. "(at) households; through the village at villages; through the state at". Usage: copy A has 邦 "state" where copy B, right after the gap, has 國; we fill with copy B's word. The editors of 1980 and 2014 both point out that the gap has room for only about four characters, so copy B probably skipped the line on the village. Copy A, the Guodian bamboo text (2011 edition), Han Feizi and the received texts have it, and by our rule we supply it.
+N: 家，以鄉觀鄉，以國觀|ㄐㄧㄚ ㄧˇ ㄒㄧㄤ ㄍㄨㄢ ㄒㄧㄤ ㄧˇ ㄍㄨㄛˊ ㄍㄨㄢ|補字：據甲本。甲本「國」作「邦」，乙本缺口後面還留著一個「國」字，所以補的也寫「國」。1980年和2014年的整理者都指出，缺口只容得下四個字左右，乙本大概漏抄了「以鄉觀鄉」一句。甲本、郭店竹簡（據2011年《郭店楚墓竹書》整理本）和韓非子、王弼等本都有這一句，本書仍照規則補上。|Supplied from: silk copy A. "(at) households; through the village at villages; through the state at". Usage: copy A has 邦 "state" where copy B, right after the gap, has 國; this book fills with copy B's word. The editors of 1980 and 2014 both point out that the gap has room for only about four characters, so copy B probably skipped the line on the village. Copy A, the Guodian bamboo text (2011 edition), Han Feizi and the received texts have it, and by its rule this book supplies it.
 N: 以……觀……|ㄧˇ ㄍㄨㄢ|從……來看……、用……作標準去看……。「以」是憑著、拿。同一個字前後出現兩次，前一個是觀看的憑據，後一個是被觀看的對象；五句都這樣讀。王弼、河上公、嚴遵、傅奕本前面多一個「故」字，乙本沒有。|By means of X, look at Y. Usage: in each line the first word is what one looks through, the second what one looks at. The received texts open with 故 "therefore"; copy B does not.
 N: 觀|ㄍㄨㄢ|察看、審視，看得出情況來，不只是看見。|To look into, examine. Usage: more than simply seeing.
 N: 身|ㄕㄣ|自己、一個人本身，不只是身體。|One's own person, the self. Usage: wider than "body".
@@ -78,4 +78,4 @@ N: 茲|ㄗㄞ|通假：茲 → 哉。句末語氣詞，在問句裡相當於「�
 C: 王弼把這句跟第四十七章連起來：「言吾何以得知天下乎，察己以知之，不求於外也，所謂不出戶以知天下者也。」不走出門而能知道天下，靠的就是從自己看起。
 CE: Wang Bi ties this to chapter 47: "It asks how I get to know all under heaven. I know it by examining myself and do not seek outside; this is what is meant by knowing all under heaven without going out of the door."
 K: 此。維基文庫和1980年整理本這裡是缺文；2014年的整理者讀出「此」字，本書從之。
-KE: Reading: 此. A gap in Wikisource and in the 1980 edition; the 2014 editors read 此 here, and we follow them.
+KE: Reading: 此. A gap in Wikisource and in the 1980 edition; the 2014 editors read 此 here, and this book follows them.

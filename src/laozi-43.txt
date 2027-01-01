@@ -15,7 +15,7 @@ N: 乎|ㄏㄨ|在、於，介詞，不是疑問語氣詞。甲本這裡作「於
 C: 河上公舉水為例：「至柔者，水也。至堅者，金石也。水能貫堅入剛，無所不通。」王弼舉氣和水：「氣無所不入」。嚴遵說得更抽象，是「至柔無形」，並用聲響和影子作比喻：「響以無聲不可窮，影以無形不可極」。原文沒有說是什麼，這些都是舉例。
 CE: Heshang Gong gives water as the example: "The softest is water. The hardest is metal and stone. Water can bore through the hard and enter the rigid; there is nowhere it does not get through." Wang Bi names breath and water: "There is nothing that breath does not enter." Yan Zun is more abstract: "the softest has no form", and he compares it to echo and shadow: "an echo, being without voice, cannot be exhausted; a shadow, being without form, cannot be followed to its end". The text itself does not say what it is; these are all examples.
 K: 柔、之至。維基文庫和1980年整理本都當作缺字；2014年整理本據圖版上的殘筆和襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。
-KE: Readings: 柔, 之至. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from traces of ink on the plate and offset on a lining sheet. We print them.
+KE: Readings: 柔, 之至. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from traces of ink on the plate and offset on a lining sheet. This book prints them.
 
 ---
 T: 〔无有入於〕无閒。
@@ -35,7 +35,7 @@ DE: Is 無有 "what has no being" the thing that enters, or the place it comes f
 DE: Copy A has 無有入於無間, and Wang Bi, Heshang Gong and Yan Zun have 無有入無間: here 無有 is the subject, and a thing without form can enter where there is no gap. Heshang Gong says "無有 means the Way"; Yan Zun also says "the Way, with the being of what has no being, passes through where there is no gap and wanders where there is no grain".
 DE: Fu Yi's text has 出於無有，入於無間, "it comes out of where there is nothing and goes into where there is no gap": now 無有 is the place it starts from, the subject is "the softest" of the sentence before, and this line has to be read together with that one. The Huainanzi (Western Han), quoting Laozi in its chapter on the Way, also has 出於無有，入於無間 and applies it to water, so this wording already existed in early Han times.
 DE: The gap in copy B has room for about seven characters, counting the 堅 of the sentence before, which matches the length of Fu Yi's wording, so copy B may well have read that way.
-DE: By its fixed rule this book supplies from copy A first, and our 白話 follows copy A.
+DE: By its fixed rule this book supplies from copy A first, and the 白話 here follows copy A.
 
 ---
 T: 吾是以/〔知无為之有〕益也。
@@ -50,7 +50,7 @@ N: 之|ㄓ|放在主語「无為」和謂語「有益」中間，把一句話變
 C: 王弼：「虛無柔弱，無所不通」，「以此推之，故知無為之有益也」。河上公從萬物來說：「吾見道無為而萬物自化成」。
 CE: Wang Bi: "The empty, the formless, the soft and weak get through everywhere"; "reasoning from this, one knows that non-action is of benefit." Heshang Gong looks at living things: "I see that the Way does nothing and the ten thousand things transform and complete themselves."
 K: 益。維基文庫和1980年整理本都當作缺字；2014年整理本據圖版上的殘筆讀出，是乙本自己的文字。今照印。
-KE: Reading: 益. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from traces of ink on the plate. We print it.
+KE: Reading: 益. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from traces of ink on the plate. This book prints it.
 
 ---
 @p2
@@ -68,4 +68,4 @@ N: 及|ㄐㄧˊ|趕得上、達到。「之」指前面說的「不言之教，�
 C: 河上公認為這裡的「天下」專指君主：「天下，人主也」，能用無為來「治身治國」的君主很少。嚴遵說：「天地不言而四時行」，天地不說話，四季照樣運行，這就是「不言之教」的樣子。
 CE: Heshang Gong takes "under heaven" here to mean rulers in particular: "'Under heaven' means the lords of men"; few of them can use non-action "to govern the self and govern the state". Yan Zun: "Heaven and earth do not speak, and the four seasons go their round." That is what teaching without words looks like.
 K: 下希能及之。維基文庫和1980年整理本都當作缺字；2014年整理本據殘片和襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。
-KE: Reading: 下希能及之. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from a loose fragment and ink offset on a lining sheet. We print it.
+KE: Reading: 下希能及之. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from a loose fragment and ink offset on a lining sheet. This book prints it.

@@ -64,7 +64,7 @@ DE: This book keeps the silk's 可欲 and follows "Explaining Laozi" for the sen
 C: 韓非子〈喻老〉給每一句配一個故事。「不知足」是晉國的智伯：吞併了兩家，還要攻趙，結果兵敗身死，頭骨被漆成器皿。〈喻老〉的末句作「欲得」，講的是虞國國君：貪圖別人送的好馬和美玉，不聽勸諫，「故邦亡身死」。
 CE: Han Feizi gives each line a story. For "not knowing what is enough" it is Zhibo of Jin: he had swallowed two other houses and went on to attack Zhao; he was defeated and killed, and his skull was lacquered and made into a vessel. For the last line, which it quotes as "the wish to get", it is the ruler of Yu: greedy for the fine horses and the jade he was offered, he would not listen to advice, "and so his state was lost and he died".
 K: 莫、於欲利。維基文庫和1980年整理本都當作缺字；2014年整理本據圖版上的殘筆、殘片和襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。1980年整理本補作「欲得」。
-KE: Readings: 莫, 於欲利. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from traces on the plate, a loose fragment and ink offset on a lining sheet. We print them. The 1980 edition had supplied 欲得.
+KE: Readings: 莫, 於欲利. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from traces on the plate, a loose fragment and ink offset on a lining sheet. This book prints them. The 1980 edition had supplied 欲得.
 
 ---
 T: 故知足之足，~恆足矣。
@@ -77,4 +77,4 @@ N: 矣|ㄧˇ|句末語氣詞，表示肯定的結論。王弼本也有，河上�
 C: 嚴遵說，有井水喝，有田耕，能養家，跟大家一起過日子，「是足之足者也」，這就是足夠裡的足夠了。韓非子說：「不以欲自害，則邦不亡，身不死。」得到的東西會用完，「知道夠了」卻不會。
 CE: Yan Zun says that to have a well to drink from, a field to till and a family to raise, living alongside other people "is the enough of enough". Han Feizi: "If one does not harm oneself with desires, the state is not lost and one does not die." What one gets can run out; knowing that it is enough does not.
 K: 故知足之足，恆。維基文庫和1980年整理本都當作缺字；2014年整理本據殘片、襯頁上的反印墨跡和殘筆讀出，是乙本自己的文字。今照印。
-KE: Reading: 故知足之足，恆. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from a loose fragment, ink offset on a lining sheet and traces of ink. We print it.
+KE: Reading: 故知足之足，恆. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from a loose fragment, ink offset on a lining sheet and traces of ink. This book prints it.

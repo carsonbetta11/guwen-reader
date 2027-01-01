@@ -15,7 +15,7 @@ N: 牝|ㄆㄧㄣˋ|雌性的動物，跟「牡」相對；比喻安靜、柔順�
 C: 句子的次序跟通行本不同：王弼、河上公、傅奕本在「下流」後面先說「天下之交」，再說「天下之牝」；帛書兩本先說「牝」，後說「交」。這會改變斷句，見下一句的爭議說明。
 CE: The order differs from the received one. After "low ground", the Wang Bi, Heshang Gong and Fu Yi texts have 天下之交 first and 天下之牝 second; both silk copies have 牝 "female" first and 交 after it. This changes how the lines divide; see the dispute note on the next sentence.
 K: 者、下、也（「下流」後）、天下之。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。
-KE: Readings: 者, 下, 也 (after 下流), 天下之. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from ink offset on a lining sheet. We print them.
+KE: Readings: 者, 下, 也 (after 下流), 天下之. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from ink offset on a lining sheet. This book prints them.
 
 ---
 T: 天下之交也，/牝恆以靜朕牡。/為亓靜也，~故宜為下也。
@@ -82,7 +82,7 @@ DE: Heshang Gong takes the two halves as the same thing: "Going below means that
 DE: Wang Bi says only what the two have in common: "It says that only by cultivating lowliness does each then find its proper place."
 DE: This book reads the second half as passive, because the line before, on the silk, has 取於大國 "is won by the great one".
 K: 以取。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。
-KE: Reading: 以取. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. We print it.
+KE: Reading: 以取. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. This book prints it.
 
 @p3
 T: 故大國者=不過欲并畜人，/小國=不〔過〕欲入事人。
@@ -99,7 +99,7 @@ N: 事|ㄕˋ|侍奉，是動詞，不是「事情」。「入事」是進到大�
 C: 嚴遵設想雙方各要什麼。大國想要的是「不戰而壞人之邑，不攻而降人之城」，不打仗就得到別人的城邑。小國想要的是有靠山：遇到災害，「則大國憂之」；鄰國來犯，「則大國救之」。雙方的願望可以同時實現，下一句就接著這樣說。
 CE: Yan Zun imagines what each side is after. The great state would like to "break others' towns without war and bring down their cities without attack". The small state wants someone to lean on: when disaster strikes, "the great state worries for it"; when a neighbor threatens, "the great state rescues it". The two wishes can come true together, and that is how the next sentence goes on.
 K: 過（第一個）、并。「過」：維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，今照印。「并」：維基文庫作「並」；1980年和2014年兩種整理本都作「并」，今從之。
-KE: Readings: 過 (the first one), 并. 過: Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it from ink offset on a lining sheet, and we print it. 并: Wikisource has 並; the 1980 and 2014 editions both have 并, and we follow them.
+KE: Readings: 過 (the first one), 并. 過: Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it from ink offset on a lining sheet, and this book prints it. 并: Wikisource has 並; the 1980 and 2014 editions both have 并, and this book follows them.
 
 ---
 T: 夫皆得亓欲，/則大者宜為下。
@@ -114,4 +114,4 @@ N: 宜為下|ㄧˊ ㄨㄟˊ ㄒㄧㄚˋ|應當處在下面。跟前面說「牝�
 C: 雙方都要謙下，為什麼單說大的？王弼：「小國修下自全而已，不能令天下歸之，大國修下則天下歸之。」小國居下，只能保全自己；大國居下，天下都來歸附。嚴遵說得更實際：「水動下流，人動趨利」，形勢本來就是往低處走的。
 CE: Both should go below, so why name only the greater? Wang Bi: "When a small state cultivates lowliness it merely keeps itself whole and cannot make all under heaven come to it; when a great state cultivates lowliness, all under heaven come to it." Yan Zun adds a plain observation: "Water, when it moves, runs downward; people, when they move, go after advantage."
 K: 皆得。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。
-KE: Reading: 皆得. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. We print it.
+KE: Reading: 皆得. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. This book prints it.

@@ -65,7 +65,7 @@ DE: Copy B and Heshang Gong's text have 法物, and so, according to its 2011 ed
 DE: The Wang Bi, Yan Zun and Fu Yi texts have 法令 "laws and orders", and so do the quotations in the Huainanzi, "Responses of the Way", and in the Records of the Historian, "The Harsh Officials": the plainer the laws, the more robbers. The 2014 editors reject "fine things" and take 法物 as laws and institutions.
 DE: This book follows the sense of law, which agrees with the quotations in the Huainanzi and the Records; "sharp tools" and "strange things" are translated literally.
 K: 國、茲（「昏」前）、「人多知，而奇物茲起」、「多又」。維基文庫和1980年整理本都當作缺字；2014年整理本據殘片和襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。1980年整理本把這幾處補作「人多智慧」和「多有」等字。
-KE: Readings: 國, 茲 (before 昏), 人多知，而奇物茲起, 多又. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from a loose fragment and ink offset on a lining sheet. We print them. The 1980 edition had supplied 人多智慧 and 多有, among other words.
+KE: Readings: 國, 茲 (before 昏), 人多知，而奇物茲起, 多又. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from a loose fragment and ink offset on a lining sheet. This book prints them. The 1980 edition had supplied 人多智慧 and 多有, among other words.
 
 @p3
 T: 是以𦔻人之言曰：/我无為=而民自化，/我好靜=而民自正，/我无事=而民自富，/我欲不欲=而民自樸。
@@ -89,8 +89,8 @@ D: 本書照帛書，作「欲不欲」。
 DE: The last line comes in two wordings: "want not to want" (欲不欲), or "have no desires" (無欲).
 DE: Copy B has 我欲不欲, and so, according to its 2011 edition, does the Guodian bamboo text: there is still a wanting, but what is wanted is not to crave. The modern scholar Zhang Qixian explains it as "making it one's business to have few desires and not be greedy".
 DE: The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts have 我無欲, and the Discourses on Salt and Iron quotes "those above have no desires and the people are plain": no desires at all. Heshang Gong: "I am always without desires; I do away with ornament and make my dress simple."
-DE: Wang Bi's comment says "what I desire is only to have no desires", and Yan Zun's essay speaks of a ruler who "truly can want the wanting of not wanting". Both sound like explanations of 欲不欲, so their texts may once have differed from those we have.
+DE: Wang Bi's comment says "what I desire is only to have no desires", and Yan Zun's essay speaks of a ruler who "truly can want the wanting of not wanting". Both sound like explanations of 欲不欲, so their texts may once have differed from the surviving ones.
 DE: The order of the four lines in copy B, changed, upright, rich, plain, is also that of Wang Bi, Heshang Gong and Fu Yi; Yan Zun has changed, rich, upright, plain, and Guodian rich, changed, upright, plain. The sense is not affected.
 DE: This book follows the silk and reads 欲不欲.
 K: 𦔻。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。
-KE: Reading: 𦔻. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. We print it.
+KE: Reading: 𦔻. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. This book prints it.

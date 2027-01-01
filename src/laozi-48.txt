@@ -41,7 +41,7 @@ T: 〔无為而无不〕為也。
 Z: ㄨˊ ㄨㄟˊ ㄦˊ ㄨˊ ㄅㄨˋ ㄨㄟˊ ㄧㄝˇ
 B: 不刻意去做，卻沒有一件事不做成。
 E: Nothing is done on purpose, and there is nothing that does not get done.
-N: 无為而无不|ㄨˊ ㄨㄟˊ ㄦˊ ㄨˊ ㄅㄨˋ|補字：據王弼本。「无為」是不刻意作為；「无不為」是沒有什麼做不成。乙本這一句只剩句末「為也」兩個字，甲本全部殘缺；傅奕本「而」作「則」，字數相同，兩本都合得上，所以依王弼本。「無」依乙本的習慣寫作「无」。見爭議說明。|Supplied from: the Wang Bi text. To do nothing on purpose, and yet leave nothing (undone). Usage: of this sentence copy B keeps only the last two characters, 為也, and copy A nothing. Fu Yi has 則 for 而; the two are equally long and fit equally well, so we follow Wang Bi. We write 无 for 無, as copy B does. See the dispute note.
+N: 无為而无不|ㄨˊ ㄨㄟˊ ㄦˊ ㄨˊ ㄅㄨˋ|補字：據王弼本。「无為」是不刻意作為；「无不為」是沒有什麼做不成。乙本這一句只剩句末「為也」兩個字，甲本全部殘缺；傅奕本「而」作「則」，字數相同，兩本都合得上，所以依王弼本。「無」依乙本的習慣寫作「无」。見爭議說明。|Supplied from: the Wang Bi text. To do nothing on purpose, and yet leave nothing (undone). Usage: of this sentence copy B keeps only the last two characters, 為也, and copy A nothing. Fu Yi has 則 for 而; the two are equally long and fit equally well, so this book follows Wang Bi. This book writes 无 for 無, as copy B does. See the dispute note.
 N: 也|ㄧㄝˇ|句末語氣詞，表示判斷、說明。王弼、河上公、嚴遵、傅奕本都沒有；《莊子．知北遊》引這一句，句末也有「也」。|A final particle, closing an explanation. Usage: the received texts lack it, but the Zhuangzi's quotation of the line also ends in 也.
 N: 无|ㄨˊ|異體字：无 → 無。沒有；這句兩個「无」都是。|Variant form: 无 → 無. Not, there is not; both in this sentence.
 N: 而|ㄦˊ|卻、然而，表示轉折：前半句說不做，後半句說都做成了。|And yet. Usage: marks the turn from "nothing done" to "nothing left undone".
@@ -57,7 +57,7 @@ DE: 無以為, "it has nothing for the sake of which it acts", is about motive. 
 DE: The two readings have the same number of characters, and the 為也 at the end fits both, so the silk cannot decide between them. According to a paper by the Japanese scholar Ikeda Tomohisa, the Peking University bamboo text (origin unknown) is damaged in this line too, and he fills it in from the Guodian, Wang Bi and other texts.
 DE: This book follows the Wang Bi text, which has the earlier and the greater evidence behind it, and supplies 无不為; that does not prove that the silk read so.
 K: 為也。維基文庫和1980年整理本都當作缺字；2014年整理本據殘片和襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。1980年整理本補作「為矣」。
-KE: Reading: 為也. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from a loose fragment and ink offset on a lining sheet. We print it. The 1980 edition had supplied 為矣.
+KE: Reading: 為也. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from a loose fragment and ink offset on a lining sheet. This book prints it. The 1980 edition had supplied 為矣.
 
 @p2
 T: 𦔻人之取天下，~恆无事；/及亓有事也，/有不足以取天下矣。
@@ -77,4 +77,4 @@ N: 有事|ㄧㄡˇ ㄕˋ|生事、多事。王弼：「自己造也」，事情�
 C: 河上公：「及其好有事，則政教煩，民不安」。政令和教化太繁瑣，人民就不安寧。王弼說這是「失統本也」，丟掉了統領一切的根本。
 CE: Heshang Gong: "Once one is fond of making business, government and teaching become troublesome and the people have no peace." Wang Bi says that this is "to lose the root that holds everything together".
 K: 𦔻人之、有不、下矣。維基文庫和1980年整理本都當作缺字；2014年整理本據殘片和襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。1980年整理本補作「將欲」、「又不」、「下矣」。
-KE: Readings: 𦔻人之, 有不, 下矣. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from a loose fragment and ink offset on a lining sheet. We print them. The 1980 edition had supplied 將欲, 又不 and 下矣.
+KE: Readings: 𦔻人之, 有不, 下矣. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from a loose fragment and ink offset on a lining sheet. This book prints them. The 1980 edition had supplied 將欲, 又不 and 下矣.

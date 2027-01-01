@@ -54,7 +54,7 @@ DE: For Heshang Gong it is a person: "When people want to press sharply forward 
 DE: The same four phrases stand in chapter 56, where they lead on to "so there is no drawing such a one close", usually understood of a person; but the same words need not have the same subject in this chapter.
 DE: This book's translations add no subject.
 K: 塵。維基文庫和1980年整理本作「塵」；2014年整理本印的是筆畫更繁的古老寫法，讀作「塵」。帛書照片上只有下面的「土」清楚，上半模糊。今印「塵」，同第五十六章。
-KE: Reading: 塵. Wikisource and the 1980 edition have 塵; the 2014 edition prints an old form with more strokes and reads it as 塵. On the silk photograph only 土 at the bottom is clear, the upper part is blurred. We print 塵, as in chapter 56.
+KE: Reading: 塵. Wikisource and the 1980 edition have 塵; the 2014 edition prints an old form with more strokes and reads it as 塵. On the silk photograph only 土 at the bottom is clear, the upper part is blurred. This book prints 塵, as in chapter 56.
 
 ---
 T: 湛呵，~佁或存。
@@ -74,7 +74,7 @@ DE: The Wang Bi and Fu Yi texts have 或, like the silk. Su Che (Song): "It is t
 DE: The Heshang Gong text has 似若存, and he explains: "this says that one should be clear and still, and so can last long and not perish". The Xiang'er text has 湛似常存, "clear, it seems to be always there", with the comment "clear like this, one is always there and does not perish". They mean that whoever is as still as the Way will last.
 DE: This book keeps to the silk's 或 and takes it as "perhaps".
 K: 佁。各本釋文都作「佁」。1980年和2014年整理本都指出這個字左右寫反，帛書照片上也看得出來。今印正常的寫法。
-KE: Reading: 佁. All the editions have 佁. The 1980 and 2014 editions both note that the character is written mirror-reversed, and this shows on the silk photograph. We print the normal form.
+KE: Reading: 佁. All the editions have 佁. The 1980 and 2014 editions both note that the character is written mirror-reversed, and this shows on the silk photograph. This book prints the normal form.
 
 @p2
 T: 吾不知~亓誰之子也，/象帝之先。

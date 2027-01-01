@@ -23,7 +23,7 @@ DE: The Wang Bi, Heshang Gong and Xiang'er texts have 善為士者, and by the 2
 DE: As the commentators explain him, this 士 is also someone who has gained the Way, so that the two wordings speak of much the same person.
 DE: This book keeps to the silk's 為道.
 K: 善。帛書這裡破損，照片上只剩下邊一點筆畫。維基文庫作「屳」；1980年整理本留空，懷疑原來寫的是「仙」，是「善」的錯字；2014年整理本認為這個說法可疑，也留空。本書據傅奕本補「善」，存疑。
-KE: Reading: 善. The silk is damaged here, and on the photograph only a few strokes are left at the lower edge. Wikisource has 屳; the 1980 edition leaves a gap and suspects that 仙 was written, by mistake for 善; the 2014 edition finds this doubtful and also leaves a gap. We supply 善 from the Fu Yi text and mark it uncertain.
+KE: Reading: 善. The silk is damaged here, and on the photograph only a few strokes are left at the lower edge. Wikisource has 屳; the 1980 edition leaves a gap and suspects that 仙 was written, by mistake for 善; the 2014 edition finds this doubtful and also leaves a gap. This book supplies 善 from the Fu Yi text and marks it uncertain.
 
 ---
 T: 夫唯不可志，/故強為之容，曰：
@@ -60,7 +60,7 @@ DE: 客: both silk copies, Fu Yi's text and the Xiang'er text; and by the 2011 e
 DE: 容: the Wang Bi, Heshang Gong and Su Che texts. Su Che (Song) says "there is nothing toward which one is not respectful, and one is never careless", that is, a grave bearing; Li Rong (Tang), "in bearing, one aims only at calm". The Heshang Gong text has 容, but his comment says "like a guest in awe of the host, grave and doing nothing of his own accord", which explains 客.
 DE: This book keeps to the silk's 客.
 K: 渙。維基文庫作「浼」；1980年和2014年整理本都作「渙」。「鄰」在帛書上是另一種寫法，下面是「文」，上面兩小塊在照片上看不清：1980年整理本印作「吅」，2014年整理本印作「厸」。本書印通行的「鄰」。
-KE: Reading: 渙. Wikisource has 浼; the 1980 and 2014 editions both have 渙. 鄰 has another form on the silk, with 文 below; the two small shapes above it are unclear on the photograph, and the 1980 edition prints them as 吅, the 2014 edition as 厸. We print the usual 鄰.
+KE: Reading: 渙. Wikisource has 浼; the 1980 and 2014 editions both have 渙. 鄰 has another form on the silk, with 文 below; the two small shapes above it are unclear on the photograph, and the 1980 edition prints them as 吅, the 2014 edition as 厸. This book prints the usual 鄰.
 
 ---
 T: 沌呵，~亓若樸；/湷呵，~亓若濁；/𣼥呵，~亓若浴。
@@ -109,7 +109,7 @@ Z: ㄅㄠˇ ㄘˇ ㄉㄠˋ ㄅㄨˋ ㄩˋ ㄧㄥˊ ㄈㄨˊ ㄨㄟˊ ㄅㄨˋ �
 B: 保住這個道，就不想要滿。正因為不想要滿，所以能夠破舊，而不完成。
 E: To keep this Way is not to want to be full. Just because one does not want to be full, one can be worn and not completed.
 N: 葆|ㄅㄠˇ|通假：葆 → 保。保住、守住。第九章也這樣寫。甲本也作「葆」；王弼、河上公、傅奕本作「保」。|Loan character: 葆 → 保. To keep, hold on to. Usage: as in chapter 9. Copy A also has 葆, the received texts 保.
-N: 不|ㄅㄨˋ|補字：據甲本。甲本作「葆此道不欲盈」。乙本缺口大約有兩個字，1980年和2014年的整理者都照傳世本補成「者不」；甲本沒有「者」，本書照規則只補「不」。|Supplied from: silk copy A. Usage: the gap in copy B is about two characters wide, and the 1980 and 2014 editions fill it with 者不, as in the received texts. Copy A has no 者, and by our rule only 不 is supplied.
+N: 不|ㄅㄨˋ|補字：據甲本。甲本作「葆此道不欲盈」。乙本缺口大約有兩個字，1980年和2014年的整理者都照傳世本補成「者不」；甲本沒有「者」，本書照規則只補「不」。|Supplied from: silk copy A. Usage: the gap in copy B is about two characters wide, and the 1980 and 2014 editions fill it with 者不, as in the received texts. Copy A has no 者, and by this book's rule only 不 is supplied.
 N: 夫唯不欲盈|ㄈㄨˊ ㄨㄟˊ ㄅㄨˋ ㄩˋ ㄧㄥˊ|補字：據甲本。正因為不想要滿。乙本這裡沒有破損：抄寫的人從前一個「欲盈」跳到後一個，漏了這一句，1980年和2014年的整理者都這樣說。甲本有「夫唯不欲」，下面殘缺，「盈」據王弼本；王弼本作「夫唯不盈」，沒有「欲」。|Supplied from: silk copy A. Just because one does not want to be full. Usage: nothing is torn here. The scribe skipped from one 欲盈 to the next and left the sentence out, as the 1980 and 2014 editions both say. Copy A has 夫唯不欲 and then breaks off; 盈 is from the Wang Bi text, which has 夫唯不盈, without 欲.
 N: 盈|ㄧㄥˊ|滿、過度。河上公說是「奢泰盈溢」，王弼說「盈必溢也」。|Full, too full. Usage: what is full runs over.
 N: 𧝬|ㄅㄧˋ|異體字：𧝬 → 敝。破舊。「敝」下面加「衣」；《說文》「敝」有「敗衣」一義，本來就跟衣服有關。教育部辭典沒有「𧝬」；兩種整理本都讀作「敝」。傅奕本作「敝」，王弼、河上公本作「蔽」。|Variant form: 𧝬 → 敝. Worn, shabby. Usage: 敝 with 衣 "clothes" below; the Shuowen gives "worn-out clothes" as one sense of 敝. 𧝬 is not in the dictionary, and both modern editions read 敝. Fu Yi's text has 敝, the Wang Bi and Heshang Gong texts 蔽.
@@ -125,4 +125,4 @@ DE: That it is renewed: the Xiang'er commentary says "one can change what is wor
 DE: Wang Bi explains 蔽 as "to cover" and says nothing on 不新成.
 DE: This book translates the silk as it stands: one can be worn, and is not completed.
 K: 𧝬。維基文庫作「敝」；1980年和2014年整理本都作「𧝬」（「敝」下加「衣」）。帛書照片太模糊，不能確定。今從兩種整理本，存疑。「夫唯不欲盈」帛書沒有，也沒有破損，是抄寫時漏掉的；據甲本補，「盈」字據王弼本。
-KE: Reading: 𧝬. Wikisource has 敝; the 1980 and 2014 editions both have 𧝬, 敝 over 衣 "clothes". The silk photograph is too faint to settle it. We follow the two editions and mark the form uncertain. 夫唯不欲盈 is not on the silk, though nothing is torn there: the scribe left it out. It is supplied from copy A, and its 盈 from the Wang Bi text.
+KE: Reading: 𧝬. Wikisource has 敝; the 1980 and 2014 editions both have 𧝬, 敝 over 衣 "clothes". The silk photograph is too faint to settle it. This book follows the two editions and marks the form uncertain. 夫唯不欲盈 is not on the silk, though nothing is torn there: the scribe left it out. It is supplied from copy A, and its 盈 from the Wang Bi text.

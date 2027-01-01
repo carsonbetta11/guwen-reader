@@ -7,7 +7,7 @@ T: 為无為，/事〔无事，/味无未〕。
 Z: ㄨㄟˊ ㄨˊ ㄨㄟˊ ㄕˋ ㄨˊ ㄕˋ ㄨㄟˋ ㄨˊ ㄨㄟˋ
 B: 所做的，是不刻意作為；所忙的，是不生事；所品嘗的，是沒有味道的東西。
 E: For your doing, do nothing; for your work, make no work; for your flavour, take what has no flavour.
-N: 无事，味无未|ㄨˊ ㄕˋ ㄨㄟˋ ㄨˊ ㄨㄟˋ|補字：據甲本。乙本從這裡一直殘缺到下面「為大」；甲本這五個字完整，最後一個字就寫作「未」，本書照原樣補上。|Supplied from: silk copy A. "(For work) no work; taste no taste". Usage: copy B is lost from here as far as 為大 below. Copy A has these five characters whole and writes 未 at the end, which we keep.
+N: 无事，味无未|ㄨˊ ㄕˋ ㄨㄟˋ ㄨˊ ㄨㄟˋ|補字：據甲本。乙本從這裡一直殘缺到下面「為大」；甲本這五個字完整，最後一個字就寫作「未」，本書照原樣補上。|Supplied from: silk copy A. "(For work) no work; taste no taste". Usage: copy B is lost from here as far as 為大 below. Copy A has these five characters whole and writes 未 at the end, which this book keeps.
 N: 為无為|ㄨㄟˊ ㄨˊ ㄨㄟˊ|異體字：无 → 無。第一個「為」是動詞「做」，後面的「无為」是做的內容：不刻意作為。三個「无」都一樣。「為」都讀ㄨㄟˊ。|Variant form: 无 → 無. To do non-doing. Usage: the first 為 is the verb, 无為 "not forcing things" its object. The same 无 comes three times. 為 is read ㄨㄟˊ, "to do".
 N: 事无事|ㄕˋ ㄨˊ ㄕˋ|第一個「事」是動詞「從事、做」，後面的「无事」是不生事、不勞煩人，第四十八、五十七章也有這個詞。三個短句都是這樣：同一個字先當動詞，再當名詞。|To work at making no work. Usage: the first 事 is a verb, "to work at"; 无事 is "to make no work of things", as in chapters 48 and 57. All three phrases are built this way: the same word first as verb, then as noun.
 N: 味|ㄨㄟˋ|品嘗，動詞。教育部收有「品嘗」一義。|To taste, a verb here.
@@ -15,7 +15,7 @@ N: 未|ㄨㄟˋ|通假：未 → 味。味道，名詞。「味」以「未」�
 C: 沒有味道的東西怎麼品嘗？王弼說是「以恬淡為味」，把清淡當作味道，並說這三件事是「治之極也」，治理的最高境界。河上公講的是用心：「深思遠慮，味道意也」，細細體會道的意思。「事無事」他也講得很實際：「預有備，除煩省事也」，事先有準備，就省去了麻煩。
 CE: How does one taste what has no flavour? Wang Bi: "to take the calm and bland as one's flavour"; and he calls the three together "the utmost of good order". Heshang Gong thinks of the mind: "To think deeply and far ahead, and taste the meaning of the Way." He is practical about making no work: "Be prepared beforehand, get rid of bother and save trouble."
 K: 事（「為无為」後）。維基文庫和1980年整理本都當作缺字；2014年整理本據圖版上的殘筆讀出，是乙本自己的文字。今照印。
-KE: Reading: 事 (after 為无為). Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from traces of ink on the plate. We print it.
+KE: Reading: 事 (after 為无為). Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from traces of ink on the plate. This book prints it.
 
 ---
 T: 〔大小多少，/報怨以德〕。
@@ -70,7 +70,7 @@ N: 作|ㄗㄨㄛˋ|興起、開始出現。《說文》：「作，起也。」�
 C: 河上公：「從易生難，從細生著。」難的從容易的生出來，顯著的從細小的生出來。嚴遵用水來比：大事將要興起，就像水從山裡出來，「始於潤濕」，起初只是一點濕，後來「以成江海，深大不測」。
 CE: Heshang Gong: "Out of the easy the hard is born, out of the slight the conspicuous." Yan Zun compares it to water coming out of a mountain: it "begins as a dampness", and in the end it "makes rivers and seas, deep and great beyond measure".
 K: 難作、作（「大」後）。維基文庫都當作缺字，1980年整理本據文意補出；2014年整理本印作乙本自己的文字，其中「難作」是據圖版上的殘筆讀出的。今照印。
-KE: Readings: 難作, 作 (after 大). Wikisource treats these as lost, and the 1980 edition supplies them; the 2014 edition prints them as copy B's own text, reading 難作 from traces of ink on the plate. We print them.
+KE: Readings: 難作, 作 (after 大). Wikisource treats these as lost, and the 1980 edition supplies them; the 2014 edition prints them as copy B's own text, reading 難作 from traces of ink on the plate. This book prints them.
 
 ---
 T: 〔是以聖人~冬不為大，/故能成亓大〕。
@@ -129,8 +129,8 @@ D: 王弼把「猶」講成「尚且」：「以聖人之才猶尚難於細易�
 D: 河上公說的是行動慎重：「聖人動作舉事，猶進退，重難之，欲塞其源也」，聖人每做一件事，進退都看得很重、很難，想把禍患的源頭堵住。「猶進退」的「猶」他沒有解釋，看來是遲疑、慎重的樣子，不是「尚且」。照這樣，只說聖人自己怎麼做；「無難」他說是「終生無患難之事」，一輩子沒有災禍，那就讀ㄋㄢˋ。
 D: 本書依王弼，「猷」譯作「連……都」。
 DE: Does 猶 mean "even", or does it describe the sage's caution? And does the ending mean "nothing hard", or "no calamity"?
-DE: Wang Bi takes 猶 as "even": "With a sage's talent one still finds the slight and the easy hard; how then could one without a sage's talent wish to neglect them?" The rest of us are then measured against the sage. Read with the pair hard and easy above, the ending is that in the end nothing is hard to do.
+DE: Wang Bi takes 猶 as "even": "With a sage's talent one still finds the slight and the easy hard; how then could one without a sage's talent wish to neglect them?" Everyone else is then measured against the sage. Read with the pair hard and easy above, the ending is that in the end nothing is hard to do.
 DE: Heshang Gong speaks of acting with care: "When the sage moves or takes up an affair, going forward and drawing back are treated as weighty and hard, for the sage wishes to stop up the source." He does not explain his 猶 in 猶進退; it seems to describe hesitating, not "even". This says only how the sage acts. The ending is for him to "have nothing of trouble and calamity all life long", and 難 would be read ㄋㄢˋ.
 DE: This book follows Wang Bi and translates 猷 as "even".
 K: 猷。維基文庫和1980年整理本都當作缺字；2014年整理本據圖版上的殘筆讀出，是乙本自己的文字。今照印。帛書照片上只看得見一點殘筆。
-KE: Reading: 猷. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from traces of ink on the plate. We print it. On the silk photograph we could see only a trace.
+KE: Reading: 猷. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from traces of ink on the plate. This book prints it. On the silk photograph only a trace could be made out.

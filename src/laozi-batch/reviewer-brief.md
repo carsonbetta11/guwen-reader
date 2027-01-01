@@ -13,5 +13,6 @@ For every sentence, against the source files and not from memory:
 8. `K:`/`KE:` are true against the findings file and match each other.
 9. New dictionary cards: guide §10, all of them. Report "checked N of N" and list corrections.
 10. The three points at the end of the annotator's brief: what the text leaves out, evidence on both sides, what commentators really agree on.
+11. No "we", "our", "us" or 我們 for the editor in any note (guide §5).
 
 Run the annotator's checks until clean. Return under 350 words: fixes, most important first; the counts; final sentences and disputed per chapter; doubts.

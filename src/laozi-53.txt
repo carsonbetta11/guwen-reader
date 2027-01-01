@@ -26,7 +26,7 @@ DE: Next, 介. Heshang Gong says "介 is great", to have great knowledge. The �
 DE: Last, the division. For Wang Bi both clauses are supposed: "if I could have knowledge and carry out the great Way in all under heaven". Heshang Gong says "if I had great knowledge of government, then I would walk the great Way": given the knowledge, the walking follows.
 DE: On 佗 this book follows Han Feizi and Wang Niansun, because the very next sentence speaks of the great road and the roads beside it. It takes 介 as "tiny". It divides as Wang Bi does.
 K: 佗。維基文庫作「他」；2014年整理本作「佗」；1980年的整理者讀作「施」。帛書照片上左邊是「亻」，右邊殘損，筆畫合於「它」。今作「佗」。
-KE: Reading: 佗. Wikisource has 他, the 2014 edition 佗; the 1980 edition reads the word as 施. On the silk photograph the left side is 亻, and the right side, though damaged, fits 它. We print 佗.
+KE: Reading: 佗. Wikisource has 他, the 2014 edition 佗; the 1980 edition reads the word as 施. On the silk photograph the left side is 亻, and the right side, though damaged, fits 它. This book prints 佗.
 
 ---
 T: 大道甚夷，/民甚好𠎿。
@@ -37,7 +37,7 @@ N: 甚|ㄕㄣˋ|很、非常。這句兩個「甚」前後對照；下一句還�
 N: 夷|ㄧˊ|平坦。河上公：「夷，平易也。」不是「蠻夷」。|Level, flat. Usage: not "barbarian".
 N: 民|ㄇㄧㄣˊ|人們。王弼、河上公、嚴遵、傅奕本作「而民好徑」，用「而」（卻）連接；帛書用第二個「甚」對照。|People. Usage: the received texts have 而民好徑, joined by 而 "yet"; the silk instead repeats 甚.
 N: 好|ㄏㄠˋ|喜歡，是動詞，讀ㄏㄠˋ。|To be fond of. Usage: a verb, read ㄏㄠˋ.
-N: 𠎿|ㄐㄧㄥˋ|或通假：𠎿 → 徑。大路旁邊的小路、岔路。乙本這個字左邊是「亻」，右邊是「解」，教育部辭典沒有收；甲本作「解」。王弼、河上公、傅奕本作「徑」，嚴遵本作「逕」，本書照「徑」讀。《說文》：「徑，步道也。」河上公說是「邪、不平正也」。「解」和「徑」古音接近，所以有學者認為是借用；也有人認為是另一個詞，見爭議說明。|Possible loan: 𠎿 → 徑. A path beside the main road, a side road. Usage: copy B writes 亻 beside 解; the dictionary does not list it, and copy A has 解. The Wang Bi, Heshang Gong and Fu Yi texts have 徑, Yan Zun's text 逕, and we read it so. Heshang Gong adds "crooked, not level and straight". 解 and 徑 were close in ancient sound, so some scholars see a loan; others see a different word. See the dispute note.
+N: 𠎿|ㄐㄧㄥˋ|或通假：𠎿 → 徑。大路旁邊的小路、岔路。乙本這個字左邊是「亻」，右邊是「解」，教育部辭典沒有收；甲本作「解」。王弼、河上公、傅奕本作「徑」，嚴遵本作「逕」，本書照「徑」讀。《說文》：「徑，步道也。」河上公說是「邪、不平正也」。「解」和「徑」古音接近，所以有學者認為是借用；也有人認為是另一個詞，見爭議說明。|Possible loan: 𠎿 → 徑. A path beside the main road, a side road. Usage: copy B writes 亻 beside 解; the dictionary does not list it, and copy A has 解. The Wang Bi, Heshang Gong and Fu Yi texts have 徑, Yan Zun's text 逕, and this book reads it so. Heshang Gong adds "crooked, not level and straight". 解 and 徑 were close in ancient sound, so some scholars see a loan; others see a different word. See the dispute note.
 D: 人們喜歡的是哪一種路？傳世本作「徑」（嚴遵本作「逕」），河上公、王弼都說是「邪徑」。帛書甲本作「解」，乙本作「𠎿」，寫的是哪個詞，有三種看法。
 D: 第一種，就是「徑」：高明等學者認為「解」、「徑」古音相近，可以借用，那麼帛書和傳世本說的是同一種小路。
 D: 第二種，「嶰」：1980年的整理者另外提出這個可能，是山澗，人們放著大路不走，偏走山溝。
@@ -51,7 +51,7 @@ DE: All three set crooked or difficult ways against the level great road. This b
 C: 為什麼有平坦的大路不走？照韓非子的字面，這種路「佳麗」，好看、吸引人，是「邪道之分也」，邪路的分支。王弼：「大道蕩然正平，而民猶尚舍之而不由，好從邪徑。」路不是難走，是人自己不要走。
 CE: Why leave a level road? As Han Feizi's words stand, such a road is "fine and lovely", so that it draws people, and is "a branch of the crooked road". Wang Bi: "The great Way is broad, straight and level, and yet people abandon it and do not go by it, and are fond of following crooked tracks." The road is not hard; people simply do not want it.
 K: 𠎿。維基文庫作「徑」；1980年和2014年兩種整理本都印作「亻」加「解」的字。帛書照片上不是「徑」，合於「亻」加「解」。今作「𠎿」。
-KE: Reading: 𠎿. Wikisource has 徑; the 1980 and 2014 editions both print a character made of 亻 and 解. On the silk photograph it is not 徑, and it fits 亻 with 解. We print 𠎿.
+KE: Reading: 𠎿. Wikisource has 徑; the 1980 and 2014 editions both print a character made of 亻 and 解. On the silk photograph it is not 徑, and it fits 亻 with 解. This book prints 𠎿.
 
 @p2
 T: 朝甚除，/田甚芜，/倉甚虛。
@@ -71,7 +71,7 @@ DE: As clean and handsome: Wang Bi: "除 is clean and fine." Heshang Gong: "High
 DE: As full of lawsuits, in Han Feizi: "'The court is very 除' means that lawsuits are many." He goes on: "When lawsuits are many the fields lie waste, and when the fields lie waste the storehouses are empty"; people are busy at law, and so the fields go untilled. Han Feizi does not say how 除 comes to have this sense.
 DE: The one paints a spotless palace, the other a noisy courtroom; both draw the line from there to the fields and granaries. This book follows Wang Bi and Heshang Gong.
 K: 芜。維基文庫作「蕪」；1980年和2014年兩種整理本都作「芜」。帛書照片上是「艹」加「无」，相當清楚。今作「芜」。
-KE: Reading: 芜. Wikisource has 蕪; the 1980 and 2014 editions both have 芜. The silk photograph shows 艹 over 无 clearly enough. We print 芜.
+KE: Reading: 芜. Wikisource has 蕪; the 1980 and 2014 editions both have 芜. The silk photograph shows 艹 over 无 clearly enough. This book prints 芜.
 
 ---
 T: 服文采，/帶利劍，/猒食~而齎財有〔餘〕。
@@ -87,14 +87,14 @@ N: 齎|ㄗ|通假：齎 → 資。財物。讀ㄗ，不讀ㄐㄧ。「齎」本�
 C: 韓非子把「帶利劍」說得很特別：官司多、倉庫空、風氣奢侈，「則國之傷也若以利劒刺之」，國家受的傷就像被利劍刺中。河上公照字面講，說是「尚剛強，武且奢」，喜歡剛強，好武又奢侈。
 CE: Han Feizi has an unusual explanation of the sharp swords: when lawsuits are many, granaries empty and luxury the custom, "the hurt to the state is as if a sharp sword had stabbed it". Heshang Gong keeps to the plain sense: "they esteem hardness and strength, warlike and extravagant too".
 K: 猒、有。「猒」：維基文庫作「厭」；1980年和2014年兩種整理本都作「猒」，帛書照片上也清楚沒有「厂」。「有」：是2014年的整理者從反印墨跡或殘片讀出的，本書從之。
-KE: Readings: 猒, 有. 猒: Wikisource has 厭; the 1980 and 2014 editions both have 猒, and the silk photograph clearly shows no 厂. 有: read by the 2014 editors from ink offset or a fragment; we follow them.
+KE: Readings: 猒, 有. 猒: Wikisource has 厭; the 1980 and 2014 editions both have 猒, and the silk photograph clearly shows no 厂. 有: read by the 2014 editors from ink offset or a fragment; this book follows them.
 
 ---
 T: 〔是胃〕盜竽，~非〔道〕也。
 Z: ㄕˋ ㄨㄟˋ ㄉㄠˋ ㄩˊ ㄈㄟ ㄉㄠˋ ㄧㄝˇ
 B: 這叫做強盜裡領奏的竽，也就是強盜頭子，不是道啊。
 E: This is called playing the lead yu in a band of robbers; it is not the Way.
-N: 是胃|ㄕˋ ㄨㄟˋ|補字：據傅奕本。這叫做。甲本這裡全缺。傅奕本寫「是謂」，本書照乙本別處的習慣寫「胃」；王弼本作「是為」，和乙本的用字不合，所以用傅奕本。|Supplied from: the Fu Yi text. This is called. Usage: copy A is lost here. Fu Yi's text writes 謂; we write 胃, as copy B does elsewhere. The Wang Bi text has 是為 "this is", which does not match copy B's usual 是胃, so we follow Fu Yi.
+N: 是胃|ㄕˋ ㄨㄟˋ|補字：據傅奕本。這叫做。甲本這裡全缺。傅奕本寫「是謂」，本書照乙本別處的習慣寫「胃」；王弼本作「是為」，和乙本的用字不合，所以用傅奕本。|Supplied from: the Fu Yi text. This is called. Usage: copy A is lost here. Fu Yi's text writes 謂; this book writes 胃, as copy B does elsewhere. The Wang Bi text has 是為 "this is", which does not match copy B's usual 是胃, so this book follows Fu Yi.
 N: 道|ㄉㄠˋ|補字：據王弼本。各本都有這個字。王弼、傅奕本句末作「也哉」，河上公、嚴遵本作「哉」；乙本只有「也」。|Supplied from: the Wang Bi text. The Way. Usage: all the received texts have it. They end the sentence with 也哉 or 哉, an exclamation; copy B has only 也.
 N: 胃|ㄨㄟˋ|通假：胃 → 謂。叫做、稱為。「胃」平常是腸胃，和說話無關；「謂」以「胃」為聲旁，兩字同音。這個字是補上的，照乙本別處的寫法。|Loan character: 胃 → 謂. To be called. Usage: 胃 "stomach" is the phonetic part of 謂. This character is itself supplied, in copy B's usual spelling.
 N: 盜|ㄉㄠˋ|強盜、偷東西的人。《說文》：「私利物也。」|Robber, thief.
@@ -112,4 +112,4 @@ DE: This book follows the 2014 edition, 盜竽 without repetition, and translate
 C: 韓非子和河上公畫的是兩幅圖。河上公看的是君主一個人：自己有餘，就像穿戴著搶來的東西到處炫耀，還「不知身死家破」。韓非子看的是一整個國家：上面有大盜帶頭，下面的小盜就跟著唱和。
 CE: Han Feizi and Heshang Gong paint two pictures. Heshang Gong looks at one man, the ruler, who has more than enough, as if he went about showing off plunder, "not knowing that he will die and his house be ruined". Han Feizi looks at a whole state: when a great robber gives the tune at the top, the petty thieves below join in.
 K: 竽。維基文庫只有「盜」，後面是缺文；1980年整理本也留作缺文，並把整句補成重複的句子；2014年整理本印的字左邊是「木」，右邊殘缺，讀作「竽」，沒有重複。帛書照片上，一條鬆脫的殘片有個「木」旁的字，右半已經撕去。今印讀出的「竽」，原來的字形不能確定。
-KE: Reading: 竽. Wikisource has only 盜 and then a gap; the 1980 edition also leaves the character as a gap and supplies a repeated phrase; the 2014 edition prints a character with 木 on the left and the right side lost, reads it as 竽, and has no repetition. On the silk photograph a loose strip has a character with 木 on the left, its right half torn away. We print 竽, the word read; the original form is uncertain.
+KE: Reading: 竽. Wikisource has only 盜 and then a gap; the 1980 edition also leaves the character as a gap and supplies a repeated phrase; the 2014 edition prints a character with 木 on the left and the right side lost, reads it as 竽, and has no repetition. On the silk photograph a loose strip has a character with 木 on the left, its right half torn away. This book prints 竽, the word read; the original form is uncertain.

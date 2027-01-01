@@ -32,7 +32,7 @@ N: 暴雨|ㄅㄠˋ ㄩˇ|又急又大的雨。甲本也作「暴雨」；王弼�
 C: 《呂氏春秋．慎大》、《列子．說符》和《淮南子．道應》都有趙襄子的故事：他一個早上得到兩座城，卻很擔心，因為狂風暴雨、正午的太陽都不能長久，自己又沒有積德。《列子》裡他說的就是「飄風暴雨不終朝」。孔子聽了說：「趙氏其昌乎！」
 CE: The Annals of Lü Buwei, "Being Careful of Greatness", the Liezi, "Explaining Conjunctions", and the Huainanzi, "Responses of the Way", all tell of Zhao Xiangzi, who won two cities in one morning and was worried: whirlwind and violent rain, and the sun at noon, do not last, and he had stored up no virtue. In the Liezi his words are "whirlwind and violent rain do not last the morning through". When Confucius heard of it he said: "The house of Zhao will surely flourish!"
 K: 𦾑。維基文庫作「剽」；1980年和2014年整理本都作「𦾑」（「艹」下加「剽」）。帛書照片模糊，不能確定有沒有「艹」。今從兩種整理本，存疑。
-KE: Reading: 𦾑. Wikisource has 剽; the 1980 and 2014 editions both have 𦾑, 剽 under 艹 "grass". The silk photograph is blurred and does not show whether 艹 is there. We follow the two editions and mark the form uncertain.
+KE: Reading: 𦾑. Wikisource has 剽; the 1980 and 2014 editions both have 𦾑, 剽 under 艹 "grass". The silk photograph is blurred and does not show whether 艹 is there. This book follows the two editions and marks the form uncertain.
 
 ---
 T: 孰為此？/天地，~而弗能久，/有兄於人乎？

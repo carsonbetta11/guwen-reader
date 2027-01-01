@@ -47,7 +47,7 @@ DE: As living with the world. Yan Zun says that the one who has the Way is "blen
 DE: The order differs too. Both silk copies put light and dust before point and tangle, and so, according to its 2011 edition, does the Guodian bamboo text; the Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts do the reverse. In the silk the first four fall into two pairs, and 而 "and" then ties the last two together and leads straight to the "sameness".
 DE: This book leaves open whose they are in the translation, and in the main follows Heshang Gong: one begins with oneself.
 K: 㙂、塵、兌。「㙂」：維基文庫作「兌」；1980年和2014年兩種整理本的字形左邊都有「土」，帛書照片上「土」和「兌」都清楚。「塵」：維基文庫和1980年整理本作「塵」；2014年整理本印的字形是三個「鹿」下面一個「土」，是「塵」的古老寫法，今印「塵」。「銼亓兌」的「兌」：帛書照片上只剩末筆，今從各本。
-KE: Readings: 㙂, 塵, 兌. 㙂: Wikisource has 兌; the 1980 and 2014 editions both have a form with 土 on the left, and on the silk photograph 土 and 兌 are both clear. 塵: Wikisource and the 1980 edition have 塵; the 2014 edition prints three 鹿 over 土, an old form of 塵. We print 塵. 兌 in 銼亓兌: the silk photograph shows only the tail of the last stroke; we follow the editions, which all have 兌.
+KE: Readings: 㙂, 塵, 兌. 㙂: Wikisource has 兌; the 1980 and 2014 editions both have a form with 土 on the left, and on the silk photograph 土 and 兌 are both clear. 塵: Wikisource and the 1980 edition have 塵; the 2014 edition prints three 鹿 over 土, an old form of 塵. This book prints 塵. 兌 in 銼亓兌: the silk photograph shows only the tail of the last stroke; this book follows the editions, which all have 兌.
 
 @p2
 T: 故不可得而親也，/亦不可得而疏；
@@ -61,7 +61,7 @@ N: 也|ㄧㄝˇ|放在前半句末尾，表示停頓。甲本和王弼等本都�
 C: 親近和疏遠是一起來的。王弼：「可得而親，則可得而疏也。」能讓人拉近的，也就能讓人推開。嚴遵說這樣的人「好之不能近，惡之不能遠」：喜歡他，不能更近；討厭他，也不能更遠。
 CE: Closeness and distance come together. Wang Bi: "What can be drawn close can also be kept at a distance." Yan Zun says of such a person: "Those who like him cannot get nearer, those who hate him cannot get farther away."
 K: 「亦不可得而疏」的「不可」和「疏」：維基文庫和1980年整理本這裡是缺文；2014年的整理者從反印墨跡或殘片讀出，本書從之。
-KE: Readings: 不可 and 疏 in 亦不可得而疏. A gap in Wikisource and in the 1980 edition; the 2014 editors read them from ink offset or a fragment, and we follow them.
+KE: Readings: 不可 and 疏 in 亦不可得而疏. A gap in Wikisource and in the 1980 edition; the 2014 editors read them from ink offset or a fragment, and this book follows them.
 
 ---
 T: 不可得而利，/〔亦不可〕得而害；
@@ -75,7 +75,7 @@ N: 害|ㄏㄞˋ|使他受害、傷害，是動詞。|To harm. Usage: a verb here
 C: 河上公從這個人自己的態度講：「身不欲富貴，口不欲五味」，他不想要，所以別人沒有東西可以利誘他；「不與貪爭利，不與勇爭氣」，他不爭，所以別人也害不到他。
 CE: Heshang Gong explains it by the person's own attitude: "His body does not desire wealth and rank, his mouth does not desire the five flavors", so others have nothing to win him with; "he does not contend for profit with the greedy, nor in spirit with the brave", so others cannot harm him either.
 K: 前一個「不可」：維基文庫和1980年整理本這裡是缺文；2014年的整理者從反印墨跡或殘片讀出，本書從之。
-KE: Reading: the first 不可. A gap in Wikisource and in the 1980 edition; the 2014 editors read it from ink offset or a fragment, and we follow them.
+KE: Reading: the first 不可. A gap in Wikisource and in the 1980 edition; the 2014 editors read it from ink offset or a fragment, and this book follows them.
 
 ---
 T: 不可得而貴，/亦不可得而賤。

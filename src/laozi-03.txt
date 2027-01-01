@@ -57,8 +57,8 @@ N: 恆|ㄏㄥˊ|永遠、一直。王弼、河上公、傅奕本作「常」。|
 N: 无|ㄨˊ|異體字：无 → 無。沒有；三個都是。「无不」是沒有一樣不。|Variant form: 无 → 無. To have no; all three. Usage: 无不 is "nothing that is not".
 N: 无知|ㄨˊ ㄓ|沒有知識，指沒有巧詐的心思。王弼說「守其真也」，保住本來的真；河上公說「返樸守淳」。想爾注說不要懂的是「耶文」（邪文），不要貪的是「寶貨」。|Without knowledge, that is, without scheming. Usage: Wang Bi explains it as keeping what is genuine, Heshang Gong as going back to plainness. For the Xiang'er commentary it is false writings that should not be known and treasures that should not be coveted.
 N: 夫|ㄈㄨˊ|那些人、他們，這裡指上面的「民」，是「使」的對象。讀ㄈㄨˊ，不讀ㄈㄨ。也有人和「知」連讀，見爭議說明。|Those people, them: the 民 of the line above, the object of 使. Usage: read ㄈㄨˊ. Others read it with 知; see the dispute note.
-N: 知|ㄓ|知道，後面的「不敢弗為」是它的賓語。本書照帛書這樣讀，所以注ㄓ；讀成「智」（ㄓˋ），是聰明的人，見爭議說明。|To know, with 不敢弗為 as its object. Usage: we read it ㄓ, as a verb. Read as 智 (ㄓˋ), it is "the clever"; see the dispute note.
-N: 不敢弗為|ㄅㄨˋ ㄍㄢˇ ㄈㄨˊ ㄨㄟˊ|不敢、不去做，本書當作兩件事。連成一件事讀，「不敢不做」，意思就相反了，見爭議說明。「為」讀ㄨㄟˊ，「做」。|Not to dare and not to do; we take them as two things. Usage: read as one phrase, "not dare not to do", it would mean the opposite; see the dispute note. 為 is read ㄨㄟˊ.
+N: 知|ㄓ|知道，後面的「不敢弗為」是它的賓語。本書照帛書這樣讀，所以注ㄓ；讀成「智」（ㄓˋ），是聰明的人，見爭議說明。|To know, with 不敢弗為 as its object. Usage: this book reads it ㄓ, as a verb. Read as 智 (ㄓˋ), it is "the clever"; see the dispute note.
+N: 不敢弗為|ㄅㄨˋ ㄍㄢˇ ㄈㄨˊ ㄨㄟˊ|不敢、不去做，本書當作兩件事。連成一件事讀，「不敢不做」，意思就相反了，見爭議說明。「為」讀ㄨㄟˊ，「做」。|Not to dare and not to do; this book takes them as two things. Usage: read as one phrase, "not dare not to do", it would mean the opposite; see the dispute note. 為 is read ㄨㄟˊ.
 N: 而已|ㄦˊ ㄧˇ|罷了，沒有別的。「已」是「止」，到此為止。|And that is all. Usage: 已 is literally "to stop".
 N: 治|ㄓˋ|治理得好、有秩序，和「亂」相反。|To be well governed, in good order; the opposite of 亂 "disorder".
 C: 這一章常被當作愚民的主張。早期注家說的，卻是回到樸實，而且在上位的人自己先要做到：河上公在「使民不為盜」下說「上化清靜，下無貪人」；想爾注說「上之化下，猶風之靡草。欲如此，上要當知信道」，在上位的人感化下面，像風吹倒草，所以自己先要信道。

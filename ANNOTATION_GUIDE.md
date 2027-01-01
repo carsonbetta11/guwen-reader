@@ -1,6 +1,6 @@
 # 古文 Reader — Annotation Guide
 
-Where the project stands, what comes next and ideas for later: [ROADMAP.md](ROADMAP.md).
+Background, sources and how to take the project over: [HANDOFF.md](HANDOFF.md). Where it stands, what comes next and ideas for later: [ROADMAP.md](ROADMAP.md).
 
 This file is the single source of truth for every chapter in the reader. Read it, and the existing chapter JSON, before adding anything. When Chris gives feedback that should apply from now on, update this guide in the same change.
 
@@ -290,7 +290,7 @@ This replaces the earlier rule that the main session annotates without subagents
 7. Add the chapter to `chapters/index.json`, **regenerate the font subset, simplified characters included** (first `node src/sc_chars.js <site-dir>` writes `src/sc-chars.txt`, the OpenCC simplified forms of everything shown; then `python3 -I src/subset_font.py <TW-Kai-98_1.ttf> <site-dir>`; the source TTF is not published, its header says where to get it; the script must report no missing characters other than known strays), publish `fonts/tw-kai-subset.woff2` with the other files, publish (commit and push to `main`), and check at desktop and phone size (zhuyin/pinyin alignment, click focus, arrow keys, double-click cards, panel, toggles, cards, long sentences).
 8. Tell Chris in a few lines what the reviewer caught and how many sentences are disputed.
 
-**After every large change** (chapters or anything else), check `ROADMAP.md` and tick off or move what is now finished.
+**After every large change** (chapters or anything else), check `ROADMAP.md` and tick off or move what is now finished; update `HANDOFF.md` and `METHOD.md` if what they say has changed.
 
 ## 9. Reader decisions (so later chapters keep them)
 

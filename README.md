@@ -4,7 +4,7 @@ A reading app for the Laozi (老子・德道經, usually known as the Daodejing,
 
 Live page: https://carsonbetta11.github.io/guwen-reader/
 
-**Coming back to this project, or continuing it with an AI tool? Start with [ROADMAP.md](ROADMAP.md):** where it stands, what comes next, ideas for later.
+**Coming back to this project, or continuing it with an AI tool? Start with [HANDOFF.md](HANDOFF.md):** background, sources, and how to continue. [METHOD.md](METHOD.md) explains how readings are chosen; [ROADMAP.md](ROADMAP.md) says where it stands and what comes next.
 
 `ANNOTATION_GUIDE.md` is the source of truth for how chapters are written and checked. `src/` holds the authoring sources and build scripts.
 

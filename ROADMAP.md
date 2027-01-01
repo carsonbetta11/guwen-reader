@@ -1,6 +1,6 @@
 # Roadmap: where this project stands and what comes next
 
-Start here after a long break, or if you are an AI tool that has never seen this project. Last updated 2027-01-01. Update it whenever something below is finished, decided or dropped.
+New to this project? Read [HANDOFF.md](HANDOFF.md) first. Last updated 2027-01-01. Update it whenever something below is finished, decided or dropped.
 
 **What this is:** a free reading site for the 老子 and the 莊子, for intermediate to advanced learners of Chinese: https://carsonbetta11.github.io/guwen-reader/. Each sentence has zhuyin or pinyin, modern Chinese, English, word notes, disputed readings, commentary and dictionary cards. Everything needed to continue is in this repository.
 

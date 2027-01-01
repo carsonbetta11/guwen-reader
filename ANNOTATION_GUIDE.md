@@ -290,6 +290,8 @@ This replaces the earlier rule that the main session annotates without subagents
 7. Add the chapter to `chapters/index.json`, **regenerate the font subset, simplified characters included** (first `node src/sc_chars.js <site-dir>` writes `src/sc-chars.txt`, the OpenCC simplified forms of everything shown; then `python3 -I src/subset_font.py <TW-Kai-98_1.ttf> <site-dir>`; the source TTF is not published, its header says where to get it; the script must report no missing characters other than known strays), publish `fonts/tw-kai-subset.woff2` with the other files, publish (commit and push to `main`), and check at desktop and phone size (zhuyin/pinyin alignment, click focus, arrow keys, double-click cards, panel, toggles, cards, long sentences).
 8. Tell Chris in a few lines what the reviewer caught and how many sentences are disputed.
 
+**After every large change** (chapters or anything else), check `ROADMAP.md` and tick off or move what is now finished.
+
 ## 9. Reader decisions (so later chapters keep them)
 
 - Zhuyin placement: Taiwan-style, vertical to the right of each character, drawn with plain HTML/CSS (flexbox), not with `<ruby>` and `ruby-position: inter-character`, because native inter-character ruby is implemented differently across engines, while the flexbox layout renders the same in Safari (WebKit) and Chromium. Pinyin always sits above the character (a one-cell grid so a long syllable widens its character's slot instead of overlapping). Settings 標音: 注 and 拼 are independent on/off switches (both can show), 關 turns both off; default 注 on, 拼 off. There is no "zhuyin above" mode any more. The switches apply to the main text and the panel's 原文; with 拼 on, 字詞 and 字卡 also show pinyin after the zhuyin.

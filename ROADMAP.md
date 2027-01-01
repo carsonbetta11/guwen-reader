@@ -19,8 +19,9 @@ The reader itself is complete: search, light and dark, a first-visit guide, phon
 
 - **A blind check of the four live 莊子 chapters, before 德充符**: about 40 random sentences, notes and grammar, by the method in `src/laozi-batch/blind-recheck/`. Recheck the rest only if it finds a real problem.
 - **莊子**: 德充符, then 大宗師, then 應帝王.
+- **Make the English notes match the Chinese** (asked 2027-01-01, not started): in 字詞, 注疏 and 爭議 of both books, the Chinese is sometimes much more detailed than the English.
 
-The 老子 is finished. The 莊子 work starts when Chris says so.
+All 老子 chapters are done. The work above starts when Chris says so.
 
 Where rigor is concerned, the 老子 comes first (Chris, 2026-12-31): each word carries more weight there, the text draws more scrutiny, and printing silk copy B is a less usual choice.
 

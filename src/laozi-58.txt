@@ -7,7 +7,7 @@ T: 亓正閔閔，=亓民屯屯；/亓正察察，=亓〔國夬夬〕。
 Z: ㄑㄧˊ ㄓㄥˋ ㄇㄧㄣˇ ㄇㄧㄣˇ ㄑㄧˊ ㄇㄧㄣˊ ㄔㄨㄣˊ ㄔㄨㄣˊ ㄑㄧˊ ㄓㄥˋ ㄔㄚˊ ㄔㄚˊ ㄑㄧˊ ㄍㄨㄛˊ ㄑㄩㄝ ㄑㄩㄝ
 B: 政治昏昏悶悶，不去分辨，人民就淳厚樸實；政治明明察察，樣樣細究，國家就殘缺澆薄。
 E: Where government is dim and blurred, its people are simple and whole; where government is keen and prying, its state is chipped and cracked.
-N: 國夬夬|ㄍㄨㄛˊ ㄑㄩㄝ ㄑㄩㄝ|補字：據甲本。甲本作「邦夬夬」，「夬」只寫一次，後面加重複號；依乙本的習慣把「邦」寫成「國」。傳世各本這裡都作「民」，見爭議說明。|Supplied from: silk copy A. Usage: copy A has 邦夬夬, writing 夬 once with the repeat mark; for 邦 we write 國 "state", as copy B does. The received texts have 民 "people" here; see the dispute note.
+N: 國夬夬|ㄍㄨㄛˊ ㄑㄩㄝ ㄑㄩㄝ|補字：據甲本。甲本作「邦夬夬」，「夬」只寫一次，後面加重複號；依乙本的習慣把「邦」寫成「國」。傳世各本這裡都作「民」，見爭議說明。|Supplied from: silk copy A. Usage: copy A has 邦夬夬, writing 夬 once with the repeat mark; for 邦 this book writes 國 "state", as copy B does. The received texts have 民 "people" here; see the dispute note.
 N: 夬夬|ㄑㄩㄝ ㄑㄩㄝ|通假：夬 → 缺。殘缺、破損的樣子。讀ㄑㄩㄝ，不讀ㄍㄨㄞˋ。《說文》：「夬，分決也。」「缺，器破也。」「缺」字右邊就是「夬」，《說文》說是「決省聲」，「決」也從「夬」。王弼、河上公、嚴遵、傅奕本都作「缺缺」，《淮南子．道應訓》引文也是。|Loan character: 夬 → 缺. Chipped, broken; read ㄑㄩㄝ, not ㄍㄨㄞˋ. Usage: 夬 is the phonetic part of 缺, properly "a broken vessel". The received texts and the Huainanzi have 缺缺.
 N: 亓|ㄑㄧˊ|異體字：亓 → 其。他的、它的；都指治理的一方：他的政治、他的人民、他的國家。|Variant form: 亓 → 其. His, its. Usage: each time of the one who governs, whose government, people and state they are.
 N: 正|ㄓㄥˋ|古今字：正 → 政。政治、治理；兩個都是。《說文》：「政，正也。从攴从正，正亦聲。」治理就是使人端正，「政」是在「正」上加偏旁的字。王弼、河上公、嚴遵、傅奕本都作「政」。|Older form: 正 → 政. Government; both. Usage: to govern is to set right, and 政 is 正 with a part added. All the received texts have 政.
@@ -23,9 +23,9 @@ DE: There are three questions: whether the last line speaks of the state or of t
 DE: First, the last line. Copy A has 邦 "state"; copy B is lost here and this book supplies 國. The 2014 editors hold that this half of the saying spoke of the state from the start. The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts, and the Huainanzi, have 民 "people", to match the first half.
 DE: On 缺缺, Heshang Gong says: "The people have nothing to live on, and so, chipped away, grow day by day more distant and thin." Wang Bi: "Kinds are set apart and distinguished, and the people harbor rivalry." Yan Zun: "clever falsehood, all chipped", people who have learned cunning.
 DE: On 閔閔 Wang Bi says "without form, without name, with no business and no government to point to", so that one hardly sees any government; Heshang Gong says "its governing and teaching are broad and generous". The Huainanzi, "Responses of the Way", turns the whole passage against great officers of Jin, who governed "by harshness and by prying, and took cutting close for clear sight": like stretching a hide, the wider one pulls it, the sooner it splits.
-DE: Our translation says "state" with the silk, and takes 缺 in its basic sense, broken.
+DE: The translation here says "state" with the silk, and takes 缺 in its basic sense, broken.
 K: 閔。帛書寫的是「門」裡面加「糸」的字，照片上很清楚；1980年和2014年兩種整理本也這樣印。維基文庫和兩種整理本都讀作「閔」。這個字形電腦打不出來，今印「閔」。
-KE: Reading: 閔. The silk writes 門 with 糸 inside, clear on the photograph and printed so in the 1980 and 2014 editions. Wikisource and both editions read it as 閔. That form cannot be typed, so we print 閔.
+KE: Reading: 閔. The silk writes 門 with 糸 inside, clear on the photograph and printed so in the 1980 and 2014 editions. Wikisource and both editions read it as 閔. That form cannot be typed, so this book prints 閔.
 
 @p2
 T: 禍，=福之所〔倚；/福，=禍之所〕伏。/孰知亓極？
@@ -50,7 +50,7 @@ DE: This book follows Heshang Gong and Han Feizi, since the words come right aft
 C: 韓非子〈解老〉把這個循環講成一步接一步的事。人有禍就害怕，害怕就行為端正，想得周到，結果得到福，所以說「福本於有禍」；人有福就富貴，吃穿變好，驕傲的心就出來，行為偏邪，禍又來了，所以說「禍本生於有福」。這樣看，禍福互相轉換，關鍵在人的心怎麼變。
 CE: Han Feizi, "Explaining Laozi", describes the cycle step by step. In calamity people are afraid; being afraid, they act uprightly and think carefully, and so they come to good fortune: "good fortune has its root in having calamity". In good fortune people are rich and eat and dress well; then pride comes up, conduct goes astray, and calamity is back: "calamity is born from having good fortune". Seen like this, the turning point lies in how people's hearts change.
 K: 禍（句首）。維基文庫和1980年整理本都以為「福」和「之所伏」中間缺了一個字，1980年補「禍」。2014年的整理者移正一塊殘片以後，讀到「禍」字在「福」的前面，全句是「禍，福之所伏」，「福」後沒有破損，是抄寫的人漏了幾個字。漏掉的字今照補字規則補足。
-KE: Reading: 禍 (first character). Wikisource and the 1980 edition both suppose one character lost between 福 and 之所伏, and the 1980 edition supplies 禍. The 2014 editors, after moving a loose scrap to its place, read 禍 in front of 福: 禍，福之所伏, with nothing torn after 福. The scribe skipped some words. We supply the skipped words by our usual rule.
+KE: Reading: 禍 (first character). Wikisource and the 1980 edition both suppose one character lost between 福 and 之所伏, and the 1980 edition supplies 禍. The 2014 editors, after moving a loose scrap to its place, read 禍 in front of 福: 禍，福之所伏, with nothing torn after 福. The scribe skipped some words. This book supplies the skipped words by the usual rule.
 
 ---
 T: 亓无正也？/正復為奇，/善復為〔妖〕。
@@ -60,7 +60,7 @@ E: Perhaps, then, there is nothing that stays upright? What is upright turns rou
 N: 妖|ㄧㄠ|補字：據王弼本。反常、邪怪的事物。甲本這裡殘缺。2014年的整理者指出，乙本「人」字前面沒有這個字的位置，是抄寫的人漏了。嚴遵本也作「妖」，河上公本作「訞」，傅奕本作「祆」，都是同一個詞。|Supplied from: the Wang Bi text. Something uncanny and evil. Usage: copy A is lost here. The 2014 editors point out that copy B has no room for the character before 人, so the scribe left it out. Yan Zun also has 妖; Heshang Gong 訞 and Fu Yi 祆 are other spellings of the same word.
 N: 亓|ㄑㄧˊ|異體字：亓 → 其。放在句首表示推測，「恐怕、大概」；也可以當「它」，見爭議說明。|Variant form: 亓 → 其. Here it makes the statement tentative, "perhaps, it may be that". Usage: it can also be "it"; see the dispute note.
 N: 无正|ㄨˊ ㄓㄥˋ|異體字：无 → 無。沒有「正」。「正」是端正、可以作標準的，見爭議說明。|Variant form: 无 → 無. There is no 正, nothing upright to serve as a standard. Usage: see the dispute note.
-N: 也|ㄧㄝˇ|句末語氣詞。只有帛書有，王弼、河上公、嚴遵、傅奕本都沒有。標點是本書所加，這裡當作問句。|Final particle. Usage: only the silk has it; none of the received texts do. The punctuation is ours, and we take the line as a question.
+N: 也|ㄧㄝˇ|句末語氣詞。只有帛書有，王弼、河上公、嚴遵、傅奕本都沒有。標點是本書所加，這裡當作問句。|Final particle. Usage: only the silk has it; none of the received texts do. The punctuation is this book's, and this book takes the line as a question.
 N: 復|ㄈㄨˋ|又、反過來，轉回到另一面。|Again, turning back the other way.
 N: 奇|ㄑㄧˊ|怪異、不正。河上公說是「詐也」。跟第五十七章「以畸用兵」的「畸（奇）」是同一個詞，王弼就用那一句來解釋。|Strange, not upright. Usage: Heshang Gong: "deceit". The same word as the 畸 (奇) of 以畸用兵 in chapter 57, by which Wang Bi explains it.
 D: 「无正」有幾種講法：缺了「正」是壞事，還是不立「正」才好，還是說「正」本來就不固定？
@@ -71,10 +71,10 @@ D: 本書照最後一種，因為它緊接「孰知亓極」。
 DE: There are several ways to take 无正: it is bad to lack the upright, it is good to set up none, or nothing upright stays fixed.
 DE: Heshang Gong: "It means that the ruler does not make himself upright, and will have no state." 亓 is then the ruler. Even those below who were upright "turn in their turn, after those above, to deceit". Yan Zun too: "Lose the upright, and the strange is born and the people are confused." For both the lack of 正 is a bad thing.
 DE: Wang Bi: "Only when there is nothing to hold up as upright, nothing to give form or name, all dim and blurred, is all under heaven greatly changed." Holding up nothing as "upright" is the best government, and 亓 goes back to the 亓 of 亓極 just before, good government; once one does "govern the state by what is upright, one then comes round to using troops by what is strange". For him it is good to set up none.
-DE: Read straight on from the lines before (our own reading, not one of the commentators'): calamity and fortune, upright and strange, good and uncanny all turn into one another, and no standard stays fixed.
+DE: Read straight on from the lines before (this book's own suggestion, not one of the commentators'): calamity and fortune, upright and strange, good and uncanny all turn into one another, and no standard stays fixed.
 DE: This book takes the last, because it follows directly on "who can tell how far that goes".
 K: 亓（「无正」前）、復為奇。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。
-KE: Readings: 亓 (before 无正), 復為奇. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from ink offset on a lining sheet. We print them.
+KE: Readings: 亓 (before 无正), 復為奇. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from ink offset on a lining sheet. This book prints them.
 
 ---
 T: 人之𢘻也，~亓日固久矣。
@@ -96,7 +96,7 @@ DE: For Han Feizi it is most people: "That the many cannot get to where they wan
 DE: Wang Bi speaks generally: "It says that people's confusion and losing of the Way have indeed lasted long", and adds that one cannot now take them to task with "upright" and "good".
 DE: The text only says 人 "people", and this book leaves it general.
 K: 人、𢘻。「人」：維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，今照印。「𢘻」：維基文庫作「悉」；1980年和2014年兩種整理本都印作「米」下加「心」的字，讀作「迷」。帛書照片上這個字太小，看不清楚。今從兩種整理本。
-KE: Readings: 人, 𢘻. 人: Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it from ink offset on a lining sheet, and we print it. 𢘻: Wikisource has 悉; the 1980 and 2014 editions both print 米 over 心 and read it as 迷. On the silk photograph the character is too small to make out. We follow the two editions.
+KE: Readings: 人, 𢘻. 人: Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it from ink offset on a lining sheet, and this book prints it. 𢘻: Wikisource has 悉; the 1980 and 2014 editions both print 米 over 心 and read it as 迷. On the silk photograph the character is too small to make out. This book follows the two editions.
 
 @p3
 T: 是以方而不割，/兼而不劌，/直而不紲，/光而不眺。
@@ -121,4 +121,4 @@ DE: As the shape of a thing 廉 is a side or an edge. The Book of Rites, "The Me
 DE: As to the point of the four lines, Han Feizi says that those who have the Way possess these qualities but do not shame others with them, since to make enemies of the many "is not the way to keep oneself whole and live long". Wang Bi says it is to guide things without force: "not to attack them, but let them come back".
 DE: This book translates "edge" and so keeps the image of an object; the sense of honesty is contained in it.
 K: 劌。維基文庫和1980年整理本作「刺」；2014年整理本印的字形，左邊是「末」，右邊是「刂」，讀作「劌」。帛書照片上這個字太小，不能確定。2014年的字形電腦打不出來，今印讀出的「劌」，存疑。
-KE: Reading: 劌. Wikisource and the 1980 edition have 刺; the 2014 edition prints a form with 末 on the left and 刂 on the right, and reads it as 劌. On the silk photograph the character is too small to decide. The 2014 form cannot be typed, so we print 劌, the word read; uncertain.
+KE: Reading: 劌. Wikisource and the 1980 edition have 刺; the 2014 edition prints a form with 末 on the left and 刂 on the right, and reads it as 劌. On the silk photograph the character is too small to decide. The 2014 form cannot be typed, so this book prints 劌, the word read; uncertain.

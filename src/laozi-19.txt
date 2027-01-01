@@ -70,4 +70,4 @@ N: 寡欲|ㄍㄨㄚˇ ㄩˋ|使欲望減少；「少」和「寡」都是動詞�
 C: 王安石注意到說的是「少」，不是「沒有」：「不言無私而言少私，不言絶欲而言寡欲」。他認為這是一步一步來，先少私，才能無私。
 CE: Wang Anshi (Song) points out that the words are "little" and not "none": "it does not say 'have nothing private' but 'have little that is private'; it does not say 'cut off desire' but 'make desires few'". He takes this as going step by step: first less of what is private, and only then none.
 K: 厶。維基文庫當作缺字；1980年整理本印「私」；2014年整理本作「厶」，是「私」較早的寫法。帛書照片上這個字破損得很厲害，只剩零星筆畫，不能確定。今從2014年整理本，存疑。
-KE: Reading: 厶. Wikisource treats it as lost; the 1980 edition prints 私; the 2014 edition reads 厶, an older form of 私. On the silk photograph the character is badly damaged and only traces are left, so it cannot be settled. We follow the 2014 edition and mark it uncertain.
+KE: Reading: 厶. Wikisource treats it as lost; the 1980 edition prints 私; the 2014 edition reads 厶, an older form of 私. On the silk photograph the character is badly damaged and only traces are left, so it cannot be settled. This book follows the 2014 edition and marks it uncertain.

@@ -22,7 +22,7 @@ DE: As tax: the Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts all have 上食�
 DE: As ways: the 2014 edition, following the modern scholar Qiu Xigui, reads 隧 "road, way": people go hungry because they have too many ways of getting food; they all turn to other trades, and few are left to farm. The reasons are these: neither silk copy has "those above" in this line, but both have 取 "to take, get"; 人 means people in general; and the chapter's three sentences are built alike, each with something done for a purpose that brings about the opposite. The fault then lies not with the tax collectors but with people themselves. With 隧 "ways", 亓 "their" refers simply to the "people" just named, and the line runs more smoothly.
 DE: This book follows the early commentators and reads "tax"; since the silk has no "those above" here, the translation does not add it.
 K: 𨁑。維基文庫作「稅」；1980年和2014年兩種整理本都作「𨁑」。1980年讀作「稅」，又說或許是「術」；2014年認為讀「隧」較好。今印「𨁑」，暫讀作「稅」。
-KE: Reading: 𨁑. Wikisource has 稅; the 1980 and 2014 editions both have 𨁑. The 1980 edition reads it as 稅, or possibly 術; the 2014 edition prefers 隧. We print 𨁑 and for now read it as 稅.
+KE: Reading: 𨁑. Wikisource has 稅; the 1980 and 2014 editions both have 𨁑. The 1980 edition reads it as 稅, or possibly 術; the 2014 edition prefers 隧. This book prints 𨁑 and for now reads it as 稅.
 
 ---
 T: 百生之不治也，/以亓上=之有以為也，/〔是〕以不治。

@@ -9,7 +9,7 @@ B: 道，是萬物的主人，是善人的珍寶，是不善的人用來保全�
 E: The Way is lord to the ten thousand things; it is the treasure of good people, and what people who are not good hold to and are kept safe by.
 N: ……者，……也|ㄓㄜˇ ㄧㄝˇ|下定義的句式：「……，就是……」。一個「道者」管到後面三個「也」：主、寶、所保，說的都是道。甲本也有這三個「也」；王弼、河上公、嚴遵本都沒有。|X is Y: the pattern for a definition. Usage: the one 道者 "the Way" is the subject of all three lines that end in 也. Copy A has the three 也 as well; the Wang Bi, Heshang Gong and Yan Zun texts have none.
 N: 注|ㄓㄨˇ|或通假：注 → 主。主人、作主的一方。讀ㄓㄨˇ，不讀ㄓㄨˋ。「注」本來是把水灌進去，《說文》：「注，灌也。从水主聲。」聲旁就是「主」。甲本也寫「注」；1980年的整理者讀作「主」。王弼、河上公、嚴遵、傅奕本都作「奧」，見爭議說明。本書依1980年的整理者讀「主」。|Possible loan: 注 → 主. Lord, the one in charge; read ㄓㄨˇ, not ㄓㄨˋ. Usage: 注 is "to pour in", with 主 as its phonetic part. Copy A has 注 too, and the 1980 editors read it as 主. The received texts have 奧; see the dispute note. This book follows 主.
-N: 𤨷|ㄅㄠˇ|異體字：𤨷 → 寶。珍寶、寶貝。這個字左邊是「玉」（寫作「王」），右邊是「葆」少了「亻」；教育部辭典沒有收，照「寶」讀ㄅㄠˇ。王弼、河上公、嚴遵本作「寶」。它跟下一行的「保」同音，意思不同：善人拿道當「寶」，不善的人靠道來「保」。|Variant form: 𤨷 → 寶. A treasure. Usage: written with "jade" on the left; the dictionary does not list it, and we read it as 寶, which the Wang Bi, Heshang Gong and Yan Zun texts have. It sounds like 保 in the next line but is another word: the good treasure the Way, the others are kept safe by it.
+N: 𤨷|ㄅㄠˇ|異體字：𤨷 → 寶。珍寶、寶貝。這個字左邊是「玉」（寫作「王」），右邊是「葆」少了「亻」；教育部辭典沒有收，照「寶」讀ㄅㄠˇ。王弼、河上公、嚴遵本作「寶」。它跟下一行的「保」同音，意思不同：善人拿道當「寶」，不善的人靠道來「保」。|Variant form: 𤨷 → 寶. A treasure. Usage: written with "jade" on the left; the dictionary does not list it, and this book reads it as 寶, which the Wang Bi, Heshang Gong and Yan Zun texts have. It sounds like 保 in the next line but is another word: the good treasure the Way, the others are kept safe by it.
 N: 善人|ㄕㄢˋ ㄖㄣˊ|善良的人、有德的人。河上公：「善人以道為身寶，不敢違也。」|Good people. Usage: Heshang Gong says they treat the Way as the treasure of their own person.
 N: 所保|ㄙㄨㄛˇ ㄅㄠˇ|所依靠來保全自己的東西。「所」加動詞，變成「……的東西」。「保」有守住、依靠的意思。河上公：「道者，不善人之保倚也。」王弼：「保以全也」，靠它得以保全。|What one holds to for safety. Usage: 所 before a verb means "that which one …". 保 is to keep, and also to rely on; Heshang Gong explains it as leaning on something for protection.
 D: 有兩個問題：道是萬物的「奧」還是「主」，不善的人是守住道還是不守。
@@ -21,11 +21,11 @@ D: 本書第一處讀「主」，第二處依帛書作「所保」，跟下文�
 DE: There are two questions: whether the Way is the 奧 or the lord of the ten thousand things, and whether those who are not good keep to it or not.
 DE: First, 奧. The received texts all have 奧, which the dictionary explains as the south-west corner of a room and, more widely, its inner depth. Wang Bi: "奧 is like 曖 'dim, covered'. It is a word for where one can find shelter." The Way is a place to take cover in. Heshang Gong: "奧 is a store. The Way is the store of the ten thousand things; there is nothing it does not hold."
 DE: Both silk copies have 注. The 1980 editors read it as 主 "lord, the one in charge", and point to the Book of Rites ("Liyun"), "human feelings are taken as the field, and so people take him as its 奧", where Zheng Xuan notes: "奧 is like 主. A field without its owner runs wild." 奧 too was once explained by 主; seen in this way, silk and received text say the same, that the Way is lord of the ten thousand things.
-DE: One could also keep 注 as it stands, "to pour": the Way as the place toward which all things run, like the low ground of the chapter before; no early commentator we consulted says so.
+DE: One could also keep 注 as it stands, "to pour": the Way as the place toward which all things run, like the low ground of the chapter before; no early commentator consulted for this book says so.
 DE: Next, 所保. Most texts have 所保: they too are kept safe by it. Yan Zun's text has 所不保, "what those who are not good do not keep"; he goes on to say that such people must suffer first, and then "change their looks and alter their conduct and are the same as people of noble character".
 DE: This book reads 主 in the first place and keeps the silk's 所保 in the second, which agrees with the line further on, that no one is thrown away for not being good.
 K: 𤨷、保。維基文庫「𤨷」作「保」；1980年和2014年兩種整理本都作「𤨷」，讀作「寶」。帛書照片上左邊的「玉」看得見，右邊筆畫擁擠。今作「𤨷」。後面的「保」，維基文庫作「葆」，兩種整理本都作「保」，今從之。
-KE: Readings: 𤨷, 保. For 𤨷 Wikisource has 保; the 1980 and 2014 editions both have 𤨷, read as 寶. On the silk photograph 玉 can be seen on the left, and the right side is crowded. We print 𤨷. For the later 保 Wikisource has 葆 and both editions 保; we follow the editions.
+KE: Readings: 𤨷, 保. For 𤨷 Wikisource has 保; the 1980 and 2014 editions both have 𤨷, read as 寶. On the silk photograph 玉 can be seen on the left, and the right side is crowded. This book prints 𤨷. For the later 保 Wikisource has 葆 and both editions 保; this book follows the editions.
 
 ---
 T: 美言可以市，/尊行可以賀人。
@@ -91,7 +91,7 @@ DE: Yan Zun explains that those above are seeking worthy people, and if their wo
 DE: Heshang Gong says the offices are there "to teach and transform the people who are not good", which ties the line to the one before.
 DE: This book reads 拱 with the received texts; it also goes with 之, "a jade of an armful". 進 is translated as it stands, "to offer", without saying to whom.
 K: 故、共之。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。
-KE: Readings: 故, 共之. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from ink offset on a lining sheet. We print them.
+KE: Readings: 故, 共之. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from ink offset on a lining sheet. This book prints them.
 
 @p3
 T: 古之所以貴此〔者〕何也？/不胃求以得，/有罪以免與？/故為天下貴。
@@ -119,4 +119,4 @@ DE: Next, the guilt. Wang Bi takes it as it stands: "Use it to seek, and what is
 DE: Heshang Gong does not think of real crimes but of "meeting with a disordered age, when a benighted ruler deals out punishments at will"; one who tends the Way can then escape death.
 DE: This book follows the silk and Wang Bi, because the chapter then comes back to its opening: those who are not good are kept safe by the Way too.
 K: 之所以貴此、何也。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。「此」和「何」中間還有一個字，2014年的整理者看不清楚，覺得不像「者」，可能是「道」，但不能確定；今據甲本補「者」，存疑。
-KE: Readings: 之所以貴此, 何也. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from ink offset on a lining sheet. We print them. One more character stands between 此 and 何. The 2014 editors cannot make it out: it does not look to them like 者 and may be 道, but this is not certain. We supply 者 from copy A; uncertain.
+KE: Readings: 之所以貴此, 何也. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from ink offset on a lining sheet. This book prints them. One more character stands between 此 and 何. The 2014 editors cannot make it out: it does not look to them like 者 and may be 道, but this is not certain. This book supplies 者 from copy A; uncertain.

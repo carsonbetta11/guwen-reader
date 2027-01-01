@@ -16,7 +16,7 @@ D: 再說「學」。說是所有求增加的學：王弼引第四十八章「�
 D: 說是某一種學：河上公說是「不真，不合道文」的學；想爾注說「絕耶學，獨守道」。司馬光說學本來是「為求道」，丟了根本去追末節，「不若不學之無憂也」。蘇轍說「若夫聖人未嘗不學，而以道爲主」，憂慮來自學得多而沒有「一」來貫通。李榮說的是為了名利而學的人。
 D: 本書照帛書的字，只說「學」，不加限制；位置依通行的分章。
 DE: There are two questions. Does this line belong to chapter 19 or to chapter 20? And what kind of learning is to be cut off?
-DE: First, its place. The Wang Bi, Heshang Gong, Xiang'er and Fu Yi texts all have it at the head of chapter 20, and Wang Bi and the Xiang'er commentary explain it together with the lines on "yes" that follow. By the 2011 edition the opening of this chapter stands in another group of the Guodian slips than chapter 19, so that there it does not follow on chapter 19. It could also be taken as the close of chapter 19, because it opens with 絕 "cut off" like the three lines there; but none of the texts and commentators we have looked at divide it so. Copy B of the silk is written without a break or mark, and has room for either.
+DE: First, its place. The Wang Bi, Heshang Gong, Xiang'er and Fu Yi texts all have it at the head of chapter 20, and Wang Bi and the Xiang'er commentary explain it together with the lines on "yes" that follow. By the 2011 edition the opening of this chapter stands in another group of the Guodian slips than chapter 19, so that there it does not follow on chapter 19. It could also be taken as the close of chapter 19, because it opens with 絕 "cut off" like the three lines there; but none of the texts and commentators consulted for this book divide it so. Copy B of the silk is written without a break or mark, and has room for either.
 DE: Next, 學. As all learning that seeks to add: Wang Bi cites chapter 48, "those who work at learning have more by the day", and says that learning is "seeking to add to what one can do and pushing forward one's cleverness"; if one were content without desires, why seek to add? Lin Xiyi (Song): "to learn is to leave the Way".
 DE: As one kind of learning: for Heshang Gong it is learning that is "not genuine and does not agree with the writings of the Way"; the Xiang'er commentary has "cut off crooked learning and keep only to the Way". Sima Guang (Song) says that learning is "for the sake of seeking the Way", and that if one drops the root and runs after the twigs, "it is better not to learn and be without worry". Su Che (Song): "As for the sage, he never fails to learn, but he takes the Way as the main thing"; worry comes from much learning with no One to run through it. Li Rong (Tang) speaks of those who learn for fame and profit.
 DE: This book keeps to the silk's word and says "learning" without narrowing it. For the place, it follows the usual division into chapters.
@@ -48,7 +48,7 @@ T: 人之所畏，/亦不可以不畏人。
 Z: ㄖㄣˊ ㄓ ㄙㄨㄛˇ ㄨㄟˋ ㄧˋ ㄅㄨˋ ㄎㄜˇ ㄧˇ ㄅㄨˋ ㄨㄟˋ ㄖㄣˊ
 B: 人們所畏懼的人，也不可以不畏懼人。
 E: The one people are afraid of must be afraid of people too.
-N: 人之所畏|ㄖㄣˊ ㄓ ㄙㄨㄛˇ ㄨㄟˋ|人們所害怕的，這裡理解為人們所害怕的那個人。它是整句的主語。|That which people fear; here we understand the person whom people fear. Usage: the subject of the whole sentence.
+N: 人之所畏|ㄖㄣˊ ㄓ ㄙㄨㄛˇ ㄨㄟˋ|人們所害怕的，這裡理解為人們所害怕的那個人。它是整句的主語。|That which people fear; understood here as the person whom people fear. Usage: the subject of the whole sentence.
 N: 亦|ㄧˋ|也：人怕這個人，這個人也要怕人。王弼、河上公、傅奕本沒有這個字。|Too: people fear this person, and this person must also fear people. Usage: the Wang Bi, Heshang Gong and Fu Yi texts do not have the word.
 N: 人|ㄖㄣˊ|句末的「人」是「畏」的對象。王弼、河上公、傅奕、想爾注本沒有這個字，見爭議說明。|People; the last 人 is the object of 畏. Usage: the received texts do not have this 人; see the dispute note.
 D: 句末有沒有「人」字，意思大不相同。
@@ -57,7 +57,7 @@ D: 沒有「人」：王弼、河上公、傅奕、想爾注本作「人之所�
 D: 《淮南子．道應》引的是「人之所畏，不可不畏也」，沒有「人」；但是前面的故事是尹佚勸周成王對待人民要「如臨深淵，如履薄冰」，該怕的正是君主。所以它兩邊都可以用，不能決定。
 D: 本書照帛書，連「人」一起譯。
 DE: Whether or not the sentence ends with 人 "people" makes a great difference to the sense.
-DE: With 人: copy B of the silk has 亦不可以不畏人. Copy A is broken here; from fragments newly joined to it, the editors of 2014 hold that it also had 人. By the 2011 edition the Guodian slips have 人 too, and Qiu Xigui and Xu Kangsheng both hold that it belongs to this sentence, though its place at the end has been doubted. Read so, 人之所畏 is a person who is feared, a ruler for example, and that person must also fear people. None of the early commentators we have looked at explain this wording.
+DE: With 人: copy B of the silk has 亦不可以不畏人. Copy A is broken here; from fragments newly joined to it, the editors of 2014 hold that it also had 人. By the 2011 edition the Guodian slips have 人 too, and Qiu Xigui and Xu Kangsheng both hold that it belongs to this sentence, though its place at the end has been doubted. Read so, 人之所畏 is a person who is feared, a ruler for example, and that person must also fear people. None of the early commentators consulted for this book explain this wording.
 DE: Without 人: the Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts have 人之所畏，不可不畏, "what people fear, one cannot but fear". Wang Bi: "so what people fear, I fear too"; his examples just before are fear of praise and fear of punishment. For Heshang Gong it is "the ruler who does not cut off learning"; for the Xiang'er commentary, "death is what people fear". Su Che (Song) says that although the sage makes no difference between self and other, "what people fear, I fear too". The editors of 1980 suspect that the 人 in copy B is a stray word.
 DE: The Huainanzi, "Responses of the Way", quotes the line as 人之所畏，不可不畏也, without 人. But in the story before it Yin Yi urges King Cheng of Zhou to treat the people "as though on the brink of a deep gulf, as though treading on thin ice", and it is just the ruler who has to fear. So the passage can serve either side and does not decide.
 DE: This book keeps to the silk and translates the 人.
@@ -78,7 +78,7 @@ D: 說是世人的狀況：河上公說「或言世俗人荒亂，欲進學為�
 D: 說是道或聖人的廣大：司馬光說「大道廣遠，不可量」；蘇轍說聖人「無入而不可」，所以沒有邊際。
 D: 林希逸接著上一句講：如果什麼都不怕，「則其爲荒亂何所窮極」。
 D: 本書的譯文只說「它」，不指明是什麼。
-DE: What is it that has no end? The commentators all explain 荒 or 莽; none that we have looked at explain 恍.
+DE: What is it that has no end? The commentators all explain 荒 or 莽; none of those consulted for this book explain 恍.
 DE: The distance from the common world: Wang Bi has "he sighs at how far this is from the common way".
 DE: The state of the world: Heshang Gong says "some say that ordinary people are wild and disordered, want to press on with learning and make a show of culture, and there is no end or stop to it". The Xiang'er commentary: "ordinary people, lost in the wilds, are nowhere near escaping death". Li Rong (Tang) says that people have been sunk in it so long that "they want to get out and there is no telling when".
 DE: The vastness of the Way or of the sage: Sima Guang (Song) says "the great Way is broad and far and cannot be measured"; Su Che (Song), that for the sage "there is nowhere one may not enter", and so there is no edge.
@@ -92,7 +92,7 @@ B: 眾人歡歡喜喜，好像在享用太牢的盛宴，又好像在春天登�
 E: The many glow with pleasure, as though sharing in the meats of the great sacrifice, as though climbing a terrace in spring.
 N: 巸巸|ㄒㄧ ㄒㄧ|通假：巸 → 熙。和樂的樣子。《說文》：「巸：廣𦣞也」，是下巴寬，跟快樂無關，所以是借用。兩種整理本都讀作「熙」；甲本和王弼、河上公、傅奕本作「熙熙」。帛書第二個字只寫重複號「﹦」，表示前面的字再讀一次。|Loan character: 巸 → 熙. Cheerful, glowing with pleasure. Usage: the Shuowen explains 巸 as "broad-chinned". Both modern editions read 熙; copy A and the Wang Bi, Heshang Gong and Fu Yi texts have 熙熙. The second character is written with the repeat mark ﹦: the character before it is read again.
 N: 若|ㄖㄨㄛˋ|好像。一直管到「春登臺」。|As though. Usage: it reaches to the end of the sentence.
-N: 鄉|ㄒㄧㄤˇ|通假：鄉 → 饗。享用酒食。讀ㄒㄧㄤˇ，不讀ㄒㄧㄤ。「鄉」是「饗」的聲旁。兩種整理本都讀作「饗」；陸德明說河上公本作「饗」。今傳王弼、河上公、傅奕本作「享」。甲本也寫「鄉」。|Loan character: 鄉 → 饗. To feast; read ㄒㄧㄤˇ, not ㄒㄧㄤ. Usage: 鄉 is the phonetic part of 饗, which both modern editions read, and which Lu Deming reports from a Heshang Gong text. The Wang Bi, Heshang Gong and Fu Yi texts as we have them read 享. Copy A also has 鄉.
+N: 鄉|ㄒㄧㄤˇ|通假：鄉 → 饗。享用酒食。讀ㄒㄧㄤˇ，不讀ㄒㄧㄤ。「鄉」是「饗」的聲旁。兩種整理本都讀作「饗」；陸德明說河上公本作「饗」。今傳王弼、河上公、傅奕本作「享」。甲本也寫「鄉」。|Loan character: 鄉 → 饗. To feast; read ㄒㄧㄤˇ, not ㄒㄧㄤ. Usage: 鄉 is the phonetic part of 饗, which both modern editions read, and which Lu Deming reports from a Heshang Gong text. The Wang Bi, Heshang Gong and Fu Yi texts as they survive read 享. Copy A also has 鄉.
 N: 大牢|ㄊㄞˋ ㄌㄠˊ|古今字：大 → 太。牛、羊、豬三牲齊備的祭祀，這裡是那樣豐盛的肉食。讀ㄊㄞˋ，不讀ㄉㄚˋ，跟第十七章「大上」一樣。甲本也寫「大」；王弼、河上公、傅奕本作「太牢」。|Older form: 大 → 太. The great sacrifice, with ox, sheep and pig; here its rich meats. Read ㄊㄞˋ, not ㄉㄚˋ, as in 大上 in chapter 17. Usage: copy A also has 大, the Wang Bi, Heshang Gong and Fu Yi texts 太.
 N: 春登臺|ㄔㄨㄣ ㄉㄥ ㄊㄞˊ|春天登上高臺看風景。帛書兩本前面都是「而」；王弼、河上公本作「如春登臺」；司馬光、林希逸本作「如登春臺」，是登上春天的臺。|To climb a terrace in spring and enjoy the view. Usage: both silk copies have 而 "and" before it; the Wang Bi and Heshang Gong texts have 如春登臺; Sima Guang and Lin Xiyi (both Song) have 如登春臺, "to climb the spring terrace".
 C: 這種快樂不是稱讚。王弼說「眾人迷於美進，惑於榮利」，心裡爭著向前。河上公說像餓了想吃太牢，「意無足時也」，永遠不滿足；春天「陰陽交通，萬物感動」，登臺看了，心就放蕩。
@@ -125,7 +125,7 @@ DE: To grow into an older child: Lin Xiyi (Song) says "嬰 is just born, 孩 is 
 DE: The Xiang'er commentary goes further back, "like the time when an infant is not yet born". Wang Bi says only "like an infant that cannot yet 孩", and does not say what 孩 is.
 DE: This book takes it as "to smile", because the silk has 咳, and the Shuowen explains that character so.
 K: 𠧞。維基文庫和1980年整理本作「垗」；2014年整理本根據裘錫圭的意見作「𠧞」。帛書照片太模糊，不能確定。今從2014年整理本，存疑。
-KE: Reading: 𠧞. Wikisource and the 1980 edition have 垗; the 2014 edition, following Qiu Xigui, has 𠧞. The silk photograph is too blurred to settle it. We follow the 2014 edition and mark it uncertain.
+KE: Reading: 𠧞. Wikisource and the 1980 edition have 垗; the 2014 edition, following Qiu Xigui, has 𠧞. The silk photograph is too blurred to settle it. This book follows the 2014 edition and marks it uncertain.
 
 ---
 T: 眾人皆又余，/我〔獨遺〕。
@@ -168,7 +168,7 @@ DE: By the words it is plainly admitted. Wang Bi says that this is "a person of 
 DE: As outward look only, or as a question: Su Che (Song) says "seemingly foolish and not foolish". Lin Xiyi (Song) asks "am I like this, so blended, because I am a fool?" His text, like the Wang Bi and Heshang Gong texts, has 哉 at the end, which can mark an exclamation or a rhetorical question; the silk has only 也. Li Rong (Tang) says that it is ordinary people who are fools, while the sage has "great wisdom that looks like foolishness".
 DE: This book follows the silk's 也 and takes it as a plain statement.
 K: 湷。維基文庫作「春」；1980年和2014年整理本都作「湷」（氵旁）。帛書照片上筆畫模糊，不能確定。今從兩種整理本。句首的「我」帛書漏抄，據甲本補，見上一句。
-KE: Reading: 湷. Wikisource has 春; the 1980 and 2014 editions both have 湷, written with 氵 "water". The strokes are blurred on the silk photograph and do not settle it. We follow the two editions. The 我 at the start was left out by the scribe and is supplied from copy A; see the sentence before.
+KE: Reading: 湷. Wikisource has 春; the 1980 and 2014 editions both have 湷, written with 氵 "water". The strokes are blurred on the silk photograph and do not settle it. This book follows the two editions. The 我 at the start was left out by the scribe and is supplied from copy A; see the sentence before.
 
 @p3
 T: 鬻人昭昭，=我獨若昏呵；/鬻人察察，=我獨閩閩呵。
@@ -181,7 +181,7 @@ N: 昏|ㄏㄨㄣ|昏暗、不明白，跟「昭昭」相反。王弼本作「昏
 N: 察察|ㄔㄚˊ ㄔㄚˊ|樣樣分辨、細究的樣子，跟第五十八章一樣。王弼：「分別別析也。」河上公說是「急且疾也」，又急又快。|Prying into everything, sorting it all out, as in chapter 58. Usage: so Wang Bi; Heshang Gong takes it as hurried and hasty.
 N: 閩閩|ㄇㄧㄣˇ ㄇㄧㄣˇ|通假：閩 → 閔。昏昧、不去分辨的樣子，在這裡是好話，跟第五十八章「閔閔」一樣。「閩」平常是地名，跟「閔」聲音相近。兩種整理本都讀作「閔」；傅奕本作「閔閔」，王弼、河上公本作「悶悶」。河上公：「無所割截。」|Loan character: 閩 → 閔. Dim, not sorting things out; said in praise, as 閔閔 is in chapter 58. Usage: 閩, the name of a region, is borrowed for its sound. Both modern editions read 閔; Fu Yi's text has 閔閔, the Wang Bi and Heshang Gong texts 悶悶.
 K: 昏。帛書這個字的寫法是「問」下加「心」，和第十八章一樣，電腦上打不出來。維基文庫作「昏」，1980年和2014年整理本在這裡也都讀作「昏」。帛書照片上筆畫太密，不能確定。本書印「昏」。
-KE: Reading: 昏. As in chapter 18, the silk writes this character as 問 over 心, a form that cannot be typed. Wikisource has 昏, and here the 1980 and 2014 editions both read it as 昏. On the silk photograph the strokes are too dense to settle it. We print 昏.
+KE: Reading: 昏. As in chapter 18, the silk writes this character as 問 over 心, a form that cannot be typed. Wikisource has 昏, and here the 1980 and 2014 editions both read it as 昏. On the silk photograph the strokes are too dense to settle it. This book prints 昏.
 
 ---
 T: 沕呵，~亓若海；/望呵，~若无所止。

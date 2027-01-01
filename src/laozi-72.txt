@@ -23,7 +23,7 @@ DE: Heshang Gong: "威 is harm", and "the great harm is death": people who do no
 DE: Yan Zun too urges caution in small things: "Whoever does not fear it when it is faint is sure to fear it when it is plain." One should fear the Way, heaven, earth, other people, and one's own self.
 DE: This book follows Wang Bi, because the sentence is about "the people" and the next one also seems to be addressed to those above. "Greatly fearsome" is left as it stands, without deciding what it is.
 K: 畏畏。維基文庫在「畏」後面印作一個圓點；1980年和2014年兩種整理本都認為是重複號。帛書照片上這裡有一個小記號，已經殘損。今從兩種整理本，印作「畏畏」。
-KE: Reading: 畏畏. After 畏 Wikisource prints a dot; the 1980 and 2014 editions both take it as the repeat mark. The silk photograph shows a small mark here, damaged. We follow the two editions and print 畏畏.
+KE: Reading: 畏畏. After 畏 Wikisource prints a dot; the 1980 and 2014 editions both take it as the repeat mark. The silk photograph shows a small mark here, damaged. This book follows the two editions and prints 畏畏.
 
 ---
 T: 毋𠇺亓所居，/毋猒亓所生。/夫唯弗猒，/是以不猒。
@@ -45,12 +45,12 @@ D: 最後說「不猒」。王弼說天下人不厭棄他；河上公說精神�
 D: 本書三處都依王弼；下一句的「自知」、「自愛」，說的也是自己。
 DE: There are three questions: whose 亓 is, whether 𠇺 is to be read 狎 or 狹, and who is not weary at the end.
 DE: First, 亓 (其). The early commentators all take it as one's own. Wang Bi: "Clear stillness and doing nothing is called the dwelling; modestly staying behind and not being full is called the living." Those above should live settled in stillness and modesty, and not throw these away to "rely on their power to overawe". Heshang Gong explains the dwelling as "the heart, where the spirit dwells"; it should be wide and gentle, not cramped, and life depends on the spirit. Yan Zun: "do not think your position small, but occupy it with diligence; do not think little of the place you are in, but be generous in keeping its courtesies".
-DE: The sentence before speaks of "the people", and from the context alone 亓 could also be theirs: do not make light of where the people live and what they live by. None of the early commentators we consulted read it so.
+DE: The sentence before speaks of "the people", and from the context alone 亓 could also be theirs: do not make light of where the people live and what they live by. None of the early commentators consulted for this book read it so.
 DE: Next, 𠇺. 狎 is "to treat lightly"; the Heshang Gong text has 狹, "to make narrow". The characters in both silk copies have the phonetic 甲, which is closer to 狎.
 DE: Last, who is not weary. For Wang Bi, all under heaven do not weary of the one who acts so; for Heshang Gong, the spirit does not weary of the person.
 DE: This book follows Wang Bi on all three points; the self-knowledge and self-love of the next sentence are also about oneself.
 K: 𠇺。維基文庫作「狹」；1980年和2014年兩種整理本都作「𠇺」，讀作「狎」。今從兩種整理本。
-KE: Reading: 𠇺. Wikisource has 狹; the 1980 and 2014 editions both have 𠇺, read as 狎. We follow the two editions.
+KE: Reading: 𠇺. Wikisource has 狹; the 1980 and 2014 editions both have 𠇺, read as 狎. This book follows the two editions.
 
 @p2
 T: 是以𦔻人~自知而不自見也，/自愛而不自貴也。/故去罷而取此。

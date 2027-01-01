@@ -210,7 +210,7 @@
      "zhuyin": "ㄇㄧㄥˊ",
      "pinyin": "míng",
      "gloss": "補字：據甲本。取名，動詞。甲本三行都寫「名」；乙本後兩行自己寫「命」，2014年的整理者認為這裡原來可能也是「命」。本書照規則用甲本的字。",
-     "gloss_en": "Supplied from: silk copy A. To name; a verb. Usage: copy A has 名 in all three lines. Copy B itself writes 命 in the next two, and the 2014 edition thinks that it probably had 命 here too; by our rule copy A's word is used."
+     "gloss_en": "Supplied from: silk copy A. To name; a verb. Usage: copy A has 名 in all three lines. Copy B itself writes 命 in the next two, and the 2014 edition thinks that it probably had 命 here too; by this book's rule copy A's word is used."
     },
     {
      "term": "微",
@@ -238,7 +238,7 @@
      "zhuyin": "ㄇㄧㄣˊ",
      "pinyin": "mín",
      "gloss": "撫摸。《說文》：「捪：撫也。从手昏聲。一曰摹也。」教育部辭典沒有這個字，這裡讀ㄇㄧㄣˊ。王弼、河上公、傅奕本作「搏」，想爾注本作「摶」。",
-     "gloss_en": "To stroke, feel with the hand. Usage: the dictionary does not list it; we read it ㄇㄧㄣˊ. The received texts have 搏, the Xiang'er text 摶."
+     "gloss_en": "To stroke, feel with the hand. Usage: the dictionary does not list it; this book reads it ㄇㄧㄣˊ. The received texts have 搏, the Xiang'er text 摶."
     },
     {
      "term": "夷",
@@ -252,7 +252,7 @@
    "disputed_note": "三個名稱怎麼分配？各是什麼意思？\n帛書兩本是看不見叫「微」，聽不到叫「希」，摸不著叫「夷」。1980年的整理者認為，「捪」是撫摸，「夷」是平滑，正好相配；後來「捪」錯成「搏」或「摶」，「微」和「夷」才換了位置。《淮南子．原道》說「視之不見其形，聽之不聞其聲，循之不得其身」，第三個動詞也不是「搏」，但是沒有說到三個名稱。\n王弼、河上公、傅奕和想爾注本都是看不見叫「夷」，抓不到叫「微」。河上公解釋「無色曰夷」、「無聲曰希」、「無形曰微」，說的是「不可摶持而得之」，不能握在手裡。李榮說「夷，平也」，又說「大象無形，難可搏觸」。《莊子．知北遊》有「搏之而不得」，可見「搏」也是很早的說法。\n林希逸認為三個字「初無分別」，都是形容道看不見、聽不到、拿不到，不必一個一個去分。\n本書照帛書的次序。",
    "disputed_note_en": "How are the three names shared out, and what does each mean?\nIn both silk copies what is not seen is 微, what is not heard is 希, and what the hand does not get is 夷. The editors of 1980 hold that 捪 \"to stroke\" and 夷 \"level, smooth\" belong together, and that 微 and 夷 changed places only after 捪 had been miswritten as 搏 or 摶. The Huainanzi, \"Tracing the Way to Its Source\", has \"look at it and its shape is not seen, listen to it and its sound is not heard, 循 it and its body is not got hold of\": there too the third verb is not 搏, but the passage says nothing of the three names.\nIn the Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts what is not seen is 夷 and what the hand does not get is 微. Heshang Gong explains: \"without color is called 夷\", \"without sound is called 希\", \"without form is called 微\", and this last means that it \"cannot be grasped and got hold of\". Li Rong (Tang), who has \"夷 is level\", says of 微: \"the great image has no form and can hardly be grasped or touched\". The Zhuangzi, \"Knowledge Wandered North\", has \"grasp at it (搏) and one does not get it\", so that 搏 is early too.\nLin Xiyi (Song) thinks that the three words \"were never meant to be told apart\": they all describe the Way as not to be seen, heard or got hold of, and need not be divided one by one.\nThis book keeps the order of the silk.",
    "textual_note": "捪。維基文庫作「昏」；1980年和2014年整理本都作「捪」（扌旁）。帛書照片上可以看清「扌」旁。這個字前面，帛書還有一個塗掉的「聽」字，本書不印。",
-   "textual_note_en": "Reading: 捪. Wikisource has 昏; the 1980 and 2014 editions both have 捪, written with 扌 \"hand\", which is clear on the silk photograph. Before it the silk has a blotted-out 聽, which we do not print."
+   "textual_note_en": "Reading: 捪. Wikisource has 昏; the 1980 and 2014 editions both have 捪, written with 扌 \"hand\", which is clear on the silk photograph. Before it the silk has a blotted-out 聽, which this book does not print."
   },
   {
    "id": "laozi14-002",
@@ -581,7 +581,7 @@
      "zhuyin": "ㄏㄨ",
      "pinyin": "hū",
      "gloss": "模糊、看不分明，跟下面「沕望」（惚恍）的「惚」同音，意思也相近。這是本書的理解。王弼、河上公、傅奕本作「昧」，暗。",
-     "gloss_en": "Blurred, indistinct. Usage: this is how we take it, close to 惚 in 沕望 (惚恍) below. The received texts have 昧 \"dark\"."
+     "gloss_en": "Blurred, indistinct. Usage: this is how this book takes it, close to 惚 in 沕望 (惚恍) below. The received texts have 昧 \"dark\"."
     },
     {
      "term": "尋尋",

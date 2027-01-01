@@ -15,7 +15,7 @@ N: 天道|ㄊㄧㄢ ㄉㄠˋ|天運行的法則，教育部解作「天理、自
 C: 為什麼不出門就能知道？各家說法不同。王弼：「事有宗，而物有主」，萬事萬物有共同的根本，抓住它就不必到處跑。河上公：「以己身知人身，以己家知人家」，由自己推想別人。韓非子說「此言神明之不離其實也」，精神不要跑到外面去。《淮南子．主術訓》說君主住在深宮，卻能知道天下，是因為「乘眾人之智」，用了大家的智慧。
 CE: How can one know without going out? Each has a different answer. Wang Bi: "Affairs have their ancestor and things have their master"; all things share one root, and whoever holds it need not run about. Heshang Gong: "By his own self he knows the selves of others, by his own family he knows the families of others"; he reasons from himself to others. Han Feizi: "This says that the spirit does not leave its own substance"; the mind should not stray outside. The Huainanzi says that a ruler deep in his palace can know all under heaven because he "rides on the wisdom of the many".
 K: 以（知天道）。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。又，𧠹。維基文庫作「窺」；1980年和2014年兩種整理本都印作「𧠹」，讀作「窺」。帛書照片上字形看不準，今從兩種整理本。
-KE: Readings: 以 (知天道). Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. We print it. Also: 𧠹. Wikisource has 窺; the 1980 and 2014 editions both print 𧠹 and read it as 窺. Its shape is not clear on the silk photograph; we follow the two editions.
+KE: Readings: 以 (知天道). Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. This book prints it. Also: 𧠹. Wikisource has 窺; the 1980 and 2014 editions both print 𧠹 and read it as 窺. Its shape is not clear on the silk photograph; this book follows the two editions.
 
 ---
 T: 亓出籋遠者，/亓知籋〔少〕。
@@ -30,7 +30,7 @@ N: 者|ㄓㄜˇ|……的人。王弼等本沒有這個字，韓非子〈喻老�
 C: 王弼：「若其不知，出愈遠愈迷也」，沒抓住根本，走得越遠越迷路。韓非子和《淮南子》都舉楚國的白公勝：他一心想著作亂，拄反了馬鞭，尖頭刺穿臉，血流到地上都不知道。韓非子說：「此言智周乎遠，則所遺在近也。」心思全在遠處，丟掉的就是眼前的。
 CE: Wang Bi: "If he does not know it, the farther he goes the more he is lost." Han Feizi and the Huainanzi both tell of Sheng, Duke of Bai, in Chu. His mind was so taken up with plotting revolt that he leaned on his whip the wrong way round; the point went through his face and the blood ran to the ground, and he did not notice. Han Feizi: "This says that when wisdom ranges over what is far, what is left behind is what is near."
 K: 籋（兩處）。維基文庫作「彌」；1980年整理本印作「籋」，2014年整理本印的字形下面還多一個「土」，兩種都讀作「彌」。後一個字形電腦打不出來，帛書照片也看不準，今作「籋」。
-KE: Reading: 籋 (twice). Wikisource has 彌; the 1980 edition prints 籋, the 2014 edition a form with an extra 土 at the bottom, and both read it as 彌. The 2014 form cannot be typed and the silk photograph is not clear, so we print 籋.
+KE: Reading: 籋 (twice). Wikisource has 彌; the 1980 edition prints 籋, the 2014 edition a form with an extra 土 at the bottom, and both read it as 彌. The 2014 form cannot be typed and the silk photograph is not clear, so this book prints 籋.
 
 @p2
 T: 〔是以聖人/不行而知，/不見〕而名，/弗為而成。
@@ -43,7 +43,7 @@ N: 行|ㄒㄧㄥˊ|走、出行，不是「實行」。|To go, to travel. Usage:
 N: 而|ㄦˊ|卻、就，連接「不行」和「知」。三句都是。|And yet. Usage: the same in all three lines.
 N: 名|ㄇㄧㄥˊ|或通假：名 → 明。說出名稱、分辨清楚，是動詞。本書照本字講；另一種讀法是「明」，看得明白，兩字同音。韓非子〈喻老〉引作「不見而明」，見爭議說明。|Possible loan: 名 → 明. To name, to tell what a thing is; a verb. Usage: this book takes it as written. The other reading is 明 "to see clearly", with the same sound, as Han Feizi quotes it; see the dispute note.
 N: 弗|ㄈㄨˊ|不。王弼等本作「不」。「弗為」有「不去做它」的意思，常省去「它」。|Not. Usage: 弗 often implies an object that is left out, "not do it". The received texts have 不.
-N: 成|ㄔㄥˊ|完成。本書看作事情、萬物完成，依河上公：「萬物自化就也。」|To be completed. Usage: we take it of things and affairs, with Heshang Gong.
+N: 成|ㄔㄥˊ|完成。本書看作事情、萬物完成，依河上公：「萬物自化就也。」|To be completed. Usage: this book takes it of things and affairs, with Heshang Gong.
 D: 這裡該讀「名」還是「明」？「不見而名」，帛書乙本「而名」兩字還在，王弼、河上公、嚴遵、傅奕本也都作「名」；韓非子〈喻老〉引作「不見而明」。
 D: 照「名」：不必親眼看見，就能說出那是什麼。王弼：「識物之宗，故雖不見，而是非之理可得而名也。」嚴遵把它說成「不見一家之好惡而命萬家之事」，「命」也是命名、判定。
 D: 照「明」：不必親眼看見，就能看得明白。韓非子的解釋是「能並視，故曰：『不見而明。』」，能同時看到各方面。「明」和上句的「知」意思接近，韓非子的時代也早。

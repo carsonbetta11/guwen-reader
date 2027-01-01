@@ -27,7 +27,7 @@ DE: For Wang Bi, what one gets is profit and what one loses is oneself: "to gain
 DE: For Yan Zun both sides are about fame and goods, and it is the getting that harms: "get fame and get goods, and the Way and its virtue will not dwell with you, the spirit-like and luminous will not stay"; to lose them is to be helped by these powers. The point is then that people think losing is the bad thing, when really it is getting.
 DE: Heshang Gong stresses the side of getting: "to be fond of gaining profit does harm to one's conduct."
 DE: In the place of 得 the Guodian bamboo text has a different form: its first editors (1998) read it as 得, and the 2011 edition, after the modern scholar Chen Wei, as 持 "to hold", which is also the opposite of losing.
-DE: The text says only "getting" and "losing", and our 白話 translates just that, without adding what.
+DE: The text says only "getting" and "losing", and the 白話 here translates just that, without adding what.
 
 ---
 @p2
@@ -35,7 +35,7 @@ T: 〔甚愛必大費，/多藏必厚亡。〕
 Z: ㄕㄣˋ ㄞˋ ㄅㄧˋ ㄉㄚˋ ㄈㄟˋ ㄉㄨㄛ ㄘㄤˊ ㄅㄧˋ ㄏㄡˋ ㄨㄤˊ
 B: 過分愛惜，必定大大耗費；儲藏得多，必定損失得重。
 E: Love a thing too much and it is sure to cost you dearly; store up much and you are sure to lose heavily.
-N: 甚愛必大費，多藏必厚亡。|ㄕㄣˋ ㄞˋ ㄅㄧˋ ㄉㄚˋ ㄈㄟˋ ㄉㄨㄛ ㄘㄤˊ ㄅㄧˋ ㄏㄡˋ ㄨㄤˊ|補字：據王弼本。乙本這裡全缺，甲本只剩頭尾的「甚」和「亡」，中間缺八個字，正好合得上。王弼本前面還有「是故」（所以）兩字，甲本沒有，乙本的空位也容不下，所以不補。郭店竹簡後一句作「厚藏必多亡」，「厚」和「多」對調，意思差不多；它也沒有「是故」（據2011年《郭店楚墓竹書》整理本）。|Supplied from: the Wang Bi text. Usage: copy B is lost here, and copy A keeps only the first character 甚 and the last 亡; the eight missing between them fit exactly. The Wang Bi text opens with 是故 "therefore"; copy A does not have it and copy B has no room for it, so we leave it out. The Guodian bamboo text has 厚藏必多亡, with 厚 and 多 the other way round and much the same meaning; it has no 是故 either (see the 2011 edition of the Guodian bamboo slips).
+N: 甚愛必大費，多藏必厚亡。|ㄕㄣˋ ㄞˋ ㄅㄧˋ ㄉㄚˋ ㄈㄟˋ ㄉㄨㄛ ㄘㄤˊ ㄅㄧˋ ㄏㄡˋ ㄨㄤˊ|補字：據王弼本。乙本這裡全缺，甲本只剩頭尾的「甚」和「亡」，中間缺八個字，正好合得上。王弼本前面還有「是故」（所以）兩字，甲本沒有，乙本的空位也容不下，所以不補。郭店竹簡後一句作「厚藏必多亡」，「厚」和「多」對調，意思差不多；它也沒有「是故」（據2011年《郭店楚墓竹書》整理本）。|Supplied from: the Wang Bi text. Usage: copy B is lost here, and copy A keeps only the first character 甚 and the last 亡; the eight missing between them fit exactly. The Wang Bi text opens with 是故 "therefore"; copy A does not have it and copy B has no room for it, so this book leaves it out. The Guodian bamboo text has 厚藏必多亡, with 厚 and 多 the other way round and much the same meaning; it has no 是故 either (see the 2011 edition of the Guodian bamboo slips).
 N: 甚|ㄕㄣˋ|過分、過度。|Too much, to excess. Usage: stronger than the modern "very".
 N: 愛|ㄞˋ|貪愛、捨不得，連上文看，指對名聲和財貨的執著。|To be attached to, unable to let go of. Usage: from the lines before, fame and goods are meant.
 N: 費|ㄈㄟˋ|耗費、消耗。嚴遵本作「廢」，敗壞。見爭議說明。|To spend, use up. Usage: Yan Zun's text has 廢 "ruin" instead; see the dispute note.
@@ -51,7 +51,7 @@ DE: The commentators differ on what is loved and what the great cost is.
 DE: Heshang Gong names two things: "Love sex too much, and you spend your vital spirit. Love wealth too much, and you meet with disaster."
 DE: Wang Bi speaks of keeping things to oneself: "to love too much is not to let things circulate; to store up much is not to share things out", and as a result "those who want it are many, and those who attack for it are a crowd", so the loss is heavy.
 DE: For Yan Zun even loving oneself counts: "to love one's own person too much" and keep forcing oneself on is "thereby to harm one's spirit"; and his text reads 大廢 "great ruin", not "great cost".
-DE: Our 白話 follows the Wang Bi text's 費 and translates it literally, without limiting what is loved.
+DE: The 白話 here follows the Wang Bi text's 費 and translates it literally, without limiting what is loved.
 C: 河上公說，財物藏得多，「生有攻劫之憂，死有掘塚探柩之患」：活著怕人來搶，死了怕人來盜墓。
 CE: Heshang Gong says of those who store up much: "Alive, they have the worry of being attacked and robbed; dead, they have the trouble of having their graves dug up and their coffins searched."
 

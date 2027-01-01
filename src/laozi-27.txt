@@ -28,7 +28,7 @@ DE: Cultivating oneself: Heshang Gong says "one who is good at walking the Way l
 DE: Governing: the Huainanzi, "Responses of the Way", tells how King Wu of Zhou beat the last king of Shang and laid down his arms, how the lords came to court and "for thirty-four generations it was not taken from them", and then quotes the lines on closing and binding. Sima Guang (Song) too: "the state is not made firm by steep mountains and gorges", "the people are not kept in by borders and frontiers". Li Rong (Tang) speaks of both the state and the self.
 DE: This book translates the five lines as they stand and does not choose, because the text itself names only going, speaking, counting, closing and binding.
 K: 檮、策、𦄿。維基文庫作「篿」「策」「纆」；1980年和2014年整理本作「檮」「𦄿」（「糹」和「黑」）。「策」在帛書上是另一個字，「竹」下面是半個「析」，電腦上打不出來，兩種整理本都讀作「策」，本書印「策」。帛書照片不能確定這三個字的細節。「閉」前面，抄寫的人先誤寫了「數」，已經塗掉，不印。
-KE: Readings: 檮, 策 and 𦄿. Wikisource has 篿, 策 and 纆; the 1980 and 2014 editions have 檮 and 𦄿 (糹 with 黑). For 策 the silk has another character, 竹 over half of 析, which cannot be typed; both editions read it as 策, and we print 策. The silk photograph does not settle the details of the three. Before 閉 the scribe first wrote 數 by mistake and cancelled it; it is not printed.
+KE: Readings: 檮, 策 and 𦄿. Wikisource has 篿, 策 and 纆; the 1980 and 2014 editions have 檮 and 𦄿 (糹 with 黑). For 策 the silk has another character, 竹 over half of 析, which cannot be typed; both editions read it as 策, and this book prints 策. The silk photograph does not settle the details of the three. Before 閉 the scribe first wrote 數 by mistake and cancelled it; it is not printed.
 
 ---
 T: 是以𦔻人~恆善㤹人，/而无棄人，~物无棄財，/是胃曳明。
@@ -85,7 +85,7 @@ N: 貴|ㄍㄨㄟˋ|看重，動詞。|To prize; a verb.
 N: 亓|ㄑㄧˊ|異體字：亓 → 其。他的、自己的；兩個都是。|Variant form: 亓 → 其. One's, their; both times.
 N: 愛|ㄞˋ|愛惜、珍惜。|To hold dear, take care of.
 N: 知|ㄓˋ|古今字：知 → 智。聰明。讀ㄓˋ，不讀ㄓ。甲本、韓非子和傅奕、想爾注本也作「知」；王弼、河上公本作「智」。|Older form: 知 → 智. Clever; read ㄓˋ, not ㄓ. Usage: copy A, Han Feizi and the Fu Yi and Xiang'er texts also have 知, the Wang Bi and Heshang Gong texts 智.
-N: 乎|ㄏㄨ|放在句子中間，這裡理解為停頓的語氣：雖然聰明，卻是大迷。也可以當「於」講：聰明，卻陷在大迷裡；大意不變。甲本也有這個字；韓非子和王弼、河上公、傅奕、想爾注本沒有。|A particle in mid-sentence; here we understand a pause: clever, and yet greatly lost. Usage: it can also be taken as "in", clever but lost in a great confusion; the sense is much the same. Copy A also has it; Han Feizi and the received texts do not.
+N: 乎|ㄏㄨ|放在句子中間，這裡理解為停頓的語氣：雖然聰明，卻是大迷。也可以當「於」講：聰明，卻陷在大迷裡；大意不變。甲本也有這個字；韓非子和王弼、河上公、傅奕、想爾注本沒有。|A particle in mid-sentence; understood here as a pause: clever, and yet greatly lost. Usage: it can also be taken as "in", clever but lost in a great confusion; the sense is much the same. Copy A also has it; Han Feizi and the received texts do not.
 N: 胃|ㄨㄟˋ|通假：胃 → 謂。「是胃」是「這叫做」。|Loan character: 胃 → 謂. 是胃 is "this is what is meant by".
 N: 眇要|ㄇㄧㄠˋ ㄧㄠˋ|古今字：眇 → 妙。精微而重要的道理。「眇」讀ㄇㄧㄠˋ，不讀ㄇㄧㄠˇ，說明見第一章；「要」是要點，讀ㄧㄠˋ。甲本也寫「眇要」；韓非子和王弼、河上公、傅奕、想爾注本作「要妙」。|Older form: 眇 → 妙. What is fine and essential. Usage: 眇 is read ㄇㄧㄠˋ, see chapter 1; 要 ㄧㄠˋ is "the main point". Copy A also has 眇要; Han Feizi and the received texts have 要妙.
 D: 「不貴其師，不愛其資」是犯了錯，還是最高的做法？

@@ -28,7 +28,7 @@ N: 亓|ㄑㄧˊ|異體字：亓 → 其。它的，指「大盈」。|Variant fo
 C: 王弼：「大盈充足，隨物而與，無所愛矜，故若沖也。」（「愛矜」是捨不得。）最充滿的隨時都在給出去，一點也不吝惜，所以看起來像空的，卻永遠用不完。
 CE: Wang Bi: "The great fullness has plenty and gives to things as they come, sparing nothing; and so it seems empty." What is fullest is always giving itself away and keeps nothing back. That is why it looks empty, and why it never runs out.
 K: 用不窮。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。甲本這個字作「𡩫」：1980年整理本讀作「窘」，2014年整理本讀作「窮」。
-KE: Reading: 用不窮. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. We print it. Copy A writes 𡩫, which the 1980 edition reads as 窘 and the 2014 edition as 窮.
+KE: Reading: 用不窮. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. This book prints it. Copy A writes 𡩫, which the 1980 edition reads as 窘 and the 2014 edition as 窮.
 
 ---
 T: 大巧如拙，/大直如屈，/大𦀚如絀。
@@ -38,7 +38,7 @@ E: What is most skilled looks all thumbs, what is most straight looks crooked, w
 N: 大直如屈|ㄉㄚˋ ㄓˊ ㄖㄨˊ ㄑㄩ|最直的好像彎曲。「屈」是彎曲；甲本寫作「詘」，教育部說「詘」同「屈」。乙本先說「巧」、後說「直」；甲本、王弼、河上公、嚴遵、傅奕本都先說「直」、後說「巧」。郭店竹簡跟乙本一樣，先說「巧」、後說「直」，不過中間隔著另一句（據2011年《郭店楚墓竹書》整理本）。次序不同，意思沒有差別。|What is most straight looks bent. Usage: copy A writes 詘 for 屈, which the dictionary treats as the same word. Copy B puts skill before straightness; copy A and the received texts have straightness first. The Guodian bamboo text, like copy B, has skill before straightness, with another line between them (see the 2011 edition of the Guodian bamboo slips). The meaning is the same.
 N: 拙|ㄓㄨㄛˊ|笨、不靈活，跟「巧」相反。|Clumsy, the opposite of 巧 "skilled".
 N: 𦀚|ㄧㄥˊ|通假：𦀚 → 贏。有餘、盈餘，不是「打贏」。讀ㄧㄥˊ。「𦀚」左邊是「糸」，右邊是聲旁「呈」，「呈」和「贏」今音押韻，所以借用。證據：甲本這裡寫「贏」，2014年的整理者也讀作「贏」。《說文》：「贏：有餘、賈利也。」本來指做買賣有得賺。教育部辭典沒有收「𦀚」。|Loan character: 𦀚 → 贏. Surplus; read ㄧㄥˊ. Usage: 𦀚 is 糸 "silk thread" with the phonetic 呈, which rhymes with 贏. Copy A writes 贏, and the editors of 2014 read 𦀚 so. 贏 was originally a trader's profit; here it is not "to win". The dictionary does not list 𦀚.
-N: 絀|ㄔㄨˋ|不足、短缺，如成語「左支右絀」。教育部引《荀子》「緩急嬴絀」，「嬴（贏）」和「絀」正是相反的一對。《說文》的「絀」是一種紅色，「不足」是後來的用法。甲本這個字，維基文庫作「炳」，1980年釋文作另一個罕見的字，本書不作定論。|Falling short. Usage: 贏 and 絀, surplus and shortage, are a fixed pair of opposites (the dictionary quotes one from the Xunzi). In copy A Wikisource reads 炳 "bright" here and the 1980 edition a different, rare character; we leave it open.
+N: 絀|ㄔㄨˋ|不足、短缺，如成語「左支右絀」。教育部引《荀子》「緩急嬴絀」，「嬴（贏）」和「絀」正是相反的一對。《說文》的「絀」是一種紅色，「不足」是後來的用法。甲本這個字，維基文庫作「炳」，1980年釋文作另一個罕見的字，本書不作定論。|Falling short. Usage: 贏 and 絀, surplus and shortage, are a fixed pair of opposites (the dictionary quotes one from the Xunzi). In copy A Wikisource reads 炳 "bright" here and the 1980 edition a different, rare character; this book leaves it open.
 D: 第三句各本不同，意思也不同：說的是有餘和不足，還是口才？
 D: 帛書是「大𦀚（贏）如絀」：最有餘的看起來不足。郭店竹簡作「大成若詘」，現代學者裘錫圭認為就是帛書的這一句，「成」和「贏」古音很近（據2011年《郭店楚墓竹書》整理本），那麼帛書這種文字在郭店竹簡裡就有了；現代學者廖名春把這個「成」解作「辯」，那又接近傳世本。
 D: 王弼、河上公、嚴遵、傅奕本作「大辯若訥」：最會說話的看起來不會說話。西漢初年的《韓詩外傳》引老子，已經是「大直若詘，大辯若訥，大巧若拙」。
@@ -54,7 +54,7 @@ DE: This book follows the silk text.
 C: 《淮南子．道應訓》用一個找馬的故事說明「大直若屈，大巧若拙」：秦穆公派人去找千里馬，那人回報說是一匹黃色的公馬，牽來一看，卻是黑色的母馬。穆公以為他外行，伯樂卻說他看的是「天機」，「得其精而忘其粗」：抓住了精髓，忘了表面。馬到了，果然是千里馬。
 CE: The Huainanzi explains "great straightness seems bent, great skill seems clumsy" with a story about finding a horse. Duke Mu of Qin sent a man out to look for a horse that could run a thousand li. The man reported a yellow stallion; what was brought back was a black mare. The duke thought that he knew nothing about horses. But Bo Le, the great judge of horses, said that what the man looks at is "the working of heaven": he "gets the essence and forgets the coarse outside". When the horse came, it was indeed a horse of a thousand li.
 K: 大、大直如屈、大𦀚如。維基文庫當作缺字；1980年整理本補作「大直如詘」和「大辯如訥」。2014年整理本據殘片和襯頁上的反印墨跡，讀出乙本自己的三句，次序是巧、直、𦀚，沒有「大辯如訥」。今從2014年整理本。又，拙。維基文庫作「掘」；1980年和2014年兩種整理本都作「拙」，帛書照片也支持「拙」。
-KE: Readings: 大, 大直如屈, 大𦀚如. Wikisource has a gap; the 1980 edition fills it with 大直如詘 and 大辯如訥. From loose fragments and ink offset on a lining sheet the 2014 edition reads copy B's own three lines, in the order skill, straightness, surplus, with no line on eloquence. We follow it. Also: 拙. Wikisource has 掘; the 1980 and 2014 editions both have 拙, and the silk photograph supports it.
+KE: Readings: 大, 大直如屈, 大𦀚如. Wikisource has a gap; the 1980 edition fills it with 大直如詘 and 大辯如訥. From loose fragments and ink offset on a lining sheet the 2014 edition reads copy B's own three lines, in the order skill, straightness, surplus, with no line on eloquence. This book follows it. Also: 拙. Wikisource has 掘; the 1980 and 2014 editions both have 拙, and the silk photograph supports it.
 
 @p2
 T: 趮朕寒，/〔靚勝炅〕。

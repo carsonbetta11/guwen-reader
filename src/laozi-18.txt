@@ -23,7 +23,7 @@ DE: As "how": the great Way is laid aside, and how could there be humaneness and
 DE: Next, the line on cleverness. Both silk copies and the Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts have it; the Guodian slips do not. As the 2014 edition reports, Qiu Xigui thinks that it was added by later followers who were against humaneness and rightness.
 DE: This book takes 安 as "then", as in chapter 17.
 K: 大（「大偽」的「大」）。維基文庫和1980年整理本都當作缺字；2014年整理本根據剩下的筆畫認出「大」。帛書照片上，「有」字下面只看得到一筆，和「大」相合。今從2014年整理本。
-KE: Reading: 大 (in 大偽). Wikisource and the 1980 edition treat it as lost; the 2014 edition reads 大 from what is left of the strokes. On the silk photograph one stroke can be seen below 有, and it fits 大. We follow the 2014 edition.
+KE: Reading: 大 (in 大偽). Wikisource and the 1980 edition treat it as lost; the 2014 edition reads 大 from what is left of the strokes. On the silk photograph one stroke can be seen below 有, and it fits 大. This book follows the 2014 edition.
 
 ---
 T: 六親不和，=安又孝茲；/國家昏亂，=安有貞臣。
@@ -48,4 +48,4 @@ DE: As "then": only when the six kin are not at peace does it show who is filial
 DE: As "how": the six kin are not at peace, and how could there be filial duty and tender love? The state is in disorder, and how could there be steadfast ministers? The 2011 edition of the Guodian slips lists this possibility.
 DE: This book takes 安 as "then", in line with the sentence above.
 K: 昏。帛書這個字的寫法是「問」下加「心」，電腦上打不出來。維基文庫作「昏」，1980年整理本也讀作「昏」；2014年整理本認為它是「悶」的一種寫法，在這裡讀什麼沒有定論，也許是「昏」。帛書照片上筆畫太密，不能確定。本書印「昏」，存疑。
-KE: Reading: 昏. On the silk this character is written as 問 over 心, a form that cannot be typed. Wikisource has 昏, and the 1980 edition also reads 昏; the 2014 edition calls it a form of 悶 and leaves the word meant here open, perhaps 昏. On the silk photograph the strokes are too dense to settle it. We print 昏 and mark it uncertain.
+KE: Reading: 昏. On the silk this character is written as 問 over 心, a form that cannot be typed. Wikisource has 昏, and the 1980 edition also reads 昏; the 2014 edition calls it a form of 悶 and leaves the word meant here open, perhaps 昏. On the silk photograph the strokes are too dense to settle it. This book prints 昏 and marks it uncertain.

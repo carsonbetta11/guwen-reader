@@ -21,7 +21,7 @@ DE: What is 嗇?
 DE: For Han Feizi it is to spare one's spirit: "To be sparing is to cherish one's vital spirit and to spare one's understanding." He takes even "ordering people" and "serving heaven" as things done in one's own person: the first is measure in movement and thought, the second not using up the keenness heaven has given, for if one uses it up, "the calamities of blindness, deafness and madness arrive".
 DE: Heshang Gong sees two sides: "Whoever governs a state should be sparing of the people's goods and not extravagant. Whoever governs the body should be sparing of vital essence and breath and not dissolute."
 DE: For Wang Bi it is the farmer: "When farmers work their fields, they remove what is of another kind and bring all to one." One pulls out the weeds and the causes of neglect, and the crop grows of itself.
-DE: Lu Deming reports "the Heshang text says: greedy", but the Heshang Gong text we have today says "to cherish and spare". Yan Zun says that "for the way to govern a state, for the root of the people's life, sparing is the first ancestor": the ruler cuts down on his own comforts, which is thrift again.
+DE: Lu Deming reports "the Heshang text says: greedy", but today's Heshang Gong text says "to cherish and spare". Yan Zun says that "for the way to govern a state, for the root of the people's life, sparing is the first ancestor": the ruler cuts down on his own comforts, which is thrift again.
 DE: This book translates "thrift"; the "laying up of virtue" below is what being sparing makes possible.
 
 ---
@@ -47,14 +47,14 @@ DE: For Wang Bi it is a return to the constant: "早服 is the constant." The Wa
 DE: According to the 2011 edition of the Guodian bamboo slips, that text writes 備 here, which its editors read as 服; the modern scholar Liu Xinfang takes 備 as written, to prepare early.
 DE: This book follows Han Feizi, because his explanation is the oldest.
 K: 德。維基文庫和1980年整理本都當作缺字；2014年整理本據殘片讀出，是乙本自己的文字。今照印。
-KE: Reading: 德. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from a loose fragment. We print it.
+KE: Reading: 德. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from a loose fragment. This book prints it.
 
 ---
 T: 重積〔德，~則无〕不克，/〔无〕不克~則莫知亓極，/莫知亓極，~可以有國。
 Z: ㄔㄨㄥˊ ㄐㄧ ㄉㄜˊ ㄗㄜˊ ㄨˊ ㄅㄨˋ ㄎㄜˋ ㄨˊ ㄅㄨˋ ㄎㄜˋ ㄗㄜˊ ㄇㄛˋ ㄓ ㄑㄧˊ ㄐㄧˊ ㄇㄛˋ ㄓ ㄑㄧˊ ㄐㄧˊ ㄎㄜˇ ㄧˇ ㄧㄡˇ ㄍㄨㄛˊ
 B: 一層又一層地積德，就沒有什麼不能克服；沒有什麼不能克服，就沒有人知道他的盡頭；沒有人知道他的盡頭，就可以保有國家。
 E: Lay up virtue layer upon layer, and there is nothing one does not overcome; when there is nothing one does not overcome, no one knows how far one reaches; when no one knows how far one reaches, one may have charge of a state.
-N: 德，則无|ㄉㄜˊ ㄗㄜˊ ㄨˊ|補字：據王弼本。甲本這一段全部殘缺。王弼本寫「無」，本書依乙本的習慣寫「无」。|Supplied from: the Wang Bi text. "Virtue, then nothing". Usage: copy A is lost in this whole passage. Wang Bi writes 無; we write 无, as copy B does.
+N: 德，則无|ㄉㄜˊ ㄗㄜˊ ㄨˊ|補字：據王弼本。甲本這一段全部殘缺。王弼本寫「無」，本書依乙本的習慣寫「无」。|Supplied from: the Wang Bi text. "Virtue, then nothing". Usage: copy A is lost in this whole passage. Wang Bi writes 無; this book writes 无, as copy B does.
 N: 无|ㄨˊ|補字：據王弼本。沒有什麼。乙本「不克」後面有重複號，「无」的重複號應該也在破損的地方。|Supplied from: the Wang Bi text. "Nothing". Usage: 不克 has its repeat marks in copy B; the mark for 无 was presumably on the part that is lost.
 N: 重積|ㄔㄨㄥˊ ㄐㄧ|一再積累，承接上一句。帛書用重複號「﹦」：上一句末尾和這一句開頭只寫一次。「不克」、「莫知亓極」也是這樣，每個字後面有「﹦」，整句再讀一次。這種一句的結尾變成下一句開頭的寫法，現在叫「頂真」。|To store up again and again, taking up the sentence above. Usage: the silk writes the phrase once with repeat marks ﹦; so too 不克 and 莫知亓極. The end of each line becomes the start of the next, like links in a chain.
 N: 无不克|ㄨˊ ㄅㄨˋ ㄎㄜˋ|異體字：无 → 無。「无不」是雙重否定：沒有不能，就是都能。「克」是戰勝，河上公本寫「剋」，說「剋，勝也」。|Variant form: 无 → 無. Nothing that one does not overcome. Usage: 无不 is a double negative, "everything". 克 is "to overcome, win"; Heshang Gong's text writes 剋.
@@ -65,7 +65,7 @@ N: 有國|ㄧㄡˇ ㄍㄨㄛˊ|保有國家，不失去它。韓非子說，得�
 C: 韓非子把每一環都補上原因：積德精神就安靜，安靜就平和，平和就計劃得當，「計得而後能御萬物，能御萬物則戰易勝敵」；做法深遠，別人看不出頭尾，所以「莫知其極」。王弼從反面說：「以有窮而莅國，非能有國也。」用有限的東西去治國，是保不住國的。
 CE: Han Feizi fills in a reason at each link. Virtue laid up makes the spirit still, stillness makes harmony, harmony makes plans turn out right; "when plans turn out right one can manage the ten thousand things, and when one can manage them one easily defeats the enemy in war". The method reaches so far that others see neither its beginning nor its end, and so "no one knows its limit". Wang Bi puts it the other way round: "To oversee a state with what can be exhausted is not to be able to have a state."
 K: 不克（兩次）、「莫知亓極」的「極」、可以（「有國」前）。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。
-KE: Readings: 不克 (twice), 極 in 莫知亓極, 可以 (before 有國). Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from ink offset on a lining sheet. We print them.
+KE: Readings: 不克 (twice), 極 in 莫知亓極, 可以 (before 有國). Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from ink offset on a lining sheet. This book prints them.
 
 @p2
 T: 有國之母，~可以長久。
@@ -84,7 +84,7 @@ DE: 有 / 國之母: to have the mother of the state. Wang Bi: "What a state is 
 DE: 有國 / 之母: the mother of having a state. Han Feizi says "the mother is the Way"; it "is born in the art by which one has a state", and that is why it is called the mother of having a state. The silk repeats 有國 as a phrase and ties it closely to "may have charge of a state" just before, which favors this reading. 有國之母 is then the topic: the source of keeping a state, by which one can last long. Han Feizi too goes on to speak of a person, whose "building up of life is long".
 DE: On both readings it is a person who lasts. This book follows Wang Bi and Heshang Gong and takes 有 as the main verb, because that says outright what the person does.
 K: 以長。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。
-KE: Reading: 以長. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. We print it.
+KE: Reading: 以長. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. This book prints it.
 
 ---
 T: 是胃探根固氐，/長生久視之道也。
@@ -109,6 +109,6 @@ DE: Heshang Gong and Yan Zun have 蒂, the stem by which a fruit hangs. Heshang 
 DE: As for what it is about, for Heshang Gong it is the care of life: "One can take the breath as the root and vital essence as the stem", hiding the one deep within and guarding the other.
 DE: Han Feizi takes the spreading roots as one's income and the taproot as one's virtue: "when the taproot is firm, life is long; when the roots are deep, sight lasts."
 DE: Wang Bi, on the sentence before, says "to lay up virtue again and again is to plan only for the root and then tend the branches, and so one reaches the end", which leans toward the state.
-DE: The chapter began with "ordering people and serving heaven" and has room for both. This book reads 柢; our translation keeps to the image of the tree and does not fix on one side.
+DE: The chapter began with "ordering people and serving heaven" and has room for both. This book reads 柢; the translation here keeps to the image of the tree and does not fix on one side.
 K: 探、氐。「探」：維基文庫和1980年整理本都當作缺字，1980年整理本補「深」；2014年整理本據襯頁上的反印墨跡讀出，今照印。「氐」：維基文庫作「氏」；1980年和2014年兩種整理本都作「氐」。帛書照片上這個字的上部破損。今從兩種整理本。
-KE: Readings: 探, 氐. 探: Wikisource and the 1980 edition treat this as lost, and the 1980 edition supplies 深; the 2014 edition reads 探 from ink offset on a lining sheet, and we print it. 氐: Wikisource has 氏; the 1980 and 2014 editions both have 氐. On the silk photograph the top of the character is torn. We follow the two editions.
+KE: Readings: 探, 氐. 探: Wikisource and the 1980 edition treat this as lost, and the 1980 edition supplies 深; the 2014 edition reads 探 from ink offset on a lining sheet, and this book prints it. 氐: Wikisource has 氏; the 1980 and 2014 editions both have 氐. On the silk photograph the top of the character is torn. This book follows the two editions.

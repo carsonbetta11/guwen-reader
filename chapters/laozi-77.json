@@ -663,7 +663,7 @@
      "zhuyin": "ㄧㄡˇ ㄧˇ ㄑㄩˇ",
      "pinyin": "yǒu yǐ qǔ",
      "gloss": "補字：據甲本。「有以」是有可以用來……的，「有以取」是有東西可以取出來。乙本的空隙只容得下兩個字左右，原來可能少一個字；本書仍照規則補甲本的三個字。王弼、河上公、嚴遵、傅奕本都沒有這三個字。",
-     "gloss_en": "Supplied from: silk copy A. To have something from which, or by which, to take. Usage: 有以 before a verb is \"to have the means to\". The gap in copy B has room for only about two characters, so it may have had one fewer; by our rule we still supply copy A's three. None of the received texts have these words."
+     "gloss_en": "Supplied from: silk copy A. To have something from which, or by which, to take. Usage: 有以 before a verb is \"to have the means to\". The gap in copy B has room for only about two characters, so it may have had one fewer; by its rule this book still supplies copy A's three. None of the received texts have these words."
     },
     {
      "term": "奉於天",
@@ -689,9 +689,9 @@
    ],
    "disputed": true,
    "disputed_note": "有餘的是獻給天，還是給天下的人？\n帛書兩本都作「奉於天」：獻給天。上文說天會減少有餘的，有道的人不等天來減，自己先拿出來交給天，再由天去補不足的。這是本書照帛書文字的理解。\n王弼、河上公、嚴遵本作「奉天下」，傅奕本作「損有餘而奉不足於天下者」：給天下的人。河上公說「誰能居有餘之位，自省爵祿以奉天下不足者乎」，誰能在富裕的地位上，減省自己的爵位和俸祿，供給天下不足的人。照這樣，跟上文「損不足以奉有餘」倒過來。\n帛書兩本都沒有「下」字，句子也通，本書照帛書譯作「天」。",
-   "disputed_note_en": "Is the surplus offered to heaven, or to the people under heaven?\nBoth silk copies have 奉於天, \"offer it up to heaven\". The lines above say that heaven lessens those who have more than enough; the one who has the Way does not wait for that, but takes from the surplus and hands it to heaven, which then adds to those who fall short. This is how we understand the silk's own words.\nThe Wang Bi, Heshang Gong and Yan Zun texts have 奉天下, and Fu Yi's has 損有餘而奉不足於天下者, \"lessen what is to spare and offer it to those under heaven who fall short\". The surplus goes to people. Heshang Gong: \"Who can sit in a place of plenty and cut down his own rank and pay, to offer them to those under heaven who have not enough?\" Read so, the line reverses \"lessens what falls short and offers it up to what has some to spare\".\nNeither silk copy has 下, and the sentence makes sense without it; this book follows the silk and translates \"heaven\".",
+   "disputed_note_en": "Is the surplus offered to heaven, or to the people under heaven?\nBoth silk copies have 奉於天, \"offer it up to heaven\". The lines above say that heaven lessens those who have more than enough; the one who has the Way does not wait for that, but takes from the surplus and hands it to heaven, which then adds to those who fall short. This is how this book understands the silk's own words.\nThe Wang Bi, Heshang Gong and Yan Zun texts have 奉天下, and Fu Yi's has 損有餘而奉不足於天下者, \"lessen what is to spare and offer it to those under heaven who fall short\". The surplus goes to people. Heshang Gong: \"Who can sit in a place of plenty and cut down his own rank and pay, to offer them to those under heaven who have not enough?\" Read so, the line reverses \"lessens what falls short and offers it up to what has some to spare\".\nNeither silk copy has 下, and the sentence makes sense without it; this book follows the silk and translates \"heaven\".",
    "textual_note": "者（「奉於天」後面）。維基文庫作「之」；1980年和2014年兩種整理本都作「者」，帛書照片上也很清楚。今作「者」。",
-   "textual_note_en": "Reading: 者 (after 奉於天). Wikisource has 之; the 1980 and 2014 editions both have 者, and it is clear on the silk photograph. We print 者."
+   "textual_note_en": "Reading: 者 (after 奉於天). Wikisource has 之; the 1980 and 2014 editions both have 者, and it is clear on the silk photograph. This book prints 者."
   },
   {
    "id": "laozi77-004",

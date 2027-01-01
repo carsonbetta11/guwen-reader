@@ -25,7 +25,7 @@ DE: Floating, not fixed: Heshang Gong says "the Way drifts, as if floating, as i
 DE: The Xiang'er commentary takes 左右 as the two halves of a tally: those who keep the precepts with care get one half, the careless the other (the Wikisource text has "left" in both places; the second should, it seems, be "right").
 DE: This book follows Wang Bi and takes it as flooding.
 K: 事。維基文庫和1980年整理本當作缺字；2014年整理本根據圖版上的殘筆讀出，今從之。
-KE: Reading: 事. Wikisource and the 1980 edition treat it as lost; the 2014 edition reads it from traces on the plate, and we follow it.
+KE: Reading: 事. Wikisource and the 1980 edition treat it as lost; the 2014 edition reads it from traces on the plate, and this book follows it.
 
 @p2
 T: 萬物歸焉~而弗為主，/則恆无欲也，/可名於小。

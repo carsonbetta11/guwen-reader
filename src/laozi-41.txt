@@ -27,7 +27,7 @@ T: 中士聞道，=若存若亡。
 Z: ㄓㄨㄥ ㄕˋ ㄨㄣˊ ㄉㄠˋ ㄖㄨㄛˋ ㄘㄨㄣˊ ㄖㄨㄛˋ ㄨㄤˊ
 B: 中等的士聽到道，好像留住了它，又好像失去了它。
 E: When middling men hear of the Way, it is as if they had it, and as if they had lost it.
-N: 若存若亡|ㄖㄨㄛˋ ㄘㄨㄣˊ ㄖㄨㄛˋ ㄨㄤˊ|好像在，又好像不在，教育部解作「似有若無」。「亡」是失去、不在，不是死亡。教育部注音ㄨㄤˊ，本書照用。原文沒有寫出是誰存、誰亡：依河上公，是這個士把道留住，又丟失了，白話和英文照這樣講；也可以說是道好像在，又好像不在。|As if there, as if gone. Usage: 亡 is "lost, not there", not "to die"; the dictionary reads it ㄨㄤˊ in this phrase. The subject is left out: with Heshang Gong it is the man who keeps the Way and loses it again, and so our translations; it can also be the Way that seems there and not there.
+N: 若存若亡|ㄖㄨㄛˋ ㄘㄨㄣˊ ㄖㄨㄛˋ ㄨㄤˊ|好像在，又好像不在，教育部解作「似有若無」。「亡」是失去、不在，不是死亡。教育部注音ㄨㄤˊ，本書照用。原文沒有寫出是誰存、誰亡：依河上公，是這個士把道留住，又丟失了，白話和英文照這樣講；也可以說是道好像在，又好像不在。|As if there, as if gone. Usage: 亡 is "lost, not there", not "to die"; the dictionary reads it ㄨㄤˊ in this phrase. The subject is left out: with Heshang Gong it is the man who keeps the Way and loses it again, and so this book's translations; it can also be the Way that seems there and not there.
 C: 河上公說中士聽了道「欣然而存之」，可是「退見財色榮譽，惑於情欲，而覆亡之也」：當下很歡喜，回頭看見錢財和名聲，又把它丟了。
 CE: Heshang Gong says that the middling man on hearing the Way "gladly keeps it", but "when he goes back and sees wealth, beauty, glory and fame, he is confused by his desires and loses it again". He is delighted at the time; then money and reputation catch his eye and it is gone.
 
@@ -50,7 +50,7 @@ N: 弗|ㄈㄨˊ|不。王弼等本作「不」。「弗」後面的動詞常常�
 N: 不足|ㄅㄨˋ ㄗㄨˊ|補字：據王弼本。跟下面的「以」連讀，「不足以」就是不夠格、不能夠。河上公、嚴遵、傅奕本也都是「不足以」，甲本全部殘缺。|Supplied from: the Wang Bi text. Goes with the next word: 不足以, "not enough to, not worthy to".
 N: 為道|ㄨㄟˊ ㄉㄠˋ|算是道、稱得上道。「為」讀ㄨㄟˊ，是。河上公：「不足以名為道」。|To be, to count as, the Way. Usage: 為 is read ㄨㄟˊ.
 K: 以。維基文庫和1980年釋文都有「以」。帛書照片上這裡是一個缺口，看不到這個字；今從兩種釋文，存疑。
-KE: Reading: 以. Both Wikisource and the 1980 edition have 以. The silk photograph shows only a hole here. We follow the two transcriptions; uncertain.
+KE: Reading: 以. Both Wikisource and the 1980 edition have 以. The silk photograph shows only a hole here. This book follows the two transcriptions; uncertain.
 
 @p2
 T: 是以建言有之曰：/明道如費，/進道如退，/夷道如類。
@@ -93,7 +93,7 @@ Z: ㄐㄧㄢˋ ㄉㄜˊ ㄖㄨˊ ㄊㄡ ㄓˊ ㄓㄣ ㄖㄨㄛˋ ㄩˊ
 B: 建立起來的德好像在偷懶，質樸純真的好像會改變。
 E: Virtue well established seems to be idling; what is plain and true seems to waver.
 N: 揄|ㄊㄡ|通假：揄 → 偷。偷懶、苟且，不是偷東西。讀ㄊㄡ，不讀ㄩˊ。「揄」平常是牽引、揮動，跟偷懶無關；兩字都以「俞」為聲旁，所以借用。證據：王弼、河上公、嚴遵本都作「偷」，2014年的整理者也讀作「偷」；傅奕本作「媮」，「媮」也有苟且的意思。甲本全部殘缺。教育部「偷」有「苟且敷衍」一義，「揄」沒有這個用法。|Loan character: 揄 → 偷. Slack, getting by; not "to steal". Read ㄊㄡ, not ㄩˊ. Usage: 揄 "to pull, to wave" shares the phonetic part 俞 with 偷. The Wang Bi, Heshang Gong and Yan Zun texts have 偷, and the editors of 2014 read it so; Fu Yi's text has 媮, which can also mean "careless, getting by". Copy A is lost here. The dictionary does not list this use of 揄.
-N: 真若渝|ㄓㄣ ㄖㄨㄛˋ ㄩˊ|補字：據王弼本。乙本這裡殘缺三個字，甲本也全部殘缺。2014年的整理者看見最後一個字還剩右下角兩筆，應當含有「俞」，但不能肯定就是「渝」。乙本在這一章凡是王弼作「若」的比喻句都寫「如」，所以原來可能是「真如渝」，意思一樣。傅奕本「渝」作「輸」。清末民初的劉師培和現代學者朱謙之認為「真」是「惪」（「德」的古字）的錯字，原來是「質德」，跟上文的「廣德」、「建德」一律；各本都作「真」。郭店竹簡這幾個字寫作「貞女愉」：「貞」，1998年的整理者讀作「真」，現代學者魏啟鵬則照「貞」字講；「女」就是「如」，不作「若」（據2011年《郭店楚墓竹書》整理本）。本書不改。|Supplied from: the Wang Bi text. "…and true seems to change". Usage: the editors of 2014 see two strokes of the last character, which must have contained 俞 but was not certainly 渝. Where Wang Bi has 若 in these comparisons copy B writes 如, so it may well have had 真如渝, with the same meaning. Fu Yi's text has 輸 for 渝. Liu Shipei (late Qing to early Republic) and the modern scholar Zhu Qianzhi think 真 is a slip for 惪, an old form of 德 "virtue", in line with the phrases before it; all our texts have 真. The Guodian bamboo text writes 貞女愉: its first editors (1998) read 貞 as 真, while the modern scholar Wei Qipeng keeps 貞; 女 is 如, not 若 (see the 2011 edition of the Guodian bamboo slips). We keep 真.
+N: 真若渝|ㄓㄣ ㄖㄨㄛˋ ㄩˊ|補字：據王弼本。乙本這裡殘缺三個字，甲本也全部殘缺。2014年的整理者看見最後一個字還剩右下角兩筆，應當含有「俞」，但不能肯定就是「渝」。乙本在這一章凡是王弼作「若」的比喻句都寫「如」，所以原來可能是「真如渝」，意思一樣。傅奕本「渝」作「輸」。清末民初的劉師培和現代學者朱謙之認為「真」是「惪」（「德」的古字）的錯字，原來是「質德」，跟上文的「廣德」、「建德」一律；各本都作「真」。郭店竹簡這幾個字寫作「貞女愉」：「貞」，1998年的整理者讀作「真」，現代學者魏啟鵬則照「貞」字講；「女」就是「如」，不作「若」（據2011年《郭店楚墓竹書》整理本）。本書不改。|Supplied from: the Wang Bi text. "…and true seems to change". Usage: the editors of 2014 see two strokes of the last character, which must have contained 俞 but was not certainly 渝. Where Wang Bi has 若 in these comparisons copy B writes 如, so it may well have had 真如渝, with the same meaning. Fu Yi's text has 輸 for 渝. Liu Shipei (late Qing to early Republic) and the modern scholar Zhu Qianzhi think 真 is a slip for 惪, an old form of 德 "virtue", in line with the phrases before it; all the texts consulted have 真. The Guodian bamboo text writes 貞女愉: its first editors (1998) read 貞 as 真, while the modern scholar Wei Qipeng keeps 貞; 女 is 如, not 若 (see the 2011 edition of the Guodian bamboo slips). This book keeps 真.
 N: 建|ㄐㄧㄢˋ|或通假：建 → 健。建立。本書照本字講。清代俞樾認為應讀作「健」，剛健、強健，兩字同音，「健」以「建」為聲旁，見爭議說明。|Possible loan: 建 → 健. To establish. Usage: this book takes it as written. Yu Yue (Qing) reads it as 健 "vigorous": see the dispute note.
 N: 質|ㄓˊ|質樸、樸實。「質」字照片上只剩殘筆，據維基文庫和1980年兩種釋文，和各本相合。|Plain, unadorned. Usage: only traces of the character remain on the silk; the reading agrees with the other texts.
 N: 渝|ㄩˊ|改變，如成語「始終不渝」。王弼：「質真者，不矜其真，故渝。」不誇耀自己的真，所以看起來像會變。河上公說是顏色變淺：「若五色有渝淺不明也」。|To change. Usage: Wang Bi: one who does not boast of being true looks changeable. Heshang Gong: like colors that have faded and are no longer clear.
@@ -110,7 +110,7 @@ DE: Yan Zun says "established virtue seems idle, and there is nothing it does no
 DE: Yu Yue (Qing) reads 建 as 健 "vigorous": vigorous virtue seems lazy, which makes a pair of opposites like the lines above; the modern scholar Gao Heng agrees, but takes 偷 as "weak": strong virtue that seems weak.
 DE: Copy B writes 建, and 揄 as a loan for 偷. This book takes 建 as written and 偷 as "slack, idling", following Wang Bi for the general sense. But Wang Bi and Heshang Gong both speak of a person who establishes virtue; this book reads 建德 like 上德 and 廣德, as virtue that is established.
 K: 揄。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。2014年整理本讀作「偷」。
-KE: Reading: 揄. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. We print it. The 2014 edition takes it as 偷.
+KE: Reading: 揄. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. This book prints it. The 2014 edition takes it as 偷.
 
 @p3
 T: 大方无禺，/大器免成，
@@ -158,7 +158,7 @@ DE: This book prints the silk text in both places. In the translations 天象 is
 C: 王弼：「有聲則有分，有分則不宮而商矣，分則不能統眾」。發出一個音，就只是這個音，不能同時是別的音；能包含一切聲音的，反而聽不見。
 CE: Wang Bi: "Where there is sound there is division; where there is division, if it is not the note gong it is the note shang; and what is divided cannot hold the many together." Once a note sounds it is that note and no other; what can hold all sounds is not itself heard.
 K: 段。維基文庫和1980年整理本都作「褒」；2014年整理本作「段」，當作「殷」的誤字。照片上只剩殘筆，看不準。今從2014年整理本。
-KE: Reading: 段. Wikisource and the 1980 edition have 褒; the 2014 edition has 段, taken as a slip for 殷. Only traces show on the photograph. We follow the 2014 edition.
+KE: Reading: 段. Wikisource and the 1980 edition have 褒; the 2014 edition has 段, taken as a slip for 殷. Only traces show on the photograph. This book follows the 2014 edition.
 
 ---
 T: 夫唯道，/善始且善成。
@@ -166,7 +166,7 @@ Z: ㄈㄨˊ ㄨㄟˊ ㄉㄠˋ ㄕㄢˋ ㄕˇ ㄑㄧㄝˇ ㄕㄢˋ ㄔㄥˊ
 B: 只有道，善於開始，也善於完成。
 E: The Way alone: skilled at starting things, and skilled at finishing them too.
 N: 夫唯|ㄈㄨˊ ㄨㄟˊ|只有、正是。「夫」放在句首，讀ㄈㄨˊ。|It is only. Usage: 夫, read ㄈㄨˊ, is an opening particle.
-N: 善|ㄕㄢˋ|善於、擅長，不是善良。後面的「始」和「成」都是動詞：開始、完成；開始什麼、完成什麼，原文沒有說，這裡理解為萬物。|To be good at. Usage: here not "kind, virtuous". 始 "to begin" and 成 "to complete" are verbs after it; no object is stated; here we understand the ten thousand things.
+N: 善|ㄕㄢˋ|善於、擅長，不是善良。後面的「始」和「成」都是動詞：開始、完成；開始什麼、完成什麼，原文沒有說，這裡理解為萬物。|To be good at. Usage: here not "kind, virtuous". 始 "to begin" and 成 "to complete" are verbs after it; no object is stated; understood here as the ten thousand things.
 N: 且|ㄑㄧㄝˇ|而且，連接「善始」和「善成」。|And also.
 D: 道是「善始」還是「善貸」？帛書乙本作「善始且善成」，王弼、河上公、嚴遵、傅奕本作「善貸且成」；甲本只剩「道善」兩個字。
 D: 照「善始」，講的是道有始有終：萬物由它開始，也由它完成。現代學者于省吾指出敦煌的一種抄本也作「始」，是「貸」的聲音轉變，並把「善始且成」解作善始善終。王弼的注最後說「故曰善成」，正好和帛書的「善成」兩字相同。

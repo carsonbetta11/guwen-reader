@@ -21,9 +21,9 @@ DE: Wang Bi takes it as the opposite side: "the high takes the low as its founda
 DE: Heshang Gong takes it as the root: "反 is the root. The root is that by which the Way moves; its movement gives birth to the ten thousand things, and whoever turns his back on it perishes."
 DE: Others read it as 返, to return. The modern scholar Zhang Xianglong holds that 反 means both standing opposed and going back to the first state. The Guodian bamboo text writes 返 here, but the modern scholar Li Ling still reads it as 反 (both in the 2011 edition of the Guodian bamboo slips).
 DE: These do not wholly exclude one another: at the end of this same chapter Wang Bi says "if one wishes to keep whole what is there, one must go back to what is not there", and there 反 does mean "go back".
-DE: Our 白話 follows Wang Bi's note on this line and takes the sense "the opposite".
+DE: The 白話 here follows Wang Bi's note on this line and takes the sense "the opposite".
 C: 帛書把這一章放在第四十一章後面、第四十二章前面。上一章列舉「明道如費，進道如退」等等，都是看起來相反的例子；這一章接著說「反也者，道之動也」，好像在作總結，再下去就是「道生一」。照帛書的次序讀，前後接得很緊。這是本書的觀察，不是早期注家的說法。
-CE: On the silk this chapter stands after chapter 41 and before chapter 42. The chapter before it lists cases of things that look like their opposites, "the lit way looks murky, the advancing way looks like retreat"; this one goes on, "going over to the opposite: that is the motion of the Way", as if to sum up, and next comes "the Way gives birth to the One". Read in the silk order, the three run closely together. This is our own observation, not something the early commentators say.
+CE: On the silk this chapter stands after chapter 41 and before chapter 42. The chapter before it lists cases of things that look like their opposites, "the lit way looks murky, the advancing way looks like retreat"; this one goes on, "going over to the opposite: that is the motion of the Way", as if to sum up, and next comes "the Way gives birth to the One". Read in the silk order, the three run closely together. This is an observation of this book's own, not something the early commentators say.
 
 ---
 T: 〔弱也〕者，=道之用也。
@@ -57,4 +57,4 @@ DE: According to the 2011 edition of the Guodian bamboo slips, that text has the
 DE: The modern scholar Zhang Xianglong surveys the opinions: Li Ling and others also think that the Guodian scribe left out a second 有 (or the repeat mark), while Chen Guying and others accept the Guodian text as it is; Zhang himself thinks that the second 有 was added later. The modern scholar Lin Jiande holds that the two statements differ only in emphasis.
 DE: Copy B has the repeat mark, so it has 有 twice, and traces of the 生 after it can still be seen. This book follows copy B and takes the line as two steps.
 K: 生。維基文庫沒有這個字，作「有﹦於無」；1980年整理本當作缺字補出；2014年整理本指出圖版上還看得見這個字上部的殘筆。今照印。
-KE: Reading: 生. Wikisource lacks the character; the 1980 edition supplies it as lost; the 2014 edition points out that traces of its upper part can be seen on the plate. We print it.
+KE: Reading: 生. Wikisource lacks the character; the 1980 edition supplies it as lost; the 2014 edition points out that traces of its upper part can be seen on the plate. This book prints it.

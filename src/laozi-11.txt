@@ -39,7 +39,7 @@ N: 埴器|ㄓˊ ㄑㄧˋ|陶土做的器皿。甲本也作「埴器」；王弼�
 D: 停頓的問題跟第一句一樣，各家的理由見那裡。在「无」後面停，是空無的地方才有陶器的用處（2014年整理本）；在「有」後面停，是「无有」的地方就是陶器的用處（1980年整理本）。本書跟第一句一致，依第一種。
 DE: The question of where to pause is the same as in the first sentence; see there for the reasons on each side. With a pause after 无, where there is nothing, there is the use of the clay vessel (the 2014 edition). With a pause after 有, right at its 无有, "what is not there", is the use of the clay vessel (the 1980 edition). This book takes the first, as in the first sentence.
 K: 𡑋。維基文庫作「然」；1980年和2014年整理本都作「𡑋」（土旁加「然」），讀作「埏」。帛書這裡有破損，左邊在照片上不能確定。今從兩種整理本，存疑。
-KE: Reading: 𡑋. Wikisource has 然; the 1980 and 2014 editions both have 𡑋, 土 "earth" with 然, and read it as 埏. The silk is damaged here and the left side is uncertain on the photograph. We follow the two editions and mark the form uncertain.
+KE: Reading: 𡑋. Wikisource has 然; the 1980 and 2014 editions both have 𡑋, 土 "earth" with 然, and read it as 埏. The silk is damaged here and the left side is uncertain on the photograph. This book follows the two editions and marks the form uncertain.
 
 ---
 T: 鑿戶牖，/當亓无，~有室之用也。

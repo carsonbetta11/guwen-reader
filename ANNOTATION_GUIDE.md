@@ -200,6 +200,8 @@ Decide 通假 or 古今字 by whether the SENSE is related, not by whether the s
 
 **Check:** `python3 -I src/check_loans.py site/chapters` must report 0 problems; look by hand at the unlabelled occurrences it lists. Counts after this pass (labels): 逍遙遊 58, 齊物論 130, 養生主 24, 人間世 97; 309 in all (通假 134, 或通假 97, 古今字 40, 異體字 38).
 
+**No "we" in the notes (Chris, 2027-01-01).** No "we", "our" or "us" for the editor, and no 我們, in any note of either book (爭議, 字詞, 注疏, 校字). Chris has not reviewed everything and does not want to stake a claim. Write "This book follows Guo Xiang", "The 白話 here follows …", 本書, or a neutral phrase. A suggestion that no commentator makes is still marked as this book's own, and worded no more firmly than the evidence allows. Quotations, commentators speaking, translations and dictionary senses of 我 are not affected.
+
 ## 6. When a sentence is "disputed"
 
 Mark `disputed: true` only when the traditional commentaries (郭象, 成玄英, the readings 陸德明 collects in 釋文: 司馬彪, 崔譔, 向秀, 李頤, 簡文帝, 支遁 …) or the textual tradition genuinely disagree about meaning, sentence division, identity of a referent, or the wording of the text, in a way that changes what the sentence says. Do not mark sentences that are merely hard, or where commentators only add detail that does not conflict.

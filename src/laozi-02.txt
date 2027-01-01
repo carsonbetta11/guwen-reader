@@ -38,18 +38,18 @@ N: 音聲|ㄧㄣ ㄕㄥ|「音」是有組織的樂音，「聲」是單純的�
 N: 和|ㄏㄜˋ|應和，這邊一唱，那邊跟著響。讀ㄏㄜˋ，不讀ㄏㄜˊ。《說文》：「和：相譍也」，「譍」就是「應」。河上公：「上唱下必和也。」|To answer, chime in with. Usage: read ㄏㄜˋ, not ㄏㄜˊ.
 N: 隋|ㄙㄨㄟˊ|通假：隋 → 隨。跟隨。「隋」本來是「裂肉也」（《說文》），後來是朝代名，和跟隨無關，借它的音。甲本也寫「隋」；王弼、河上公、傅奕本作「隨」。|Loan character: 隋 → 隨. To follow. Usage: borrowed for its sound. Copy A also has 隋, the received texts 隨.
 N: 先後|ㄒㄧㄢ ㄏㄡˋ|在先的和在後的。王弼、河上公、傅奕本作「前後」；郭店竹簡也作「先後」（據2011年《郭店楚墓竹書》整理本）。|First and last. Usage: the received texts have 前後; the Guodian bamboo text, like the silk, has 先後 (2011 edition).
-N: 恆也|ㄏㄥˊ ㄧㄝˇ|永遠這樣。這裡理解為總結六行，不只說最後一行。甲本也有這兩個字，王弼、河上公、傅奕本和郭店竹簡沒有（郭店據2011年《郭店楚墓竹書》整理本）。2014年的整理者認為原來就有，因為沒有它，句子就不完整。|It is always so. Usage: we take it as closing all six lines, not only the last. Copy A has it too; the received texts and the Guodian bamboo text (2011 edition) do not. The editors of 2014 think it original, because without it the sentence is left unfinished.
+N: 恆也|ㄏㄥˊ ㄧㄝˇ|永遠這樣。這裡理解為總結六行，不只說最後一行。甲本也有這兩個字，王弼、河上公、傅奕本和郭店竹簡沒有（郭店據2011年《郭店楚墓竹書》整理本）。2014年的整理者認為原來就有，因為沒有它，句子就不完整。|It is always so. Usage: this book takes it as closing all six lines, not only the last. Copy A has it too; the received texts and the Guodian bamboo text (2011 edition) do not. The editors of 2014 think it original, because without it the sentence is left unfinished.
 C: 王弼說這六對是「不可偏舉之明數也」，都不能只舉出一邊。河上公卻講成人的作為。前四對是「見有而為無也」、「見難而為易也」這一類，看見有，卻做得像沒有；看見難，卻從容易的地方做。後兩對是上下的關係：「上唱下必和也」、「上行下必隨也」。
 CE: Wang Bi says that these six show "plainly that one side cannot be put forward alone". Heshang Gong takes them as things people do. The first four are of the kind "seeing there is, one acts as if there were not", "seeing the hard, one does the easy". The last two are about those above and those below: "when those above sing, those below are sure to join in"; "when those above go, those below are sure to follow".
 D: 高和低怎麼樣？帛書是「相盈」，傳世本是「相傾」。
 D: 王弼、河上公、傅奕本都作「傾」。陸德明說是「高下不正貌」，一高一低，就不平正。唐代李榮說「傾，危也」，高的靠低的做基礎，彼此牽動，就會有危險。
 D: 帛書兩本作「盈」，郭店竹簡也是（據2011年《郭店楚墓竹書》整理本）。1980年的整理者認為，「傾」是為了避漢惠帝劉盈的名字而改的；又認為「盈」是借字，應讀作「呈」，顯現：有高才顯出低來。據2014年整理本的介紹，研究郭店竹簡的學者也有這樣讀的。這樣講，跟上一行「相刑（形）」意思很近。
-D: 照本字讀，「盈」是滿：低處由高處來填滿。這是本書自己的理解，我們查過的注家都沒有這樣說。
+D: 照本字讀，「盈」是滿：低處由高處來填滿。這是本書自己的理解，本書查過的注家都沒有這樣說。
 D: 本書照帛書的字，譯作「充滿」。
 DE: What do high and low do to each other? The silk has 盈 "fill", the received texts have 傾 "lean".
 DE: The Wang Bi, Heshang Gong and Fu Yi texts all have 傾. Lu Deming explains it as "high and low, not level". Li Rong (Tang): "傾 is danger": the high rests on the low, each pulls at the other, and so there is danger.
 DE: Both silk copies have 盈, and so has the Guodian bamboo text (2011 edition). The editors of 1980 think that 傾 was put in to avoid the name of Emperor Hui of Han, Liu Ying (劉盈); they also think that 盈 is a loan, to be read 呈 "to show": only with the high does the low show. According to the notes of the 2014 edition, some scholars of the Guodian text read it so too. The sense is then very close to "give each other shape" in the line before.
-DE: Read as written, 盈 is "full": the low is filled from the high. This is our own understanding; none of the commentators we consulted say it.
+DE: Read as written, 盈 is "full": the low is filled from the high. This is a suggestion of this book's own; none of the commentators consulted for it say this.
 DE: This book keeps to the character on the silk and translates "fill".
 
 @p2
@@ -70,7 +70,7 @@ Z: ㄨㄢˋ ㄨˋ ㄗㄨㄛˋ ㄦˊ ㄈㄨˊ ㄕˇ ㄨㄟˊ ㄦˊ ㄈㄨˊ ㄕˋ
 B: 萬物興起，聖人不去發動它們；聖人有所作為，卻不仗恃；成就了功業，卻不居功。
 E: The ten thousand things rise up, and the sage does not start them; the sage acts and does not lean on it, brings the work to completion and does not settle down in it.
 N: 昔|ㄗㄨㄛˋ|通假：昔 → 作。興起、生長起來。讀ㄗㄨㄛˋ，不讀ㄒㄧˊ。「昔」平常是從前，和興起無關，是借音。《說文》：「作：起也。」王弼、河上公、傅奕本都作「作」，兩種整理本也讀作「作」。第五十章的「昔」讀作「措」，是另一個詞。|Loan character: 昔 → 作. To rise up, spring to life; read ㄗㄨㄛˋ, not ㄒㄧˊ. Usage: 昔 "former times" is borrowed for its sound. The received texts have 作, and both modern editions read it so. In chapter 50 昔 stands for another word, 措.
-N: 弗|ㄈㄨˊ|不。「弗」後面的動詞常省去賓語：不發動它們、不仗恃它、不居它。三行的主語沒有全寫出來：先是「萬物」，從「弗始」起，本書理解為上一句的聖人。河上公在「為而不恃」這一行說的卻是道：「道所施為，不恃望其報也」。王弼、河上公本前兩行作「不」。|Not. Usage: 弗 often implies an object left out: does not start them, lean on it, settle in it. The subject is first the ten thousand things; from 弗始 on we take it to be the sage of the sentence before. For 為而不恃 Heshang Gong takes it to be the Way, which acts and does not count on being repaid. The Wang Bi and Heshang Gong texts have 不 in the first two lines.
+N: 弗|ㄈㄨˊ|不。「弗」後面的動詞常省去賓語：不發動它們、不仗恃它、不居它。三行的主語沒有全寫出來：先是「萬物」，從「弗始」起，本書理解為上一句的聖人。河上公在「為而不恃」這一行說的卻是道：「道所施為，不恃望其報也」。王弼、河上公本前兩行作「不」。|Not. Usage: 弗 often implies an object left out: does not start them, lean on it, settle in it. The subject is first the ten thousand things; from 弗始 on this book takes it to be the sage of the sentence before. For 為而不恃 Heshang Gong takes it to be the Way, which acts and does not count on being repaid. The Wang Bi and Heshang Gong texts have 不 in the first two lines.
 N: 始|ㄕˇ|開始，這裡是動詞，使它開始、帶頭發動。王弼、河上公本作「辭」，見爭議說明。|To start, set going; a verb here. Usage: the Wang Bi and Heshang Gong texts have 辭; see the dispute note.
 N: 侍|ㄕˋ|通假：侍 → 恃。依靠、仗恃。「侍」平常是伺候人，和仗恃無關；兩個字都以「寺」為聲旁，讀音相同。《說文》：「恃：賴也。」王弼、河上公、傅奕本作「恃」。甲本寫「志」，郭店竹簡也是（據2011年《郭店楚墓竹書》整理本），整理者也讀作「恃」。|Loan character: 侍 → 恃. To lean on, presume on. Usage: 侍 "to wait upon" and 恃 share the phonetic part 寺. The received texts have 恃. Copy A and the Guodian bamboo text (2011 edition) write 志, which is also read as 恃.
 N: 居|ㄐㄩ|停留、占住；「弗居」是不居功。河上公：「功成事就，退避不居其位。」第七十七章也有「成功而弗居也」。|To settle in, take one's place in. Usage: 弗居 is not to claim the credit or the place that goes with it. The same words stand in chapter 77.

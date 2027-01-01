@@ -194,7 +194,7 @@
      "zhuyin": "ㄦˊ ㄍㄨㄥ ㄐㄧㄢ ㄑㄧㄤˊ ㄓㄜˇ ㄇㄛˋ ㄓ ㄋㄥˊ ㄒㄧㄢ ㄧㄝˇ",
      "pinyin": "ér gōng jiān qiáng zhě mò zhī néng xiān yě",
      "gloss": "補字：據甲本。甲本只剩「堅強者莫之能」和「也」，「而攻」據王弼本，「先」據傅奕本。王弼本「先」作「勝」，字數一樣；但是乙本下面說「以亓无以易之也」，和傅奕本的「以其無以易之也」相合，王弼本只作「其無以易之」，所以用傅奕本。王弼、河上公、嚴遵、傅奕本句末都沒有「也」；補上「也」以後，比乙本的空隙多一個字，乙本可能沒有這個字，本書仍照規則補。",
-     "gloss_en": "Supplied from: silk copy A. \"Yet for attacking the hard and strong nothing can go ahead of it.\" Usage: copy A keeps only 堅強者莫之能 and 也; 而攻 comes from the Wang Bi text and 先 from the Fu Yi text. Wang Bi has 勝 \"overcome\" for 先, which would fit the gap as well, but the words that follow in copy B, 以亓无以易之也, agree with Fu Yi (以其無以易之也) and not with Wang Bi (其無以易之). With 也, which the received texts lack, the fill is one character longer than the gap, so copy B may not have had it; we still supply it by our rule."
+     "gloss_en": "Supplied from: silk copy A. \"Yet for attacking the hard and strong nothing can go ahead of it.\" Usage: copy A keeps only 堅強者莫之能 and 也; 而攻 comes from the Wang Bi text and 先 from the Fu Yi text. Wang Bi has 勝 \"overcome\" for 先, which would fit the gap as well, but the words that follow in copy B, 以亓无以易之也, agree with Fu Yi (以其無以易之也) and not with Wang Bi (其無以易之). With 也, which the received texts lack, the fill is one character longer than the gap, so copy B may not have had it; this book still supplies it by its rule."
     },
     {
      "term": "攻",
@@ -460,7 +460,7 @@
    "commentary": "為什麼人人知道，卻沒有人做得到？河上公說因為人「恥謙卑，好強梁」，覺得謙卑丟臉，喜歡逞強。《淮南子．道應》用越王勾踐來說明：他戰敗以後向吳王「請身爲臣，妻爲妾」，最後反而擒住了對方，稱霸中原；書中接著就引這幾句。",
    "commentary_en": "Why does everyone know it, and no one live by it? Heshang Gong: because people \"are ashamed of being humble and are fond of throwing their strength about\". The Huainanzi, \"Responses of the Way\", tells of King Goujian of Yue: defeated, he \"asked to become a servant himself, with his wife as a bondmaid\" to Wu, and in the end it was he who captured his enemy and led the states. The book then quotes these lines.",
    "textual_note": "莫（「而」後面）。維基文庫和1980年整理本留作缺文；2014年整理本據圖版上的殘筆讀出「莫」。今從2014年整理本。",
-   "textual_note_en": "Reading: 莫 (after 而). Wikisource and the 1980 edition treat it as lost; the 2014 edition reads 莫 from the strokes left on the plate. We follow the 2014 edition."
+   "textual_note_en": "Reading: 莫 (after 而). Wikisource and the 1980 edition treat it as lost; the 2014 edition reads 莫 from the strokes left on the plate. This book follows the 2014 edition."
   },
   {
    "id": "laozi78-003",
@@ -729,7 +729,7 @@
    "commentary": "《淮南子．道應》各用一個故事來講這兩句。晉國攻打楚國，楚莊王說「是孤之過也」，大臣也搶著說是自己的罪；晉軍聽到君臣爭著認錯，連夜退兵。宋景公時出現凶兆，子韋說災禍可以轉移給宰相、人民或收成，景公都不肯，說「寧獨死耳」，寧可自己一個人死。",
    "commentary_en": "The Huainanzi, \"Responses of the Way\", has a story for each half. When Jin attacked Chu, King Zhuang of Chu said \"this is my fault\", and his ministers hurried to say that the guilt was theirs; hearing ruler and ministers compete for the blame, the army of Jin went home that same night. When an evil sign appeared in the time of Duke Jing of Song, Ziwei told him that the calamity could be passed on to his chief minister, to the people or to the harvest. The duke refused each time: \"I would rather die alone.\"",
    "textual_note": "訽。維基文庫作「詬」；1980年和2014年兩種整理本都作「訽」，讀作「詬」。今從兩種整理本。",
-   "textual_note_en": "Reading: 訽. Wikisource has 詬; the 1980 and 2014 editions both have 訽, read as 詬. We follow the two editions."
+   "textual_note_en": "Reading: 訽. Wikisource has 詬; the 1980 and 2014 editions both have 訽, read as 詬. This book follows the two editions."
   },
   {
    "id": "laozi78-004",

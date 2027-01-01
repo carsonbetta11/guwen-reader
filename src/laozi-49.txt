@@ -25,7 +25,7 @@ DE: The three characters are clear in copy B, and this book follows them.
 C: 王弼只用了四個字：「動常因也」，一舉一動總是順著百姓。河上公：「百姓心之所便，聖人因而從之」，百姓心裡覺得方便的，聖人就跟著做。
 CE: Wang Bi needs only four characters: "in every movement always going along". Heshang Gong: "What the people in their minds find convenient, the sage goes along with and follows."
 K: 𦔻。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。2014年整理本讀作「聖」。
-KE: Reading: 𦔻. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. We print it. The 2014 edition takes it as 聖.
+KE: Reading: 𦔻. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. This book prints it. The 2014 edition takes it as 聖.
 
 @p2
 T: 善〔者善之，/不善者亦善之〕，/德善也。
@@ -45,9 +45,9 @@ DE: There are two questions: does 善之 mean "treat them well" or "make them go
 DE: First, 善之. Wang Bi says "if each is taken according to their use, goodness is not lost", and again "no one is cast away": everyone is of some use and nobody is to be thrown out; the stress is on acceptance.
 DE: Heshang Gong separates the two kinds of people: with the good, the sage "goes along and treats them well"; with the rest it is transformation: "Even if there are some among the people who are not good, the sage transforms them and makes them good." Yan Zun too says that "the good reach great goodness, which deepens daily and grows bright", while the nature of the bad is changed.
 DE: Next, the word 德. A loose fragment of copy B has 德 here, and the next sentence clearly has 德信也. The Wang Bi and Heshang Gong texts also have 德 "virtue", which Heshang Gong explains as "the people are transformed by virtue"; Yan Zun's and Fu Yi's texts have 得, "and so goodness is obtained", and the editors of the 1980 edition of the silk read it that way too. The two words sound the same and are close in meaning; Wang Bi himself says in chapter 38 that "virtue is getting".
-DE: This book follows Wang Bi on 善之: good and not good alike are treated well and no one is thrown away. That 德善 is "the goodness of virtue" is our own literal reading; no early commentator spells it out. This book takes 德 as written, because when copy B means "to get" elsewhere it writes 得, as in "got the One" in chapter 39.
+DE: This book follows Wang Bi on 善之: good and not good alike are treated well and no one is thrown away. That 德善 is "the goodness of virtue" is this book's own literal reading; no early commentator spells it out. This book takes 德 as written, because when copy B means "to get" elsewhere it writes 得, as in "got the One" in chapter 39.
 K: 德。維基文庫和1980年整理本都當作缺字；2014年整理本據殘片讀出，是乙本自己的文字。今照印。1980年整理本據傅奕本等補作「得」。
-KE: Reading: 德. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from a loose fragment. We print it. The 1980 edition had supplied 得, after Fu Yi and others.
+KE: Reading: 德. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from a loose fragment. This book prints it. The 1980 edition had supplied 得, after Fu Yi and others.
 
 ---
 T: 信者信之，/不信者亦信之，/德信也。
@@ -81,7 +81,7 @@ D: 本書依王弼，在「焉」後面停頓。
 DE: There are two questions: what 歙歙 describes, and where the line divides.
 DE: First, 歙歙. Wang Bi says "the mind has nothing it is set on", no position fixed beforehand.
 DE: Heshang Gong's text has 怵怵 and explains "always fearful, and in wealth and rank not daring to be proud or lavish", that is, on guard and afraid. Yan Zun's text has 惵惵, which is also a word for being afraid; Lu Deming cites a Master Gu who likewise says "looking endangered and afraid".
-DE: Fu Yi's text has 殲梟焉, of which we can make no sense.
+DE: Fu Yi's text has 殲梟焉, which this book could not make sense of.
 DE: Next, the division. Yan Zun's 惵惵為天下渾心 can be read in one breath. Both silk copies have 焉 after the doubled word, and Wang Bi's note also says "toward all under heaven the sage is 歙歙焉" and "for all under heaven makes the mind cloudy", each with its own 焉. A pause can then come after 焉, and two things are said: the sage has no fixed views; and for the sake of all under heaven he or she does not draw lines too sharply. Wang Bi explains the second as "intending neither to favor nor to reject".
 DE: This book follows Wang Bi, with a pause after 焉.
 C: 河上公把「渾其心」講得很生動：「若愚闇不通也」，看起來像又笨又不明白。這是為了百姓才這樣，不是真的糊塗。
@@ -115,4 +115,4 @@ DE: This book follows the 焉 of the silk, and Heshang Gong for 咳.
 C: 王弼在這裡寫了一大段反對用聰明去監察百姓的話：「無所察焉，百姓何避，無所求焉，百姓何應，無避無應，則莫不用其情矣。」統治者不去查、不去要求，人民就不必躲、不必迎合，自然都拿出真心來。
 CE: Wang Bi has a long passage here against using cleverness to keep watch on the people: "If there is nothing the ruler pries into, what should the people avoid? If there is nothing the ruler demands, what should they respond to? With nothing to avoid and nothing to respond to, all will act from their true feelings." Do not spy and do not demand, and people need neither hide nor please.
 K: 人皆、之。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。
-KE: Readings: 人皆, 之. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from ink offset on a lining sheet. We print them.
+KE: Readings: 人皆, 之. Wikisource and the 1980 edition treat these as lost; the 2014 edition reads them in copy B itself, from ink offset on a lining sheet. This book prints them.

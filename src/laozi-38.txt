@@ -25,7 +25,7 @@ DE: Han Feizi ("Explaining Laozi") speaks of the spirit: "it means that his spir
 DE: Heshang Gong speaks of the ruler: "it means that he does not teach the people by means of virtue, but goes along with what is so of itself", and "his virtue is not seen"; with lower virtue, "his virtue can be seen and his merit can be praised".
 DE: Yan Zun is close to Heshang Gong: under the ruler of highest virtue, "all under heaven take him as king, and none see or hear of it", while under the ruler of lower virtue "some see and some hear". But he rates lower virtue highly too, only one step below the highest.
 DE: Wang Bi speaks of the attitude: "he does not treat his virtue as virtue, holds on to nothing and uses nothing"; lower virtue "seeks and so gets it, acts and so completes it", and "what is got by seeking is sure to be lost".
-DE: Our 白話 follows Wang Bi.
+DE: The 白話 here follows Wang Bi.
 
 ---
 @p2
@@ -59,7 +59,7 @@ B: 上等的仁有所作為，卻不為了什麼。
 E: Highest humaneness does something, yet for the sake of nothing.
 N: 仁|ㄖㄣˊ|對人的愛。韓非子：「仁者，謂其中心欣然愛人也」。|Humaneness, heartfelt love for others.
 N: 為之|ㄨㄟˊ ㄓ|去做、有所作為，和上一句的「无為」相對。「之」不指特定的事。後面的「而」是「卻」：有所作為，卻不為了什麼；下一句的「而」是「而且」。|To act, to do something, in contrast to 无為. Usage: 之 is a general object, "it". The 而 that follows is "yet" here, but "and" in the next sentence.
-N: 无以為|ㄨˊ ㄧˇ ㄨㄟˊ|異體字：无 → 無。不為了什麼。各家著重的地方不同。韓非子說是不求回報，愛人是「生心之所不能已也，非求其報也」；王弼說是不偏心：「愛之無所偏私」；河上公說是做成以後不執著：「功成事立，無以執為」。白話的「不為了什麼」最接近韓非子。|Variant form: 无 → 無. For the sake of nothing. Usage: Han Feizi: love that cannot help itself and seeks no return. Wang Bi: love without partiality. Heshang Gong: not holding on once the work is done. Our wording is closest to Han Feizi.
+N: 无以為|ㄨˊ ㄧˇ ㄨㄟˊ|異體字：无 → 無。不為了什麼。各家著重的地方不同。韓非子說是不求回報，愛人是「生心之所不能已也，非求其報也」；王弼說是不偏心：「愛之無所偏私」；河上公說是做成以後不執著：「功成事立，無以執為」。白話的「不為了什麼」最接近韓非子。|Variant form: 无 → 無. For the sake of nothing. Usage: Han Feizi: love that cannot help itself and seeks no return. Wang Bi: love without partiality. Heshang Gong: not holding on once the work is done. The wording here is closest to Han Feizi.
 C: 嚴遵形容上仁之君：「德流四海，有而不取。」仁比德低，是因為已經要動手去做；但它做了不求什麼，所以仍排在義和禮的前面。
 CE: Yan Zun on the ruler of highest humaneness: "His virtue flows to the four seas; he has, but does not take." Humaneness stands below virtue because it already has to act; but it asks for nothing in acting, so it still comes before rightness and ritual.
 
@@ -82,7 +82,7 @@ DE: For Han Feizi it is what is fitting: ruler and minister, father and son, fri
 DE: For Wang Bi it is taking sides: when love cannot reach everyone, people "are angry at the crooked and protect the straight, help that one and attack this one".
 DE: Heshang Gong makes it self-interest: "he acts for himself, kills people to build up his awe, and harms those below to provide for himself".
 DE: Yan Zun says that the ruler of highest rightness "loves to undertake great works, so as to build a great name", and praises that ruler as "awesome but not violent, gentle but not lax", with none of Heshang Gong's blame.
-DE: Our 白話 says only "for something" and does not decide between them. In context, rightness stands one step below humaneness because it acts for a reason.
+DE: The 白話 here says only "for something" and does not decide between them. In context, rightness stands one step below humaneness because it acts for a reason.
 K: 義。維基文庫作「○」（塗去的字），1980年釋文作「德」，注明是「義」的錯字。帛書照片上是「德」字，上面塗了紅色；今據甲本補「義」。
 KE: Reading: 義. Wikisource has ○ (a cancelled character); the 1980 edition has 德, marked as a slip for 義. The silk photograph shows 德 smeared with red. 義 is supplied from copy A.
 
@@ -103,7 +103,7 @@ DE: The commentators disagree about the one who bares his arms.
 DE: Han Feizi, whose text has 仍, sees something good: ordinary people are sometimes keen and sometimes slack about ritual and cannot respond, yet "the sage goes back to being reverent, and the ritual he performs with hands and feet does not slacken"; for him 仍 means to carry on as before.
 DE: Heshang Gong sees something bad: "it means that ritual is so fussy and manifold that no one can respond; those above and those below quarrel angrily, and so they bare their arms and pull at one another".
 DE: Wang Bi goes the same way: ritual expects a return, and when one side does not answer, "anger arises there". Yan Zun too says "he bares his arms and holds the jade tablet straight, and the gentlemen do not come"; the trouble is "that the words are rich and the looks are fine, but a sincere heart is not given".
-DE: This book takes only the sense "pull" from Heshang Gong, because that fits the later phrase "where disorder starts". He has both sides pulling at each other, while in our translation highest ritual is the one that pulls.
+DE: This book takes only the sense "pull" from Heshang Gong, because that fits the later phrase "where disorder starts". He has both sides pulling at each other, while in the translation here highest ritual is the one that pulls.
 
 ---
 @p3
@@ -122,7 +122,7 @@ DE: When the Way is lost, is virtue lost with it, or does virtue take its place?
 DE: Han Feizi quotes the line with four more characters 失: "lose the Way, and after that virtue is lost; lose virtue, and after that humaneness is lost; lose humaneness, and after that rightness is lost; lose rightness, and after that ritual is lost." For him the Way is the root, "virtue is the achievement of the Way", "humaneness is the radiance of virtue", each growing out of the one before, so when the root is lost the rest are lost one by one.
 DE: Both silk copies (the last clause is damaged in copy A), Wang Bi, Heshang Gong and Fu Yi's text lack the second 失, and the sense becomes: when one is lost, the next steps in to take its place. Heshang Gong: "it means that when the Way declines, the transforming work of virtue is born." Yan Zun also says "the Way is lost and virtue comes next; virtue is lost and humaneness comes next".
 DE: Copy A has an extra 失道 at the start (失道失道矣而后德), perhaps repeated by mistake in copying.
-DE: Our 白話 follows the silk text, without the second 失.
+DE: The 白話 here follows the silk text, without the second 失.
 C: 王弼：「不能無為而貴博施，不能博施而貴正直，不能正直而貴飾敬」。做不到上一層，就轉而看重下一層；一層一層，離根本越來越遠。
 CE: Wang Bi: "Unable to practice non-action, they prize giving widely; unable to give widely, they prize being upright and straight; unable to be upright and straight, they prize adorned respect." Whoever cannot manage one level turns to valuing the next one down, and each step is further from the root.
 
@@ -160,7 +160,7 @@ DE: Yan Zun also takes it as foreseeing: "to know coming events in advance, so a
 DE: For Heshang Gong it is pretending to know: "not to know and yet to say one knows is 前識."
 DE: For Wang Bi it is knowing before other people do: "to know ahead of others", that is, "using up one's cleverness to be first in knowing"; the more one manages things by cleverness, the more tangled they get.
 DE: On 愚, the modern scholar He Zeheng adopts the opinion of Yi Shunding (Qing) that 愚 "folly" is a loan for 遇, meaning "crooked and false", so that the line would say "where falsehood starts".
-DE: Our 白話 follows Han Feizi, and takes 愚 as written.
+DE: The 白話 here follows Han Feizi, and takes 愚 as written.
 
 ---
 @p5
@@ -178,7 +178,7 @@ N: 華|ㄏㄨㄚ|古今字：華 → 花。花朵，比喻好看的外表，指�
 C: 韓非子說，居厚不居薄就是「行情實而去禮貌也」：照真實的感情去做，不靠外表的禮數。河上公說，處厚是「處身於敦樸」，處實是「處忠信也」。
 CE: Han Feizi says that to dwell in the thick and not the thin is "to act on true feeling and do away with ritual show". Heshang Gong says that to dwell in the thick is "to place oneself in what is honest and plain", and that to dwell in the fruit is "to dwell in loyalty and trust".
 K: 亓厚不。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。甲本這裡多一個「而」字。
-KE: Reading: 亓厚不. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. We print it. Copy A has one more character here, 而.
+KE: Reading: 亓厚不. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. This book prints it. Copy A has one more character here, 而.
 
 ---
 T: 故去罷而取此。

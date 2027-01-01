@@ -26,7 +26,7 @@ T: 亓〔事好還〕。
 Z: ㄑㄧˊ ㄕˋ ㄏㄠˋ ㄏㄨㄢˊ
 B: 這種事往往會還報回來。
 E: That kind of work is given to coming home again.
-N: 亓|ㄑㄧˊ|異體字：亓 → 其。那、這種，這裡理解為上面說的以兵逞強。|Variant form: 亓 → 其. That; here we understand "using arms to play the strong one".
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。那、這種，這裡理解為上面說的以兵逞強。|Variant form: 亓 → 其. That; understood here as "using arms to play the strong one".
 N: 事好還|ㄕˋ ㄏㄠˋ ㄏㄨㄢˊ|補字：據王弼本。甲本這裡也殘缺。「好」是喜愛，引申為常常會，讀ㄏㄠˋ，不讀ㄏㄠˇ；陸德明音「呼報反」。「還」是回來、還報，本書照教育部讀ㄏㄨㄢˊ；陸德明音「旋」，讀ㄒㄩㄢˊ。據2011年《郭店楚墓竹書》整理本，郭店竹簡這裡沒有這一句，只在這一章的末尾有「其事好」，後面該是什麼字，還有不同意見。|Supplied from: the Wang Bi text. "…work is given to coming back". Usage: copy A is lost here too. 好 is "to be fond of, be apt to", read ㄏㄠˋ, not ㄏㄠˇ. 還 is "to come back, pay back", read here with the dictionary as ㄏㄨㄢˊ; Lu Deming gives ㄒㄩㄢˊ. The Guodian bamboo text does not have the sentence here; only at the end of the chapter does it have 其事好, and what should follow is not agreed (see the 2011 edition).
 D: 「其事好還」是誰「還」、還到哪裡？
 D: 還報到用兵的人身上：想爾注說「以兵定事，傷煞不應度，其殃禍反還人身及子孫」。李榮說用兵就互相侵伐，「一來一往，故曰好還也」。司馬光說「物極則反，故曰好還」。蘇轍說「其禍必還報之」。林希逸說「我以害人，人亦將以害我」。王安石說明處由人報復，暗處由天報復，並且拿下面的荊棘和荒年當作天的報復。
@@ -56,7 +56,7 @@ T: 善者~果而已矣，/毋以取強焉。
 Z: ㄕㄢˋ ㄓㄜˇ ㄍㄨㄛˇ ㄦˊ ㄧˇ ㄧˇ ㄨˊ ㄧˇ ㄑㄩˇ ㄑㄧㄤˊ ㄧㄢ
 B: 善於用兵的人，把事情辦成就罷了，不要拿它來取得強大。
 E: Those who are good with arms carry the thing through and leave it at that; let them not grasp at strength by it.
-N: 善者|ㄕㄢˋ ㄓㄜˇ|善於……的人，這裡理解為善於用兵的人。傅奕、想爾注本前面有「故」；王弼、河上公本作「善有果而已」。|Those who are good at …; here we understand "at using arms". Usage: the Fu Yi and Xiang'er texts have 故 before it; the Wang Bi and Heshang Gong texts have 善有果而已.
+N: 善者|ㄕㄢˋ ㄓㄜˇ|善於……的人，這裡理解為善於用兵的人。傅奕、想爾注本前面有「故」；王弼、河上公本作「善有果而已」。|Those who are good at …; understood here as "at using arms". Usage: the Fu Yi and Xiang'er texts have 故 before it; the Wang Bi and Heshang Gong texts have 善有果而已.
 N: 果|ㄍㄨㄛˇ|達成、辦成。王弼：「果猶濟也。」別的講法見爭議說明。|To carry through, bring to its result. Usage: so Wang Bi; for other views see the dispute note.
 N: 而已矣|ㄦˊ ㄧˇ ㄧˇ|罷了，到此為止。「已」本來是停止。|And that is all. Usage: 已 is literally "to stop".
 N: 毋以|ㄨˊ ㄧˇ|不要拿它來。「以」後面省去「之」，指用兵。王弼、河上公、傅奕本作「不敢以」，想爾注本作「不以」。|Do not use it to. Usage: the object of 以, the use of arms, is left out. The Wang Bi, Heshang Gong and Fu Yi texts have 不敢以 "does not dare to", the Xiang'er text 不以.

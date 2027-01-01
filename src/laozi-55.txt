@@ -29,7 +29,7 @@ N: 捕|ㄅㄨˇ|或通假：捕 → 搏。捉、獵取。甲本作「搏」（�
 C: 為什麼不受傷害？王弼：「赤子無求無欲，不犯眾物，故毒蟲之物無犯之人也。」他不去侵犯別的東西，別的東西也不侵犯他。河上公也說：「赤子不害於物，物亦不害之。」
 CE: Why is the child not harmed? Wang Bi: "The newborn child seeks nothing and desires nothing and does not offend against any of the many things, and so no poisonous creature offends against it." Heshang Gong too: "The newborn child does no harm to things, and things do no harm to it."
 K: 𧒒、癘。「𧒒」：維基文庫作「蜂」；2014年整理本作「𧒒」，1980年印的也是一個罕見字形，帛書照片和「𧒒」相合。「癘」：維基文庫和1980年整理本作「癘」；2014年整理本印的字形，「疒」裡面是「萬」和「虫」，讀作「蠆」。帛書照片上「疒」清楚，裡面看不清楚。後一個字形電腦打不出來，今印「癘」。
-KE: Readings: 𧒒, 癘. 𧒒: Wikisource has 蜂; the 2014 edition has 𧒒, the 1980 edition also prints a rare form, and the silk photograph fits 𧒒. 癘: Wikisource and the 1980 edition have 癘; the 2014 edition prints a form with 萬 and 虫 inside 疒 and reads it as 蠆. On the silk photograph 疒 is clear and the inside is not. The 2014 form cannot be typed, so we print 癘.
+KE: Readings: 𧒒, 癘. 𧒒: Wikisource has 蜂; the 2014 edition has 𧒒, the 1980 edition also prints a rare form, and the silk photograph fits 𧒒. 癘: Wikisource and the 1980 edition have 癘; the 2014 edition prints a form with 萬 and 虫 inside 疒 and reads it as 蠆. On the silk photograph 疒 is clear and the inside is not. The 2014 form cannot be typed, so this book prints 癘.
 
 ---
 T: 骨筋弱柔~而握固。
@@ -75,7 +75,7 @@ N: 和|ㄏㄜˊ|和諧、調和，這裡指身體裡的氣很調和。河上公�
 C: 《莊子．庚桑楚》裡，老子向南榮趎講養生，也拿嬰兒作榜樣，先問「能兒子乎」，接著說嬰兒整天號哭而「不嚘，和之至也；終日握而手不掜，共其德也」。「兒子」是嬰兒。整天哭，整天握拳，都不出毛病，因為不是刻意用力。王弼說得更直接：「無爭欲之心，故終日出聲而不嗄也。」
 CE: In the Zhuangzi ("Gengsang Chu") Laozi teaches Nanrong Chu how to guard his life, and he too holds up the baby as a model: "Can you be a baby?" he asks. A baby cries all day and "its breath does not catch: this is harmony at its utmost; it makes a fist all day and its hand does not cramp, for this is what goes with its virtue." It cries all day and grips all day and comes to no harm, because it does not strain. Wang Bi is more direct: "It has no mind to contend or desire, and so it can give voice all day without going hoarse."
 K: 嚘、至也。「嚘」：維基文庫和1980年整理本作「嚘」；2014年的整理者認為只有「口」旁可以確定，帛書照片上右邊也破損了。今作「嚘」，存疑。「至也」：維基文庫和1980年整理本這裡是缺文；從2014年整理本。
-KE: Readings: 嚘, 至也. 嚘: Wikisource and the 1980 edition have 嚘; for the 2014 editors only the part 口 is certain, and on the silk photograph the right side is torn. We print 嚘; uncertain. 至也: a gap in Wikisource and in the 1980 edition; we follow the 2014 edition.
+KE: Readings: 嚘, 至也. 嚘: Wikisource and the 1980 edition have 嚘; for the 2014 editors only the part 口 is certain, and on the silk photograph the right side is torn. This book prints 嚘; uncertain. 至也: a gap in Wikisource and in the 1980 edition; this book follows the 2014 edition.
 
 @p2
 T: 〔和〕曰常，/知常曰明，/益生曰祥，/心使氣曰強。
@@ -105,7 +105,7 @@ DE: Yan Zun takes both as good: "In days and months it breathes and grows, and i
 DE: For 祥 the Guodian text writes 羕, which the 2011 edition reads as 祥; the Japanese scholar Ikeda Tomohisa reads it as 妖, an evil sign.
 DE: This book prints 和曰常. Since the next sentence says that what is full grown ages and "is not going by the Way", this book follows Wang Bi and takes both as blame.
 K: 「和曰常」、「益生曰祥」的「曰」：維基文庫和1980年整理本這裡是缺文；前一個「曰」，2014年的整理者根據印在對面襯頁上的反印墨跡讀出，後一個也從2014年整理本。1980年的整理者把第一句補作「知和曰」。
-KE: Readings: 曰 in 和曰常 and in 益生曰祥. Both are gaps in Wikisource and in the 1980 edition. The 2014 editors read the first from ink offset onto the facing sheet; for the second we also follow the 2014 edition. The 1980 editors filled the first line as 知和曰.
+KE: Readings: 曰 in 和曰常 and in 益生曰祥. Both are gaps in Wikisource and in the 1980 edition. The 2014 editors read the first from ink offset onto the facing sheet; for the second this book also follows the 2014 edition. The 1980 editors filled the first line as 知和曰.
 
 ---
 T: 物壯則老，/胃之不道，/不道蚤已。
@@ -129,4 +129,4 @@ DE: This book follows Heshang Gong, as in its translation of chapter 30.
 C: 開頭說嬰兒，結尾說壯年和衰老，是一組對比：柔弱的有整個生命在前面，壯到頂點的只剩下衰老。河上公：「枯老則不得道矣。」這三句也見於第三十章的末尾，那裡說的是用兵逞強。
 CE: The chapter opens with a baby and closes with full strength and old age. The soft one has its whole life ahead; for the one at the peak only decline is left. Heshang Gong: "Withered and old, it no longer has the Way." The same three lines also close chapter 30, where they are about showing strength in war.
 K: 壯。維基文庫和1980年整理本這裡是缺文；2014年的整理者從反印墨跡或殘片讀出，本書從之。
-KE: Reading: 壯. A gap in Wikisource and in the 1980 edition; the 2014 editors read it from ink offset or a fragment, and we follow them.
+KE: Reading: 壯. A gap in Wikisource and in the 1980 edition; the 2014 editors read it from ink offset or a fragment, and this book follows them.

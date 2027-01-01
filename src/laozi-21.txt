@@ -61,7 +61,7 @@ D: 讀「情」，就是真實的情況：2014年的整理者這樣讀。《莊�
 D: 本書讀「精」，因為古代的注家和引文都這樣讀。
 DE: Is 請 to be read 精 "essence" or 情 "what is real"?
 DE: As 精: Wang Bi says that things "by it settle what is genuine in them", and on the next sentence speaks of "the genuine essence". Heshang Gong: "within it there is the solid essence, where the spirits press upon each other and Yin and Yang meet". The Xiang'er commentary: "there is the essence of the Way, shared out to the ten thousand things; the essence of all of them has one root". Fu Yi's text also has 精. The Huainanzi, "Responses of the Way", quotes the line with 精, and the Zhuangzi, "Leaving Alone", joins the same words: "the essence of the utmost Way is deep and dark". The editors of 1980 read 精.
-DE: As 情, how things really are: so the editors of 2014. The Zhuangzi, "The Great Ancestral Teacher", says "The Way has what is real (情) and has what can be trusted (信); it does nothing and has no shape": 情 is paired with 信, just as here with the 信 of the next sentence. This line is then "in its midst there is something real". The difficulty is that the old commentaries we have looked at, and the Huainanzi, which quotes the line, all have 精.
+DE: As 情, how things really are: so the editors of 2014. The Zhuangzi, "The Great Ancestral Teacher", says "The Way has what is real (情) and has what can be trusted (信); it does nothing and has no shape": 情 is paired with 信, just as here with the 信 of the next sentence. This line is then "in its midst there is something real". The difficulty is that the old commentaries consulted for this book, and the Huainanzi, which quotes the line, all have 精.
 DE: This book reads 精, because the early commentators and the quotation read it so.
 K: 沕。維基文庫作「忽」；1980年和2014年整理本都作「沕」（氵旁）。第一個「沕」是上一句末尾的重複號，見上一句。
 KE: Reading: 沕. Wikisource has 忽; the 1980 and 2014 editions both have 沕, written with 氵 "water". The first 沕 is the repeat mark at the end of the sentence before; see there.
@@ -86,7 +86,7 @@ Z: ㄗˋ ㄐㄧㄣ ㄐㄧˊ ㄍㄨˇ ㄑㄧˊ ㄇㄧㄥˊ ㄅㄨˋ ㄑㄩˋ ㄧ�
 B: 從現在上溯到古代，它的名字沒有離開過，藉著它順著眾物的父。
 E: From now back to the old days its name has not gone away, and by it the father of the many is followed.
 N: 自……及|ㄗˋ ㄐㄧˊ|從……到。甲本、傅奕本和王弼本的正文都作「自今及古」；河上公、想爾注本作「自古及今」，王弼的注也說「自古及今」。2014年的整理者認為「自今及古」較早，因為「古」跟「去」、「父」押韻。|From … to. Usage: copy A, Fu Yi's text and the text of Wang Bi also have 自今及古; the Heshang Gong and Xiang'er texts, and Wang Bi's comment, have 自古及今 "from of old to now". The 2014 edition holds 自今及古 to be the older, because 古 rhymes with 去 and 父.
-N: 亓|ㄑㄧˊ|異體字：亓 → 其。它的，本書理解為道的。|Variant form: 亓 → 其. Its; here we understand the Way's.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。它的，本書理解為道的。|Variant form: 亓 → 其. Its; understood here as the Way's.
 N: 去|ㄑㄩˋ|離開、消失。|To go away.
 N: 以|ㄧˇ|藉著、用。後面省去的是它（道或道的名），誰來「順」也沒有說。|By it. Usage: what is left out after 以 is the Way or its name; who does the following is not said either.
 N: 順|ㄕㄨㄣˋ|順著、依從。甲本也作「順」；王弼、河上公、傅奕本作「閱」，見爭議說明。|To follow, go along with. Usage: copy A also has 順; the Wang Bi, Heshang Gong and Fu Yi texts have 閱; see the dispute note.

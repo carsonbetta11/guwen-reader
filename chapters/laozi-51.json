@@ -163,7 +163,7 @@
    "commentary": "王弼從後往前推：「凡物之所以生，功之所以成，皆有所由，有所由焉，則莫不由乎道也。」生、養、成形、完成，看起來各有原因，一路追問上去，都要經過道。",
    "commentary_en": "Wang Bi works backward: \"Whatever makes things live and whatever makes the work complete, all have something they come from; and if they have something they come from, there is none that does not come from the Way.\" Living, being fed, taking shape and being completed seem each to have a cause of its own, but follow the causes up and every one passes through the Way.",
    "textual_note": "故（沒有印出）。2014年的整理者根據反印墨跡，在「道生之」前面還讀出一個「故」字，認為是多寫的字，或者屬於上一章末尾。維基文庫和1980年整理本沒有這個字，本書不印。",
-   "textual_note_en": "故 (not printed). From ink offset, the 2014 editors read one more character, 故 \"therefore\", before 道生之, and take it as a stray character or as the end of the chapter before. Wikisource and the 1980 edition do not have it, and we do not print it."
+   "textual_note_en": "故 (not printed). From ink offset, the 2014 editors read one more character, 故 \"therefore\", before 道生之, and take it as a stray character or as the end of the chapter before. Wikisource and the 1980 edition do not have it, and this book does not print it."
   },
   {
    "id": "laozi51-002",
@@ -644,7 +644,7 @@
    "disputed_note": "有兩個問題：誰在做這些事，「亭之毒之」又是什麼意思。\n先說誰在做。王弼、河上公、嚴遵、傅奕本都作「道生之，德畜之」，和章首一樣分工：道管生，德管養。\n帛書甲本作「道生之畜之」，乙本「畜」緊接在「之」後，中間也沒有「德」：這裡八件事全歸道。河上公的經文雖有「德」，注卻說「道之於萬物，非但生而已，乃復長養、成孰、覆育，全其性命」，也是都歸道。\n再說「亭」、「毒」。陸德明說「亭」是「別也」，又說「毒」字「今作育」；王弼的注說「謂成其實，各得其庇蔭，不傷其體矣」，重點是使萬物充實完成、受到保護（「實」也可以解作果實）。\n河上公本這兩句作「成之孰之」，嚴遵本作「成之熟之」，說的是長成、成熟（「孰」就是「熟」）。乙本「亭」、「毒」二字都在。\n本書「亭」依《說文》講成安定，「毒」參照河上公、嚴遵的本子講成使成熟；兩字的確切意思，早期已經沒有一致的說法。",
    "disputed_note_en": "There are two questions: who does all this, and what 亭 and 毒 mean.\nFirst, who does it. The Wang Bi, Heshang Gong, Yan Zun and Fu Yi texts all have 道生之，德畜之, \"the Way gives them life, virtue tends them\", dividing the work as at the opening of the chapter.\nSilk copy A has 道生之畜之, and in copy B too 畜 follows straight after 之 with no 德: here all eight actions belong to the Way. Heshang Gong's text has 德, but his note gives everything to the Way: \"Toward the ten thousand things the Way does not only give life; it goes on to raise and nourish them, complete and ripen them, cover and rear them, and keeps their nature and life whole.\"\nNext, 亭 and 毒. Lu Deming explains 亭 as \"to tell apart\" and says that 毒 \"is now written 育 (to rear)\". Wang Bi's note is: \"This means completing their substance; each gets its shelter and its body is not harmed\", so the stress is on being made full and complete and being protected (實 \"substance\" can also mean \"fruit\").\nIn place of these words Heshang Gong's text has 成之孰之 and Yan Zun's 成之熟之, \"completes them, ripens them\". Both characters are preserved in copy B.\nThis book takes 亭 as \"to settle\", after the Shuowen, and 毒 as \"to ripen\", guided by Heshang Gong's and Yan Zun's texts; but already in early times there was no agreement on what the two words exactly mean.",
    "textual_note": "之（「畜」後）、育、之（「復」後）。維基文庫和1980年整理本這裡都是缺文；2014年的整理者根據印在對面襯頁上的反印墨跡讀出，本書從之。",
-   "textual_note_en": "Readings: 之 (after 畜), 育, 之 (after 復). Wikisource and the 1980 edition leave gaps here; the 2014 editors read these characters from ink offset onto the facing sheet, and we follow them."
+   "textual_note_en": "Readings: 之 (after 畜), 育, 之 (after 復). Wikisource and the 1980 edition leave gaps here; the 2014 editors read these characters from ink offset onto the facing sheet, and this book follows them."
   },
   {
    "id": "laozi51-005",
@@ -807,7 +807,7 @@
      "zhuyin": "ㄕㄥ ㄦˊ ㄈㄨˊ ㄧㄡˇ ㄧㄝˇ ㄨㄟˊ",
      "pinyin": "shēng ér fú yǒu yě wéi",
      "gloss": "補字：據甲本。使它們生，卻不占有；做事。甲本開頭的「生而」也殘缺，這兩個字據王弼本。乙本的空隙放不下「也」，下面兩句也都沒有「也」，所以乙本原來大概沒有這個字；本書仍按規則照甲本補。",
-     "gloss_en": "Supplied from: silk copy A. \"To let live and not lay claim; to act\". Usage: 生而 is lost in copy A too and comes from the Wang Bi text. The gap in copy B is too short for 也, and the next two lines have none, so copy B probably lacked it; by our rule we still follow copy A."
+     "gloss_en": "Supplied from: silk copy A. \"To let live and not lay claim; to act\". Usage: 生而 is lost in copy A too and comes from the Wang Bi text. The gap in copy B is too short for 也, and the next two lines have none, so copy B probably lacked it; by its rule this book still follows copy A."
     },
     {
      "term": "生……為……長",
@@ -871,7 +871,7 @@
    "commentary": "為什麼叫「玄」？王弼：「有德而不知其主也，出乎幽冥，是以謂之玄德也。」萬物受了好處，卻不知道是誰給的。河上公：「道之所行恩德，玄闇不可得見。」恩德在暗處，看不見。一個說不知道主人是誰，一個說恩惠本身看不見。《莊子．達生》把「為而不恃，長而不宰」用在人身上，說的是「至人」；《淮南子．原道》說舜「執玄德於心，而化馳若神」，也是人的德。",
    "commentary_en": "Why \"dark\"? Wang Bi: \"There is virtue, but no one knows its master; it comes out of the hidden and dim, and so it is called virtue in the dark.\" Things receive the good and do not know from whom. Heshang Gong: \"The kindness the Way does is dark and cannot be seen.\" For the one the giver is unknown, for the other the kindness itself is unseen. The Zhuangzi, in the chapter 達生, applies \"acts and does not lean on it, raises and does not rule\" to a person, the utmost man; and the Huainanzi says that Shun \"held virtue in the dark in his heart, and the change he worked sped along as if by a spirit\".",
    "textual_note": "之心。維基文庫和1980年整理本在「弗宰」以前都是缺文；2014年的整理者根據反印墨跡讀出「而弗之心長而」，並採用陳劍的解釋：「之心」是把一個「志」字錯寫成了兩個字，「志」讀作「恃」。今照帛書作「之心」，見字詞。",
-   "textual_note_en": "Reading: 之心. Wikisource and the 1980 edition have a gap up to 弗宰; from ink offset the 2014 editors read 而弗之心長而. They adopt Chen Jian's explanation that 之心 is the single character 志 miswritten as two, and that it stands for 恃. We print 之心, as on the silk; see the word note."
+   "textual_note_en": "Reading: 之心. Wikisource and the 1980 edition have a gap up to 弗宰; from ink offset the 2014 editors read 而弗之心長而. They adopt Chen Jian's explanation that 之心 is the single character 志 miswritten as two, and that it stands for 恃. This book prints 之心, as on the silk; see the word note."
   }
  ],
  "paragraph_count": 2

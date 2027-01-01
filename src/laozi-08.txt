@@ -74,7 +74,7 @@ Z: ㄈㄨˊ ㄨㄟˊ ㄅㄨˋ ㄓㄥ ㄍㄨˋ ㄨˊ ㄧㄡˊ
 B: 正因為不爭奪，所以不會招來責怪。
 E: Just because there is no contending, there is no blame.
 N: 夫唯|ㄈㄨˊ ㄨㄟˊ|正因為。跟後面的「故」（所以）配合。「夫」讀ㄈㄨˊ，不讀ㄈㄨ。想爾注把「唯」講成「獨」，只有。|Just because. Usage: pairs with 故 "so". 夫 is read ㄈㄨˊ. The Xiang'er commentary takes 唯 as "only".
-N: 爭|ㄓㄥ|爭奪。甲本寫作「靜」，也讀作「爭」，跟第二句的「爭」讀作「靜」方向相反。|To contend. Usage: copy A writes 靜 and means 爭, the reverse of what we read in sentence 2.
+N: 爭|ㄓㄥ|爭奪。甲本寫作「靜」，也讀作「爭」，跟第二句的「爭」讀作「靜」方向相反。|To contend. Usage: copy A writes 靜 and means 爭, the reverse of the reading in sentence 2.
 N: 无|ㄨˊ|異體字：无 → 無。沒有。|Variant form: 无 → 無. To have no.
 N: 尤|ㄧㄡˊ|責怪；也可以是過失。河上公說天下沒有「怨尤水者」，司馬光說「何過之有」。想爾注不同：「尤，大也」，不爭就不會遇到「大害」。|Blame; it can also be "fault". Usage: Heshang Gong has "no one resents or blames water", Sima Guang (Song) "what fault could there be?". The Xiang'er commentary differs: 尤 is "great", and not contending one meets no great harm.
 C: 不爭為什麼就不受責怪？蘇轍說，「有善而不免於人非者，以其爭也」：有好處還被人批評，是因為拿它去爭。

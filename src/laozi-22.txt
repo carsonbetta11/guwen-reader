@@ -27,7 +27,7 @@ DE: As how things are: on the last line Wang Bi says "the way of what is so of i
 DE: Lin Xiyi (Song) says that the first four lines "are all likenesses", set up to make plain what follows on not looking at oneself and not contending.
 DE: The silk has no subject here, and this book does not say whether things or people are meant.
 K: 𧝬。維基文庫作「敝」；1980年和2014年整理本都作「𧝬」（「敝」下加「衣」）。帛書照片太模糊，不能確定。今從兩種整理本，存疑。
-KE: Reading: 𧝬. Wikisource has 敝; the 1980 and 2014 editions both have 𧝬, 敝 over 衣 "clothes". The silk photograph is too blurred to settle it. We follow the two editions and mark the form uncertain.
+KE: Reading: 𧝬. Wikisource has 敝; the 1980 and 2014 editions both have 𧝬, 敝 over 衣 "clothes". The silk photograph is too blurred to settle it. This book follows the two editions and marks the form uncertain.
 
 ---
 T: 是以𦔻人執一，/以為天下牧。
@@ -105,6 +105,6 @@ D: 再說「歸之」。河上公說「實其肌體，歸之於父母，無有�
 D: 本書的「幾」依通行的讀法讀「豈」；「歸之」照字面，不指明。
 DE: There are two questions. Is 幾語才 a rhetorical question, or "words that matter"? And who returns, and to what, in 歸之?
 DE: First, 幾語才. As a question, 豈語哉: can it be only talk? The Wang Bi and Heshang Gong texts have 豈虛言哉, and Heshang Gong says "these words are not empty or false". The difficulty is that the silk has no 虛 "empty", and the reader has to supply "only".
-DE: As 幾語: the editors of 1980 take the character as written, read ㄐㄧ, "crucial, subtle"; it is then "words that matter!", and no "empty" needs to be supplied. But none of the commentators we have looked at take it so.
+DE: As 幾語: the editors of 1980 take the character as written, read ㄐㄧ, "crucial, subtle"; it is then "words that matter!", and no "empty" needs to be supplied. But none of the commentators consulted for this book take it so.
 DE: Next, 歸之. Heshang Gong: "they keep the body sound and return it to father and mother without any harm". Lin Xiyi (Song): "heaven and earth gave me nothing short of whole, and I have only to return it whole". Su Che (Song): "things and self are both whole and go back to their nature". Li Rong (Tang): "wholeness truly comes home to oneself". Wang Bi gives no comment.
 DE: This book follows the usual reading, 豈, for 幾. It translates 歸之 as it stands and does not say who returns, or to what.

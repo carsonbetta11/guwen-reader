@@ -25,7 +25,7 @@ DE: This book follows Wang Bi and Heshang Gong, because the lines before have ju
 C: 《淮南子．人間》用一個故事講這句話。秦牛缺在山中遇到強盜，車馬衣服都被搶走，他卻毫無懼色，還說出一番大道理。強盜怕這樣的人見了國君，會來對付他們，就回頭把他殺了。書中評論他「能勇於敢，而未能勇於不敢也」：他有不怕的勇氣，卻沒有收斂的勇氣。
 CE: The Huainanzi ("Among People") has a story for this line. In the mountains Niu Que of Qin met robbers, who took his carts, horses and clothes. He showed no fear at all, and even gave them a fine speech. The robbers were afraid that such a man, once he had the ear of a king, would come after them, so they turned back and killed him. The book's verdict: "He was able to be brave in daring, but not yet able to be brave in not daring." He had the courage to be unafraid, but not the courage to hold back.
 K: 男（兩處）。維基文庫和1980年整理本作「勇」；2014年整理本印作「男」，讀作「勇」。今印「男」，同第六十七章。
-KE: Reading: 男 (twice). Wikisource and the 1980 edition have 勇; the 2014 edition prints 男 and reads it as 勇. We print 男, as in chapter 67.
+KE: Reading: 男 (twice). Wikisource and the 1980 edition have 勇; the 2014 edition prints 男 and reads it as 勇. This book prints 男, as in chapter 67.
 
 ---
 T: 天之所亞，~孰知亓故？
@@ -90,4 +90,4 @@ N: 失|ㄕ|漏掉、放過。|To lose, let go. Usage: here of a net that lets so
 C: 網眼大，照理會漏，天的網卻不漏。河上公說天「司察人善惡，無有所失」，把天看成監察的人。嚴遵卻說並沒有誰在抓：「為善者自賞，造惡者自刑」，做好事的人自己得到獎賞，做壞事的人自己受到懲罰，所以誰也逃不掉。
 CE: A net with wide openings ought to let things through, but heaven's net does not. Heshang Gong pictures heaven as an overseer that "watches over people's good and evil and misses nothing". Yan Zun says that no one is doing the catching: "Those who do good reward themselves; those who make evil punish themselves." That is why no one gets away.
 K: 𧙔𧙔。維基文庫作「恢」加重複號；1980年和2014年兩種整理本都作「𧙔」加重複號，2014年讀作「恢恢」。今從兩種整理本的字形。
-KE: Reading: 𧙔𧙔. Wikisource has 恢 with the repeat mark; the 1980 and 2014 editions both have 𧙔 with the mark, and 2014 reads it as 恢恢. We print the form in the two editions.
+KE: Reading: 𧙔𧙔. Wikisource has 恢 with the repeat mark; the 1980 and 2014 editions both have 𧙔 with the mark, and 2014 reads it as 恢恢. This book prints the form in the two editions.

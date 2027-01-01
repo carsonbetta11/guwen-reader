@@ -8,11 +8,11 @@ Z: ㄕˋ ㄓ ㄦˊ ㄈㄨˊ ㄐㄧㄢˋ ㄇㄧㄥˊ ㄓ ㄩㄝ ㄨㄟˊ ㄊㄧ�
 B: 去看它，卻看不見，給它取名叫「微」；去聽它，卻聽不到，給它取名叫「希」；去撫摸它，卻摸不著，給它取名叫「夷」。
 E: Eyes are turned to it and do not see it: its name is "the faint". Ears are turned to it and do not hear it: it is named "the sparse". Hands feel for it and do not get hold of it: it is named "the level".
 N: 弗|ㄈㄨˊ|不。王弼、河上公、傅奕本作「不」。|Not. Usage: the received texts have 不.
-N: 名|ㄇㄧㄥˊ|補字：據甲本。取名，動詞。甲本三行都寫「名」；乙本後兩行自己寫「命」，2014年的整理者認為這裡原來可能也是「命」。本書照規則用甲本的字。|Supplied from: silk copy A. To name; a verb. Usage: copy A has 名 in all three lines. Copy B itself writes 命 in the next two, and the 2014 edition thinks that it probably had 命 here too; by our rule copy A's word is used.
+N: 名|ㄇㄧㄥˊ|補字：據甲本。取名，動詞。甲本三行都寫「名」；乙本後兩行自己寫「命」，2014年的整理者認為這裡原來可能也是「命」。本書照規則用甲本的字。|Supplied from: silk copy A. To name; a verb. Usage: copy A has 名 in all three lines. Copy B itself writes 命 in the next two, and the 2014 edition thinks that it probably had 命 here too; by this book's rule copy A's word is used.
 N: 微|ㄨㄟˊ|細小、隱約，看不清楚。陸德明：「細也。」|Faint, minute, hard to make out.
 N: 命|ㄇㄧㄥˋ|取名，跟「名」意思一樣；兩個都是。|To name, the same in sense as 名; both times.
 N: 希|ㄒㄧ|稀疏、少有。這裡說聲音稀少到聽不見。陸德明：「疏也，靜也。」第四十一章有「大音希聲」。|Sparse, rare; here of sound so thin that it is not heard. Usage: compare 大音希聲 in chapter 41.
-N: 捪|ㄇㄧㄣˊ|撫摸。《說文》：「捪：撫也。从手昏聲。一曰摹也。」教育部辭典沒有這個字，這裡讀ㄇㄧㄣˊ。王弼、河上公、傅奕本作「搏」，想爾注本作「摶」。|To stroke, feel with the hand. Usage: the dictionary does not list it; we read it ㄇㄧㄣˊ. The received texts have 搏, the Xiang'er text 摶.
+N: 捪|ㄇㄧㄣˊ|撫摸。《說文》：「捪：撫也。从手昏聲。一曰摹也。」教育部辭典沒有這個字，這裡讀ㄇㄧㄣˊ。王弼、河上公、傅奕本作「搏」，想爾注本作「摶」。|To stroke, feel with the hand. Usage: the dictionary does not list it; this book reads it ㄇㄧㄣˊ. The received texts have 搏, the Xiang'er text 摶.
 N: 夷|ㄧˊ|平、平坦。陸德明記顧氏說「平也」。這裡是平得摸不出什麼。|Level, smooth; here so level that the hand finds nothing.
 D: 三個名稱怎麼分配？各是什麼意思？
 D: 帛書兩本是看不見叫「微」，聽不到叫「希」，摸不著叫「夷」。1980年的整理者認為，「捪」是撫摸，「夷」是平滑，正好相配；後來「捪」錯成「搏」或「摶」，「微」和「夷」才換了位置。《淮南子．原道》說「視之不見其形，聽之不聞其聲，循之不得其身」，第三個動詞也不是「搏」，但是沒有說到三個名稱。
@@ -25,7 +25,7 @@ DE: In the Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts what is not seen is �
 DE: Lin Xiyi (Song) thinks that the three words "were never meant to be told apart": they all describe the Way as not to be seen, heard or got hold of, and need not be divided one by one.
 DE: This book keeps the order of the silk.
 K: 捪。維基文庫作「昏」；1980年和2014年整理本都作「捪」（扌旁）。帛書照片上可以看清「扌」旁。這個字前面，帛書還有一個塗掉的「聽」字，本書不印。
-KE: Reading: 捪. Wikisource has 昏; the 1980 and 2014 editions both have 捪, written with 扌 "hand", which is clear on the silk photograph. Before it the silk has a blotted-out 聽, which we do not print.
+KE: Reading: 捪. Wikisource has 昏; the 1980 and 2014 editions both have 捪, written with 扌 "hand", which is clear on the silk photograph. Before it the silk has a blotted-out 聽, which this book does not print.
 
 ---
 T: 三者~不可至計，/故𦀲而為一。
@@ -47,7 +47,7 @@ E: The One: above, there is no tangle in it; below, there is no blur. On and on 
 N: 一者|ㄧ ㄓㄜˇ|「一」這個東西。「者」提出話題。帛書在上一句「為一」的「一」後面加重複號「﹦」，表示這個字再讀一次：「為一。一者」。甲本也有。王弼、河上公、想爾注本沒有「一者」，傅奕本有。|As for the One. Usage: 者 sets up the topic. In the silk the 一 at the end of the sentence before carries the repeat mark ﹦: the character before it is read again, 為一。一者. Copy A has it too, and so has Fu Yi's text; the Wang Bi, Heshang Gong and Xiang'er texts do not have 一者.
 N: 亓|ㄑㄧˊ|異體字：亓 → 其。它的，指「一」；兩個都是。|Variant form: 亓 → 其. Its, the One's; both.
 N: 謬|ㄇㄧㄡˋ|錯亂。教育部「謬」有「亂」、「錯誤」的意思。這個字在這裡該怎麼講，兩種整理本都沒有說明；照字面譯，是本書的處理。王弼、河上公、傅奕、想爾注本作「皦」，見爭議說明。|Wrong, tangled. Usage: neither modern edition explains the word here; taking it as written is this book's own choice. The received texts have 皦 "bright"; see the dispute note.
-N: 忽|ㄏㄨ|模糊、看不分明，跟下面「沕望」（惚恍）的「惚」同音，意思也相近。這是本書的理解。王弼、河上公、傅奕本作「昧」，暗。|Blurred, indistinct. Usage: this is how we take it, close to 惚 in 沕望 (惚恍) below. The received texts have 昧 "dark".
+N: 忽|ㄏㄨ|模糊、看不分明，跟下面「沕望」（惚恍）的「惚」同音，意思也相近。這是本書的理解。王弼、河上公、傅奕本作「昧」，暗。|Blurred, indistinct. Usage: this is how this book takes it, close to 惚 in 沕望 (惚恍) below. The received texts have 昧 "dark".
 N: 尋尋|ㄕㄥˊ ㄕㄥˊ|或通假：尋 → 繩。連綿不斷的樣子。讀ㄕㄥˊ，不讀ㄒㄩㄣˊ。1980年的整理者認為兩字音近；王弼、河上公、傅奕本作「繩繩」。甲本也寫「尋」。陸德明記梁帝說「無涯際之貌」；司馬光說「延長之貌」，蘇轍說「運而不絕也」。林希逸卻說「繩繩，多也」。第二個字帛書只寫重複號「﹦」，表示前面的字再讀一次。|Possible loan: 尋 → 繩. Running on without a break; read ㄕㄥˊ, not ㄒㄩㄣˊ. Usage: the 1980 edition finds the two near in sound, and the received texts have 繩繩. Copy A also writes 尋. Lu Deming records "without shore or limit" for it; Lin Xiyi (Song) takes it as "many". The second character is written with the repeat mark ﹦: the character before it is read again.
 N: 呵|ㄏㄜ|語氣詞，「啊」。傅奕本作「兮」；王弼、河上公本沒有。|An exclamation. Usage: Fu Yi's text has 兮; the Wang Bi and Heshang Gong texts have nothing here.
 N: 命|ㄇㄧㄥˋ|取名。甲本作「名」。|To name. Usage: copy A has 名.

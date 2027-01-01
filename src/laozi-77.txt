@@ -52,7 +52,7 @@ E: Who, then, can have some to spare, and have the means to take from it and off
 N: 夫孰|ㄈㄨˊ ㄕㄨˊ|「夫」放在句首，引起下文，讀ㄈㄨˊ。「孰」是誰。王弼、河上公、嚴遵、傅奕本和甲本都沒有「夫」。|Who, then. Usage: 夫, read ㄈㄨˊ, opens the question; 孰 is "who". Neither copy A nor the received texts have 夫.
 N: 又|ㄧㄡˇ|通假：又 → 有。有；兩個「又」都是，「又余」是有餘，「又道」是有道。讀ㄧㄡˇ，不讀ㄧㄡˋ。|Loan character: 又 → 有. To have; both in this sentence, in "have some to spare" and "have the Way". Read ㄧㄡˇ, not ㄧㄡˋ.
 N: 余|ㄩˊ|通假：余 → 餘。多出來的。說明見第一句。|Loan character: 余 → 餘. Left over, more than is needed. Usage: see the first sentence.
-N: 有以取|ㄧㄡˇ ㄧˇ ㄑㄩˇ|補字：據甲本。「有以」是有可以用來……的，「有以取」是有東西可以取出來。乙本的空隙只容得下兩個字左右，原來可能少一個字；本書仍照規則補甲本的三個字。王弼、河上公、嚴遵、傅奕本都沒有這三個字。|Supplied from: silk copy A. To have something from which, or by which, to take. Usage: 有以 before a verb is "to have the means to". The gap in copy B has room for only about two characters, so it may have had one fewer; by our rule we still supply copy A's three. None of the received texts have these words.
+N: 有以取|ㄧㄡˇ ㄧˇ ㄑㄩˇ|補字：據甲本。「有以」是有可以用來……的，「有以取」是有東西可以取出來。乙本的空隙只容得下兩個字左右，原來可能少一個字；本書仍照規則補甲本的三個字。王弼、河上公、嚴遵、傅奕本都沒有這三個字。|Supplied from: silk copy A. To have something from which, or by which, to take. Usage: 有以 before a verb is "to have the means to". The gap in copy B has room for only about two characters, so it may have had one fewer; by its rule this book still supplies copy A's three. None of the received texts have these words.
 N: 奉於天|ㄈㄥˋ ㄩˊ ㄊㄧㄢ|奉獻給天。「於」表示對象，「給、向」。甲本也作「奉於天」；王弼、河上公本作「奉天下」，見爭議說明。|To offer up to heaven. Usage: 於 marks the one who receives. Copy A has the same words; the Wang Bi and Heshang Gong texts have 奉天下 "offer to all under heaven". See the dispute note.
 N: 者|ㄓㄜˇ|「……的人」。前一個「者」把整個問題收成「能這樣做的人」，後一個「又道者」是有道的人。|The one who. Usage: the first 者 gathers up the whole question, "one who can do all this"; the second makes 又道者, "one who has the Way".
 N: 唯……乎|ㄨㄟˊ ㄏㄨ|只有……吧。「唯」是只有，讀ㄨㄟˊ；「乎」帶推測、反問的語氣。傅奕本也有「乎」；王弼、河上公、嚴遵本沒有，直接回答「唯有道者」。|Surely only …? Usage: 唯 is "only"; 乎 turns the answer into a question that expects "yes". Fu Yi's text also has 乎; the Wang Bi, Heshang Gong and Yan Zun texts answer plainly.
@@ -61,11 +61,11 @@ D: 帛書兩本都作「奉於天」：獻給天。上文說天會減少有餘�
 D: 王弼、河上公、嚴遵本作「奉天下」，傅奕本作「損有餘而奉不足於天下者」：給天下的人。河上公說「誰能居有餘之位，自省爵祿以奉天下不足者乎」，誰能在富裕的地位上，減省自己的爵位和俸祿，供給天下不足的人。照這樣，跟上文「損不足以奉有餘」倒過來。
 D: 帛書兩本都沒有「下」字，句子也通，本書照帛書譯作「天」。
 DE: Is the surplus offered to heaven, or to the people under heaven?
-DE: Both silk copies have 奉於天, "offer it up to heaven". The lines above say that heaven lessens those who have more than enough; the one who has the Way does not wait for that, but takes from the surplus and hands it to heaven, which then adds to those who fall short. This is how we understand the silk's own words.
+DE: Both silk copies have 奉於天, "offer it up to heaven". The lines above say that heaven lessens those who have more than enough; the one who has the Way does not wait for that, but takes from the surplus and hands it to heaven, which then adds to those who fall short. This is how this book understands the silk's own words.
 DE: The Wang Bi, Heshang Gong and Yan Zun texts have 奉天下, and Fu Yi's has 損有餘而奉不足於天下者, "lessen what is to spare and offer it to those under heaven who fall short". The surplus goes to people. Heshang Gong: "Who can sit in a place of plenty and cut down his own rank and pay, to offer them to those under heaven who have not enough?" Read so, the line reverses "lessens what falls short and offers it up to what has some to spare".
 DE: Neither silk copy has 下, and the sentence makes sense without it; this book follows the silk and translates "heaven".
 K: 者（「奉於天」後面）。維基文庫作「之」；1980年和2014年兩種整理本都作「者」，帛書照片上也很清楚。今作「者」。
-KE: Reading: 者 (after 奉於天). Wikisource has 之; the 1980 and 2014 editions both have 者, and it is clear on the silk photograph. We print 者.
+KE: Reading: 者 (after 奉於天). Wikisource has 之; the 1980 and 2014 editions both have 者, and it is clear on the silk photograph. This book prints 者.
 
 ---
 T: 是以𦔻人~為而弗又，/成功~而弗居也。/若此，~亓不欲見賢也。

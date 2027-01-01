@@ -185,7 +185,7 @@
      "zhuyin": "ㄖㄨㄛˋ ㄘㄨㄣˊ ㄖㄨㄛˋ ㄨㄤˊ",
      "pinyin": "ruò cún ruò wáng",
      "gloss": "好像在，又好像不在，教育部解作「似有若無」。「亡」是失去、不在，不是死亡。教育部注音ㄨㄤˊ，本書照用。原文沒有寫出是誰存、誰亡：依河上公，是這個士把道留住，又丟失了，白話和英文照這樣講；也可以說是道好像在，又好像不在。",
-     "gloss_en": "As if there, as if gone. Usage: 亡 is \"lost, not there\", not \"to die\"; the dictionary reads it ㄨㄤˊ in this phrase. The subject is left out: with Heshang Gong it is the man who keeps the Way and loses it again, and so our translations; it can also be the Way that seems there and not there."
+     "gloss_en": "As if there, as if gone. Usage: 亡 is \"lost, not there\", not \"to die\"; the dictionary reads it ㄨㄤˊ in this phrase. The subject is left out: with Heshang Gong it is the man who keeps the Way and loses it again, and so this book's translations; it can also be the Way that seems there and not there."
     }
    ],
    "disputed": false,
@@ -355,7 +355,7 @@
    "disputed": false,
    "disputed_note": "",
    "textual_note": "以。維基文庫和1980年釋文都有「以」。帛書照片上這裡是一個缺口，看不到這個字；今從兩種釋文，存疑。",
-   "textual_note_en": "Reading: 以. Both Wikisource and the 1980 edition have 以. The silk photograph shows only a hole here. We follow the two transcriptions; uncertain."
+   "textual_note_en": "Reading: 以. Both Wikisource and the 1980 edition have 以. The silk photograph shows only a hole here. This book follows the two transcriptions; uncertain."
   },
   {
    "id": "laozi41-005",
@@ -755,7 +755,7 @@
      "zhuyin": "ㄓㄣ ㄖㄨㄛˋ ㄩˊ",
      "pinyin": "zhēn ruò yú",
      "gloss": "補字：據王弼本。乙本這裡殘缺三個字，甲本也全部殘缺。2014年的整理者看見最後一個字還剩右下角兩筆，應當含有「俞」，但不能肯定就是「渝」。乙本在這一章凡是王弼作「若」的比喻句都寫「如」，所以原來可能是「真如渝」，意思一樣。傅奕本「渝」作「輸」。清末民初的劉師培和現代學者朱謙之認為「真」是「惪」（「德」的古字）的錯字，原來是「質德」，跟上文的「廣德」、「建德」一律；各本都作「真」。郭店竹簡這幾個字寫作「貞女愉」：「貞」，1998年的整理者讀作「真」，現代學者魏啟鵬則照「貞」字講；「女」就是「如」，不作「若」（據2011年《郭店楚墓竹書》整理本）。本書不改。",
-     "gloss_en": "Supplied from: the Wang Bi text. \"…and true seems to change\". Usage: the editors of 2014 see two strokes of the last character, which must have contained 俞 but was not certainly 渝. Where Wang Bi has 若 in these comparisons copy B writes 如, so it may well have had 真如渝, with the same meaning. Fu Yi's text has 輸 for 渝. Liu Shipei (late Qing to early Republic) and the modern scholar Zhu Qianzhi think 真 is a slip for 惪, an old form of 德 \"virtue\", in line with the phrases before it; all our texts have 真. The Guodian bamboo text writes 貞女愉: its first editors (1998) read 貞 as 真, while the modern scholar Wei Qipeng keeps 貞; 女 is 如, not 若 (see the 2011 edition of the Guodian bamboo slips). We keep 真."
+     "gloss_en": "Supplied from: the Wang Bi text. \"…and true seems to change\". Usage: the editors of 2014 see two strokes of the last character, which must have contained 俞 but was not certainly 渝. Where Wang Bi has 若 in these comparisons copy B writes 如, so it may well have had 真如渝, with the same meaning. Fu Yi's text has 輸 for 渝. Liu Shipei (late Qing to early Republic) and the modern scholar Zhu Qianzhi think 真 is a slip for 惪, an old form of 德 \"virtue\", in line with the phrases before it; all the texts consulted have 真. The Guodian bamboo text writes 貞女愉: its first editors (1998) read 貞 as 真, while the modern scholar Wei Qipeng keeps 貞; 女 is 如, not 若 (see the 2011 edition of the Guodian bamboo slips). This book keeps 真."
     },
     {
      "term": "建",
@@ -783,7 +783,7 @@
    "disputed_note": "「建德如偷」說的是什麼樣子，「建」和「偷」兩個字都有不同講法。\n王弼說：「建德者，因物自然，不立不施，故若偷匹」，順著事物本來的樣子，不刻意建立什麼，看起來就像沒在做事。（他又說「偷，匹也」，這個解釋本身很難懂。）\n河上公把「偷」解作引誘、抽走：「建設道德之人，若可偷引使空虛也」，好像可以被人引走、變成空虛。\n嚴遵說「建德若偷，無所不成」，著重在結果。\n清代俞樾讀「建」為「健」：剛健的德反而好像偷惰，這樣「健」和「偷」正好相反，跟上面各句的形式一致；現代學者高亨贊成，不過把「偷」講成弱：強的德好像弱。\n乙本寫作「建」和「揄」，「揄」是「偷」的借字。本書「建」照本字，「偷」取苟且、偷懶的意思，大意依王弼。不過王弼和河上公說的都是建立德的人，本書則照「上德」、「廣德」的樣子，把「建德」講成建立起來的德。",
    "disputed_note_en": "建德如偷 is explained in several ways, and both 建 and 偷 are in question.\nWang Bi: \"One who establishes virtue goes along with what things are of themselves, setting nothing up and handing nothing out, and so seems 偷匹\"; he makes no point of building anything, and so appears to be doing nothing. (Wang Bi also glosses 偷 by 匹, \"ordinary, a match\", which is itself obscure.)\nHeshang Gong takes 偷 as luring or drawing away: \"one who sets up the Way and its virtue seems as if he could be drawn off and made empty.\"\nYan Zun says \"established virtue seems idle, and there is nothing it does not complete\", with the stress on the result.\nYu Yue (Qing) reads 建 as 健 \"vigorous\": vigorous virtue seems lazy, which makes a pair of opposites like the lines above; the modern scholar Gao Heng agrees, but takes 偷 as \"weak\": strong virtue that seems weak.\nCopy B writes 建, and 揄 as a loan for 偷. This book takes 建 as written and 偷 as \"slack, idling\", following Wang Bi for the general sense. But Wang Bi and Heshang Gong both speak of a person who establishes virtue; this book reads 建德 like 上德 and 廣德, as virtue that is established.",
    "textual_note": "揄。維基文庫和1980年整理本都當作缺字；2014年整理本據襯頁上的反印墨跡讀出，是乙本自己的文字。今照印。2014年整理本讀作「偷」。",
-   "textual_note_en": "Reading: 揄. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. We print it. The 2014 edition takes it as 偷."
+   "textual_note_en": "Reading: 揄. Wikisource and the 1980 edition treat this as lost; the 2014 edition reads it in copy B itself, from ink offset on a lining sheet. This book prints it. The 2014 edition takes it as 偷."
   },
   {
    "id": "laozi41-008",
@@ -1052,7 +1052,7 @@
    "commentary": "王弼：「有聲則有分，有分則不宮而商矣，分則不能統眾」。發出一個音，就只是這個音，不能同時是別的音；能包含一切聲音的，反而聽不見。",
    "commentary_en": "Wang Bi: \"Where there is sound there is division; where there is division, if it is not the note gong it is the note shang; and what is divided cannot hold the many together.\" Once a note sounds it is that note and no other; what can hold all sounds is not itself heard.",
    "textual_note": "段。維基文庫和1980年整理本都作「褒」；2014年整理本作「段」，當作「殷」的誤字。照片上只剩殘筆，看不準。今從2014年整理本。",
-   "textual_note_en": "Reading: 段. Wikisource and the 1980 edition have 褒; the 2014 edition has 段, taken as a slip for 殷. Only traces show on the photograph. We follow the 2014 edition."
+   "textual_note_en": "Reading: 段. Wikisource and the 1980 edition have 褒; the 2014 edition has 段, taken as a slip for 殷. Only traces show on the photograph. This book follows the 2014 edition."
   },
   {
    "id": "laozi41-010",
@@ -1124,7 +1124,7 @@
      "zhuyin": "ㄕㄢˋ",
      "pinyin": "shàn",
      "gloss": "善於、擅長，不是善良。後面的「始」和「成」都是動詞：開始、完成；開始什麼、完成什麼，原文沒有說，這裡理解為萬物。",
-     "gloss_en": "To be good at. Usage: here not \"kind, virtuous\". 始 \"to begin\" and 成 \"to complete\" are verbs after it; no object is stated; here we understand the ten thousand things."
+     "gloss_en": "To be good at. Usage: here not \"kind, virtuous\". 始 \"to begin\" and 成 \"to complete\" are verbs after it; no object is stated; understood here as the ten thousand things."
     },
     {
      "term": "且",

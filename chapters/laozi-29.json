@@ -1,0 +1,731 @@
+{
+ "id": "laozi29",
+ "order": 29,
+ "section": "道經",
+ "title": "將欲取天下",
+ "title_full": "將欲取天下（今本第二十九章）",
+ "title_en": "A Vessel of the Spirits",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）、1980年文物出版社《馬王堆漢墓帛書〔壹〕》和2014年中華書局《長沙馬王堆漢墓簡帛集成》逐字對校，有疑問時再看圖版照片。以甲本及想爾注本、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（隋、䂳、陪、大、諸等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。淺色字是補的：第一句據甲本補帛書殘缺的九個字；第四句的「或吹，或強」，帛書沒有破損，是抄寫的人漏了，甲本也殘缺，據傅奕本補。",
+  "commentary": "河上公《老子章句》、王弼《老子注》、《老子想爾注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《淮南子．原道》，司馬光《道德真經論》：維基文庫。李榮《道德真經註》、蘇轍《道德真經註》、林希逸《道德真經口義》：漢籍リポジトリ。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2027-01-01"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi29-001",
+   "paragraph": 1,
+   "text": "將欲取〔天下而為之，吾見亓弗〕得已。",
+   "chars": [
+    {
+     "c": "將",
+     "zhuyin": "ㄐㄧㄤ",
+     "pinyin": "jiāng"
+    },
+    {
+     "c": "欲",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù"
+    },
+    {
+     "c": "取",
+     "zhuyin": "ㄑㄩˇ",
+     "pinyin": "qǔ",
+     "br": "half"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān",
+     "fill": true
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià",
+     "fill": true
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér",
+     "fill": true
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi",
+     "fill": true
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "fill": true
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "吾",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "fill": true
+    },
+    {
+     "c": "見",
+     "zhuyin": "ㄐㄧㄢˋ",
+     "pinyin": "jiàn",
+     "fill": true
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "fill": true,
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "弗",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "得",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "已",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "lo": [
+      [
+       "或通假",
+       "矣"
+      ]
+     ]
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "想要取得天下，而刻意去做，我看他是得不到的了。",
+   "english": "Someone sets out to take all under heaven and works at it: I see that they will not get it.",
+   "notes": [
+    {
+     "term": "將欲",
+     "zhuyin": "ㄐㄧㄤ ㄩˋ",
+     "pinyin": "jiāng yù",
+     "gloss": "想要、打算。",
+     "gloss_en": "To be about to, to mean to."
+    },
+    {
+     "term": "取",
+     "zhuyin": "ㄑㄩˇ",
+     "pinyin": "qǔ",
+     "gloss": "取得。河上公：「欲為天下主也。」第四十八章的「取天下」，本書依河上公在那裡的注，講成治理。",
+     "gloss_en": "To take, win. Usage: Heshang Gong here: \"wishes to be master of all under heaven\". In chapter 48 this book follows his note there and takes 取天下 as \"to govern\"."
+    },
+    {
+     "term": "天下而為之，吾見亓弗",
+     "zhuyin": "ㄊㄧㄢ ㄒㄧㄚˋ ㄦˊ ㄨㄟˊ ㄓ ㄨˊ ㄐㄧㄢˋ ㄑㄧˊ ㄈㄨˊ",
+     "pinyin": "tiān xià ér wéi zhī wú jiàn qí fú",
+     "gloss": "補字：據甲本。乙本殘缺九個字，甲本正好有，大小也相合；甲本寫「其」，這裡照乙本的習慣寫「亓」。「為之」是刻意去做，跟「无為」相反，「為」讀ㄨㄟˊ。王弼、河上公本作「不」，不作「弗」。",
+     "gloss_en": "Supplied from: silk copy A. \"…all under heaven and work at it, I see that they do not …\". Usage: nine characters are lost in copy B; copy A has them, and they fit the gap. It writes 其, which we give as 亓, as copy B does. 為之 is to work at it on purpose, the opposite of 无為; 為 is ㄨㄟˊ. The Wang Bi and Heshang Gong texts have 不 for 弗."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。他，指想要取天下的人。",
+     "gloss_en": "Variant form: 亓 → 其. The one who would take all under heaven."
+    },
+    {
+     "term": "弗得",
+     "zhuyin": "ㄈㄨˊ ㄉㄜˊ",
+     "pinyin": "fú dé",
+     "gloss": "得不到它。「弗」後面的動詞常省去賓語，這裡省去的是天下。",
+     "gloss_en": "Not to get it. Usage: 弗 often stands before a verb whose object is left out, here all under heaven."
+    },
+    {
+     "term": "已",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "gloss": "或通假：已 → 矣。句末語氣詞，「了」。教育部「已」有一義：「用於句尾。相當於『矣』」。沒有注家或整理者說這裡是「矣」的借字；「已」本身也可以看成句末語氣詞，意思一樣。另一種講法是「停止」：「不得已」就是不能停下來、沒有別的辦法，見爭議說明。",
+     "gloss_en": "Possible loan: 已 → 矣. A final particle, \"and that is that\". Usage: the dictionary equates the final 已 with 矣; no commentator or editor calls it a loan here, and 已 can also be taken as a final particle in its own right, with the same sense. The other view takes it as \"to stop\": 不得已 is then \"cannot leave off, have no choice\"; see the dispute note."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「弗得已」是得不到，還是不得已？\n得不到：河上公說「我見其不得天道人心已明矣」，得不到的是天道和人心。蘇轍說「若欲取而為之，則不可得矣」。林希逸說「强為善以求有得，决不可得矣」。「弗」字據甲本補，甲本後面殘缺，「得已」是乙本的字；「弗」後面的動詞常省去賓語，也可以講成「得不到它」。\n不得已，沒有選擇：想爾注把話分成兩半，說「吾見」是道不敢這樣做，「其不得已」是真正受天命的人，「明受天任而令為之，其不得已耳」。蘇轍也用「不得已」說聖人：「萬物歸之，不得已而受之」；對於想去取天下的人，他說的卻是得不到。第三十章通行本也有「不得已」，王弼在那裡講成沒有別的辦法。\n本書講成「得不到」，依河上公的句法；得不到的是什麼，照上文說是天下，不是天道人心。",
+   "disputed_note_en": "Is 弗得已 \"will not get it\", or \"has no choice\"?\nWill not get it: Heshang Gong says \"I see that he does not get the Way of heaven and the hearts of people; that is already clear\"; what is not got is the Way of heaven and people's hearts. Su Che (Song): \"if one wishes to take it and work at it, it cannot be got\". Lin Xiyi (Song): \"if one forces oneself to do good in order to gain, it can certainly not be gained\". 弗 is supplied from copy A, which breaks off after it, and 得已 stands in copy B; a verb after 弗 often leaves out its object, so that it can be \"not get it\".\nHas no choice: the Xiang'er commentary divides the words. \"I see\" is the Way, which does not dare to do this; 其不得已 is one who truly has heaven's charge: \"clearly charged by heaven and made to do it, he simply has no choice\". Su Che too uses 不得已 of the sage: \"the ten thousand things come home to him, and having no choice he accepts them\"; but of one who sets out to take all under heaven he says that it cannot be got. The received text has 不得已 in chapter 30 as well, where Wang Bi takes it as having no choice.\nThis book takes it as \"not get it\", with Heshang Gong's grammar. What is not got is here all under heaven, from the words before, and not the Way of heaven and people's hearts."
+  },
+  {
+   "id": "laozi29-002",
+   "paragraph": 1,
+   "text": "夫天下，神器也，非可為者也。",
+   "chars": [
+    {
+     "c": "夫",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "神",
+     "zhuyin": "ㄕㄣˊ",
+     "pinyin": "shén"
+    },
+    {
+     "c": "器",
+     "zhuyin": "ㄑㄧˋ",
+     "pinyin": "qì"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "非",
+     "zhuyin": "ㄈㄟ",
+     "pinyin": "fēi"
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "天下，是神的器物，不是可以刻意去做的東西。",
+   "english": "Now all under heaven is a vessel of the spirits; it is not a thing that can be worked at.",
+   "notes": [
+    {
+     "term": "夫",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú",
+     "gloss": "句首語氣詞，引出要議論的話題。傅奕本也有；王弼、河上公、想爾注本沒有。",
+     "gloss_en": "A particle that introduces the topic. Usage: Fu Yi's text has it too; the Wang Bi, Heshang Gong and Xiang'er texts do not."
+    },
+    {
+     "term": "神器",
+     "zhuyin": "ㄕㄣˊ ㄑㄧˋ",
+     "pinyin": "shén qì",
+     "gloss": "神的器物。教育部「器」是用具的總稱；怎樣算「神」，見爭議說明。",
+     "gloss_en": "A vessel of the spirits, a spirit-like thing. Usage: for the different views see the dispute note."
+    },
+    {
+     "term": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě",
+     "gloss": "第一個「也」用來下判斷：天下是神器。王弼、河上公、傅奕、想爾注本沒有。",
+     "gloss_en": "The first 也 marks the statement \"A is B\". Usage: the received texts do not have it."
+    },
+    {
+     "term": "可為",
+     "zhuyin": "ㄎㄜˇ ㄨㄟˊ",
+     "pinyin": "kě wéi",
+     "gloss": "可以被人刻意去做；天下是被做的對象，不是做的人。「為」讀ㄨㄟˊ。",
+     "gloss_en": "Can be worked at. Usage: all under heaven is what is worked at, not the one who works; 為 is ㄨㄟˊ."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "天下為什麼叫「神器」？\n因為沒有固定形狀：王弼說「神，無形無方也。器，合成也。無形以合，故謂之神器也」。\n因為是屬於神靈的東西：河上公說「器，物也。人乃天下之神物也，神物好安靜，不可以有為治」，「神器」就是人。蘇轍說小東西可以用力氣奪取，天下這麼大，「有神主之」。\n因為不是人力能得到的：林希逸說「天下神器，豈人力所可得」。李榮說的是帝王的寶座，「安大寳，守神器」。想爾注說要有上天的任命：「非天所任，往必敗失之矣」。\n《淮南子．原道》引「故天下神器，不可為也，為者敗之，執者失之」，接著說「天下之要，不在於彼而在於我」，重點在自身，沒有解釋「神器」。\n本書照字面譯，因為各家都從「神」和「器」兩個字出發。",
+   "disputed_note_en": "Why is all under heaven called 神器?\nBecause it has no fixed shape: Wang Bi says \"神 is what has no shape and no place; 器 is what is put together. What is put together without shape is therefore called 神器\".\nBecause it belongs to the spirits: Heshang Gong says \"器 is a thing. Human beings are the spirit-like things of all under heaven; spirit-like things are fond of peace and quiet and cannot be governed by doing\": here the 神器 are people. Su Che (Song) says that small things can be seized by force, but all under heaven is so great that \"there are spirits in charge of it\".\nBecause human strength cannot get it: Lin Xiyi (Song) says \"all under heaven is a spirit-like vessel; how could human strength obtain it?\" Li Rong (Tang) thinks of the throne: \"to rest on the great treasure and keep the vessel of the spirits\". For the Xiang'er commentary it takes heaven's charge: \"one whom heaven has not charged, if he goes for it, is sure to wreck and lose it\".\nThe Huainanzi, \"Tracing the Way\", quotes \"So all under heaven is a vessel of the spirits and cannot be worked at; who works at it wrecks it, who grips it loses it\", and goes on \"what matters in all under heaven does not lie in that but in me\". Its point is the self; it does not explain 神器.\nThis book translates the words as they stand, because all the views start from 神 \"spirit\" and 器 \"vessel\"."
+  },
+  {
+   "id": "laozi29-003",
+   "paragraph": 1,
+   "text": "為之者敗之，執之者失之。",
+   "chars": [
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "敗",
+     "zhuyin": "ㄅㄞˋ",
+     "pinyin": "bài"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "執",
+     "zhuyin": "ㄓˊ",
+     "pinyin": "zhí"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "失",
+     "zhuyin": "ㄕ",
+     "pinyin": "shī"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "刻意去做的人，會把它弄壞；緊抓不放的人，會失去它。",
+   "english": "To work at it is to wreck it; to grip it is to lose it.",
+   "notes": [
+    {
+     "term": "為之者、執之者",
+     "zhuyin": "ㄨㄟˊ ㄓ ㄓㄜˇ ㄓˊ ㄓ ㄓㄜˇ",
+     "pinyin": "wéi zhī zhě zhí zhī zhě",
+     "gloss": "刻意去做它的人、抓住它不放的人。這裡的「之」都是天下。第六十四章乙本也有這兩句，第二句作「執者」。甲本這裡作「為者」、「執者」，王弼、河上公、傅奕、想爾注本也是。",
+     "gloss_en": "One who works at it; one who grips it. Usage: 之 is all under heaven each time. Copy B has the same two lines in chapter 64, there with 執者. Here copy A has 為者 and 執者, as do the received texts."
+    },
+    {
+     "term": "敗之",
+     "zhuyin": "ㄅㄞˋ ㄓ",
+     "pinyin": "bài zhī",
+     "gloss": "把它弄壞，不是自己失敗。",
+     "gloss_en": "To ruin it; not \"to be defeated\"."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "王弼：「萬物以自然為性，故可因而不可為也，可通而不可執也。」東西有自己的本性，可以順著它，不能替它造；有來有往，所以抓不住。河上公把「執」講成教導太緊：「強執教之，則失其情實，生於詐偽也。」",
+   "commentary_en": "Wang Bi: \"The ten thousand things have being so of themselves as their nature; and so one can go by it but not work at it, can let it through but not grip it.\" Things have a nature that can be followed but not made, and they come and go, so that they cannot be held. Heshang Gong takes gripping as teaching with a tight hand: \"Hold on hard and teach them, and they lose what is real in them and come to live by deceit.\""
+  },
+  {
+   "id": "laozi29-004",
+   "paragraph": 2,
+   "text": "物或行或隋，或熱〔或吹，或強〕或䂳，或陪或墮。",
+   "chars": [
+    {
+     "c": "物",
+     "zhuyin": "ㄨˋ",
+     "pinyin": "wù"
+    },
+    {
+     "c": "或",
+     "zhuyin": "ㄏㄨㄛˋ",
+     "pinyin": "huò"
+    },
+    {
+     "c": "行",
+     "zhuyin": "ㄒㄧㄥˊ",
+     "pinyin": "xíng",
+     "br": "half"
+    },
+    {
+     "c": "或",
+     "zhuyin": "ㄏㄨㄛˋ",
+     "pinyin": "huò"
+    },
+    {
+     "c": "隋",
+     "zhuyin": "ㄙㄨㄟˊ",
+     "pinyin": "suí",
+     "lo": [
+      [
+       "通假",
+       "隨"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "或",
+     "zhuyin": "ㄏㄨㄛˋ",
+     "pinyin": "huò"
+    },
+    {
+     "c": "熱",
+     "zhuyin": "ㄖㄜˋ",
+     "pinyin": "rè",
+     "br": "half"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "或",
+     "zhuyin": "ㄏㄨㄛˋ",
+     "pinyin": "huò",
+     "fill": true
+    },
+    {
+     "c": "吹",
+     "zhuyin": "ㄔㄨㄟ",
+     "pinyin": "chuī",
+     "fill": true
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "或",
+     "zhuyin": "ㄏㄨㄛˋ",
+     "pinyin": "huò",
+     "fill": true
+    },
+    {
+     "c": "強",
+     "zhuyin": "ㄑㄧㄤˊ",
+     "pinyin": "qiáng",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "或",
+     "zhuyin": "ㄏㄨㄛˋ",
+     "pinyin": "huò"
+    },
+    {
+     "c": "䂳",
+     "zhuyin": "ㄘㄨㄛˋ",
+     "pinyin": "cuò",
+     "lo": [
+      [
+       "或通假",
+       "挫"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "或",
+     "zhuyin": "ㄏㄨㄛˋ",
+     "pinyin": "huò"
+    },
+    {
+     "c": "陪",
+     "zhuyin": "ㄆㄟˊ",
+     "pinyin": "péi",
+     "br": "half",
+     "lo": [
+      [
+       "通假",
+       "培"
+      ]
+     ]
+    },
+    {
+     "c": "或",
+     "zhuyin": "ㄏㄨㄛˋ",
+     "pinyin": "huò"
+    },
+    {
+     "c": "墮",
+     "zhuyin": "ㄏㄨㄟ",
+     "pinyin": "huī",
+     "lo": [
+      [
+       "異體字",
+       "隳"
+      ]
+     ]
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "事物，有的走在前面，有的跟在後面；有的溫熱，有的吹涼；有的強壯，有的受挫；有的培高，有的毀壞。",
+   "english": "Of things, some go ahead and some follow after; some are warm and some blow cool; some are strong and some are broken; some are banked up and some are torn down.",
+   "notes": [
+    {
+     "term": "物",
+     "zhuyin": "ㄨˋ",
+     "pinyin": "wù",
+     "gloss": "事物。王弼、河上公本作「故物」，傅奕本作「凡物」。",
+     "gloss_en": "Things. Usage: the Wang Bi and Heshang Gong texts have 故物, Fu Yi's 凡物."
+    },
+    {
+     "term": "或",
+     "zhuyin": "ㄏㄨㄛˋ",
+     "pinyin": "huò",
+     "gloss": "有的，不是「或者」；八個都是。也可以理解成同一個東西有時候這樣，有時候那樣。",
+     "gloss_en": "Some; not \"or\"; all eight. Usage: it can also be taken as \"at one time … at another\" of the same thing."
+    },
+    {
+     "term": "隋",
+     "zhuyin": "ㄙㄨㄟˊ",
+     "pinyin": "suí",
+     "gloss": "通假：隋 → 隨。跟隨。第二章也這樣寫。甲本、王弼、河上公、傅奕本作「隨」。",
+     "gloss_en": "Loan character: 隋 → 隨. To follow. Usage: as in chapter 2; copy A and the received texts have 隨."
+    },
+    {
+     "term": "熱",
+     "zhuyin": "ㄖㄜˋ",
+     "pinyin": "rè",
+     "gloss": "溫熱。甲本寫「炅」，也是「熱」。王弼本作「歔」，河上公本作「呴」，傅奕本作「噤」。",
+     "gloss_en": "Warm. Usage: copy A writes 炅, the same word. The Wang Bi text has 歔, the Heshang Gong text 呴 \"to breathe warm\", Fu Yi's 噤."
+    },
+    {
+     "term": "或吹，或強",
+     "zhuyin": "ㄏㄨㄛˋ ㄔㄨㄟ ㄏㄨㄛˋ ㄑㄧㄤˊ",
+     "pinyin": "huò chuī huò qiáng",
+     "gloss": "補字：據傅奕本。帛書上沒有破損，乙本「或熱」後面直接寫「或䂳」。兩種整理本都認為這裡漏了字，因為「熱」跟「吹」相對，「強」跟「䂳」相對。甲本這裡殘缺。用傅奕本，是因為它的幾對（噤和吹，強和到，培和墮）跟帛書相配；王弼本雖然也有「或吹」、「或強」，「強」卻跟「羸」相對，「挫」跟「隳」相對。「吹」是吹氣使東西變涼，河上公：「吹，寒也。」",
+     "gloss_en": "Supplied from: Fu Yi's text. \"Some blow cool, some are strong\". Usage: nothing is torn; copy B goes straight from 或熱 to 或䂳. Both modern editions hold that words were left out, since 熱 pairs with 吹 and 強 with 䂳. Copy A is lost here. Fu Yi's text is used because its pairs match those of the silk; the Wang Bi text also has 或吹 and 或強, but pairs 強 with 羸 \"weak\" and 挫 with 隳. 吹 is to blow cool, as Heshang Gong explains."
+    },
+    {
+     "term": "䂳",
+     "zhuyin": "ㄘㄨㄛˋ",
+     "pinyin": "cuò",
+     "gloss": "或通假：䂳 → 挫。折損、受挫。讀ㄘㄨㄛˋ。這個字是「石」加「坐」，教育部辭典沒有；「挫」也以「坐」為聲旁。2014年的整理者讀作「挫」，王弼本也有「挫」；1980年的整理者拿另一個表示折斷、損傷的字來比較，意思相近。",
+     "gloss_en": "Possible loan: 䂳 → 挫. Broken, brought down; read ㄘㄨㄛˋ. Usage: written 石 \"stone\" + 坐; it is not in the dictionary. 坐 is the phonetic part of both. The 2014 edition reads 挫, a word the Wang Bi text has in this list too; the 1980 edition compares another word for \"to break, injure\", with much the same sense."
+    },
+    {
+     "term": "陪",
+     "zhuyin": "ㄆㄟˊ",
+     "pinyin": "péi",
+     "gloss": "通假：陪 → 培。加土培高。兩字都以「咅」為聲旁。兩種整理本讀作「培」，傅奕本作「培」；甲本寫「坏」；王弼本作「挫」，河上公本作「載」。",
+     "gloss_en": "Loan character: 陪 → 培. To bank up with earth. Usage: both have the phonetic part 咅. Both modern editions read 培, as Fu Yi's text has; copy A writes 坏, the Wang Bi text has 挫, the Heshang Gong text 載."
+    },
+    {
+     "term": "墮",
+     "zhuyin": "ㄏㄨㄟ",
+     "pinyin": "huī",
+     "gloss": "異體字：墮 → 隳。毀壞。讀ㄏㄨㄟ，不讀ㄉㄨㄛˋ；教育部這個音的「墮」同「隳」。甲本、傅奕本也寫「墮」；王弼、河上公本作「隳」。",
+     "gloss_en": "Variant form: 墮 → 隳. To tear down; read ㄏㄨㄟ, not ㄉㄨㄛˋ. Usage: copy A and Fu Yi's text also have 墮, the Wang Bi and Heshang Gong texts 隳."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這裡有兩個問題：這串話一共有幾對？它說明什麼？\n先說幾對。乙本照寫只有三對：行和隋、熱和䂳、陪和墮，「熱」跟「䂳」並不相對。1980年的整理者說可以據傅奕本補「或吹，或強」，2014年的整理者照補。王弼、河上公、傅奕、想爾注本都是四對八項。\n再說意思。事物本來就不一樣，應當順著它：王弼說「凡此諸或，言物事逆順反覆，不施為執割也」。司馬光說「此皆物自然之性」。蘇轍說這些都是「物之自然，而勢之不免者也」。林希逸說走在前面的就聽它走，跟在後面的就聽它跟，都是自然。\n有一面就必有另一面：河上公說「上所行，下必隨之也」、「有所溫必有所寒也」、「有所安必有所危」，用來說明「人君不可以有為治國與治身也」。想爾注說「善惡同規，禍福同根」，得到福要當心禍來，又說「強後必更羸」。\n本書補成四對，譯成「有的……有的……」，因為原文只列出各種情形，沒有說是哪一種道理。",
+   "disputed_note_en": "There are two questions. How many pairs are there? And what does the list show?\nFirst, the pairs. As written, copy B has only 行 and 隋, 熱 and 䂳, 陪 and 墮, and 熱 \"warm\" is not the opposite of 䂳 \"broken\". The 1980 editors say that 或吹，或強 can be supplied from Fu Yi's text, and the 2014 editors supply it. The Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts all have four pairs, eight items.\nNext, the sense. Things are simply unlike, and one should go along with them: Wang Bi says \"all these 'some' mean that things and affairs go against and along, back and forth; one does not work on them, grip them or cut them\". Sima Guang (Song): \"these are all the nature that things have of themselves\". Su Che (Song): they are \"what things are of themselves, and what circumstances make unavoidable\". Lin Xiyi (Song) says: let what goes ahead go, let what follows follow; all of it is so of itself.\nWhere there is one side there must be the other: Heshang Gong says \"what those above do, those below are sure to follow\", \"where there is warmth there is sure to be cold\", \"where there is safety there is sure to be danger\", to make clear that \"a ruler cannot govern the state or the body by doing\". The Xiang'er commentary says \"good and evil have one measure, ill and good fortune one root\": when fortune comes, beware of misfortune, and \"what was strong is afterwards sure to be weak\".\nThis book supplies the words to make four pairs and translates \"some … some …\", because the text only lists the cases and does not say which lesson it draws.",
+   "textual_note": "䂳。維基文庫作「坐」；1980年和2014年整理本都作「䂳」（「石」和「坐」）。帛書照片上兩部分都看得出來。「或吹，或強」帛書沒有，也沒有破損：抄寫的人漏了。甲本這裡殘缺，據傅奕本補。",
+   "textual_note_en": "Reading: 䂳. Wikisource has 坐; the 1980 and 2014 editions both have 䂳, 石 \"stone\" with 坐. Both parts can be made out on the silk photograph. 或吹，或強 is not on the silk, though nothing is torn there: the scribe left it out. Copy A is broken here, so it is supplied from the Fu Yi text."
+  },
+  {
+   "id": "laozi29-005",
+   "paragraph": 2,
+   "text": "是以𦔻人去甚，去大，去諸。",
+   "chars": [
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "𦔻",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng",
+     "lo": [
+      [
+       "異體字",
+       "聖"
+      ]
+     ]
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "去",
+     "zhuyin": "ㄑㄩˋ",
+     "pinyin": "qù"
+    },
+    {
+     "c": "甚",
+     "zhuyin": "ㄕㄣˋ",
+     "pinyin": "shèn"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "去",
+     "zhuyin": "ㄑㄩˋ",
+     "pinyin": "qù"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄊㄞˋ",
+     "pinyin": "tài",
+     "lo": [
+      [
+       "古今字",
+       "泰"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "去",
+     "zhuyin": "ㄑㄩˋ",
+     "pinyin": "qù"
+    },
+    {
+     "c": "諸",
+     "zhuyin": "ㄕㄜ",
+     "pinyin": "shē",
+     "lo": [
+      [
+       "通假",
+       "奢"
+      ]
+     ]
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "因此聖人除掉過分的，除掉過大的，除掉奢侈的。",
+   "english": "And so the sage lets go of what goes too far, lets go of what is too great, lets go of what is lavish.",
+   "notes": [
+    {
+     "term": "𦔻",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng",
+     "gloss": "異體字：𦔻 → 聖。「𦔻人」就是聖人。",
+     "gloss_en": "Variant form: 𦔻 → 聖. 𦔻人 is the sage."
+    },
+    {
+     "term": "去",
+     "zhuyin": "ㄑㄩˋ",
+     "pinyin": "qù",
+     "gloss": "捨棄、除掉，不是現代的「前往」；三個都是。陸德明音「羌呂反」，讀ㄑㄩˇ。",
+     "gloss_en": "To let go of, discard; all three. Usage: not the modern \"to go to\". Lu Deming gives the reading ㄑㄩˇ."
+    },
+    {
+     "term": "甚",
+     "zhuyin": "ㄕㄣˋ",
+     "pinyin": "shèn",
+     "gloss": "過分。",
+     "gloss_en": "Too much, going too far."
+    },
+    {
+     "term": "大",
+     "zhuyin": "ㄊㄞˋ",
+     "pinyin": "tài",
+     "gloss": "古今字：大 → 泰。過大、放縱。讀ㄊㄞˋ，不讀ㄉㄚˋ。教育部「大」有ㄊㄞˋ一音，通「太」、「泰」；兩種整理本都讀作「泰」，王弼、河上公、傅奕本作「泰」。甲本也寫「大」。",
+     "gloss_en": "Older form: 大 → 泰. Too great, overdone; read ㄊㄞˋ, not ㄉㄚˋ. Usage: both modern editions read 泰, which the Wang Bi, Heshang Gong and Fu Yi texts have. Copy A also has 大."
+    },
+    {
+     "term": "諸",
+     "zhuyin": "ㄕㄜ",
+     "pinyin": "shē",
+     "gloss": "通假：諸 → 奢。奢侈。讀ㄕㄜ，不讀ㄓㄨ。兩字都以「者」為聲旁。甲本寫「楮」；兩種整理本讀作「奢」，王弼、河上公、傅奕本作「奢」。王弼、河上公、傅奕本的次序是甚、奢、泰。",
+     "gloss_en": "Loan character: 諸 → 奢. Lavish; read ㄕㄜ, not ㄓㄨ. Usage: both have the phonetic part 者. Copy A writes 楮; both modern editions read 奢, which the received texts have. Their order is 甚, 奢, 泰."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "河上公把三個字分開講：「甚謂貪淫聲色。奢謂服飾飲食。泰謂宮室臺榭。」除掉這三樣，處在中和，天下自然會改變。林希逸卻說三個字都是「過當之名」，只是一個意思，反覆說是為了加強。王弼說的是為什麼要除掉：「除其所以迷，去其所以惑，故心不亂而物性自得之也。」",
+   "commentary_en": "Heshang Gong gives each word its own sense: \"甚 is greed for music and beauty, 奢 is dress, food and drink, 泰 is palaces and terraces.\" Let go of the three, stay in the harmony of the center, and all under heaven changes of itself. Lin Xiyi (Song) says instead that all three are \"names for going past what is fitting\", one idea said again and again for force. Wang Bi tells why: \"Remove what leads into confusion, let go of what makes for doubt; then the heart is not disordered, and the nature of things comes into its own.\""
+  }
+ ],
+ "paragraph_count": 2
+}

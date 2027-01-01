@@ -1,0 +1,117 @@
+# 老子・德道經 第二十五章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 有物昆成，/先天地生。
+Z: ㄧㄡˇ ㄨˋ ㄏㄨㄣˋ ㄔㄥˊ ㄒㄧㄢ ㄊㄧㄢ ㄉㄧˋ ㄕㄥ
+B: 有一個東西，混沌不分，而能成就萬物，比天地更早生出來。
+E: Something there is, blended past telling apart, and by it things come to be complete; it was born ahead of heaven and earth.
+N: 物|ㄨˋ|東西，這裡指道。第二十一章也用「有物」說道。郭店竹簡相當於「物」的這個字，現代學者裘錫圭讀作「狀」，形狀；也有人讀作「物」（據2011年《郭店楚墓竹書》整理本）。|A thing; here the Way, as in chapter 21. Usage: for the matching character in the Guodian bamboo text the modern scholar Qiu Xigui reads 狀 "form", others 物 (see the 2011 edition of the Guodian bamboo slips).
+N: 昆|ㄏㄨㄣˋ|或通假：昆 → 混。混同，分不出彼此。讀ㄏㄨㄣˋ，不讀ㄎㄨㄣ。甲本也寫「昆」。2014年的整理者讀作「混」，王弼、河上公、傅奕、想爾注本作「混」。1980年的整理者照「昆」字本來的意思講：《說文》「昆：同也」，合在一起。兩種講法都是混同不分。|Possible loan: 昆 → 混. Blended, not to be told apart; read ㄏㄨㄣˋ, not ㄎㄨㄣ. Usage: copy A also has 昆. The 2014 edition reads 混, as the received texts have; the 1980 edition keeps 昆 in its old sense "together, as one" (so the Shuowen). Either way the sense is "blended".
+N: 成|ㄔㄥˊ|成就、完成。完成的是萬物，還是它自己，見爭議說明。|To complete, or to be complete. Usage: whether it completes things or is itself complete is disputed; see the dispute note.
+N: 先天地|ㄒㄧㄢ ㄊㄧㄢ ㄉㄧˋ|在天地之前。「先」後面直接接比較的對象。|Ahead of heaven and earth. Usage: 先 takes what it comes before as its object.
+D: 「混成」是它成就萬物，還是它自己混然而成？
+D: 成就萬物：王弼說「混然不可得而知，而萬物由之以成，故曰混成也」。河上公說「謂道無形，混沌而成萬物，乃在天地之前」。難處是原文沒有「萬物」兩個字。
+D: 自己成為一體：司馬光說「混然自成」。蘇轍說道不清也不濁，不來也不去，「混然而成體」。李榮說「混沌無形自然而得，故曰混成」。這樣讀，「成」不必補出對象；難處是早期的兩家都不這樣講。
+D: 本書依王弼、河上公，因為兩家都說成就的是萬物。
+DE: Does 混成 mean that it completes things, or that it is itself complete in its blending?
+DE: It completes things: Wang Bi says "blended, it cannot be known, yet the ten thousand things are completed by it; hence 混成". Heshang Gong: "this says that the Way has no shape; in a blur it completes the ten thousand things, and it was there before heaven and earth". The difficulty is that the line does not have the words "ten thousand things".
+DE: It is itself complete: Sima Guang (Song) says "blended, complete of itself". Su Che (Song) says that the Way is neither clear nor clouded, neither going nor coming, "blended, and so forming one body". Li Rong (Tang): "a blur without shape, got of itself; hence 混成". On this reading no object has to be supplied; the difficulty is that neither of the two early commentators takes it so.
+DE: This book follows Wang Bi and Heshang Gong, because both say that what is completed is the ten thousand things.
+
+---
+T: 蕭呵漻呵，/獨立而不𪻞，/可以為天地母。
+Z: ㄐㄧˊ ㄏㄜ ㄌㄧㄠˊ ㄏㄜ ㄉㄨˊ ㄌㄧˋ ㄦˊ ㄅㄨˋ ㄍㄞˇ ㄎㄜˇ ㄧˇ ㄨㄟˊ ㄊㄧㄢ ㄉㄧˋ ㄇㄨˇ
+B: 寂靜無聲啊，空虛無形啊，它獨自站立而不改變，可以作天地的母親。
+E: So soundless! So empty! It stands with nothing beside it and does not alter; it can be mother to heaven and earth.
+N: 蕭|ㄐㄧˊ|通假：蕭 → 寂。沒有聲音。讀ㄐㄧˊ，不讀ㄒㄧㄠ。兩種整理本都讀作「寂」，王弼、河上公、傅奕本作「寂」；甲本寫「繡」。河上公：「寂者，無音聲。」|Loan character: 蕭 → 寂. Without a sound; read ㄐㄧˊ, not ㄒㄧㄠ. Usage: both modern editions read 寂, which the Wang Bi, Heshang Gong and Fu Yi texts have; copy A writes 繡.
+N: 漻|ㄌㄧㄠˊ|或通假：漻 → 寥。空虛。兩種整理本都讀作「寥」，王弼、河上公本作「寥」；甲本寫「繆」。河上公：「寥者，空無形。」照「漻」字本身講是清靜，教育部引《韓非子．主道》「寂乎其無位而處，漻乎莫得其所」，意思也相近。|Possible loan: 漻 → 寥. Empty. Usage: both modern editions read 寥, as do the Wang Bi and Heshang Gong texts; copy A writes 繆. Taken as written, 漻 is "still and clear", which is not far off.
+N: 呵|ㄏㄜ|語氣詞，「啊」；兩個都是。王弼、河上公本作「兮」。|An exclamation; both times. Usage: the Wang Bi and Heshang Gong texts have 兮.
+N: 獨立|ㄉㄨˊ ㄌㄧˋ|獨自站立，沒有跟它相配的。河上公：「獨立者，無匹雙。」不是現代政治上的「獨立」。|To stand alone, with nothing to match it. Usage: so Heshang Gong; not modern "independent".
+N: 𪻞|ㄍㄞˇ|通假：𪻞 → 改。改變。這個字左邊是「玉」，右邊是「亥」，教育部辭典沒有；讀ㄍㄞˇ。兩種整理本都讀作「改」，王弼、河上公、傅奕、想爾注本作「改」。甲本這裡殘缺。|Loan character: 𪻞 → 改. To change; read ㄍㄞˇ. Usage: the character has 玉 "jade" on the left and 亥 on the right and is not in the dictionary. Both modern editions read 改, as the received texts have. Copy A is lost here.
+N: 可以為|ㄎㄜˇ ㄧˇ ㄨㄟˊ|可以當作、可以成為。主語是這個「物」。|Can be, can count as. Usage: the subject is still the "thing".
+N: 母|ㄇㄨˇ|母親，比喻生養者。河上公：「道育養萬物精氣，如母之養子。」|Mother: a figure for what bears and feeds.
+D: 這裡有兩個問題：有沒有「周行而不殆」這一行？是「天地母」還是「天下母」？
+D: 先說「周行而不殆」。王弼、河上公、傅奕、想爾注本在「不改」後面都有這一行（想爾注本沒有「而」）。王弼說「周行無所不至而免殆」，道走遍各處而沒有危險。《韓非子．解老》解釋第一章時也說聖人「用其周行，强字之曰『道』」，把「周行」和給道取名連在一起，但是沒有說引自這一章。帛書兩本和郭店竹簡都沒有這一行（郭店據2011年《郭店楚墓竹書》整理本）。1980年的整理者認為乙本抄漏了；2014年的整理者只在甲本的注裡指出這三種古本都沒有。
+D: 再說「母」。帛書兩本和司馬光本作「天地母」，跟上文「先天地生」相接：道生在天地之前，所以是天地的母親。王弼、河上公、傅奕、想爾注本和郭店竹簡作「天下母」，是世上萬物的母親；第五十二章也說「天下有始，以為天下母」。
+D: 本書照乙本的字，不補「周行而不殆」，也譯作「天地」。
+DE: There are two questions. Did the text have the line 周行而不殆 "it goes round everywhere and is in no danger"? And is it the mother of heaven and earth, or of all under heaven?
+DE: First, the line on going round. The Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts all have it after 不改 (the Xiang'er text without 而). Wang Bi says "it goes round, there is nowhere it does not reach, and it keeps clear of danger". The Han Feizi, explaining chapter 1, also says that the sage "makes use of its going round and, forced to it, gives it the byname 'the Way'", which joins 周行 to the naming of the Way, though it does not say that the word comes from this chapter. Neither silk copy has the line, nor has the Guodian bamboo text (see the 2011 edition). The 1980 editors think that copy B dropped it; the 2014 editors, in their note on copy A, only point out that the three early copies lack it.
+DE: Next, the mother. Both silk copies and Sima Guang's text have "heaven and earth", which goes with "born ahead of heaven and earth" above: the Way was there before them, and so is their mother. The Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts and the Guodian text have "all under heaven", the mother of the things of the world; chapter 52 also has "Under heaven there was a beginning; take it as the mother of all under heaven".
+DE: This book keeps to copy B: it does not supply the line on going round, and it translates "heaven and earth".
+K: 𪻞。維基文庫作「改」；1980年和2014年整理本都作「𪻞」（左「玉」右「亥」）。帛書照片模糊，不能確定。今從兩種整理本。
+KE: Reading: 𪻞. Wikisource has 改; the 1980 and 2014 editions both have 𪻞, written with 玉 "jade" and 亥. The silk photograph is blurred and does not settle it. We follow the two editions.
+
+---
+T: 吾未知亓名也，/字之曰道，/吾強為之名曰大。
+Z: ㄨˊ ㄨㄟˋ ㄓ ㄑㄧˊ ㄇㄧㄥˊ ㄧㄝˇ ㄗˋ ㄓ ㄩㄝ ㄉㄠˋ ㄨˊ ㄑㄧㄤˇ ㄨㄟˊ ㄓ ㄇㄧㄥˊ ㄩㄝ ㄉㄚˋ
+B: 我還不知道它的名，給它取個字，叫「道」；我勉強給它取個名，叫「大」。
+E: Its name I do not yet know. For a byname I call it the Way; pressed to give it a name, I say "great".
+N: 未知|ㄨㄟˋ ㄓ|還不知道。甲本也作「未知」；王弼、河上公、傅奕、想爾注本作「不知」。|Not yet to know. Usage: copy A also has 未知; the received texts have 不知 "do not know".
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。它的，指上面說的那個「物」。|Variant form: 亓 → 其. Its: of the "thing" above.
+N: 字|ㄗˋ|取「字」，動詞。古人出生後有「名」，成年以後另取一個「字」，供別人稱呼。這裡說：真正的「名」不知道，只能用「字」來稱呼它。|To give a byname; a verb. Usage: in old China a person had a given name (名) and, once grown, a byname (字) for others to use. Here the true name is not known, and only a byname can be given.
+N: 強|ㄑㄧㄤˇ|勉強。讀ㄑㄧㄤˇ，不讀ㄑㄧㄤˊ；陸德明音「其丈反」。傅奕本上一行也有這個字：「故強字曰道」。|Forcedly, for want of anything better; read ㄑㄧㄤˇ, not ㄑㄧㄤˊ. Usage: Fu Yi's text has it in the line before as well.
+N: 為之名|ㄨㄟˊ ㄓ ㄇㄧㄥˊ|給它取名。「為」是動詞，讀ㄨㄟˊ；「之」是它；跟第十五章「強為之容」是同一種句式。|To make a name for it. Usage: 為 is a verb, ㄨㄟˊ, and 之 "it"; the same pattern as 強為之容 in chapter 15.
+C: 王弼用「名」和「字」的分別來解釋：「夫名以定形，字以稱可言。」名是用來確定形狀的，道沒有形狀，所以不能有名；字只是取一個說得出口的稱呼，「道」是其中最大的。他又說，一叫做「大」就有了界限，「有分則失其極矣」。想爾注卻說「吾」就是道，是道「還嘆道美，難可名字」，自己讚歎自己。河上公說「大」是「高而無上，羅而無外，無不包容」。
+CE: Wang Bi explains the line by the difference between name and byname: "A name is for fixing a shape; a byname is for calling by what can be said." The Way has no shape and so can have no name; a byname is only something that can be spoken, and "the Way" is the greatest of these. He adds that to call it "great" already sets a limit, and "where there is a limit, its utmost is lost". For the Xiang'er commentary 吾 "I" is the Way itself, which "turns to sigh at the beauty of the Way, so hard to name". For Heshang Gong "great" means "so high that nothing is above it, so wide in its net that nothing is outside it, with room for everything".
+
+@p2
+T: 大曰筮，~筮曰遠，~遠曰反。
+Z: ㄉㄚˋ ㄩㄝ ㄕˋ ㄕˋ ㄩㄝ ㄩㄢˇ ㄩㄢˇ ㄩㄝ ㄈㄢˇ
+B: 大，就是往前去；往前去，就是遠；遠，就是返回來。
+E: Great, that is to say, going onward; going onward, that is to say, far off; far off, that is to say, turning back.
+N: 曰|ㄩㄝ|叫做、就是說；三個都是。|That is to say, is called; all three times.
+N: 筮，筮|ㄕˋ ㄕˋ|通假：筮 → 逝。往前去。「筮」本來是用蓍草占卜，跟行走無關，同音借用。《說文》：「逝：往也。」甲本也寫「筮」；兩種整理本讀作「逝」，王弼、河上公、傅奕、想爾注本作「逝」。帛書在「大」、「筮」、「遠」後面各加重複號「﹦」，表示那個字再讀一次：「大﹦曰筮﹦曰遠﹦曰反」。第一個「大」接著上一句：「名曰大。大曰筮」。|Loan character: 筮 → 逝. To go onward, go off. Usage: 筮 "to divine with yarrow stalks" is borrowed for its sound. Copy A also has 筮; both modern editions read 逝, as the received texts have. The silk puts the repeat mark ﹦ after 大, 筮 and 遠, and each is read again: 大﹦曰筮﹦曰遠﹦曰反. The mark after 大 joins this sentence to the one before: 名曰大。大曰筮.
+N: 反|ㄈㄢˇ|或通假：反 → 返。返回。傅奕本作「返」，兩字同音，「返」原本就寫作「反」。王弼照「反」字講，見爭議說明。第四十章「反也者，道之動也」也是這個字，本書在那裡依王弼，講成「反面」。|Possible loan: 反 → 返. To turn back. Usage: Fu Yi's text has 返, a word first written 反. Wang Bi explains it otherwise; see the dispute note. In chapter 40, "the motion of the Way", this book follows Wang Bi and takes the same character as "the opposite".
+D: 「反」是返回，還是別的意思？
+D: 返回，回到人身上：河上公說「言其遠不越絕，乃復反在人身也」。李榮也說「體之近在於身，故謂之返也」。蘇轍說往外求，越求越遠，「雖逝雖遠，然反而求之一心足矣」。
+D: 返回，不說是人身：想爾注說道一下子能遠去，一下子「便能還反也」。林希逸說「反者復歸於根之意也」，並且說講成「反求諸身」是不對的。
+D: 王弼不講返回：「遠，極也」，走到了盡頭；「不隨於所適，其體獨立，故曰反也」，道不跟著它去的地方走，本身一直獨立。
+D: 本書取「返回」，因為河上公、想爾注、李榮、蘇轍、林希逸都有這個意思；回到哪裡，譯文不說。
+DE: Is 反 "to turn back", or something else?
+DE: To turn back, into the human person: Heshang Gong says "far as it is, it does not go beyond reach, but comes back again into the human body". Li Rong (Tang) too: "its substance is near, in the body; hence it is called turning back". Su Che (Song) says that looking outward one only gets farther away: "though it goes on and is far, turn back and look for it in the one mind, and that is enough".
+DE: To turn back, but not into the person: the Xiang'er commentary says that the Way can go far off in an instant and in an instant "can come back". Lin Xiyi (Song) says "反 means going home again to the root", and adds that to take it as looking for it in oneself is wrong.
+DE: Wang Bi does not speak of return: "far is the utmost", it has gone to the very end; "it does not follow along to where it goes, its substance stands alone; hence 反".
+DE: This book takes "to turn back", because Heshang Gong, the Xiang'er commentary, Li Rong, Su Che and Lin Xiyi all have that sense. The translation does not say where to.
+
+---
+T: 道大，~天大，~地大，~王亦大。/國中有四大，/而王居一焉。
+Z: ㄉㄠˋ ㄉㄚˋ ㄊㄧㄢ ㄉㄚˋ ㄉㄧˋ ㄉㄚˋ ㄨㄤˊ ㄧˋ ㄉㄚˋ ㄩˋ ㄓㄨㄥ ㄧㄡˇ ㄙˋ ㄉㄚˋ ㄦˊ ㄨㄤˊ ㄐㄩ ㄧ ㄧㄢ
+B: 道是大的，天是大的，地是大的，王也是大的。在這整個範圍裡有四樣大的，王佔其中之一。
+E: The Way is great, heaven is great, earth is great, and the king too is great. Inside the bounds there are four great ones, and one of the four is the king.
+N: 王|ㄨㄤˊ|君王。帛書兩本都作「王」，王弼、河上公本也作「王」；傅奕本這一行作「人」，下面仍作「王」；想爾注本兩處都作「生」。見爭議說明。|The king. Usage: both silk copies have 王, as do the Wang Bi and Heshang Gong texts. Fu Yi's text has 人 "human beings" in this line but still 王 below; the Xiang'er text has 生 "life" in both places. See the dispute note.
+N: 國|ㄩˋ|或通假：國 → 域。範圍、界限之內的地方。讀ㄩˋ，不讀ㄍㄨㄛˊ。2014年的整理者讀作「域」，王弼、河上公、傅奕、想爾注本和郭店竹簡（據2011年《郭店楚墓竹書》整理本）都作「域」。1980年的整理者照印「國」，沒有說借作別的字。見爭議說明。|Possible loan: 國 → 域. Bounds, a bounded space; read ㄩˋ, not ㄍㄨㄛˊ. Usage: the 2014 edition reads 域, which the received texts and the Guodian bamboo text (2011 edition) have. The 1980 edition prints 國 "state" and does not say that it stands for another word. See the dispute note.
+N: 居一|ㄐㄩ ㄧ|占其中一個位置。王弼、河上公本作「居其一」。|To hold one of the places. Usage: the Wang Bi and Heshang Gong texts have 居其一 "one of them".
+N: 焉|ㄧㄢ|在那裡面，指四大當中；也帶句末語氣。|Among them: of the four. Usage: 焉 at the end of a sentence often stands for "in it".
+D: 這裡有兩個問題：第四樣為什麼是「王」？「國」是什麼地方？
+D: 先說「王」。王弼說「天地之性，人為貴，而王是人之主也」，王代表人。河上公說王大是「無所不制也」。司馬光說這是「明王者，不得以位自驕」，是提醒君王。《淮南子．道應》講完齊桓公不因小毛病而不用人才的故事，引這幾句，說「以言其能包裹之也」，王大是因為能包容。它的次序是天、地、道、王，郭店竹簡也一樣（據2011年《郭店楚墓竹書》整理本）。
+D: 傅奕本前面作「人亦大」，跟下一句「人法地」相合，但是後面又說「而王處其一尊」。想爾注本作「生大」，說「生，道之別體也」，第四大是生命。
+D: 再說「國」。讀作「域」：河上公說是「八極之內」，天地八方的範圍；王弼說道也還有名稱，沒有名稱的才叫「域」，道、天、地、王都在裡面。甲本在德經裡用「邦」字說國家，這裡卻跟乙本一樣寫「國」，這一點跟「域」的讀法相合。照字面講成「國」，就是國家當中有四大；難處是天地不在一國之內。
+D: 本書「王」照帛書；「國」讀作「域」，因為2014年的整理者和傳世各本都這樣讀。
+DE: There are two questions. Why is the fourth one the king? And what place is 國?
+DE: First, the king. Wang Bi says "of all natures between heaven and earth the human is the most precious, and the king is the lord of human beings": the king stands for them. For Heshang Gong the king is great because "there is nothing he does not control". Sima Guang (Song) hears a warning: it "makes clear that a king must not be proud of his place". The Huainanzi, "Responses of the Way", quotes these lines after a story in which Duke Huan of Qi does not let small faults keep him from using a man of talent, and says that they tell "how he can wrap them all round": the king is great because he has room for others. Its order is heaven, earth, the Way, the king, and so is that of the Guodian bamboo text (see the 2011 edition).
+DE: Fu Yi's text has "human beings too are great" in the first line, which fits 人法地 in the next sentence, but then goes on "and the king holds the honor of one". The Xiang'er text has "life is great" and says "life is another body of the Way": the fourth great one is life.
+DE: Next, 國. Read as 域: for Heshang Gong it is the space "within the eight limits", all that lies under heaven in every direction. Wang Bi says that even "the Way" is still a name, and that only what has no name is called 域; the Way, heaven, earth and the king are all inside it. Copy A, which writes 邦 for "state" in the De half, has 國 here like copy B, and this agrees with reading 域. Taken as written, 國 would be "in the state there are four great ones"; the difficulty is that heaven and earth are not inside a state.
+DE: This book keeps the silk's king, and reads 國 as 域, because the 2014 edition and all the received texts read it so.
+K: 王。維基文庫作「人亦大」；1980年和2014年整理本都作「王亦大」。帛書照片上「王」字清楚。
+KE: Reading: 王. Wikisource has 人亦大; the 1980 and 2014 editions both have 王亦大. On the silk photograph 王 is clear.
+
+---
+T: 人法地，~地法天，/天法道，~道法自然。
+Z: ㄖㄣˊ ㄈㄚˇ ㄉㄧˋ ㄉㄧˋ ㄈㄚˇ ㄊㄧㄢ ㄊㄧㄢ ㄈㄚˇ ㄉㄠˋ ㄉㄠˋ ㄈㄚˇ ㄗˋ ㄖㄢˊ
+B: 人效法地，地效法天，天效法道，道效法自己就是這樣的樣子。
+E: Human beings take their measure from earth, earth from heaven, heaven from the Way, and the Way from what is so of itself.
+N: 法|ㄈㄚˇ|效法、拿來作準則，動詞；四個都是。王弼：「法，謂法則也。」|To take as one's pattern; a verb, all four times.
+N: 人法地，地法天|ㄖㄣˊ ㄈㄚˇ ㄉㄧˋ ㄉㄧˋ ㄈㄚˇ ㄊㄧㄢ|人效法地，地效法天。帛書在「地」、「天」、「道」後面各加重複號「﹦」，表示那個字再讀一次：「人法地﹦法天﹦法道﹦法自然」。|Usage: the silk puts the repeat mark ﹦ after 地, 天 and 道, and each is read again as the subject of the next clause: 人法地﹦法天﹦法道﹦法自然.
+N: 自然|ㄗˋ ㄖㄢˊ|自己就這樣，不是現代說的「大自然」，跟第十七、二十三章一樣。|So of itself; not the modern "Nature". As in chapters 17 and 23.
+D: 這裡有兩個問題：「道法自然」，是不是道上面還有一個「自然」？「人」是所有的人，還是君王？
+D: 先說「自然」。道上面沒有別的：河上公說「道性自然，無所法也」，道本來就是這樣，沒有效法什麼。想爾注說「自然者，與道同號異體」，是同一個東西的兩個名稱。王弼說「法自然者，在方而法方，在圓而法圓，於自然無所違也」，是順著各樣東西本來的樣子。
+D: 排在道的上面：林希逸說「是自然又大於道與天地也」，又說意思只是道到「自然」就到了極點。蘇轍說「道不若自然」。王弼也說「自然者，無稱之言，窮極之辭也」，是沒有名稱、說到盡頭的話，還說它們「轉相法也」，一個接一個地效法。王弼的話兩邊都用得上，不能決定。
+D: 再說「人」。河上公說「人當法地安靜和柔也」，說的是人。李榮說是「為人主者」，四行都是說君王效法天地和道，「非天地以相法也」。上文的四大是「王」，這一句卻說「人」。
+D: 本書照字面譯作「人」；「自然」依河上公，講成道自己就這樣，不當作道以外的另一樣東西，因為「自然」在別的章裡也是這個意思。
+DE: There are two questions. Does 道法自然 put something above the Way? And is 人 everyone, or the king?
+DE: First, 自然. Nothing is above the Way: Heshang Gong says "the nature of the Way is to be so of itself; there is nothing it patterns itself on". The Xiang'er commentary: "'so of itself' and the Way are the same in title and different in body", two names for one thing. Wang Bi: to pattern oneself on it is "in what is square to go by the square, in what is round to go by the round, and nowhere to go against what is so of itself", that is, to go along with each thing as it is.
+DE: It stands above the Way: Lin Xiyi (Song) says "then what is so of itself is greater still than the Way and heaven and earth", and adds that the sense is only that the Way reaches its utmost there. Su Che (Song) says "the Way does not equal what is so of itself". Wang Bi too calls it "a word for what has no name, an expression for the utmost limit", and says that they "take pattern one from another in turn". His words can serve both sides and do not decide.
+DE: Next, 人. Heshang Gong says "people should pattern themselves on earth, peaceful, quiet, gentle and soft". For Li Rong (Tang) it is "the one who is lord of men": all four lines tell how the ruler patterns himself on earth, heaven and the Way, "not that heaven and earth pattern themselves on each other". Among the four great ones above stood the king; here the word is "human beings".
+DE: This book translates 人 as it stands. For 自然 it follows Heshang Gong, the Way being so of itself, and does not make it a further thing outside the Way, because the word has this sense in the other chapters too.

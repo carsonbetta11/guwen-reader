@@ -1,0 +1,101 @@
+# 老子・德道經 第二十六章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 重為輕根，=靜為趮君。
+Z: ㄓㄨㄥˋ ㄨㄟˊ ㄑㄧㄥ ㄍㄣ ㄐㄧㄥˋ ㄨㄟˊ ㄗㄠˋ ㄐㄩㄣ
+B: 重的，是輕的根；安靜，是躁動的主宰。
+E: What is light has its root in what is heavy; what is restless has its lord in what is still.
+N: 為|ㄨㄟˊ|是；兩個都是。|To be; both times.
+N: 根|ㄍㄣ|樹根，比喻根本。河上公：「草木之花葉輕，故零落，根重故長存也。」|Root. Usage: Heshang Gong thinks of plants: flowers and leaves are light and fall, the root is heavy and lasts.
+N: 趮|ㄗㄠˋ|異體字：趮 → 躁。急躁、動個不停，跟「靜」相反。《說文》：「趮：疾也。」教育部「躁」有「動、擾動」一義。甲本也寫「趮」；韓非子和王弼、河上公、傅奕、想爾注本作「躁」。|Variant form: 趮 → 躁. Restless, always on the move; the opposite of 靜. Usage: copy A also has 趮; Han Feizi and the received texts have 躁.
+N: 君|ㄐㄩㄣ|主宰、君主。這一章用它作比喻，也真的說到君王。|Lord, ruler. Usage: a figure here, but the chapter goes on to speak of a real king.
+C: 《韓非子．喻老》把這兩句講成權力：「制在己曰重，不離位曰静。」控制權在自己手裡叫「重」，不離開自己的位子叫「靜」。王弼講的是一般的道理：「不行者使行，不動者制動」，不走的使別的走，不動的管住動的。河上公說治國，也說養身：「人君不重則不尊，治身不重則失神。」
+CE: The Han Feizi takes the two lines as being about power: "To have control in one's own hands is called heavy; not to leave one's place is called still." Wang Bi states a general law: "what does not go makes others go, what does not move controls movement". Heshang Gong speaks of the state and of the body: "If a ruler is not heavy he is not respected; if in caring for the body one is not heavy, the spirit is lost."
+K: 趮。維基文庫作「躁」；1980年和2014年整理本都作「趮」（「走」旁）。帛書照片上左邊墨跡糊在一起，不能確定。今從兩種整理本。
+KE: Reading: 趮. Wikisource has 躁; the 1980 and 2014 editions both have 趮, written with 走 "run". On the silk photograph the ink on the left side has run together and does not settle it. We follow the two editions.
+
+---
+T: 是以君子冬日行，/不遠亓甾重。
+Z: ㄕˋ ㄧˇ ㄐㄩㄣ ㄗˇ ㄓㄨㄥ ㄖˋ ㄒㄧㄥˊ ㄅㄨˋ ㄩㄢˋ ㄑㄧˊ ㄗ ㄓㄨㄥˋ
+B: 所以君子整天行路，不會遠離他載著重物的車。
+E: And so the gentleman may be on the road all day and is never far from the wagon that bears the load.
+N: 君子|ㄐㄩㄣ ㄗˇ|有地位、有德行的人。甲本、韓非子、傅奕、想爾注本和司馬光本也作「君子」；王弼、河上公本作「聖人」。|A man of standing and worth. Usage: copy A, Han Feizi and the Fu Yi, Xiang'er and Sima Guang texts also have 君子; the Wang Bi and Heshang Gong texts have 聖人 "the sage".
+N: 冬日|ㄓㄨㄥ ㄖˋ|通假：冬 → 終。整天，不是「冬天的日子」，跟第二十三章一樣。韓非子和王弼、河上公、傅奕、想爾注本作「終日」。|Loan character: 冬 → 終. All day long; not "a winter's day". Usage: as in chapter 23. Han Feizi and the received texts have 終日.
+N: 遠|ㄩㄢˋ|遠離，動詞。讀ㄩㄢˋ，不讀ㄩㄢˇ。甲本、韓非子和王弼、河上公、傅奕、想爾注本作「離」，離開。|To go far from; a verb, read ㄩㄢˋ, not ㄩㄢˇ. Usage: copy A, Han Feizi and the received texts have 離 "to leave".
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。他的，指君子的。|Variant form: 亓 → 其. His, the gentleman's.
+N: 甾重|ㄗ ㄓㄨㄥˋ|通假：甾 → 輜。載運衣物、糧食等重物的車。《說文》：「輜：軿車前，衣車後也。从車甾聲。」「甾」是它的聲旁。「重」是重的東西，讀ㄓㄨㄥˋ。甲本也寫「甾重」。比喻什麼，見爭議說明。|Loan character: 甾 → 輜. The wagon with the heavy goods: clothes, food, gear. Usage: 甾, a kind of jar, is the phonetic part of 輜. 重 is "what is heavy", ㄓㄨㄥˋ. Copy A also has 甾重. For what it is a figure of, see the dispute note.
+D: 「輜重」是真的車，還是比喻？比喻什麼？
+D: 字面是行路時跟在後面、載著重物的車。《韓非子．喻老》從這個意思出發，拿來比喻國家：「邦者，人君之輜重也。」趙武靈王（主父）還活著就把國家傳給兒子，「此離其輜重者也」。
+D: 王弼也說重：「以重為本，故不離。」河上公把兩個字拆開：「輜，靜也。聖人終日行道，不離其靜與重也。」這樣「行」就是行道，不是走路。李榮也說「動不離靜」。想爾注說「重精神清凈，君子輜重也」，是看重精神、清靜。
+D: 林希逸讀得相反：「終日行而不著於輜重之間」，他把「離」講成「麗」，附著，有道的人對輕重、靜躁都不執著。乙本作「不遠」，跟這個講法不合。
+D: 本書照字面譯作車，不說比喻什麼，因為這幾種講法大多從這個字面來。
+DE: Are these real wagons, or a figure, and of what?
+DE: Literally it is the wagon that follows on a journey with the heavy goods. The Han Feizi starts from this and makes it a figure of the state: "The state is the baggage wagon of the ruler." King Wuling of Zhao, called the Father of the Ruler, handed his state over to his son while he was still alive: "this was leaving his baggage wagon".
+DE: Wang Bi too thinks of weight: "He takes the heavy as his root, and so does not leave it." Heshang Gong takes the two characters apart: "輜 is stillness. The sage walks the Way all day long and does not leave stillness and heaviness." 行 is then walking the Way, not travel. Li Rong (Tang) also has "moving, he does not leave stillness". The Xiang'er commentary: "to give weight to the spirit and be clear and still is the gentleman's baggage wagon".
+DE: Lin Xiyi (Song) reads it the other way: "he goes all day and does not cling to the baggage wagon". He takes 離 "to leave" as 麗 "to be attached to": one who has the Way holds neither to heavy nor to light, neither to stillness nor to restlessness. Copy B has 不遠 "not far from", which does not fit this.
+DE: This book translates the wagon as it stands and does not say what it is a figure of, because most of these views start from the literal sense.
+
+---
+T: 雖有環官，/燕處則昭若。
+Z: ㄙㄨㄟ ㄧㄡˇ ㄏㄨㄢˊ ㄍㄨㄢˇ ㄧㄢˋ ㄔㄨˇ ㄗㄜˊ ㄔㄠ ㄖㄨㄛˋ
+B: 雖然有圍牆環繞的館舍，他安閒自處，就超脫在外。
+E: Walled lodgings there may be; the gentleman, at ease, stands clear of them.
+N: 環官|ㄏㄨㄢˊ ㄍㄨㄢˇ|或通假：官 → 館。館舍、供人住宿的地方。讀ㄍㄨㄢˇ，不讀ㄍㄨㄢ。2014年的整理者這樣讀，「館」以「官」為聲旁。「環」本書照「環繞」講，指有圍牆圍著；這個字到底代表什麼，還沒有定論，見爭議說明。甲本也寫「環官」；王弼、河上公、傅奕、想爾注本作「榮觀」。|Possible loan: 官 → 館. Lodgings; read ㄍㄨㄢˇ, not ㄍㄨㄢ. Usage: so the 2014 edition; 官 is the phonetic part of 館. This book takes 環 as written, "ringed round", with walls; what word it stands for is not settled: see the dispute note. Copy A also has 環官; the received texts have 榮觀.
+N: 燕處|ㄧㄢˋ ㄔㄨˇ|通假：燕 → 宴。安閒地居住、休息。教育部「宴」有「安居、休息」一義。「處」是動詞，讀ㄔㄨˇ。陸德明所據的本子和傅奕本作「宴處」。河上公說是「后妃所居也」，當作名詞。|Loan character: 燕 → 宴. To be at rest, at ease. Usage: 燕 "swallow" is borrowed for its sound; Lu Deming's text and Fu Yi's have 宴處. 處 is a verb, ㄔㄨˇ. Heshang Gong takes the phrase as a noun, where the queen and consorts live.
+N: 則|ㄗㄜˊ|就、卻。王弼、河上公、傅奕、想爾注本沒有這個字。|Then, yet. Usage: the received texts do not have it.
+N: 昭若|ㄔㄠ ㄖㄨㄛˋ|或通假：昭 → 超。超脫的樣子，不受牽絆。讀ㄔㄠ，不讀ㄓㄠ。2014年的整理者說「昭」或許該讀作「超」，不能確定；兩字都以「召」為聲旁。韓非子和王弼、河上公、傅奕、想爾注本都作「超然」。「若」跟「然」一樣，放在形容詞後面表示樣子。照「昭」字講，是明亮、清楚的樣子。|Possible loan: 昭 → 超. Standing clear, held by nothing; read ㄔㄠ, not ㄓㄠ. Usage: the 2014 edition suggests 超 without being sure; both have the phonetic part 召. Han Feizi and the received texts have 超然. 若 here is a suffix like 然, "in such a manner". Taken as written, 昭若 would be "bright, clear".
+D: 這裡有兩個問題：「環官」（榮觀）是什麼？「昭若」（超然）是好是壞？
+D: 先說「環官」。2014年的整理者把「官」讀作「館」，並且介紹1980年整理者在甲本的推測：「環」代表的字是市場的門，那麼就是市門旁邊的旅館，人多熱鬧的地方。這一說有帛書兩本的字形作根據；難處是只是推測，也沒有古注這樣講。
+D: 傳世本作「榮觀」。河上公說「榮觀，謂宮闕」，是宮殿（陸德明給「觀」注「古亂反」，讀ㄍㄨㄢˋ）；李榮也說是「瑤臺瓊室」。想爾注說是「為人所尊」的榮耀。林希逸說是胸中「所見極天下之至美」。他們解釋的都是「榮觀」，不是「環官」。
+D: 再說「昭若」。好的：河上公說「超然，遠避而不處也」；王弼說「不以經心也」，不放在心上；李榮說「物無累者，故曰超然」。壞的：《韓非子．喻老》說主父傳出了國家，「雖有代、雲中之樂，超然已無趙矣」，遠遠離開，已經沒有趙國了。
+D: 本書「官」依2014年，讀作「館」；「環」照字面講成「環繞」，這是本書自己的講法；「昭若」依王弼、河上公，因為上一句說的是君子。
+DE: There are two questions. What is 環官 (榮觀 in other texts)? And is 昭若 (超然) good or bad?
+DE: First, 環官. The 2014 edition reads 官 as 館 "lodging", and reports a guess that the 1980 editors made on copy A: 環 stands for a word for the gate of a market, so that these would be inns by the market gate, a crowded and noisy place. This starts from the characters of both silk copies; the difficulty is that it is only a guess, and that no old commentary has it.
+DE: The received texts have 榮觀. Heshang Gong: "this means palaces and their gate towers" (Lu Deming gives 觀 the reading ㄍㄨㄢˋ); Li Rong (Tang) too thinks of "terraces of jasper and rooms of jade". For the Xiang'er commentary it is the glory of being "honored by others". For Lin Xiyi (Song) it is a sight within the breast, "the utmost beauty under heaven". All of them explain 榮觀, not 環官.
+DE: Next, 昭若. Good: Heshang Gong says "超然 is to keep far away and not live there"; Wang Bi, "he does not let it occupy his mind"; Li Rong, "things do not burden him; hence 超然". Bad: the Han Feizi says of the Father of the Ruler, who had handed over his state, "though he had the pleasures of Dai and Yunzhong, he was far removed and no longer had Zhao".
+DE: This book follows the 2014 edition in reading 官 as 館, takes 環 as written, "ringed round", which is its own reading, and follows Wang Bi and Heshang Gong on 昭若, because the sentence before speaks of the gentleman.
+
+@p2
+T: 若何~萬乘之王，/而以身輕於天下？
+Z: ㄖㄨㄛˋ ㄏㄜˊ ㄨㄢˋ ㄕㄥˋ ㄓ ㄨㄤˊ ㄦˊ ㄧˇ ㄕㄣ ㄑㄧㄥ ㄩˊ ㄊㄧㄢ ㄒㄧㄚˋ
+B: 為什麼擁有萬輛兵車的王，卻讓自身在天下變輕，失去分量呢？
+E: How is it that a king of ten thousand chariots lets his own person grow light before all under heaven?
+N: 若何|ㄖㄨㄛˋ ㄏㄜˊ|為什麼、怎麼會。帛書在上一句「昭若」的「若」後面加重複號「﹦」，表示這個字再讀一次：「昭若﹦何」就是「昭若。若何」。甲本也有。王弼、河上公本作「奈何」，傅奕本作「如之何」。|How can it be that. Usage: the 若 that ends the sentence above carries the repeat mark ﹦ and is read again: 昭若﹦何 is 昭若。若何. Copy A has the mark too. The Wang Bi and Heshang Gong texts have 奈何, Fu Yi's 如之何.
+N: 萬乘|ㄨㄢˋ ㄕㄥˋ|一萬輛兵車，指大國。「乘」是四匹馬拉的一輛兵車，讀ㄕㄥˋ，不讀ㄔㄥˊ。陸德明說「謂天子也」。|Ten thousand war chariots, a great power. Usage: 乘, a chariot with its four horses, is read ㄕㄥˋ.
+N: 王|ㄨㄤˊ|甲本也作「王」；韓非子和王弼、河上公、傅奕、想爾注本作「主」。|King. Usage: copy A also has 王; Han Feizi and the received texts have 主 "lord".
+N: 以身輕於天下|ㄧˇ ㄕㄣ ㄑㄧㄥ ㄩˊ ㄊㄧㄢ ㄒㄧㄚˋ|讓自身在天下變輕。「以身」是拿自身、就自己來說；「於」本書講成「在」。「於」也可以是「比」，見爭議說明。甲本和韓非子也有「於」；王弼、河上公、傅奕、想爾注本沒有。|To let one's own person be light before all under heaven. Usage: 以身 is "with one's own person"; this book takes 於 as "in, before", though it can also be "than". Copy A and Han Feizi also have 於; the received texts do not. See the dispute note.
+D: 「以身輕於天下」是什麼意思？
+D: 在天下失去分量：《韓非子．喻老》說「主父，萬乘之主，而以身輕於天下」，又說「無勢之謂輕」，沒有權勢就是輕。這一句跟帛書一樣有「於」。想爾注說天子以為自己尊貴，不再敬畏天道，「即為自輕其身於天下也」。這樣「於」是「在」。難處是兩家都沒有直接解釋「於」字。
+D: 行為輕率：河上公說「王者至尊，而以其身行輕躁乎」，是感嘆當時的王「奢恣輕淫」。他的本子沒有「於」。
+D: 把自身看得比天下輕：「於」是「比」，第十三章「貴為身於為天下」的「於」，本書就是這樣講的。林希逸說「言以天下為重，以身為輕也」，接著說「不輕其身則知道矣」。蘇轍說君主「以身任天下而輕其身，則不足以任天下矣」。難處是兩家的本子都沒有「於」，早期注家也沒有拿自身跟天下相比。
+D: 王弼把這一句和下一句合起來注，只說「輕，不鎮重也」，輕就是鎮不住重的。
+D: 本書取「在天下失去分量」，因為韓非子解釋的正是有「於」的句子，想爾注也這樣說。
+DE: What does 以身輕於天下 mean?
+DE: To lose one's weight before the world: the Han Feizi says "the Father of the Ruler was lord of ten thousand chariots, and by his own person became light before all under heaven", and "to have no power is called light". The line there has 於, like the silk. The Xiang'er commentary says of a Son of Heaven who thinks himself honored and no longer fears the Way of heaven that "this is to make his own person light before all under heaven". 於 is then "in, before". The difficulty is that neither explains the word 於 itself.
+DE: To behave lightly: Heshang Gong says "the king is most honored, and yet with his own person does what is light and restless?", a sigh over the kings of his time, "extravagant, willful, light and loose". His text has no 於.
+DE: To hold oneself lighter than the world: 於 is then "than", as this book takes it in chapter 13, 貴為身於為天下. Lin Xiyi (Song) says "this means to take all under heaven as heavy and the self as light", and goes on, "not to take the self lightly is to know the Way". Su Che (Song) says of the ruler who "takes on all under heaven with his person and yet makes light of his person" that he "is not fit to take on all under heaven". The difficulty is that the texts of these two have no 於, and that no early commentator weighs the self against the world.
+DE: Wang Bi comments on this line and the next together and says only "light: not holding down the heavy": what is light cannot keep what is heavy in its place.
+DE: This book takes "to lose one's weight before the world", because the line that the Han Feizi explains has 於 like the silk, and the Xiang'er commentary says the same.
+
+---
+T: 輕則失本，=趮則失君。
+Z: ㄑㄧㄥ ㄗㄜˊ ㄕ ㄅㄣˇ ㄗㄠˋ ㄗㄜˊ ㄕ ㄐㄩㄣ
+B: 輕，就失去根本；躁動，就失去主宰的地位。
+E: Lightness costs the root; restlessness costs the lordship.
+N: 本|ㄅㄣˇ|根本，接第一句的「根」。《說文》：「木下曰本。」甲本和王弼、傅奕、想爾注本也作「本」；韓非子和河上公本作「臣」。見爭議說明。|The root; it takes up 根 in the first line. Usage: copy A and the Wang Bi, Fu Yi and Xiang'er texts also have 本; Han Feizi and the Heshang Gong text have 臣 "ministers". See the dispute note.
+N: 趮|ㄗㄠˋ|異體字：趮 → 躁。急躁、動個不停。說明見第一句。|Variant form: 趮 → 躁. Restless; see the first sentence.
+N: 君|ㄐㄩㄣ|主宰、君主的地位，接第一句的「靜為趮君」。王弼：「失君，為失君位也。」|The lord's place; it takes up 靜為趮君 in the first line. Usage: so Wang Bi.
+D: 輕了失去的是「本」還是「臣」？
+D: 「本」：王弼說「失本，為喪身也」，失去性命。想爾注說輕躁的人受罰受辱，「失其本身」。這個字跟第一句「重為輕根」相應。
+D: 「臣」：《韓非子．喻老》引作「輕則失臣，躁則失君」，說的就是主父失去國家、被關起來而死的事。河上公說「王者輕淫則失其臣，治身輕淫則失其精」。司馬光說「君輕躁則臣不畏，臣輕躁則君賤之」。這樣「臣」跟「君」相對，說的是上下兩方。王安石的本子也作「臣」，他把「臣」講成輔佐，「君」講成主，仍然用第一句的道理。
+D: 「失君」，王弼和河上公都說是失去君位；司馬光說是臣子失去君主的看重，蘇轍也說「臣躁則君知其志於利」。
+D: 本書照帛書作「本」，「君」依王弼、河上公。
+DE: What does lightness lose: the root 本, or the ministers 臣?
+DE: The root: Wang Bi says "to lose the root is to lose one's life". The Xiang'er commentary says that the light and restless meet punishment and disgrace and "lose their own selves". The word answers "the heavy is the root of the light" in the first line.
+DE: The ministers: the Han Feizi quotes "light, one loses the ministers; restless, one loses the lordship", and applies it to the Father of the Ruler, who lost his state and died shut in. Heshang Gong: "If the king is light and loose, he loses his ministers; if one cares for the body in a light and loose way, one loses one's essence." Sima Guang (Song): "If the ruler is light and restless, the ministers do not fear him; if the ministers are, the ruler holds them cheap." 臣 is then paired with 君, the two sides of above and below. Wang Anshi's (Song) text also has 臣, but he explains 臣 as the helper and 君 as the master, and so still goes by the first line.
+DE: 失君 is for Wang Bi and Heshang Gong to lose the place of ruler, for Sima Guang a minister's losing the regard of his ruler; Su Che (Song) too says "if the minister is restless, the ruler knows that he has his mind on gain".
+DE: This book keeps the silk's 本, and follows Wang Bi and Heshang Gong on 君.
+K: 趮。維基文庫作「躁」；1980年和2014年整理本都作「趮」。見第一句。
+KE: Reading: 趮. Wikisource has 躁; the 1980 and 2014 editions both have 趮. See the first sentence.

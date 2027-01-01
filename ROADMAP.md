@@ -1,6 +1,6 @@
 # Roadmap: where this project stands and what comes next
 
-Start here after a long break, or if you are an AI tool that has never seen this project. Last updated 2026-12-31. Update it whenever something below is finished, decided or dropped.
+Start here after a long break, or if you are an AI tool that has never seen this project. Last updated 2027-01-01. Update it whenever something below is finished, decided or dropped.
 
 **What this is:** a free reading site for the 老子 and the 莊子, for intermediate to advanced learners of Chinese: https://carsonbetta11.github.io/guwen-reader/. Each sentence has zhuyin or pinyin, modern Chinese, English, word notes, disputed readings, commentary and dictionary cards. Everything needed to continue is in this repository.
 
@@ -8,7 +8,7 @@ Start here after a long break, or if you are an AI tool that has never seen this
 
 | Book | Done | Not started |
 |---|---|---|
-| 老子 (Mawangdui silk copy B) | all of the 德經, chapters 38 to 81; the 道經, chapters 1 to 30 | the 道經, chapters 31 to 37 |
+| 老子 (Mawangdui silk copy B) | complete: the 德經, chapters 38 to 81, and the 道經, chapters 1 to 37 (finished 2027-01-01) | |
 | 莊子, Inner Chapters | 逍遙遊, 齊物論, 養生主, 人間世 | 德充符, 大宗師, 應帝王 |
 
 The reader itself is complete: search, light and dark, a first-visit guide, phone and tablet layouts.
@@ -17,11 +17,10 @@ The reader itself is complete: search, light and dark, a first-visit guide, phon
 
 ## Next, already agreed
 
-- **老子, the 道經**, by the same method as the 德經, in batches; next are chapters 31 to 37, the last of the book (Chris gave the go on 2027-01-01).
 - **A blind check of the four live 莊子 chapters, before 德充符**: about 40 random sentences, notes and grammar, by the method in `src/laozi-batch/blind-recheck/`. Recheck the rest only if it finds a real problem.
 - **莊子**: 德充符, then 大宗師, then 應帝王.
 
-The 道經 comes first; the 莊子 work follows when Chris says so.
+The 老子 is finished. The 莊子 work starts when Chris says so.
 
 Where rigor is concerned, the 老子 comes first (Chris, 2026-12-31): each word carries more weight there, the text draws more scrutiny, and printing silk copy B is a less usual choice.
 
@@ -44,7 +43,7 @@ Chris's own list. None of these has been started or designed.
 
 - Changes have been tested only in simulated browsers, never systematically on real phones or tablets, nor in Safari. One thing to look at on an iPhone: the notes panel's scroll bar used to flicker and is now hidden.
 - No human specialist has checked the annotations. They were written by AI, then checked by a separate AI review and by scripts. A blind recheck of 30 random sentences from 老子 38 to 81 (2026-12-31) found 3 with something wrong, all fixed; that rate suggests more in the sentences not checked. Counts, method and limits: `src/laozi-batch/blind-recheck/RESULTS.md`. The other 183 were then rechecked for grammar only: 9 had a mistake, all fixed (`RESULTS-grammar.md` beside it). Their word senses, loans and commentary have not had a blind recheck.
-- 郭店 (the oldest 老子 text, partial) now serves as a check on the fills and notes of 40 to 66, from the 2011 edition (done 2026-12-31). It changed no printed character. Do the same from the start in the 道經 chapters it covers (list in guide §11).
+- 郭店 (the oldest 老子 text, partial) now serves as a check on the fills and notes of 40 to 66, from the 2011 edition (done 2026-12-31). It changed no printed character. The 道經 chapters it covers were checked against it from the start (list in guide §11).
 - Shrinking the text slightly so that a line that just misses fitting stays whole: Chris said not yet. Exact line breaks matter little to them; lined-up parallels do matter.
 
 ## For whoever continues

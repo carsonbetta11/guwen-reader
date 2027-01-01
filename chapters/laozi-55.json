@@ -7,7 +7,7 @@
  "title_en": "Like a Newborn Child",
  "source": {
   "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）和1980年文物出版社《馬王堆漢墓帛書〔壹〕》釋文（據中研院史語所「簡帛金石資料庫」）逐字對校；兩者不合，或字形罕見時，再查1980年原書、2014年中華書局《長沙馬王堆漢墓簡帛集成》和圖版照片。維基文庫和1980年整理本留作缺文、而2014年整理本從反印墨跡或殘片讀出的字，從2014年整理本，並在校字中說明。以甲本及嚴遵、河上公、王弼、傅奕各本互校。保留帛書原來的寫法，不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。淺色字是乙本殘缺、由本書補上的字：先據甲本，甲本也殘缺時才據傅奕本或王弼本；本章兩處（「和之至也」的「之」、「和曰常」的「和」）都據甲本。帛上的重複號「﹦」，本書把字重寫出來。",
-  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《莊子》〈庚桑楚〉、〈德充符〉，《淮南子．道應訓》：維基文庫。郭店竹簡甲組有本章，沒有最後的「不道蚤已」，文字和讀法據陳偉、彭浩主編《楚地出土戰國簡冊合集（一）郭店楚墓竹書》（文物出版社，2011，書中稱「2011年《郭店楚墓竹書》整理本」）；文中引到的整理者和學者意見，除另外註明的以外，也由這本書轉引。郭店竹簡只用來核對，不拿來補字。池田知久的讀法據他的〈《老子》思想的基本構造〉（徐送迎譯，東吳大學哲學系網站）。",
+  "commentary": "嚴遵《老子指歸》、河上公《老子章句》、王弼《老子注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《莊子》〈庚桑楚〉、〈德充符〉，《淮南子．道應訓》：維基文庫。林希逸《道德真經口義》、彭耜《道德真經集註》（所引葉夢得）：漢籍リポジトリ。郭店竹簡甲組有本章，沒有最後的「不道蚤已」，文字和讀法據陳偉、彭浩主編《楚地出土戰國簡冊合集（一）郭店楚墓竹書》（文物出版社，2011，書中稱「2011年《郭店楚墓竹書》整理本」）；文中引到的整理者和學者意見，除另外註明的以外，也由這本書轉引。郭店竹簡只用來核對，不拿來補字。池田知久的讀法據他的〈《老子》思想的基本構造〉（徐送迎譯，東吳大學哲學系網站）。",
   "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
   "fetched": "2026-12-30"
  },
@@ -941,14 +941,15 @@
      "term": "已",
      "zhuyin": "ㄧˇ",
      "pinyin": "yǐ",
-     "gloss": "停止、完結，是動詞，不是「已經」。河上公說得更重：「不得道者早死。」",
-     "gloss_en": "To end, stop; a verb, not \"already\". Usage: Heshang Gong puts it more strongly: \"dies early\"."
+     "gloss": "停止、完結，是動詞，不是「已經」。是自己完結，還是勸人停止，見爭議說明。河上公說得更重：「不得道者早死。」",
+     "gloss_en": "To end, stop; a verb, not \"already\". Usage: whether it ends of itself, or one is told to stop, is disputed; see the dispute note. Heshang Gong puts it more strongly: \"dies early\"."
     }
    ],
-   "disputed": false,
-   "disputed_note": "",
-   "commentary": "開頭說嬰兒，結尾說壯年和衰老，是一組對比：柔弱的有整個生命在前面，壯到頂點的只剩下衰老。河上公：「枯老則不得道矣。」這三句也見於通行本第三十章的末尾，那裡說的是用兵逞強。",
-   "commentary_en": "The chapter opens with a baby and closes with full strength and old age. The soft one has its whole life ahead; for the one at the peak only decline is left. Heshang Gong: \"Withered and old, it no longer has the Way.\" The same three lines also close chapter 30 in the received text, where they are about showing strength in war.",
+   "disputed": true,
+   "disputed_note": "「蚤已」是很快就完結，還是要及早停止？第三十章末尾有同樣的話，也有同樣的問題。\n很快就完結：河上公在這一章說「不得道者早死」，「蚤已」是不合於道的結果。王弼這裡沒有注，他在第三十章用「飄風不終朝，驟雨不終日」說明，意思也是長久不了。\n及早停止：林希逸在這一章說：「早已，速已之而勿為也。已者，止也。」這樣「蚤已」是勸告：知道這樣不合於道，就趕快停下來，不要再做。宋代彭耜的集註裡，葉夢得也說「已之亦貴乎早也」，要停也貴在早。\n本書依河上公，跟第三十章的譯法一樣。",
+   "disputed_note_en": "Is 蚤已 \"is soon over\", or \"stop it soon\"? The same words close chapter 30, with the same question.\nSoon over: on this chapter Heshang Gong says \"one who does not gain the Way dies early\"; 蚤已 tells what comes of being off the Way. Wang Bi has no comment here; on chapter 30 he explains the words with \"a whirling wind does not last the whole morning, a sudden rain does not last the whole day\", which also means that it cannot last.\nStop it soon: Lin Xiyi (Song) says on this chapter: \"早已 is to end it quickly and not do it. 已 is to stop.\" 蚤已 is then advice: once one knows that this is not the Way, one should stop at once. In Peng Si's Song collection of commentaries, Ye Mengde also says that \"in ending it, too, what matters is to be early\".\nThis book follows Heshang Gong, as in its translation of chapter 30.",
+   "commentary": "開頭說嬰兒，結尾說壯年和衰老，是一組對比：柔弱的有整個生命在前面，壯到頂點的只剩下衰老。河上公：「枯老則不得道矣。」這三句也見於第三十章的末尾，那裡說的是用兵逞強。",
+   "commentary_en": "The chapter opens with a baby and closes with full strength and old age. The soft one has its whole life ahead; for the one at the peak only decline is left. Heshang Gong: \"Withered and old, it no longer has the Way.\" The same three lines also close chapter 30, where they are about showing strength in war.",
    "textual_note": "壯。維基文庫和1980年整理本這裡是缺文；2014年的整理者從反印墨跡或殘片讀出，本書從之。",
    "textual_note_en": "Reading: 壯. A gap in Wikisource and in the 1980 edition; the 2014 editors read it from ink offset or a fragment, and we follow them."
   }

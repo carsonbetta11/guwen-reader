@@ -438,8 +438,8 @@ Everything above applies, with the same look and features. Only these things are
 - Quotation check, run for every chapter: `python3 -I src/check_quotes.py src/laozi-NN.txt sources/laozi/*.txt` lists each 「…」 of four or more characters that is in none of the source files. Look at each by hand (our own phrasing and quotations of the text itself also show up).
 - Test the layout at phone width in every chapter, with zhuyin on: a chapter whose lines have no `~` (42, 43) once ran off the right edge.
 
-**Chapters 51 to 56** (published 2026-12-30): 33 sentences, 18 disputed. Text compared in 維基文庫, 1980 and 2014, with the photographs for the rare characters. Characters only 2014 reads are printed without 〔 〕 and credited in the 校字 line.
-- Disputed: 51, 3 of 5 (器成/勢成; 爵/命; who does it all, and 亭 毒). 52, 5 of 6. 53, 4 of 5 (佗/施; 𠎿/徑; 除; 盜竽/盜夸). 54, 2 of 4 (what is 建 and 抱; 以身觀身). 55, 2 of 7 (朘怒; 和曰常, 祥, 強). 56, 2 of 6 (弗言; 玄同).
+**Chapters 51 to 56** (published 2026-12-30): 33 sentences, 19 disputed. Text compared in 維基文庫, 1980 and 2014, with the photographs for the rare characters. Characters only 2014 reads are printed without 〔 〕 and credited in the 校字 line.
+- Disputed: 51, 3 of 5 (器成/勢成; 爵/命; who does it all, and 亭 毒). 52, 5 of 6. 53, 4 of 5 (佗/施; 𠎿/徑; 除; 盜竽/盜夸). 54, 2 of 4 (what is 建 and 抱; 以身觀身). 55, 3 of 7 (朘怒; 和曰常, 祥, 強; 不道蚤已, added 2027-01-01 to match 30). 56, 2 of 6 (弗言; 玄同).
 - 校字: 51 (a stray 故, not printed; 育; 之心), 52 (㙂; 事, 冬; 曰; the last sentence), 53 (佗; 𠎿; 芜; 猒, 有; 竽), 54 (不拔，善抱者不脫; 夆, 溥; 此), 55 (𧒒, 癘; 嚘, 至也; 曰 twice; 壯), 56 (㙂, 塵, 兌; 不可, 疏; 不可).
 - Zhuyin exceptions: 㙂 ㄉㄨㄟˋ, 佁 ㄉㄞˋ, 冬 ㄓㄨㄥ, 堇 ㄑㄧㄣˊ, 佗 ㄧˇ, 𠎿 ㄐㄧㄥˋ, 芜 ㄨˊ, 齎 ㄗ, 夆 ㄈㄥ, 茲 ㄗㄞ, 癘 ㄔㄞˋ, 赫 ㄕˋ, 孟 ㄇㄥˇ, 朘 ㄗㄨㄟ, 𧒒 ㄈㄥ, 兌 (= 銳, 56) ㄖㄨㄟˋ. No card: 𠎿, 夆. 㙂 borrows the card of 兌, 芜 of 蕪, 𧒒 of 蜂.
 - 㙂 (openings, 孔竅) and 兌 (= 銳, sharpness) are two words in 56, and copy B writes them differently. 玄 is "dark" in 玄德 and 玄同.
@@ -533,7 +533,7 @@ Everything above applies, with the same look and features. Only these things are
 - 郭店 covers 19 (its lines differ, given neutrally in 爭議) and only the opening of 20; not 21 to 24.
 
 **Chapters 25 to 30** (published 2027-01-01): 30 sentences, 25 disputed. Text settled from 維基文庫, 1980, 2014 and the photographs as above. No 疑為誤字.
-- Disputed: 25, 5 of 6 (all but s3; what 有物昆成 is; 母; whether 大, 筮, 遠, 反 move or only describe; 王 or 人; 自然). 26, 4 of 5 (甾重, a cart or a figure; 環官 and 昭若; 輕於天下; 本 or 臣). 27, 4 of 4 (which skill the five lines mean; 曳明; who teaches whom, and 資; a fault or the highest conduct). 28, 4 of 4, one sentence to a strophe (雞 as 溪 or 奚; 辱, soiled or disgraced; whether the third strophe is early, and 貸; 用, 大制 and 夫). 29, 3 of 5 (s1, s2, s4). 30, 5 of 6 (all but s3; 還; 取強; 毋得已居; 不道蚤已). Chapter 55 ends with the lines of 30 s6 but is not marked there.
+- Disputed: 25, 5 of 6 (all but s3; what 有物昆成 is; 母; whether 大, 筮, 遠, 反 move or only describe; 王 or 人; 自然). 26, 4 of 5 (甾重, a cart or a figure; 環官 and 昭若; 輕於天下; 本 or 臣). 27, 4 of 4 (which skill the five lines mean; 曳明; who teaches whom, and 資; a fault or the highest conduct). 28, 4 of 4, one sentence to a strophe (雞 as 溪 or 奚; 辱, soiled or disgraced; whether the third strophe is early, and 貸; 用, 大制 and 夫). 29, 3 of 5 (s1, s2, s4). 30, 5 of 6 (all but s3; 還; 取強; 毋得已居; 不道蚤已). Chapter 55 ends with the lines of 30 s6, and its last sentence has been marked too since 31 to 37 went in (林希逸 and 葉夢得 comment on it there).
 - 校字: 25 s2 (𪻞, 存疑), s5 (王, clear on the photograph); 26 s1 and s5 (趮, 存疑); 27 s1 (檮, 策, 𦄿; a cancelled 數 before 閉 is not printed), s2 (㤹); 28 s1 (离; 歸 and 兒 read by 2014; the gap before 兒 has room for two characters); 29 s4 (䂳; 或吹，或強 left out by the scribe); 30 s5 (不 left out by the scribe).
 - Words the book reads: 昆 as 混, 國 as 域, 官 as 館, 昭 as 超, 曳 as 襲, 已 in 29 as 矣 (all 或通假), 達 as 轍, 適 as 謫, 籥 as 鑰, 雞 as 溪, 貸 as 忒, 隋 as 隨, 陪 as 培, 諸 as 奢. 環 in 26 as "ringed round" is the book's own reading. 26 於 is "before, in the eyes of" (韓非子, 想爾注), not "than". 30 還 comes back on the doer (想爾注), against 王弼 and 河上公; 30 毋得已居 follows 2014 (已 as 以), against the commentators. Each note says so.
 - 𦄿 (纆) is a 異體字, and its card shows that word (`VAR` in build_dict.py).
@@ -541,6 +541,16 @@ Everything above applies, with the same look and features. Only these things are
 - Zhuyin exceptions: 㤹 ㄐㄧㄡˋ, 䂳 ㄘㄨㄛˋ, 冬 ㄓㄨㄥ, 國 ㄩˋ, 官 ㄍㄨㄢˇ, 昆 ㄏㄨㄣˋ, 昭 ㄔㄠ, 曳 ㄒㄧˊ, 檮 ㄔㄡˊ, 浴 ㄍㄨˇ, 眇 ㄇㄧㄠˋ, 离 ㄌㄧˊ, 蕭 ㄐㄧˊ, 諸 ㄕㄜ, 迹 ㄐㄧ, 達 ㄔㄜˋ, 適 ㄓㄜˊ, 雞 ㄒㄧ, 𦄿 ㄇㄛˋ, 𦔻 ㄕㄥˋ, 𪻞 ㄍㄞˇ. No card: 𪻞, 㤹, 离, 䂳.
 - Repeat marks: 25 筮, 遠, 大; 26 若; 27 善人; 28 the 恆德 lines; 30 不道.
 - 郭店 covers 25 and the upper and middle part of 30; not 26 to 29.
+
+**Chapters 31 to 37** (published 2027-01-01): 28 sentences, 22 disputed. The 道經, and with it the whole 老子, is complete. Text settled as above. No 疑為誤字.
+- Disputed: 31, 4 of 6 (有欲者 or 有道者; 銛𢤱; what is not to be 美; 立 as 蒞 or 泣). 32, 4 of 5 (道恆无名; 俞 and what is 均; 始制有名; what is the sea and what the streams). 33, 2 of 4 (強行; 所, and 忘 or 亡). 34, 3 of 4 (all but s3; flooding or floating, 左右; 恆无欲也 and the line that stands twice; 大). 35, 4 of 4 (執 or 設, 安平大; 樂與餌; how far 曰 reaches; 不足). 36, 2 of 2 (古 as 固, a stratagem or a law of things, 微明; 利器). 37, 3 of 3 (无名 or 無為; 欲作 and who 吾 is; 辱, 欲 or 足).
+- 校字: 31 s3 (𢤱, damaged on the photograph), s6 (之, read by 2014; 戰 or 單); 34 s1 (事, read by 2014); 35 s4 (視, clear on the photograph); 36 s1 (㩉; a cancelled 張 before 強之 is not printed).
+- Words the book reads: 𢤱 as 功, 上 in 上左 as 尚, 俞 as 逾, 命 as 名 (all 或通假), 依 as 哀, 立 as 蒞, 洛 as 露, 卑 as 譬, 渢 as 汎, 大 in 35 as 泰, 格 as 客, 㩉 as 翕, 古 as 固, 與 in 36 as 舉, 說 as 脫, 闐 as 鎮. Against the early commentators, and each note says so: 31 銛功 "keen and solid", said of weapons (裘錫圭, 2014), not 恬淡 "calm"; 31 蒞, not 泣; 33 忘 "forgotten" as written, not 亡; 37 辱 as written, not 欲.
+- 37 道恆无名: the 1980 editors suspect a mistake for 無為, but allow that it was changed on purpose, and both silk copies have it, so there is no 疑為誤字 label; 爭議 gives both sides. 34 萬物歸焉而弗為主 stands twice: printed as it is.
+- Fills, all from 甲本: 31 之故有欲者弗居, 君, 之, 上左喪事上右, 人眾以悲依, 戰; 32 民莫之, 道之; 34 而; 35 餌; 36 之.
+- Zhuyin exceptions: 㩉 ㄒㄧˋ, 亞 ㄨˋ, 依 ㄞ, 卑 ㄆㄧˋ, 古 ㄍㄨˋ, 命 ㄇㄧㄥˊ, 唯 ㄙㄨㄟ, 朕 ㄕㄥˋ, 格 ㄎㄜˋ, 洛 ㄌㄨˋ, 浴 ㄍㄨˇ, 渢 ㄈㄢˋ, 與 ㄐㄩˇ, 說 ㄊㄨㄛ, 闐 ㄓㄣˋ, 𢤱 ㄍㄨㄥ, 𦔻 ㄕㄥˋ. No card: 𢤱, 㩉.
+- Repeat marks: 32 名, 知止; 35 往; 37 化, the whole of 闐之以无名之樸, 不辱.
+- 郭店 covers the middle and end of 31, and 32, 35, 37; not 33, 34, 36. The silk ends with the title 道 and the count 2426.
 
 ## 12. Making a 老子 batch
 

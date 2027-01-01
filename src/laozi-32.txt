@@ -1,0 +1,105 @@
+# 老子・德道經 第三十二章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 道恆无名，/樸唯小，~而天下弗敢臣。
+Z: ㄉㄠˋ ㄏㄥˊ ㄨˊ ㄇㄧㄥˊ ㄆㄨˊ ㄙㄨㄟ ㄒㄧㄠˇ ㄦˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄈㄨˊ ㄍㄢˇ ㄔㄣˊ
+B: 道永遠沒有名稱。未經雕琢的木頭雖然小，天下卻沒有人敢讓它臣服。
+E: The Way is always without a name. Small though the unworked wood is, no one under heaven dares to make it a subject.
+N: 恆|ㄏㄥˊ|永遠、一直。王弼、河上公、傅奕、想爾注本作「常」。一般認為是避漢文帝劉恆的名字才改的。|Always. Usage: the received texts have 常. The usual explanation is that 恆, the name of Emperor Wen of Han, was avoided.
+N: 无|ㄨˊ|異體字：无 → 無。沒有。|Variant form: 无 → 無. To have no.
+N: 樸|ㄆㄨˊ|還沒有加工成器物的木頭，比喻道。《說文》：「樸：木素也。」司馬光說「樸者，道之質」，是道的本質。甲本寫「楃」。|Wood that has not been worked into anything, a figure for the Way. Usage: Sima Guang (Song) calls it the plain stuff of the Way. Copy A writes 楃.
+N: 唯|ㄙㄨㄟ|通假：唯 → 雖。雖然。讀ㄙㄨㄟ，不讀ㄨㄟˊ。「雖」的寫法裡有「唯」，兩字音近。甲本也寫「唯」；兩種整理本讀作「雖」，王弼、河上公、傅奕、想爾注本作「雖」。|Loan character: 唯 → 雖. Although; read ㄙㄨㄟ, not ㄨㄟˊ. Usage: 唯 is contained in 雖 and is near it in sound. Copy A also has 唯; both modern editions read 雖, as the received texts have.
+N: 小|ㄒㄧㄠˇ|細小、不顯眼。河上公說是「微妙無形」。|Small, slight. Usage: Heshang Gong: fine and without a shape.
+N: 弗敢|ㄈㄨˊ ㄍㄢˇ|不敢。想爾注本作「不敢」，陸德明說河上公本也作「不敢」；王弼、傅奕本作「莫能」，沒有人能夠。據2011年《郭店楚墓竹書》整理本，郭店竹簡也作「弗敢臣」，不過主語是「天地」。|Does not dare. Usage: the Xiang'er text has 不敢, and so, says Lu Deming, had Heshang Gong's; the Wang Bi and Fu Yi texts have 莫能 "no one is able to". The Guodian bamboo text also has 弗敢臣, but of 天地 "heaven and earth" (see the 2011 edition).
+N: 臣|ㄔㄣˊ|動詞：使……做臣子，讓它聽命。「弗」後面省去的「它」是樸。河上公：「天下不敢有臣使道者也。」|A verb: to make a subject or servant of. Usage: so Heshang Gong. The object, left out, is the unworked wood.
+D: 「无名」是沒有名稱，還是沒有固定的名稱？
+D: 沒有名稱：王弼說「道，無形不繫，常不可名，以無名為常」，道永遠叫不出名字；樸也是「以無為心也，亦無名」。想爾注說「不名大，託微小也」，道不把自己稱為大。李榮說有名稱的東西都不長久，「今謂無名，理歸常道」。第四十一章也說道「无名」。
+D: 沒有固定的名稱：河上公說「道能陰能陽，能弛能張，能存能亡，故無常名也」，道變化不定，所以沒有一個不變的名稱。這樣是把「常」看作修飾「名」的。林希逸也說「即可名非常名也」，跟第一章的話一樣。難處是「恆」（傳世本「常」）在「无」的前面，修飾的是「无名」。
+D: 本書依王弼，也合原文的詞序。
+DE: Does 无名 mean that the Way has no name, or that it has no fixed name?
+DE: No name: Wang Bi says "the Way has no shape and is not tied down; it can never be named, and being without a name is what is constant in it"; the unworked wood, too, "has nothing as its heart and is also without a name". The Xiang'er commentary: "it does not name itself great, and puts itself among the faint and small". Li Rong (Tang) says that things with names do not last; "now 'nameless' is said, and by rights this goes back to the constant Way". Chapter 41 also says that the Way is without a name.
+DE: No fixed name: Heshang Gong says "the Way can be yin and can be yang, can slacken and can stretch, can be there and can be gone, and so it has no constant name". This takes 常 as describing the name. Lin Xiyi (Song) also says "this is just 'a name that can be given is not the constant name'", in the words of chapter 1. The difficulty is that 恆 (常 in the received texts) stands before 无 and so goes with the whole of 无名.
+DE: This book follows Wang Bi, which also agrees with the word order of the text.
+
+---
+T: 侯王若能守之，/萬物將自賓。
+Z: ㄏㄡˊ ㄨㄤˊ ㄖㄨㄛˋ ㄋㄥˊ ㄕㄡˇ ㄓ ㄨㄢˋ ㄨˋ ㄐㄧㄤ ㄗˋ ㄅㄧㄣ
+B: 諸侯和君王如果能守住它，萬物將會自己前來歸服。
+E: If lords and kings can stay by it, the ten thousand things will come of themselves, as guests come, and submit.
+N: 侯王|ㄏㄡˊ ㄨㄤˊ|諸侯和天子，泛指統治者。|Feudal lords and kings, rulers in general.
+N: 守之|ㄕㄡˇ ㄓ|守住它。「之」王弼說是「樸」：「將得道，莫若守樸」；河上公說是「守道無為」。樸就是道的比喻，兩種講法相通。|To stay by it, keep to it. Usage: for Wang Bi 之 is the unworked wood, for Heshang Gong the Way; since the wood is a figure for the Way, the two come together.
+N: 自|ㄗˋ|自己、自動，不用別人命令。|Of themselves, without being told.
+N: 賓|ㄅㄧㄣ|歸服，動詞。本來是賓客；像客人一樣來歸附。河上公說是「服從於德也」。|To come and submit; a verb. Usage: 賓 is a guest, one who comes of his own accord. Heshang Gong explains it as submitting to virtue.
+
+---
+T: 天地相合，~以俞甘洛，/〔民莫之〕令~而自均焉。
+Z: ㄊㄧㄢ ㄉㄧˋ ㄒㄧㄤ ㄏㄜˊ ㄧˇ ㄩˊ ㄍㄢ ㄌㄨˋ ㄇㄧㄣˊ ㄇㄛˋ ㄓ ㄌㄧㄥˋ ㄦˊ ㄗˋ ㄐㄩㄣ ㄧㄢ
+B: 天和地互相配合，因而降下甘甜的露水；人民沒有誰去命令，卻自己就均勻了。
+E: Heaven and earth join with each other, and so sweet dew comes down; the people are given orders by no one, and of themselves they come to be even.
+N: 民莫之|ㄇㄧㄣˊ ㄇㄛˋ ㄓ|補字：據甲本。「民」是人民；「莫之令」就是「莫令之」，沒有誰命令他們。否定句裡，賓語「之」放到動詞前面。|Supplied from: silk copy A. The people; 莫之令 is "no one orders them". Usage: in a negative sentence the object 之 moves before the verb.
+N: 以|ㄧˇ|因而。|And so, and thereby.
+N: 俞|ㄩˊ|或通假：俞 → 逾。從上面降下來。《說文》「逾」是「从辵俞聲」，聲旁就是「俞」。甲本也寫「俞」；郭店竹簡作「逾」（據2011年《郭店楚墓竹書》整理本），2014年的整理者依現代學者陳偉，說「逾」可以指從上面下來。教育部辭典的「逾」只有「越過」等義，沒有「降下」。王弼、河上公、傅奕、想爾注本作「降」。別的讀法見爭議說明。|Possible loan: 俞 → 逾. To come down. Usage: 俞 is the phonetic part of 逾. Copy A also has 俞; the Guodian bamboo text has 逾 (see the 2011 edition), which, the 2014 editors say with the modern scholar Chen Wei, can mean to come down from above; the modern dictionary lists only "to pass over" and the like. The received texts have 降 "to send down". For other readings see the dispute note.
+N: 洛|ㄌㄨˋ|通假：洛 → 露。露水。讀ㄌㄨˋ，不讀ㄌㄨㄛˋ。兩字都含有「各」這個聲旁。「甘露」是甜的露水，古人當作天下太平的好兆頭。甲本也寫「洛」；兩種整理本讀作「露」，王弼、河上公、傅奕、想爾注本作「露」。|Loan character: 洛 → 露. Dew; read ㄌㄨˋ, not ㄌㄨㄛˋ. Usage: both contain the phonetic part 各. Sweet dew was a sign of good government and peace. Copy A also has 洛; both modern editions read 露, as the received texts have.
+N: 均|ㄐㄩㄣ|均勻、平均。《說文》：「均：平徧也。」|Even, evenly shared.
+N: 焉|ㄧㄢ|句末語氣詞。傅奕本也有；王弼、河上公、想爾注本沒有。|A final particle. Usage: Fu Yi's text also has it; the Wang Bi, Heshang Gong and Xiang'er texts do not.
+D: 這裡有兩個問題：「俞」是什麼字？「自均」的是人民還是露水？
+D: 先說「俞」。1980年的整理者讀作「揄」或「輸」，是引出、送出的意思。2014年的整理者依陳偉讀作「逾」，跟郭店竹簡一樣，是降下。傳世各本作「降」。這幾種讀法說的都是露水來到地上。
+D: 再說「自均」。說是人民：王弼說「我守其真性無為，則民不令而自均也」；想爾注說王者尊道，官吏和人民都想保全自己，「不須令敕而自平均」。李榮說「不須教令，自然大平也」。河上公說是萬物：「萬物莫有教令之者，皆自均調若一也」。
+D: 說是露水：蘇轍說天地的氣合而為一，降下甘露，「脗然被於萬物，無不均遍」。這樣「民莫之令」的「之」指露水，人民當中沒有誰命令它。根據是前面正說到露水，而且命令不了的正是天上的雨露。難處是「民」放在開頭，像是這半句的話題。
+D: 本書「俞」讀作「逾」，因為有郭店竹簡的字和2014年的整理者支持；「自均」依王弼和想爾注，說的是人民。
+DE: There are two questions. What word is 俞? And is it the people or the dew that is "even of itself"?
+DE: First, 俞. The 1980 editors read 揄 or 輸, "to draw out" or "to send". The 2014 editors, with Chen Wei, read 逾 "to come down", as the Guodian bamboo text writes. The received texts have 降 "to send down". On all these readings the dew reaches the earth.
+DE: Next, 自均. Of the people: Wang Bi says "I keep to my true nature and do nothing, and then the people are not ordered and are even of themselves". The Xiang'er commentary says that when the king honors the Way, officials and people all wish to keep themselves whole, and "there is no need of orders: they are level and even of themselves". Li Rong (Tang): "no teaching or orders are needed; there is great peace of itself". Heshang Gong says it of the ten thousand things: "there is no one who teaches or orders them, and all of themselves are as evenly tuned as one".
+DE: Of the dew: Su Che (Song) says that the breaths of heaven and earth join into one and send down sweet dew, which "covers the ten thousand things and reaches every one of them evenly". The 之 in 民莫之令 is then the dew: no one among the people orders it. The grounds are that the dew has just been mentioned, and that rain and dew are what no one can order. The difficulty is that 民 stands at the head of the clause, as if it were the topic.
+DE: This book reads 俞 as 逾, because the Guodian text and the 2014 editors support it. In 自均 it follows Wang Bi and the Xiang'er commentary and takes it of the people.
+
+@p2
+T: 始制有名，/名亦既有，/夫亦將知止，/知止~所以不殆。
+Z: ㄕˇ ㄓˋ ㄧㄡˇ ㄇㄧㄥˊ ㄇㄧㄥˊ ㄧˋ ㄐㄧˋ ㄧㄡˇ ㄈㄨˊ ㄧˋ ㄐㄧㄤ ㄓ ㄓˇ ㄓ ㄓˇ ㄙㄨㄛˇ ㄧˇ ㄅㄨˋ ㄉㄞˋ
+B: 開始劃分、製作，就有了名稱；名稱既然有了，也就該知道停止；知道停止，就是沒有危險的緣由。
+E: With the first shaping there come to be names. Once there are names, it is time, too, to know to stop; and knowing to stop is how danger is kept away.
+N: 始|ㄕˇ|開始。河上公卻說「始，道也」。|First, at the beginning. Usage: for Heshang Gong it is a name for the Way.
+N: 制|ㄓˋ|劃分、製作，就像把木頭裁成器物；也有制定、管理的意思。第二十八章說「夫大制无割」。|To cut out, shape; also to set up rules, to control. Usage: compare 大制 "the great shaping" in chapter 28.
+N: 名，名|ㄇㄧㄥˊ ㄇㄧㄥˊ|名稱，也包括名位。帛書只寫一次「名」，後面加重複號「﹦」，表示再讀一次。|Names; also titles and ranks. Usage: the silk writes 名 once with the repeat mark ﹦, which means that it is read again.
+N: 既|ㄐㄧˋ|已經、既然。河上公卻說「既，盡也」。|Already, once. Usage: Heshang Gong takes it as "to exhaust".
+N: 夫|ㄈㄨˊ|語氣詞，讀ㄈㄨˊ。河上公本這裡作「天」，見爭議說明。|A particle, read ㄈㄨˊ. Usage: the Heshang Gong text has 天 "heaven" here; see the dispute note.
+N: 將|ㄐㄧㄤ|該、將要。|Should, is to.
+N: 知止，知止|ㄓ ㄓˇ ㄓ ㄓˇ|知道停止。帛書只寫一次「知止」，兩個字後面各加重複號「﹦」，表示整個詞再讀一次。|To know to stop. Usage: the silk writes 知止 once, with the repeat mark ﹦ after each character, which means that the whole phrase is read again.
+N: 所以|ㄙㄨㄛˇ ㄧˇ|用來……的方法、……的緣由，不是現代的「因此」。第四十四章說「知止不殆」。|That by which; not the modern "therefore". Usage: compare 知止不殆 in chapter 44.
+D: 「始制有名」說的是什麼？要停止的又是什麼？
+D: 設立官職和名分：王弼說「始制，謂樸散始為官長之時也」，要設官長，就不能不立名分、定尊卑；過了這一步，人就會爭奪極小的利益，「遂任名以號物，則失治之母也」，所以要知道停止。
+D: 製作器物，就有名稱：蘇轍說「聖人散樸爲器，因器制名」，但是不會「徇名而忘樸」。林希逸也說「制，作也，是樸散而爲器也」，不知道停止就會「循名而逐末」。司馬光說聖人得了道，「不能無言」，但是要簡要。李榮說的是天地的產生：「生天生地，始制有名也」，停止是像孩子依靠母親，不離開根本。
+D: 道管理有名的萬物：河上公說「道無名能制於有名」。他的本子接著是「天亦將知之。知之，所以不殆」，是天知道行道的人，給他保佑，沒有「知止」。
+D: 王侯的榮名：想爾注說「今王侯承先人之後，有榮名，不強求也」，既然有名，「當知止足」，不要再求更高更尊貴。
+D: 本書「制」譯作劃分、製作，可以包括器物和名分；「知止」依帛書，王弼本也是這兩個字；譯文不指定停止什麼。
+DE: What does 始制有名 speak of, and what is it that should stop?
+DE: Setting up offices and ranks: Wang Bi says "始制 is the time when the unworked wood is broken up and officers are first made". To have officers one cannot but set up names and ranks and fix high and low; beyond this, people fight over the smallest gain, and "if one goes on to use names to label things, one loses the mother of good order"; and so one must know to stop.
+DE: Making vessels, which brings names: Su Che (Song) says "the sage breaks up the unworked wood into vessels and makes names after the vessels", but does not "run after names and forget the wood". Lin Xiyi (Song) also says "制 is to make; this is the unworked wood being broken up into vessels"; not to know to stop is "to follow names and chase after twigs". Sima Guang (Song) says that the sage who has the Way "cannot do without words", but must keep them few. Li Rong (Tang) thinks of how things came to be: "giving birth to heaven and to earth: that is 始制有名"; to stop is for the child to hold to its mother.
+DE: The Way controls what has names: Heshang Gong says "the Way has no name and can control what has names". His text goes on 天亦將知之。知之，所以不殆, "heaven too will know it; its knowing is how there is no danger": heaven knows the one who practices the Way and protects that person. There is no "knowing to stop".
+DE: The fame of kings: the Xiang'er commentary says "now kings and lords come after their forebears and have a glorious name, and did not strive for it"; having a name, "they should know to stop and be content" and not seek to be higher.
+DE: This book translates 制 as "shaping", which can cover both vessels and ranks. In 知止 it follows the silk, as Wang Bi's text also has it, and does not say what is to stop.
+
+---
+T: 卑〔道之〕在天下也，/猷小浴~之與江海也。
+Z: ㄆㄧˋ ㄉㄠˋ ㄓ ㄗㄞˋ ㄊㄧㄢ ㄒㄧㄚˋ ㄧㄝˇ ㄧㄡˊ ㄒㄧㄠˇ ㄍㄨˇ ㄓ ㄩˇ ㄐㄧㄤ ㄏㄞˇ ㄧㄝˇ
+B: 打個比方，道在天下，就像小山谷的水跟江海的關係。
+E: To give a likeness for how the Way is in all under heaven: it is as things are between the small valleys and the river and the sea.
+N: 道之|ㄉㄠˋ ㄓ|補字：據甲本。「之」放在主語「道」和「在天下」之間，使整句變成一件事：道在天下這件事。|Supplied from: silk copy A. The Way's …; 之 between subject and verb turns the clause into one thing, "the Way's being in all under heaven".
+N: 卑|ㄆㄧˋ|通假：卑 → 譬。打比方。讀ㄆㄧˋ，不讀ㄅㄟ。「卑」平常是低下，跟「譬」音近，所以借用。甲本寫「俾」，也以「卑」為聲旁；兩種整理本讀作「譬」，王弼、河上公、傅奕、想爾注本作「譬」。|Loan character: 卑 → 譬. To give a comparison; read ㄆㄧˋ, not ㄅㄟ. Usage: 卑 "low" is near 譬 in sound. Copy A has 俾; both modern editions read 譬, as the received texts have.
+N: 猷|ㄧㄡˊ|異體字：猷 → 猶。好像。說明見第五章。王弼、河上公、傅奕、想爾注本作「猶」。|Variant form: 猷 → 猶. To be like. Usage: see chapter 5. The received texts have 猶.
+N: 浴|ㄍㄨˇ|通假：浴 → 谷。山谷和谷中的水流。讀ㄍㄨˇ，不讀ㄩˋ。「浴」以「谷」為聲旁。甲本也寫「浴」；王弼、河上公、傅奕、想爾注本作「川谷」；據2011年《郭店楚墓竹書》整理本，郭店竹簡也作「小谷」。|Loan character: 浴 → 谷. Valley, and the stream in it; read ㄍㄨˇ, not ㄩˋ. Usage: 谷 is the phonetic part. Copy A also has 浴. The received texts have 川谷 "streams and valleys"; the Guodian bamboo text also has "small valleys" (see the 2011 edition).
+N: 與|ㄩˇ|跟、對。甲本、河上公、傅奕、想爾注本也作「與」；王弼本作「於」，陳述的是流向江海。|With, in relation to. Usage: copy A and the Heshang Gong, Fu Yi and Xiang'er texts also have 與; the Wang Bi text has 於 "to".
+D: 比喻的重點在哪裡：小谷歸向江海，還是兩者互相流通？道又是哪一個？
+D: 萬物歸向道：想爾注說「道在天下，譬如江海，人一心志道，當如谷水之欲歸海也」，道是江海。蘇轍說「江海，水之鍾也；川谷，水之分也。道，萬物之宗也」，萬物歸服它的根本。林希逸說「天下萬物必歸之道而後止」。李榮也說小河以江海為根本。司馬光說有為的教化跟道相比，「大小絕殊，然亦終歸於道」。
+D: 不用召喚，自己歸來：王弼也說歸向，重點卻在「不召不求而自歸」，在天下行道的人，不下命令，人民自己就均平。
+D: 互相流通：河上公說道在天下，「與人相應和，如川谷與江海相流通也」，兩邊有來有往。這跟「與」字很合。
+D: 照原文的次序，「道」對著「小谷」，「天下」對著「江海」；上面的注家多半把道看作江海，是看兩者的關係，不是一個對一個。
+D: 本書照帛書譯出「與」的關係，不指定道是哪一個，因為原文沒有說明。
+DE: Where does the likeness lie: in the small valleys going home to river and sea, or in the two flowing into each other? And which of them is the Way?
+DE: All things go home to the Way: the Xiang'er commentary says "the Way in all under heaven is like river and sea; people who set their hearts on the Way should be as the water of the valleys that wants to go home to the sea". The Way is river and sea. Su Che (Song): "river and sea are where the waters gather, streams and valleys are where they part; the Way is the ancestor of the ten thousand things", and they submit to their source. Lin Xiyi (Song): "all things under heaven are sure to go home to the Way, and only then stop". Li Rong (Tang) too says that the streams have river and sea as their root. Sima Guang (Song) says that teaching by action, compared with the Way, is "utterly different in size, and yet in the end it goes home to the Way".
+DE: They come home without being called: Wang Bi also speaks of going home, but his point is that the waters are "not called and not sought, and come home of themselves": where someone practices the Way in the world, the people are even without orders.
+DE: They flow into each other: Heshang Gong says that the Way in the world "answers to people, as streams and valleys and river and sea flow into one another", with coming and going on both sides. This fits the word 與 "with" well.
+DE: In the order of the words, "the Way" stands where "the small valleys" stand, and "all under heaven" where "river and sea" stand. Most of the commentators above make the Way river and sea: they look at the relation, not at a match term by term.
+DE: This book translates the relation that 與 expresses, as the silk has it, and does not say which of the two is the Way, because the text does not.

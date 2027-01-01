@@ -1,0 +1,570 @@
+{
+ "id": "laozi36",
+ "order": 36,
+ "section": "道經",
+ "title": "將欲㩉之",
+ "title_full": "將欲㩉之（今本第三十六章）",
+ "title_en": "Faint and Yet Clear",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）、1980年文物出版社《馬王堆漢墓帛書〔壹〕》和2014年中華書局《長沙馬王堆漢墓簡帛集成》逐字對校，有疑問時再看圖版照片。以甲本及想爾注本、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（㩉、古、與、胃、朕、說等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。淺色的「之」字是補的，據甲本。第二行「強」前面，抄寫的人先誤寫了一個「張」字，已經圈掉，不印。通行本的「柔弱勝剛強」，帛書沒有「剛」字。",
+  "commentary": "河上公《老子章句》、王弼《老子注》、《老子想爾注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《韓非子．喻老》、〈說林上〉，《莊子．胠篋》，《戰國策．魏策一》，《淮南子．道應》，《說苑．君道》，司馬光《道德真經論》：維基文庫。李榮《道德真經註》、蘇轍《道德真經註》、林希逸《道德真經口義》：漢籍リポジトリ。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2027-01-01"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi36-001",
+   "paragraph": 1,
+   "text": "將欲㩉之，必古張之；將欲弱之，必古強之；將欲去之，必古與之；將欲奪之，必古予〔之〕。是胃微明。",
+   "chars": [
+    {
+     "c": "將",
+     "zhuyin": "ㄐㄧㄤ",
+     "pinyin": "jiāng"
+    },
+    {
+     "c": "欲",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù"
+    },
+    {
+     "c": "㩉",
+     "zhuyin": "ㄒㄧˋ",
+     "pinyin": "xì",
+     "lo": [
+      [
+       "通假",
+       "翕"
+      ]
+     ]
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "必",
+     "zhuyin": "ㄅㄧˋ",
+     "pinyin": "bì"
+    },
+    {
+     "c": "古",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù",
+     "lo": [
+      [
+       "通假",
+       "固"
+      ]
+     ]
+    },
+    {
+     "c": "張",
+     "zhuyin": "ㄓㄤ",
+     "pinyin": "zhāng"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "將",
+     "zhuyin": "ㄐㄧㄤ",
+     "pinyin": "jiāng"
+    },
+    {
+     "c": "欲",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù"
+    },
+    {
+     "c": "弱",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "必",
+     "zhuyin": "ㄅㄧˋ",
+     "pinyin": "bì"
+    },
+    {
+     "c": "古",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù",
+     "lo": [
+      [
+       "通假",
+       "固"
+      ]
+     ]
+    },
+    {
+     "c": "強",
+     "zhuyin": "ㄑㄧㄤˊ",
+     "pinyin": "qiáng"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "將",
+     "zhuyin": "ㄐㄧㄤ",
+     "pinyin": "jiāng"
+    },
+    {
+     "c": "欲",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù"
+    },
+    {
+     "c": "去",
+     "zhuyin": "ㄑㄩˋ",
+     "pinyin": "qù"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "必",
+     "zhuyin": "ㄅㄧˋ",
+     "pinyin": "bì"
+    },
+    {
+     "c": "古",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù",
+     "lo": [
+      [
+       "通假",
+       "固"
+      ]
+     ]
+    },
+    {
+     "c": "與",
+     "zhuyin": "ㄐㄩˇ",
+     "pinyin": "jǔ",
+     "lo": [
+      [
+       "通假",
+       "舉"
+      ]
+     ]
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "將",
+     "zhuyin": "ㄐㄧㄤ",
+     "pinyin": "jiāng"
+    },
+    {
+     "c": "欲",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù"
+    },
+    {
+     "c": "奪",
+     "zhuyin": "ㄉㄨㄛˊ",
+     "pinyin": "duó"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "必",
+     "zhuyin": "ㄅㄧˋ",
+     "pinyin": "bì"
+    },
+    {
+     "c": "古",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù",
+     "lo": [
+      [
+       "通假",
+       "固"
+      ]
+     ]
+    },
+    {
+     "c": "予",
+     "zhuyin": "ㄩˇ",
+     "pinyin": "yǔ"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "。",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "lo": [
+      [
+       "通假",
+       "謂"
+      ]
+     ]
+    },
+    {
+     "c": "微",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "明",
+     "zhuyin": "ㄇㄧㄥˊ",
+     "pinyin": "míng"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "將要收攏它，一定先要張開它；將要削弱它，一定先要使它強大；將要除去它，一定先要抬高它；將要從它那裡奪取，一定先要給它。這叫做隱微而又明顯。",
+   "english": "Before drawing a thing shut, be sure to have opened it wide; before weakening it, be sure to have made it strong; before doing away with it, be sure to have raised it up; before taking from it, be sure to have given to it. This is what is meant by faint and yet clear.",
+   "notes": [
+    {
+     "term": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "gloss": "補字：據甲本。它，賓語；每一行的兩個「之」指同一個對象。",
+     "gloss_en": "Supplied from: silk copy A. It, the object. Usage: in each line both 之 are the same thing or person."
+    },
+    {
+     "term": "將欲",
+     "zhuyin": "ㄐㄧㄤ ㄩˋ",
+     "pinyin": "jiāng yù",
+     "gloss": "將要、想要。",
+     "gloss_en": "To be about to, intend to."
+    },
+    {
+     "term": "㩉",
+     "zhuyin": "ㄒㄧˋ",
+     "pinyin": "xì",
+     "gloss": "通假：㩉 → 翕。收攏、合上，跟「張」相對。教育部辭典沒有「㩉」；它以「翕」為聲旁。甲本寫「拾」；兩種整理本讀作「翕」。傅奕、想爾注本和《韓非子．喻老》作「翕」，王弼、河上公本作「歙」，陸德明音「許及反」。",
+     "gloss_en": "Loan character: 㩉 → 翕. To draw together, close; the opposite of 張. Usage: 㩉 is not in the dictionary; its phonetic part is 翕. Copy A has 拾; both modern editions read 翕, as the Fu Yi and Xiang'er texts and the Han Feizi have. The Wang Bi and Heshang Gong texts have 歙."
+    },
+    {
+     "term": "古",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù",
+     "gloss": "通假：古 → 固。這裡理解為「事先、本來已經」；四個都是。讀ㄍㄨˋ，不讀ㄍㄨˇ。《說文》「固」是「从囗古聲」，聲旁就是「古」。甲本也寫「古」；兩種整理本讀作「固」，王弼、河上公、傅奕、想爾注本作「固」。也有人講成「姑且」，見爭議說明。",
+     "gloss_en": "Loan character: 古 → 固. Here we understand \"beforehand, already\"; all four. Read ㄍㄨˋ, not ㄍㄨˇ. Usage: 古 \"old\" is the phonetic part of 固. Copy A also has 古; both modern editions read 固, as the received texts have. For \"for the time being\" see the dispute note."
+    },
+    {
+     "term": "弱、強",
+     "zhuyin": "ㄖㄨㄛˋ ㄑㄧㄤˊ",
+     "pinyin": "ruò qiáng",
+     "gloss": "動詞：使……弱；使……強。抄寫的人在「強」前面先誤寫了一個字，塗掉了，不印。",
+     "gloss_en": "Verbs: to make weak, to make strong. Usage: before 強 the scribe first wrote a wrong character and cancelled it; it is not printed."
+    },
+    {
+     "term": "去",
+     "zhuyin": "ㄑㄩˋ",
+     "pinyin": "qù",
+     "gloss": "除去。甲本也作「去」；王弼、河上公、傅奕、想爾注本作「廢」，廢除。",
+     "gloss_en": "To get rid of. Usage: copy A also has 去; the received texts have 廢 \"to do away with\"."
+    },
+    {
+     "term": "與",
+     "zhuyin": "ㄐㄩˇ",
+     "pinyin": "jǔ",
+     "gloss": "通假：與 → 舉。抬起、抬高。讀ㄐㄩˇ，不讀ㄩˇ。「舉」以「與」為聲旁；兩種整理本都讀作「舉」。甲本也寫「與」；王弼、河上公、傅奕、想爾注本作「興」，興起。",
+     "gloss_en": "Loan character: 與 → 舉. To lift up, raise; read ㄐㄩˇ, not ㄩˇ. Usage: 與 is the phonetic part of 舉, which both modern editions read. Copy A also has 與; the received texts have 興 \"to make rise\"."
+    },
+    {
+     "term": "予",
+     "zhuyin": "ㄩˇ",
+     "pinyin": "yǔ",
+     "gloss": "給。王弼、河上公、傅奕、想爾注本作「與」，意思一樣。",
+     "gloss_en": "To give. Usage: the received texts have 與, with the same sense."
+    },
+    {
+     "term": "是胃",
+     "zhuyin": "ㄕˋ ㄨㄟˋ",
+     "pinyin": "shì wèi",
+     "gloss": "通假：胃 → 謂。這叫做。「是」總結上面四行。",
+     "gloss_en": "Loan character: 胃 → 謂. This is what is meant by. Usage: 是 \"this\" sums up the four lines above."
+    },
+    {
+     "term": "微明",
+     "zhuyin": "ㄨㄟˊ ㄇㄧㄥˊ",
+     "pinyin": "wéi míng",
+     "gloss": "隱微而又明顯。別的講法見爭議說明。",
+     "gloss_en": "Faint and yet clear. Usage: for other views see the dispute note."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這裡有三個問題：「古」（固）是什麼意思？這四行是計謀，還是事物的規律？「微明」是什麼？\n先說「固」。事先、已經：河上公說「先開張之者」，想爾注說「其先張者後必翕」，都用「先」來說明。姑且、暫時：《韓非子．說林上》和《戰國策．魏策一》引《周書》：「將欲敗之，必姑輔之」，句式一樣，用的是「姑」；教育部「固」有「姑且、暫且」一義，就引這一章。\n再說用意。對付人的方法：韓非子〈喻老〉用越王勾踐來說明，他幫助吳國在外爭強，等它疲弱才制伏它；又用晉獻公先送璧和馬給虞國。河上公說先張開他，是「欲極其奢淫」；先給他，是「欲極其貪心」。王弼說要除去強暴，「當以此四者。因物之性，令其自戮」，讓對方自取滅亡。李榮說是用權宜的方法教化人。\n事物的規律：想爾注說「善惡同規，禍福同根」，懂得的人自己先收斂、先柔弱。林希逸說「張者必弛，强者必弱」，「人人惟不知，自以爲喜」。蘇轍承認聖人這樣做跟用智謀的人外表相似，但是「聖人乗理，而世俗用智」。\n最後說「微明」。河上公說「其道微，其效明也」。韓非子說「起事於無形，而要大功於天下」。林希逸說道理「雖晦而實明」。司馬光說是「知微之明」。\n本書「固」取「先」，「微明」依河上公；譯文照原文說將要做的人一定先做什麼，不說這是計謀還是規律。",
+   "disputed_note_en": "There are three questions. What does 古 (固) mean? Are the four lines a plan, or a law of things? And what is 微明?\nFirst, 固. Beforehand, already: Heshang Gong says \"one first opens it wide\", the Xiang'er commentary \"what was first stretched open is sure to be drawn shut afterwards\"; both explain it with 先 \"first\". For the time being: the Han Feizi, \"The Forest of Persuasions\", and the Stratagems of the Warring States, \"Wei\", quote a Book of Zhou: 將欲敗之，必姑輔之 \"if you want to ruin him, be sure to help him for a while\", in the same pattern but with 姑. The modern dictionary gives 固 the sense \"for the time being\" and quotes this very chapter.\nNext, the aim. A way of dealing with others: the Han Feizi, \"Illustrating Laozi\", explains it by Goujian, king of Yue, who helped Wu to strive for power abroad and overcame it when it was worn out, and by Duke Xian of Jin, who first sent jade and horses to Yu. Heshang Gong says that one first opens it \"to bring its extravagance to the full\" and first gives \"to bring greed to the full\". Wang Bi says that to remove the violent \"one should use these four. Go by the nature of things and let them destroy themselves\". Li Rong (Tang) takes it as teaching people by way of an expedient.\nA law of things: the Xiang'er commentary says \"good and bad have one measure, fortune and misfortune one root\"; those who understand draw themselves in and make themselves weak beforehand. Lin Xiyi (Song): \"what is stretched is sure to slacken, what is strong is sure to weaken\"; \"only people do not know it and think it a joy\". Su Che (Song) grants that what the sage does looks outwardly like the work of schemers, but \"the sage goes by the pattern of things, and the world uses cleverness\".\nLast, 微明. Heshang Gong: \"the way of it is faint, the effect is clear\". Han Feizi: \"to start things where nothing shows, and win great merit in all under heaven\". Lin Xiyi says that the principle \"is dim and yet really clear\". Sima Guang (Song): \"the clear sight that knows the faint\".\nThis book takes 固 as \"beforehand\" and follows Heshang Gong on 微明. The translation says, as the text does, what one who is about to act is sure to have done first; it does not say whether this is a plan or a law.",
+   "textual_note": "㩉。維基文庫作「翕」；1980年和2014年整理本都作「㩉」（「扌」和「翕」）。帛書照片上看得出左邊的「扌」。「強之」前面，抄寫的人先誤寫了「張」，已經圈掉，不印。",
+   "textual_note_en": "Reading: 㩉. Wikisource has 翕; the 1980 and 2014 editions both have 㩉, written with 扌 \"hand\", which can be made out on the silk photograph. Before 強之 the scribe first wrote 張 by mistake and cancelled it; it is not printed."
+  },
+  {
+   "id": "laozi36-002",
+   "paragraph": 2,
+   "text": "柔弱朕強。魚不可說於淵，國利器不可以示人。",
+   "chars": [
+    {
+     "c": "柔",
+     "zhuyin": "ㄖㄡˊ",
+     "pinyin": "róu"
+    },
+    {
+     "c": "弱",
+     "zhuyin": "ㄖㄨㄛˋ",
+     "pinyin": "ruò"
+    },
+    {
+     "c": "朕",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng",
+     "lo": [
+      [
+       "通假",
+       "勝"
+      ]
+     ]
+    },
+    {
+     "c": "強",
+     "zhuyin": "ㄑㄧㄤˊ",
+     "pinyin": "qiáng"
+    },
+    {
+     "c": "。",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "魚",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě"
+    },
+    {
+     "c": "說",
+     "zhuyin": "ㄊㄨㄛ",
+     "pinyin": "tuō",
+     "lo": [
+      [
+       "通假",
+       "脫"
+      ]
+     ]
+    },
+    {
+     "c": "於",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú"
+    },
+    {
+     "c": "淵",
+     "zhuyin": "ㄩㄢ",
+     "pinyin": "yuān"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "國",
+     "zhuyin": "ㄍㄨㄛˊ",
+     "pinyin": "guó"
+    },
+    {
+     "c": "利",
+     "zhuyin": "ㄌㄧˋ",
+     "pinyin": "lì"
+    },
+    {
+     "c": "器",
+     "zhuyin": "ㄑㄧˋ",
+     "pinyin": "qì",
+     "br": "half"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "示",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "柔弱勝過剛強。魚不可以離開深水；國家的利器，不可以拿來給人看。",
+   "english": "The soft and weak gets the better of the strong. Fish must not come away from the deep water; the state's sharp tools must not be shown to people.",
+   "notes": [
+    {
+     "term": "朕",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng",
+     "gloss": "通假：朕 → 勝。勝過。讀ㄕㄥˋ，不讀ㄓㄣˋ；聲旁就是「朕」。甲本和王弼、河上公、傅奕、想爾注本作「勝」。",
+     "gloss_en": "Loan character: 朕 → 勝. To get the better of; read ㄕㄥˋ, not ㄓㄣˋ. Usage: 朕 is the phonetic part of 勝, which copy A and the received texts have."
+    },
+    {
+     "term": "強",
+     "zhuyin": "ㄑㄧㄤˊ",
+     "pinyin": "qiáng",
+     "gloss": "剛強。甲本也只有「強」；王弼、河上公、想爾注本作「剛強」；傅奕本作「柔之勝剛，弱之勝強」。《韓非子．喻老》作「弱勝強」。",
+     "gloss_en": "The strong. Usage: copy A also has 強 alone; the Wang Bi, Heshang Gong and Xiang'er texts have 剛強 \"hard and strong\", Fu Yi's 柔之勝剛，弱之勝強."
+    },
+    {
+     "term": "說",
+     "zhuyin": "ㄊㄨㄛ",
+     "pinyin": "tuō",
+     "gloss": "通假：說 → 脫。離開。讀ㄊㄨㄛ，不讀ㄕㄨㄛ。兩字都以「兌」為聲旁。兩種整理本讀作「脫」，王弼、河上公本和韓非子、莊子的引文作「脫」；傅奕本作「侻」。",
+     "gloss_en": "Loan character: 說 → 脫. To come away from, get out of; read ㄊㄨㄛ, not ㄕㄨㄛ. Usage: both have the phonetic part 兌. Both modern editions read 脫, as the Wang Bi and Heshang Gong texts and the quotations in Han Feizi and Zhuangzi have. Fu Yi's text has 侻."
+    },
+    {
+     "term": "淵",
+     "zhuyin": "ㄩㄢ",
+     "pinyin": "yuān",
+     "gloss": "深水。",
+     "gloss_en": "Deep water."
+    },
+    {
+     "term": "國",
+     "zhuyin": "ㄍㄨㄛˊ",
+     "pinyin": "guó",
+     "gloss": "國家。甲本、傅奕本和韓非子〈喻老〉作「邦」。一般認為漢代人避高祖劉邦的名字，改「邦」為「國」。",
+     "gloss_en": "State. Usage: copy A, Fu Yi's text and the Han Feizi, \"Illustrating Laozi\", have 邦. The usual explanation is that 邦 was replaced because it was the name of Liu Bang, the first Han emperor."
+    },
+    {
+     "term": "利器",
+     "zhuyin": "ㄌㄧˋ ㄑㄧˋ",
+     "pinyin": "lì qì",
+     "gloss": "鋒利的器具。指什麼，見爭議說明。第五十七章也說「民多利器」。",
+     "gloss_en": "Sharp tools or weapons. Usage: what they are is disputed; see the note. Chapter 57 has 民多利器 \"the people have many sharp tools\"."
+    },
+    {
+     "term": "不可以",
+     "zhuyin": "ㄅㄨˋ ㄎㄜˇ ㄧˇ",
+     "pinyin": "bù kě yǐ",
+     "gloss": "不可以拿來。「以」是拿、用，賓語是前面的「利器」。",
+     "gloss_en": "Must not be taken to. Usage: 以 is \"to take, use\"; its object is the sharp tools named before."
+    },
+    {
+     "term": "示",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì",
+     "gloss": "給……看。《說苑．君道》引作「借」，借給人。",
+     "gloss_en": "To show to. Usage: the Shuoyuan quotes the line with 借 \"to lend\"."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「利器」是什麼？「淵」又是什麼？\n君主的權力：韓非子〈喻老〉說「勢重者，人君之淵也」，權勢落到臣子手裡，就收不回來；「賞罰者，邦之利器也」，君主要賞要罰，先讓臣子看見，臣子就利用它。《淮南子．道應》說子罕向宋君要來刑罰的權力，一年以內就奪了國政，然後引這兩行。河上公說「利器者，謂權道也」，「不可以示執事之臣也」。\n刑罰：王弼說利器是「利國之器也」，順著萬物的本性，不用刑罰，器就看不見；「示人者，任刑也」，把刑罰擺出來給人看，就會失敗。\n聖人和他的智慧：《莊子．胠篋》引了這兩行，接著說「彼聖人者，天下之利器也，非所以明天下也」，意思是聖智會被大盜利用。\n道和柔弱：林希逸說「淵喻道也，魚喻人也」，利器給人看，會招來盜賊。蘇轍說聖人守住柔弱，剛強的人傷不了他，這就是「天下之利器」。想爾注說「誡為淵，道猶水，人猶魚」，利器是自己的精氣，要珍惜，不要浪費。\n本書照字面譯，不指定，因為原文沒有說明。",
+   "disputed_note_en": "What are the \"sharp tools\"? And what is the \"deep water\"?\nThe ruler's power: the Han Feizi, \"Illustrating Laozi\", says \"the weight of position is the deep water of a ruler\"; once it falls to the ministers it cannot be got back. \"Reward and punishment are the sharp tools of the state\": if the ruler lets ministers see beforehand whom he means to reward or punish, they make use of it. The Huainanzi, \"Responses of the Way\", tells how Zihan got the power to punish from the lord of Song and within a year took over the government, and then quotes the two lines. Heshang Gong: \"the sharp tools are the way of power\", which \"must not be shown to the ministers in charge of affairs\".\nPunishment: for Wang Bi they are \"tools that profit the state\". If one goes by the nature of things and does not use punishments, the tool is not seen; \"to show it to people is to rely on punishment\", and that is sure to fail.\nThe sage and his wisdom: the Zhuangzi, \"Rifling Trunks\", quotes the two lines and goes on \"those sages are the sharp tools of all under heaven, and not a thing to make plain to all under heaven\": sageliness and wisdom are put to use by great robbers.\nThe Way and softness: Lin Xiyi (Song) says \"the deep water stands for the Way, the fish for people\"; to show the sharp tools is to invite thieves. Su Che (Song) says that the sage stays with what is soft and weak, and the hard and strong cannot hurt him: this is \"the sharp tool of all under heaven\". The Xiang'er commentary: \"the precepts are the deep, the Way is like the water, people are like the fish\"; the sharp tool is one's own vital essence, to be treasured and not wasted.\nThis book translates the words as they stand and does not choose, because the text does not say."
+  }
+ ],
+ "paragraph_count": 2
+}

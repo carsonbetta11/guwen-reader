@@ -1,0 +1,83 @@
+# 老子・德道經 第三十四章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 道渢呵，~亓可左右也，/成功遂事~〔而〕弗名有也。
+Z: ㄉㄠˋ ㄈㄢˋ ㄏㄜ ㄑㄧˊ ㄎㄜˇ ㄗㄨㄛˇ ㄧㄡˋ ㄧㄝˇ ㄔㄥˊ ㄍㄨㄥ ㄙㄨㄟˋ ㄕˋ ㄦˊ ㄈㄨˊ ㄇㄧㄥˊ ㄧㄡˇ ㄧㄝˇ
+B: 道廣泛地漫流啊，它可以向左，也可以向右；功業完成了，事情成就了，卻不在名義上據為己有。
+E: The Way, how it wells over on every side! It can go left, it can go right. The work is completed, the task is carried through, and it does not put its name to them as its own.
+N: 而|ㄦˊ|補字：據甲本。卻。|Supplied from: silk copy A. And yet.
+N: 渢|ㄈㄢˋ|通假：渢 → 汎。廣泛、漫流。讀ㄈㄢˋ，不讀ㄈㄥˊ。「渢」以「風」為聲旁，《說文》「風」是「从虫凡聲」，跟「汎」同樣有「凡」這個聲旁。兩種整理本讀作「汎」；王弼、河上公本作「氾」，傅奕本作「泛泛」，想爾注本作「泛」，陸德明說「本又作汎」。是漫流還是漂浮，見爭議說明。|Loan character: 渢 → 汎. To spread wide, flood; read ㄈㄢˋ, not ㄈㄥˊ. Usage: both have the phonetic part 凡, which is inside 風. Both modern editions read 汎; the Wang Bi and Heshang Gong texts have 氾, Fu Yi's 泛泛 and the Xiang'er text 泛. Whether it is "flooding" or "floating" is disputed; see the note.
+N: 呵|ㄏㄜ|語氣詞，「啊」。王弼、河上公、傅奕本作「兮」。|An exclamation. Usage: the Wang Bi, Heshang Gong and Fu Yi texts have 兮.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。它，指道。|Variant form: 亓 → 其. It, the Way.
+N: 左右|ㄗㄨㄛˇ ㄧㄡˋ|向左、向右，動詞；不是現代「左右別人」（控制）的意思。|To go left or right; a verb. Usage: not the modern "to control".
+N: 遂事|ㄙㄨㄟˋ ㄕˋ|成就事情。「遂」是成就，跟前面的「成」意思一樣；第十七章也說「成功遂事」。|To carry a task through. Usage: 遂 has the same sense as 成 before it; chapter 17 also has 成功遂事.
+N: 名有|ㄇㄧㄥˊ ㄧㄡˇ|在名義上占有，說這是自己的。王弼、河上公、想爾注本也作「名有」；傅奕本作「不居」，不占住功勞。|To have in name, claim as one's own. Usage: the Wang Bi, Heshang Gong and Xiang'er texts also have 名有; Fu Yi's has 不居 "does not settle down in it".
+D: 「渢」是漫流還是漂浮？「左右」說的是什麼？
+D: 漫流，到處都到：王弼說「言道氾濫，無所不適，可左右上下周旋而用，則無所不至也」。想爾注說「泛，廣也。道甚廣大」。蘇轍也說「左右上下周旋，無不至也」，他把「汎」講成「無可無不可」。這樣「左右」是哪一邊都能去。
+D: 漂浮，不固定：河上公說「道氾氾，若浮若沉，若有若無」，看不見，也難說明白；「左右」他講成「可左可右，無所不宜」。李榮說「夫虚舟汎而不繫」，像沒有繫住的空船。林希逸說「無所係著也」，司馬光說「言無執」。
+D: 想爾注把「左右」講成契約的左右兩半，小心守誡的人和不小心的人各得一半（維基文庫的本子兩處都寫「左契」，後一處看來應是「右契」）。
+D: 本書依王弼，取漫流。
+DE: Is 渢 flooding or floating? And what does 左右 say?
+DE: Flooding, reaching everywhere: Wang Bi says "this says that the Way floods over and there is nowhere it does not go; it can be used left and right, up and down, all around, and so there is nowhere it does not reach". The Xiang'er commentary: "泛 is wide. The Way is very wide and great". Su Che (Song) too says "left and right, up and down, all around, there is nowhere it does not reach"; he explains 汎 as "nothing that it must and nothing that it must not". 左右 is then that it can go to either side.
+DE: Floating, not fixed: Heshang Gong says "the Way drifts, as if floating, as if sinking, as if there, as if not there", not to be seen and hard to explain; 左右 is for him "it can be left and can be right, and suits everywhere". Li Rong (Tang): "an empty boat drifts and is not tied up". Lin Xiyi (Song): "attached to nothing"; Sima Guang (Song): "this says that it holds to nothing".
+DE: The Xiang'er commentary takes 左右 as the two halves of a tally: those who keep the precepts with care get one half, the careless the other (the Wikisource text has "left" in both places; the second should, it seems, be "right").
+DE: This book follows Wang Bi and takes it as flooding.
+K: 事。維基文庫和1980年整理本當作缺字；2014年整理本根據圖版上的殘筆讀出，今從之。
+KE: Reading: 事. Wikisource and the 1980 edition treat it as lost; the 2014 edition reads it from traces on the plate, and we follow it.
+
+@p2
+T: 萬物歸焉~而弗為主，/則恆无欲也，/可名於小。
+Z: ㄨㄢˋ ㄨˋ ㄍㄨㄟ ㄧㄢ ㄦˊ ㄈㄨˊ ㄨㄟˊ ㄓㄨˇ ㄗㄜˊ ㄏㄥˊ ㄨˊ ㄩˋ ㄧㄝˇ ㄎㄜˇ ㄇㄧㄥˊ ㄩˊ ㄒㄧㄠˇ
+B: 萬物歸向它，它卻不做主人；這樣看來，它永遠沒有欲望，可以稱它屬於小的一類。
+E: The ten thousand things come home to it, and it does not act the master. So it is always without desire, and can be named among the small.
+N: 焉|ㄧㄢ|到它那裡，指道；等於「於之」。|To it, to the Way.
+N: 為主|ㄨㄟˊ ㄓㄨˇ|做主人、支配。河上公說道「不如人主有所收取」，不像君主那樣向人收取東西。|To be master. Usage: Heshang Gong: the Way does not take things for itself as a ruler does.
+N: 則|ㄗㄜˊ|那麼，接著前面得出結論。甲本也有；傅奕本作「故」；王弼、河上公本沒有。|So, then; it draws a conclusion. Usage: copy A also has it; Fu Yi's text has 故, the Wang Bi and Heshang Gong texts have nothing here.
+N: 恆|ㄏㄥˊ|永遠、一直。王弼、河上公、傅奕本作「常」。|Always. Usage: the Wang Bi, Heshang Gong and Fu Yi texts have 常.
+N: 无|ㄨˊ|異體字：无 → 無。沒有。|Variant form: 无 → 無. To have no.
+N: 可名於小|ㄎㄜˇ ㄇㄧㄥˊ ㄩˊ ㄒㄧㄠˇ|「名」是稱呼，動詞；「於小」是歸在小的一類裡。|Can be named among the small. Usage: 名 is a verb, "to name"; 於小 is "among what is small".
+D: 這裡有兩個問題：第一行原來是什麼話？「恆无欲」的是誰？
+D: 先說第一行。帛書兩本這裡和下一句都作「萬物歸焉而弗為主」，同樣的話說兩次，一次得出「小」，一次得出「大」。王弼本這裡作「衣養萬物而不為主」，河上公本作「愛養」，傅奕、想爾注本作「衣被」，說的是道養育、覆蓋萬物；傳世各本前面還有「萬物恃之而生而不辭」一類的話，帛書兩本都沒有。2014年的整理者提到，有人懷疑帛書這一行是受下一句影響抄錯了。但是帛書兩本相同。
+D: 再說「恆无欲」。說是道：河上公說「道匿德藏名，怕然無為，似若微小也」；林希逸說道沒有主宰的心，「湛然而無所欲，可謂之自小矣」。想爾注本沒有「常無欲」這幾個字，也說道「常稱小也」。
+D: 說是天下：王弼說「故天下常無欲之時，萬物各得其所，若道無施於物，故名於小矣」，天下沒有欲望，萬物各得其所，道好像沒有給過什麼，所以叫做小。
+D: 本書第一行照帛書譯；「恆无欲」依河上公，因為帛書有「則」，把它跟前面「弗為主」連成一件事，主語還是道。
+DE: There are two questions. What did the first line say? And who is "always without desire"?
+DE: First, the line. Both silk copies have 萬物歸焉而弗為主 both here and in the next sentence: the same words twice, leading once to "small" and once to "great". Here the Wang Bi text has 衣養萬物而不為主 "clothes and feeds the ten thousand things and is not their master", the Heshang Gong text 愛養 "loves and feeds", the Fu Yi and Xiang'er texts 衣被 "covers": the Way cares for things. Before this the received texts also have a line such as 萬物恃之而生而不辭 "the ten thousand things depend on it to live, and it does not refuse", which neither silk copy has. The 2014 editors mention that some suspect a copying slip here, under the influence of the next sentence. But the two silk copies agree.
+DE: Next, who is without desire. The Way: Heshang Gong says "the Way hides its virtue and conceals its name; it is quiet and does nothing, and seems faint and small". Lin Xiyi (Song) says that it has no mind to be in charge, "clear, and desiring nothing; it can be said to make itself small". The Xiang'er text does not have the words "always without desire", but it too says that the Way "always calls itself small".
+DE: All under heaven: Wang Bi says "so when all under heaven is always without desire, the ten thousand things each have their place, as if the Way did nothing for things; and so it is named among the small".
+DE: This book translates the first line as the silk has it. On who is without desire it follows Heshang Gong, because the silk's 則 "so" ties these words to "does not act the master", and the subject is still the Way.
+
+---
+T: 萬物歸焉~而弗為主，/可命於大。
+Z: ㄨㄢˋ ㄨˋ ㄍㄨㄟ ㄧㄢ ㄦˊ ㄈㄨˊ ㄨㄟˊ ㄓㄨˇ ㄎㄜˇ ㄇㄧㄥˊ ㄩˊ ㄉㄚˋ
+B: 萬物歸向它，它卻不做主人，可以稱它屬於大的一類。
+E: The ten thousand things come home to it, and it does not act the master: it can be named among the great.
+N: 弗為主|ㄈㄨˊ ㄨㄟˊ ㄓㄨˇ|不做主人。河上公說「非如人主有所禁止也」。王弼、河上公、想爾注本也是「不為主」；傅奕本作「不知主」，可以理解為萬物不知道誰是主人。|Does not act the master. Usage: the Wang Bi, Heshang Gong and Xiang'er texts also have 不為主; Fu Yi's has 不知主, which can be taken as: the things do not know their master.
+N: 命|ㄇㄧㄥˊ|或通假：命 → 名。稱呼、叫做，跟上一句「可名於小」的「名」一樣。讀ㄇㄧㄥˊ。甲本和王弼、河上公、傅奕、想爾注本作「名」。「命」照本字讀ㄇㄧㄥˋ，也有「取名」的意思，第十四章就是這樣；這裡因為跟「可名於小」相對，所以讀作「名」。|Possible loan: 命 → 名. To name, as in 可名於小 in the sentence before; read ㄇㄧㄥˊ. Usage: copy A and the received texts have 名. As written, ㄇㄧㄥˋ, 命 can also mean "to give a name", as in chapter 14; here it is read 名 because it answers to 可名於小.
+N: 於大|ㄩˊ ㄉㄚˋ|歸在大的一類裡。傅奕、想爾注本也作「於大」；王弼、河上公本作「可名為大」，可以叫做大。|Among what is great. Usage: the Fu Yi and Xiang'er texts also have 於大; the Wang Bi and Heshang Gong texts have 為大, "can be called great".
+C: 為什麼同一件事，又叫小又叫大？王弼說萬物都靠它生存，它卻使萬物「不知其所由」，不知道是從哪裡來的，「此不為小，故復可名於大矣」。林希逸說「惟其能小所以能大」。
+CE: Why is the same thing called small and called great? Wang Bi says that the ten thousand things all owe their life to it, and yet it keeps them from knowing where this comes from: "this is not small, and so it can also be named among the great". Lin Xiyi (Song): "just because it can be small it can be great".
+
+---
+T: 是以𦔻人~之能成大也，/以亓不為大也，/故能成大。
+Z: ㄕˋ ㄧˇ ㄕㄥˋ ㄖㄣˊ ㄓ ㄋㄥˊ ㄔㄥˊ ㄉㄚˋ ㄧㄝˇ ㄧˇ ㄑㄧˊ ㄅㄨˋ ㄨㄟˊ ㄉㄚˋ ㄧㄝˇ ㄍㄨˋ ㄋㄥˊ ㄔㄥˊ ㄉㄚˋ
+B: 因此，聖人能夠成就大，是因為他不自以為大，所以能夠成就大。
+E: And so, that the sage can complete what is great comes of not playing the great one: this is how the sage can complete what is great.
+N: 是以|ㄕˋ ㄧˇ|因此，接著上面說的道。|Therefore; it follows on what was said of the Way.
+N: 𦔻|ㄕㄥˋ|異體字：𦔻 → 聖。「𦔻人」就是聖人。|Variant form: 𦔻 → 聖. 𦔻人 is the sage.
+N: 之……也|ㄓ ㄧㄝˇ|「之」放在主語和動詞之間，「也」在後面停頓，把「聖人能成就大」變成一件要解釋的事。|Usage: 之 between subject and verb, with a pause at 也, turns "the sage can complete what is great" into a fact to be explained.
+N: 以|ㄧˇ|因為，說明原因。「是以」的「以」也是這個意思：「因為這個」。|Because. Usage: also in 是以, literally "because of this".
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。他，指聖人。|Variant form: 亓 → 其. The sage.
+N: 為大|ㄨㄟˊ ㄉㄚˋ|自以為大、當大的。傅奕本作「不自大」，王弼本作「不自為大」。也可以是「做大事」，見爭議說明。|To play the great one, hold oneself great. Usage: Fu Yi's text has 不自大, the Wang Bi text 不自為大. It can also be "to do great things"; see the dispute note.
+D: 這裡有兩個問題：說的是聖人還是道？「不為大」是不自以為大，還是不做大事？
+D: 先說主語。帛書兩本、傅奕本作「是以聖人」能成大；河上公、想爾注本作「是以聖人終不為大」，也說聖人。王弼本作「以其終不自為大，故能成其大」，沒有「聖人」，接著上文讀，主語是道。
+D: 再說「不為大」。不自以為大：河上公說「聖人法道匿德藏名，不為滿大」。想爾注說「法道常先稱小，後必乃能大」。蘇轍說「大而有爲大之心，則小矣」。這樣跟前面的「小」、「大」接得上。
+D: 不做大事：王弼用第六十三章的話來注這一句，「為大於其細，圖難於其易」，大事要在細小的時候做。第六十三章也有「不為大，故能成亓大」，本書在那裡譯作不去做大的。難處是他的本子有「自」字，照字面是不使自己成為大。
+D: 本書主語照帛書；「不為大」依河上公和想爾注，因為本章說的是叫做小、叫做大，沒有說到做事的難易。
+DE: There are two questions. Is this said of the sage or of the Way? And is 不為大 not to hold oneself great, or not to do great things?
+DE: First, the subject. Both silk copies and Fu Yi's text say that the sage can complete what is great; the Heshang Gong and Xiang'er texts, 是以聖人終不為大 "and so the sage to the end is not great", also speak of the sage. The Wang Bi text has 以其終不自為大，故能成其大, without "the sage"; read on from the lines before, its subject is the Way.
+DE: Next, 不為大. Not to hold oneself great: Heshang Gong says "the sage takes the Way as model, hides virtue and conceals the name, and is not full and great". The Xiang'er commentary: "taking the Way as model, one always first calls oneself small, and afterwards is sure to be able to be great". Su Che (Song): "to be great and have a mind to be great is to be small". This carries on "small" and "great" from the lines before.
+DE: Not to do great things: Wang Bi explains this line by the words of chapter 63, "work at what is great in the place where it is slight, take thought for what is hard in the place where it is easy". Chapter 63 also has 不為大，故能成亓大, which this book translates there as doing nothing great. The difficulty is that his text has 自 "self": by the words, not to make oneself great.
+DE: This book keeps the silk's subject. In 不為大 it follows Heshang Gong and the Xiang'er commentary, because this chapter speaks of being called small and called great, and not of work that is hard or easy.

@@ -117,8 +117,16 @@ N: 則|ㄗㄜˊ|就。甲本作「即」，意思一樣。|Then. Usage: copy A h
 N: 胃|ㄨㄟˋ|通假：胃 → 謂。叫做。「胃」平常是腸胃，跟稱呼無關；「謂」以「胃」為聲旁，兩字同音借用。王弼等本作「謂」。「之」指上面的「物壯則老」這件事。|Loan character: 胃 → 謂. To call. Usage: 胃 "stomach" is the phonetic part of 謂. 之 "it" points back to growing strong and then old.
 N: 不道，不道|ㄅㄨˋ ㄉㄠˋ ㄅㄨˋ ㄉㄠˋ|不合於道。帛書只寫一次「不道」，兩個字後面各加重複號「﹦」（不﹦道﹦），表示整個詞再讀一次：「胃之不道，不道蚤已」，不是「不不道道」。甲本也用重複號。郭店竹簡的這一章到「是謂不道」就結束，沒有「不道蚤已」（據2011年《郭店楚墓竹書》整理本）。現代的「不道德」是另一個意思。|Not in keeping with the Way. Usage: the silk writes 不道 once, with the repeat mark ﹦ after each of the two characters, which means that the whole phrase is read again: 不道，不道. Copy A uses repeat marks here too. In the Guodian bamboo text the chapter ends with 是謂不道, without 不道蚤已 (see the 2011 edition of the Guodian bamboo slips).
 N: 蚤|ㄗㄠˇ|通假：蚤 → 早。很快、提前。「蚤」平常是跳蚤，跟時間無關，因為同音而借用；教育部說「蚤」通「早」，引《孟子》「蚤起」。王弼、河上公、嚴遵、傅奕本作「早」。第五十章的「蚤」卻是借作「爪」。|Loan character: 蚤 → 早. Early, soon. Usage: 蚤 "flea" is borrowed for its sound. The received texts have 早. In chapter 50 the same character stands for 爪 "claw".
-N: 已|ㄧˇ|停止、完結，是動詞，不是「已經」。河上公說得更重：「不得道者早死。」|To end, stop; a verb, not "already". Usage: Heshang Gong puts it more strongly: "dies early".
-C: 開頭說嬰兒，結尾說壯年和衰老，是一組對比：柔弱的有整個生命在前面，壯到頂點的只剩下衰老。河上公：「枯老則不得道矣。」這三句也見於通行本第三十章的末尾，那裡說的是用兵逞強。
-CE: The chapter opens with a baby and closes with full strength and old age. The soft one has its whole life ahead; for the one at the peak only decline is left. Heshang Gong: "Withered and old, it no longer has the Way." The same three lines also close chapter 30 in the received text, where they are about showing strength in war.
+N: 已|ㄧˇ|停止、完結，是動詞，不是「已經」。是自己完結，還是勸人停止，見爭議說明。河上公說得更重：「不得道者早死。」|To end, stop; a verb, not "already". Usage: whether it ends of itself, or one is told to stop, is disputed; see the dispute note. Heshang Gong puts it more strongly: "dies early".
+D: 「蚤已」是很快就完結，還是要及早停止？第三十章末尾有同樣的話，也有同樣的問題。
+D: 很快就完結：河上公在這一章說「不得道者早死」，「蚤已」是不合於道的結果。王弼這裡沒有注，他在第三十章用「飄風不終朝，驟雨不終日」說明，意思也是長久不了。
+D: 及早停止：林希逸在這一章說：「早已，速已之而勿為也。已者，止也。」這樣「蚤已」是勸告：知道這樣不合於道，就趕快停下來，不要再做。宋代彭耜的集註裡，葉夢得也說「已之亦貴乎早也」，要停也貴在早。
+D: 本書依河上公，跟第三十章的譯法一樣。
+DE: Is 蚤已 "is soon over", or "stop it soon"? The same words close chapter 30, with the same question.
+DE: Soon over: on this chapter Heshang Gong says "one who does not gain the Way dies early"; 蚤已 tells what comes of being off the Way. Wang Bi has no comment here; on chapter 30 he explains the words with "a whirling wind does not last the whole morning, a sudden rain does not last the whole day", which also means that it cannot last.
+DE: Stop it soon: Lin Xiyi (Song) says on this chapter: "早已 is to end it quickly and not do it. 已 is to stop." 蚤已 is then advice: once one knows that this is not the Way, one should stop at once. In Peng Si's Song collection of commentaries, Ye Mengde also says that "in ending it, too, what matters is to be early".
+DE: This book follows Heshang Gong, as in its translation of chapter 30.
+C: 開頭說嬰兒，結尾說壯年和衰老，是一組對比：柔弱的有整個生命在前面，壯到頂點的只剩下衰老。河上公：「枯老則不得道矣。」這三句也見於第三十章的末尾，那裡說的是用兵逞強。
+CE: The chapter opens with a baby and closes with full strength and old age. The soft one has its whole life ahead; for the one at the peak only decline is left. Heshang Gong: "Withered and old, it no longer has the Way." The same three lines also close chapter 30, where they are about showing strength in war.
 K: 壯。維基文庫和1980年整理本這裡是缺文；2014年的整理者從反印墨跡或殘片讀出，本書從之。
 KE: Reading: 壯. A gap in Wikisource and in the 1980 edition; the 2014 editors read it from ink offset or a fragment, and we follow them.

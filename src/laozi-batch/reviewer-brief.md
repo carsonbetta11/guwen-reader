@@ -4,7 +4,7 @@ You did not annotate these chapters. The annotator's brief and the findings file
 
 For every sentence, against the source files and not from memory:
 1. Zhuyin; every loan label (kind, evidence, reading); loans missed; overclaims. Report "checked N of N sentences, M labels".
-2. 白話 and English follow the silk's wording and the reading the note says the book follows; clear for a novice; the English fresh, not close to a known translator, and not awkward read aloud. Reword only for something clearly better.
+2. 白話 and English follow the silk's wording and the reading the note says the book follows; clear for an intermediate learner; the English fresh, not close to a known translator, and not awkward read aloud. Reword only for something clearly better.
 3. Every quotation is exact and explained as the commentator means it. Check every "X says", "the received texts all have" and "copy A also has" one by one. Then ask of each quotation: which words of the 老子 does the source attach this to? Run `src/check_attach.py` and read all it lays out (§11). Nothing may rest on 北大漢簡 alone, except that it can keep a 疑為誤字 label off (never put one on).
 4. Usual explanations are worded as such, never as fact.
 5. 爭議: real differences only, the main early readings there, none overlooked, no sentence wrongly marked or missed; `DE` translates all of `D`, paragraph by paragraph; `D` under about 400 characters where possible. Shape and tone as in guide §6: the question first, one paragraph for each view, the book's choice and reason only at the end. Read each view as its own holder would: is it put fairly, with its best evidence? Does any word argue for the book's reading or belittle another? Correct it.

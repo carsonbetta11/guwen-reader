@@ -12,7 +12,7 @@ What is asked: **real mistakes in the grammar**, nothing else.
 
 You are neutral. The blind reader is not the answer key: it also errs. For EVERY difference go back to the source, read the whole passage, and rule: `ours wrong`, `incomplete`, `both possible`, `open`, `blind wrong`. Also check every grammar statement in O that the blind reader did not touch. Do not defend the site, and do not inflate. "Both possible" is not a mistake, unless ours presents the choice as certain where the sources split. Free but correct translation, style, word choice are out of scope.
 
-Severity: wrong (false, or would make a novice misread) / incomplete (category 3) / minor (imprecise, no harm to understanding).
+Severity: wrong (false, or would make an intermediate learner misread) / incomplete (category 3) / minor (imprecise, no harm to understanding).
 
 Counting, per sentence: number of grammar statements checked (each particle, reference, structure or omission claim in N, D, C counts one; Chinese and English of one note count once), and translations checked (1 for 白話, 1 for English).
 

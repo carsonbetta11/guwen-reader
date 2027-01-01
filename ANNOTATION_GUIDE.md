@@ -532,6 +532,16 @@ Everything above applies, with the same look and features. Only these things are
 - Repeat marks: 20 巸, 湷, 昭 and the other doubled words; 21 沕, which ends one sentence and opens the next.
 - 郭店 covers 19 (its lines differ, given neutrally in 爭議) and only the opening of 20; not 21 to 24.
 
+**Chapters 25 to 30** (published 2027-01-01): 30 sentences, 25 disputed. Text settled from 維基文庫, 1980, 2014 and the photographs as above. No 疑為誤字.
+- Disputed: 25, 5 of 6 (all but s3; what 有物昆成 is; 母; whether 大, 筮, 遠, 反 move or only describe; 王 or 人; 自然). 26, 4 of 5 (甾重, a cart or a figure; 環官 and 昭若; 輕於天下; 本 or 臣). 27, 4 of 4 (which skill the five lines mean; 曳明; who teaches whom, and 資; a fault or the highest conduct). 28, 4 of 4, one sentence to a strophe (雞 as 溪 or 奚; 辱, soiled or disgraced; whether the third strophe is early, and 貸; 用, 大制 and 夫). 29, 3 of 5 (s1, s2, s4). 30, 5 of 6 (all but s3; 還; 取強; 毋得已居; 不道蚤已). Chapter 55 ends with the lines of 30 s6 but is not marked there.
+- 校字: 25 s2 (𪻞, 存疑), s5 (王, clear on the photograph); 26 s1 and s5 (趮, 存疑); 27 s1 (檮, 策, 𦄿; a cancelled 數 before 閉 is not printed), s2 (㤹); 28 s1 (离; 歸 and 兒 read by 2014; the gap before 兒 has room for two characters); 29 s4 (䂳; 或吹，或強 left out by the scribe); 30 s5 (不 left out by the scribe).
+- Words the book reads: 昆 as 混, 國 as 域, 官 as 館, 昭 as 超, 曳 as 襲, 已 in 29 as 矣 (all 或通假), 達 as 轍, 適 as 謫, 籥 as 鑰, 雞 as 溪, 貸 as 忒, 隋 as 隨, 陪 as 培, 諸 as 奢. 環 in 26 as "ringed round" is the book's own reading. 26 於 is "before, in the eyes of" (韓非子, 想爾注), not "than". 30 還 comes back on the doer (想爾注), against 王弼 and 河上公; 30 毋得已居 follows 2014 (已 as 以), against the commentators. Each note says so.
+- 𦄿 (纆) is a 異體字, and its card shows that word (`VAR` in build_dict.py).
+- Fills. From 甲本: 28 嬰, 知; 29 天下而為之吾見亓弗; 30 所居楚, 而, 不. From 王弼: 30 事好還, 師之, 勿. From 傅奕: 29 或吹，或強.
+- Zhuyin exceptions: 㤹 ㄐㄧㄡˋ, 䂳 ㄘㄨㄛˋ, 冬 ㄓㄨㄥ, 國 ㄩˋ, 官 ㄍㄨㄢˇ, 昆 ㄏㄨㄣˋ, 昭 ㄔㄠ, 曳 ㄒㄧˊ, 檮 ㄔㄡˊ, 浴 ㄍㄨˇ, 眇 ㄇㄧㄠˋ, 离 ㄌㄧˊ, 蕭 ㄐㄧˊ, 諸 ㄕㄜ, 迹 ㄐㄧ, 達 ㄔㄜˋ, 適 ㄓㄜˊ, 雞 ㄒㄧ, 𦄿 ㄇㄛˋ, 𦔻 ㄕㄥˋ, 𪻞 ㄍㄞˇ. No card: 𪻞, 㤹, 离, 䂳.
+- Repeat marks: 25 筮, 遠, 大; 26 若; 27 善人; 28 the 恆德 lines; 30 不道.
+- 郭店 covers 25 and the upper and middle part of 30; not 26 to 29.
+
 ## 12. Making a 老子 batch
 
 What worked for the 德經, about six chapters at a time in silk order, one batch after another. Briefs and scripts: `src/laozi-batch/` (its README explains each file). In 維基文庫 page titles: 王弼 `道德經 (王弼本)`, 河上公 `老子河上公章句/上` (道經) and `/德經`, 想爾注 `老子想爾注`, 傅奕 `道德經古本篇`, 嚴遵 `老子指歸/卷N`, 韓非子 `韓非子/解老` and `/喻老`.

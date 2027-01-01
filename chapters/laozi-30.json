@@ -1,0 +1,838 @@
+{
+ "id": "laozi30",
+ "order": 30,
+ "section": "道經",
+ "title": "以道佐人主",
+ "title_full": "以道佐人主（今本第三十章）",
+ "title_en": "Brier and Thorn",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）、1980年文物出版社《馬王堆漢墓帛書〔壹〕》和2014年中華書局《長沙馬王堆漢墓簡帛集成》逐字對校，有疑問時再看圖版照片。以甲本及想爾注本、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（胃、蚤等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。淺色字是補的：「所居，楚」、「而」、「不」據甲本；「事好還」、「師之」、「勿」，甲本也殘缺，據王弼本。其中「不」字，帛書沒有破損，是抄寫的人漏了。王弼、河上公、傅奕本的「大軍之後，必有凶年」，帛書兩本都沒有，所以不補。",
+  "commentary": "河上公《老子章句》、王弼《老子注》、《老子想爾注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。司馬光《道德真經論》：維基文庫。李榮《道德真經註》、蘇轍《道德真經註》、林希逸《道德真經口義》、彭耜《道德真經集註》（引王安石）：漢籍リポジトリ。郭店竹簡的文字據2011年文物出版社《楚地出土戰國簡冊合集（一）郭店楚墓竹書》，只作參考，不用來補字。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2027-01-01"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi30-001",
+   "paragraph": 1,
+   "text": "以道佐人主，不以兵強於天下。",
+   "chars": [
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "佐",
+     "zhuyin": "ㄗㄨㄛˇ",
+     "pinyin": "zuǒ"
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "主",
+     "zhuyin": "ㄓㄨˇ",
+     "pinyin": "zhǔ"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "兵",
+     "zhuyin": "ㄅㄧㄥ",
+     "pinyin": "bīng"
+    },
+    {
+     "c": "強",
+     "zhuyin": "ㄑㄧㄤˊ",
+     "pinyin": "qiáng"
+    },
+    {
+     "c": "於",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "用道來輔佐君主的人，不用兵力在天下逞強。",
+   "english": "One who helps a ruler by means of the Way does not use arms to play the strong one under heaven.",
+   "notes": [
+    {
+     "term": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "gloss": "用；兩個都是。",
+     "gloss_en": "By means of; both times."
+    },
+    {
+     "term": "佐",
+     "zhuyin": "ㄗㄨㄛˇ",
+     "pinyin": "zuǒ",
+     "gloss": "輔助。",
+     "gloss_en": "To help, assist."
+    },
+    {
+     "term": "人主",
+     "zhuyin": "ㄖㄣˊ ㄓㄨˇ",
+     "pinyin": "rén zhǔ",
+     "gloss": "君主。王弼、河上公、傅奕、想爾注本後面有「者」，就是「……的人」。",
+     "gloss_en": "Ruler. Usage: the received texts add 者, \"one who\"."
+    },
+    {
+     "term": "兵",
+     "zhuyin": "ㄅㄧㄥ",
+     "pinyin": "bīng",
+     "gloss": "兵器、軍隊，這裡指武力。",
+     "gloss_en": "Weapons, troops; here force of arms."
+    },
+    {
+     "term": "強",
+     "zhuyin": "ㄑㄧㄤˊ",
+     "pinyin": "qiáng",
+     "gloss": "逞強、壓過別人，動詞。「於天下」是在天下。王弼、河上公、傅奕、想爾注本沒有「於」。據2011年《郭店楚墓竹書》整理本，郭店竹簡說的是「不欲」以兵強於天下。",
+     "gloss_en": "To show strength, overpower; a verb. Usage: 於天下 is \"in all under heaven\"; the received texts have no 於. The Guodian bamboo text says \"does not want to\" (see the 2011 edition of the Guodian bamboo slips)."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "誰用道來輔佐誰？\n臣子輔佐君主：王弼說「以道佐人主，尚不可以兵强於天下，況人主躬於道者乎」，輔佐的人尚且這樣，何況君主自己行道。想爾注說「忠臣輔佐，務在行道」。李榮說「忠臣輔於君上，賢相理於陰陽」。\n君主用道輔助自己：河上公說「謂人主能以道自輔佐也」，這樣的君主不靠武器，「順天任德，敵人自服」。難處是原文沒有「自」字。\n本書依王弼，因為照字面，「佐」的對象是「人主」。",
+   "disputed_note_en": "Who helps whom by means of the Way?\nA minister helps the ruler: Wang Bi says \"even one who helps a ruler by means of the Way may not use arms to be strong over all under heaven; how much less a ruler who himself practices the Way\". The Xiang'er commentary: \"loyal ministers assist, and make it their business to practice the Way\". Li Rong (Tang): \"the loyal minister assists the ruler above, the worthy chancellor orders Yin and Yang\".\nThe ruler helps himself with the Way: Heshang Gong says \"this means that a ruler is able to assist himself by the Way\"; such a ruler does not rely on weapons, \"goes along with heaven and trusts to virtue, and the enemy submits of itself\". The difficulty is that the line has no word for \"himself\".\nThis book follows Wang Bi, because as the words stand the object of 佐 is 人主."
+  },
+  {
+   "id": "laozi30-002",
+   "paragraph": 1,
+   "text": "亓〔事好還〕。",
+   "chars": [
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "事",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì",
+     "fill": true
+    },
+    {
+     "c": "好",
+     "zhuyin": "ㄏㄠˋ",
+     "pinyin": "hào",
+     "fill": true
+    },
+    {
+     "c": "還",
+     "zhuyin": "ㄏㄨㄢˊ",
+     "pinyin": "huán",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "這種事往往會還報回來。",
+   "english": "That kind of work is given to coming home again.",
+   "notes": [
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。那、這種，這裡理解為上面說的以兵逞強。",
+     "gloss_en": "Variant form: 亓 → 其. That; here we understand \"using arms to play the strong one\"."
+    },
+    {
+     "term": "事好還",
+     "zhuyin": "ㄕˋ ㄏㄠˋ ㄏㄨㄢˊ",
+     "pinyin": "shì hào huán",
+     "gloss": "補字：據王弼本。甲本這裡也殘缺。「好」是喜愛，引申為常常會，讀ㄏㄠˋ，不讀ㄏㄠˇ；陸德明音「呼報反」。「還」是回來、還報，本書照教育部讀ㄏㄨㄢˊ；陸德明音「旋」，讀ㄒㄩㄢˊ。據2011年《郭店楚墓竹書》整理本，郭店竹簡這裡沒有這一句，只在這一章的末尾有「其事好」，後面該是什麼字，還有不同意見。",
+     "gloss_en": "Supplied from: the Wang Bi text. \"…work is given to coming back\". Usage: copy A is lost here too. 好 is \"to be fond of, be apt to\", read ㄏㄠˋ, not ㄏㄠˇ. 還 is \"to come back, pay back\", read here with the dictionary as ㄏㄨㄢˊ; Lu Deming gives ㄒㄩㄢˊ. The Guodian bamboo text does not have the sentence here; only at the end of the chapter does it have 其事好, and what should follow is not agreed (see the 2011 edition)."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「其事好還」是誰「還」、還到哪裡？\n還報到用兵的人身上：想爾注說「以兵定事，傷煞不應度，其殃禍反還人身及子孫」。李榮說用兵就互相侵伐，「一來一往，故曰好還也」。司馬光說「物極則反，故曰好還」。蘇轍說「其禍必還報之」。林希逸說「我以害人，人亦將以害我」。王安石說明處由人報復，暗處由天報復，並且拿下面的荊棘和荒年當作天的報復。\n回到無為：王弼說「為始者務欲立功生事，而有道者務欲還反無為」，「其事」是有道的人做的事。\n回頭責備自己：河上公說「其舉事好還自責，不怨於人也」。\n本書依想爾注，講成還報，因為下一句接著說用兵的後果。早期的王弼和河上公都不這樣講。",
+   "disputed_note_en": "Who or what \"comes back\" in 其事好還, and where to?\nIt comes back on the one who uses arms: the Xiang'er commentary says \"if matters are settled by arms and the wounding and killing go beyond measure, the calamity comes back on one's own person and on one's children and grandchildren\". Li Rong (Tang) says that with arms each invades the other, \"one coming, one going; hence 好還\". Sima Guang (Song): \"things that reach their limit turn back; hence 好還\". Su Che (Song): \"the calamity is sure to be paid back\". Lin Xiyi (Song): \"I harm others with it, and others will harm me with it\". Wang Anshi (Song) says that in the open people take revenge and in the dark heaven does, and takes the thorns and bad harvests below as heaven's revenge.\nTo turn back to non-action: Wang Bi says \"those who start things strive to do great deeds and make trouble, but one who has the Way strives to return to non-action\"; 其事 is then what those who have the Way do.\nTo turn back and blame oneself: Heshang Gong says \"in what he undertakes he is fond of turning back to blame himself and does not hold it against others\".\nThis book follows the Xiang'er commentary and takes it as coming back on the doer, because the next sentence goes on to the results of using arms. Neither of the early commentators Wang Bi and Heshang Gong takes it so."
+  },
+  {
+   "id": "laozi30-003",
+   "paragraph": 1,
+   "text": "〔師之〕〔所居，楚〕棘生之。",
+   "chars": [
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "師",
+     "zhuyin": "ㄕ",
+     "pinyin": "shī",
+     "fill": true
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "所",
+     "zhuyin": "ㄙㄨㄛˇ",
+     "pinyin": "suǒ",
+     "fill": true
+    },
+    {
+     "c": "居",
+     "zhuyin": "ㄐㄩ",
+     "pinyin": "jū",
+     "fill": true
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "楚",
+     "zhuyin": "ㄔㄨˇ",
+     "pinyin": "chǔ",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "棘",
+     "zhuyin": "ㄐㄧˊ",
+     "pinyin": "jí"
+    },
+    {
+     "c": "生",
+     "zhuyin": "ㄕㄥ",
+     "pinyin": "shēng"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "軍隊駐紮過的地方，荊棘就長在那裡。",
+   "english": "Where an army has made its stay, brier and thorn come up.",
+   "notes": [
+    {
+     "term": "師之",
+     "zhuyin": "ㄕ ㄓ",
+     "pinyin": "shī zhī",
+     "gloss": "補字：據王弼本。「師」是軍隊；「之」放在主語「師」和「所居」之間。甲本這兩個字也殘缺。",
+     "gloss_en": "Supplied from: the Wang Bi text. 師 is an army; 之 stands between it and 所居. Usage: both characters are lost in copy A too."
+    },
+    {
+     "term": "所居，楚",
+     "zhuyin": "ㄙㄨㄛˇ ㄐㄩ ㄔㄨˇ",
+     "pinyin": "suǒ jū chǔ",
+     "gloss": "補字：據甲本。「所居」是停留的地方。「楚」是一種帶刺的灌木，《說文》：「楚：叢木。一名荊也。」王弼、河上公、傅奕本作「所處」、「荊棘」，意思一樣。1980年整理本補「荊」，2014年整理本補「楚」。",
+     "gloss_en": "Supplied from: silk copy A. Where it stays; 楚 is a kind of thorny bush, which the Shuowen says is also called 荊. Usage: the Wang Bi, Heshang Gong and Fu Yi texts have 所處 and 荊棘, with the same sense. The 1980 edition supplies 荊, the 2014 edition 楚."
+    },
+    {
+     "term": "棘",
+     "zhuyin": "ㄐㄧˊ",
+     "pinyin": "jí",
+     "gloss": "有刺的矮樹。《說文》：「棘：小棗叢生者。」甲本寫「朸」。",
+     "gloss_en": "A thorny shrub, the wild jujube. Usage: copy A writes 朸."
+    },
+    {
+     "term": "生之",
+     "zhuyin": "ㄕㄥ ㄓ",
+     "pinyin": "shēng zhī",
+     "gloss": "長在那裡。「之」指軍隊停留過的地方。甲本也作「之」；王弼、河上公、傅奕本作「焉」，意思一樣。",
+     "gloss_en": "Grow there. Usage: 之 is the place where the army stayed. Copy A also has 之; the Wang Bi, Heshang Gong and Fu Yi texts have 焉 \"in it\"."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "王弼說用兵「賊害人民，殘荒田畝，故曰荊棘生焉」，河上公說「農事廢，田不修」，田沒有人種了。王弼、河上公、傅奕本後面還有「大軍之後，必有凶年」，帛書兩本和想爾注本都沒有，帛書整理者認為是後來加的。據2011年《郭店楚墓竹書》整理本，郭店竹簡連「師之所居」這一句也沒有。",
+   "commentary_en": "Wang Bi says that war \"harms the people and lays waste the fields; hence 'brier and thorn grow there'\", and Heshang Gong \"farm work is given up and the fields are not kept\": there is no one left to till them. The Wang Bi, Heshang Gong and Fu Yi texts go on \"after a great army there is sure to be a bad year\". Neither silk copy has this, nor has the Xiang'er text, and the editors of the silk take it as a later addition. According to the 2011 edition of the Guodian bamboo slips, that text lacks even the line on where an army has stayed."
+  },
+  {
+   "id": "laozi30-004",
+   "paragraph": 2,
+   "text": "善者果而已矣，毋以取強焉。",
+   "chars": [
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě",
+     "br": "half"
+    },
+    {
+     "c": "果",
+     "zhuyin": "ㄍㄨㄛˇ",
+     "pinyin": "guǒ"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "已",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "矣",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "毋",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "取",
+     "zhuyin": "ㄑㄩˇ",
+     "pinyin": "qǔ"
+    },
+    {
+     "c": "強",
+     "zhuyin": "ㄑㄧㄤˊ",
+     "pinyin": "qiáng"
+    },
+    {
+     "c": "焉",
+     "zhuyin": "ㄧㄢ",
+     "pinyin": "yān"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "善於用兵的人，把事情辦成就罷了，不要拿它來取得強大。",
+   "english": "Those who are good with arms carry the thing through and leave it at that; let them not grasp at strength by it.",
+   "notes": [
+    {
+     "term": "善者",
+     "zhuyin": "ㄕㄢˋ ㄓㄜˇ",
+     "pinyin": "shàn zhě",
+     "gloss": "善於……的人，這裡理解為善於用兵的人。傅奕、想爾注本前面有「故」；王弼、河上公本作「善有果而已」。",
+     "gloss_en": "Those who are good at …; here we understand \"at using arms\". Usage: the Fu Yi and Xiang'er texts have 故 before it; the Wang Bi and Heshang Gong texts have 善有果而已."
+    },
+    {
+     "term": "果",
+     "zhuyin": "ㄍㄨㄛˇ",
+     "pinyin": "guǒ",
+     "gloss": "達成、辦成。王弼：「果猶濟也。」別的講法見爭議說明。",
+     "gloss_en": "To carry through, bring to its result. Usage: so Wang Bi; for other views see the dispute note."
+    },
+    {
+     "term": "而已矣",
+     "zhuyin": "ㄦˊ ㄧˇ ㄧˇ",
+     "pinyin": "ér yǐ yǐ",
+     "gloss": "罷了，到此為止。「已」本來是停止。",
+     "gloss_en": "And that is all. Usage: 已 is literally \"to stop\"."
+    },
+    {
+     "term": "毋以",
+     "zhuyin": "ㄨˊ ㄧˇ",
+     "pinyin": "wú yǐ",
+     "gloss": "不要拿它來。「以」後面省去「之」，指用兵。王弼、河上公、傅奕本作「不敢以」，想爾注本作「不以」。",
+     "gloss_en": "Do not use it to. Usage: the object of 以, the use of arms, is left out. The Wang Bi, Heshang Gong and Fu Yi texts have 不敢以 \"does not dare to\", the Xiang'er text 不以."
+    },
+    {
+     "term": "取強",
+     "zhuyin": "ㄑㄩˇ ㄑㄧㄤˊ",
+     "pinyin": "qǔ qiáng",
+     "gloss": "取得強大的地位。王弼說是「取强於天下」。",
+     "gloss_en": "To get strength, make oneself the strong one."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這裡有兩個問題：「果」是什麼意思？「善者」善於什麼？\n先說「果」。辦成：王弼說「果猶濟也。言善用師者，趣以濟難而已矣」，只求解救危難。司馬光說「果猶成也，功成則已」。王安石說「果者勝之辭也」，打勝就停。\n果敢、決斷：河上公說「善用兵者，當果敢而已，不美之」。蘇轍說「果决也」，道德和政令都不能使人服從，不得已才用兵來決斷。李榮先說「殺敵為果」，又說「决定果敢」。\n真誠：想爾注說「果，誠也。為善至誠而已」。\n再說「善者」。王弼、河上公說是善於用兵的人。想爾注說是行善的人。林希逸說這幾句只是譬喻，「若人之為善，其果者在我」，說的是自己的品行。\n本書「果」依王弼，「善者」依王弼、河上公。",
+   "disputed_note_en": "There are two questions. What does 果 mean? And what are the 善者 good at?\nFirst, 果. To carry through: Wang Bi says \"果 is like 'to bring across'. This says that those who are good at using an army aim only at bringing people through a danger\". Sima Guang (Song): \"果 is like 'to complete'; when the work is completed, stop\". Wang Anshi (Song): \"果 is a word for winning\"; win, and stop there.\nTo be resolute: Heshang Gong says \"one who is good at using arms should be resolute and daring, and that is all; he does not think it fine\". Su Che (Song): \"果 is to decide\"; when neither virtue nor government can make people submit, one has no choice but to decide it by arms. Li Rong (Tang) says first \"to kill the enemy is 果\", and then \"decided, resolute and daring\".\nTo be sincere: the Xiang'er commentary says \"果 is sincere. Do good with utmost sincerity, and that is all\".\nNext, 善者. For Wang Bi and Heshang Gong they are those who are good at using arms. For the Xiang'er commentary they are those who do good. Lin Xiyi (Song) says that these lines are only a figure, \"as when a person does good, its being carried through rests with me\": they speak of one's own conduct.\nThis book follows Wang Bi on 果, and Wang Bi and Heshang Gong on 善者."
+  },
+  {
+   "id": "laozi30-005",
+   "paragraph": 2,
+   "text": "果而毋驕，果而勿矜，果〔而〕〔勿〕伐，果而毋得已居，是胃果而〔不〕強。",
+   "chars": [
+    {
+     "c": "果",
+     "zhuyin": "ㄍㄨㄛˇ",
+     "pinyin": "guǒ"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "毋",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "驕",
+     "zhuyin": "ㄐㄧㄠ",
+     "pinyin": "jiāo"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "果",
+     "zhuyin": "ㄍㄨㄛˇ",
+     "pinyin": "guǒ"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "勿",
+     "zhuyin": "ㄨˋ",
+     "pinyin": "wù"
+    },
+    {
+     "c": "矜",
+     "zhuyin": "ㄐㄧㄣ",
+     "pinyin": "jīn"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "果",
+     "zhuyin": "ㄍㄨㄛˇ",
+     "pinyin": "guǒ"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "勿",
+     "zhuyin": "ㄨˋ",
+     "pinyin": "wù",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "伐",
+     "zhuyin": "ㄈㄚ",
+     "pinyin": "fā"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "果",
+     "zhuyin": "ㄍㄨㄛˇ",
+     "pinyin": "guǒ"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "毋",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú"
+    },
+    {
+     "c": "得",
+     "zhuyin": "ㄉㄜˊ",
+     "pinyin": "dé"
+    },
+    {
+     "c": "已",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "lo": [
+      [
+       "或通假",
+       "以"
+      ]
+     ]
+    },
+    {
+     "c": "居",
+     "zhuyin": "ㄐㄩ",
+     "pinyin": "jū"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "lo": [
+      [
+       "通假",
+       "謂"
+      ]
+     ]
+    },
+    {
+     "c": "果",
+     "zhuyin": "ㄍㄨㄛˇ",
+     "pinyin": "guǒ"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "強",
+     "zhuyin": "ㄑㄧㄤˊ",
+     "pinyin": "qiáng"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "辦成了，不要驕傲；辦成了，不要自大；辦成了，不要誇耀功勞；辦成了，不可以憑著它安居下來：這叫做辦成而不逞強。",
+   "english": "Carry it through and do not be proud; carry it through and do not think yourself great; carry it through and do not boast; carry it through and do not settle in on the strength of it: this is what is meant by carrying it through and not playing the strong one.",
+   "notes": [
+    {
+     "term": "毋、勿",
+     "zhuyin": "ㄨˊ ㄨˋ",
+     "pinyin": "wú wù",
+     "gloss": "都是「不要」。「毋」讀ㄨˊ，「勿」讀ㄨˋ。",
+     "gloss_en": "Both are \"do not\": 毋 ㄨˊ, 勿 ㄨˋ."
+    },
+    {
+     "term": "驕、矜、伐",
+     "zhuyin": "ㄐㄧㄠ ㄐㄧㄣ ㄈㄚ",
+     "pinyin": "jiāo jīn fā",
+     "gloss": "驕傲；自大；誇耀功勞，不是攻打。甲本前兩行也是先「驕」後「矜」，想爾注本三行的次序跟乙本一樣；王弼、河上公、傅奕本的次序是矜、伐、驕，郭店竹簡是伐、驕、矜（據2011年《郭店楚墓竹書》整理本）。",
+     "gloss_en": "To be proud; to think oneself great; to boast of one's merit, not \"to attack\". Usage: copy A also has 驕 and then 矜, and the Xiang'er text has the same order as copy B; the order is 矜, 伐, 驕 in the Wang Bi, Heshang Gong and Fu Yi texts, and 伐, 驕, 矜 in the Guodian bamboo text (see the 2011 edition)."
+    },
+    {
+     "term": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér",
+     "gloss": "補字：據甲本。這裡是「卻、但是」，上下幾行的「而」也是。",
+     "gloss_en": "Supplied from: silk copy A. And yet; so in the other lines too."
+    },
+    {
+     "term": "勿",
+     "zhuyin": "ㄨˋ",
+     "pinyin": "wù",
+     "gloss": "補字：據王弼本。甲本這個字也殘缺。1980年整理本補「毋」，2014年整理本補「勿」，意思一樣。",
+     "gloss_en": "Supplied from: the Wang Bi text. Do not. Usage: the character is lost in copy A too. The 1980 edition supplies 毋, the 2014 edition 勿, with the same sense."
+    },
+    {
+     "term": "毋得",
+     "zhuyin": "ㄨˊ ㄉㄜˊ",
+     "pinyin": "wú dé",
+     "gloss": "不可以。王弼、河上公、傅奕、想爾注本作「不得」。",
+     "gloss_en": "Must not. Usage: the received texts have 不得."
+    },
+    {
+     "term": "已",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "gloss": "或通假：已 → 以。憑著、用來；指辦成的這件事。2014年的整理者這樣讀，兩字同音。王弼、河上公、傅奕、想爾注本「不得已」後面沒有「居」，照「已」字講，見爭議說明。",
+     "gloss_en": "Possible loan: 已 → 以. By it, on the strength of it: of what has been carried through. Usage: so the 2014 edition; the two sound alike. The received texts have 不得已 without 居 and take 已 as written; see the dispute note."
+    },
+    {
+     "term": "居",
+     "zhuyin": "ㄐㄩ",
+     "pinyin": "jū",
+     "gloss": "停留、占住，安居在成果上。甲本也有「居」；王弼、河上公、傅奕、想爾注本沒有。",
+     "gloss_en": "To settle, stay in place: here in what one has gained. Usage: copy A also has it; the received texts do not."
+    },
+    {
+     "term": "是胃",
+     "zhuyin": "ㄕˋ ㄨㄟˋ",
+     "pinyin": "shì wèi",
+     "gloss": "通假：胃 → 謂。這叫做。王弼、河上公本沒有這兩個字，作「果而勿強」，是再加一條；帛書是總結前面四行。",
+     "gloss_en": "Loan character: 胃 → 謂. This is what is meant by. Usage: the Wang Bi and Heshang Gong texts have only 果而勿強, one more rule; the silk sums up the four lines before."
+    },
+    {
+     "term": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù",
+     "gloss": "補字：據甲本。乙本沒有破損，直接寫「果而強」，照字面是「這叫做辦成而且強」，跟前面「毋以取強」相反。1980年的整理者認為乙本漏抄了「不」，2014年整理本也補上。郭店竹簡也有「不強」的意思（據2011年《郭店楚墓竹書》整理本）。",
+     "gloss_en": "Supplied from: silk copy A. Not. Usage: nothing is torn in copy B, which has just 果而強, literally \"this is called carrying it through and being strong\", against the \"not grasp at strength\" above. The 1980 editors hold that the scribe left out 不, and the 2014 edition supplies it. The Guodian bamboo text also says \"not strong\" here (see the 2011 edition)."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「毋得已居」是不可以憑著它安居，還是「不得已」？\n憑著它安居：2014年的整理者把「已」讀作「以」，就是不可以拿戰果來占住功勞或土地。根據是帛書兩本都有「居」字，而且「毋」是禁止的話，跟前面三行一樣。難處是要改讀「已」字，也沒有古注這樣講；古注根據的本子沒有「居」。\n不得已，沒有別的辦法才用兵：王弼說「言用兵雖趣功果濟難，然時故不得已，當復用者」。想爾注說幫助帝王用兵「當不得已而有」，像呂望幫助周武王討伐商紂，「皆不得已而為之耳」。蘇轍把「勿矜、勿伐、勿驕、不得已」並列為四件事。下一章通行本也說用兵是「不得已而用之」。難處是這樣「居」字沒有著落。\n河上公又不同：「當果敢至誠，不當逼迫不得已也」，不應當是被逼迫的。\n本書依2014年的整理者，因為這樣帛書的「毋」和「居」都講得通；這不是傳世注家的讀法。",
+   "disputed_note_en": "Is 毋得已居 \"must not settle in on the strength of it\", or is it \"having no choice\"?\nNot settling in: the 2014 editors read 已 as 以, so that one must not use success in war to take one's seat on the credit or the land. The grounds are that both silk copies have 居, and that 毋 forbids, as in the three lines before. The difficulty is that 已 has to be read as another word, and that no old commentary says this; the texts they explain do not have 居.\nHaving no choice, and only then using arms: Wang Bi says \"though in using arms one aims at a result that brings people through danger, it is because at the time there is no choice that one has to use them again\". The Xiang'er commentary says that to plan war in the service of a king \"should be only when there is no choice\", as when Lü Wang helped King Wu of Zhou against the last king of Shang: \"they all did it only because they had no choice\". Su Che (Song) counts \"not thinking oneself great, not boasting, not being proud, having no choice\" as four things side by side. In the next chapter the received text also says of arms that they are used \"when there is no choice\". The difficulty is that 居 is then left without a place.\nHeshang Gong differs again: \"one should be resolute and utterly sincere, and should not be pressed into it, having no choice\": it ought not to be something forced.\nThis book follows the 2014 editors, because in this way both 毋 and 居 of the silk make sense. It is not the reading of the traditional commentators.",
+   "textual_note": "不。帛書「是胃果而強」沒有「不」，也沒有破損：抄寫的人漏了。據甲本補。",
+   "textual_note_en": "Reading: 不. The silk has 是胃果而強, without 不, though nothing is torn there: the scribe left it out. It is supplied from copy A."
+  },
+  {
+   "id": "laozi30-006",
+   "paragraph": 3,
+   "text": "物壯而老，胃之不道，不道蚤已。",
+   "chars": [
+    {
+     "c": "物",
+     "zhuyin": "ㄨˋ",
+     "pinyin": "wù"
+    },
+    {
+     "c": "壯",
+     "zhuyin": "ㄓㄨㄤˋ",
+     "pinyin": "zhuàng"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "老",
+     "zhuyin": "ㄌㄠˇ",
+     "pinyin": "lǎo"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "lo": [
+      [
+       "通假",
+       "謂"
+      ]
+     ]
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "蚤",
+     "zhuyin": "ㄗㄠˇ",
+     "pinyin": "zǎo",
+     "lo": [
+      [
+       "通假",
+       "早"
+      ]
+     ]
+    },
+    {
+     "c": "已",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "事物強壯到了頂點就會衰老，這叫做不合於道；不合於道，很快就會完結。",
+   "english": "Let a thing come to its full strength and it ages: this is called being off the Way, and what is off the Way is soon over.",
+   "notes": [
+    {
+     "term": "壯",
+     "zhuyin": "ㄓㄨㄤˋ",
+     "pinyin": "zhuàng",
+     "gloss": "強壯、長到頂點。王弼說在這裡是比喻用武力逞強：「壯，武力暴興，喻以兵强於天下者也。」",
+     "gloss_en": "In full strength. Usage: for Wang Bi it is here a figure for those who use arms to be strong."
+    },
+    {
+     "term": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér",
+     "gloss": "就、於是。甲本也作「而」；第五十五章同樣的話作「則」，王弼、河上公、傅奕、想爾注本這裡也作「則」。",
+     "gloss_en": "And then. Usage: copy A also has 而; the same line in chapter 55 has 則, as do the received texts here."
+    },
+    {
+     "term": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "gloss": "通假：胃 → 謂。叫做。「之」指上面說的強壯了又衰老這件事。王弼、河上公、傅奕本作「是謂」。",
+     "gloss_en": "Loan character: 胃 → 謂. To call. Usage: 之 \"it\" points back to growing strong and then old. The Wang Bi, Heshang Gong and Fu Yi texts have 是謂."
+    },
+    {
+     "term": "不道，不道",
+     "zhuyin": "ㄅㄨˋ ㄉㄠˋ ㄅㄨˋ ㄉㄠˋ",
+     "pinyin": "bù dào bù dào",
+     "gloss": "不合於道。帛書只寫一次「不道」，兩個字後面各加重複號「﹦」，表示整個詞再讀一次，跟第五十五章一樣。傅奕、想爾注本作「非道」。",
+     "gloss_en": "Not in keeping with the Way. Usage: the silk writes 不道 once, with the repeat mark ﹦ after each character, which means that the whole phrase is read again, as in chapter 55. The Fu Yi and Xiang'er texts have 非道."
+    },
+    {
+     "term": "蚤",
+     "zhuyin": "ㄗㄠˇ",
+     "pinyin": "zǎo",
+     "gloss": "通假：蚤 → 早。很快、提前。「蚤」是跳蚤，同音借用。王弼、河上公、傅奕、想爾注本作「早」。",
+     "gloss_en": "Loan character: 蚤 → 早. Early, soon. Usage: 蚤 \"flea\" is borrowed for its sound. The received texts have 早."
+    },
+    {
+     "term": "已",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "gloss": "停止、完結，動詞，不是「已經」。是自己完結，還是勸人停止，見爭議說明。",
+     "gloss_en": "To end, stop; a verb, not \"already\". Usage: whether it ends of itself, or one is told to stop, is disputed; see the dispute note."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「蚤已」是很快就完結，還是要及早停止？\n很快就完結：王弼用第二十三章的話說明：「飄風不終朝，驟雨不終日，故暴興必不道早已也。」河上公說「不行道者早死」。這樣「蚤已」說的是結果。\n及早停止：李榮說「非道，理宜先止也」。林希逸說知道這樣不合於道，「則當急急去之」，又說「已者，已而勿為也」，停下來不再做。這樣「蚤已」是勸告，勸人不要再用兵逞強。\n本書依王弼、河上公，跟第五十五章的譯法一樣。",
+   "disputed_note_en": "Is 蚤已 \"is soon over\", or \"stop it soon\"?\nSoon over: Wang Bi explains it with the words of chapter 23: \"A whirling wind does not last the whole morning, a sudden rain does not last the whole day; and so what rises up violently is sure to be off the Way and soon over.\" Heshang Gong says \"one who does not practice the Way dies early\". 蚤已 then tells the outcome.\nStop it soon: Li Rong (Tang) says \"what is not the Way should by rights be stopped first\". Lin Xiyi (Song) says that once one knows that this is not the Way, \"one should make haste to be rid of it\", and that \"已 is to stop and not do it\". 蚤已 is then advice: give up using arms to be strong.\nThis book follows Wang Bi and Heshang Gong, as in its translation of chapter 55.",
+   "commentary": "這三句也在第五十五章的末尾，那裡說的是嬰兒和衰老，這裡說的是用兵。據2011年《郭店楚墓竹書》整理本，郭店竹簡這一章沒有這三句。",
+   "commentary_en": "The same three lines close chapter 55, where they speak of the baby and of growing old; here they speak of war. According to the 2011 edition of the Guodian bamboo slips, that text does not have the three lines in this chapter."
+  }
+ ],
+ "paragraph_count": 3
+}

@@ -8,7 +8,7 @@ Start here after a long break, or if you are an AI tool that has never seen this
 
 | Book | Done | Not started |
 |---|---|---|
-| 老子 (Mawangdui silk copy B) | all of the 德經, chapters 38 to 81; the 道經, chapters 1 to 24 | the 道經, chapters 25 to 37 |
+| 老子 (Mawangdui silk copy B) | all of the 德經, chapters 38 to 81; the 道經, chapters 1 to 30 | the 道經, chapters 31 to 37 |
 | 莊子, Inner Chapters | 逍遙遊, 齊物論, 養生主, 人間世 | 德充符, 大宗師, 應帝王 |
 
 The reader itself is complete: search, light and dark, a first-visit guide, phone and tablet layouts.
@@ -17,7 +17,7 @@ The reader itself is complete: search, light and dark, a first-visit guide, phon
 
 ## Next, already agreed
 
-- **老子, the 道經**, by the same method as the 德經, in batches; next is chapter 25, when Chris says so (paused after chapter 24, 2026-12-31).
+- **老子, the 道經**, by the same method as the 德經, in batches; next are chapters 31 to 37, the last of the book (Chris gave the go on 2027-01-01).
 - **A blind check of the four live 莊子 chapters, before 德充符**: about 40 random sentences, notes and grammar, by the method in `src/laozi-batch/blind-recheck/`. Recheck the rest only if it finds a real problem.
 - **莊子**: 德充符, then 大宗師, then 應帝王.
 

@@ -1,0 +1,97 @@
+# 老子・德道經 第二十八章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 知亓雄，=守亓雌，/為天下雞。/為天下雞，=恆德不离。/恆德不离，=復歸〔嬰〕兒。
+Z: ㄓ ㄑㄧˊ ㄒㄩㄥˊ ㄕㄡˇ ㄑㄧˊ ㄘ ㄨㄟˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄒㄧ ㄨㄟˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄒㄧ ㄏㄥˊ ㄉㄜˊ ㄅㄨˋ ㄌㄧˊ ㄏㄥˊ ㄉㄜˊ ㄅㄨˋ ㄌㄧˊ ㄈㄨˋ ㄍㄨㄟ ㄧㄥ ㄦˊ
+B: 知道雄的，卻守住雌的，做天下的溪流。做天下的溪流，恆久的德就不離開；恆久的德不離開，就又回到嬰兒那樣。
+E: Know what is male, stay by what is female, and be a brook for all under heaven. Be a brook for all under heaven, and the lasting virtue does not part from you; when the lasting virtue does not part from you, you come home again to the baby.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。那個；兩個都是。也可以理解成自己的：河上公說「人雖自知其尊顯，當復守之以卑微」，兩面都在同一個人身上。|Variant form: 亓 → 其. Its, "the"; both times. Usage: it can also be taken as "one's own"; so Heshang Gong, for whom both sides are in the same person.
+N: 雄、雌|ㄒㄩㄥˊ ㄘ|比喻強和柔。河上公：「雄以喻尊，雌以喻卑。」王弼：「雄，先之屬；雌，後之屬也。」司馬光說是「有武而不用」。|Male and female: figures for hard and soft. Usage: for Heshang Gong high and low, for Wang Bi being ahead and being behind, for Sima Guang (Song) having force and not using it.
+N: 雞|ㄒㄧ|通假：雞 → 溪。山間的小河，在低處，水都流向它。讀ㄒㄧ，不讀ㄐㄧ。兩字都以「奚」為聲旁。甲本作「溪」，兩種整理本也讀作「溪」；王弼、河上公本作「谿」。想爾注本作「奚」，見爭議說明。|Loan character: 雞 → 溪. A mountain brook, low down, where the waters gather; read ㄒㄧ, not ㄐㄧ. Usage: both have the phonetic part 奚. Copy A has 溪, which both modern editions read; the Wang Bi and Heshang Gong texts have 谿. The Xiang'er text has 奚; see the dispute note.
+N: 為天下雞，為天下雞|ㄨㄟˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄒㄧ ㄨㄟˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄒㄧ|帛書只寫一次，每個字後面加重複號「﹦」，表示整句再讀一次；「恆德不离」也是這樣。王弼、河上公、傅奕、想爾注本都不重複「常德」那一行。|Usage: the silk writes the clause once, with the repeat mark ﹦ after each character, which means that the whole clause is read again; 恆德不离 likewise. None of the received texts repeat the line on the lasting virtue.
+N: 恆德|ㄏㄥˊ ㄉㄜˊ|恆久不變的德。王弼、河上公、傅奕、想爾注本作「常德」；「恆」改成「常」，一般認為是避漢文帝劉恆的名字。|The virtue that lasts. Usage: the received texts have 常德; the usual explanation is that 恆, the personal name of Emperor Wen of Han, was avoided.
+N: 离|ㄌㄧˊ|通假：离 → 離。離開；兩個都是。《說文》說「离」是「山神，獸也」，跟離開無關，是借音。兩種整理本都讀作「離」，王弼、河上公、傅奕、想爾注本作「離」。|Loan character: 离 → 離. To leave; both times. Usage: according to the Shuowen 离 is a mountain spirit or beast; it is borrowed for its sound. Both modern editions read 離, as the received texts have.
+N: 復歸|ㄈㄨˋ ㄍㄨㄟ|又回到。|To go back home again.
+N: 嬰|ㄧㄥ|補字：據甲本。甲本作「復歸嬰兒」。「嬰兒」是剛出生的孩子。乙本的缺口約有兩個字寬，下面兩段又都作「復歸於」，所以兩種整理本補「於嬰」兩個字；本書照規則先用甲本。|Supplied from: silk copy A, which has 復歸嬰兒. 嬰兒 is a newborn child. Usage: the gap in copy B has room for about two characters, and the two parallel stanzas have 復歸於, so both modern editions supply 於嬰; by our rule copy A comes first.
+D: 「為天下雞」說的是溪流嗎？
+D: 是溪流：河上公說人守住卑微，「則天下歸之，如水流入深谿也」。王弼說「谿不求物，而物自歸之」，溪流不去求，東西自己流向它。甲本寫「溪」，《莊子．天下》和《淮南子．道應》引作「谿」，下一段的「浴」（谷）也是低處。
+D: 是「什麼」：想爾注本作「奚」，說「奚，何也，亦近要也。知要安精神，即得天下之要」，懂得要點、安定精神，就得到天下的要領。「雞」、「溪」、「奚」都有「奚」這個部分，所以字形不能決定。
+D: 本書依王弼、河上公，講成溪流。
+DE: Does 為天下雞 speak of a brook?
+DE: A brook: Heshang Gong says that when one keeps to what is low, "all under heaven comes home to one, as water flows into a deep brook". Wang Bi: "A brook does not go looking for things, and things come to it of themselves." Copy A writes 溪, the Zhuangzi, "All Under Heaven", and the Huainanzi, "Responses of the Way", quote the line with 谿, and the 浴 (谷 "valley") of the next stanza is a low place too.
+DE: "What": the Xiang'er text has 奚 and says "奚 is 'what'; it is also close to 'the essential'. Know the essential, give peace to the spirit, and you have the essential of all under heaven." 雞, 溪 and 奚 all contain the part 奚, so the written form does not decide.
+DE: This book follows Wang Bi and Heshang Gong and takes it as a brook.
+C: 王弼說「嬰兒不用智，而合自然之智」。《淮南子．道應》拿趙襄子的故事說明前三句：知伯在酒席上打他的頭，他忍住，後來才打敗知伯。想爾注說「專精無為，道德常不離之，更反為嬰兒」。
+CE: Wang Bi: "A baby does not use cleverness, and is in accord with the cleverness that is so of itself." The Huainanzi, "Responses of the Way", explains the first three lines by the story of Zhao Xiangzi: Zhibo struck him on the head at a feast, he put up with it, and only later defeated Zhibo. The Xiang'er commentary: "Gather the essence and do nothing, and the virtue of the Way never leaves one; one turns back into a baby."
+K: 离。維基文庫作「離」；1980年和2014年整理本都作「离」。帛書照片模糊，今從兩種整理本。「歸」和「兒」，維基文庫和1980年整理本當作缺字，2014年整理本根據圖版上的殘筆讀出。「嬰」據甲本補；帛書這裡的空位容得下兩個字，兩種整理本都補「於嬰」。
+KE: Readings: 离. Wikisource has 離; the 1980 and 2014 editions both have 离. The silk photograph is blurred, and we follow the two editions. 歸 and 兒: Wikisource and the 1980 edition treat them as lost; the 2014 edition reads them from traces on the plate. 嬰 is supplied from copy A; the gap on the silk has room for two characters, and both editions supply 於嬰.
+
+@p2
+T: 〔知〕亓白，=守亓辱，/為天下浴。/為天下浴，=恆德乃足。/恆德乃足，=復歸於樸。
+Z: ㄓ ㄑㄧˊ ㄅㄞˊ ㄕㄡˇ ㄑㄧˊ ㄖㄨˋ ㄨㄟˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄍㄨˇ ㄨㄟˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄍㄨˇ ㄏㄥˊ ㄉㄜˊ ㄋㄞˇ ㄗㄨˊ ㄏㄥˊ ㄉㄜˊ ㄋㄞˇ ㄗㄨˊ ㄈㄨˋ ㄍㄨㄟ ㄩˊ ㄆㄨˊ
+B: 知道潔白的，卻守住污黑的，做天下的山谷。做天下的山谷，恆久的德才充足；恆久的德充足了，就又回到沒有加工的木頭那樣。
+E: Know what is white, stay by what is soiled, and be a valley for all under heaven. Be a valley for all under heaven, and only then is the lasting virtue enough; when the lasting virtue is enough, you come home again to the unworked wood.
+N: 知|ㄓ|補字：據甲本。甲本作「知其白，守其辱」。|Supplied from: silk copy A. To know. Usage: copy A has 知其白，守其辱.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。那個、自己的；兩個都是。|Variant form: 亓 → 其. Its, "the", or one's own; both times.
+N: 辱|ㄖㄨˋ|污黑，跟「白」相對；第四十一章「大白如辱」也是這樣用。別的本子上一行作「榮」，「辱」就是恥辱，見爭議說明。|Soiled, dark; the opposite of 白, as in 大白如辱 in chapter 41. Usage: other texts have 榮 "honor" in the line before, and then 辱 is "disgrace"; see the dispute note.
+N: 浴|ㄍㄨˇ|通假：浴 → 谷。山谷，低而且空；兩個都是。讀ㄍㄨˇ，不讀ㄩˋ。「浴」以「谷」為聲旁。甲本也寫「浴」；王弼、河上公、傅奕、想爾注本作「谷」。|Loan character: 浴 → 谷. Valley, low and empty; both times. Read ㄍㄨˇ, not ㄩˋ. Usage: 谷 is the phonetic part. Copy A also has 浴; the received texts have 谷.
+N: 為天下浴，為天下浴|ㄨㄟˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄍㄨˇ ㄨㄟˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄍㄨˇ|跟上一段一樣，帛書用重複號「﹦」表示整句再讀一次；「恆德乃足」也是。|Usage: as in the stanza above, the repeat mark ﹦ means that the whole clause is read again; 恆德乃足 likewise.
+N: 乃|ㄋㄞˇ|才。|Only then.
+N: 足|ㄗㄨˊ|充足、完備。河上公講成「止也」，德停留在自己身上。|Enough, complete. Usage: Heshang Gong takes it as "to stay": virtue stays with one.
+N: 樸|ㄆㄨˊ|沒有加工過的木材，跟第十五、十九章一樣；比喻質樸。|Wood that has not been worked, as in chapters 15 and 19; a figure for simplicity.
+D: 「辱」是污黑，還是恥辱？
+D: 污黑：帛書兩本上一行都作「白」。《莊子．天下》引老聃的話也說「知其白，守其辱，為天下谷」，第四十一章說「大白如辱」、「上德如浴」，白和辱、德和谷也連在一起。1980年的整理者把「辱」講成跟白相反的黑。這樣，這一段和下一段「知亓白，守亓黑」意思重複。
+D: 恥辱：王弼、河上公、傅奕、想爾注本作「知其榮，守其辱」，《淮南子．道應》也這樣引，用的是周文王被囚禁以後故意裝作玩樂、讓商紂放心的故事。想爾注說「有榮必有辱」，修道的人怕受辱，所以不貪榮。蘇轍說是貴和賤，「處辱而無憾」。河上公說「榮以喻尊貴，辱以喻污濁」，字義是污濁，說的卻是地位。
+D: 本書照帛書，「辱」跟「白」相對，譯作污黑。
+DE: Is 辱 "soiled, dark", or "disgrace"?
+DE: Soiled: both silk copies have 白 "white" in the line before. The Zhuangzi, "All Under Heaven", also quotes Lao Dan as saying "know the white, keep to the 辱, be the valley of all under heaven", and chapter 41 has "the purest white seems stained" and "the highest virtue seems a valley", with the same pairs of white and 辱, virtue and valley. The 1980 editors take 辱 as black, the opposite of white. This stanza and the next, "know what is white, stay by what is black", then say much the same.
+DE: Disgrace: the Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts have "know honor, keep to disgrace", and the Huainanzi, "Responses of the Way", quotes it so, after the story of King Wen of Zhou, who had been locked up and afterwards made a show of idle pleasure to put the king of Shang off his guard. The Xiang'er commentary: "where there is honor there is sure to be disgrace", and people of the Way, fearing disgrace, are not greedy for honor. For Su Che (Song) it is high and low rank, "to live in disgrace without regret". Heshang Gong says "honor is a figure for being exalted, 辱 a figure for what is dirty and muddy": the sense of the word is dirt, but what he speaks of is rank.
+DE: This book keeps to the silk, where 辱 is paired with white, and translates "soiled".
+
+@p3
+T: 知亓白，=守亓黑，/為天下式。/為天下式，=恆德不貸。/恆德不貸，=復歸於无極。
+Z: ㄓ ㄑㄧˊ ㄅㄞˊ ㄕㄡˇ ㄑㄧˊ ㄏㄟ ㄨㄟˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄕˋ ㄨㄟˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄕˋ ㄏㄥˊ ㄉㄜˊ ㄅㄨˋ ㄊㄜˋ ㄏㄥˊ ㄉㄜˊ ㄅㄨˋ ㄊㄜˋ ㄈㄨˋ ㄍㄨㄟ ㄩˊ ㄨˊ ㄐㄧˊ
+B: 知道明白的，卻守住暗黑的，做天下的法式。做天下的法式，恆久的德就沒有差錯；恆久的德沒有差錯，就又回到沒有窮盡的境地。
+E: Know what is white, stay by what is black, and be a pattern for all under heaven. Be a pattern for all under heaven, and the lasting virtue does not go amiss; when the lasting virtue does not go amiss, you come home again to what has no end.
+N: 亓|ㄑㄧˊ|異體字：亓 → 其。那個、自己的；兩個都是。|Variant form: 亓 → 其. Its, "the", or one's own; both times.
+N: 白、黑|ㄅㄞˊ ㄏㄟ|比喻明白和暗昧。河上公：「白以喻昭昭，黑以喻默默。」司馬光卻說「白清潔，黑濁惡」；想爾注講的是身體，黑是「太陰中也」，在腎，精藏在那裡。|White and black: figures for the bright and plain and the dark and silent. Usage: so Heshang Gong. For Sima Guang (Song) they are clean and foul; the Xiang'er commentary speaks of the body, where black is the kidneys, in which the essence is stored.
+N: 式|ㄕˋ|法式、榜樣。王弼：「式，模則也。」|Pattern, model.
+N: 為天下式，為天下式|ㄨㄟˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄕˋ ㄨㄟˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄕˋ|跟前兩段一樣，用重複號「﹦」表示整句再讀一次；「恆德不貸」也是。|Usage: as in the two stanzas above, the repeat mark ﹦ means that the whole clause is read again; 恆德不貸 likewise.
+N: 貸|ㄊㄜˋ|通假：貸 → 忒。差錯；兩個都是。讀ㄊㄜˋ，不讀ㄉㄞˋ。教育部「貸」有這個音義，通「忒」，引《禮記．月令》「宿離不貸」。甲本寫「貣」；兩種整理本讀作「忒」，王弼、河上公、傅奕本作「忒」。王弼：「忒，差也。」想爾注照「貸」字講成借貸，見爭議說明。|Loan character: 貸 → 忒. To go amiss; both times. Read ㄊㄜˋ, not ㄉㄞˋ. Usage: the dictionary lists this use. Copy A writes 貣; both modern editions read 忒, as the Wang Bi, Heshang Gong and Fu Yi texts have. The Xiang'er commentary takes it as written, "to borrow"; see the dispute note.
+N: 无極|ㄨˊ ㄐㄧˊ|異體字：无 → 無。沒有盡頭。王弼：「不可窮也。」|Variant form: 无 → 無. Without end. Usage: so Wang Bi.
+D: 這裡有兩個問題：這一段是不是原來就有？「不貸」是沒有差錯，還是不借貸？
+D: 先說這一段。《莊子．天下》引老聃的話，只有「知其雄」和「知其白，守其辱」兩段，沒有這一段。據1980年的整理者說，過去有學者懷疑它是後人加的。帛書兩本都有這一段，所以至少在漢初已經有了；是不是最初就有，帛書不能決定。帛書的次序是雌雄、白辱、白黑；王弼、河上公、傅奕、想爾注本是雌雄、白黑、榮辱。
+D: 再說「貸」。王弼說「忒，差也」，河上公說「不復差忒」，都是沒有差錯。想爾注的正文也作「貸」，照字講：知道守黑的人「道德常在，不從人貸，必當償之，不如自有也」，德要自己有，不要向人借。
+D: 本書照帛書的次序保留這一段；「貸」依王弼、河上公，讀作「忒」。
+DE: There are two questions. Was this stanza there from the start? And is 不貸 "does not go amiss", or "does not borrow"?
+DE: First, the stanza. Lao Dan's words as quoted in the Zhuangzi, "All Under Heaven", have only "know the male" and "know the white, keep to the 辱", and not this one. The 1980 editors report that scholars had suspected it of being a later addition. Both silk copies have it, so it was there at any rate by early Han; whether it was there from the first, the silk cannot decide. The order on the silk is male and female, white and soiled, white and black; in the Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts it is male and female, white and black, honor and disgrace.
+DE: Next, 貸. Wang Bi says "忒 is to be off", and Heshang Gong "does not again go off or amiss". The Xiang'er text also has 貸 and takes it as written: with those who know to keep to the black "the virtue of the Way is always there; they do not borrow from others, which would have to be paid back; it is better to have it oneself".
+DE: This book keeps the stanza in the order of the silk, and follows Wang Bi and Heshang Gong in reading 貸 as 忒.
+
+@p4
+T: 樸散則為器，/𦔻人用則為官長，/夫大制无割。
+Z: ㄆㄨˊ ㄙㄢˋ ㄗㄜˊ ㄨㄟˊ ㄑㄧˋ ㄕㄥˋ ㄖㄣˊ ㄩㄥˋ ㄗㄜˊ ㄨㄟˊ ㄍㄨㄢ ㄓㄤˇ ㄈㄨˊ ㄉㄚˋ ㄓˋ ㄨˊ ㄍㄜ
+B: 沒有加工的木頭分散開來，就成為器物；聖人被任用，就成為百官的首長。大的裁製，是沒有割裂的。
+E: When the unworked wood is broken up, it turns into vessels; when the sage is put to use, the sage turns into chief of the officers. Now the great shaping cuts nothing apart.
+N: 樸|ㄆㄨˊ|沒有加工過的木材，接上文的「復歸於樸」。|Unworked wood; it takes up 復歸於樸 above.
+N: 器|ㄑㄧˋ|器物，做成了、各有用途的東西。河上公：「器，用也。」司馬光拿來比喻人才，「各有所能」。|Vessels, things made for a use. Usage: Sima Guang (Song) takes them as a figure for people of ability.
+N: 𦔻|ㄕㄥˋ|異體字：𦔻 → 聖。「𦔻人」就是聖人。|Variant form: 𦔻 → 聖. 𦔻人 is the sage.
+N: 用|ㄩㄥˋ|任用，這裡理解為被任用。王弼、河上公、傅奕本作「用之」，見爭議說明。|To use; here we understand "to be used, employed". Usage: the Wang Bi, Heshang Gong and Fu Yi texts have 用之 "use it"; see the dispute note.
+N: 官長|ㄍㄨㄢ ㄓㄤˇ|百官的首長。「長」讀ㄓㄤˇ；陸德明音「丁丈反」。|Chief of the officers. Usage: 長 is read ㄓㄤˇ.
+N: 夫|ㄈㄨˊ|句首語氣詞，引出一段議論。甲本也作「夫」；王弼、河上公本作「故」，想爾注本作「是以」，傅奕本沒有。|A particle that opens a statement. Usage: copy A also has it; the Wang Bi and Heshang Gong texts have 故, the Xiang'er text 是以, Fu Yi's nothing.
+N: 制|ㄓˋ|裁製、切割木料，也有管理的意思，這裡兩面都說得通。|To cut to shape; also to control, govern. Usage: both senses fit here.
+N: 无割|ㄨˊ ㄍㄜ|異體字：无 → 無。沒有割裂。王弼、河上公本作「不割」。|Variant form: 无 → 無. No cutting apart. Usage: the Wang Bi and Heshang Gong texts have 不割.
+D: 這裡有三個問題：「用」是用什麼？「大制无割」說什麼？「夫」是總結上文，還是另起一段？
+D: 先說「用」。聖人用的是散開的「器」：王弼說「聖人因其分散，故為之立官長」，替他們設立長官。司馬光說「聖人因其所能，用為衆官之長」。蘇轍說像君王分配職務、設立官長。他們的本子都有「之」。
+D: 聖人自己被用：河上公說「聖人升用，則為百官之元長也」，他的本子也作「用之」。帛書兩本和想爾注本都沒有「之」，「𦔻人用則為官長」跟上一句「樸散則為器」也是同樣的句式，「散」後面沒有賓語；不過沒有「之」也可能只是省去。想爾注又不同：「為器以離道矣，不當令樸散也。聖人能不散之，故官長治人」，聖人不讓樸散開。
+D: 再說「大制无割」。王弼說「大制者，以天下之心為心，故無割也」。河上公說是「以大道制御天下，無所傷割」，養身就是用大道控制情欲。想爾注說要克制自己，「不以俗事割心情也」，不讓世俗的事割傷心情。《淮南子．道應》引「大制無割，故致數輿無輿也」，把它跟第三十九章的話連在一起，說的是不去安定而安定。
+D: 再說「夫」。王弼、河上公、想爾注本作「故」、「是以」，是總結。帛書兩本作「夫」，可以另起話頭；2014年的整理者認為這一句也可能屬於下文。
+D: 本書「用」依河上公，因為帛書沒有「之」；「夫」一句仍放在這一章末尾，照字面譯。
+DE: There are three questions. What is used in 用? What does 大制无割 say? And does 夫 sum up, or open something new?
+DE: First, 用. What the sage uses is the scattered vessels: Wang Bi says "the sage, going by their being scattered, sets up chiefs of the officers for them". Sima Guang (Song): "the sage goes by what each is able to do and uses them as chiefs of the many officers". Su Che (Song) compares a ruler who shares out duties and sets up chiefs. Their texts all have 之 "it, them".
+DE: The sage is the one used: Heshang Gong says "when the sage is raised and used, he is the head of the hundred officers"; his text too has 用之. Neither silk copy has 之, nor has the Xiang'er text, and "the sage 用, then is chief" is built like "the wood scatters, then is vessels" before it, where the verb has no object; but 之 may also simply have been left out. The Xiang'er commentary differs again: "to become vessels is already to have left the Way; one should not let the unworked wood scatter. The sage is able not to scatter it, and so as chief of the officers governs people."
+DE: Next, 大制无割. Wang Bi: "the great shaping takes the heart of all under heaven as its heart, and so there is no cutting". Heshang Gong: "to control all under heaven by the great Way, and nothing is hurt or cut"; for the body, it is to control the desires by it. For the Xiang'er commentary one holds oneself back and "does not let worldly things cut up the feelings of the heart". The Huainanzi, "Responses of the Way", quotes "the great shaping has no cutting, and so to count up the carriages is to have no carriage", joining it to words of chapter 39; its point is a peace that comes from not making peace.
+DE: Last, 夫. The Wang Bi and Heshang Gong texts have 故 and the Xiang'er text 是以, "therefore", which sums up. Both silk copies have 夫, which can open a new thought, and the 2014 editors think that the sentence may belong with what follows.
+DE: This book follows Heshang Gong on 用, because the silk has no 之. It leaves the 夫 sentence at the end of this chapter and translates it as it stands.

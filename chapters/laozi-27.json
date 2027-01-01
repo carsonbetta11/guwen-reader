@@ -1,0 +1,951 @@
+{
+ "id": "laozi27",
+ "order": 27,
+ "section": "道經",
+ "title": "善行者无達迹",
+ "title_full": "善行者无達迹（今本第二十七章）",
+ "title_en": "Neither Rut nor Footprint",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）、1980年文物出版社《馬王堆漢墓帛書〔壹〕》和2014年中華書局《長沙馬王堆漢墓簡帛集成》逐字對校，有疑問時再看圖版照片。以甲本及想爾注本、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（達、適、檮、籥、㤹、曳、眇等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。本章沒有補字。第三句，帛書作「善人，善人之師」，通行本作「不善人之師」，本書照帛書，不改。",
+  "commentary": "河上公《老子章句》、王弼《老子注》、《老子想爾注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《韓非子．喻老》、《淮南子．道應》，司馬光《道德真經論》：維基文庫。李榮《道德真經註》、蘇轍《道德真經註》、林希逸《道德真經口義》：漢籍リポジトリ。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2027-01-01"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi27-001",
+   "paragraph": 1,
+   "text": "善行者无達迹，善言者无瑕適，善數者不用檮策，善閉者无關籥而不可啟也，善結者无𦄿約而不可解也。",
+   "chars": [
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "行",
+     "zhuyin": "ㄒㄧㄥˊ",
+     "pinyin": "xíng"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě",
+     "br": "half"
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "lo": [
+      [
+       "異體字",
+       "無"
+      ]
+     ]
+    },
+    {
+     "c": "達",
+     "zhuyin": "ㄔㄜˋ",
+     "pinyin": "chè",
+     "lo": [
+      [
+       "或通假",
+       "轍"
+      ]
+     ]
+    },
+    {
+     "c": "迹",
+     "zhuyin": "ㄐㄧ",
+     "pinyin": "jī",
+     "lo": [
+      [
+       "異體字",
+       "跡"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "言",
+     "zhuyin": "ㄧㄢˊ",
+     "pinyin": "yán"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě",
+     "br": "half"
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "lo": [
+      [
+       "異體字",
+       "無"
+      ]
+     ]
+    },
+    {
+     "c": "瑕",
+     "zhuyin": "ㄒㄧㄚˊ",
+     "pinyin": "xiá"
+    },
+    {
+     "c": "適",
+     "zhuyin": "ㄓㄜˊ",
+     "pinyin": "zhé",
+     "lo": [
+      [
+       "通假",
+       "謫"
+      ]
+     ]
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "數",
+     "zhuyin": "ㄕㄨˇ",
+     "pinyin": "shǔ"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě",
+     "br": "half"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "用",
+     "zhuyin": "ㄩㄥˋ",
+     "pinyin": "yòng"
+    },
+    {
+     "c": "檮",
+     "zhuyin": "ㄔㄡˊ",
+     "pinyin": "chóu",
+     "lo": [
+      [
+       "通假",
+       "籌"
+      ]
+     ]
+    },
+    {
+     "c": "策",
+     "zhuyin": "ㄘㄜˋ",
+     "pinyin": "cè"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "閉",
+     "zhuyin": "ㄅㄧˋ",
+     "pinyin": "bì"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě",
+     "br": "half"
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "lo": [
+      [
+       "異體字",
+       "無"
+      ]
+     ]
+    },
+    {
+     "c": "關",
+     "zhuyin": "ㄍㄨㄢ",
+     "pinyin": "guān"
+    },
+    {
+     "c": "籥",
+     "zhuyin": "ㄩㄝˋ",
+     "pinyin": "yuè",
+     "br": "half",
+     "lo": [
+      [
+       "通假",
+       "鑰"
+      ]
+     ]
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě"
+    },
+    {
+     "c": "啟",
+     "zhuyin": "ㄑㄧˇ",
+     "pinyin": "qǐ"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "結",
+     "zhuyin": "ㄐㄧㄝˊ",
+     "pinyin": "jié"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě",
+     "br": "half"
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "lo": [
+      [
+       "異體字",
+       "無"
+      ]
+     ]
+    },
+    {
+     "c": "𦄿",
+     "zhuyin": "ㄇㄛˋ",
+     "pinyin": "mò",
+     "lo": [
+      [
+       "異體字",
+       "纆"
+      ]
+     ]
+    },
+    {
+     "c": "約",
+     "zhuyin": "ㄩㄝ",
+     "pinyin": "yuē",
+     "br": "half"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě"
+    },
+    {
+     "c": "解",
+     "zhuyin": "ㄐㄧㄝˇ",
+     "pinyin": "jiě"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "善於行走的，沒有車轍和足跡；善於說話的，沒有瑕疵可以責備；善於計數的，不用籌碼；善於關閉的，沒有門閂和門鎖，卻沒有人打得開；善於打結的，沒有繩索，卻沒有人解得開。",
+   "english": "The good goer leaves neither rut nor footprint; the good speaker leaves no flaw to fault; the good reckoner has no use for counting rods; the good closer has neither bar nor lock, yet what is closed cannot be opened; the good binder has neither rope nor cord, yet what is bound cannot be undone.",
+   "notes": [
+    {
+     "term": "善行者",
+     "zhuyin": "ㄕㄢˋ ㄒㄧㄥˊ ㄓㄜˇ",
+     "pinyin": "shàn xíng zhě",
+     "gloss": "善於行走的人。「善」是善於；「者」是……的人，五行都一樣。「行」本書讀ㄒㄧㄥˊ，因為後面說車轍和足跡；陸德明音「下孟反」，讀ㄒㄧㄥˋ，是品行。王弼、河上公本五行都沒有「者」。",
+     "gloss_en": "One who is good at going. Usage: 善 is \"to be good at\", 者 \"one who\", in all five lines. This book reads 行 as ㄒㄧㄥˊ \"to walk\", because ruts and footprints follow; Lu Deming gives ㄒㄧㄥˋ \"conduct\". The Wang Bi and Heshang Gong texts have no 者."
+    },
+    {
+     "term": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "gloss": "異體字：无 → 無。沒有；四個都是。",
+     "gloss_en": "Variant form: 无 → 無. To have no; all four."
+    },
+    {
+     "term": "達",
+     "zhuyin": "ㄔㄜˋ",
+     "pinyin": "chè",
+     "gloss": "或通假：達 → 轍。車輪壓出的痕跡。讀ㄔㄜˋ，不讀ㄉㄚˊ。2014年的整理者這樣讀；王弼、河上公本作「轍」。甲本、傅奕本和想爾注本寫「徹」，《說文》「轍」下說「本通用徹」。",
+     "gloss_en": "Possible loan: 達 → 轍. Wheel rut; read ㄔㄜˋ, not ㄉㄚˊ. Usage: so the 2014 edition; the Wang Bi and Heshang Gong texts have 轍. Copy A and the Fu Yi and Xiang'er texts write 徹, an older spelling of 轍 according to the Shuowen."
+    },
+    {
+     "term": "迹",
+     "zhuyin": "ㄐㄧ",
+     "pinyin": "jī",
+     "gloss": "異體字：迹 → 跡。腳印。《說文》：「迹：步處也。」",
+     "gloss_en": "Variant form: 迹 → 跡. Footprint."
+    },
+    {
+     "term": "適",
+     "zhuyin": "ㄓㄜˊ",
+     "pinyin": "zhé",
+     "gloss": "通假：適 → 謫。責備、可以責備的過失。讀ㄓㄜˊ，不讀ㄕˋ。兩字都以「啻」為聲旁，教育部「適」有一義同「謫」。甲本和想爾注本也寫「適」；兩種整理本讀作「謫」，傅奕本作「謫」，王弼、河上公本作「讁」。「瑕」是玉上的斑點，比喻缺點。河上公：「無瑕疵讁過於天下。」",
+     "gloss_en": "Loan character: 適 → 謫. Blame, a fault one can be blamed for; read ㄓㄜˊ, not ㄕˋ. Usage: both have the phonetic part 啻. Copy A and the Xiang'er text also have 適; both modern editions read 謫. 瑕 is a spot in jade, a flaw."
+    },
+    {
+     "term": "數",
+     "zhuyin": "ㄕㄨˇ",
+     "pinyin": "shǔ",
+     "gloss": "計算，動詞，讀ㄕㄨˇ。王弼、傅奕本也作「數」；河上公、想爾注本作「計」。",
+     "gloss_en": "To count; a verb, ㄕㄨˇ. Usage: the Wang Bi and Fu Yi texts also have 數, the Heshang Gong and Xiang'er texts 計."
+    },
+    {
+     "term": "檮",
+     "zhuyin": "ㄔㄡˊ",
+     "pinyin": "chóu",
+     "gloss": "通假：檮 → 籌。計算用的小竹棍。讀ㄔㄡˊ，不讀ㄊㄠˊ。甲本也寫「檮」；兩種整理本讀作「籌」，王弼、河上公、傅奕、想爾注本作「籌」。「策」也是計數的竹片。",
+     "gloss_en": "Loan character: 檮 → 籌. Counting rod; read ㄔㄡˊ, not ㄊㄠˊ. Usage: copy A also has 檮; both modern editions read 籌, as the received texts have. 策 is another word for counting slips."
+    },
+    {
+     "term": "關籥",
+     "zhuyin": "ㄍㄨㄢ ㄩㄝˋ",
+     "pinyin": "guān yuè",
+     "gloss": "通假：籥 → 鑰。門閂和門鎖。《說文》：「關：以木橫持門戶也」，是橫著的門閂。「籥」本來是竹片或樂器，跟「鑰」都以「龠」為聲旁；兩種整理本都讀作指門閂的字，今天寫「鑰」。甲本也寫「關籥」；王弼、河上公本作「關楗」，傅奕、想爾注本作「關鍵」。",
+     "gloss_en": "Loan character: 籥 → 鑰. Bar and lock. Usage: 關 is the wooden bar across a door. 籥, a writing slip or a flute, shares the phonetic part 龠 with 鑰; both modern editions read a word for the door bolt, today written 鑰. Copy A also has 關籥; the received texts have 關楗 or 關鍵."
+    },
+    {
+     "term": "啟",
+     "zhuyin": "ㄑㄧˇ",
+     "pinyin": "qǐ",
+     "gloss": "打開。甲本也作「啟」；王弼、河上公、傅奕、想爾注本作「開」。",
+     "gloss_en": "To open. Usage: copy A also has 啟; the received texts have 開."
+    },
+    {
+     "term": "𦄿約",
+     "zhuyin": "ㄇㄛˋ ㄩㄝ",
+     "pinyin": "mò yuē",
+     "gloss": "異體字：𦄿 → 纆。繩索。教育部解作「兩股合編成的繩子」，引《莊子．駢拇》「約束不以纆索」；「約」也是繩子，本來是捆束。王弼、河上公、想爾注本作「繩約」。",
+     "gloss_en": "Variant form: 𦄿 → 纆. Rope and cord. Usage: 纆 is a two-strand rope; 約, \"to bind\", is also what one binds with. The Wang Bi, Heshang Gong and Xiang'er texts have 繩約."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這五行說的是哪一種本領？\n順著事物，不加作為：王弼說「此五者皆言不造不施，因物之性，不以形制物也」。林希逸說五行都是譬喻，「其意但謂以自然為道，則無所容力，亦無所著迹矣」。蘇轍說像母親和孩子，「雖縱之而不去，故無關而能閉」。\n修養自身：河上公說「善行道者求之於身，不下堂，不出門，故無轍跡」，關閉的是情欲，「善以道閉情欲、守精神」。想爾注說「信道行善，無惡跡也」，關閉的是心裡的邪念。\n治理國家：《淮南子．道應》講完周武王打敗商紂、放下武器，諸侯來朝，「三十四世不奪」，就引「善閉」和「善結」兩行。司馬光也說「固國不以山谿之險」、「域民不以封疆之界」。李榮兼說治國和修身。\n本書照字面譯，不指定是哪一種，因為原文只舉了行走、說話、計數、關門、打結。",
+   "disputed_note_en": "What kind of skill do the five lines speak of?\nGoing along with things and not forcing them: Wang Bi says \"all five mean not making and not setting up: one goes by the nature of things and does not control things by means of shapes\". Lin Xiyi (Song) says that all five are figures: \"the sense is only that if one takes what is so of itself as the Way, there is no place to apply force and no trace to leave\". Su Che (Song) compares a mother and her children: \"though she lets them go they do not leave, and so without a bar she can close\".\nCultivating oneself: Heshang Gong says \"one who is good at walking the Way looks for it in the self; he does not leave the hall or go out of the gate, and so there is no rut or footprint\"; what is shut in is desire, \"good at shutting in the desires by the Way and keeping the spirit\". The Xiang'er commentary: \"trust the Way and do good, and there is no evil trace\"; what is to be shut out is wrong thoughts in the heart.\nGoverning: the Huainanzi, \"Responses of the Way\", tells how King Wu of Zhou beat the last king of Shang and laid down his arms, how the lords came to court and \"for thirty-four generations it was not taken from them\", and then quotes the lines on closing and binding. Sima Guang (Song) too: \"the state is not made firm by steep mountains and gorges\", \"the people are not kept in by borders and frontiers\". Li Rong (Tang) speaks of both the state and the self.\nThis book translates the five lines as they stand and does not choose, because the text itself names only going, speaking, counting, closing and binding.",
+   "textual_note": "檮、策、𦄿。維基文庫作「篿」「策」「纆」；1980年和2014年整理本作「檮」「𦄿」（「糹」和「黑」）。「策」在帛書上是另一個字，「竹」下面是半個「析」，電腦上打不出來，兩種整理本都讀作「策」，本書印「策」。帛書照片不能確定這三個字的細節。「閉」前面，抄寫的人先誤寫了「數」，已經塗掉，不印。",
+   "textual_note_en": "Readings: 檮, 策 and 𦄿. Wikisource has 篿, 策 and 纆; the 1980 and 2014 editions have 檮 and 𦄿 (糹 with 黑). For 策 the silk has another character, 竹 over half of 析, which cannot be typed; both editions read it as 策, and we print 策. The silk photograph does not settle the details of the three. Before 閉 the scribe first wrote 數 by mistake and cancelled it; it is not printed."
+  },
+  {
+   "id": "laozi27-002",
+   "paragraph": 1,
+   "text": "是以𦔻人恆善㤹人，而无棄人，物无棄財，是胃曳明。",
+   "chars": [
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "𦔻",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng",
+     "lo": [
+      [
+       "異體字",
+       "聖"
+      ]
+     ]
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén",
+     "br": "half"
+    },
+    {
+     "c": "恆",
+     "zhuyin": "ㄏㄥˊ",
+     "pinyin": "héng"
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "㤹",
+     "zhuyin": "ㄐㄧㄡˋ",
+     "pinyin": "jiù",
+     "lo": [
+      [
+       "通假",
+       "救"
+      ]
+     ]
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "lo": [
+      [
+       "異體字",
+       "無"
+      ]
+     ]
+    },
+    {
+     "c": "棄",
+     "zhuyin": "ㄑㄧˋ",
+     "pinyin": "qì"
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "物",
+     "zhuyin": "ㄨˋ",
+     "pinyin": "wù"
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "lo": [
+      [
+       "異體字",
+       "無"
+      ]
+     ]
+    },
+    {
+     "c": "棄",
+     "zhuyin": "ㄑㄧˋ",
+     "pinyin": "qì"
+    },
+    {
+     "c": "財",
+     "zhuyin": "ㄘㄞˊ",
+     "pinyin": "cái"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "lo": [
+      [
+       "通假",
+       "謂"
+      ]
+     ]
+    },
+    {
+     "c": "曳",
+     "zhuyin": "ㄒㄧˊ",
+     "pinyin": "xí",
+     "lo": [
+      [
+       "或通假",
+       "襲"
+      ]
+     ]
+    },
+    {
+     "c": "明",
+     "zhuyin": "ㄇㄧㄥˊ",
+     "pinyin": "míng"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "因此聖人永遠善於救助人，所以沒有被拋棄的人，物當中也沒有被拋棄的財貨：這叫做承接著明。",
+   "english": "And so the sage is always good at coming to people's help, and no one is thrown away; and among things, no goods are thrown away. This is what is meant by carrying clear sight on.",
+   "notes": [
+    {
+     "term": "𦔻人",
+     "zhuyin": "ㄕㄥˋ ㄖㄣˊ",
+     "pinyin": "shèng rén",
+     "gloss": "異體字：𦔻 → 聖。懂得道的最高統治者。說明見第二章。甲本寫「聲人」；王弼、河上公、傅奕、想爾注本作「聖人」。",
+     "gloss_en": "Variant form: 𦔻 → 聖. The sage, one who rules by the Way. Usage: see chapter 2. Copy A writes 聲人; the received texts have 聖人."
+    },
+    {
+     "term": "恆",
+     "zhuyin": "ㄏㄥˊ",
+     "pinyin": "héng",
+     "gloss": "永遠、一直。王弼、河上公、傅奕、想爾注本作「常」。",
+     "gloss_en": "Always. Usage: the received texts have 常."
+    },
+    {
+     "term": "㤹",
+     "zhuyin": "ㄐㄧㄡˋ",
+     "pinyin": "jiù",
+     "gloss": "通假：㤹 → 救。幫助、援救。教育部辭典沒有「㤹」；兩字都以「求」為聲旁。甲本也寫「㤹」；兩種整理本讀作「救」，王弼、河上公、傅奕、想爾注本作「救」。",
+     "gloss_en": "Loan character: 㤹 → 救. To help, come to the aid of. Usage: 㤹 is not in the dictionary; both have the phonetic part 求. Copy A also has 㤹; both modern editions read 救, as the received texts have."
+    },
+    {
+     "term": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "gloss": "異體字：无 → 無。沒有；兩個都是。",
+     "gloss_en": "Variant form: 无 → 無. There is no; both times."
+    },
+    {
+     "term": "物无棄財",
+     "zhuyin": "ㄨˋ ㄨˊ ㄑㄧˋ ㄘㄞˊ",
+     "pinyin": "wù wú qì cái",
+     "gloss": "在各種物品當中，沒有被丟棄的財貨。「物」放在前面，是話題：說到物。甲本也這樣寫。王弼、河上公本作「常善救物，故無棄物」，又說了一次「救」；《淮南子．道應》引作「人無棄人，物無棄物」，跟帛書一樣簡短。",
+     "gloss_en": "Among things there are no goods thrown away. Usage: 物 stands in front as the topic, \"as for things\". Copy A has the same. The Wang Bi and Heshang Gong texts have 常善救物，故無棄物, with the helping said again; the Huainanzi quotes \"among people no one thrown away, among things no thing thrown away\", as short as the silk."
+    },
+    {
+     "term": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "gloss": "通假：胃 → 謂。「是胃」是「這叫做」。「謂」以「胃」為聲旁。王弼、河上公、傅奕、想爾注本作「是謂」。",
+     "gloss_en": "Loan character: 胃 → 謂. 是胃 is \"this is what is meant by\". Usage: 胃 \"stomach\" is the phonetic part of 謂, which the received texts have."
+    },
+    {
+     "term": "曳",
+     "zhuyin": "ㄒㄧˊ",
+     "pinyin": "xí",
+     "gloss": "或通假：曳 → 襲。承接、延續，動詞，跟第五十二章「襲常」的「襲」一樣。讀ㄒㄧˊ，不讀ㄧˋ。王弼、河上公、傅奕、想爾注本和《淮南子．道應》的引文都作「襲」。甲本這個字多一個「忄」旁，2014年的整理者把乙本的「曳」也讀作甲本那個字，1980年的整理者說那是「習」的意思，見爭議說明。",
+     "gloss_en": "Possible loan: 曳 → 襲. To carry on, continue; a verb, as in 襲常 in chapter 52. Read ㄒㄧˊ, not ㄧˋ. Usage: the received texts and the Huainanzi's quotation have 襲. Copy A's character has 忄 \"heart\" added, and the 2014 edition reads copy B's 曳 as that character, which the 1980 edition explains as 習 \"to practice\"; see the dispute note."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「曳明」（襲明）是怎樣的「明」？\n延續、承接：蘇轍說聖人把自己的明給別人，「如燈相傳，相襲而不絶」。李榮說「承道而用，是謂襲明」，承接著道去用。難處是帛書兩本寫的都不是「襲」，早期注家也沒有這樣講。\n常常：想爾注說「襲，常明也」。1980年的整理者從帛書的字來說：甲本那個字，《說文》解作「習」，而古書裡「襲」和「習」可以換用。照這樣是熟習的、習慣了的明。根據是甲本的字形；難處是乙本的「曳」沒有「忄」旁，也沒有注家用「習」來解釋這一句。\n藏起來：林希逸把這個字講成「藏」，聖人不顯出自己跟別人不同，「和光同塵而與之為一，故曰襲明」，又說就是莊子所說的「滑疑之耀」。\n河上公只說「聖人善救人物，是謂襲明大道」，沒有解釋「襲」字；王弼也沒有解釋。\n本書讀作「襲」，取「承接」，因為傳世各本和《淮南子》的引文都作「襲」，第五十二章的「襲常」本書也這樣講。蘇轍、李榮也取這個意思，但是本書沒有取他們對「明」的講法。",
+   "disputed_note_en": "What kind of clear sight is 曳明 (襲明 in other texts)?\nOne that is carried on: Su Che (Song) says that the sage hands on to others an utmost clearness, \"as lamps are lit one from another, carried on and never broken off\". Li Rong (Tang): \"to receive the Way and make use of it is called 襲明\". The difficulty is that neither silk copy writes 襲, and that no early commentator explains it so.\nOne that is constant: the Xiang'er commentary says \"襲 is constant clearness\". The 1980 editors start from the silk: the Shuowen explains copy A's character as 習 \"to practice\", and in old books 襲 and 習 change places. That gives a practiced, habitual clear sight. Its basis is the character in copy A; the difficulty is that copy B's 曳 has no 忄, and that no commentator explains this line by 習.\nOne that is hidden: Lin Xiyi (Song) explains the word as \"to hide\"; the sage does not show that he is different from others, \"he tempers the light, is one with the dust, and becomes one with them; hence 襲明\", and he says it is what the Zhuangzi calls \"the glow of the slippery and doubtful\".\nHeshang Gong says only \"the sage is good at helping people and things; this is called 襲明, the great Way\" and does not explain 襲; nor does Wang Bi.\nThis book reads 襲 and takes it as \"to carry on\", because all the received texts and the Huainanzi's quotation have 襲, and because it takes 襲常 in chapter 52 in this way too. Su Che and Li Rong have the same sense, but the book does not take over what they say about the clearness.",
+   "textual_note": "㤹。維基文庫作「救」；1980年和2014年整理本都作「㤹」。帛書照片上可以看出「忄」旁。",
+   "textual_note_en": "Reading: 㤹. Wikisource has 救; the 1980 and 2014 editions both have 㤹, written with 忄 \"heart\", which can be made out on the silk photograph."
+  },
+  {
+   "id": "laozi27-003",
+   "paragraph": 2,
+   "text": "故善人，善人之師；不善人，善人之資也。",
+   "chars": [
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "師",
+     "zhuyin": "ㄕ",
+     "pinyin": "shī"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "善",
+     "zhuyin": "ㄕㄢˋ",
+     "pinyin": "shàn"
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "資",
+     "zhuyin": "ㄗ",
+     "pinyin": "zī"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "所以善人，是善人的老師；不善的人，是善人可以取用的資源。",
+   "english": "So the good are teachers to the good, and those who are not good are a store for the good to draw on.",
+   "notes": [
+    {
+     "term": "善人，善人",
+     "zhuyin": "ㄕㄢˋ ㄖㄣˊ ㄕㄢˋ ㄖㄣˊ",
+     "pinyin": "shàn rén shàn rén",
+     "gloss": "帛書第一行只寫一次「善人」，兩個字後面各加重複號「﹦」，表示整個詞再讀一次：「故善﹦人﹦之師」就是「故善人，善人之師」。第二行的「不善人，善人」是全部寫出來的。",
+     "gloss_en": "The good; the good. Usage: in the first line the silk writes 善人 once, with the repeat mark ﹦ after each character, which means that the whole phrase is read again: 故善﹦人﹦之師 is 故善人，善人之師. In the second line all the characters are written out."
+    },
+    {
+     "term": "師",
+     "zhuyin": "ㄕ",
+     "pinyin": "shī",
+     "gloss": "老師、學習的榜樣。",
+     "gloss_en": "Teacher, one to learn from."
+    },
+    {
+     "term": "資",
+     "zhuyin": "ㄗ",
+     "pinyin": "zī",
+     "gloss": "可以取用的東西。王弼：「資，取也。」河上公：「資，用也。」教育部有「憑藉」、「取用」等義。",
+     "gloss_en": "What one can draw on, a resource. Usage: Wang Bi explains it as \"to take\", Heshang Gong as \"to use\"."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這裡有兩個問題：善人是誰的老師？不善的人怎麼會是「資」？\n先說「師」。乙本說善人是善人的老師，重複號很清楚；甲本這裡殘缺，兩種整理本都認為空位容得下同樣的字，也都沒有說乙本抄錯。照這樣讀，兩行都是從善人的角度說：善人向善人學習，也取用不善的人。\n王弼、河上公、傅奕、想爾注本作「不善人之師」。王弼說「舉善以師不善，故謂之師矣」。想爾注說「不善人從善人學善，故為師。終無善人從不善人學善也」。照這樣讀，兩行互相對待，老師教的正是需要教的人。\n再說「資」。王弼說「善人以善齊不善，以善棄不善也，故不善人，善人之所取也」。河上公說聖人教導他們成為善人，「得以給用也」。《淮南子．道應》說的是一個善於偷東西的人，楚將子發用他嚇退齊軍，然後引「不善人，善人之資也」：他的本領派得上用場。想爾注說善人看見惡人，更加努力。林希逸說「資者言其賴之以自别也」，有不善的人，才看得出善。李榮說的是學生對老師：「受之以作役，具之以束脩，資也」，替老師做事，送上學費。\n本書「師」照乙本譯；「資」依王弼的「取」和河上公的「用」，不說怎樣取用。",
+   "disputed_note_en": "There are two questions. Whose teacher is the good man? And how can those who are not good be 資?\nFirst, the teacher. In copy B the good are teachers to the good, and the repeat marks are clear. Copy A is lost here; both modern editions hold that the gap has room for the same words, and neither says that copy B made a slip. Read so, both lines are spoken from the side of the good: they learn from the good, and they draw on those who are not.\nThe Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts have \"teachers to those who are not good\". Wang Bi: \"one raises up the good to be teachers to the not good; hence 'teacher'.\" The Xiang'er commentary: \"those who are not good learn goodness from the good, and so they are teachers; never do the good learn goodness from the not good.\" Read so, the two lines answer each other, and the teacher teaches those who need it.\nNext, 資. Wang Bi: \"the good use goodness to make the not good even with them, and use goodness to do away with what is not good; so the not good are what the good take hold of\". Heshang Gong says that the sage teaches them to become good \"so that they can be of use\". The Huainanzi, \"Responses of the Way\", tells of a skilled thief through whom the Chu general Zifa frightened off the army of Qi, and then quotes \"the not good are the resource of the good\": his skill came in useful. The Xiang'er commentary says that the good, seeing the bad, try all the harder. Lin Xiyi (Song): \"資 means that they depend on them to be told apart\"; only beside the not good can goodness be seen. Li Rong (Tang) thinks of what a pupil brings to a teacher: \"given work to do, and furnishing the gift of dried meat: that is 資\".\nFor the teacher this book translates copy B as it stands. For 資 it goes by Wang Bi's \"take\" and Heshang Gong's \"use\", and does not say in what way."
+  },
+  {
+   "id": "laozi27-004",
+   "paragraph": 2,
+   "text": "不貴亓師，不愛亓資，雖知乎大迷，是胃眇要。",
+   "chars": [
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "貴",
+     "zhuyin": "ㄍㄨㄟˋ",
+     "pinyin": "guì"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "師",
+     "zhuyin": "ㄕ",
+     "pinyin": "shī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "愛",
+     "zhuyin": "ㄞˋ",
+     "pinyin": "ài"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "資",
+     "zhuyin": "ㄗ",
+     "pinyin": "zī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "雖",
+     "zhuyin": "ㄙㄨㄟ",
+     "pinyin": "suī"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì",
+     "br": "half",
+     "lo": [
+      [
+       "古今字",
+       "智"
+      ]
+     ]
+    },
+    {
+     "c": "乎",
+     "zhuyin": "ㄏㄨ",
+     "pinyin": "hū"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "迷",
+     "zhuyin": "ㄇㄧˊ",
+     "pinyin": "mí"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "lo": [
+      [
+       "通假",
+       "謂"
+      ]
+     ]
+    },
+    {
+     "c": "眇",
+     "zhuyin": "ㄇㄧㄠˋ",
+     "pinyin": "miào",
+     "lo": [
+      [
+       "古今字",
+       "妙"
+      ]
+     ]
+    },
+    {
+     "c": "要",
+     "zhuyin": "ㄧㄠˋ",
+     "pinyin": "yào"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "不看重自己的老師，不愛惜自己可以取用的資源，即使聰明，也是大大地迷惑：這叫做精微的要點。",
+   "english": "Not to prize the teacher, not to hold dear what there is to draw on: however clever, that is to be greatly lost. This is what is meant by the fine point that matters.",
+   "notes": [
+    {
+     "term": "貴",
+     "zhuyin": "ㄍㄨㄟˋ",
+     "pinyin": "guì",
+     "gloss": "看重，動詞。",
+     "gloss_en": "To prize; a verb."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。他的、自己的；兩個都是。",
+     "gloss_en": "Variant form: 亓 → 其. One's, their; both times."
+    },
+    {
+     "term": "愛",
+     "zhuyin": "ㄞˋ",
+     "pinyin": "ài",
+     "gloss": "愛惜、珍惜。",
+     "gloss_en": "To hold dear, take care of."
+    },
+    {
+     "term": "知",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì",
+     "gloss": "古今字：知 → 智。聰明。讀ㄓˋ，不讀ㄓ。甲本、韓非子和傅奕、想爾注本也作「知」；王弼、河上公本作「智」。",
+     "gloss_en": "Older form: 知 → 智. Clever; read ㄓˋ, not ㄓ. Usage: copy A, Han Feizi and the Fu Yi and Xiang'er texts also have 知, the Wang Bi and Heshang Gong texts 智."
+    },
+    {
+     "term": "乎",
+     "zhuyin": "ㄏㄨ",
+     "pinyin": "hū",
+     "gloss": "放在句子中間，這裡理解為停頓的語氣：雖然聰明，卻是大迷。也可以當「於」講：聰明，卻陷在大迷裡；大意不變。甲本也有這個字；韓非子和王弼、河上公、傅奕、想爾注本沒有。",
+     "gloss_en": "A particle in mid-sentence; here we understand a pause: clever, and yet greatly lost. Usage: it can also be taken as \"in\", clever but lost in a great confusion; the sense is much the same. Copy A also has it; Han Feizi and the received texts do not."
+    },
+    {
+     "term": "胃",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi",
+     "gloss": "通假：胃 → 謂。「是胃」是「這叫做」。",
+     "gloss_en": "Loan character: 胃 → 謂. 是胃 is \"this is what is meant by\"."
+    },
+    {
+     "term": "眇要",
+     "zhuyin": "ㄇㄧㄠˋ ㄧㄠˋ",
+     "pinyin": "miào yào",
+     "gloss": "古今字：眇 → 妙。精微而重要的道理。「眇」讀ㄇㄧㄠˋ，不讀ㄇㄧㄠˇ，說明見第一章；「要」是要點，讀ㄧㄠˋ。甲本也寫「眇要」；韓非子和王弼、河上公、傅奕、想爾注本作「要妙」。",
+     "gloss_en": "Older form: 眇 → 妙. What is fine and essential. Usage: 眇 is read ㄇㄧㄠˋ, see chapter 1; 要 ㄧㄠˋ is \"the main point\". Copy A also has 眇要; Han Feizi and the received texts have 要妙."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「不貴其師，不愛其資」是犯了錯，還是最高的做法？\n是錯誤：王弼說「雖有其智，自任其智，不因物，於其道必失」。河上公說不看重老師是「獨無輔也」，這種人「雖自以為智」，卻大大迷惑；懂得這個道理，才「是謂知微妙要道也」。想爾注說不善的人不看重善人，善人不拿惡人來警惕自己，「皆為大迷也」。林希逸說是「有師而不知貴，有資而不知愛」。\n《韓非子．喻老》說周文王任用太公，是看重他；把玉版給了無道的費仲，讓他在商紂那裡得意，「是愛之也」，然後引這幾句。照這個故事看，文王看重老師，也愛惜可以利用的人，「不貴」、「不愛」就是錯誤；不過韓非子沒有明說。\n是最高的做法：蘇轍說「聖人無心於教，故不愛其資；天下無心於學，故不貴其師」，互相忘記。「聖人之妙，雖智者有所不諭也」，連聰明人也不明白。這樣，「大迷」說的是旁人，「要妙」就是指聖人不貴不愛。\n本書依王弼、河上公和想爾注，當作錯誤。",
+   "disputed_note_en": "Is \"not to prize the teacher, not to hold dear what there is to draw on\" a mistake, or the highest practice?\nA mistake: Wang Bi says \"though they have cleverness, they rely on their own cleverness and do not go by things, and are sure to miss the way of it\". Heshang Gong says that one who does not prize the teacher is \"alone and without support\", and that such people, \"though they think themselves clever\", are greatly confused; to understand this \"is called knowing the subtle and essential Way\". The Xiang'er commentary says that the not good who do not prize the good, and the good who do not take the bad as a warning to mend themselves, \"are all greatly lost\". Lin Xiyi (Song): \"to have a teacher and not know to prize him, to have something to draw on and not know to hold it dear\".\nThe Han Feizi says that King Wen of Zhou raised up the Grand Duke because he prized him, and gave the jade tablet to the unprincipled Fei Zhong, so that he should have his way at the court of Shang: \"this was holding him dear\". Then it quotes these lines. Going by this story, King Wen prized his teacher and took care of the man he could use, and not prizing and not holding dear would be the mistake; but the Han Feizi does not say so outright.\nThe highest practice: Su Che (Song) says \"the sage has no mind to teach, and so does not hold dear what there is to draw on; all under heaven has no mind to learn, and so does not prize its teacher\", each forgetting the other. \"The fineness of the sage is something that even the clever do not understand.\" 大迷 is then said of the others, and 要妙 is the sage's own not prizing.\nThis book follows Wang Bi, Heshang Gong and the Xiang'er commentary and takes it as a mistake."
+  }
+ ],
+ "paragraph_count": 2
+}

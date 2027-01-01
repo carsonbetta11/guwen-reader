@@ -490,6 +490,48 @@
      "title": "希言自然",
      "title_en": "Not the Whole Morning Through",
      "file": "chapters/laozi-23.json"
+    },
+    {
+     "id": "laozi25",
+     "order": 25,
+     "title": "有物昆成",
+     "title_en": "Four Great Ones",
+     "file": "chapters/laozi-25.json"
+    },
+    {
+     "id": "laozi26",
+     "order": 26,
+     "title": "重為輕根",
+     "title_en": "The Loaded Wagon",
+     "file": "chapters/laozi-26.json"
+    },
+    {
+     "id": "laozi27",
+     "order": 27,
+     "title": "善行者无達迹",
+     "title_en": "Neither Rut nor Footprint",
+     "file": "chapters/laozi-27.json"
+    },
+    {
+     "id": "laozi28",
+     "order": 28,
+     "title": "知亓雄守亓雌",
+     "title_en": "Male and Female, White and Black",
+     "file": "chapters/laozi-28.json"
+    },
+    {
+     "id": "laozi29",
+     "order": 29,
+     "title": "將欲取天下",
+     "title_en": "A Vessel of the Spirits",
+     "file": "chapters/laozi-29.json"
+    },
+    {
+     "id": "laozi30",
+     "order": 30,
+     "title": "以道佐人主",
+     "title_en": "Brier and Thorn",
+     "file": "chapters/laozi-30.json"
     }
    ]
   },

@@ -1,0 +1,574 @@
+{
+ "id": "laozi35",
+ "order": 35,
+ "section": "道經",
+ "title": "執大象",
+ "title_full": "執大象（今本第三十五章）",
+ "title_en": "Music and Cakes",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）、1980年文物出版社《馬王堆漢墓帛書〔壹〕》和2014年中華書局《長沙馬王堆漢墓簡帛集成》逐字對校，有疑問時再看圖版照片。以甲本及想爾注本、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（大、格、亓等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。淺色的「餌」字是補的，據甲本。帛書「往」後面有重複號，本書把重複的字印出來。「故」和「曰」兩個字，帛書兩本都有，通行本沒有。",
+  "commentary": "河上公《老子章句》、王弼《老子注》、《老子想爾注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。司馬光《道德真經論》：維基文庫。李榮《道德真經註》、蘇轍《道德真經註》、林希逸《道德真經口義》：漢籍リポジトリ。郭店竹簡的文字據2011年文物出版社《楚地出土戰國簡冊合集（一）郭店楚墓竹書》，只作參考，不用來補字。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2027-01-01"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi35-001",
+   "paragraph": 1,
+   "text": "執大象，天下往。往而不害，安平大。",
+   "chars": [
+    {
+     "c": "執",
+     "zhuyin": "ㄓˊ",
+     "pinyin": "zhí"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "象",
+     "zhuyin": "ㄒㄧㄤˋ",
+     "pinyin": "xiàng"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "天",
+     "zhuyin": "ㄊㄧㄢ",
+     "pinyin": "tiān"
+    },
+    {
+     "c": "下",
+     "zhuyin": "ㄒㄧㄚˋ",
+     "pinyin": "xià"
+    },
+    {
+     "c": "往",
+     "zhuyin": "ㄨㄤˇ",
+     "pinyin": "wǎng"
+    },
+    {
+     "c": "。",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "往",
+     "zhuyin": "ㄨㄤˇ",
+     "pinyin": "wǎng"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "害",
+     "zhuyin": "ㄏㄞˋ",
+     "pinyin": "hài"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "安",
+     "zhuyin": "ㄢ",
+     "pinyin": "ān"
+    },
+    {
+     "c": "平",
+     "zhuyin": "ㄆㄧㄥˊ",
+     "pinyin": "píng"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄊㄞˋ",
+     "pinyin": "tài",
+     "lo": [
+      [
+       "古今字",
+       "泰"
+      ]
+     ]
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "握住大象，天下的人都前往歸附。前往歸附而不受傷害，平安、平和、安泰。",
+   "english": "Take hold of the great image, and all under heaven will go over to you. They go over to you and come to no harm: there is peace, evenness and ease.",
+   "notes": [
+    {
+     "term": "執",
+     "zhuyin": "ㄓˊ",
+     "pinyin": "zhí",
+     "gloss": "握住、守住。河上公：「執，守也。」郭店竹簡是另一個字，見爭議說明。",
+     "gloss_en": "To take hold of, keep to. Usage: so Heshang Gong. The Guodian bamboo text has another character; see the dispute note."
+    },
+    {
+     "term": "大象",
+     "zhuyin": "ㄉㄚˋ ㄒㄧㄤˋ",
+     "pinyin": "dà xiàng",
+     "gloss": "大的形象，比喻道；不是動物。河上公：「象，道也。」林希逸：「大象者，無象之象也。」第四十一章說「天象无刑」，傳世本作「大象」。",
+     "gloss_en": "The great image, a figure for the Way; not the animal. Usage: so Heshang Gong; Lin Xiyi (Song): \"the image that is no image\". Chapter 41 has 天象无刑 \"the image of heaven is without shape\", where the received texts have 大象."
+    },
+    {
+     "term": "往，往",
+     "zhuyin": "ㄨㄤˇ ㄨㄤˇ",
+     "pinyin": "wǎng wǎng",
+     "gloss": "前往、歸附。帛書只寫一次「往」，後面加重複號「﹦」，表示再讀一次。",
+     "gloss_en": "To go there, go over to. Usage: the silk writes 往 once with the repeat mark ﹦, which means that it is read again."
+    },
+    {
+     "term": "不害",
+     "zhuyin": "ㄅㄨˋ ㄏㄞˋ",
+     "pinyin": "bù hài",
+     "gloss": "沒有傷害。王弼說是前往的萬物「不害妨」，不受妨害；河上公說「萬民歸往而不傷害」。",
+     "gloss_en": "No harm is done. Usage: for Wang Bi those who go there come to no harm."
+    },
+    {
+     "term": "安平大",
+     "zhuyin": "ㄢ ㄆㄧㄥˊ ㄊㄞˋ",
+     "pinyin": "ān píng tài",
+     "gloss": "古今字：大 → 泰。平安、平和、安泰。「大」讀ㄊㄞˋ，不讀ㄉㄚˋ；教育部「大」有ㄊㄞˋ一音，通「太」、「泰」，第二十九章也這樣寫。林希逸說這三個字「只一意也」。2014年的整理者讀作「泰」，傅奕本作「泰」，王弼、河上公本作「太」；甲本也寫「大」。",
+     "gloss_en": "Older form: 大 → 泰. Peace, evenness and ease; 大 is read ㄊㄞˋ, not ㄉㄚˋ, as in chapter 29. Usage: Lin Xiyi (Song) says that the three words have one meaning. The 2014 edition reads 泰, which Fu Yi's text has; the Wang Bi and Heshang Gong texts have 太. Copy A also has 大."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這裡有三個問題：是「執」大象還是「設」大象？「往」的是誰？最後三個字怎樣斷？\n先說「執」。帛書兩本和王弼、河上公、傅奕、想爾注本都作「執」。王弼說大象是「天象之母也」，「主若執之，則天下往也」；河上公說「聖人守大道」；想爾注說「王者執正法，像大道」。\n據2011年《郭店楚墓竹書》整理本，郭店竹簡作「埶」，裘錫圭讀作「設」，是設立、展示大象。2014年的整理者認為帛書的「執」是「埶」寫錯了，兩個字形狀很像。難處是除了郭店竹簡，早期的本子都作「執」。\n再說「往」。王弼、河上公、想爾注說是天下的人歸向握住大象的君主。林希逸說「天下往者，執道而往行之天下也」，是拿著道走到天下去。\n最後說斷句。王弼、河上公、傅奕本在「太（泰）」後面斷開。想爾注卻讀作「安平大樂」：「如此之治，甚大樂也」，「樂」讀ㄌㄜˋ，連到這一句。「大」照本字讀，正合帛書的寫法；難處是下一句就只剩「與餌」。\n本書依帛書的「執」，「往」和斷句依王弼、河上公。",
+   "disputed_note_en": "There are three questions. Does one \"take hold of\" (執) the great image or \"set it up\" (設)? Who is it that goes? And where do the last words divide?\nFirst, 執. Both silk copies and the Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts have 執. Wang Bi says that the great image is \"the mother of the images of heaven\", and \"if the ruler holds it, all under heaven go there\". Heshang Gong: \"the sage keeps to the great Way\". The Xiang'er commentary: \"the king holds to the right law and is like the great Way\".\nAccording to its 2011 edition, the Guodian bamboo text has 埶, which Qiu Xigui reads as 設: to set up, to display the great image. The 2014 editors think that the silk's 執 is a miswriting of 埶, which looks much like it. The difficulty is that all the early texts but the Guodian one have 執.\nNext, 往. For Wang Bi, Heshang Gong and the Xiang'er commentary it is the people of the world, who go over to the ruler who holds the image. Lin Xiyi (Song): \"天下往 is to hold the Way and go and walk with it in all under heaven\".\nLast, the division. The Wang Bi, Heshang Gong and Fu Yi texts stop after 太 (泰). The Xiang'er commentary reads 安平大樂 instead, \"order like this is a very great joy\", with 樂 read ㄌㄜˋ and drawn into this sentence. 大 is then taken just as the silk writes it; the difficulty is that the next sentence is left with only \"and cakes\".\nThis book follows the silk's 執, and Wang Bi and Heshang Gong on who goes and on the division."
+  },
+  {
+   "id": "laozi35-002",
+   "paragraph": 1,
+   "text": "樂與〔餌〕，過格止。",
+   "chars": [
+    {
+     "c": "樂",
+     "zhuyin": "ㄩㄝˋ",
+     "pinyin": "yuè"
+    },
+    {
+     "c": "與",
+     "zhuyin": "ㄩˇ",
+     "pinyin": "yǔ"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "餌",
+     "zhuyin": "ㄦˇ",
+     "pinyin": "ěr",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "過",
+     "zhuyin": "ㄍㄨㄛˋ",
+     "pinyin": "guò"
+    },
+    {
+     "c": "格",
+     "zhuyin": "ㄎㄜˋ",
+     "pinyin": "kè",
+     "lo": [
+      [
+       "通假",
+       "客"
+      ]
+     ]
+    },
+    {
+     "c": "止",
+     "zhuyin": "ㄓˇ",
+     "pinyin": "zhǐ"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "音樂和糕餅，能使路過的客人停下腳步。",
+   "english": "Where there is music and cake, a guest who is passing by will stop.",
+   "notes": [
+    {
+     "term": "餌",
+     "zhuyin": "ㄦˇ",
+     "pinyin": "ěr",
+     "gloss": "補字：據甲本。糕餅，也泛指美食。讀ㄦˇ；陸德明音「而志反」，讀ㄦˋ。李榮說是「八珍之味」。",
+     "gloss_en": "Supplied from: silk copy A. Cakes, and good food in general. Usage: read ㄦˇ with the modern dictionary; Lu Deming gives ㄦˋ."
+    },
+    {
+     "term": "樂",
+     "zhuyin": "ㄩㄝˋ",
+     "pinyin": "yuè",
+     "gloss": "音樂。讀ㄩㄝˋ，不讀ㄌㄜˋ；陸德明音「岳」。",
+     "gloss_en": "Music; read ㄩㄝˋ, not ㄌㄜˋ."
+    },
+    {
+     "term": "過格",
+     "zhuyin": "ㄍㄨㄛˋ ㄎㄜˋ",
+     "pinyin": "guò kè",
+     "gloss": "通假：格 → 客。路過的客人。「格」讀ㄎㄜˋ，不讀ㄍㄜˊ。兩字都以「各」為聲旁，《說文》「客」是「从宀各聲」。甲本也寫「格」；兩種整理本讀作「客」，王弼、河上公、傅奕、想爾注本作「客」。",
+     "gloss_en": "Loan character: 格 → 客. The passing guest, a traveler; 格 is read ㄎㄜˋ, not ㄍㄜˊ. Usage: both have the phonetic part 各. Copy A also has 格; both modern editions read 客, as the received texts have."
+    },
+    {
+     "term": "止",
+     "zhuyin": "ㄓˇ",
+     "pinyin": "zhǐ",
+     "gloss": "停下來。",
+     "gloss_en": "To stop."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這一句說的是什麼，「止」是停留還是結束？\n路過的客人停下來：王弼說人聽了道的話，還不如音樂和美食「應時感悅人心也」，「樂與餌則能令過客止」，而道的話平淡沒有味道。司馬光說「衆人凝滯於物」。這樣，這一句是拿來跟下面的道相對比。\n留不長久：蘇轍說奏樂設宴能使客人停下，「然而樂闋餌盡，彼將捨之而去」。林希逸說得更進一步：「樂終食盡，客過則止矣」，「止」是宴席散了。\n一停留在人身上：河上公說「餌，美也。過客，一也。人能樂美於道，則一留止也」，「一」像過客一樣來去不定，人喜愛道，它才留下來。這樣「樂」是喜愛，讀ㄌㄜˋ。\n災異停止：想爾注讀作「與珥過客止」，「珥」是日月旁邊的光暈，各種天災變怪「都悉止矣」。\n本書依王弼，因為帛書接著說「故」道的話沒有味道，正好相對。",
+   "disputed_note_en": "What is this line about, and is 止 to stop and stay, or to come to an end?\nThe passing guest stops: Wang Bi says that when people hear the words of the Way, these do not \"please the heart at once\" as music and good food do; \"music and cakes can make the passing guest stop\", but the words of the Way are flat and tasteless. Sima Guang (Song): \"the many stick fast in things\". The line is then set against what follows about the Way.\nThe guest does not stay long: Su Che (Song) says that music and a feast will stop a guest, \"but when the music ends and the food is gone, he will leave them and go\". Lin Xiyi (Song) goes further: \"the music ends, the food is finished, the guest goes on, and it is over\": 止 is the feast breaking up.\nThe One stays with a person: Heshang Gong says \"餌 is fine. The passing guest is the One. If people can take joy in the Way and find it fine, the One will stop and stay\". The One comes and goes like a guest, and stays only with those who love the Way. 樂 is then \"to take joy in\", ㄌㄜˋ.\nOmens cease: the Xiang'er commentary reads 與珥過客止, where 珥 is the halo beside sun or moon; all disasters and strange signs in the sky \"come to a stop altogether\".\nThis book follows Wang Bi, because the silk goes on with \"and so\" the words of the Way have no flavor, which makes a contrast."
+  },
+  {
+   "id": "laozi35-003",
+   "paragraph": 2,
+   "text": "故道之出言也，曰：淡呵亓无味也。",
+   "chars": [
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "出",
+     "zhuyin": "ㄔㄨ",
+     "pinyin": "chū"
+    },
+    {
+     "c": "言",
+     "zhuyin": "ㄧㄢˊ",
+     "pinyin": "yán"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "曰",
+     "zhuyin": "ㄩㄝ",
+     "pinyin": "yuē"
+    },
+    {
+     "c": "：",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "淡",
+     "zhuyin": "ㄉㄢˋ",
+     "pinyin": "dàn"
+    },
+    {
+     "c": "呵",
+     "zhuyin": "ㄏㄜ",
+     "pinyin": "hē",
+     "br": "half"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "lo": [
+      [
+       "異體字",
+       "無"
+      ]
+     ]
+    },
+    {
+     "c": "味",
+     "zhuyin": "ㄨㄟˋ",
+     "pinyin": "wèi"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "所以道說出話來，是這樣說的：平淡啊，它沒有味道。",
+   "english": "And so the Way, when it comes out in words, runs: So bland! There is no flavor to it.",
+   "notes": [
+    {
+     "term": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù",
+     "gloss": "所以。王弼、河上公、傅奕、想爾注本都沒有這個字；甲本有。",
+     "gloss_en": "And so. Usage: copy A also has it; the received texts do not."
+    },
+    {
+     "term": "出言",
+     "zhuyin": "ㄔㄨ ㄧㄢˊ",
+     "pinyin": "chū yán",
+     "gloss": "說出話來。甲本、傅奕、想爾注本也作「出言」；王弼、河上公本作「出口」。",
+     "gloss_en": "To come out in words. Usage: copy A and the Fu Yi and Xiang'er texts also have 出言; the Wang Bi and Heshang Gong texts have 出口 \"comes out of the mouth\"."
+    },
+    {
+     "term": "曰",
+     "zhuyin": "ㄩㄝ",
+     "pinyin": "yuē",
+     "gloss": "說。後面是說的話；說到哪裡為止，見爭議說明。甲本也有；王弼、河上公、傅奕、想爾注本沒有。",
+     "gloss_en": "To say, run. Usage: what follows is what is said; how far it reaches is open, see the dispute note. Copy A also has it; the received texts do not."
+    },
+    {
+     "term": "淡",
+     "zhuyin": "ㄉㄢˋ",
+     "pinyin": "dàn",
+     "gloss": "味道淡薄。",
+     "gloss_en": "Bland, without taste."
+    },
+    {
+     "term": "呵",
+     "zhuyin": "ㄏㄜ",
+     "pinyin": "hē",
+     "gloss": "語氣詞，「啊」。王弼、河上公本作「乎」，傅奕本作「兮」。",
+     "gloss_en": "An exclamation. Usage: the Wang Bi and Heshang Gong texts have 乎, Fu Yi's 兮."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。它。指道還是道的話，見爭議說明。",
+     "gloss_en": "Variant form: 亓 → 其. It: the Way, or its words; see the dispute note."
+    },
+    {
+     "term": "无味",
+     "zhuyin": "ㄨˊ ㄨㄟˋ",
+     "pinyin": "wú wèi",
+     "gloss": "異體字：无 → 無。沒有味道。第六十三章說「味无未」（「未」借作「味」），把沒有味道當作味道。",
+     "gloss_en": "Variant form: 无 → 無. Without flavor. Usage: chapter 63 has 味无未 (未 for 味), \"for your flavor, take what has no flavor\"."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "沒有味道的是道的話，還是道本身？「曰」管到哪裡？\n道的話：王弼說「道之出言，淡然無味」。想爾注說「道之所言，反俗絕巧，于俗人中，甚無味也」。林希逸說「道之出言，道形於言也，猶曰道之爲言也」。\n道本身：河上公說「道出入於口，淡淡非如五味有酸鹹苦甘辛也」，他的本子作「出口」，說的是道經過嘴巴，像食物一樣嘗不出味道。\n「曰」只有帛書兩本有。1980年的整理本把從「淡呵」到章末都放進引號，這樣整段都是說出來的話，說的是道自己。「曰」後面也可以只到「无味」。\n本書照帛書譯出「曰」，「它」不指明是話還是道；下一句依1980年的整理本，也可以當作引文的一部分，但是譯文不加引號。",
+   "disputed_note_en": "Is it the words of the Way that have no flavor, or the Way itself? And how far does 曰 reach?\nThe words: Wang Bi says \"the words that the Way brings out are bland and without flavor\". The Xiang'er commentary: \"what the Way says goes against the common and does away with the clever, and among common people it has very little flavor\". Lin Xiyi (Song): \"道之出言 is the Way taking shape in words, as if to say 'the Way as words'\".\nThe Way itself: Heshang Gong says \"the Way goes out and in at the mouth, bland, not like the five flavors with their sour, salt, bitter, sweet and sharp\". His text has 出口: the Way passes the mouth like food and cannot be tasted.\nOnly the two silk copies have 曰. The 1980 edition puts everything from 淡呵 to the end of the chapter in quotation marks; the whole passage is then what is said, and it is said of the Way itself. What 曰 opens could also end at 无味.\nThis book translates 曰 as the silk has it and leaves open whether \"it\" is the words or the Way. With the 1980 edition the next sentence can be taken as part of what is said, but the translation sets no quotation marks."
+  },
+  {
+   "id": "laozi35-004",
+   "paragraph": 2,
+   "text": "視之，不足見也；聽之，不足聞也；用之，不可既也。",
+   "chars": [
+    {
+     "c": "視",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "足",
+     "zhuyin": "ㄗㄨˊ",
+     "pinyin": "zú"
+    },
+    {
+     "c": "見",
+     "zhuyin": "ㄐㄧㄢˋ",
+     "pinyin": "jiàn"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "聽",
+     "zhuyin": "ㄊㄧㄥ",
+     "pinyin": "tīng"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "足",
+     "zhuyin": "ㄗㄨˊ",
+     "pinyin": "zú"
+    },
+    {
+     "c": "聞",
+     "zhuyin": "ㄨㄣˊ",
+     "pinyin": "wén"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "用",
+     "zhuyin": "ㄩㄥˋ",
+     "pinyin": "yòng"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě"
+    },
+    {
+     "c": "既",
+     "zhuyin": "ㄐㄧˋ",
+     "pinyin": "jì"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "看它，不夠看；聽它，不夠聽；用它，卻不可能用完。",
+   "english": "Eyes turned to it find too little to see; ears turned to it find too little to hear; but put it to use, and there is no using it up.",
+   "notes": [
+    {
+     "term": "視、見",
+     "zhuyin": "ㄕˋ ㄐㄧㄢˋ",
+     "pinyin": "shì jiàn",
+     "gloss": "「視」是看的動作，「見」是看到。下一行的「聽」和「聞」也一樣；第十四章說「視之而弗見」。",
+     "gloss_en": "視 is to look, 見 to see; 聽 and 聞 in the next line are to listen and to hear. Usage: compare 視之而弗見 in chapter 14."
+    },
+    {
+     "term": "足",
+     "zhuyin": "ㄗㄨˊ",
+     "pinyin": "zú",
+     "gloss": "足夠、值得。別的講法見爭議說明。",
+     "gloss_en": "Enough, worth it. Usage: for another view see the dispute note."
+    },
+    {
+     "term": "既",
+     "zhuyin": "ㄐㄧˋ",
+     "pinyin": "jì",
+     "gloss": "完、盡。河上公：「既，盡也。」",
+     "gloss_en": "To use up, come to the end of. Usage: so Heshang Gong."
+    },
+    {
+     "term": "不可既",
+     "zhuyin": "ㄅㄨˋ ㄎㄜˇ ㄐㄧˋ",
+     "pinyin": "bù kě jì",
+     "gloss": "不可能用完。甲本、傅奕、想爾注本也作「不可」；王弼、河上公本作「不足既」，跟前面兩行一律。",
+     "gloss_en": "Cannot be used up. Usage: copy A and the Fu Yi and Xiang'er texts also have 不可; the Wang Bi and Heshang Gong texts have 不足既, in line with the two lines before."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「不足見」是不夠看，還是看不見？\n不夠看、不吸引人：王弼說「視之不足見，則不足以悅其目；聽之不足聞，則不足以娛其耳」，但是「用之不可窮極也」。林希逸也說「言其不足悦耳目也」。這樣是跟前面的音樂和美食相比。\n看不見：河上公說「足，得也」，道沒有形狀，不像五色「可得見也」，不像五音「可得聽聞也」。李榮也說「視雖不能見」、「聽雖不能聞」。這樣跟第十四章的「視之而弗見」一樣。\n看了、聽了卻難以實行：想爾注說「視道言，聽道誡，或不足見聞耳而難行」，能實行，幸福就沒有窮盡。這樣「之」是道的話和道的誡。\n本書依王弼，因為「足」照本字就是足夠，也跟前面的「樂與餌」相應。",
+   "disputed_note_en": "Is 不足見 \"not enough to see\", or \"cannot be seen\"?\nNot enough, nothing that attracts: Wang Bi says \"looked at, it is not enough to see, and so it is not enough to please the eye; listened to, it is not enough to hear, and so it is not enough to delight the ear\", but \"in use it cannot be exhausted\". Lin Xiyi (Song) too: \"this says that it is not enough to please ear and eye\". It is then measured against the music and the food.\nCannot be seen: Heshang Gong says \"足 is 'to get to'\": the Way has no shape and is not, like the five colors, something one \"can get to see\", nor, like the five notes, something one \"can get to hear\". Li Rong (Tang) too: \"though looked at, it cannot be seen\", \"though listened to, it cannot be heard\". This is the same as \"eyes are turned to it and do not see it\" in chapter 14.\nSeen and heard but hard to practice: the Xiang'er commentary says \"looking at the words of the Way and listening to the precepts of the Way, one may find them not worth seeing and hearing, and hard to practice\"; for those who can practice them the blessing has no end. 之 is then the words and precepts of the Way.\nThis book follows Wang Bi, because 足 as it stands is \"enough\", and because this answers to the music and cakes above.",
+   "textual_note": "視。維基文庫作「見」；1980年和2014年整理本都作「視」。帛書照片上「視」字清楚。",
+   "textual_note_en": "Reading: 視. Wikisource has 見; the 1980 and 2014 editions both have 視, which is clear on the silk photograph."
+  }
+ ],
+ "paragraph_count": 2
+}

@@ -532,6 +532,55 @@
      "title": "以道佐人主",
      "title_en": "Brier and Thorn",
      "file": "chapters/laozi-30.json"
+    },
+    {
+     "id": "laozi31",
+     "order": 31,
+     "title": "夫兵者",
+     "title_en": "By the Rites of Mourning",
+     "file": "chapters/laozi-31.json"
+    },
+    {
+     "id": "laozi32",
+     "order": 32,
+     "title": "道恆无名",
+     "title_en": "Sweet Dew",
+     "file": "chapters/laozi-32.json"
+    },
+    {
+     "id": "laozi33",
+     "order": 33,
+     "title": "知人者知也",
+     "title_en": "Dead and Not Forgotten",
+     "file": "chapters/laozi-33.json"
+    },
+    {
+     "id": "laozi34",
+     "order": 34,
+     "title": "道渢呵",
+     "title_en": "Named among the Small",
+     "file": "chapters/laozi-34.json"
+    },
+    {
+     "id": "laozi35",
+     "order": 35,
+     "title": "執大象",
+     "title_en": "Music and Cakes",
+     "file": "chapters/laozi-35.json"
+    },
+    {
+     "id": "laozi36",
+     "order": 36,
+     "title": "將欲㩉之",
+     "title_en": "Faint and Yet Clear",
+     "file": "chapters/laozi-36.json"
+    },
+    {
+     "id": "laozi37",
+     "order": 37,
+     "title": "道恆无名侯王",
+     "title_en": "Steadied with Unworked Wood",
+     "file": "chapters/laozi-37.json"
     }
    ]
   },

@@ -1,0 +1,76 @@
+# 老子・德道經 第三十七章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 道恆无名，/侯王若能守之，/萬物將自化。
+Z: ㄉㄠˋ ㄏㄥˊ ㄨˊ ㄇㄧㄥˊ ㄏㄡˊ ㄨㄤˊ ㄖㄨㄛˋ ㄋㄥˊ ㄕㄡˇ ㄓ ㄨㄢˋ ㄨˋ ㄐㄧㄤ ㄗˋ ㄏㄨㄚˋ
+B: 道永遠沒有名稱。諸侯和君王如果能守住它，萬物將會自己變化。
+E: The Way is always without a name. If lords and kings can stay by it, the ten thousand things will of themselves be changed.
+N: 恆|ㄏㄥˊ|永遠、一直。王弼、河上公、傅奕、想爾注本作「常」。|Always. Usage: the received texts have 常.
+N: 无名|ㄨˊ ㄇㄧㄥˊ|異體字：无 → 無。沒有名稱。甲本也作「无名」；王弼、河上公、傅奕、想爾注本和郭店竹簡這裡說的都是「無為」，見爭議說明。|Variant form: 无 → 無. Without a name. Usage: copy A also has 无名; the received texts and the Guodian bamboo text speak here of 無為 "doing nothing"; see the dispute note.
+N: 侯王|ㄏㄡˊ ㄨㄤˊ|諸侯和天子，泛指統治者。傅奕、想爾注本作「王侯」。|Feudal lords and kings, rulers in general. Usage: the Fu Yi and Xiang'er texts have 王侯.
+N: 守之|ㄕㄡˇ ㄓ|守住它，指道。甲本作「若守之」，沒有「能」。|To stay by it, that is, by the Way. Usage: copy A has no 能 "can".
+N: 自化|ㄗˋ ㄏㄨㄚˋ|自己變化，不用人去推動。第五十七章說「我无為而民自化」。河上公說是「自化效於己」，萬物向侯王學習。|To change of themselves, without being pushed. Usage: compare 我无為而民自化 in chapter 57. For Heshang Gong the things change by taking the rulers as their model.
+D: 第一行是「无名」，還是「無為」？
+D: 「无名」：帛書兩本都這樣寫。這樣跟第三十二章的開頭「道恆无名」、「侯王若能守之」一樣，又跟下面的「无名之樸」連得上。
+D: 「無為」：王弼、河上公、想爾注本作「道常無為而無不為」，傅奕本作「道常無為，無不為」。據2011年《郭店楚墓竹書》整理本，郭店竹簡作「道恆無為也」。王弼說「順自然也」，萬物沒有不是靠它完成的；河上公說「道以無為為常也」。第五十七章的「我无為而民自化」也把「無為」和「自化」連在一起。
+D: 1980年的整理者認為帛書兩本在這裡錯了，或者是有意改的：這幾個字跟第三十二章重複，而且「為」跟下面的「化」押韻。2014年的整理者也認為郭店竹簡的文字更早。
+D: 「而無不為」四個字，帛書兩本和郭店竹簡都沒有。不過「無為而無不為」的說法很早就有，《呂氏春秋．有度》說「虛則無為而無不為也」，《淮南子．原道》也有。
+D: 本書照帛書譯「无名」，因為兩本都這樣寫，意思也通。
+DE: Does the first line say 无名 "without a name", or 無為 "doing nothing"?
+DE: 无名: both silk copies. The opening is then the same as in chapter 32, "the Way is always without a name", "if lords and kings can stay by it", and leads on to "unworked wood that has no name" below.
+DE: 無為: the Wang Bi, Heshang Gong and Xiang'er texts have 道常無為而無不為 "the Way always does nothing, and there is nothing it does not do"; Fu Yi's has 道常無為，無不為. According to its 2011 edition, the Guodian bamboo text has 道恆無為也. Wang Bi: "this is going along with what is so of itself", and there is nothing among the ten thousand things that is not brought about by it. Heshang Gong: "the Way takes doing nothing as its constant". In chapter 57 too, "I do nothing, and the people of themselves are changed", doing nothing goes together with changing of oneself.
+DE: The 1980 editors think that both silk copies are mistaken here, or were changed on purpose: the words repeat chapter 32, and 為 rhymes with 化 below. The 2014 editors also think that the Guodian wording is older.
+DE: 而無不為 is in neither silk copy and not in the Guodian text. But the phrase "doing nothing, and nothing is not done" is early: the Lüshi chunqiu, "Having Measure", has "when one is empty one does nothing, and there is nothing that is not done", and the Huainanzi, "Tracing the Way", has it too.
+DE: This book translates the silk's 无名, because both copies have it and it makes sense.
+
+---
+T: 化而欲作，/吾將闐之~以无名之樸。
+Z: ㄏㄨㄚˋ ㄦˊ ㄩˋ ㄗㄨㄛˋ ㄨˊ ㄐㄧㄤ ㄓㄣˋ ㄓ ㄧˇ ㄨˊ ㄇㄧㄥˊ ㄓ ㄆㄨˊ
+B: 變化了，卻又想要興起，我將用沒有名稱的、未經雕琢的木頭來鎮住它。
+E: If they are changed and then want to rise up, I will steady them with unworked wood that has no name.
+N: 化|ㄏㄨㄚˋ|變化。帛書只寫一次「化」，後面加重複號「﹦」，表示再讀一次：上一句末尾的「化」，再作這一句的開頭。|To be changed. Usage: the silk writes 化 once with the repeat mark ﹦, which means that it is read again: it ends the sentence before and opens this one.
+N: 欲作|ㄩˋ ㄗㄨㄛˋ|想要興起、有所動作。司馬光：「作，動也。」起來做什麼，見爭議說明。|To want to rise up, to stir. Usage: Sima Guang (Song) explains 作 as "to move". For what it is that rises, see the dispute note.
+N: 闐|ㄓㄣˋ|通假：闐 → 鎮。壓住、使安定。讀ㄓㄣˋ，不讀ㄊㄧㄢˊ。「闐」是充滿；兩字都以「真」為聲旁。兩種整理本讀作「鎮」，王弼、河上公、傅奕、想爾注本和《淮南子．道應》的引文作「鎮」。河上公說是「鎮撫」，安定、安撫。|Loan character: 闐 → 鎮. To press down, to steady; read ㄓㄣˋ, not ㄊㄧㄢˊ. Usage: 闐 "to fill" has the same phonetic part, 真. Both modern editions read 鎮, as the received texts and the Huainanzi's quotation have. Heshang Gong: to steady and soothe.
+N: 之|ㄓ|它、它們，指萬物；「以」後面才是用來鎮住的東西。|Them, the ten thousand things. Usage: what they are steadied with comes after 以.
+N: 无|ㄨˊ|異體字：无 → 無。沒有。|Variant form: 无 → 無. To have no.
+N: 樸|ㄆㄨˊ|還沒有加工的木頭，比喻道；跟第三十二章一樣。河上公說「無名之樸，道德也」（維基文庫的本子「名」誤作「明」）。|Unworked wood, a figure for the Way, as in chapter 32. Usage: Heshang Gong explains it as the Way and its virtue.
+D: 這裡有兩個問題：「欲作」是什麼？「吾」是誰？
+D: 先說「欲作」。虛偽、邪念興起：河上公說萬物已經受了教化，「復欲作巧偽者」。想爾注說「失正變得耶」，從正變成邪。蘇轍說「始於無爲，而漸至於作，譬如嬰兒之長，人僞日起」。《淮南子．道應》講完太公教周武王怎樣使人民不爭、守住天下，就引這兩行，說的也是人民。
+D: 變化繼續發生：林希逸說「天地之間，萬化欲作之時」，說的是萬物不斷的變化，「彼自紛紛，我自安安」，不一定不好。王弼只說「作欲成也」，又說鎮住它是「不為主也」，不做它的主人。
+D: 再說「吾」。侯王自己：河上公說「吾，身也」，「侯王當身鎮撫以道德也」。
+D: 道：想爾注說「觀其將變，道便鎮制之」，王者也應當學習道這樣做。
+D: 本書照字面譯「興起」和「我」，不指明。
+DE: There are two questions. What is 欲作? And who is "I"?
+DE: First, 欲作. Falsehood and wrong thoughts arise: Heshang Gong says that the things have already been changed, and "there are those who again want to practice cunning and deceit". The Xiang'er commentary: "they lose what is right and turn to what is wrong". Su Che (Song): "it begins in doing nothing and little by little comes to action, as when a baby grows up and human falseness rises day by day". The Huainanzi, "Responses of the Way", tells how the Grand Duke taught King Wu of Zhou to keep the people from contending and so to hold all under heaven, and then quotes the two lines; it too speaks of the people.
+DE: Change goes on: Lin Xiyi (Song) says "between heaven and earth, when the ten thousand changes are about to rise". He means the unending change of things, "they go on in their bustle, and I go on at peace", and this need not be bad. Wang Bi says only "作 is wanting to come to completion", and that to steady them is "not to be their master".
+DE: Next, "I". The lord or king himself: Heshang Gong says "吾 is oneself", "lords and kings should themselves steady and soothe them by the Way and its virtue".
+DE: The Way: the Xiang'er commentary says "seeing that they are about to change, the Way steadies and controls them", and that the king should follow the Way in this.
+DE: This book translates "rise up" and "I" as they stand and does not say more.
+
+@p2
+T: 闐之~以无名之樸，/夫將不辱。/不辱以靜，/天地將自正。
+Z: ㄓㄣˋ ㄓ ㄧˇ ㄨˊ ㄇㄧㄥˊ ㄓ ㄆㄨˊ ㄈㄨˊ ㄐㄧㄤ ㄅㄨˋ ㄖㄨˋ ㄅㄨˋ ㄖㄨˋ ㄧˇ ㄐㄧㄥˋ ㄊㄧㄢ ㄉㄧˋ ㄐㄧㄤ ㄗˋ ㄓㄥˋ
+B: 用沒有名稱的、未經雕琢的木頭來鎮住它，就不會有恥辱。沒有恥辱，因而安靜，天地將會自己端正。
+E: Steady them with unworked wood that has no name, and there will be no disgrace. With no disgrace there comes stillness, and heaven and earth will of themselves be set upright.
+N: 闐之以无名之樸|ㄓㄣˋ ㄓ ㄧˇ ㄨˊ ㄇㄧㄥˊ ㄓ ㄆㄨˊ|通假：闐 → 鎮。用沒有名稱的樸來鎮住它。帛書在上一句這七個字後面各加重複號「﹦」，表示整句話再讀一次。王弼、河上公、傅奕、想爾注本只重複「無名之樸」。2014年的整理者認為帛書這樣重複，意思更好。|Loan character: 闐 → 鎮. To steady them with unworked wood that has no name. Usage: in the sentence before, the silk puts the repeat mark ﹦ after each of these seven characters, which means that the whole phrase is read again. The received texts repeat only 無名之樸. The 2014 editors think that the silk's fuller repetition gives the better sense.
+N: 无|ㄨˊ|異體字：无 → 無。沒有。|Variant form: 无 → 無. To have no.
+N: 夫|ㄈㄨˊ|語氣詞，這裡有「那就」的意味，讀ㄈㄨˊ。|A particle, here much like "then"; read ㄈㄨˊ.
+N: 不辱，不辱|ㄅㄨˋ ㄖㄨˋ ㄅㄨˋ ㄖㄨˋ|沒有恥辱、不受羞辱。帛書只寫一次「不辱」，兩個字後面各加重複號「﹦」，表示整個詞再讀一次。甲本也作「辱」；王弼、河上公本前一處作「無欲」、後一處作「不欲」，傅奕本兩處都作「不欲」，想爾注本前一處作「不欲」、後一處作「無欲」，見爭議說明。|Not to be disgraced. Usage: the silk writes 不辱 once, with the repeat mark ﹦ after each character, which means that the whole phrase is read again. Copy A also has 辱; the received texts have 無欲 or 不欲 "without desire"; see the dispute note.
+N: 以|ㄧˇ|因而、而。|And so, thereby.
+N: 靜|ㄐㄧㄥˋ|安靜、不躁動。甲本寫「情」；傅奕本作「靖」。|Stillness. Usage: copy A writes 情; Fu Yi's text has 靖.
+N: 天地|ㄊㄧㄢ ㄉㄧˋ|天和地。甲本、想爾注本也作「天地」；王弼、河上公、傅奕本作「天下」；據2011年《郭店楚墓竹書》整理本，郭店竹簡作「萬物」。|Heaven and earth. Usage: copy A and the Xiang'er text also have it; the Wang Bi, Heshang Gong and Fu Yi texts have 天下 "all under heaven", and the Guodian bamboo text 萬物 "the ten thousand things" (see the 2011 edition).
+N: 正|ㄓㄥˋ|端正、走上正道。傅奕、想爾注本也作「正」；王弼、河上公本和郭店竹簡作「定」，安定。|Upright, set right. Usage: the Fu Yi and Xiang'er texts also have 正; the Wang Bi and Heshang Gong texts and the Guodian bamboo text have 定 "settled".
+D: 這裡有兩個問題：是不「辱」還是不「欲」？說的是誰？
+D: 先說字。「不辱」：帛書兩本都這樣寫，兩種整理本都沒有說是別的字。第四十四章說「知足不辱」，可以用來說明：不受羞辱，因而安靜。據2011年《郭店楚墓竹書》整理本，郭店竹簡這裡說的是「知足」，也跟那一章相近。難處是沒有注家這樣講。
+D: 「無欲」或「不欲」：王弼、河上公、傅奕、想爾注本。王弼說「無欲競也」。欲望正好跟上面的「欲作」相應，第五十七章也說「我欲不欲而民自樸」，把不欲和樸連在一起；蘇轍說聖人連要抱住樸的念頭都沒有，才真正保全了樸。
+D: 再說是誰。人民：河上公說「侯王鎮撫以道德，民亦將不欲」。道和王者：想爾注說「道性于俗間都無所欲，王者亦當法之」。用樸的人自己：蘇轍說「聖人中無抱樸之念，外無抱樸之迹」，林希逸說「不」字「又有勿字意，用功處也」，是要人自己下工夫不去欲求。
+D: 本書照帛書譯「辱」；是誰不受辱，原文沒有說，譯文也不指明。
+DE: There are two questions. Is it not being "disgraced" (辱) or not "desiring" (欲)? And of whom is it said?
+DE: First, the word. 不辱: both silk copies, and neither modern edition says that it stands for another word. Chapter 44 has 知足不辱 "whoever knows what is enough is not shamed", which can explain it: no disgrace, and so stillness. According to its 2011 edition, the Guodian bamboo text speaks here of 知足 "knowing what is enough", which also comes near that chapter. The difficulty is that no commentator explains it so.
+DE: 無欲 or 不欲: the Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts. Wang Bi: "no desire to compete". Desire answers to "want to rise up" above, and chapter 57 also joins not wanting with the unworked wood: "what I want is not to want, and the people of themselves are plain as unworked wood". Su Che (Song) says that only when the sage does not even think of holding on to the unworked wood is it kept whole.
+DE: Next, of whom. The people: Heshang Gong says "when lords and kings steady and soothe them by the Way and its virtue, the people too will not desire". The Way and the king: the Xiang'er commentary says "the nature of the Way is to desire nothing in the common world, and the king too should take it as model". The one who uses the unworked wood: Su Che says "the sage has within no thought of holding the unworked wood, and without no trace of holding it"; Lin Xiyi (Song) says that the 不 "has also the sense of 'do not'; this is the place to work at it": one is to practice not desiring.
+DE: This book translates the silk's 辱. Who it is that is not disgraced the text does not say, and neither does the translation.
+C: 帛書到這裡，整部書就結束了：乙本把德經放在前面、道經放在後面。這一句後面，抄寫的人寫了篇名「道」和字數「二千四百廿六」，就是2426字。
+CE: With this the silk's whole book ends, for copy B puts the part on virtue first and the part on the Way second. After this sentence the scribe wrote the title, 道 "The Way", and the count of its characters: 2,426.

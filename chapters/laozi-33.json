@@ -1,0 +1,521 @@
+{
+ "id": "laozi33",
+ "order": 33,
+ "section": "道經",
+ "title": "知人者知也",
+ "title_full": "知人者知也（今本第三十三章）",
+ "title_en": "Dead and Not Forgotten",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）、1980年文物出版社《馬王堆漢墓帛書〔壹〕》和2014年中華書局《長沙馬王堆漢墓簡帛集成》逐字對校，有疑問時再看圖版照片。以甲本及想爾注本、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（知、朕、亓等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。本章沒有補字。最後一句，帛書兩本都作「死而不忘」（甲本沒有「而」），通行本作「死而不亡」，本書照帛書，不改。",
+  "commentary": "河上公《老子章句》、王弼《老子注》、《老子想爾注》，傅奕《道德經古本篇》供校勘，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。《韓非子．喻老》、司馬光《道德真經論》：維基文庫。李榮《道德真經註》、蘇轍《道德真經註》、林希逸《道德真經口義》：漢籍リポジトリ。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2027-01-01"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi33-001",
+   "paragraph": 1,
+   "text": "知人者，知也；自知，明也。",
+   "chars": [
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì",
+     "lo": [
+      [
+       "古今字",
+       "智"
+      ]
+     ]
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "自",
+     "zhuyin": "ㄗˋ",
+     "pinyin": "zì"
+    },
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "明",
+     "zhuyin": "ㄇㄧㄥˊ",
+     "pinyin": "míng"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "了解別人的人，是聰明；了解自己，是看得明白。",
+   "english": "One who knows other people is clever; to know oneself is to see clearly.",
+   "notes": [
+    {
+     "term": "知",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì",
+     "gloss": "古今字：知 → 智。聰明、智慧；只有「知也」的「知」是這個意思，讀ㄓˋ。「知人」、「自知」的「知」是了解，讀ㄓ。「智」是從「知」分出來的字。甲本也寫「知」；王弼、河上公、傅奕、想爾注本作「智」。",
+     "gloss_en": "Older form: 知 → 智. Clever, wise: only the 知 in 知也, read ㄓˋ. The other two are \"to know, understand\", read ㄓ. Usage: 智 split off from 知. Copy A also has 知; the received texts have 智."
+    },
+    {
+     "term": "者……也",
+     "zhuyin": "ㄓㄜˇ ㄧㄝˇ",
+     "pinyin": "zhě yě",
+     "gloss": "「……的人，是……」，用來判斷。這一章每行都是這個句式，只有「自知」後面沒有「者」，甲本也沒有；王弼、河上公、傅奕本作「自知者」。王弼、河上公本沒有「也」。",
+     "gloss_en": "\"One who … is …\". Usage: every line of the chapter has this pattern; only 自知 has no 者, in copy A too, while the received texts have 自知者. The Wang Bi and Heshang Gong texts have no 也."
+    },
+    {
+     "term": "自",
+     "zhuyin": "ㄗˋ",
+     "pinyin": "zì",
+     "gloss": "自己對自己，放在動詞前面：「自知」是了解自己。",
+     "gloss_en": "Oneself. Usage: before the verb, as its object: 自知 is \"to know oneself\"."
+    },
+    {
+     "term": "明",
+     "zhuyin": "ㄇㄧㄥˊ",
+     "pinyin": "míng",
+     "gloss": "看得清楚、明白。河上公說是「反聽無聲，內視無形」，往自己裡面看。第十六章也說「知常，明也」。",
+     "gloss_en": "Clear sight. Usage: Heshang Gong: a looking and listening turned inward. Chapter 16 has 知常，明也."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "王弼說「知人者，智而已矣，未若自知者超智之上也」，了解自己在聰明之上。《韓非子．喻老》講杜子勸楚莊王不要攻打越國：人的聰明像眼睛，「能見百步之外而不能自見其睫」，看不到自己的睫毛，所以困難「不在見人，在自見」，然後引「自見之謂明」。文字跟這一行不完全一樣，意思相近。想爾注更進一步，認為評論別人的善惡「不合道德」，應當只反省自己。",
+   "commentary_en": "Wang Bi says \"one who knows others is clever and no more; that does not come up to one who knows himself, who goes beyond cleverness\". The Han Feizi, \"Illustrating Laozi\", tells how Duzi talked King Zhuang of Chu out of attacking Yue: cleverness is like the eye, which \"can see beyond a hundred paces and cannot see its own lashes\"; what is hard \"is not seeing others but seeing oneself\". Then it quotes 自見之謂明, \"to see oneself is what is called clear\": not quite the words of this line, but near in sense. The Xiang'er commentary goes further: judging whether others are good or bad \"does not agree with the Way and its virtue\", and one should only examine oneself."
+  },
+  {
+   "id": "laozi33-002",
+   "paragraph": 1,
+   "text": "朕人者，有力也；自朕者，強也。",
+   "chars": [
+    {
+     "c": "朕",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng",
+     "lo": [
+      [
+       "通假",
+       "勝"
+      ]
+     ]
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "力",
+     "zhuyin": "ㄌㄧˋ",
+     "pinyin": "lì"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "自",
+     "zhuyin": "ㄗˋ",
+     "pinyin": "zì"
+    },
+    {
+     "c": "朕",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng",
+     "lo": [
+      [
+       "通假",
+       "勝"
+      ]
+     ]
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "強",
+     "zhuyin": "ㄑㄧㄤˊ",
+     "pinyin": "qiáng"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "勝過別人的人，是有力氣；勝過自己的人，是強。",
+   "english": "One who gets the better of other people has force; one who gets the better of oneself is strong.",
+   "notes": [
+    {
+     "term": "朕",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng",
+     "gloss": "通假：朕 → 勝。勝過；兩個都是。讀ㄕㄥˋ，不讀ㄓㄣˋ。《說文》「勝」是「从力朕聲」，聲旁就是「朕」。甲本和王弼、河上公、傅奕、想爾注本作「勝」。",
+     "gloss_en": "Loan character: 朕 → 勝. To get the better of; both times. Read ㄕㄥˋ, not ㄓㄣˋ. Usage: 朕 \"I\" is the phonetic part of 勝, which copy A and the received texts have."
+    },
+    {
+     "term": "力",
+     "zhuyin": "ㄌㄧˋ",
+     "pinyin": "lì",
+     "gloss": "力氣、威力。河上公：「不過以威力也。」",
+     "gloss_en": "Force. Usage: so Heshang Gong."
+    },
+    {
+     "term": "自朕",
+     "zhuyin": "ㄗˋ ㄕㄥˋ",
+     "pinyin": "zì shèng",
+     "gloss": "勝過自己。河上公說是「自勝己情欲」，勝過自己的情感和欲望。",
+     "gloss_en": "To get the better of oneself. Usage: for Heshang Gong, of one's own feelings and desires."
+    },
+    {
+     "term": "強",
+     "zhuyin": "ㄑㄧㄤˊ",
+     "pinyin": "qiáng",
+     "gloss": "強，這裡是稱讚的話，跟單單有力氣不同。第五十二章說「守柔曰強」。",
+     "gloss_en": "Strong; a word of praise here, more than having force. Usage: compare 守柔曰強 in chapter 52."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "《韓非子．喻老》講子夏的故事：他看見先王的道義就喜愛，出門看見富貴的快樂又喜愛，兩邊在胸中交戰，人就瘦了；後來道義勝了，人就胖起來。「是以志之難也，不在勝人，在自勝也。故曰：『自勝之謂強。』」",
+   "commentary_en": "The Han Feizi, \"Illustrating Laozi\", tells a story of Zixia: he saw the rightness of the former kings and loved it, went out and saw the pleasures of wealth and rank and loved them too; the two fought in his breast, and he grew thin. When rightness won, he grew fat. \"And so what is hard for the will is not to get the better of others but to get the better of oneself. Hence it is said: 'To get the better of oneself is what is called strong.'\""
+  },
+  {
+   "id": "laozi33-003",
+   "paragraph": 1,
+   "text": "知足者，富也；強行者，有志也。",
+   "chars": [
+    {
+     "c": "知",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "足",
+     "zhuyin": "ㄗㄨˊ",
+     "pinyin": "zú"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "富",
+     "zhuyin": "ㄈㄨˋ",
+     "pinyin": "fù"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "強",
+     "zhuyin": "ㄑㄧㄤˇ",
+     "pinyin": "qiǎng"
+    },
+    {
+     "c": "行",
+     "zhuyin": "ㄒㄧㄥˊ",
+     "pinyin": "xíng"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 1
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "志",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "知道滿足的人，是富有的；努力去做的人，是有志向的。",
+   "english": "One who knows what is enough is rich; one who goes on with effort has something the heart is set on.",
+   "notes": [
+    {
+     "term": "知足",
+     "zhuyin": "ㄓ ㄗㄨˊ",
+     "pinyin": "zhī zú",
+     "gloss": "知道滿足、知道什麼是夠了。第四十四、四十六章也說「知足」。王弼：「知足自不失，故富也。」",
+     "gloss_en": "To know what is enough. Usage: as in chapters 44 and 46. Wang Bi: knowing what is enough one does not lose it, and so is rich."
+    },
+    {
+     "term": "強行",
+     "zhuyin": "ㄑㄧㄤˇ ㄒㄧㄥˊ",
+     "pinyin": "qiǎng xíng",
+     "gloss": "努力實行。「強」是勉力、盡力，讀ㄑㄧㄤˇ；這裡不是「硬來」的意思。王弼說是「勤能行之」，勤奮去做。別的講法見爭議說明。",
+     "gloss_en": "To carry on with effort. Usage: 強 is \"to exert oneself\", read ㄑㄧㄤˇ; not the modern \"to force through\". So Wang Bi: to be diligent and able to do it. For other views see the dispute note."
+    },
+    {
+     "term": "志",
+     "zhuyin": "ㄓˋ",
+     "pinyin": "zhì",
+     "gloss": "志向、心意所在。",
+     "gloss_en": "What the heart is set on; will, purpose."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這裡有兩個問題：「強行」是怎樣的做法？「有志」是什麼意思？\n先說「強行」。努力實行：王弼說「勤能行之」，河上公說「人能強力行善」，李榮說「飾躬勵己，强行信道彌篤」。這樣「強」是盡力，讀ㄑㄧㄤˇ。\n自己強健，不停地前進：蘇轍說「不與物爭而自强不息」。林希逸說志向勝過血氣，「則其强也不弱」。這樣「強」跟上一行的「強」是同一個意思，讀ㄑㄧㄤˊ。根據是兩行緊接在一起，用的是同一個字。\n再說「有志」。王弼說「其志必獲」，努力的人一定會實現志願。河上公說「則為有意於道，道亦有意於人」，心向著道，道也向著他。想爾注說成仙的人得到道，「但志耳，非有伎巧也」，靠的是志向，不是技巧。蘇轍說「物莫能奪其志也」，沒有什麼能奪走他的志向。\n本書「強行」依王弼、河上公；「志」照字面譯，不說是向著什麼。",
+   "disputed_note_en": "There are two questions. What kind of action is 強行? And what does 有志 mean?\nFirst, 強行. To carry on with effort: Wang Bi says \"diligent and able to do it\", Heshang Gong \"people who are able to do good with all their strength\", Li Rong (Tang) \"to order oneself and spur oneself on, to act with effort and trust the Way more and more firmly\". 強 is then \"to exert oneself\", ㄑㄧㄤˇ.\nTo be strong in oneself and never stop: Su Che (Song) says \"not contending with things, and strong of oneself without rest\". Lin Xiyi (Song) says that when the will gets the better of the blood and breath, \"that strength is not weak\". 強 then has the same sense as in the line above, ㄑㄧㄤˊ. The grounds are that the two lines stand side by side and use the same word.\nNext, 有志. Wang Bi says \"what they have set their heart on is sure to be gained\". Heshang Gong: \"this is to have a mind toward the Way, and the Way has a mind toward them too\". The Xiang'er commentary says that the immortals gained the Way \"only by will; they had no special skill\". Su Che: \"nothing can take their will from them\".\nThis book follows Wang Bi and Heshang Gong on 強行; 志 is translated as it stands, without saying what the heart is set on."
+  },
+  {
+   "id": "laozi33-004",
+   "paragraph": 1,
+   "text": "不失亓所者，久也；死而不忘者，壽也。",
+   "chars": [
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "失",
+     "zhuyin": "ㄕ",
+     "pinyin": "shī"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "所",
+     "zhuyin": "ㄙㄨㄛˇ",
+     "pinyin": "suǒ"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 2
+    },
+    {
+     "c": "久",
+     "zhuyin": "ㄐㄧㄡˇ",
+     "pinyin": "jiǔ"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "；",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "死",
+     "zhuyin": "ㄙˇ",
+     "pinyin": "sǐ"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "忘",
+     "zhuyin": "ㄨㄤˋ",
+     "pinyin": "wàng"
+    },
+    {
+     "c": "者",
+     "zhuyin": "ㄓㄜˇ",
+     "pinyin": "zhě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half",
+     "col": 2
+    },
+    {
+     "c": "壽",
+     "zhuyin": "ㄕㄡˋ",
+     "pinyin": "shòu"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "不失去自己所在之處的人，是長久的；死了而不被忘記的人，是長壽的。",
+   "english": "One who does not lose the place that is one's own lasts long; one who is dead and yet not forgotten has long life.",
+   "notes": [
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。自己的。",
+     "gloss_en": "Variant form: 亓 → 其. One's own."
+    },
+    {
+     "term": "所",
+     "zhuyin": "ㄙㄨㄛˇ",
+     "pinyin": "suǒ",
+     "gloss": "所在的地方、應在的位置。是什麼位置，見爭議說明。",
+     "gloss_en": "Place, where one belongs. Usage: what kind of place is disputed; see the note."
+    },
+    {
+     "term": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér",
+     "gloss": "卻。甲本沒有這個字；王弼、河上公、傅奕、想爾注本也有。",
+     "gloss_en": "And yet. Usage: copy A does not have it; the received texts do."
+    },
+    {
+     "term": "忘",
+     "zhuyin": "ㄨㄤˋ",
+     "pinyin": "wàng",
+     "gloss": "忘記；「不忘」這裡是不被人忘記。甲本也作「忘」；王弼、河上公、傅奕、想爾注本作「亡」，意思很不同，見爭議說明。",
+     "gloss_en": "To forget; 不忘 is here \"not to be forgotten\". Usage: copy A also has 忘; the received texts have 亡 \"to perish\", a very different sense. See the dispute note."
+    },
+    {
+     "term": "壽",
+     "zhuyin": "ㄕㄡˋ",
+     "pinyin": "shòu",
+     "gloss": "長壽。《說文》：「壽：久也。」",
+     "gloss_en": "Long life."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這裡有兩個問題：「所」是什麼？死了而不「忘」，還是不「亡」？\n先說「所」。王弼說是適合自己的位置：「以明自察，量力而行，不失其所」。河上公說是從天得到的精氣。想爾注說是各人的本分，「各自守道為務」；又記了一種講法，是身體裡的五行各安其位。林希逸說是「得其所安」。蘇轍說是「心未嘗失」。\n再說「忘」。帛書兩本都作「忘」。照字面，人死了還被記得，這就是長壽。兩種整理本都照印「忘」，沒有注明是別的字。難處是沒有注家這樣講。\n作「亡」，不消滅：王弼、河上公、傅奕、想爾注本。王弼說「雖死而以為生之道不亡，乃得全其壽，身沒而道猶存」。司馬光也說「身沒道存」。想爾注說道人「避世託死，遇太陰中，復生去為不亡」，是死後重生。蘇轍說「其性湛然不亡」。河上公的本子也是「亡」，注卻說「目不妄視，耳不妄聽，口不妄言，則無怨惡於天下，故長壽」，像是當作「妄」來講。\n這兩個字的寫法不能決定：教育部辭典裡「亡」有一義通「忘」，「忘」也有「遺失、喪失」一義。所以帛書的「忘」也可能是「亡」，傳世本的「亡」也可能是「忘」。\n本書「所」照字面譯；「忘」照帛書譯作忘記，因為兩本都這樣寫，也講得通。在這一點上，本書跟所有傳世本和早期注家不同。",
+   "disputed_note_en": "There are two questions. What is 所, the place? And is one dead and yet not \"forgotten\", or dead and yet not \"gone\"?\nFirst, 所. For Wang Bi it is the position that suits one: \"to examine oneself by clear sight, to act by the measure of one's strength, and not to lose one's place\". For Heshang Gong it is the vital breath received from heaven. For the Xiang'er commentary it is each person's station, where \"each makes it a task to keep to the Way\"; it also records another view, the five agents in the body, each at rest in its place. Lin Xiyi (Song): \"to have where one is at rest\". Su Che (Song): \"the heart has never been lost\".\nNext, 忘. Both silk copies have 忘 \"to forget\". As it stands, to be dead and still remembered is long life. Both modern editions print 忘 and do not mark it as another word. The difficulty is that no commentator explains it so.\n亡 \"to perish\": the Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts. Wang Bi: \"though they die, the Way by which they lived does not perish, and so their long life is whole; the body is gone and the Way is still there\". Sima Guang (Song) too: \"the body is gone, the Way remains\". The Xiang'er commentary says that people of the Way \"withdraw from the world under the guise of death, pass through the Great Yin, and live again: this is not to perish\", a rebirth after death. Su Che: \"one's nature is clear and does not perish\". Heshang Gong's text also has 亡, but he comments \"the eyes do not look wildly, the ears do not listen wildly, the mouth does not speak wildly, and so there is no resentment in the world, and one lives long\", as if the word were 妄 \"wildly\".\nThe spelling does not decide. In the modern dictionary one sense of 亡 is \"to forget\", the same as 忘, and 忘 in turn can mean \"to lose\". So the silk's 忘 may be 亡, and the 亡 of the received texts may be 忘.\nThis book translates 所 as it stands. It translates 忘 as \"forgotten\", as the silk has it, because both copies write it and it makes sense. On this point it differs from all the received texts and the early commentators."
+  }
+ ],
+ "paragraph_count": 1
+}

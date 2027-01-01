@@ -1,0 +1,116 @@
+# 老子・德道經 第三十一章（馬王堆帛書乙本） authoring source. Built by build.py.
+# Format: see laozi-38.txt.
+---
+
+@p1
+T: 夫兵者，~不祥之器也。/物或亞〔之，/故有欲者弗居〕。
+Z: ㄈㄨˊ ㄅㄧㄥ ㄓㄜˇ ㄅㄨˋ ㄒㄧㄤˊ ㄓ ㄑㄧˋ ㄧㄝˇ ㄨˋ ㄏㄨㄛˋ ㄨˋ ㄓ ㄍㄨˋ ㄧㄡˇ ㄩˋ ㄓㄜˇ ㄈㄨˊ ㄐㄩ
+B: 兵器，是不吉祥的器具。萬物當中有的厭惡它，所以有欲望的人不停留在那裡。
+E: Weapons are tools of ill omen. Among all beings there are some who hate them, and so one who has desires does not stay there.
+N: 之，故有欲者弗居|ㄓ ㄍㄨˋ ㄧㄡˇ ㄩˋ ㄓㄜˇ ㄈㄨˊ ㄐㄩ|補字：據甲本。「之」指兵器；「弗居」是不停留、不處在那裡。同樣的話也在第二十四章，那裡乙本是完整的。王弼、河上公、傅奕本作「故有道者不處」。|Supplied from: silk copy A. 之 is the weapons; 弗居 is not to stay there. Usage: the same words stand in chapter 24, where copy B is whole. The Wang Bi, Heshang Gong and Fu Yi texts have 故有道者不處, "one who has the Way".
+N: 夫|ㄈㄨˊ|放在句首，引起下文，讀ㄈㄨˊ。|Opening particle, "now"; read ㄈㄨˊ.
+N: 兵|ㄅㄧㄥ|兵器，也可以指用兵打仗。後面說「器」，所以譯作兵器。王弼、河上公、想爾注本作「佳兵」，傅奕本作「美兵」；帛書兩本都只有「兵」。|Weapons; the word can also mean warfare. Usage: because 器 "tool" follows, it is translated as weapons. The Wang Bi, Heshang Gong and Xiang'er texts have 佳兵 and Fu Yi's 美兵, "fine weapons"; both silk copies have 兵 alone.
+N: 祥|ㄒㄧㄤˊ|吉祥。河上公：「祥，善也。」|Of good omen. Usage: Heshang Gong explains it as "good".
+N: 物或|ㄨˋ ㄏㄨㄛˋ|萬物當中有的；「物」也包括人。河上公說「萬物無有不惡之者」，說得更重。|Some among all beings, people included. Usage: Heshang Gong puts it more strongly: there are none that do not hate them.
+N: 亞|ㄨˋ|通假：亞 → 惡。厭惡。讀ㄨˋ，不讀ㄧㄚˋ。「惡」以「亞」為聲旁，第二十四章也這樣寫。兩種整理本這樣讀；甲本和王弼、河上公、傅奕本作「惡」，陸德明音「烏路反」。|Loan character: 亞 → 惡. To hate; read ㄨˋ, not ㄧㄚˋ. Usage: 亞 is the phonetic part of 惡; chapter 24 has the same spelling. Both modern editions read it so; copy A and the Wang Bi, Heshang Gong and Fu Yi texts have 惡.
+D: 是「有欲者」還是「有道者」不停留？第二十四章有同樣的問題。
+D: 作「有欲者」：甲本；乙本這裡殘缺，但是第二十四章同樣的話也作「有欲者」。照字面，連有欲望的人也不停留在那裡。難處是，《老子》別的地方說到欲望，多半是要人減少，這裡卻拿有欲望的人來作例子。
+D: 作「有道者」：王弼、河上公、傅奕本；想爾注引的是「有道不處」，注說「有道者不處之」。河上公說「有道之人不處其國」，李榮說「有道之主不處好兵也」，蘇轍說「以之濟難而不以爲常，是謂不處」。下一句接著說「君子」，跟「有道者」接得很順。
+D: 本書照帛書的「有欲者」譯，跟第二十四章一樣。
+DE: Is it "one who has desires" or "one who has the Way" who does not stay there? Chapter 24 has the same question.
+DE: "One who has desires" (有欲者): copy A. Copy B is lost here, but has 有欲者 in the same words in chapter 24. By the words, even those with desires do not stay there. The difficulty is that elsewhere the Laozi mostly wants desires to be made fewer, while here someone with desires is the example.
+DE: "One who has the Way" (有道者): the Wang Bi, Heshang Gong and Fu Yi texts; the Xiang'er commentary quotes 有道不處 and explains "those who have the Way do not stay with it". Heshang Gong: "people who have the Way do not stay in such a state". Li Rong (Tang): "a lord who has the Way does not stay with a love of arms". Su Che (Song): "to get through danger with them and not make them the usual thing: that is called not staying". The next sentence goes on to speak of the gentleman, and this follows smoothly on "one who has the Way".
+DE: This book translates the silk's 有欲者, as in chapter 24.
+
+---
+T: 〔君〕子居則貴左，~用兵則貴右。/故兵者，~非君子之器。
+Z: ㄐㄩㄣ ㄗˇ ㄐㄩ ㄗㄜˊ ㄍㄨㄟˋ ㄗㄨㄛˇ ㄩㄥˋ ㄅㄧㄥ ㄗㄜˊ ㄍㄨㄟˋ ㄧㄡˋ ㄍㄨˋ ㄅㄧㄥ ㄓㄜˇ ㄈㄟ ㄐㄩㄣ ㄗˇ ㄓ ㄑㄧˋ
+B: 君子平時在家，把左邊當作尊位；用兵的時候，就把右邊當作尊位。所以兵器不是君子的器具。
+E: At home the gentleman gives the place of honor to the left; when he uses arms, to the right. So weapons are not the gentleman's tools.
+N: 君|ㄐㄩㄣ|補字：據甲本。「君子」是有地位、有德行的人。|Supplied from: silk copy A. 君子 is the gentleman, a man of rank and good conduct.
+N: 居|ㄐㄩ|平時居家，跟後面的「用兵」相對。|To be at home, in ordinary life; set against 用兵 "to use arms".
+N: 貴|ㄍㄨㄟˋ|看重、當作尊位，動詞。|To honor, give the place of honor to; a verb.
+N: 左、右|ㄗㄨㄛˇ ㄧㄡˋ|左邊、右邊。河上公說左是「貴柔弱」，右是「貴剛強」；第五句又說左是「生位」。|Left and right. Usage: for Heshang Gong the left stands for the soft and weak and for life, the right for the hard and strong.
+N: 非君子之器|ㄈㄟ ㄐㄩㄣ ㄗˇ ㄓ ㄑㄧˋ|不是君子用的器具。甲本後面多一個「也」。王弼、河上公、傅奕本先說「兵者不祥之器」，再說「非君子之器」，次序跟帛書相反。|Not a tool for a gentleman. Usage: copy A adds 也. The Wang Bi, Heshang Gong and Fu Yi texts have "tools of ill omen" first and then "not the gentleman's tools", the other way round from the silk.
+C: 河上公從左右相反看出道理：「此言兵道與君子之道反，所貴者異也。」李榮說平時「以左爲重」，用兵「以右爲貴」，因為用兵以殺為主。
+CE: Heshang Gong finds the point in the change of sides: "this says that the way of arms and the way of the gentleman are opposed; what they honor is different". Li Rong (Tang) says that ordinary life gives weight to the left, and war to the right, because war is about killing.
+
+---
+T: 兵者，~不祥〔之〕器也，/不得已而用之，/銛𢤱為上。
+Z: ㄅㄧㄥ ㄓㄜˇ ㄅㄨˋ ㄒㄧㄤˊ ㄓ ㄑㄧˋ ㄧㄝˇ ㄅㄨˋ ㄉㄜˊ ㄧˇ ㄦˊ ㄩㄥˋ ㄓ ㄒㄧㄢ ㄍㄨㄥ ㄨㄟˊ ㄕㄤˋ
+B: 兵器是不吉祥的器具，沒有別的辦法才使用它，以鋒利堅實的為最好。
+E: Weapons are tools of ill omen, to be used only when there is no choice; those that are keen and solid are best.
+N: 之|ㄓ|補字：據甲本。「的」。|Supplied from: silk copy A. Joins "ill-omened" to "tools".
+N: 不得已|ㄅㄨˋ ㄉㄜˊ ㄧˇ|沒有別的辦法。「已」是停止：想停也停不了。河上公說是遇到禍亂，「乃用之以自守」，用來自衛。|To have no choice. Usage: 已 is "to stop": one cannot leave off. Heshang Gong thinks of using arms in self-defense in times of disorder.
+N: 銛|ㄒㄧㄢ|鋒利。教育部有「鋒利、銳利」一義；《說文》說是「鍤屬」，一種挖土的工具。傳世各本這個位置是「恬」，見爭議說明。|Sharp, keen. Usage: so the modern dictionary; the Shuowen explains it as a kind of spade. The received texts have 恬 here; see the dispute note.
+N: 𢤱|ㄍㄨㄥ|或通假：𢤱 → 功。堅實、做得牢固。讀ㄍㄨㄥ。教育部辭典沒有「𢤱」，它以「龍」為聲旁。2014年的整理者依現代學者裘錫圭，把這兩個字讀作「銛功」；1980年的整理者讀作「恬淡」，見爭議說明。|Possible loan: 𢤱 → 功. Solid, well made; read ㄍㄨㄥ. Usage: 𢤱 is not in the dictionary; its phonetic part is 龍. The 2014 edition follows the modern scholar Qiu Xigui in reading the two characters as 銛功; the 1980 edition reads 恬淡 "calm". See the dispute note.
+N: 為上|ㄨㄟˊ ㄕㄤˋ|是最好的。|Is best.
+D: 「銛𢤱」說的是兵器鋒利堅實，還是用兵的人心境恬淡？
+D: 恬淡：王弼、河上公、想爾注本作「恬淡」，傅奕本作「恬憺」，1980年的整理者也這樣讀帛書。河上公說「不貪土地，利人財寶」，想爾注說「道人恬淡，不美兵也」，李榮說「恬淡，靜也」，林希逸說「即是不得已之意也」。根據是傳世各本都這樣寫，河上公和想爾注都這樣講；「銛」和「恬」都有「舌」這個部件；《莊子．天道》也有「虛靜恬淡」。難處是帛書寫的是另外的字。
+D: 鋒利堅實：2014年的整理者指出第二個字以「龍」為聲旁，跟「淡」的聲音不合。據2011年《郭店楚墓竹書》整理本，郭店竹簡這裡是「銛」和一個以「龔」為聲旁的字。裘錫圭讀作「銛功」：兵器要鋒利、堅實，不要華美，所以下面接著說「勿美也」。2014年的整理者贊成，認為「恬淡」是後來改的；帛書出土以前，勞健也猜過「銛銳」。難處是沒有古代注家這樣講，教育部辭典的「功」也沒有「堅實」一義；2011年的整理本沒有決定取哪一種。
+D: 本書依裘錫圭和2014年的整理者，因為這樣照「銛」的本字講，也合第二個字的聲旁；在這裡本書跟王弼本、河上公和想爾注不同。
+DE: Does 銛𢤱 speak of weapons that are sharp and solid, or of a calm mind in the one who uses them?
+DE: Calm: the Wang Bi, Heshang Gong and Xiang'er texts have 恬淡, Fu Yi's 恬憺, and the 1980 editors read the silk so too. Heshang Gong: "not greedy for land, and not profiting from people's treasure". The Xiang'er commentary: "people of the Way are calm and do not admire arms". Li Rong (Tang): "恬淡 is stillness". Lin Xiyi (Song): it "is just the sense of having no choice". The grounds are that all the received texts write it, and Heshang Gong and the Xiang'er commentary both explain it so; that 銛 and 恬 share the part 舌; and that the Zhuangzi, "The Way of Heaven", also has 虛靜恬淡 "empty, still and calm". The difficulty is that the silk writes other characters.
+DE: Sharp and solid: the 2014 editors point out that the second character has 龍 as its phonetic part, which does not fit the sound of 淡. According to its 2011 edition, the Guodian bamboo text has 銛 and a character with the phonetic part 龔. Qiu Xigui reads 銛功: weapons should be sharp and solid, not beautiful, and so "do not make them beautiful" follows. The 2014 editors agree, and think that 恬淡 is a later change. Before the silk was found, Lao Jian had already guessed 銛銳 "sharp and keen". The difficulty is that no ancient commentator says this, and that the modern dictionary does not list "solid" under 功; the 2011 edition leaves the matter open.
+DE: This book follows Qiu Xigui and the 2014 editors, because 銛 can then be taken as written and the phonetic part of the second character fits. Here it departs from the Wang Bi text, Heshang Gong and the Xiang'er commentary.
+K: 𢤱。維基文庫作「龍」；1980年和2014年整理本都作「𢤱」（「忄」和「龍」）。帛書照片上這個字有破損，只看得出左邊有一直筆。今從兩種整理本。
+KE: Reading: 𢤱. Wikisource has 龍; the 1980 and 2014 editions both have 𢤱, written with 忄 "heart" and 龍. On the silk photograph the character is damaged, and only an upright stroke on its left can be made out. We follow the two editions.
+
+---
+T: 勿美也！/若美之，~是樂殺人也。/夫樂殺人，/不可以得志~於天下矣。
+Z: ㄨˋ ㄇㄟˇ ㄧㄝˇ ㄖㄨㄛˋ ㄇㄟˇ ㄓ ㄕˋ ㄌㄜˋ ㄕㄚ ㄖㄣˊ ㄧㄝˇ ㄈㄨˊ ㄌㄜˋ ㄕㄚ ㄖㄣˊ ㄅㄨˋ ㄎㄜˇ ㄧˇ ㄉㄜˊ ㄓˋ ㄩˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄧˇ
+B: 不要把兵器做得華美！如果把它做得華美，這就是以殺人為樂。以殺人為樂的人，是不能在天下實現志願的。
+E: Do not make them beautiful! To make them beautiful is to take joy in killing people; and whoever takes joy in killing people can never, in all under heaven, reach what the heart is set on.
+N: 勿|ㄨˋ|不要。甲本也作「勿」；據2011年《郭店楚墓竹書》整理本，郭店竹簡作「弗」。|Do not. Usage: copy A also has 勿; the Guodian bamboo text has 弗 (see the 2011 edition).
+N: 美|ㄇㄟˇ|動詞：使……美，做得華美；兩個都是。也可以是「認為……美」，見爭議說明。|A verb: to make beautiful; both times. It can also be "to think fine"; see the dispute note.
+N: 若|ㄖㄨㄛˋ|如果。|If.
+N: 是|ㄕˋ|這，指上面說的做法。|This, pointing back to what was just said.
+N: 樂|ㄌㄜˋ|以……為樂；兩個都是。陸德明先音「五教反」，讀ㄧㄠˋ，是喜好；又「音洛」，讀ㄌㄜˋ。本書讀ㄌㄜˋ，意思相近。|To take joy in; both times. Usage: Lu Deming gives ㄧㄠˋ "to be fond of" first and ㄌㄜˋ second; the sense is much the same.
+N: 得志|ㄉㄜˊ ㄓˋ|實現自己的志願。河上公說的是「為人君而樂殺人者」，說的是君主。|To attain what one's heart is set on. Usage: Heshang Gong takes it of a ruler.
+D: 不要「美」什麼：兵器，還是勝利和戰爭？
+D: 兵器：這跟上一句的講法連在一起。照2014年的整理者，兵器鋒利堅實就好，不要做得華美。根據是帛書兩本的「勿美」緊接在說兵器的話後面，中間沒有「勝」字。難處是沒有古代注家這樣講。
+D: 勝利：王弼、河上公本作「勝而不美」，多了「勝」字。河上公說「雖得勝而不以為利己也」，又說「美得勝者，是為喜樂殺人者也」。這樣跟「樂殺人」連得很緊，因為打勝就是殺了很多人。
+D: 用兵：想爾注、傅奕本作「故不美」，也沒有「勝」字。想爾注說「道人恬淡，不美兵也」，又說「明樂兵樂煞不可也」。李榮說「不好用兵，不以爲美也」，林希逸說「不美者，言用兵不是好事也」。
+D: 本書譯作不要把兵器做得華美，因為上一句取了「銛功」；如果上一句讀「恬淡」，這裡就是不讚美用兵。
+DE: What is not to be 美: the weapons, or victory and war?
+DE: The weapons: this goes with the reading of the sentence before. For the 2014 editors, it is enough that weapons are sharp and solid; they should not be made beautiful. The grounds are that in both silk copies 勿美 comes straight after the words about weapons, with no 勝 "victory" in between. The difficulty is that no ancient commentator says this.
+DE: Victory: the Wang Bi and Heshang Gong texts have 勝而不美 "win and do not think it fine", with 勝 added. Heshang Gong: "though one wins, one does not count it as profit to oneself", and "to think winning fine is to take delight in killing people". This ties in closely with "joy in killing people", since to win is to have killed many.
+DE: War: the Xiang'er and Fu Yi texts have 故不美 "and so does not think it fine", also without 勝. The Xiang'er commentary: "people of the Way are calm and do not admire arms", and "this makes plain that to take joy in arms and in killing is not allowed". Li Rong (Tang): "not fond of using arms, not thinking it fine". Lin Xiyi (Song): "不美 says that using arms is not a good thing".
+DE: This book translates "do not make the weapons beautiful", because it takes 銛功 in the sentence before; if 恬淡 is read there, this line means not to admire the use of arms.
+
+@p2
+T: 是以吉事〔上左，/喪事上右〕；/是以偏將軍居左，/而上將軍居右，/言以喪禮居之也。
+Z: ㄕˋ ㄧˇ ㄐㄧˊ ㄕˋ ㄕㄤˋ ㄗㄨㄛˇ ㄙㄤ ㄕˋ ㄕㄤˋ ㄧㄡˋ ㄕˋ ㄧˇ ㄆㄧㄢ ㄐㄧㄤ ㄐㄩㄣ ㄐㄩ ㄗㄨㄛˇ ㄦˊ ㄕㄤˋ ㄐㄧㄤ ㄐㄩㄣ ㄐㄩ ㄧㄡˋ ㄧㄢˊ ㄧˇ ㄙㄤ ㄌㄧˇ ㄐㄩ ㄓ ㄧㄝˇ
+B: 因此，吉慶的事以左邊為上，喪事以右邊為上；因此，副將軍站在左邊，而主將軍站在右邊，這是說，他們是按照喪禮來安排位置的。
+E: And so in happy affairs the left is put first, and in mourning the right is put first. And so the second general stands on the left and the commanding general on the right: that is to say, they take their places by the rites of mourning.
+N: 上左，喪事上右|ㄕㄤˋ ㄗㄨㄛˇ ㄙㄤ ㄕˋ ㄕㄤˋ ㄧㄡˋ|補字：據甲本。「喪」讀ㄙㄤ，不讀ㄙㄤˋ，是有關死者的事。想爾注本也作「喪事」；王弼、河上公、傅奕本作「凶事」。|Supplied from: silk copy A. Usage: 喪 is read ㄙㄤ, "mourning", not ㄙㄤˋ "to lose". The Xiang'er text also has 喪事; the Wang Bi, Heshang Gong and Fu Yi texts have 凶事 "ill-omened affairs".
+N: 上|ㄕㄤˋ|或通假：上 → 尚。推崇、當作尊位，動詞；「上左」和「上右」都是。「上將軍」的「上」是最高的，不是這個意思。王弼、河上公、傅奕、想爾注本作「尚」；兩字同音，照本字讀，「以……為上」也講得通，意思一樣。|Possible loan: 上 → 尚. To honor, put first; a verb, in 上左 and 上右, not in 上將軍 "highest general". Usage: the received texts have 尚. The two sound the same; as written, "to treat as the upper place" gives the same sense.
+LN: 上=1,2
+N: 偏將軍、上將軍|ㄆㄧㄢ ㄐㄧㄤ ㄐㄩㄣ ㄕㄤˋ ㄐㄧㄤ ㄐㄩㄣ|副將和主將。「偏」是輔助的、非正的。|The second general and the commanding general. Usage: 偏 is "to one side, assistant".
+N: 言|ㄧㄢˊ|意思是說，用來解釋前面的安排。|That is to say; it explains the arrangement just described.
+N: 以|ㄧˇ|按照、用。|By, according to.
+N: 居之|ㄐㄩ ㄓ|安排他們的位置。甲本也作「居」；王弼、河上公、傅奕本作「處之」，意思一樣。|To place them. Usage: copy A also has 居; the Wang Bi, Heshang Gong and Fu Yi texts have 處之, with the same sense.
+C: 為什麼地位低的反而在左邊？河上公說左是「生位」，副將「卑而居陽者，以其不專殺也」，主將「尊而居陰者，以其專主殺也」：決定殺人的是主將，所以站在死亡的一邊。想爾注說左右是「契」，是分成左右兩半、可以對合的憑證，也說主將「專煞，像右」。
+CE: Why does the lower man stand on the left, the side of honor? Heshang Gong says that the left is "the place of life"; the second general "is low and yet stands on the side of yang, because he does not decide on killing", the commanding general "is high and yet stands on the side of yin, because killing is in his charge". The one who decides on killing stands on the side of death. The Xiang'er commentary explains left and right as the two halves of a tally, and also says that the commander "has sole charge of killing and is like the right".
+
+---
+T: 殺〔人眾，/以悲依〕立之；/〔戰〕朕，~而以喪禮處之。
+Z: ㄕㄚ ㄖㄣˊ ㄓㄨㄥˋ ㄧˇ ㄅㄟ ㄞ ㄌㄧˋ ㄓ ㄓㄢˋ ㄕㄥˋ ㄦˊ ㄧˇ ㄙㄤ ㄌㄧˇ ㄔㄨˇ ㄓ
+B: 殺的人多，就帶著悲哀的心情到場面對；打了勝仗，要用喪禮來對待它。
+E: When people have been killed in great numbers, be there with sorrow and grief; when the battle is won, treat it by the rites of mourning.
+N: 人眾，以悲依|ㄖㄣˊ ㄓㄨㄥˋ ㄧˇ ㄅㄟ ㄞ|補字：據甲本。「眾」是多，說的是殺的人多。王弼、河上公本作「殺人之眾，以哀悲泣之」，傅奕本作「殺人眾多，則以悲哀泣之」。|Supplied from: silk copy A. 眾 is "many": those killed are many. Usage: the Wang Bi and Heshang Gong texts have 殺人之眾，以哀悲泣之, Fu Yi's 殺人眾多，則以悲哀泣之.
+N: 戰|ㄓㄢˋ|補字：據甲本。打仗。|Supplied from: silk copy A. Battle.
+N: 依|ㄞ|通假：依 → 哀。悲傷。讀ㄞ，不讀ㄧ。《說文》「依」是「从人衣聲」，「哀」是「从口衣聲」，聲旁相同；第六十九章也這樣寫。王弼、河上公、傅奕、想爾注本和郭店竹簡（據2011年《郭店楚墓竹書》整理本）都作「哀」。|Loan character: 依 → 哀. Grief; read ㄞ, not ㄧ. Usage: 依 "to lean on" and 哀 have the same phonetic part, 衣; chapter 69 has the same spelling. The received texts and the Guodian bamboo text (see the 2011 edition) have 哀.
+N: 立|ㄌㄧˋ|古今字：立 → 蒞。到場、面對。「立」本來是站著，後來「到場」的意思另外寫「蒞」，第六十章也這樣寫。甲本也寫「立」；兩種整理本讀作「蒞」。王弼、河上公、傅奕、想爾注本作「泣」，見爭議說明。|Older form: 立 → 蒞. To be present at, attend. Usage: 立 is "to stand"; 蒞 was later written for "to stand over, attend", as in chapter 60. Copy A also has 立; both modern editions read 蒞. The received texts have 泣 "to weep"; see the dispute note.
+N: 朕|ㄕㄥˋ|通假：朕 → 勝。打勝。讀ㄕㄥˋ，不讀ㄓㄣˋ。《說文》「勝」是「从力朕聲」，聲旁就是「朕」。甲本和王弼、河上公、傅奕、想爾注本作「勝」。|Loan character: 朕 → 勝. To win; read ㄕㄥˋ, not ㄓㄣˋ. Usage: 朕 "I" is the phonetic part of 勝, which copy A and the received texts have.
+N: 處之|ㄔㄨˇ ㄓ|對待這件事。「處」讀ㄔㄨˇ。|To deal with it, treat it; 處 is read ㄔㄨˇ.
+D: 是帶著悲哀「到場」（蒞），還是帶著悲哀「哭泣」（泣）？
+D: 到場：帛書兩本都寫「立」，兩種整理本都讀作「蒞」；據2011年《郭店楚墓竹書》整理本，郭店竹簡的字也讀作「蒞」。這樣說的是用怎樣的心情去面對，不一定流淚。難處是沒有古代注家這樣講。
+D: 哭泣：王弼、河上公、傅奕、想爾注本作「泣」。河上公說「傷己德薄，不能以道化人，而害無辜之民」，又在下面「戰勝」一句說，古時候打了勝仗，將軍站在主持喪禮的位置，「素服而哭之」。想爾注說對不投降的人「當閔傷悲泣之，如家有喪，勿喜快也」。這跟後面的「喪禮」很合，因為喪禮上要哭。
+D: 本書依帛書和兩種整理本，譯作「到場」；兩種讀法都說勝利要當作喪事。
+DE: Is one to "be present" (蒞) with sorrow and grief, or to "weep" (泣)?
+DE: Be present: both silk copies have 立, which both modern editions read as 蒞; according to its 2011 edition, the character in the Guodian bamboo text is also read 蒞. The line then says with what feeling one faces the dead, not necessarily with tears. The difficulty is that no ancient commentator says this.
+DE: Weep: the Wang Bi, Heshang Gong, Fu Yi and Xiang'er texts have 泣. Heshang Gong: "one is pained that one's own virtue is thin, that one could not change people by the Way and has harmed blameless folk"; and on the next words, about victory, he says that in old times the general took the place of the one who leads the mourning and "wept for them in plain clothes". The Xiang'er commentary says of those who would not surrender: "one should grieve and weep for them, as when there is a death in the family, and not be glad". This fits well with the rites of mourning that follow, for which weeping is proper.
+DE: This book follows the silk and both modern editions in "be present". On either reading a victory is to be treated as a death.
+K: 立之。「之」：維基文庫和1980年整理本當作缺字；2014年整理本根據舊圖版上的殘筆讀出，今從之。「戰」只剩上部殘筆，2014年整理本不能確定是「戰」還是「單」，今據甲本補「戰」。
+KE: Readings: 立之. 之: Wikisource and the 1980 edition treat it as lost; the 2014 edition reads it from traces on the earlier plate, and we follow it. Of 戰 only traces of the upper part are left, and the 2014 edition cannot tell whether it was 戰 or 單; we supply 戰 from copy A.

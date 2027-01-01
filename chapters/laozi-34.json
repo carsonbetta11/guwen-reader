@@ -1,0 +1,656 @@
+{
+ "id": "laozi34",
+ "order": 34,
+ "section": "道經",
+ "title": "道渢呵",
+ "title_full": "道渢呵（今本第三十四章）",
+ "title_en": "Named among the Small",
+ "source": {
+  "text": "馬王堆帛書《老子》乙本，以維基文庫釋文（底稿來源未註明）、1980年文物出版社《馬王堆漢墓帛書〔壹〕》和2014年中華書局《長沙馬王堆漢墓簡帛集成》逐字對校，有疑問時再看圖版照片。以甲本及想爾注本、河上公、王弼、傅奕各本互校。保留帛書原來的寫法（渢、命、𦔻、亓等），不改為通行字，標點、分行和分段為本書所加；帛書原文連續書寫，不分行。淺色的「而」字是補的，據甲本。通行本的「萬物恃之而生而不辭」，帛書兩本都沒有；通行本的「衣養萬物而不為主」，帛書兩本都作「萬物歸焉而弗為主」，跟下一句相同。本書照帛書，不補不改。",
+  "commentary": "河上公《老子章句》、王弼《老子注》、《老子想爾注》，傅奕《道德經古本篇》供校勘，陸德明《老子音義》，《說文解字》：維基文庫。河上公、王弼所注的是通行本文字，與帛書不同處在注中說明。司馬光《道德真經論》：維基文庫。李榮《道德真經註》、蘇轍《道德真經註》、林希逸《道德真經口義》：漢籍リポジトリ。",
+  "zhuyin": "教育部《重編國語辭典修訂本》（經 g0v moedict-data 資料查核）；借字依所代表的字注音。",
+  "fetched": "2027-01-01"
+ },
+ "verse": true,
+ "sentences": [
+  {
+   "id": "laozi34-001",
+   "paragraph": 1,
+   "text": "道渢呵，亓可左右也，成功遂事〔而〕弗名有也。",
+   "chars": [
+    {
+     "c": "道",
+     "zhuyin": "ㄉㄠˋ",
+     "pinyin": "dào"
+    },
+    {
+     "c": "渢",
+     "zhuyin": "ㄈㄢˋ",
+     "pinyin": "fàn",
+     "lo": [
+      [
+       "通假",
+       "汎"
+      ]
+     ]
+    },
+    {
+     "c": "呵",
+     "zhuyin": "ㄏㄜ",
+     "pinyin": "hē"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "half"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě"
+    },
+    {
+     "c": "左",
+     "zhuyin": "ㄗㄨㄛˇ",
+     "pinyin": "zuǒ"
+    },
+    {
+     "c": "右",
+     "zhuyin": "ㄧㄡˋ",
+     "pinyin": "yòu"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "成",
+     "zhuyin": "ㄔㄥˊ",
+     "pinyin": "chéng"
+    },
+    {
+     "c": "功",
+     "zhuyin": "ㄍㄨㄥ",
+     "pinyin": "gōng"
+    },
+    {
+     "c": "遂",
+     "zhuyin": "ㄙㄨㄟˋ",
+     "pinyin": "suì"
+    },
+    {
+     "c": "事",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì",
+     "br": "half"
+    },
+    {
+     "c": "〔",
+     "zhuyin": ""
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér",
+     "fill": true
+    },
+    {
+     "c": "〕",
+     "zhuyin": ""
+    },
+    {
+     "c": "弗",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "名",
+     "zhuyin": "ㄇㄧㄥˊ",
+     "pinyin": "míng"
+    },
+    {
+     "c": "有",
+     "zhuyin": "ㄧㄡˇ",
+     "pinyin": "yǒu"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "道廣泛地漫流啊，它可以向左，也可以向右；功業完成了，事情成就了，卻不在名義上據為己有。",
+   "english": "The Way, how it wells over on every side! It can go left, it can go right. The work is completed, the task is carried through, and it does not put its name to them as its own.",
+   "notes": [
+    {
+     "term": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér",
+     "gloss": "補字：據甲本。卻。",
+     "gloss_en": "Supplied from: silk copy A. And yet."
+    },
+    {
+     "term": "渢",
+     "zhuyin": "ㄈㄢˋ",
+     "pinyin": "fàn",
+     "gloss": "通假：渢 → 汎。廣泛、漫流。讀ㄈㄢˋ，不讀ㄈㄥˊ。「渢」以「風」為聲旁，《說文》「風」是「从虫凡聲」，跟「汎」同樣有「凡」這個聲旁。兩種整理本讀作「汎」；王弼、河上公本作「氾」，傅奕本作「泛泛」，想爾注本作「泛」，陸德明說「本又作汎」。是漫流還是漂浮，見爭議說明。",
+     "gloss_en": "Loan character: 渢 → 汎. To spread wide, flood; read ㄈㄢˋ, not ㄈㄥˊ. Usage: both have the phonetic part 凡, which is inside 風. Both modern editions read 汎; the Wang Bi and Heshang Gong texts have 氾, Fu Yi's 泛泛 and the Xiang'er text 泛. Whether it is \"flooding\" or \"floating\" is disputed; see the note."
+    },
+    {
+     "term": "呵",
+     "zhuyin": "ㄏㄜ",
+     "pinyin": "hē",
+     "gloss": "語氣詞，「啊」。王弼、河上公、傅奕本作「兮」。",
+     "gloss_en": "An exclamation. Usage: the Wang Bi, Heshang Gong and Fu Yi texts have 兮."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。它，指道。",
+     "gloss_en": "Variant form: 亓 → 其. It, the Way."
+    },
+    {
+     "term": "左右",
+     "zhuyin": "ㄗㄨㄛˇ ㄧㄡˋ",
+     "pinyin": "zuǒ yòu",
+     "gloss": "向左、向右，動詞；不是現代「左右別人」（控制）的意思。",
+     "gloss_en": "To go left or right; a verb. Usage: not the modern \"to control\"."
+    },
+    {
+     "term": "遂事",
+     "zhuyin": "ㄙㄨㄟˋ ㄕˋ",
+     "pinyin": "suì shì",
+     "gloss": "成就事情。「遂」是成就，跟前面的「成」意思一樣；第十七章也說「成功遂事」。",
+     "gloss_en": "To carry a task through. Usage: 遂 has the same sense as 成 before it; chapter 17 also has 成功遂事."
+    },
+    {
+     "term": "名有",
+     "zhuyin": "ㄇㄧㄥˊ ㄧㄡˇ",
+     "pinyin": "míng yǒu",
+     "gloss": "在名義上占有，說這是自己的。王弼、河上公、想爾注本也作「名有」；傅奕本作「不居」，不占住功勞。",
+     "gloss_en": "To have in name, claim as one's own. Usage: the Wang Bi, Heshang Gong and Xiang'er texts also have 名有; Fu Yi's has 不居 \"does not settle down in it\"."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "「渢」是漫流還是漂浮？「左右」說的是什麼？\n漫流，到處都到：王弼說「言道氾濫，無所不適，可左右上下周旋而用，則無所不至也」。想爾注說「泛，廣也。道甚廣大」。蘇轍也說「左右上下周旋，無不至也」，他把「汎」講成「無可無不可」。這樣「左右」是哪一邊都能去。\n漂浮，不固定：河上公說「道氾氾，若浮若沉，若有若無」，看不見，也難說明白；「左右」他講成「可左可右，無所不宜」。李榮說「夫虚舟汎而不繫」，像沒有繫住的空船。林希逸說「無所係著也」，司馬光說「言無執」。\n想爾注把「左右」講成契約的左右兩半，小心守誡的人和不小心的人各得一半（維基文庫的本子兩處都寫「左契」，後一處看來應是「右契」）。\n本書依王弼，取漫流。",
+   "disputed_note_en": "Is 渢 flooding or floating? And what does 左右 say?\nFlooding, reaching everywhere: Wang Bi says \"this says that the Way floods over and there is nowhere it does not go; it can be used left and right, up and down, all around, and so there is nowhere it does not reach\". The Xiang'er commentary: \"泛 is wide. The Way is very wide and great\". Su Che (Song) too says \"left and right, up and down, all around, there is nowhere it does not reach\"; he explains 汎 as \"nothing that it must and nothing that it must not\". 左右 is then that it can go to either side.\nFloating, not fixed: Heshang Gong says \"the Way drifts, as if floating, as if sinking, as if there, as if not there\", not to be seen and hard to explain; 左右 is for him \"it can be left and can be right, and suits everywhere\". Li Rong (Tang): \"an empty boat drifts and is not tied up\". Lin Xiyi (Song): \"attached to nothing\"; Sima Guang (Song): \"this says that it holds to nothing\".\nThe Xiang'er commentary takes 左右 as the two halves of a tally: those who keep the precepts with care get one half, the careless the other (the Wikisource text has \"left\" in both places; the second should, it seems, be \"right\").\nThis book follows Wang Bi and takes it as flooding.",
+   "textual_note": "事。維基文庫和1980年整理本當作缺字；2014年整理本根據圖版上的殘筆讀出，今從之。",
+   "textual_note_en": "Reading: 事. Wikisource and the 1980 edition treat it as lost; the 2014 edition reads it from traces on the plate, and we follow it."
+  },
+  {
+   "id": "laozi34-002",
+   "paragraph": 2,
+   "text": "萬物歸焉而弗為主，則恆无欲也，可名於小。",
+   "chars": [
+    {
+     "c": "萬",
+     "zhuyin": "ㄨㄢˋ",
+     "pinyin": "wàn"
+    },
+    {
+     "c": "物",
+     "zhuyin": "ㄨˋ",
+     "pinyin": "wù"
+    },
+    {
+     "c": "歸",
+     "zhuyin": "ㄍㄨㄟ",
+     "pinyin": "guī"
+    },
+    {
+     "c": "焉",
+     "zhuyin": "ㄧㄢ",
+     "pinyin": "yān",
+     "br": "half"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "弗",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "主",
+     "zhuyin": "ㄓㄨˇ",
+     "pinyin": "zhǔ"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "則",
+     "zhuyin": "ㄗㄜˊ",
+     "pinyin": "zé"
+    },
+    {
+     "c": "恆",
+     "zhuyin": "ㄏㄥˊ",
+     "pinyin": "héng"
+    },
+    {
+     "c": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "lo": [
+      [
+       "異體字",
+       "無"
+      ]
+     ]
+    },
+    {
+     "c": "欲",
+     "zhuyin": "ㄩˋ",
+     "pinyin": "yù"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě"
+    },
+    {
+     "c": "名",
+     "zhuyin": "ㄇㄧㄥˊ",
+     "pinyin": "míng"
+    },
+    {
+     "c": "於",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú"
+    },
+    {
+     "c": "小",
+     "zhuyin": "ㄒㄧㄠˇ",
+     "pinyin": "xiǎo"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "萬物歸向它，它卻不做主人；這樣看來，它永遠沒有欲望，可以稱它屬於小的一類。",
+   "english": "The ten thousand things come home to it, and it does not act the master. So it is always without desire, and can be named among the small.",
+   "notes": [
+    {
+     "term": "焉",
+     "zhuyin": "ㄧㄢ",
+     "pinyin": "yān",
+     "gloss": "到它那裡，指道；等於「於之」。",
+     "gloss_en": "To it, to the Way."
+    },
+    {
+     "term": "為主",
+     "zhuyin": "ㄨㄟˊ ㄓㄨˇ",
+     "pinyin": "wéi zhǔ",
+     "gloss": "做主人、支配。河上公說道「不如人主有所收取」，不像君主那樣向人收取東西。",
+     "gloss_en": "To be master. Usage: Heshang Gong: the Way does not take things for itself as a ruler does."
+    },
+    {
+     "term": "則",
+     "zhuyin": "ㄗㄜˊ",
+     "pinyin": "zé",
+     "gloss": "那麼，接著前面得出結論。甲本也有；傅奕本作「故」；王弼、河上公本沒有。",
+     "gloss_en": "So, then; it draws a conclusion. Usage: copy A also has it; Fu Yi's text has 故, the Wang Bi and Heshang Gong texts have nothing here."
+    },
+    {
+     "term": "恆",
+     "zhuyin": "ㄏㄥˊ",
+     "pinyin": "héng",
+     "gloss": "永遠、一直。王弼、河上公、傅奕本作「常」。",
+     "gloss_en": "Always. Usage: the Wang Bi, Heshang Gong and Fu Yi texts have 常."
+    },
+    {
+     "term": "无",
+     "zhuyin": "ㄨˊ",
+     "pinyin": "wú",
+     "gloss": "異體字：无 → 無。沒有。",
+     "gloss_en": "Variant form: 无 → 無. To have no."
+    },
+    {
+     "term": "可名於小",
+     "zhuyin": "ㄎㄜˇ ㄇㄧㄥˊ ㄩˊ ㄒㄧㄠˇ",
+     "pinyin": "kě míng yú xiǎo",
+     "gloss": "「名」是稱呼，動詞；「於小」是歸在小的一類裡。",
+     "gloss_en": "Can be named among the small. Usage: 名 is a verb, \"to name\"; 於小 is \"among what is small\"."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這裡有兩個問題：第一行原來是什麼話？「恆无欲」的是誰？\n先說第一行。帛書兩本這裡和下一句都作「萬物歸焉而弗為主」，同樣的話說兩次，一次得出「小」，一次得出「大」。王弼本這裡作「衣養萬物而不為主」，河上公本作「愛養」，傅奕、想爾注本作「衣被」，說的是道養育、覆蓋萬物；傳世各本前面還有「萬物恃之而生而不辭」一類的話，帛書兩本都沒有。2014年的整理者提到，有人懷疑帛書這一行是受下一句影響抄錯了。但是帛書兩本相同。\n再說「恆无欲」。說是道：河上公說「道匿德藏名，怕然無為，似若微小也」；林希逸說道沒有主宰的心，「湛然而無所欲，可謂之自小矣」。想爾注本沒有「常無欲」這幾個字，也說道「常稱小也」。\n說是天下：王弼說「故天下常無欲之時，萬物各得其所，若道無施於物，故名於小矣」，天下沒有欲望，萬物各得其所，道好像沒有給過什麼，所以叫做小。\n本書第一行照帛書譯；「恆无欲」依河上公，因為帛書有「則」，把它跟前面「弗為主」連成一件事，主語還是道。",
+   "disputed_note_en": "There are two questions. What did the first line say? And who is \"always without desire\"?\nFirst, the line. Both silk copies have 萬物歸焉而弗為主 both here and in the next sentence: the same words twice, leading once to \"small\" and once to \"great\". Here the Wang Bi text has 衣養萬物而不為主 \"clothes and feeds the ten thousand things and is not their master\", the Heshang Gong text 愛養 \"loves and feeds\", the Fu Yi and Xiang'er texts 衣被 \"covers\": the Way cares for things. Before this the received texts also have a line such as 萬物恃之而生而不辭 \"the ten thousand things depend on it to live, and it does not refuse\", which neither silk copy has. The 2014 editors mention that some suspect a copying slip here, under the influence of the next sentence. But the two silk copies agree.\nNext, who is without desire. The Way: Heshang Gong says \"the Way hides its virtue and conceals its name; it is quiet and does nothing, and seems faint and small\". Lin Xiyi (Song) says that it has no mind to be in charge, \"clear, and desiring nothing; it can be said to make itself small\". The Xiang'er text does not have the words \"always without desire\", but it too says that the Way \"always calls itself small\".\nAll under heaven: Wang Bi says \"so when all under heaven is always without desire, the ten thousand things each have their place, as if the Way did nothing for things; and so it is named among the small\".\nThis book translates the first line as the silk has it. On who is without desire it follows Heshang Gong, because the silk's 則 \"so\" ties these words to \"does not act the master\", and the subject is still the Way."
+  },
+  {
+   "id": "laozi34-003",
+   "paragraph": 2,
+   "text": "萬物歸焉而弗為主，可命於大。",
+   "chars": [
+    {
+     "c": "萬",
+     "zhuyin": "ㄨㄢˋ",
+     "pinyin": "wàn"
+    },
+    {
+     "c": "物",
+     "zhuyin": "ㄨˋ",
+     "pinyin": "wù"
+    },
+    {
+     "c": "歸",
+     "zhuyin": "ㄍㄨㄟ",
+     "pinyin": "guī"
+    },
+    {
+     "c": "焉",
+     "zhuyin": "ㄧㄢ",
+     "pinyin": "yān",
+     "br": "half"
+    },
+    {
+     "c": "而",
+     "zhuyin": "ㄦˊ",
+     "pinyin": "ér"
+    },
+    {
+     "c": "弗",
+     "zhuyin": "ㄈㄨˊ",
+     "pinyin": "fú"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "主",
+     "zhuyin": "ㄓㄨˇ",
+     "pinyin": "zhǔ"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "可",
+     "zhuyin": "ㄎㄜˇ",
+     "pinyin": "kě"
+    },
+    {
+     "c": "命",
+     "zhuyin": "ㄇㄧㄥˊ",
+     "pinyin": "míng",
+     "lo": [
+      [
+       "或通假",
+       "名"
+      ]
+     ]
+    },
+    {
+     "c": "於",
+     "zhuyin": "ㄩˊ",
+     "pinyin": "yú"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "萬物歸向它，它卻不做主人，可以稱它屬於大的一類。",
+   "english": "The ten thousand things come home to it, and it does not act the master: it can be named among the great.",
+   "notes": [
+    {
+     "term": "弗為主",
+     "zhuyin": "ㄈㄨˊ ㄨㄟˊ ㄓㄨˇ",
+     "pinyin": "fú wéi zhǔ",
+     "gloss": "不做主人。河上公說「非如人主有所禁止也」。王弼、河上公、想爾注本也是「不為主」；傅奕本作「不知主」，可以理解為萬物不知道誰是主人。",
+     "gloss_en": "Does not act the master. Usage: the Wang Bi, Heshang Gong and Xiang'er texts also have 不為主; Fu Yi's has 不知主, which can be taken as: the things do not know their master."
+    },
+    {
+     "term": "命",
+     "zhuyin": "ㄇㄧㄥˊ",
+     "pinyin": "míng",
+     "gloss": "或通假：命 → 名。稱呼、叫做，跟上一句「可名於小」的「名」一樣。讀ㄇㄧㄥˊ。甲本和王弼、河上公、傅奕、想爾注本作「名」。「命」照本字讀ㄇㄧㄥˋ，也有「取名」的意思，第十四章就是這樣；這裡因為跟「可名於小」相對，所以讀作「名」。",
+     "gloss_en": "Possible loan: 命 → 名. To name, as in 可名於小 in the sentence before; read ㄇㄧㄥˊ. Usage: copy A and the received texts have 名. As written, ㄇㄧㄥˋ, 命 can also mean \"to give a name\", as in chapter 14; here it is read 名 because it answers to 可名於小."
+    },
+    {
+     "term": "於大",
+     "zhuyin": "ㄩˊ ㄉㄚˋ",
+     "pinyin": "yú dà",
+     "gloss": "歸在大的一類裡。傅奕、想爾注本也作「於大」；王弼、河上公本作「可名為大」，可以叫做大。",
+     "gloss_en": "Among what is great. Usage: the Fu Yi and Xiang'er texts also have 於大; the Wang Bi and Heshang Gong texts have 為大, \"can be called great\"."
+    }
+   ],
+   "disputed": false,
+   "disputed_note": "",
+   "commentary": "為什麼同一件事，又叫小又叫大？王弼說萬物都靠它生存，它卻使萬物「不知其所由」，不知道是從哪裡來的，「此不為小，故復可名於大矣」。林希逸說「惟其能小所以能大」。",
+   "commentary_en": "Why is the same thing called small and called great? Wang Bi says that the ten thousand things all owe their life to it, and yet it keeps them from knowing where this comes from: \"this is not small, and so it can also be named among the great\". Lin Xiyi (Song): \"just because it can be small it can be great\"."
+  },
+  {
+   "id": "laozi34-004",
+   "paragraph": 2,
+   "text": "是以𦔻人之能成大也，以亓不為大也，故能成大。",
+   "chars": [
+    {
+     "c": "是",
+     "zhuyin": "ㄕˋ",
+     "pinyin": "shì"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "𦔻",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng",
+     "lo": [
+      [
+       "異體字",
+       "聖"
+      ]
+     ]
+    },
+    {
+     "c": "人",
+     "zhuyin": "ㄖㄣˊ",
+     "pinyin": "rén",
+     "br": "half"
+    },
+    {
+     "c": "之",
+     "zhuyin": "ㄓ",
+     "pinyin": "zhī"
+    },
+    {
+     "c": "能",
+     "zhuyin": "ㄋㄥˊ",
+     "pinyin": "néng"
+    },
+    {
+     "c": "成",
+     "zhuyin": "ㄔㄥˊ",
+     "pinyin": "chéng"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ"
+    },
+    {
+     "c": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "lo": [
+      [
+       "異體字",
+       "其"
+      ]
+     ]
+    },
+    {
+     "c": "不",
+     "zhuyin": "ㄅㄨˋ",
+     "pinyin": "bù"
+    },
+    {
+     "c": "為",
+     "zhuyin": "ㄨㄟˊ",
+     "pinyin": "wéi"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "也",
+     "zhuyin": "ㄧㄝˇ",
+     "pinyin": "yě"
+    },
+    {
+     "c": "，",
+     "zhuyin": "",
+     "br": "line"
+    },
+    {
+     "c": "故",
+     "zhuyin": "ㄍㄨˋ",
+     "pinyin": "gù"
+    },
+    {
+     "c": "能",
+     "zhuyin": "ㄋㄥˊ",
+     "pinyin": "néng"
+    },
+    {
+     "c": "成",
+     "zhuyin": "ㄔㄥˊ",
+     "pinyin": "chéng"
+    },
+    {
+     "c": "大",
+     "zhuyin": "ㄉㄚˋ",
+     "pinyin": "dà"
+    },
+    {
+     "c": "。",
+     "zhuyin": ""
+    }
+   ],
+   "baihua": "因此，聖人能夠成就大，是因為他不自以為大，所以能夠成就大。",
+   "english": "And so, that the sage can complete what is great comes of not playing the great one: this is how the sage can complete what is great.",
+   "notes": [
+    {
+     "term": "是以",
+     "zhuyin": "ㄕˋ ㄧˇ",
+     "pinyin": "shì yǐ",
+     "gloss": "因此，接著上面說的道。",
+     "gloss_en": "Therefore; it follows on what was said of the Way."
+    },
+    {
+     "term": "𦔻",
+     "zhuyin": "ㄕㄥˋ",
+     "pinyin": "shèng",
+     "gloss": "異體字：𦔻 → 聖。「𦔻人」就是聖人。",
+     "gloss_en": "Variant form: 𦔻 → 聖. 𦔻人 is the sage."
+    },
+    {
+     "term": "之……也",
+     "zhuyin": "ㄓ ㄧㄝˇ",
+     "pinyin": "zhī yě",
+     "gloss": "「之」放在主語和動詞之間，「也」在後面停頓，把「聖人能成就大」變成一件要解釋的事。",
+     "gloss_en": "Usage: 之 between subject and verb, with a pause at 也, turns \"the sage can complete what is great\" into a fact to be explained."
+    },
+    {
+     "term": "以",
+     "zhuyin": "ㄧˇ",
+     "pinyin": "yǐ",
+     "gloss": "因為，說明原因。「是以」的「以」也是這個意思：「因為這個」。",
+     "gloss_en": "Because. Usage: also in 是以, literally \"because of this\"."
+    },
+    {
+     "term": "亓",
+     "zhuyin": "ㄑㄧˊ",
+     "pinyin": "qí",
+     "gloss": "異體字：亓 → 其。他，指聖人。",
+     "gloss_en": "Variant form: 亓 → 其. The sage."
+    },
+    {
+     "term": "為大",
+     "zhuyin": "ㄨㄟˊ ㄉㄚˋ",
+     "pinyin": "wéi dà",
+     "gloss": "自以為大、當大的。傅奕本作「不自大」，王弼本作「不自為大」。也可以是「做大事」，見爭議說明。",
+     "gloss_en": "To play the great one, hold oneself great. Usage: Fu Yi's text has 不自大, the Wang Bi text 不自為大. It can also be \"to do great things\"; see the dispute note."
+    }
+   ],
+   "disputed": true,
+   "disputed_note": "這裡有兩個問題：說的是聖人還是道？「不為大」是不自以為大，還是不做大事？\n先說主語。帛書兩本、傅奕本作「是以聖人」能成大；河上公、想爾注本作「是以聖人終不為大」，也說聖人。王弼本作「以其終不自為大，故能成其大」，沒有「聖人」，接著上文讀，主語是道。\n再說「不為大」。不自以為大：河上公說「聖人法道匿德藏名，不為滿大」。想爾注說「法道常先稱小，後必乃能大」。蘇轍說「大而有爲大之心，則小矣」。這樣跟前面的「小」、「大」接得上。\n不做大事：王弼用第六十三章的話來注這一句，「為大於其細，圖難於其易」，大事要在細小的時候做。第六十三章也有「不為大，故能成亓大」，本書在那裡譯作不去做大的。難處是他的本子有「自」字，照字面是不使自己成為大。\n本書主語照帛書；「不為大」依河上公和想爾注，因為本章說的是叫做小、叫做大，沒有說到做事的難易。",
+   "disputed_note_en": "There are two questions. Is this said of the sage or of the Way? And is 不為大 not to hold oneself great, or not to do great things?\nFirst, the subject. Both silk copies and Fu Yi's text say that the sage can complete what is great; the Heshang Gong and Xiang'er texts, 是以聖人終不為大 \"and so the sage to the end is not great\", also speak of the sage. The Wang Bi text has 以其終不自為大，故能成其大, without \"the sage\"; read on from the lines before, its subject is the Way.\nNext, 不為大. Not to hold oneself great: Heshang Gong says \"the sage takes the Way as model, hides virtue and conceals the name, and is not full and great\". The Xiang'er commentary: \"taking the Way as model, one always first calls oneself small, and afterwards is sure to be able to be great\". Su Che (Song): \"to be great and have a mind to be great is to be small\". This carries on \"small\" and \"great\" from the lines before.\nNot to do great things: Wang Bi explains this line by the words of chapter 63, \"work at what is great in the place where it is slight, take thought for what is hard in the place where it is easy\". Chapter 63 also has 不為大，故能成亓大, which this book translates there as doing nothing great. The difficulty is that his text has 自 \"self\": by the words, not to make oneself great.\nThis book keeps the silk's subject. In 不為大 it follows Heshang Gong and the Xiang'er commentary, because this chapter speaks of being called small and called great, and not of work that is hard or easy."
+  }
+ ],
+ "paragraph_count": 2
+}

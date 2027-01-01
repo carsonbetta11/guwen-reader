@@ -6,7 +6,7 @@ Settle with the sources: /home/user/blind/X/NN.txt and /home/user/blind/src/ (mo
 
 You are neutral. The blind reader is not the answer key: it also errs. For EVERY difference go back to the source, read the whole passage around the quotation, and rule: `ours wrong`, `blind wrong`, `both possible`, `open`. Do not defend the site, and do not inflate the count. Also read every claim in O the blind reader did not touch, and check it against the source.
 
-The reader: Chris reads modern Chinese at C1 and is a novice in classical Chinese. They learn from the 字詞, grammar notes, loans, 爭議, commentary and cards. 白話 and English are only crutches: count them only when they get the MEANING wrong, not for style.
+The reader: Chris reads modern Chinese at C1 and is intermediate in classical Chinese. They learn from the 字詞, grammar notes, loans, 爭議, commentary and cards. 白話 and English are only crutches: count them only when they get the MEANING wrong, not for style.
 
 Types: 
 - sense (a word's meaning in this sentence, in a note)
@@ -18,8 +18,8 @@ Types:
 - translation (meaning wrong only)
 
 Severity:
-- wrong: false, or would make a novice misread the sentence
-- incomplete: nothing false, but something a novice needs to read THIS sentence correctly is missing (first check whether a neighbouring sentence of the same chapter already explains it: if so say "explained at NNN" and call it minor)
+- wrong: false, or would make an intermediate learner misread the sentence
+- incomplete: nothing false, but something an intermediate learner needs to read THIS sentence correctly is missing (first check whether a neighbouring sentence of the same chapter already explains it: if so say "explained at NNN" and call it minor)
 - minor: wording, imprecision, no harm to understanding
 
 Counting. For each sentence count the claims checked in O by type: one per 字詞 note for its sense; one per grammar statement; one per loan label; one per commentator statement (each attributed view or quotation, in 字詞, 爭議 or 注疏 alike); one per disagreement presented (or, if none is presented, one for "no dispute" being right); one per content-word card; one each for 白話 and English. A missing item adds to the errors, not to the claims.

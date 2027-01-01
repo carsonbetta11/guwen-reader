@@ -58,7 +58,7 @@ Chris's own list. None of these has been started or designed.
 2. To publish, commit and push to `main`. The site updates itself within a few minutes; then check the live page. Guide §1 explains how to build from this repository alone.
 3. Add chapters by the workflow in guide §8, and for the 老子 also §11 and §12. The scripts are in `src/`, the raw texts in `sources/`.
 
-**Working with Chris:** they read modern Chinese well but cannot check classical glosses, so accuracy has to come from the process. They are not a programmer: do the work for them, explain briefly, never ask them to run code. Show a plan before a design change. Write any feedback that should last into the guide.
+**Working with Chris:** they read modern Chinese well and are intermediate in classical Chinese. Accuracy has to come from the process, not depend on Chris checking it. They are not a programmer: do the work for them, explain briefly, never ask them to run code. Show a plan before a design change. Write any feedback that should last into the guide.
 
 **Decisions that stand** (the guide has the detail):
 

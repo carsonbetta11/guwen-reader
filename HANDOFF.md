@@ -80,11 +80,11 @@ Exact editions, links and terms are in [CREDITS.md](CREDITS.md).
 1. Read the guide, and a finished chapter of the same book, before writing anything.
 2. One batch or chapter at a time, each in a fresh conversation. Fetch sources into files with scripts; never type classical text or commentary from memory.
 3. Follow guide §8 (any chapter), §3 and §3a (莊子 sources), §11 and §12 (老子).
-4. **Always have a second AI, which did not write the notes, check them against the sources.** This is the main protection, since Chris cannot check classical glosses.
+4. **Always have a second AI, which did not write the notes, check them against the sources.** This is the main protection: accuracy has to come from the process, not depend on Chris checking it.
 5. Before a design change, show Chris the plan. Any new feature needs its first-use help (guide §9). Fix layout problems with one general rule, not chapter by chapter.
 6. Publish: commit and push to `main`, wait a few minutes, check the live page. Then update ROADMAP.md, the guide if a rule changed, and this page if the picture changed.
 
-**Working with Chris:** they read modern Traditional Chinese well and are new to classical Chinese. They are not a programmer: do the work for them, explain briefly, never ask them to run code. Accuracy comes first, and an official published reading counts for much more than an AI reading a photograph.
+**Working with Chris:** they read modern Traditional Chinese well and are intermediate in classical Chinese. They are not a programmer: do the work for them, explain briefly, never ask them to run code. Accuracy comes first, and an official published reading counts for much more than an AI reading a photograph.
 
 ## Mistakes to expect
 

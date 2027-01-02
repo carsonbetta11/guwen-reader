@@ -231,7 +231,6 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
  /* at first the sheet peeks up from the bottom, so readers know it is there; once closed it stays away */
  .panel.peek{transform:translateY(calc(100% - 52px - env(safe-area-inset-bottom,0px)))}
  .panel.peek .grab{height:52px;gap:8px;cursor:pointer;color:var(--ink)}
- .panel.peek .grab svg{transform:rotate(180deg)}
  .panel.peek .grab span{display:inline}
  .panel.peek .cbody{visibility:hidden}
  /* iOS draws its own scroll indicator here and it flickers (Chris, 2026-12-29); the sheet scrolls without one */
@@ -381,7 +380,7 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
 
 <div class="stage wrap">
  <main id="main" aria-live="polite"><p class="empty">載入中…</p></main>
- <aside class="panel" id="panel" aria-label="逐句解說"><div class="card"><button class="grab" id="grab" aria-label="收起，回到正文" title="收起"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>解說 · Notes</span></button><div class="cbody" id="card"></div></div></aside>
+ <aside class="panel" id="panel" aria-label="逐句解說"><div class="card"><button class="grab" id="grab" aria-label="收起，回到正文" title="收起"><svg viewBox="0 0 30 18" width="30" height="18" aria-hidden="true"><path d="M3 3h24M3 9h24M3 15h24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>解說 · Notes</span></button><div class="cbody" id="card"></div></div></aside>
 </div>
 
 <div id="cc" hidden role="dialog" aria-label="字卡"></div>

@@ -160,7 +160,6 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
 .empty p{margin:0 0 10px}
 .empty .dm{font-size:calc(22px*var(--ns,1));vertical-align:-.3em;margin:0}
 .grab{display:none}
-.grab span{display:none;font-size:16px;letter-spacing:.04em}
 
 /* first-visit guide: a bar under the header, and a pulsing mark on the thing to touch */
 #tour{display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap;max-width:1240px;margin:0 auto;padding-bottom:10px}
@@ -224,14 +223,12 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
  .panel.open{transform:none}
  .panel.dragging{transition:none}
  .panel .card{display:flex;flex-direction:column;height:var(--sh,48dvh);max-height:calc(100dvh - var(--hb,64px));min-height:120px;padding:0;overflow:hidden;border-bottom:0;border-radius:14px 14px 0 0;box-shadow:0 -6px 24px rgb(0 0 0 / .12)}
- .grab{display:flex;flex:none;align-items:center;justify-content:center;width:100%;height:46px;margin:0;padding:0;border:0;border-bottom:1px solid var(--rule);background:transparent;color:var(--soft);cursor:ns-resize;touch-action:none}
- .grab:hover,.grab:active{color:var(--ink);background:var(--hl)}
+ .grab{display:flex;flex:none;align-items:center;justify-content:center;width:100%;height:46px;margin:0;padding:0;border:0;border-bottom:1px solid var(--rule);background:transparent;color:var(--soft);cursor:ns-resize;touch-action:none;-webkit-tap-highlight-color:transparent}
  .cbody{flex:1 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:14px 18px calc(22px + env(safe-area-inset-bottom,0px))}
  .panel .empty{display:none}
  /* at first the sheet peeks up from the bottom, so readers know it is there; once closed it stays away */
- .panel.peek{transform:translateY(calc(100% - 52px - env(safe-area-inset-bottom,0px)))}
- .panel.peek .grab{height:52px;gap:8px;cursor:pointer;color:var(--ink)}
- .panel.peek .grab span{display:inline}
+ .panel.peek{transform:translateY(calc(100% - 47px - env(safe-area-inset-bottom,0px)))}
+ .panel.peek .grab{cursor:pointer}
  .panel.peek .cbody{visibility:hidden}
  /* iOS draws its own scroll indicator here and it flickers (Chris, 2026-12-29); the sheet scrolls without one */
  .cbody{scrollbar-width:none}
@@ -380,7 +377,7 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
 
 <div class="stage wrap">
  <main id="main" aria-live="polite"><p class="empty">載入中…</p></main>
- <aside class="panel" id="panel" aria-label="逐句解說"><div class="card"><button class="grab" id="grab" aria-label="收起，回到正文" title="收起"><svg viewBox="0 0 30 18" width="30" height="18" aria-hidden="true"><path d="M3 3h24M3 9h24M3 15h24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>解說 · Notes</span></button><div class="cbody" id="card"></div></div></aside>
+ <aside class="panel" id="panel" aria-label="逐句解說"><div class="card"><button class="grab" id="grab" aria-label="收起，回到正文" title="收起"><svg viewBox="0 0 30 18" width="30" height="18" aria-hidden="true"><path d="M3 3h24M3 9h24M3 15h24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></button><div class="cbody" id="card"></div></div></aside>
 </div>
 
 <div id="cc" hidden role="dialog" aria-label="字卡"></div>

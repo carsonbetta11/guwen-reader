@@ -330,7 +330,8 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
 .ch .h{border-radius:.1em}
 .ch.cc-on .h{background:color-mix(in srgb,var(--zh) 18%,transparent)}
 @media not all and (hover:hover) and (pointer:fine){.text,.panel .orig{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
- .text .ch,.panel .orig .ch{cursor:pointer;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}}
+ .text,.panel .orig .ch{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+ .text .ch,.panel .orig .ch{cursor:pointer}}
 #cc{position:fixed;z-index:50;width:min(340px*var(--us,1),calc(100vw - 16px));max-height:min(62vh,520px);overflow:auto;overscroll-behavior:contain;background:var(--paper);border:1px solid var(--rule);border-radius:10px;box-shadow:0 8px 28px rgb(0 0 0 / .16);padding:14px 16px 12px;font-size:calc(14px*var(--us,1));line-height:1.55}
 #cc[hidden]{display:none}
 #cc .hd{display:flex;align-items:center;flex-wrap:wrap;position:relative;gap:6px 12px;margin-bottom:6px;padding-right:36px;min-height:40px}
@@ -626,7 +627,7 @@ const paraHTML=(t,tag)=>(t||'').split('\n').filter(Boolean).map(x=>tag+esc(x)+'<
 const renderPanel=()=>{
  const card=$('#card');
  if(cur<0||!chap){
-  card.innerHTML='<div class="empty"><p>點一下任何一句，這裡會出現白話、英文和字詞解說。</p><p>選定的句子會加上細框，用 ↑ ↓ ← → 換句。</p><p>'+(fine.matches?'在任何一個字上點兩下':'再點選定句子裡的任何一個字')+'，會出現這個字的字卡：所有讀音與常見字義。</p><p><span class="dm"></span> 表示這句的意思在古注中有爭議。</p></div>';
+  card.innerHTML='<div class="empty"><p>'+(fine.matches?'點一下':'按住')+'任何一句，這裡會出現白話、英文和字詞解說。</p><p>選定的句子會加上細框，用 ↑ ↓ ← → 換句。</p><p>'+(fine.matches?'在任何一個字上點兩下':'點一下任何一個字')+'，會出現這個字的字卡：所有讀音與常見字義。</p><p><span class="dm"></span> 表示這句的意思在古注中有爭議。</p></div>';
   applySC(card); return;
  }
  const s=chap.sentences[cur];
@@ -684,10 +685,10 @@ let tour=0, tourPick=false;
 const tourText=()=>{
  const m=fine.matches;
  return {
-  1:['點一下任何一句',(m?'Click':'Tap')+' any sentence'],
+  1:m?['點一下任何一句','Click any sentence']:['按住任何一句','Press and hold any sentence'],
   2:wide.matches?['把右邊的解說捲到最下面','Scroll to the bottom of the notes on the right']
     :m?['把下面的解說捲到底','Scroll to the bottom of the notes below']:['用手指把解說往上滑到底','Swipe up to the end of the notes'],
-  3:m?['在任何一個字上點兩下','Double-click any character']:['再點一下這句裡的一個字','Now tap a character in that sentence'],
+  3:m?['在任何一個字上點兩下','Double-click any character']:['點一下任何一個字','Now tap any character'],
   4:['學會了！最後看一下頁面上的符號。','That’s it! Last, the marks on the page.']
  }[tour];
 };
@@ -741,14 +742,32 @@ const tourGo=n=>{
 };
 const startTour=()=>{st.nopeek=0;save();hideCC();if(pinned){pinned=false;cur=-1;mark();renderPanel();}syncPeek();tourGo(1);};
 const endTour=()=>{hideCC();st.toured=1;save();tour=0;tourRefresh();};
-/* the sentence was closed or the chapter changed: step 2 (and 3 on touch) has nothing to work on */
+/* the sentence was closed or the chapter changed: step 2 has nothing to work on */
 const tourMoved=()=>{
  if(!tour||tour===4)return;
- if(!pinned&&(tour===2||(tour===3&&!fine.matches)))tourGo(1); else tourRefresh();
+ if(!pinned&&tour===2)tourGo(1); else tourRefresh();
 };
 const tourScrolled=()=>{const c=$('#card');if(tour===2&&c.scrollTop>24&&c.scrollTop>=(c.scrollHeight-c.clientHeight)*.85)tourGo(3);};
 const step=d=>{const n=Math.max(0,Math.min(chap.sentences.length-1,cur+d)); show(n,true); const e=sEl(n); if(e){const r=e.getBoundingClientRect(); if(r.top<90||r.bottom>innerHeight-(wide.matches?40:(+$('.panel .card').offsetHeight||innerHeight*.48))) e.scrollIntoView({block:wide.matches?'center':'start',behavior:'smooth'});} rememberPos(n);};
-$('#main').addEventListener('click',e=>{if((fine.matches&&e.detail>1)||Date.now()-closedAt<500)return;const s=e.target.closest('.text .s');if(!s)return;const i=+s.dataset.i;if(pinned&&cur===i){if(tour===1)tourGo(2);else if(!wide.matches&&!fine.matches&&!tapClosedCard&&!chAt(e.target))unpin();return;}show(i,true);rememberPos(i);if(tour===1)tourGo(2);if(!wide.matches){const r=s.getBoundingClientRect(),top=$('header').getBoundingClientRect().bottom+12;if(r.top<top||r.top>innerHeight*.22)scrollBy({top:r.top-top,behavior:'smooth'});}});
+const selectS=s=>{const i=+s.dataset.i;if(pinned&&cur===i){if(tour===1)tourGo(2);return;}show(i,true);rememberPos(i);if(tour===1)tourGo(2);if(!wide.matches){const r=s.getBoundingClientRect(),top=$('header').getBoundingClientRect().bottom+12;if(r.top<top||r.top>innerHeight*.22)scrollBy({top:r.top-top,behavior:'smooth'});}};
+/* touch (guide §9): a tap is for the character card, so a sentence is chosen by holding a finger still on it.
+   A drag, a scroll or a second finger calls the hold off; the click that follows a hold is thrown away. */
+const HOLD_MS=300, HOLD_SLOP=10; // how long the finger rests; how far it may drift, in px
+let justHeld=false, byMouse=false, holdT=0, holdX=0, holdY=0;
+const dropHold=()=>{clearTimeout(holdT);holdT=0;};
+document.addEventListener('pointerdown',e=>{dropHold();justHeld=false;byMouse=e.pointerType==='mouse';},true);
+$('#main').addEventListener('pointerdown',e=>{
+ if(fine.matches||byMouse||!e.isPrimary)return;const s=e.target.closest('.text .s');if(!s)return;
+ holdX=e.clientX;holdY=e.clientY;
+ holdT=setTimeout(()=>{holdT=0;if(!s.isConnected)return;justHeld=true;hideCC();selectS(s);},HOLD_MS);});
+document.addEventListener('pointermove',e=>{if(holdT&&e.isPrimary&&Math.hypot(e.clientX-holdX,e.clientY-holdY)>HOLD_SLOP)dropHold();},{passive:true});
+const liftHold=()=>{dropHold();if(justHeld)setTimeout(()=>{justHeld=false;},350);};
+document.addEventListener('pointerup',liftHold,true);document.addEventListener('pointercancel',liftHold,true);
+addEventListener('scroll',dropHold,{passive:true});
+$('#main').addEventListener('click',e=>{if((fine.matches&&e.detail>1)||Date.now()-closedAt<500)return;const s=e.target.closest('.text .s');if(!s)return;
+ // e.detail is 0 for the keyboard, which still chooses a sentence on any device
+ if(!fine.matches&&!byMouse&&e.detail){if(pinned&&cur===+s.dataset.i&&!wide.matches&&!tapClosedCard&&!chAt(e.target))unpin();return;}
+ selectS(s);});
 $('#main').addEventListener('keydown',e=>{const s=e.target.closest('.text .s');if(s&&(e.key==='Enter'||e.key===' ')){e.preventDefault();s.click();}});
 $('#main').addEventListener('focusin',e=>{const s=e.target.closest('.text .s');if(s&&!pinned&&wide.matches&&s.matches(':focus-visible'))show(+s.dataset.i);});
 document.addEventListener('keydown',e=>{
@@ -933,18 +952,16 @@ const showCC=async el=>{
 const hideCC=()=>{cc.hidden=true;if(ccFor)ccFor.classList.remove('cc-on');ccFor=null;};
 const chAt=t=>t&&t.closest&&t.closest('.text .ch,.panel .orig .ch');
 /* mouse: double-click a character (a single click only focuses the sentence).
-   touch: one tap, on a character in the panel's 原文 or in the already selected sentence of the main text
-   (the first tap selects the sentence). A drag to scroll never produces a click, so it opens nothing. */
+   touch: one tap on any character, in the main text or the panel's 原文 (holding selects the sentence).
+   A drag to scroll never produces a click, so it opens nothing. */
 let firstCh=null, tapClosedCard=false;
 document.addEventListener('mousedown',e=>{if(fine.matches&&e.detail>1&&chAt(e.target))e.preventDefault();});
 cc.addEventListener('click',e=>{e.stopPropagation();if(e.target.closest('.x'))hideCC();});
-document.addEventListener('contextmenu',e=>{if(chAt(e.target)&&!fine.matches)e.preventDefault();});
-document.addEventListener('click',e=>{if(cc.contains(e.target)||e.target.closest('#tour,#key'))return;tapClosedCard=!cc.hidden;if(tapClosedCard)hideCC();
+document.addEventListener('contextmenu',e=>{if(!fine.matches&&e.target.closest&&e.target.closest('.text,.panel .orig .ch'))e.preventDefault();});
+document.addEventListener('click',e=>{if(justHeld){justHeld=false;e.stopPropagation();e.preventDefault();return;}if(cc.contains(e.target)||e.target.closest('#tour,#key'))return;tapClosedCard=!cc.hidden;if(tapClosedCard)hideCC();
  if(!fine.matches){
   const ch=chAt(e.target);if(!ch)return;
-  // this runs before the sentence's own handler, so "selected" means selected before this tap
-  const s=ch.closest('.text .s');
-  if(!s||(pinned&&+s.dataset.i===cur&&Date.now()-closedAt>=500))showCC(ch);
+  if(!ch.closest('.text .s')||Date.now()-closedAt>=500)showCC(ch);
   return;
  }
  // remember the first click's character: the text can scroll between the two clicks

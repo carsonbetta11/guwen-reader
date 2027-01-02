@@ -174,6 +174,7 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
 #tour button.go span{color:inherit}
 .tour-s,.tour-c{outline:2px dashed var(--red);outline-offset:2px;border-radius:4px;animation:tourp 1.1s ease-in-out infinite alternate}
 .tour-c{outline-style:solid;background:color-mix(in srgb,var(--red) 16%,transparent)}
+.grab.tour-g{color:var(--red);outline:2px dashed var(--red);outline-offset:-5px;border-radius:8px;animation:tourp 1.1s ease-in-out infinite alternate}
 @keyframes tourp{to{outline-color:color-mix(in srgb,var(--red) 30%,transparent)}}
 .panel .card{position:relative}
 .panel.tour-p .card{border-color:var(--red);border-width:2px}
@@ -237,7 +238,7 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
  .cbody::-webkit-scrollbar{display:none}
 }
 @media(max-width:600px){.orig{font-size:calc(22px*var(--ns,1))}:root{--fs:24px}.tools .lab{display:none}.title{margin-bottom:20px}}
-@media(prefers-reduced-motion:reduce){.panel,.s{transition:none}.tour-s,.tour-c,.panel.tour-p .card::after{animation:none}}
+@media(prefers-reduced-motion:reduce){.panel,.s{transition:none}.tour-s,.tour-c,.grab.tour-g,.panel.tour-p .card::after{animation:none}}
 
 
 /* search (搜尋) */
@@ -668,7 +669,7 @@ const syncPeek=()=>{
  $('#panel').classList.toggle('peek',on);
  g.setAttribute('aria-label',lab); g.title=on?'':'收起';
 };
-wide.addEventListener('change',()=>{syncPeek();tourRefresh();});
+wide.addEventListener('change',()=>{syncPeek();if(tour==='drag'&&wide.matches)tourGo('scroll');else tourRefresh();});
 /* the first sentence below the top bar */
 const firstOnScreen=()=>{const top=$('header').getBoundingClientRect().bottom;return [...document.querySelectorAll('.text .s')].find(x=>x.getBoundingClientRect().top>=top)||$('.text .s');};
 /* dragging or tapping the bar brings back the sentence just put away, if it is still on screen */
@@ -684,37 +685,41 @@ let closedAt=0;
 let lastOpen=-1;
 const unpin=()=>{if(!wide.matches&&pinned)lastOpen=cur;pinned=false; if(!wide.matches){cur=-1;} mark(); renderPanel(); $('#panel').classList.remove('open'); tourMoved();};
 
-/* first-visit guide: three things the reader does themself. 1 choose a sentence, 2 scroll the notes,
-   3 open a character card; 4 is the goodbye. Skip always works; st.toured keeps it from coming back. */
+/* first-visit guide (guide §9): the reader does each step themself, and it moves on only then. Touch and mouse have
+   their own order (Chris, 2027-01-02); 'end' leads to 符號說明. Skip always works; st.toured keeps it from coming back. */
 let tour=0, tourPick=false;
+const tourSteps=()=>fine.matches?['pick','scroll','card','end']:['card','pick','drag','scroll','end'].filter(x=>x!=='drag'||!wide.matches);
 const tourText=()=>{
  const m=fine.matches;
  return {
-  1:m?['點一下任何一句','Click any sentence']:['按住任何一句','Press and hold any sentence'],
-  2:wide.matches?['把右邊的解說捲到最下面','Scroll to the bottom of the notes on the right']
-    :m?['把下面的解說捲到底','Scroll to the bottom of the notes below']:['用手指把解說往上滑到底','Swipe up to the end of the notes'],
-  3:m?['在任何一個字上點兩下','Double-click any character']:['點一下任何一個字','Now tap any character'],
-  4:['學會了！最後看一下頁面上的符號。','That’s it! Last, the marks on the page.']
+  card:m?['在任何一個字上點兩下','Double-click any character']:['點一下任何一個字，打開字卡','Tap a character to open its card'],
+  pick:m?['點一下任何一句','Click any sentence']:['按住一句話，把它選起來','Tap and hold to select a sentence'],
+  drag:['拖曳解說上方的三條線，調整大小','Drag the three lines to resize the notes'],
+  scroll:m?(wide.matches?['把右邊的解說捲到最下面','Scroll to the bottom of the notes on the right']:['把下面的解說捲到底','Scroll to the bottom of the notes below'])
+    :['把解說捲到底；有爭議的句子，裡面有「爭議」','Scroll to the bottom of the notes. Disputed sentences explain why under 爭議'],
+  end:m?['學會了！最後看一下頁面上的符號。','That’s it! Last, the marks on the page.']:['最後，看一下頁面上的符號','Last, the symbols on the page']
  }[tour];
 };
 const tourNoScroll=()=>{const c=$('#card');return c.scrollHeight-c.clientHeight<24;};
 const tourMarks=()=>{
- document.querySelectorAll('.tour-s,.tour-c').forEach(e=>e.classList.remove('tour-s','tour-c'));
- $('#panel').classList.toggle('tour-p',tour===2&&!tourNoScroll());
- if(tour===1){const e=firstOnScreen();if(e)e.classList.add('tour-s');}
- if(tour===3){const s=sEl(cur)||firstOnScreen(),e=s&&s.querySelector('.ch');if(e)e.classList.add('tour-c');}
+ document.querySelectorAll('.tour-s,.tour-c,.tour-g').forEach(e=>e.classList.remove('tour-s','tour-c','tour-g'));
+ $('#panel').classList.toggle('tour-p',tour==='scroll'&&!tourNoScroll());
+ $('#grab').classList.toggle('tour-g',tour==='drag');
+ if(tour==='pick'){const e=firstOnScreen();if(e)e.classList.add('tour-s');}
+ if(tour==='card'){const s=sEl(cur)||firstOnScreen(),e=s&&s.querySelector('.ch');if(e)e.classList.add('tour-c');}
 };
 const tourRefresh=()=>{
  const box=$('#tour'); box.hidden=!tour; root.toggleAttribute('data-tour',!!tour);
  root.style.setProperty('--hb',Math.ceil($('header').offsetHeight)+'px');
  if(!tour){box.innerHTML='';tourMarks();return;}
- const [zh,en]=tourText(), was=tour>1&&box.firstChild?box.firstChild.offsetHeight:0;
+ const [zh,en]=tourText(), was=tour!==tourSteps()[0]&&box.firstChild?box.firstChild.offsetHeight:0;
+ const L=tourSteps(), total=fine.matches?L.length-1:L.length, at=L.indexOf(tour)+1;
  const btn=(id,a,b,cls)=>'<button id="'+id+'"'+(cls?' class="'+cls+'"':'')+'>'+a+'<span lang="en">'+b+'</span></button>';
- box.innerHTML='<div class="box">'+(tour<4?'<span class="n">'+tour+'/3</span>':'')+'<div class="t">'+zh+'<span lang="en">'+en+'</span></div>'+
-  (tour===2&&tourNoScroll()?btn('tourNext','下一步','Next','go'):'')+(tour===1?btn('tourKey','符號','Symbols'):'')+(tour===4?btn('tourKey','看符號','Symbols','go'):'')+btn('tourSkip','略過','Skip')+'</div>';
+ box.innerHTML='<div class="box">'+(at<=total?'<span class="n">'+at+'/'+total+'</span>':'')+'<div class="t">'+zh+'<span lang="en">'+en+'</span></div>'+
+  (tour==='scroll'&&tourNoScroll()?btn('tourNext','下一步','Next','go'):'')+(at===1?btn('tourKey','符號','Symbols'):'')+(tour==='end'?btn('tourKey','看符號','Symbols','go'):'')+btn('tourSkip','略過','Skip')+'</div>';
  if(was)box.firstChild.style.minHeight=was+'px';
  const set=(id,f)=>{const b=$('#'+id);if(b)b.onclick=e=>{e.stopPropagation();f();};};
- set('tourNext',()=>tourGo(3)); set('tourSkip',endTour); set('tourKey',openKey);
+ set('tourNext',tourNext); set('tourSkip',endTour); set('tourKey',openKey);
  tourMarks();
 };
 /* 符號說明: every mark shown as it looks on the page; the examples are copied from 老子 1, 31 and 64 */
@@ -737,24 +742,26 @@ const keyHTML=()=>{
 };
 const openKey=()=>{hideCC();$('#keyBody').innerHTML=keyHTML();$('#key').hidden=false;$('#keyBody').scrollTop=0;$('#keyDone').focus();};
 /* closing it ends the guide, except from step 1, where the guide carries on */
-const closeKey=()=>{$('#key').hidden=true;if(tour===4)endTour();};
+const closeKey=()=>{$('#key').hidden=true;if(tour==='end')endTour();};
 $('#keyDone').onclick=closeKey; $('#key .veil').onclick=closeKey;
 const tourGo=n=>{
- tour=n; tourPick=false; tourRefresh();
- // step 3 on touch needs the chosen sentence in sight, between the top bar and the sheet
- const e=n===3&&!fine.matches&&sEl(cur);
- if(e){const top=$('header').getBoundingClientRect().bottom+12,r=e.getBoundingClientRect(),bottom=innerHeight-(wide.matches?0:$('.panel .card').offsetHeight);if(r.top<top||r.top>bottom-60)scrollBy({top:r.top-top});}
+ tour=n; tourPick=false;
+ // the scroll step starts from the top, so that reaching the end is something the reader does
+ if(n==='scroll')$('#card').scrollTop=0;
+ tourRefresh();
 };
-const startTour=()=>{hideCC();if(pinned){pinned=false;cur=-1;mark();renderPanel();}syncPeek();tourGo(1);};
+/* on to the next step; choosing a sentence is skipped if the reader has already chosen one */
+const tourNext=()=>{const L=tourSteps();let i=L.indexOf(tour)+1;if(L[i]==='pick'&&pinned)i++;tourGo(L[i]);};
+const startTour=()=>{hideCC();if(pinned){pinned=false;cur=-1;mark();renderPanel();}syncPeek();tourGo(tourSteps()[0]);};
 const endTour=()=>{hideCC();st.toured=1;save();tour=0;tourRefresh();};
-/* the sentence was closed or the chapter changed: step 2 has nothing to work on */
+/* the sentence was closed or the chapter changed: dragging and scrolling have nothing to work on */
 const tourMoved=()=>{
- if(!tour||tour===4)return;
- if(!pinned&&tour===2)tourGo(1); else tourRefresh();
+ if(!tour||tour==='end')return;
+ if(!pinned&&(tour==='drag'||tour==='scroll'))tourGo('pick'); else tourRefresh();
 };
-const tourScrolled=()=>{const c=$('#card');if(tour===2&&c.scrollTop>24&&c.scrollTop>=(c.scrollHeight-c.clientHeight)*.85)tourGo(3);};
+const tourScrolled=()=>{const c=$('#card');if(tour==='scroll'&&c.scrollTop>24&&c.scrollTop>=(c.scrollHeight-c.clientHeight)*.85)tourNext();};
 const step=d=>{const n=Math.max(0,Math.min(chap.sentences.length-1,cur+d)); show(n,true); const e=sEl(n); if(e){const r=e.getBoundingClientRect(); if(r.top<90||r.bottom>innerHeight-(wide.matches?40:(+$('.panel .card').offsetHeight||innerHeight*.48))) e.scrollIntoView({block:wide.matches?'center':'start',behavior:'smooth'});} rememberPos(n);};
-const selectS=s=>{const i=+s.dataset.i;if(pinned&&cur===i){if(tour===1)tourGo(2);return;}show(i,true);rememberPos(i);if(tour===1)tourGo(2);if(!wide.matches){const r=s.getBoundingClientRect(),top=$('header').getBoundingClientRect().bottom+12;if(r.top<top||r.top>innerHeight*.22)scrollBy({top:r.top-top,behavior:'smooth'});}};
+const selectS=s=>{const i=+s.dataset.i;if(pinned&&cur===i){if(tour==='pick')tourNext();return;}show(i,true);rememberPos(i);if(tour==='pick')tourNext();if(!wide.matches){const r=s.getBoundingClientRect(),top=$('header').getBoundingClientRect().bottom+12;if(r.top<top||r.top>innerHeight*.22)scrollBy({top:r.top-top,behavior:'smooth'});}};
 /* touch (guide §9): a tap is for the character card, so a sentence is chosen by holding a finger still on it.
    A drag, a scroll or a second finger calls the hold off; the click that follows a hold is thrown away. */
 const HOLD_MS=300, HOLD_SLOP=10; // how long the finger rests; how far it may drift, in px
@@ -770,7 +777,7 @@ $('#main').addEventListener('pointerdown',e=>{
  if(fine.matches||byMouse||!e.isPrimary)return;const s=e.target.closest('.text .s');if(!s)return;
  holdX=e.clientX;holdY=e.clientY;
  holdT=setTimeout(()=>{holdT=0;if(!s.isConnected)return;justHeld=true;hideCC();
-  if(pinned&&cur===+s.dataset.i&&tour!==1)deselect();else selectS(s);},HOLD_MS);});
+  if(pinned&&cur===+s.dataset.i&&tour!=='pick')deselect();else selectS(s);},HOLD_MS);});
 document.addEventListener('pointermove',e=>{if(holdT&&e.isPrimary&&Math.hypot(e.clientX-holdX,e.clientY-holdY)>HOLD_SLOP)dropHold();},{passive:true});
 const liftHold=()=>{dropHold();if(justHeld)setTimeout(()=>{justHeld=false;},350);};
 document.addEventListener('pointerup',liftHold,true);document.addEventListener('pointercancel',liftHold,true);
@@ -779,7 +786,7 @@ $('#main').addEventListener('click',e=>{if(((fine.matches||byMouse)&&e.detail>1)
  // on touch a tap never chooses or puts away; e.detail is 0 for the keyboard, which does both at once on any device
  if(!fine.matches&&!byMouse&&e.detail)return;
  const i=+s.dataset.i;
- if(!(pinned&&cur===i)||tour===1){selectS(s);return;}
+ if(!(pinned&&cur===i)||tour==='pick'){selectS(s);return;}
  if(!e.detail){deselect();return;}
  // not a click that only closed a card or (mouse on a tablet) opened one, and not the end of a drag
  if(tapClosedCard||(!fine.matches&&chAt(e.target))||Math.hypot(e.clientX-downX,e.clientY-downY)>5||!getSelection().isCollapsed)return;
@@ -959,7 +966,7 @@ const placeCC=el=>{
 const showCC=async el=>{
  document.querySelectorAll('.ch.cc-on').forEach(e=>e.classList.remove('cc-on'));
  ccFor=el; el.classList.add('cc-on');
- if(tour===3)tourGo(4);
+ if(tour==='card')tourNext();
  const c=el.dataset.c||el.querySelector('.h').textContent;
  const fill=()=>{cc.innerHTML=ccHTML(c,el.dataset.zy,el.dataset.lo); cc.setAttribute('lang','zh-Hant');};
  fill(); cc.hidden=false; cc.scrollTop=0; placeCC(el);
@@ -1004,7 +1011,8 @@ g.addEventListener('pointermove',e=>{if(!drag)return;const d=sy-e.clientY;
 /* let go near the bottom and it settles as the bar alone, keeping the height it had before */
 const end=e=>{if(!drag)return;const was=drag;drag=false;
  if(moved&&was!=='peek'){if(card.offsetHeight<140){unpin();card.style.removeProperty('--drag');if(st.sh)card.style.setProperty('--sh',lim(st.sh)+'px');else card.style.removeProperty('--sh');void card.offsetHeight;retouch();}else{st.sh=card.offsetHeight;save();}}
- $('#panel').classList.remove('dragging');};
+ $('#panel').classList.remove('dragging');
+ if(tour==='drag'&&moved&&pinned&&Math.abs(card.offsetHeight-sh)>=24)tourNext();};
 /* iPad and iPhone can keep the bar's old position for touch after the sheet slides, so a drag there scrolled nothing
    and moved nothing until the notes were scrolled. Cancel the browser's own panning here, and once the slide ends,
    restyle the bar so that its touch area is worked out again. */
@@ -1022,7 +1030,7 @@ const label=()=>{const t=isDark()?'切換為淺色 Switch to light mode':'切換
 btn.onclick=()=>{st.theme=root.dataset.theme=isDark()?'light':'dark';save();label();};
 dark.addEventListener('change',label);label();}
 $('#help').onclick=e=>{e.stopPropagation();startTour();};
-addEventListener('resize',()=>{if(tour===2)tourRefresh();});
+addEventListener('resize',()=>{if(tour==='scroll')tourRefresh();});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!cc.hidden){hideCC();e.stopImmediatePropagation();}},true);
 setTimeout(loadDict,1500);
 
@@ -1044,7 +1052,7 @@ const go=async(id,first)=>{
  if(location.hash.slice(1)!==c.id){try{history.replaceState(null,'','#'+c.id)}catch(e){}}
  renderChapter();
  if(first) restore(); else scrollTo(0,0);
- if(first&&!st.toured)tourGo(1);
+ if(first&&!st.toured)tourGo(tourSteps()[0]);
 };
 
 /* search: classical text, 白話 and English of every added chapter */

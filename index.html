@@ -222,12 +222,14 @@ dl.notes dd .ge{display:block;margin-top:3px;font-family:"TW-Kai ExtB","Iowan Ol
  .panel{position:fixed;left:0;right:0;bottom:0;z-index:30;transform:translateY(105%);transition:transform .25s ease;padding:0 max(3vw,10px,env(safe-area-inset-right,0px)) 0 max(3vw,10px,env(safe-area-inset-left,0px))}
  .panel.open{transform:none}
  .panel.dragging{transition:none}
- .panel .card{display:flex;flex-direction:column;height:var(--sh,48dvh);max-height:calc(100dvh - var(--hb,64px));min-height:120px;padding:0;overflow:hidden;border-bottom:0;border-radius:14px 14px 0 0;box-shadow:0 -6px 24px rgb(0 0 0 / .12)}
- .grab{display:flex;flex:none;align-items:center;justify-content:center;width:100%;height:46px;margin:0;padding:0;border:0;border-bottom:1px solid var(--rule);background:transparent;color:var(--soft);cursor:ns-resize;touch-action:none;-webkit-tap-highlight-color:transparent}
+ .panel .card{display:flex;flex-direction:column;height:var(--sh,48dvh);max-height:calc(100dvh - var(--hb,64px));padding:0;overflow:hidden;border-bottom:0;border-radius:14px 14px 0 0;box-shadow:0 -6px 24px rgb(0 0 0 / .12)}
+ .panel .card{min-height:41px}
+ .stage{padding-bottom:calc(80px + env(safe-area-inset-bottom,0px))}
+ .grab{display:flex;flex:none;align-items:center;justify-content:center;width:100%;height:40px;margin:0;padding:0;border:0;border-bottom:1px solid var(--rule);background:transparent;color:var(--soft);cursor:ns-resize;touch-action:none;-webkit-tap-highlight-color:transparent}
  .cbody{flex:1 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:14px 18px calc(22px + env(safe-area-inset-bottom,0px))}
  .panel .empty{display:none}
- /* at first the sheet peeks up from the bottom, so readers know it is there; once closed it stays away */
- .panel.peek{transform:translateY(calc(100% - 47px - env(safe-area-inset-bottom,0px)))}
+ /* the sheet never leaves the screen: at its lowest only the bar shows, clear of the home indicator */
+ .panel.peek{transform:translateY(calc(100% - 41px - env(safe-area-inset-bottom,0px)))}
  .panel.peek .grab{cursor:pointer}
  .panel.peek .cbody{visibility:hidden}
  /* iOS draws its own scroll indicator here and it flickers (Chris, 2026-12-29); the sheet scrolls without one */
@@ -609,7 +611,7 @@ const renderChapter=()=>{
  if(chap.verse)$('#bw').onclick=()=>{st.bw=!st.bw;save();$('#bw').setAttribute('aria-pressed',st.bw);keepPlace(apply);};
  document.title=chap.title+'・'+bk.title+' Reader';
  layoutVerse($('.text.vb'));
- shown=null; renderMenu(); cur=-1; pinned=false; renderPanel(); $('#panel').classList.remove('open'); syncPeek(); tourMoved();
+ shown=null; renderMenu(); cur=-1; lastOpen=-1; pinned=false; renderPanel(); $('#panel').classList.remove('open'); syncPeek(); tourMoved();
 };
 const sEl=i=>document.querySelector('.text .s[data-i="'+i+'"]');
 const whereOf=(b,order,para,pi)=>'第'+cn(b.parts?order:para)+(b.parts?'章':'段')+'・第'+cn(pi)+'句';
@@ -659,16 +661,18 @@ const mark=()=>{
  $('#panel').classList.toggle('open',pinned||(!wide.matches&&cur>=0&&pinned));
  syncPeek();
 };
-/* phone and tablet: the closed sheet shows its top edge until the reader has closed it once (st.nopeek) */
+/* phone and tablet: the closed sheet always shows its bar (Chris, 2027-01-02) */
 const syncPeek=()=>{
- const on=!wide.matches&&!st.nopeek&&!pinned&&!!chap, g=$('#grab'), lab=on?'打開解說 Open notes':'收起，回到正文';
+ const on=!wide.matches&&!pinned&&!!chap, g=$('#grab'), lab=on?'打開解說 Open notes':'收起，回到正文';
  $('#panel').classList.toggle('peek',on);
  g.setAttribute('aria-label',lab); g.title=on?'':'收起';
 };
 wide.addEventListener('change',()=>{syncPeek();tourRefresh();});
 /* the first sentence below the top bar */
 const firstOnScreen=()=>{const top=$('header').getBoundingClientRect().bottom;return [...document.querySelectorAll('.text .s')].find(x=>x.getBoundingClientRect().top>=top)||$('.text .s');};
-const openPeek=()=>{const e=sEl(cur)||firstOnScreen();if(!e)return;show(+e.dataset.i,true);rememberPos(cur);};
+/* dragging or tapping the bar brings back the sentence just put away, if it is still on screen */
+const wasOpen=()=>{const e=sEl(lastOpen);if(!e)return null;const r=e.getBoundingClientRect();return r.bottom>$('header').getBoundingClientRect().bottom&&r.top<innerHeight-60?e:null;};
+const openPeek=()=>{const e=sEl(cur)||wasOpen()||firstOnScreen();if(!e)return;show(+e.dataset.i,true);rememberPos(cur);};
 const show=(i,pin)=>{
  cur=i; if(pin!==undefined) pinned=pin; mark(); renderPanel();
  if(!wide.matches) $('#panel').classList.toggle('open',pinned);
@@ -676,7 +680,8 @@ const show=(i,pin)=>{
  tourMoved();
 };
 let closedAt=0;
-const unpin=()=>{if(!wide.matches&&pinned){st.nopeek=1;save();}pinned=false; if(!wide.matches){cur=-1;} mark(); renderPanel(); $('#panel').classList.remove('open'); tourMoved();};
+let lastOpen=-1;
+const unpin=()=>{if(!wide.matches&&pinned)lastOpen=cur;pinned=false; if(!wide.matches){cur=-1;} mark(); renderPanel(); $('#panel').classList.remove('open'); tourMoved();};
 
 /* first-visit guide: three things the reader does themself. 1 choose a sentence, 2 scroll the notes,
    3 open a character card; 4 is the goodbye. Skip always works; st.toured keeps it from coming back. */
@@ -739,7 +744,7 @@ const tourGo=n=>{
  const e=n===3&&!fine.matches&&sEl(cur);
  if(e){const top=$('header').getBoundingClientRect().bottom+12,r=e.getBoundingClientRect(),bottom=innerHeight-(wide.matches?0:$('.panel .card').offsetHeight);if(r.top<top||r.top>bottom-60)scrollBy({top:r.top-top});}
 };
-const startTour=()=>{st.nopeek=0;save();hideCC();if(pinned){pinned=false;cur=-1;mark();renderPanel();}syncPeek();tourGo(1);};
+const startTour=()=>{hideCC();if(pinned){pinned=false;cur=-1;mark();renderPanel();}syncPeek();tourGo(1);};
 const endTour=()=>{hideCC();st.toured=1;save();tour=0;tourRefresh();};
 /* the sentence was closed or the chapter changed: step 2 (and 3 on touch) has nothing to work on */
 const tourMoved=()=>{
@@ -955,16 +960,19 @@ addEventListener('resize',()=>{if(!cc.hidden&&ccFor&&document.contains(ccFor))pl
 {const g=$('#grab'),card=$('.panel .card');let sy=0,sh=0,moved=false,drag=false;
 const hb=()=>{const v=Math.ceil($('header').offsetHeight);root.style.setProperty('--hb',v+'px');return v;};hb();addEventListener('resize',hb);new ResizeObserver(hb).observe($('header'));
 const peeking=()=>$('#panel').classList.contains('peek');
-const lim=h=>Math.max(120,Math.min(innerHeight-hb(),h));
+const lim=(h,min=120)=>Math.max(min,Math.min(innerHeight-hb(),h));
 if(st.sh)card.style.setProperty('--sh',lim(st.sh)+'px');
 /* the bar follows the finger from wherever it is, the peeking position included */
-const size=h=>{const v=lim(h)+'px';card.style.setProperty('--sh',v);card.style.setProperty('--drag',v);};
+const size=h=>{const v=lim(h,41)+'px';card.style.setProperty('--sh',v);card.style.setProperty('--drag',v);};
 g.addEventListener('pointerdown',e=>{moved=false;sy=e.clientY;drag=peeking()?'peek':true;sh=drag==='peek'?innerHeight-card.getBoundingClientRect().top:card.offsetHeight;try{g.setPointerCapture(e.pointerId)}catch(x){}});
 g.addEventListener('pointermove',e=>{if(!drag)return;const d=sy-e.clientY;
- if(drag==='peek'){if(Math.abs(d)<=12)return;moved=true;if(d<0){drag=false;st.nopeek=1;save();syncPeek();return;}
+ if(drag==='peek'){if(d<=12)return;moved=true;
   $('#panel').classList.add('dragging');size(sh+d);openPeek();drag=!peeking();return;}
  if(Math.abs(d)>6)moved=true;if(moved){$('#panel').classList.add('dragging');size(sh+d);}});
-const end=e=>{if(!drag)return;drag=false;$('#panel').classList.remove('dragging');if(moved){st.sh=card.offsetHeight;save();}};
+/* let go near the bottom and it settles as the bar alone, keeping the height it had before */
+const end=e=>{if(!drag)return;const was=drag;drag=false;
+ if(moved&&was!=='peek'){if(card.offsetHeight<140){unpin();card.style.removeProperty('--drag');if(st.sh)card.style.setProperty('--sh',lim(st.sh)+'px');else card.style.removeProperty('--sh');void card.offsetHeight;retouch();}else{st.sh=card.offsetHeight;save();}}
+ $('#panel').classList.remove('dragging');};
 /* iPad and iPhone can keep the bar's old position for touch after the sheet slides, so a drag there scrolled nothing
    and moved nothing until the notes were scrolled. Cancel the browser's own panning here, and once the slide ends,
    restyle the bar so that its touch area is worked out again. */

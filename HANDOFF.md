@@ -33,6 +33,7 @@ Chris plans to write an introductory chapter and, some day, their own English tr
 | The rules for text, notes, design and workflow (**the single source of truth**) | [ANNOTATION_GUIDE.md](ANNOTATION_GUIDE.md) |
 | How printed characters and disputed readings are decided, in plain words | [METHOD.md](METHOD.md) |
 | State, next steps, ideas | [ROADMAP.md](ROADMAP.md) |
+| Page numbers in the printed books, open choices, working habits | [NOTES.md](NOTES.md) |
 | Sources, their terms, and licences | [CREDITS.md](CREDITS.md), [LICENSE](LICENSE), `LICENSES/` |
 | Fetched source texts, dictionary and font packages | `sources/` ([list](sources/README.md)) |
 | The reader itself | `index.html`, `chapters/`, `fonts/`, `lib/`, `credits.html` |

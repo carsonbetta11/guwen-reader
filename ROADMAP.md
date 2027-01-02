@@ -1,6 +1,6 @@
 # Roadmap: where this project stands and what comes next
 
-New to this project? Read [HANDOFF.md](HANDOFF.md) first. Last updated 2027-01-01. Update it whenever something below is finished, decided or dropped.
+New to this project? Read [HANDOFF.md](HANDOFF.md) first. Last updated 2027-01-02. Update it whenever something below is finished, decided or dropped.
 
 **What this is:** a free reading site for the 老子 and the 莊子, for intermediate to advanced learners of Chinese: https://carsonbetta11.github.io/guwen-reader/. Each sentence has zhuyin or pinyin, modern Chinese, English, word notes, disputed readings, commentary and dictionary cards. Everything needed to continue is in this repository.
 
@@ -47,6 +47,8 @@ Chris's own list. None of these has been started or designed.
 
 ## Small open points
 
+- Touch screens (2027-01-02): hold a sentence to select it, tap a character for its card, and the notes sheet rests as a bar that never fully closes (guide §9). Still to confirm on real devices: that the bar no longer gets stuck on iPhone and iPad, and that at rest it clears Safari's address bar on an iPhone.
+- Choices in the 老子 notes that Chris may overrule, and one undecided point about marking uncertain characters: [NOTES.md](NOTES.md#choices-chris-may-still-overrule).
 - Changes have been tested only in simulated browsers, never systematically on real phones or tablets, nor in Safari. One thing to look at on an iPhone: the notes panel's scroll bar used to flicker and is now hidden.
 - No human specialist has checked the annotations. They were written by AI, then checked by a separate AI review and by scripts. A blind recheck of 30 random sentences from 老子 38 to 81 (2026-12-31) found 3 with something wrong, all fixed; that rate suggests more in the sentences not checked. Counts, method and limits: `src/laozi-batch/blind-recheck/RESULTS.md`. The other 183 were then rechecked for grammar only: 9 had a mistake, all fixed (`RESULTS-grammar.md` beside it). Their word senses, loans and commentary have not had a blind recheck.
 - 郭店 (the oldest 老子 text, partial) now serves as a check on the fills and notes of 40 to 66, from the 2011 edition (done 2026-12-31). It changed no printed character. The 道經 chapters it covers were checked against it from the start (list in guide §11).

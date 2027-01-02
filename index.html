@@ -758,21 +758,32 @@ const selectS=s=>{const i=+s.dataset.i;if(pinned&&cur===i){if(tour===1)tourGo(2)
 /* touch (guide §9): a tap is for the character card, so a sentence is chosen by holding a finger still on it.
    A drag, a scroll or a second finger calls the hold off; the click that follows a hold is thrown away. */
 const HOLD_MS=300, HOLD_SLOP=10; // how long the finger rests; how far it may drift, in px
+/* putting the chosen sentence away (guide §9): outline, tint and notes all go; on a narrow screen the sheet drops to its bar.
+   A mouse click waits OFF_MS first, so that it can still turn out to be a double-click or a drag. */
+const OFF_MS=300;
+const deselect=()=>{unpin();if(cur>=0){cur=-1;mark();renderPanel();}};
+let offT=0, offDone=null, downX=0, downY=0;
 let justHeld=false, byMouse=false, holdT=0, holdX=0, holdY=0;
 const dropHold=()=>{clearTimeout(holdT);holdT=0;};
-document.addEventListener('pointerdown',e=>{dropHold();justHeld=false;byMouse=e.pointerType==='mouse';},true);
+document.addEventListener('pointerdown',e=>{dropHold();clearTimeout(offT);justHeld=false;byMouse=e.pointerType==='mouse';downX=e.clientX;downY=e.clientY;},true);
 $('#main').addEventListener('pointerdown',e=>{
  if(fine.matches||byMouse||!e.isPrimary)return;const s=e.target.closest('.text .s');if(!s)return;
  holdX=e.clientX;holdY=e.clientY;
- holdT=setTimeout(()=>{holdT=0;if(!s.isConnected)return;justHeld=true;hideCC();selectS(s);},HOLD_MS);});
+ holdT=setTimeout(()=>{holdT=0;if(!s.isConnected)return;justHeld=true;hideCC();
+  if(pinned&&cur===+s.dataset.i&&tour!==1)deselect();else selectS(s);},HOLD_MS);});
 document.addEventListener('pointermove',e=>{if(holdT&&e.isPrimary&&Math.hypot(e.clientX-holdX,e.clientY-holdY)>HOLD_SLOP)dropHold();},{passive:true});
 const liftHold=()=>{dropHold();if(justHeld)setTimeout(()=>{justHeld=false;},350);};
 document.addEventListener('pointerup',liftHold,true);document.addEventListener('pointercancel',liftHold,true);
 addEventListener('scroll',dropHold,{passive:true});
-$('#main').addEventListener('click',e=>{if((fine.matches&&e.detail>1)||Date.now()-closedAt<500)return;const s=e.target.closest('.text .s');if(!s)return;
- // e.detail is 0 for the keyboard, which still chooses a sentence on any device
- if(!fine.matches&&!byMouse&&e.detail){if(pinned&&cur===+s.dataset.i&&!wide.matches&&!tapClosedCard&&!chAt(e.target))unpin();return;}
- selectS(s);});
+$('#main').addEventListener('click',e=>{if(((fine.matches||byMouse)&&e.detail>1)||Date.now()-closedAt<500)return;const s=e.target.closest('.text .s');if(!s)return;
+ // on touch a tap never chooses or puts away; e.detail is 0 for the keyboard, which does both at once on any device
+ if(!fine.matches&&!byMouse&&e.detail)return;
+ const i=+s.dataset.i;
+ if(!(pinned&&cur===i)||tour===1){selectS(s);return;}
+ if(!e.detail){deselect();return;}
+ // not a click that only closed a card or (mouse on a tablet) opened one, and not the end of a drag
+ if(tapClosedCard||(!fine.matches&&chAt(e.target))||Math.hypot(e.clientX-downX,e.clientY-downY)>5||!getSelection().isCollapsed)return;
+ offT=setTimeout(()=>{if(pinned&&cur===i){offDone={i,t:Date.now()};deselect();}},OFF_MS);});
 $('#main').addEventListener('keydown',e=>{const s=e.target.closest('.text .s');if(s&&(e.key==='Enter'||e.key===' ')){e.preventDefault();s.click();}});
 $('#main').addEventListener('focusin',e=>{const s=e.target.closest('.text .s');if(s&&!pinned&&wide.matches&&s.matches(':focus-visible'))show(+s.dataset.i);});
 document.addEventListener('keydown',e=>{
@@ -957,7 +968,7 @@ const showCC=async el=>{
 const hideCC=()=>{cc.hidden=true;if(ccFor)ccFor.classList.remove('cc-on');ccFor=null;};
 const chAt=t=>t&&t.closest&&t.closest('.text .ch,.panel .orig .ch');
 /* mouse: double-click a character (a single click only focuses the sentence).
-   touch: one tap on any character, in the main text or the panel's 原文 (holding selects the sentence).
+   touch: one tap on any character, in the main text or the panel's 原文 (holding selects the sentence, or puts the selected one away).
    A drag to scroll never produces a click, so it opens nothing. */
 let firstCh=null, tapClosedCard=false;
 document.addEventListener('mousedown',e=>{if(fine.matches&&e.detail>1&&chAt(e.target))e.preventDefault();});
@@ -970,7 +981,11 @@ document.addEventListener('click',e=>{if(justHeld){justHeld=false;e.stopPropagat
   return;
  }
  // remember the first click's character: the text can scroll between the two clicks
- if(e.detail<2)firstCh=chAt(e.target);else if(firstCh&&document.contains(firstCh))showCC(firstCh);},true);
+ if(e.detail<2){firstCh=chAt(e.target);offDone=null;return;}
+ // a slow double-click can outlast OFF_MS: the sentence it put away comes back
+ if(offDone&&Date.now()-offDone.t<1000)show(offDone.i,true);
+ offDone=null;
+ if(firstCh&&document.contains(firstCh))showCC(firstCh);},true);
 addEventListener('scroll',()=>{if(!cc.hidden&&ccFor){if(fine.matches&&document.contains(ccFor))placeCC(ccFor);else if(!document.contains(ccFor)||Math.abs(ccFor.getBoundingClientRect().top-ccAt)>10)hideCC();}},{passive:true});
 addEventListener('resize',()=>{if(!cc.hidden&&ccFor&&document.contains(ccFor))placeCC(ccFor);});
 ['#panel','#card'].forEach(q=>$(q).addEventListener('scroll',()=>{if(!cc.hidden)hideCC();},{passive:true}));
